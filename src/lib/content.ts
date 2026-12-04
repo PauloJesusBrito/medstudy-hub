@@ -1,3 +1,5 @@
+import { studyAreas, specialtyId } from './areas';
+import { collections } from './acervo';
 import data from '@/generated/content.json';
 import type { MSHCore } from '@/generated/study-core';
 
@@ -16,8 +18,25 @@ export const identity = topics.map(({ id, legacyIndex, questions, flashcards }) 
   flashcards: flashcards.map(({ id }) => ({ id })),
 }));
 
-export function practiceQuestions(selected?: string): PracticeQuestion[] {
-  const available = selected ? topics.filter(topic => topic.id === selected) : topics;
+export type StudySelection = { area?: string; specialty?: string; chapter?: string };
+
+export function topicsForSelection({ area, specialty, chapter }: StudySelection) {
+  return topics.filter(topic => (!area || studyAreas.some(entry => entry.id === area && entry.name === topic.area))
+    && (!specialty || specialtyId(topic.specialty) === specialty)
+    && (!chapter || topic.id === chapter));
+}
+
+export function specialtiesForArea(area: string) {
+  const names = new Set([
+    ...topicsForSelection({ area }).map(topic => topic.specialty),
+    ...collections.filter(group => group.area === area).map(group => group.specialty),
+  ]);
+  return [...names].sort((a, b) => a.localeCompare(b, 'pt-BR'));
+}
+
+export function practiceQuestions(selected?: string | StudySelection): PracticeQuestion[] {
+  const selection = typeof selected === 'string' ? { chapter: selected } : selected ?? {};
+  const available = topicsForSelection(selection);
   return available.flatMap(topic => topic.questions.map(({ id, stem, options, difficulty }) => ({
     id, stem, options, difficulty, topic: topic.title,
   })));
@@ -42,7 +61,7 @@ export function gradeAnswer(id: string, choice: number) {
 export type Grade = NonNullable<ReturnType<typeof gradeAnswer>>;
 export type LibraryCard = ReturnType<typeof libraryCards>[number];
 export function libraryCards() {
-  return topics.map(({ id, title, subtitle, area, specialty, sections, questions }) => ({
-    id, title, subtitle, area, specialty, sections: sections.length, questions: questions.length,
+  return topics.map(({ id, title, subtitle, area, specialty, sections, questions }, index) => ({
+    index, id, title, subtitle, area, specialty, sections: sections.length, questions: questions.length,
   }));
 }

@@ -54,3 +54,9 @@ Uso educacional. A revisão clínica independente permanece pendente.
 ## Edição hospedada
 
 Esta edição reutiliza as rotas e componentes do projeto web com Vinext no runtime de hospedagem. O build gera os recursos estáticos em `dist/client` e o Worker em `dist/server`. A aplicação hospedada é de acesso privado. O histórico de estudos continua salvo no navegador e pode ser transferido por backup JSON.
+
+## Organização para validação
+
+A biblioteca abre pelas cinco grandes áreas e cinco áreas complementares. Cada área organiza seus capítulos por especialidade. Links de capítulos e IDs anteriores do progresso continuam válidos. O Banco de Questões tem filtros independentes de área, especialidade e capítulo.
+
+A Central científica permite navegar pelas 26 coleções do Drive e buscar os 2.861 arquivos catalogados. O inventário contém metadados e links de origem. A incorporação clínica acontece por capítulo, com trecho, data e status registrados. A atualização piloto foi feita em Hipertensão Arterial Sistêmica.

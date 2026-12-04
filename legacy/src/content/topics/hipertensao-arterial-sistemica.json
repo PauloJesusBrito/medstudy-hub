@@ -39,7 +39,11 @@
     },
     {
       "title": "Medição e confirmação",
-      "html": "<p>Usar manguito adequado, repouso, braço apoiado e medidas repetidas. A ESC 2024 mantém hipertensão de consultório ≥140/90 mmHg; confirmar preferencialmente com medidas fora do consultório. O NICE utiliza média diurna de MAPA ou MRPA ≥135/85 mmHg após PA de consultório elevada. Não confundir limiares diagnósticos com metas terapêuticas.</p>"
+      "html": "<p>Em adultos, padronize a técnica, com aparelho validado, manguito adequado, repouso e braço apoiado. Segundo a Diretriz Brasileira de 2025, PAS ≥140 mmHg e/ou PAD ≥90 mmHg em consultório, em pelo menos duas ocasiões, caracteriza hipertensão pelo método. MAPA ou MRPA é recomendada quando disponível para confirmar o padrão e acompanhar o tratamento.</p>"
+    },
+    {
+      "title": "Limiar por método e fenótipos da pressão arterial",
+      "html": "<p>O método determina o ponto de corte. Os valores a seguir são limiares diagnósticos da Diretriz Brasileira 2025.</p><table><thead><tr><th>Método</th><th>PAS e/ou PAD (mmHg)</th></tr></thead><tbody><tr><td>Consultório</td><td>≥140 e/ou ≥90</td></tr><tr><td>MAPA, média de 24 h</td><td>≥130 e/ou ≥80</td></tr><tr><td>MAPA, vigília</td><td>≥135 e/ou ≥85</td></tr><tr><td>MAPA, sono</td><td>≥120 e/ou ≥70</td></tr><tr><td>MRPA</td><td>≥130 e/ou ≥80</td></tr></tbody></table><p>Em pessoas sem tratamento, valores elevados no consultório e abaixo do limiar fora dele sugerem hipertensão do avental branco. A discordância inversa sugere hipertensão mascarada. Compare médias de exames válidos, obtidos por técnica adequada, e interprete o resultado junto ao risco cardiovascular.</p>"
     },
     {
       "title": "Avaliação inicial",
@@ -52,6 +56,10 @@
     {
       "title": "Tratamento farmacológico",
       "html": "<p>IECA/BRA, bloqueadores de canal de cálcio diidropiridínicos e diuréticos tiazídicos ou similares são opções centrais. Combinações em dose baixa são úteis em muitos pacientes. Não combinar IECA e BRA. Individualizar conforme fragilidade, gestação, DRC, insuficiência cardíaca e tolerância.</p>"
+    },
+    {
+      "title": "Escolha inicial entre associação e monoterapia",
+      "html": "<p>A diretriz brasileira favorece a combinação inicial em grande parte dos adultos que têm indicação de medicamento. Considere monoterapia em situações como fragilidade, idade de 80 anos ou mais, ou hipertensão estágio 1 de baixo risco. Sintomas ortostáticos, comorbidades e tolerabilidade orientam a escolha e a reavaliação. Uma associação de classes complementares pode incluir IECA ou BRA com bloqueador de canal de cálcio ou diurético tiazídico ou similar. Evite a combinação IECA e BRA.</p>"
     },
     {
       "title": "Seguimento e sinais de alerta",
@@ -86,6 +94,26 @@
     {
       "title": "ESC 2024 — Elevated Blood Pressure and Hypertension; NICE NG136",
       "url": "https://www.nice.org.uk/guidance/ng136/chapter/recommendations"
+    },
+    {
+      "title": "PCDT da Hipertensão Arterial Sistêmica — Ministério da Saúde, 2025",
+      "url": "https://www.gov.br/saude/pt-br/assuntos/pcdt/h/hipertensao-arterial-sistemica.pdf/view"
+    },
+    {
+      "title": "Diretriz Brasileira de Hipertensão Arterial 2025 — Quadro 3.4, limiares por método",
+      "url": "https://sbn.org.br/conteudos/Diretriz-Brasileira-Hipertensao-Arterial/Diretriz-Brasileira-Hipertensao-Arterial-2025_KitSlide.pdf#page=15"
+    },
+    {
+      "title": "Diretriz Brasileira de Hipertensão Arterial 2025 — diagnóstico e tratamento, mensagens principais",
+      "url": "https://sbn.org.br/conteudos/Diretriz-Brasileira-Hipertensao-Arterial/Diretriz-Brasileira-Hipertensao-Arterial-2025_KitSlide.pdf#page=163"
+    },
+    {
+      "title": "Juan Demolinari Ferreira — HAS, Aula Resumo",
+      "url": "https://drive.google.com/file/d/1XKUxNyL39JJXKpT-kDLy1GJVkeV4SxiL/view"
+    },
+    {
+      "title": "Bruno Ferraz — Hipertensão Arterial Sistêmica, Parte II: Tratamento, 2026",
+      "url": "https://drive.google.com/file/d/14lxJDj1Yu0cjc2HW8LyJtFXG7KDsQ2jk/view"
     }
   ],
   "case": {
@@ -116,6 +144,16 @@
       "id": "hipertensao-arterial-sistemica:f003",
       "question": "Qual associação evitar?",
       "answer": "IECA + BRA."
+    },
+    {
+      "id": "hipertensao-arterial-sistemica:f004",
+      "question": "Qual o limiar brasileiro de MRPA em adultos?",
+      "answer": "PAS ≥130 ou PAD ≥80 mmHg, na média de um protocolo válido."
+    },
+    {
+      "id": "hipertensao-arterial-sistemica:f005",
+      "question": "Como reconhecer hipertensão mascarada em adulto sem tratamento?",
+      "answer": "PA no consultório abaixo do limiar de hipertensão e média fora do consultório elevada pelo limiar do método."
     }
   ],
   "questions": [
@@ -220,11 +258,199 @@
         "ref": "ESC 2024 — Elevated Blood Pressure and Hypertension; NICE NG136",
         "url": "https://www.nice.org.uk/guidance/ng136/chapter/recommendations"
       }
+    },
+    {
+      "id": "hipertensao-arterial-sistemica:q004",
+      "stem": "Qual limiar a diretriz brasileira usa para a média de 24 horas da MAPA em adultos?",
+      "options": [
+        "135/85 mmHg",
+        "130/80 mmHg",
+        "140/90 mmHg",
+        "120/70 mmHg"
+      ],
+      "answer": 1,
+      "explanation": "A média de 24 horas usa PAS ≥130 ou PAD ≥80 mmHg.",
+      "difficulty": "Fácil",
+      "review": "editorial",
+      "editorial": {
+        "level": "Fácil",
+        "stem": "Qual limiar a diretriz brasileira usa para a média de 24 horas da MAPA em adultos?",
+        "options": [
+          "135/85 mmHg",
+          "130/80 mmHg",
+          "140/90 mmHg",
+          "120/70 mmHg"
+        ],
+        "answer": 1,
+        "why": [
+          "Corresponde ao limiar da média de vigília.",
+          "A média de 24 horas usa PAS ≥130 ou PAD ≥80 mmHg.",
+          "É o limiar de consultório em adultos.",
+          "É o limiar da média durante o sono."
+        ],
+        "key": "O período da medida muda o limiar.",
+        "ref": "Diretriz Brasileira de Hipertensão Arterial 2025 — Quadro 3.4, limiares por método",
+        "url": "https://sbn.org.br/conteudos/Diretriz-Brasileira-Hipertensao-Arterial/Diretriz-Brasileira-Hipertensao-Arterial-2025_KitSlide.pdf#page=15",
+        "checkedOn": "2026-12-04"
+      }
+    },
+    {
+      "id": "hipertensao-arterial-sistemica:q005",
+      "stem": "Adulto sem tratamento tem PA de 149/94 mmHg em duas consultas e MRPA protocolada com média de 123/76 mmHg. Qual padrão os dados sugerem?",
+      "options": [
+        "Hipertensão sustentada",
+        "Hipertensão mascarada",
+        "Hipertensão do avental branco",
+        "Hipertensão resistente"
+      ],
+      "answer": 2,
+      "explanation": "A PA é elevada no consultório e está abaixo do limiar na MRPA.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Adulto sem tratamento tem PA de 149/94 mmHg em duas consultas e MRPA protocolada com média de 123/76 mmHg. Qual padrão os dados sugerem?",
+        "options": [
+          "Hipertensão sustentada",
+          "Hipertensão mascarada",
+          "Hipertensão do avental branco",
+          "Hipertensão resistente"
+        ],
+        "answer": 2,
+        "why": [
+          "A hipertensão sustentada requer valores elevados também fora do consultório.",
+          "Na forma mascarada, ocorre a discordância inversa.",
+          "A PA é elevada no consultório e está abaixo do limiar na MRPA.",
+          "Resistência pressupõe avaliação de um esquema anti-hipertensivo adequado."
+        ],
+        "key": "Compare os resultados de cada ambiente antes de classificar o padrão.",
+        "ref": "Diretriz Brasileira de Hipertensão Arterial 2025 — Quadro 3.4, limiares por método",
+        "url": "https://sbn.org.br/conteudos/Diretriz-Brasileira-Hipertensao-Arterial/Diretriz-Brasileira-Hipertensao-Arterial-2025_KitSlide.pdf#page=15",
+        "checkedOn": "2026-12-04"
+      }
+    },
+    {
+      "id": "hipertensao-arterial-sistemica:q006",
+      "stem": "Pessoa de 84 anos com fragilidade e sintomas ortostáticos tem indicação individual de iniciar anti-hipertensivo. Qual princípio deve orientar o início?",
+      "options": [
+        "Associação de três classes em dose plena",
+        "Monoterapia com titulação cautelosa, acompanhando sintomas e ortostatismo",
+        "Associar IECA e BRA como primeira escolha",
+        "Escolher a intensidade com base apenas na PA sentada"
+      ],
+      "answer": 1,
+      "explanation": "Nessa situação, a diretriz admite considerar monoterapia e individualizar a titulação.",
+      "difficulty": "Difícil",
+      "review": "editorial",
+      "editorial": {
+        "level": "Difícil",
+        "stem": "Pessoa de 84 anos com fragilidade e sintomas ortostáticos tem indicação individual de iniciar anti-hipertensivo. Qual princípio deve orientar o início?",
+        "options": [
+          "Associação de três classes em dose plena",
+          "Monoterapia com titulação cautelosa, acompanhando sintomas e ortostatismo",
+          "Associar IECA e BRA como primeira escolha",
+          "Escolher a intensidade com base apenas na PA sentada"
+        ],
+        "answer": 1,
+        "why": [
+          "A fragilidade e os sintomas pedem maior cautela na intensidade inicial.",
+          "Nessa situação, a diretriz admite considerar monoterapia e individualizar a titulação.",
+          "O bloqueio duplo aumenta o risco de efeitos adversos.",
+          "A PA em pé e os sintomas também orientam a decisão."
+        ],
+        "key": "Fragilidade e ortostatismo modificam a intensidade inicial.",
+        "ref": "Diretriz Brasileira de Hipertensão Arterial 2025 — diagnóstico e tratamento, mensagens principais",
+        "url": "https://sbn.org.br/conteudos/Diretriz-Brasileira-Hipertensao-Arterial/Diretriz-Brasileira-Hipertensao-Arterial-2025_KitSlide.pdf#page=163",
+        "checkedOn": "2026-12-04"
+      }
+    },
+    {
+      "id": "hipertensao-arterial-sistemica:q007",
+      "stem": "Em adulto sem tratamento, a PA de consultório é 134/83 mmHg. A MAPA válida tem média de 24 h de 128/78, vigília de 132/82 e sono de 123/72 mmHg. Qual interpretação é mais adequada?",
+      "options": [
+        "Todas as médias estão abaixo dos limiares por período",
+        "A média de vigília define hipertensão pelo método",
+        "A média de consultório confirma hipertensão sustentada",
+        "A média no sono supera o limiar do período e merece interpretação no conjunto da MAPA"
+      ],
+      "answer": 3,
+      "explanation": "A elevação no sono pode aparecer mesmo com a média de 24 h abaixo do limiar. Avalie a validade do exame e o contexto clínico.",
+      "difficulty": "Avançado",
+      "review": "editorial",
+      "editorial": {
+        "level": "Avançado",
+        "stem": "Em adulto sem tratamento, a PA de consultório é 134/83 mmHg. A MAPA válida tem média de 24 h de 128/78, vigília de 132/82 e sono de 123/72 mmHg. Qual interpretação é mais adequada?",
+        "options": [
+          "Todas as médias estão abaixo dos limiares por período",
+          "A média de vigília define hipertensão pelo método",
+          "A média de consultório confirma hipertensão sustentada",
+          "A média no sono supera o limiar do período e merece interpretação no conjunto da MAPA"
+        ],
+        "answer": 3,
+        "why": [
+          "A média no sono supera 120/70 mmHg.",
+          "A vigília está abaixo de 135/85 mmHg.",
+          "A pressão de consultório não alcança 140/90 mmHg.",
+          "A elevação no sono pode aparecer mesmo com a média de 24 h abaixo do limiar. Avalie a validade do exame e o contexto clínico."
+        ],
+        "key": "Analise vigília e sono separadamente além da média de 24 horas.",
+        "ref": "Diretriz Brasileira de Hipertensão Arterial 2025 — Quadro 3.4, limiares por método",
+        "url": "https://sbn.org.br/conteudos/Diretriz-Brasileira-Hipertensao-Arterial/Diretriz-Brasileira-Hipertensao-Arterial-2025_KitSlide.pdf#page=15",
+        "checkedOn": "2026-12-04"
+      }
     }
   ],
   "provenance": {
-    "origin": "MedStudy Hub 3.3",
+    "origin": "MedStudy Hub 3.3, aprofundado com leitura textual dirigida de dois materiais compartilhados. Os limiares diagnósticos e a estratégia inicial desta atualização foram confrontados com a Diretriz Brasileira de Hipertensão Arterial 2025. Revisão clínica independente pendente.",
     "reviewStatus": "independent-review-pending",
-    "acervoConsultado": false
-  }
+    "acervoConsultado": true,
+    "reviewDate": "2026-12-04",
+    "sourceCoverage": [
+      {
+        "driveFileId": "1XKUxNyL39JJXKpT-kDLy1GJVkeV4SxiL",
+        "title": "Juan Demolinari Ferreira — HAS, Aula Resumo",
+        "url": "https://drive.google.com/file/d/1XKUxNyL39JJXKpT-kDLy1GJVkeV4SxiL/view",
+        "scope": "Slides “Diagnóstico” e “Medidas fora do consultório”.",
+        "status": "textual-partial"
+      },
+      {
+        "driveFileId": "14lxJDj1Yu0cjc2HW8LyJtFXG7KDsQ2jk",
+        "title": "Bruno Ferraz — Hipertensão Arterial Sistêmica, Parte II: Tratamento, 2026",
+        "url": "https://drive.google.com/file/d/14lxJDj1Yu0cjc2HW8LyJtFXG7KDsQ2jk/view",
+        "scope": "Trechos sobre monoterapia, combinação inicial e seleção de classes.",
+        "status": "textual-partial"
+      }
+    ],
+    "externalReview": [
+      {
+        "title": "Diretriz Brasileira de Hipertensão Arterial 2025 — Quadro 3.4, limiares por método",
+        "url": "https://sbn.org.br/conteudos/Diretriz-Brasileira-Hipertensao-Arterial/Diretriz-Brasileira-Hipertensao-Arterial-2025_KitSlide.pdf#page=15",
+        "scope": "Quadro 3.4 e recomendações de medida"
+      },
+      {
+        "title": "Diretriz Brasileira de Hipertensão Arterial 2025 — diagnóstico e tratamento, mensagens principais",
+        "url": "https://sbn.org.br/conteudos/Diretriz-Brasileira-Hipertensao-Arterial/Diretriz-Brasileira-Hipertensao-Arterial-2025_KitSlide.pdf#page=163",
+        "scope": "Escolha entre monoterapia e combinação inicial"
+      }
+    ]
+  },
+  "additionalCases": [
+    {
+      "title": "Pressão fora do consultório",
+      "presentation": "Mulher de 51 anos, sem anti-hipertensivos, tem PA de 128/82 mmHg em duas visitas. A MRPA protocolada, obtida com equipamento validado, traz média de 137/86 mmHg.",
+      "question": "Qual é o padrão mais provável e o próximo passo do raciocínio?",
+      "options": [
+        "Padrão do avental branco e repetir apenas a PA de consultório",
+        "Hipertensão mascarada e avaliar o risco cardiovascular e os fatores associados",
+        "Hipertensão sustentada confirmada nos dois ambientes",
+        "Hipertensão resistente e aumentar três fármacos"
+      ],
+      "answer": 1,
+      "explanation": "A média residencial está elevada acima do limiar brasileiro de 130/80 mmHg, enquanto as medidas de consultório estão abaixo de 140/90 mmHg. O padrão é compatível com hipertensão mascarada e orienta avaliação clínica de risco e seguimento.",
+      "reference": {
+        "title": "Diretriz Brasileira de Hipertensão Arterial 2025 — Quadro 3.4, limiares por método",
+        "url": "https://sbn.org.br/conteudos/Diretriz-Brasileira-Hipertensao-Arterial/Diretriz-Brasileira-Hipertensao-Arterial-2025_KitSlide.pdf#page=15"
+      }
+    }
+  ]
 }

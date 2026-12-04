@@ -2,6 +2,7 @@ import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { StudyMark } from '@/components/progress';
 import { GuidedCase } from '@/components/cases';
+import { areaPath, specialtyPath, studyAreas } from '@/lib/areas';
 import { topicById, topics } from '@/lib/content';
 
 type Props = { params: Promise<{ slug: string }> };
@@ -13,12 +14,16 @@ export default async function Chapter({ params }: Props) {
   const topic = topicById.get((await params).slug);
   if (!topic) notFound();
   const index = topics.indexOf(topic);
+  const area = studyAreas.find(entry => entry.name === topic.area);
   const cases = [...(topic.case ? [topic.case] : []), ...(topic.additionalCases ?? [])];
 
   return <>
-    <Link className="back-link" href="/biblioteca">← Biblioteca</Link>
+    <nav className="breadcrumbs" aria-label="Caminho de estudo">
+      <Link href="/biblioteca">Áreas de Estudo</Link>
+      {area && <><span aria-hidden> / </span><Link href={areaPath(area.id)}>{area.name}</Link>
+        <span aria-hidden> / </span><Link href={specialtyPath(area.id, topic.specialty)}>{topic.specialty}</Link></>}
+    </nav>
     <header className="chapter-header">
-      <p className="eyebrow">{topic.area} / {topic.specialty}</p>
       <h1>{topic.title}</h1><p className="lede">{topic.subtitle}</p>
       <div className="actions"><Link href={`/pratica?tema=${topic.id}`} className="button">Praticar {topic.questions.length} questões</Link><StudyMark index={index} /></div>
     </header>

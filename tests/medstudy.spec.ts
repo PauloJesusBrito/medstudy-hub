@@ -3,9 +3,14 @@ import catalog from '../legacy/src/content/catalog.json';
 
 test('fluxo do estudante com correção pela API e progresso acessível nas duas edições', async ({ page }) => {
   await page.goto('/');
-  await page.getByRole('link', { name: 'Explorar biblioteca' }).click();
-  await page.getByRole('searchbox', { name: 'Buscar capítulo ou especialidade' }).fill('derrame pleural');
-  await expect(page.getByRole('status')).toHaveText('1 de 27 capítulos');
+  await page.getByRole('link', { name: 'Explorar áreas de estudo' }).click();
+  await expect(page.getByRole('region', { name: 'Grandes áreas', exact: true }).getByRole('listitem')).toHaveCount(5);
+  await expect(page.getByRole('region', { name: 'Áreas complementares' }).getByRole('listitem')).toHaveCount(5);
+  await expect(page.getByRole('link', { name: 'Derrame pleural', exact: true })).toHaveCount(0);
+  await page.getByRole('link', { name: 'Clínica Médica', exact: true }).click();
+  await expect(page.getByRole('link', { name: 'Ortopedia e Traumatologia', exact: true })).toHaveCount(0);
+  await page.getByRole('link', { name: 'Pneumologia', exact: true }).click();
+  await expect(page.getByRole('link', { name: 'Hipertensão arterial sistêmica', exact: true })).toHaveCount(0);
   await page.getByRole('link', { name: 'Derrame pleural', exact: true }).click();
   await page.getByRole('checkbox', { name: 'Marcar como estudado' }).check();
   await expect(page.locator('#casos article')).toHaveCount(5);
@@ -25,7 +30,8 @@ test('fluxo do estudante com correção pela API e progresso acessível nas duas
   await expect(page.getByRole('heading', { name: 'Análise das alternativas' })).toBeVisible();
   await page.getByRole('button', { name: 'Próxima questão' }).click();
   await expect(page.getByText('Questão 2 de 50')).toBeVisible();
-  await page.getByRole('link', { name: 'Caderno completo' }).click();
+  await page.getByRole('link', { name: 'Painel', exact: true }).click();
+  await page.getByRole('link', { name: 'Abrir caderno anterior' }).click();
   await expect(page).toHaveURL(/caderno\.html$/);
   expect(await page.evaluate(() => JSON.parse(localStorage.getItem('msh_v4_stable_state')!).msh_attempts_3))
     .toHaveLength(1);
@@ -66,4 +72,20 @@ test('todas as rotas de capítulos abrem em tela estreita e as telas principais 
       expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth + 1), `${width} ${route}`).toBe(true);
     }
   }
+});
+
+test('consulta acervo por coleção e mantém filtros do banco independentes da biblioteca', async ({ page }) => {
+  await page.goto('/cientifica/acervo');
+  await expect(page.getByText(/26 coleções · 2\.861 arquivos/)).toBeVisible();
+  await page.getByRole('searchbox', { name: 'Título ou subpasta' }).fill('Derrame pleural');
+  await page.getByRole('button', { name: 'Buscar materiais' }).click();
+  await expect(page.getByRole('status')).toContainText('materiais encontrados');
+  await expect(page.getByText('Consulta registrada em Derrame pleural').first()).toBeVisible();
+  await page.getByRole('link', { name: 'Banco de Questões', exact: true }).click();
+  await page.getByLabel('Grande área').selectOption('clinica-medica');
+  await page.getByLabel('Especialidade', { exact: true }).selectOption('pneumologia');
+  await expect(page.getByLabel('Capítulo', { exact: true }).locator('option', { hasText: 'Bronquiolite viral aguda' })).toHaveCount(0);
+  await page.getByLabel('Capítulo', { exact: true }).selectOption('derrame-pleural');
+  await page.getByRole('button', { name: 'Aplicar filtros' }).click();
+  await expect(page.getByRole('status')).toHaveText('50 questões disponíveis');
 });

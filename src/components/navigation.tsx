@@ -5,8 +5,8 @@ import { usePathname } from 'next/navigation';
 
 const items = [
   ['/', 'Painel'],
-  ['/biblioteca', 'Biblioteca'],
-  ['/pratica', 'Questões'],
+  ['/biblioteca', 'Áreas de Estudo'],
+  ['/pratica', 'Banco de Questões'],
   ['/cientifica', 'Central científica'],
 ];
 
@@ -17,6 +17,5 @@ export function Navigation() {
       const active = path === href || (href !== '/' && path.startsWith(href + '/'));
       return <Link key={href} href={href} aria-current={active ? 'page' : undefined}>{label}</Link>;
     })}
-    <a href="/caderno.html">Caderno completo</a>
   </nav>;
 }

@@ -27,6 +27,7 @@ export default async function Science({ searchParams }: { searchParams: Promise<
   return <>
     <p className="eyebrow">Fontes e revisão editorial</p><h1>Central científica</h1>
     <p className="lede">Consulte as referências, os trechos do acervo avaliados e o estado editorial dos capítulos.</p>
+    <Link className="button secondary" href="/cientifica/acervo">Consultar acervo do Drive</Link>
     {tema && <Link className="back-link" href="/cientifica">← Ver todos os capítulos</Link>}
     <div className="science-list">
       {records.map(topic => {

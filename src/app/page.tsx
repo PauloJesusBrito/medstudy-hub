@@ -12,8 +12,8 @@ export default function Dashboard() {
         <p className="eyebrow">Biblioteca médica digital</p>
         <h1>O seu caderno de medicina.</h1>
         <p className="lede">Estude por especialidade, pratique com questões comentadas e confira as fontes de cada capítulo.</p>
-        <div className="actions"><Link className="button" href="/biblioteca">Explorar biblioteca</Link>
-          <Link className="button secondary" href="/pratica">Resolver questões</Link></div>
+        <div className="actions"><Link className="button" href="/biblioteca">Explorar áreas de estudo</Link>
+          <Link className="button secondary" href="/pratica">Abrir banco de questões</Link></div>
       </div>
       <aside className="featured">
         <p className="eyebrow">{featured.specialty} · Capítulo em destaque</p>
@@ -29,5 +29,6 @@ export default function Dashboard() {
       <ProgressSummary total={topics.length} />
     </section>
     <BackupControl />
+    <p className="muted"><a href="/caderno.html">Abrir caderno anterior</a></p>
   </>;
 }

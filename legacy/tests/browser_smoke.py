@@ -11,7 +11,7 @@ with sync_playwright() as p:
     page=b.new_page(viewport={'width':1280,'height':900});errors=[];page.on('pageerror',lambda e:errors.append(str(e)))
     page.set_content(HTML.replace('<script>',INIT,1),wait_until='load')
     counts=page.evaluate('({chapters:topics.length,questions:totalQuestions,editorial:Object.keys(editorial31).length})')
-    assert counts=={'chapters':27,'questions':223,'editorial':103};print('PASS: dashboard and content counts',counts)
+    assert counts=={'chapters':27,'questions':227,'editorial':107};print('PASS: dashboard and content counts',counts)
     page.evaluate('library()');assert 'Biblioteca médica' in page.locator('#content').inner_text()
     page.set_viewport_size({'width':390,'height':844})
     for i in range(counts['chapters']):
