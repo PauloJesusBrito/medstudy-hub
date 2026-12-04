@@ -30,6 +30,22 @@
     [
       "Reavaliação",
       "Reavaliar se piora ou ausência de melhora em 48–72 h. Cursos curtos são adequados quando há estabilidade clínica; febre persistente, empiema ou abscesso alteram duração. Radiografia de controle não é universal, sendo considerada em persistência de sintomas ou risco de neoplasia."
+    ],
+    [
+      "CRB65 e CURB65 no adulto",
+      "No CRB65, atribua um ponto por confusão nova, FR ≥30/min, pressão sistólica <90 ou diastólica ≤60 mmHg e idade ≥65 anos. O CURB65 acrescenta um ponto por ureia >7 mmol/L. Os escores estimam mortalidade, e a decisão sobre o local de cuidado também considera oxigenação, fragilidade, comorbidades, ingestão oral, apoio e acesso a reavaliação."
+    ],
+    [
+      "Exames e complicações",
+      "Na avaliação hospitalar, a imagem ajuda a confirmar o diagnóstico. Reserve escarro e hemoculturas conforme gravidade, suspeita de sepse, trajetória clínica e qualidade da amostra. Na piora com derrame pleural, avalie a possibilidade de derrame parapneumônico complicado ou empiema. Considere edema pulmonar, embolia pulmonar, tuberculose ou obstrução brônquica conforme a história."
+    ],
+    [
+      "Estabilidade, via e duração",
+      "Documente febre, frequência respiratória e cardíaca, pressão, oxigenação e capacidade de se alimentar. Revise a necessidade da via IV em 48 horas e considere via oral se houver estabilidade e absorção adequada. Para adultos, a NICE orienta interromper após 5 dias se houver estabilidade, salvo indicação microbiológica para curso mais longo."
+    ],
+    [
+      "Orientações de alta e seguimento",
+      "Combine como procurar atendimento se houver deterioração ou se a melhora demorar mais de três dias para começar. A NICE propõe considerar radiografia após 6 semanas da alta em caso de risco de câncer pulmonar ou outra doença respiratória, sintomas persistentes ou progressivos ou perda de peso inexplicada."
     ]
   ],
   "sections": [
@@ -56,6 +72,22 @@
     {
       "title": "Reavaliação",
       "html": "<p>Reavaliar se piora ou ausência de melhora em 48–72 h. Cursos curtos são adequados quando há estabilidade clínica; febre persistente, empiema ou abscesso alteram duração. Radiografia de controle não é universal, sendo considerada em persistência de sintomas ou risco de neoplasia.</p>"
+    },
+    {
+      "title": "CRB65 e CURB65 no adulto",
+      "html": "<p>No CRB65, atribua um ponto por confusão nova, FR ≥30/min, pressão sistólica &lt;90 ou diastólica ≤60 mmHg e idade ≥65 anos. O CURB65 acrescenta um ponto por ureia >7 mmol/L. Os escores estimam mortalidade, e a decisão sobre o local de cuidado também considera oxigenação, fragilidade, comorbidades, ingestão oral, apoio e acesso a reavaliação.</p>"
+    },
+    {
+      "title": "Exames e complicações",
+      "html": "<p>Na avaliação hospitalar, a imagem ajuda a confirmar o diagnóstico. Reserve escarro e hemoculturas conforme gravidade, suspeita de sepse, trajetória clínica e qualidade da amostra. Na piora com derrame pleural, avalie a possibilidade de derrame parapneumônico complicado ou empiema. Considere edema pulmonar, embolia pulmonar, tuberculose ou obstrução brônquica conforme a história.</p>"
+    },
+    {
+      "title": "Estabilidade, via e duração",
+      "html": "<p>Documente febre, frequência respiratória e cardíaca, pressão, oxigenação e capacidade de se alimentar. Revise a necessidade da via IV em 48 horas e considere via oral se houver estabilidade e absorção adequada. Para adultos, a NICE orienta interromper após 5 dias se houver estabilidade, salvo indicação microbiológica para curso mais longo.</p>"
+    },
+    {
+      "title": "Orientações de alta e seguimento",
+      "html": "<p>Combine como procurar atendimento se houver deterioração ou se a melhora demorar mais de três dias para começar. A NICE propõe considerar radiografia após 6 semanas da alta em caso de risco de câncer pulmonar ou outra doença respiratória, sintomas persistentes ou progressivos ou perda de peso inexplicada.</p>"
     }
   ],
   "drugs": [
@@ -79,6 +111,10 @@
     {
       "title": "NICE NG250 — Pneumonia: diagnosis and management (2025)",
       "url": "https://www.nice.org.uk/guidance/ng250/chapter/recommendations"
+    },
+    {
+      "title": "Clarissa Cerqueira — Resumo Estratégico de Pneumonias, 2025",
+      "url": "https://drive.google.com/file/d/1tb2eDupEG8W73_tyEuF7QnzFphlaxexM/view"
     }
   ],
   "case": {
@@ -109,6 +145,26 @@
       "id": "pneumonia-adquirida-na-comunidade:f003",
       "question": "Todo paciente precisa de RX de controle?",
       "answer": "Não; considerar risco e sintomas persistentes."
+    },
+    {
+      "id": "pneumonia-adquirida-na-comunidade:f004",
+      "question": "Quais são os limites de pressão no CRB65?",
+      "answer": "Sistólica inferior a 90 ou diastólica igual ou inferior a 60 mmHg."
+    },
+    {
+      "id": "pneumonia-adquirida-na-comunidade:f005",
+      "question": "O que diferencia CURB65 de CRB65?",
+      "answer": "O CURB65 acrescenta ureia acima de 7 mmol/L."
+    },
+    {
+      "id": "pneumonia-adquirida-na-comunidade:f006",
+      "question": "Quando revisar um esquema IV de PAC?",
+      "answer": "Em 48 horas, avaliando resposta e possibilidade de troca para a via oral."
+    },
+    {
+      "id": "pneumonia-adquirida-na-comunidade:f007",
+      "question": "Quais sinais mudam o seguimento após a alta?",
+      "answer": "Piora rápida, ausência de melhora inicial, sintomas persistentes, perda de peso e fatores de risco para neoplasia."
     }
   ],
   "questions": [
@@ -213,11 +269,436 @@
         "ref": "NICE NG250 — Pneumonia: diagnosis and management (2025)",
         "url": "https://www.nice.org.uk/guidance/ng250/chapter/recommendations"
       }
+    },
+    {
+      "id": "pneumonia-adquirida-na-comunidade:q004",
+      "stem": "Qual medida deve ser registrada para aplicar o CRB65 à beira do leito?",
+      "options": [
+        "Frequência cardíaca",
+        "Frequência respiratória",
+        "Ureia sérica",
+        "Proteína C reativa"
+      ],
+      "answer": 1,
+      "explanation": "FR ≥30/min soma um ponto.",
+      "difficulty": "Fácil",
+      "review": "editorial",
+      "editorial": {
+        "level": "Fácil",
+        "stem": "Qual medida deve ser registrada para aplicar o CRB65 à beira do leito?",
+        "options": [
+          "Frequência cardíaca",
+          "Frequência respiratória",
+          "Ureia sérica",
+          "Proteína C reativa"
+        ],
+        "answer": 1,
+        "why": [
+          "Ajuda a avaliar estabilidade e fica fora do CRB65.",
+          "FR ≥30/min soma um ponto.",
+          "Entra apenas no CURB65.",
+          "Pode ajudar na avaliação em contextos específicos, mas fica fora do escore."
+        ],
+        "key": "FR ≥30/min soma um ponto.",
+        "ref": "NICE NG250 — Pneumonia: diagnosis and management (2025)",
+        "url": "https://www.nice.org.uk/guidance/ng250/chapter/recommendations"
+      }
+    },
+    {
+      "id": "pneumonia-adquirida-na-comunidade:q005",
+      "stem": "Paciente de 68 anos tem FR 20/min, PA 122/72 e estado mental habitual. Qual o CRB65?",
+      "options": [
+        "2",
+        "3",
+        "1",
+        "0"
+      ],
+      "answer": 2,
+      "explanation": "A idade preenche o único critério.",
+      "difficulty": "Fácil",
+      "review": "editorial",
+      "editorial": {
+        "level": "Fácil",
+        "stem": "Paciente de 68 anos tem FR 20/min, PA 122/72 e estado mental habitual. Qual o CRB65?",
+        "options": [
+          "2",
+          "3",
+          "1",
+          "0"
+        ],
+        "answer": 2,
+        "why": [
+          "Nenhum achado além da idade pontua.",
+          "Seriam necessários dois critérios adicionais.",
+          "A idade preenche o único critério.",
+          "A idade a partir de 65 anos pontua."
+        ],
+        "key": "A idade preenche o único critério.",
+        "ref": "NICE NG250 — Pneumonia: diagnosis and management (2025)",
+        "url": "https://www.nice.org.uk/guidance/ng250/chapter/recommendations"
+      }
+    },
+    {
+      "id": "pneumonia-adquirida-na-comunidade:q006",
+      "stem": "Qual achado deve ser medido diretamente para avaliar a oxigenação inicial?",
+      "options": [
+        "Temperatura axilar",
+        "Pressão arterial",
+        "Ureia sérica",
+        "Saturação periférica de oxigênio"
+      ],
+      "answer": 3,
+      "explanation": "A oximetria ajuda a reconhecer hipoxemia e deve ser interpretada no contexto.",
+      "difficulty": "Fácil",
+      "review": "editorial",
+      "editorial": {
+        "level": "Fácil",
+        "stem": "Qual achado deve ser medido diretamente para avaliar a oxigenação inicial?",
+        "options": [
+          "Temperatura axilar",
+          "Pressão arterial",
+          "Ureia sérica",
+          "Saturação periférica de oxigênio"
+        ],
+        "answer": 3,
+        "why": [
+          "Avalia febre.",
+          "Avalia a condição hemodinâmica.",
+          "Pode compor o CURB65.",
+          "A oximetria ajuda a reconhecer hipoxemia e deve ser interpretada no contexto."
+        ],
+        "key": "A oximetria ajuda a reconhecer hipoxemia e deve ser interpretada no contexto.",
+        "ref": "NICE NG250 — Pneumonia: diagnosis and management (2025)",
+        "url": "https://www.nice.org.uk/guidance/ng250/chapter/recommendations"
+      }
+    },
+    {
+      "id": "pneumonia-adquirida-na-comunidade:q007",
+      "stem": "Paciente de 61 anos está lúcido, tem FR 31/min, PA 110/60 mmHg e ureia de 6 mmol/L. Qual o CURB65?",
+      "options": [
+        "2",
+        "1",
+        "3",
+        "4"
+      ],
+      "answer": 0,
+      "explanation": "A FR e a pressão diastólica somam um ponto cada.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Paciente de 61 anos está lúcido, tem FR 31/min, PA 110/60 mmHg e ureia de 6 mmol/L. Qual o CURB65?",
+        "options": [
+          "2",
+          "1",
+          "3",
+          "4"
+        ],
+        "answer": 0,
+        "why": [
+          "A FR e a pressão diastólica somam um ponto cada.",
+          "A diastólica de 60 já preenche o limiar.",
+          "A ureia apresentada fica abaixo do limiar.",
+          "Ausência de confusão e idade abaixo de 65 limitam o total."
+        ],
+        "key": "A FR e a pressão diastólica somam um ponto cada.",
+        "ref": "NICE NG250 — Pneumonia: diagnosis and management (2025)",
+        "url": "https://www.nice.org.uk/guidance/ng250/chapter/recommendations"
+      }
+    },
+    {
+      "id": "pneumonia-adquirida-na-comunidade:q008",
+      "stem": "Com 48 horas de terapia IV, um paciente evolui com melhora, estabilidade e boa ingestão. Qual passo cabe na revisão?",
+      "options": [
+        "Condicionar a troca à normalização radiográfica",
+        "Avaliar a transição para via oral",
+        "Manter IV até desaparecer a tosse",
+        "Ampliar o espectro por rotina"
+      ],
+      "answer": 1,
+      "explanation": "A estabilidade e a capacidade de absorção favorecem a troca quando há opção adequada.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Com 48 horas de terapia IV, um paciente evolui com melhora, estabilidade e boa ingestão. Qual passo cabe na revisão?",
+        "options": [
+          "Condicionar a troca à normalização radiográfica",
+          "Avaliar a transição para via oral",
+          "Manter IV até desaparecer a tosse",
+          "Ampliar o espectro por rotina"
+        ],
+        "answer": 1,
+        "why": [
+          "A imagem pode melhorar mais lentamente que o quadro clínico.",
+          "A estabilidade e a capacidade de absorção favorecem a troca quando há opção adequada.",
+          "A tosse pode persistir após a melhora da infecção.",
+          "Melhora clínica favorece revisão e adequação do espectro."
+        ],
+        "key": "A estabilidade e a capacidade de absorção favorecem a troca quando há opção adequada.",
+        "ref": "NICE NG250 — Pneumonia: diagnosis and management (2025)",
+        "url": "https://www.nice.org.uk/guidance/ng250/chapter/recommendations"
+      }
+    },
+    {
+      "id": "pneumonia-adquirida-na-comunidade:q009",
+      "stem": "Após alta por PAC, homem de 62 anos, tabagista, tem perda de peso inexplicada. Qual plano de seguimento é compatível com a NICE?",
+      "options": [
+        "Esperar um ano para reavaliar",
+        "Usar a resolução da febre como único critério",
+        "Considerar imagem de controle em 6 semanas e investigar a perda de peso",
+        "Agendar apenas espirometria"
+      ],
+      "answer": 2,
+      "explanation": "Tabagismo e perda ponderal justificam seguimento dirigido.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Após alta por PAC, homem de 62 anos, tabagista, tem perda de peso inexplicada. Qual plano de seguimento é compatível com a NICE?",
+        "options": [
+          "Esperar um ano para reavaliar",
+          "Usar a resolução da febre como único critério",
+          "Considerar imagem de controle em 6 semanas e investigar a perda de peso",
+          "Agendar apenas espirometria"
+        ],
+        "answer": 2,
+        "why": [
+          "O risco e a perda ponderal justificam avaliação mais precoce.",
+          "A melhora infecciosa não explica necessariamente a perda ponderal.",
+          "Tabagismo e perda ponderal justificam seguimento dirigido.",
+          "Ela avalia função pulmonar e não esclarece a opacidade."
+        ],
+        "key": "Tabagismo e perda ponderal justificam seguimento dirigido.",
+        "ref": "NICE NG250 — Pneumonia: diagnosis and management (2025)",
+        "url": "https://www.nice.org.uk/guidance/ng250/chapter/recommendations"
+      }
+    },
+    {
+      "id": "pneumonia-adquirida-na-comunidade:q010",
+      "stem": "Adulto jovem com CRB65 de 0 tem saturação de 88% em ar ambiente e piora progressiva. Qual interpretação é adequada?",
+      "options": [
+        "Adiar a avaliação até conhecer a ureia",
+        "Manter tratamento domiciliar com base no escore",
+        "Repetir o CRB65 após três dias",
+        "Priorizar avaliação hospitalar urgente"
+      ],
+      "answer": 3,
+      "explanation": "A hipoxemia muda o risco imediato e não integra diretamente o CRB65.",
+      "difficulty": "Difícil",
+      "review": "editorial",
+      "editorial": {
+        "level": "Difícil",
+        "stem": "Adulto jovem com CRB65 de 0 tem saturação de 88% em ar ambiente e piora progressiva. Qual interpretação é adequada?",
+        "options": [
+          "Adiar a avaliação até conhecer a ureia",
+          "Manter tratamento domiciliar com base no escore",
+          "Repetir o CRB65 após três dias",
+          "Priorizar avaliação hospitalar urgente"
+        ],
+        "answer": 3,
+        "why": [
+          "O dado adicional não deve atrasar a avaliação da hipoxemia.",
+          "O escore complementa a avaliação clínica.",
+          "A alteração de oxigenação exige avaliação imediata.",
+          "A hipoxemia muda o risco imediato e não integra diretamente o CRB65."
+        ],
+        "key": "A hipoxemia muda o risco imediato e não integra diretamente o CRB65.",
+        "ref": "NICE NG250 — Pneumonia: diagnosis and management (2025)",
+        "url": "https://www.nice.org.uk/guidance/ng250/chapter/recommendations"
+      }
+    },
+    {
+      "id": "pneumonia-adquirida-na-comunidade:q011",
+      "stem": "Paciente persistente febril e dispneico desenvolve derrame pleural loculado após iniciar terapia. Qual hipótese ganha prioridade?",
+      "options": [
+        "Complicação pleural parapneumônica",
+        "Resolução radiográfica tardia isolada",
+        "Broncoespasmo residual",
+        "Síndrome pós-infecciosa autolimitada"
+      ],
+      "answer": 0,
+      "explanation": "A loculação e a evolução desfavorável exigem avaliar infecção pleural.",
+      "difficulty": "Difícil",
+      "review": "editorial",
+      "editorial": {
+        "level": "Difícil",
+        "stem": "Paciente persistente febril e dispneico desenvolve derrame pleural loculado após iniciar terapia. Qual hipótese ganha prioridade?",
+        "options": [
+          "Complicação pleural parapneumônica",
+          "Resolução radiográfica tardia isolada",
+          "Broncoespasmo residual",
+          "Síndrome pós-infecciosa autolimitada"
+        ],
+        "answer": 0,
+        "why": [
+          "A loculação e a evolução desfavorável exigem avaliar infecção pleural.",
+          "O quadro apresenta deterioração clínica associada.",
+          "Pode causar dispneia, mas não explica bem o derrame loculado.",
+          "A febre persistente e o derrame justificam investigação."
+        ],
+        "key": "A loculação e a evolução desfavorável exigem avaliar infecção pleural.",
+        "ref": "NICE NG250 — Pneumonia: diagnosis and management (2025)",
+        "url": "https://www.nice.org.uk/guidance/ng250/chapter/recommendations"
+      }
+    },
+    {
+      "id": "pneumonia-adquirida-na-comunidade:q012",
+      "stem": "Qual achado no quinto dia torna inadequada a interrupção automática do antibiótico?",
+      "options": [
+        "Imagem inicial com consolidação",
+        "Febre nas últimas 48 horas",
+        "Tosse residual em melhora",
+        "Cansaço leve em recuperação"
+      ],
+      "answer": 1,
+      "explanation": "Esse achado impede presumir estabilidade clínica no esquema NICE.",
+      "difficulty": "Difícil",
+      "review": "editorial",
+      "editorial": {
+        "level": "Difícil",
+        "stem": "Qual achado no quinto dia torna inadequada a interrupção automática do antibiótico?",
+        "options": [
+          "Imagem inicial com consolidação",
+          "Febre nas últimas 48 horas",
+          "Tosse residual em melhora",
+          "Cansaço leve em recuperação"
+        ],
+        "answer": 1,
+        "why": [
+          "O achado inicial não estabelece a duração sozinho.",
+          "Esse achado impede presumir estabilidade clínica no esquema NICE.",
+          "Pode durar além da infecção aguda.",
+          "A trajetória importa e o sintoma isolado não comprova falha."
+        ],
+        "key": "Esse achado impede presumir estabilidade clínica no esquema NICE.",
+        "ref": "NICE NG250 — Pneumonia: diagnosis and management (2025)",
+        "url": "https://www.nice.org.uk/guidance/ng250/chapter/recommendations"
+      }
+    },
+    {
+      "id": "pneumonia-adquirida-na-comunidade:q013",
+      "stem": "Idosa com baixa pontuação e sem hipoxemia está vomitando repetidamente e mora sozinha. O que orienta a decisão do local de cuidado?",
+      "options": [
+        "Trocar para outro antibiótico oral como único passo",
+        "Aguardar queda da pressão para reconsiderar",
+        "Considerar capacidade de tratamento oral e apoio disponível",
+        "Aplicar somente o escore"
+      ],
+      "answer": 2,
+      "explanation": "Esses fatores afetam a segurança do manejo domiciliar.",
+      "difficulty": "Avançado",
+      "review": "editorial",
+      "editorial": {
+        "level": "Avançado",
+        "stem": "Idosa com baixa pontuação e sem hipoxemia está vomitando repetidamente e mora sozinha. O que orienta a decisão do local de cuidado?",
+        "options": [
+          "Trocar para outro antibiótico oral como único passo",
+          "Aguardar queda da pressão para reconsiderar",
+          "Considerar capacidade de tratamento oral e apoio disponível",
+          "Aplicar somente o escore"
+        ],
+        "answer": 2,
+        "why": [
+          "A intolerância à via oral pode persistir.",
+          "Barreiras ao tratamento justificam decisão antes de deterioração.",
+          "Esses fatores afetam a segurança do manejo domiciliar.",
+          "Ele estima mortalidade, sem medir a viabilidade do tratamento no domicílio."
+        ],
+        "key": "Esses fatores afetam a segurança do manejo domiciliar.",
+        "ref": "NICE NG250 — Pneumonia: diagnosis and management (2025)",
+        "url": "https://www.nice.org.uk/guidance/ng250/chapter/recommendations"
+      }
+    },
+    {
+      "id": "pneumonia-adquirida-na-comunidade:q014",
+      "stem": "Na alta, a família pergunta se a tosse deve sumir em três dias. Qual orientação diferencia evolução esperada e necessidade de reavaliação?",
+      "options": [
+        "Sintomas persistentes no terceiro dia sempre comprovam resistência",
+        "Só procurar atendimento se a tosse persistir por seis semanas",
+        "Estender antibiótico até a tosse cessar",
+        "A melhora deve começar nesse intervalo, mas tosse pode persistir"
+      ],
+      "answer": 3,
+      "explanation": "Piora rápida ou ausência de melhora inicial justificam reavaliação.",
+      "difficulty": "Avançado",
+      "review": "editorial",
+      "editorial": {
+        "level": "Avançado",
+        "stem": "Na alta, a família pergunta se a tosse deve sumir em três dias. Qual orientação diferencia evolução esperada e necessidade de reavaliação?",
+        "options": [
+          "Sintomas persistentes no terceiro dia sempre comprovam resistência",
+          "Só procurar atendimento se a tosse persistir por seis semanas",
+          "Estender antibiótico até a tosse cessar",
+          "A melhora deve começar nesse intervalo, mas tosse pode persistir"
+        ],
+        "answer": 3,
+        "why": [
+          "A trajetória é mais informativa que a presença isolada de tosse.",
+          "Piora e ausência de melhora inicial exigem avaliação antes.",
+          "A duração depende da estabilidade e de indicações específicas.",
+          "Piora rápida ou ausência de melhora inicial justificam reavaliação."
+        ],
+        "key": "Piora rápida ou ausência de melhora inicial justificam reavaliação.",
+        "ref": "NICE NG250 — Pneumonia: diagnosis and management (2025)",
+        "url": "https://www.nice.org.uk/guidance/ng250/chapter/recommendations"
+      }
+    },
+    {
+      "id": "pneumonia-adquirida-na-comunidade:q015",
+      "stem": "Paciente está afebril e orientado, mas nas últimas 24 horas tem FR 27/min e saturação 88% em ar ambiente, sem hipoxemia basal. Como interpretar a alta?",
+      "options": [
+        "Evitar alta rotineira e reavaliar",
+        "Dar alta pelo desaparecimento da febre",
+        "Considerar a FR irrelevante por ser inferior a 30",
+        "Considerar a saturação irrelevante na ausência de confusão"
+      ],
+      "answer": 0,
+      "explanation": "Taquipneia e hipoxemia formam dois achados de instabilidade no critério NICE.",
+      "difficulty": "Avançado",
+      "review": "editorial",
+      "editorial": {
+        "level": "Avançado",
+        "stem": "Paciente está afebril e orientado, mas nas últimas 24 horas tem FR 27/min e saturação 88% em ar ambiente, sem hipoxemia basal. Como interpretar a alta?",
+        "options": [
+          "Evitar alta rotineira e reavaliar",
+          "Dar alta pelo desaparecimento da febre",
+          "Considerar a FR irrelevante por ser inferior a 30",
+          "Considerar a saturação irrelevante na ausência de confusão"
+        ],
+        "answer": 0,
+        "why": [
+          "Taquipneia e hipoxemia formam dois achados de instabilidade no critério NICE.",
+          "A avaliação de alta integra várias medidas fisiológicas.",
+          "O limiar para estabilidade de alta difere do usado no CRB65.",
+          "A alteração da oxigenação tem relevância própria."
+        ],
+        "key": "Taquipneia e hipoxemia formam dois achados de instabilidade no critério NICE.",
+        "ref": "NICE NG250 — Pneumonia: diagnosis and management (2025)",
+        "url": "https://www.nice.org.uk/guidance/ng250/chapter/recommendations"
+      }
     }
   ],
   "provenance": {
-    "origin": "MedStudy Hub 3.3",
+    "origin": "Lote de Pneumologia. Expansão editorial com leitura dirigida do Drive e confronto com a NICE NG250.",
     "reviewStatus": "independent-review-pending",
-    "acervoConsultado": false
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "NICE NG250 — Pneumonia: diagnosis and management (2025)",
+        "url": "https://www.nice.org.uk/guidance/ng250/chapter/recommendations",
+        "scope": "Estratificação e local de cuidado, antibióticos, estabilidade, orientações e radiografia de seguimento."
+      }
+    ],
+    "reviewDate": "2026-12-04",
+    "sourceCoverage": [
+      {
+        "driveFileId": "1tb2eDupEG8W73_tyEuF7QnzFphlaxexM",
+        "title": "Clarissa Cerqueira — Resumo Estratégico de Pneumonias, 2025",
+        "url": "https://drive.google.com/file/d/1tb2eDupEG8W73_tyEuF7QnzFphlaxexM/view",
+        "scope": "Leitura dirigida das seções 1.5, 3.1.1, 3.2.1 e 3.2.6 sobre complicações, estratificação, tratamento empírico ambulatorial e seguimento. O prazo e os critérios de radiografia de seguimento no capítulo seguem a NICE NG250.",
+        "status": "textual-partial"
+      }
+    ]
   }
 }
