@@ -36,7 +36,7 @@ test('fluxo do estudante com correção pela API e progresso acessível nas duas
   expect(await page.evaluate(() => JSON.parse(localStorage.getItem('msh_v4_stable_state')!).msh_attempts_3))
     .toHaveLength(1);
   await page.goto('/');
-  await expect(page.getByRole('region', { name: 'Seu progresso neste navegador' })).toContainText('1/27');
+  await expect(page.getByRole('region', { name: 'Seu progresso neste navegador' })).toContainText(`1/${catalog.order.length}`);
 });
 
 test('importa backup 4.4 após confirmação e mantém estado ao recarregar', async ({ page }) => {
@@ -49,12 +49,12 @@ test('importa backup 4.4 após confirmação e mantém estado ao recarregar', as
   const input = page.getByLabel('Selecionar backup');
   await input.setInputFiles(upload);
   await page.getByRole('button', { name: 'Cancelar' }).click();
-  await expect(page.getByRole('region', { name: 'Seu progresso neste navegador' })).toContainText('0/27');
+  await expect(page.getByRole('region', { name: 'Seu progresso neste navegador' })).toContainText(`0/${catalog.order.length}`);
   await input.setInputFiles(upload);
   await page.getByRole('button', { name: 'Confirmar importação' }).click();
   await expect(page.getByRole('status')).toHaveText('Progresso importado.');
   await page.reload();
-  await expect(page.getByRole('region', { name: 'Seu progresso neste navegador' })).toContainText('1/27');
+  await expect(page.getByRole('region', { name: 'Seu progresso neste navegador' })).toContainText(`1/${catalog.order.length}`);
   expect(await page.evaluate(() => JSON.parse(localStorage.getItem('msh_v4_stable_state')!).cmA_notes_v1['derrame-pleural'])).toBe('Nota anterior');
 });
 

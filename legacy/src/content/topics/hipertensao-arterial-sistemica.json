@@ -13,11 +13,19 @@
     ],
     [
       "Medição e confirmação",
-      "Usar manguito adequado, repouso, braço apoiado e medidas repetidas. A ESC 2024 mantém hipertensão de consultório ≥140/90 mmHg; confirmar preferencialmente com medidas fora do consultório. O NICE utiliza média diurna de MAPA ou MRPA ≥135/85 mmHg após PA de consultório elevada. Não confundir limiares diagnósticos com metas terapêuticas."
+      "Em adultos, padronize a técnica, com aparelho validado, manguito adequado, repouso e braço apoiado. Segundo a Diretriz Brasileira de 2025, PAS ≥140 mmHg e/ou PAD ≥90 mmHg em consultório, em pelo menos duas ocasiões, caracteriza hipertensão pelo método. MAPA ou MRPA é recomendada quando disponível para confirmar o padrão e acompanhar o tratamento."
+    ],
+    [
+      "Classificação em consultório e medida padronizada",
+      "A diretriz brasileira de 2025 classifica a hipertensão de consultório em estágio 1 (140–159 e/ou 90–99 mmHg), estágio 2 (160–179 e/ou 100–109 mmHg) e estágio 3 (≥180 e/ou ≥110 mmHg). Use a categoria mais alta entre a pressão sistólica e a diastólica. As faixas de diagnóstico e as metas durante o tratamento têm funções diferentes."
     ],
     [
       "Avaliação inicial",
       "Pesquisar tabagismo, diabetes, doença renal, histórico familiar e medicamentos que elevam PA. Solicitar creatinina/TFGe, potássio, glicemia ou HbA1c, perfil lipídico, relação albumina/creatinina urinária e ECG. Avaliar risco cardiovascular global e sinais de lesão renal, cardíaca, vascular e retiniana."
+    ],
+    [
+      "Estratificação de risco e lesão de órgão-alvo",
+      "Organize a consulta em três perguntas: qual é a PA habitual, qual é o risco cardiovascular e existe lesão de órgão-alvo? Diabetes, DRC, tabagismo, dislipidemia, doença cardiovascular prévia e achados como albuminúria ou hipertrofia ventricular esquerda mudam a decisão terapêutica."
     ],
     [
       "Tratamento não farmacológico",
@@ -28,8 +36,24 @@
       "IECA/BRA, bloqueadores de canal de cálcio diidropiridínicos e diuréticos tiazídicos ou similares são opções centrais. Combinações em dose baixa são úteis em muitos pacientes. Não combinar IECA e BRA. Individualizar conforme fragilidade, gestação, DRC, insuficiência cardíaca e tolerância."
     ],
     [
+      "Escolha inicial entre associação e monoterapia",
+      "A diretriz brasileira favorece a combinação inicial em grande parte dos adultos que têm indicação de medicamento. Considere monoterapia em situações como fragilidade, idade de 80 anos ou mais, ou hipertensão estágio 1 de baixo risco. Sintomas ortostáticos, comorbidades e tolerabilidade orientam a escolha e a reavaliação. Uma associação de classes complementares pode incluir IECA ou BRA com bloqueador de canal de cálcio ou diurético tiazídico ou similar. Evite a combinação IECA e BRA."
+    ],
+    [
+      "Metas e seguimento",
+      "Como referência para adultos hipertensos, a DBHA 2025 propõe PA abaixo de 130/80 mmHg quando tolerada. Em fragilidade, sintomas posturais ou efeitos adversos, individualize o menor nível tolerado e investigue fatores reversíveis antes de intensificar."
+    ],
+    [
       "Seguimento e sinais de alerta",
       "Reavaliar adesão, PA domiciliar, ortostatismo, eletrólitos e função renal após ajustes. PA muito elevada associada a lesão aguda de órgão-alvo exige avaliação hospitalar. Elevação isolada sem lesão aguda não justifica redução abrupta por via intravenosa."
+    ],
+    [
+      "Resistência aparente e causas secundárias",
+      "Antes de rotular resistência, confirme medidas, efeito do avental branco, adesão, doses e uso de um esquema apropriado com diurético. Revise substâncias como anti-inflamatórios e simpatomiméticos e considere excesso de sal, apneia do sono e interações."
+    ],
+    [
+      "Elevação importante da pressão e emergência",
+      "A presença de lesão aguda de órgão-alvo diferencia uma emergência. Exemplos incluem edema pulmonar agudo, dissecção aórtica e encefalopatia hipertensiva. O quadro clínico indica a investigação e o tratamento monitorado. Metas e velocidade de redução variam conforme a síndrome, sobretudo em AVC ou dissecção."
     ]
   ],
   "sections": [
@@ -43,11 +67,19 @@
     },
     {
       "title": "Limiar por método e fenótipos da pressão arterial",
-      "html": "<p>O método determina o ponto de corte. Os valores a seguir são limiares diagnósticos da Diretriz Brasileira 2025.</p><table><thead><tr><th>Método</th><th>PAS e/ou PAD (mmHg)</th></tr></thead><tbody><tr><td>Consultório</td><td>≥140 e/ou ≥90</td></tr><tr><td>MAPA, média de 24 h</td><td>≥130 e/ou ≥80</td></tr><tr><td>MAPA, vigília</td><td>≥135 e/ou ≥85</td></tr><tr><td>MAPA, sono</td><td>≥120 e/ou ≥70</td></tr><tr><td>MRPA</td><td>≥130 e/ou ≥80</td></tr></tbody></table><p>Em pessoas sem tratamento, valores elevados no consultório e abaixo do limiar fora dele sugerem hipertensão do avental branco. A discordância inversa sugere hipertensão mascarada. Compare médias de exames válidos, obtidos por técnica adequada, e interprete o resultado junto ao risco cardiovascular.</p>"
+      "html": "<p>O método determina o ponto de corte. Os valores a seguir são limiares diagnósticos da Diretriz Brasileira 2025.</p><div class=\"table-wrap\"><table><thead><tr><th>Método</th><th>PAS e/ou PAD (mmHg)</th></tr></thead><tbody><tr><td>Consultório</td><td>≥140 e/ou ≥90</td></tr><tr><td>MAPA, média de 24 h</td><td>≥130 e/ou ≥80</td></tr><tr><td>MAPA, vigília</td><td>≥135 e/ou ≥85</td></tr><tr><td>MAPA, sono</td><td>≥120 e/ou ≥70</td></tr><tr><td>MRPA</td><td>≥130 e/ou ≥80</td></tr></tbody></table></div><p>Em pessoas sem tratamento, valores elevados no consultório e abaixo do limiar fora dele sugerem hipertensão do avental branco. A discordância inversa sugere hipertensão mascarada. Compare médias de exames válidos, obtidos por técnica adequada, e interprete o resultado junto ao risco cardiovascular.</p>"
+    },
+    {
+      "title": "Classificação em consultório e medida padronizada",
+      "html": "<p>A diretriz brasileira de 2025 classifica a hipertensão de consultório em estágio 1 (140–159 e/ou 90–99 mmHg), estágio 2 (160–179 e/ou 100–109 mmHg) e estágio 3 (≥180 e/ou ≥110 mmHg). Use a categoria mais alta entre a pressão sistólica e a diastólica. As faixas de diagnóstico e as metas durante o tratamento têm funções diferentes.</p><p>Meça nos dois braços na avaliação inicial e use, no seguimento, o braço de maior pressão se a diferença persistir. Repouse antes da aferição, apoie costas e pés, mantenha o braço na altura do coração e evite medir sobre roupas. Em idosos, sintomas posturais e outros grupos de risco, avalie também a pressão em pé.</p>"
     },
     {
       "title": "Avaliação inicial",
       "html": "<p>Pesquisar tabagismo, diabetes, doença renal, histórico familiar e medicamentos que elevam PA. Solicitar creatinina/TFGe, potássio, glicemia ou HbA1c, perfil lipídico, relação albumina/creatinina urinária e ECG. Avaliar risco cardiovascular global e sinais de lesão renal, cardíaca, vascular e retiniana.</p>"
+    },
+    {
+      "title": "Estratificação de risco e lesão de órgão-alvo",
+      "html": "<p>Organize a consulta em três perguntas: qual é a PA habitual, qual é o risco cardiovascular e existe lesão de órgão-alvo? Diabetes, DRC, tabagismo, dislipidemia, doença cardiovascular prévia e achados como albuminúria ou hipertrofia ventricular esquerda mudam a decisão terapêutica.</p><p>A relação albumina/creatinina urinária e a TFGe trazem informações complementares. Albuminúria persistente pode indicar lesão renal mesmo com filtração preservada. O ECG também ajuda a reconhecer hipertrofia ventricular, ritmo e alterações prévias que exigem investigação dirigida.</p>"
     },
     {
       "title": "Tratamento não farmacológico",
@@ -62,8 +94,20 @@
       "html": "<p>A diretriz brasileira favorece a combinação inicial em grande parte dos adultos que têm indicação de medicamento. Considere monoterapia em situações como fragilidade, idade de 80 anos ou mais, ou hipertensão estágio 1 de baixo risco. Sintomas ortostáticos, comorbidades e tolerabilidade orientam a escolha e a reavaliação. Uma associação de classes complementares pode incluir IECA ou BRA com bloqueador de canal de cálcio ou diurético tiazídico ou similar. Evite a combinação IECA e BRA.</p>"
     },
     {
+      "title": "Metas e seguimento",
+      "html": "<p>Como referência para adultos hipertensos, a DBHA 2025 propõe PA abaixo de 130/80 mmHg quando tolerada. Em fragilidade, sintomas posturais ou efeitos adversos, individualize o menor nível tolerado e investigue fatores reversíveis antes de intensificar.</p><p>Depois de iniciar ou ajustar tratamento, programe reavaliação de PA e adesão. Revise efeitos adversos, técnica domiciliar e resultados pertinentes de creatinina e eletrólitos. Aborde exercício, padrão alimentar, redução de sódio e álcool, peso e cessação do tabagismo conforme a situação.</p>"
+    },
+    {
       "title": "Seguimento e sinais de alerta",
       "html": "<p>Reavaliar adesão, PA domiciliar, ortostatismo, eletrólitos e função renal após ajustes. PA muito elevada associada a lesão aguda de órgão-alvo exige avaliação hospitalar. Elevação isolada sem lesão aguda não justifica redução abrupta por via intravenosa.</p>"
+    },
+    {
+      "title": "Resistência aparente e causas secundárias",
+      "html": "<p>Antes de rotular resistência, confirme medidas, efeito do avental branco, adesão, doses e uso de um esquema apropriado com diurético. Revise substâncias como anti-inflamatórios e simpatomiméticos e considere excesso de sal, apneia do sono e interações.</p><p>Em hipertensão resistente confirmada, procure causas secundárias conforme as pistas. Hipocalemia espontânea ou marcada sugere hiperaldosteronismo primário. Roncos, pausas respiratórias e sonolência sugerem apneia. A espironolactona pode ser uma opção adicional em pacientes selecionados, com avaliação de potássio e função renal.</p>"
+    },
+    {
+      "title": "Elevação importante da pressão e emergência",
+      "html": "<p>A presença de lesão aguda de órgão-alvo diferencia uma emergência. Exemplos incluem edema pulmonar agudo, dissecção aórtica e encefalopatia hipertensiva. O quadro clínico indica a investigação e o tratamento monitorado. Metas e velocidade de redução variam conforme a síndrome, sobretudo em AVC ou dissecção.</p><p>Em PA muito elevada sem evidência de lesão aguda, repita a medida corretamente, examine o paciente, avalie adesão e fatores desencadeantes e organize seguimento. Evite queda abrupta ou uso reflexo de medicação intravenosa apenas pelo valor medido.</p>"
     }
   ],
   "drugs": [
@@ -87,9 +131,30 @@
       "12,5 mg VO pela manhã; titular conforme resposta",
       "Contínuo",
       "Monitorar sódio, potássio, função renal e ácido úrico."
+    ],
+    [
+      "Hidroclorotiazida",
+      "Tiazídico",
+      "VO, 25 mg 1x/dia como referência no PCDT. Individualizar.",
+      "Contínuo, conforme resposta",
+      "Vigiar sódio, potássio, função renal e gota."
+    ],
+    [
+      "Enalapril",
+      "IECA",
+      "VO, faixa habitual de 5–40 mg/dia, em uma ou duas tomadas. Individualizar o início conforme função renal, PA e tolerância.",
+      "Contínuo",
+      "Vigiar creatinina e potássio. Evitar na gestação, em angioedema relacionado a IECA e na associação com BRA."
+    ],
+    [
+      "Espironolactona",
+      "Antagonista mineralocorticoide",
+      "VO, 25 mg 1x/dia como início usual em paciente elegível com resistência confirmada.",
+      "Contínuo se benefício e tolerância",
+      "Reavaliar potássio e função renal, especialmente com bloqueio do SRAA. Risco de ginecomastia."
     ]
   ],
-  "notes": "Material educacional. Esquemas ilustrativos em adultos quando aplicáveis, salvo indicação explícita. Conferir diretriz integral, bula e protocolo local. Revisão clínica independente pendente.",
+  "notes": "Material educacional. Esquemas ilustrativos em adultos quando aplicáveis, salvo indicação explícita. Conferir diretriz integral, bula e protocolo local. Revisão clínica independente pendente. As faixas de doses habituais seguem os Quadros 7.2–7.5 da DBHA 2025, com indicação do PCDT quando aplicável. Disponibilidade e aquisição no SUS seguem a rede e os protocolos aplicáveis.",
   "references": [
     {
       "title": "ESC 2024 — Elevated Blood Pressure and Hypertension; NICE NG136",
@@ -114,6 +179,14 @@
     {
       "title": "Bruno Ferraz — Hipertensão Arterial Sistêmica, Parte II: Tratamento, 2026",
       "url": "https://drive.google.com/file/d/14lxJDj1Yu0cjc2HW8LyJtFXG7KDsQ2jk/view"
+    },
+    {
+      "title": "Diretriz Brasileira de Hipertensão Arterial 2025, capítulos 3–4",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13671149/"
+    },
+    {
+      "title": "Diretriz Brasileira de Hipertensão Arterial 2025, capítulos 10–13",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13671149/"
     }
   ],
   "case": {
@@ -154,6 +227,41 @@
       "id": "hipertensao-arterial-sistemica:f005",
       "question": "Como reconhecer hipertensão mascarada em adulto sem tratamento?",
       "answer": "PA no consultório abaixo do limiar de hipertensão e média fora do consultório elevada pelo limiar do método."
+    },
+    {
+      "id": "hipertensao-arterial-sistemica:f006",
+      "question": "Como classificar PA de 152/104 mmHg em consultório na DBHA 2025?",
+      "answer": "Estágio 2 pela diastólica, após confirmação apropriada. Classifique pelo maior estágio entre sistólica e diastólica."
+    },
+    {
+      "id": "hipertensao-arterial-sistemica:f007",
+      "question": "O que fazer antes de classificar hipertensão resistente?",
+      "answer": "Valide técnica e adesão, confirme a PA fora do consultório e confira as classes, doses e o diurético."
+    },
+    {
+      "id": "hipertensao-arterial-sistemica:f008",
+      "question": "PA muito alta define emergência hipertensiva?",
+      "answer": "A emergência exige lesão aguda de órgão-alvo. O cenário determina a meta e a velocidade de redução."
+    },
+    {
+      "id": "hipertensao-arterial-sistemica:f009",
+      "question": "Qual classe merece atenção especial à creatinina e ao potássio após iniciar?",
+      "answer": "Bloqueadores do SRAA e antagonistas mineralocorticoides requerem monitorização de função renal e potássio."
+    },
+    {
+      "id": "hipertensao-arterial-sistemica:f010",
+      "question": "Qual a meta geral da DBHA 2025 se tolerada?",
+      "answer": "PA abaixo de 130/80 mmHg. Individualize conforme tolerabilidade e situação clínica."
+    },
+    {
+      "id": "hipertensao-arterial-sistemica:f011",
+      "question": "Que medicação de venda comum pode elevar PA e interferir no controle?",
+      "answer": "Anti-inflamatórios não esteroidais são um exemplo. Revise uso regular, indicação e alternativas."
+    },
+    {
+      "id": "hipertensao-arterial-sistemica:f012",
+      "question": "O que é hipertensão do avental branco em adulto sem tratamento?",
+      "answer": "Elevação no consultório e medidas fora do consultório abaixo do limiar do método."
     }
   ],
   "questions": [
@@ -187,8 +295,9 @@
           "Auxilia investigação de tromboembolismo."
         ],
         "key": "Confirmar PA fora do consultório.",
-        "ref": "ESC 2024 — Elevated Blood Pressure and Hypertension; NICE NG136",
-        "url": "https://www.nice.org.uk/guidance/ng136/chapter/recommendations"
+        "ref": "Diretriz Brasileira de Hipertensão Arterial 2025",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13671149/",
+        "checkedOn": "2026-12-04"
       }
     },
     {
@@ -221,8 +330,9 @@
           "Pode ser indicada conforme perfil."
         ],
         "key": "Evitar bloqueio duplo do SRAA.",
-        "ref": "ESC 2024 — Elevated Blood Pressure and Hypertension; NICE NG136",
-        "url": "https://www.nice.org.uk/guidance/ng136/chapter/recommendations"
+        "ref": "Diretriz Brasileira de Hipertensão Arterial 2025",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13671149/",
+        "checkedOn": "2026-12-04"
       }
     },
     {
@@ -255,8 +365,9 @@
           "Resistência exige avaliação de esquema e adesão."
         ],
         "key": "Lesão aguda define emergência.",
-        "ref": "ESC 2024 — Elevated Blood Pressure and Hypertension; NICE NG136",
-        "url": "https://www.nice.org.uk/guidance/ng136/chapter/recommendations"
+        "ref": "Diretriz Brasileira de Hipertensão Arterial 2025",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13671149/",
+        "checkedOn": "2026-12-04"
       }
     },
     {
@@ -398,10 +509,1515 @@
         "url": "https://sbn.org.br/conteudos/Diretriz-Brasileira-Hipertensao-Arterial/Diretriz-Brasileira-Hipertensao-Arterial-2025_KitSlide.pdf#page=15",
         "checkedOn": "2026-12-04"
       }
+    },
+    {
+      "id": "hipertensao-arterial-sistemica:q008",
+      "stem": "Qual posição do braço favorece uma medida confiável da PA sentada?",
+      "options": [
+        "Pendente sem apoio",
+        "Elevado acima da cabeça",
+        "Apoiado na altura do coração",
+        "Apoiando o peso do tronco"
+      ],
+      "answer": 2,
+      "explanation": "Isso reduz erro hidrostático e esforço muscular.",
+      "difficulty": "Fácil",
+      "review": "editorial",
+      "editorial": {
+        "level": "Fácil",
+        "stem": "Qual posição do braço favorece uma medida confiável da PA sentada?",
+        "options": [
+          "Pendente sem apoio",
+          "Elevado acima da cabeça",
+          "Apoiado na altura do coração",
+          "Apoiando o peso do tronco"
+        ],
+        "answer": 2,
+        "why": [
+          "Desnível e contração podem distorcer o resultado.",
+          "A posição acima do coração pode subestimar a PA.",
+          "Isso reduz erro hidrostático e esforço muscular.",
+          "A contração mantida foge à técnica padronizada."
+        ],
+        "key": "Isso reduz erro hidrostático e esforço muscular.",
+        "ref": "Diretriz Brasileira de Hipertensão Arterial 2025, capítulos 3–4",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13671149/",
+        "checkedOn": "2026-12-04"
+      }
+    },
+    {
+      "id": "hipertensao-arterial-sistemica:q009",
+      "stem": "Que erro um manguito pequeno para o braço pode introduzir?",
+      "options": [
+        "Produzir medida domiciliar automaticamente",
+        "Superestimar a pressão",
+        "Medir somente a pressão sistólica",
+        "Tornar a pressão igual nos dois braços"
+      ],
+      "answer": 1,
+      "explanation": "Uma bolsa inadequadamente estreita ou curta pode superestimar a PA.",
+      "difficulty": "Fácil",
+      "review": "editorial",
+      "editorial": {
+        "level": "Fácil",
+        "stem": "Que erro um manguito pequeno para o braço pode introduzir?",
+        "options": [
+          "Produzir medida domiciliar automaticamente",
+          "Superestimar a pressão",
+          "Medir somente a pressão sistólica",
+          "Tornar a pressão igual nos dois braços"
+        ],
+        "answer": 1,
+        "why": [
+          "O erro independe do local em que a medida é feita.",
+          "Uma bolsa inadequadamente estreita ou curta pode superestimar a PA.",
+          "O tamanho afeta a estimativa pressórica e não seleciona apenas a PAS.",
+          "O manguito incorreto não elimina diferenças interbraços."
+        ],
+        "key": "Uma bolsa inadequadamente estreita ou curta pode superestimar a PA.",
+        "ref": "Diretriz Brasileira de Hipertensão Arterial 2025, capítulos 3–4",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13671149/",
+        "checkedOn": "2026-12-04"
+      }
+    },
+    {
+      "id": "hipertensao-arterial-sistemica:q010",
+      "stem": "Qual elemento se obtém com MRPA?",
+      "options": [
+        "Média de aferições residenciais padronizadas",
+        "Perfil durante o sono por monitor automático",
+        "Média da pressão arterial invasiva",
+        "Registro contínuo do ECG"
+      ],
+      "answer": 0,
+      "explanation": "A MRPA usa medidas protocoladas em casa para estimar o padrão habitual.",
+      "difficulty": "Fácil",
+      "review": "editorial",
+      "editorial": {
+        "level": "Fácil",
+        "stem": "Qual elemento se obtém com MRPA?",
+        "options": [
+          "Média de aferições residenciais padronizadas",
+          "Perfil durante o sono por monitor automático",
+          "Média da pressão arterial invasiva",
+          "Registro contínuo do ECG"
+        ],
+        "answer": 0,
+        "why": [
+          "A MRPA usa medidas protocoladas em casa para estimar o padrão habitual.",
+          "O período de sono é avaliado pela MAPA.",
+          "A MRPA usa aferição não invasiva.",
+          "Isso corresponde a monitorização eletrocardiográfica."
+        ],
+        "key": "A MRPA usa medidas protocoladas em casa para estimar o padrão habitual.",
+        "ref": "Diretriz Brasileira de Hipertensão Arterial 2025, capítulos 3–4",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13671149/",
+        "checkedOn": "2026-12-04"
+      }
+    },
+    {
+      "id": "hipertensao-arterial-sistemica:q011",
+      "stem": "Em qual contexto a MAPA oferece informação que a MRPA convencional não costuma captar?",
+      "options": [
+        "Cálculo da filtração glomerular",
+        "Confirmação de hipertrofia ventricular esquerda",
+        "Quantificação de albuminúria",
+        "Avaliação do padrão pressórico durante o sono"
+      ],
+      "answer": 3,
+      "explanation": "A MAPA registra medidas programadas também durante a noite.",
+      "difficulty": "Fácil",
+      "review": "editorial",
+      "editorial": {
+        "level": "Fácil",
+        "stem": "Em qual contexto a MAPA oferece informação que a MRPA convencional não costuma captar?",
+        "options": [
+          "Cálculo da filtração glomerular",
+          "Confirmação de hipertrofia ventricular esquerda",
+          "Quantificação de albuminúria",
+          "Avaliação do padrão pressórico durante o sono"
+        ],
+        "answer": 3,
+        "why": [
+          "A TFGe é estimada com marcadores de função renal.",
+          "Essa avaliação depende de ECG, ecocardiograma ou outros exames.",
+          "É necessária análise urinária específica.",
+          "A MAPA registra medidas programadas também durante a noite."
+        ],
+        "key": "A MAPA registra medidas programadas também durante a noite.",
+        "ref": "Diretriz Brasileira de Hipertensão Arterial 2025, capítulos 3–4",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13671149/",
+        "checkedOn": "2026-12-04"
+      }
+    },
+    {
+      "id": "hipertensao-arterial-sistemica:q012",
+      "stem": "Se houver diferença persistente entre os braços, qual se usa em geral no seguimento?",
+      "options": [
+        "O de menor PA",
+        "O braço direito em todos os pacientes",
+        "Alternam-se os braços a cada tomada",
+        "O braço com maior PA"
+      ],
+      "answer": 3,
+      "explanation": "A medida inicial bilateral identifica o braço de maior PA, útil como referência.",
+      "difficulty": "Fácil",
+      "review": "editorial",
+      "editorial": {
+        "level": "Fácil",
+        "stem": "Se houver diferença persistente entre os braços, qual se usa em geral no seguimento?",
+        "options": [
+          "O de menor PA",
+          "O braço direito em todos os pacientes",
+          "Alternam-se os braços a cada tomada",
+          "O braço com maior PA"
+        ],
+        "answer": 3,
+        "why": [
+          "Essa escolha pode subestimar a exposição pressórica.",
+          "A lateralidade deve seguir o achado, não uma regra fixa.",
+          "A padronização melhora a comparabilidade longitudinal.",
+          "A medida inicial bilateral identifica o braço de maior PA, útil como referência."
+        ],
+        "key": "A medida inicial bilateral identifica o braço de maior PA, útil como referência.",
+        "ref": "Diretriz Brasileira de Hipertensão Arterial 2025, capítulos 3–4",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13671149/",
+        "checkedOn": "2026-12-04"
+      }
+    },
+    {
+      "id": "hipertensao-arterial-sistemica:q013",
+      "stem": "Qual exame pesquisa albuminúria na avaliação da repercussão renal da HAS?",
+      "options": [
+        "Potássio plasmático",
+        "ECG",
+        "Relação albumina/creatinina em urina",
+        "Oximetria periférica"
+      ],
+      "answer": 2,
+      "explanation": "A razão corrige parcialmente a concentração urinária e rastreia albuminúria.",
+      "difficulty": "Fácil",
+      "review": "editorial",
+      "editorial": {
+        "level": "Fácil",
+        "stem": "Qual exame pesquisa albuminúria na avaliação da repercussão renal da HAS?",
+        "options": [
+          "Potássio plasmático",
+          "ECG",
+          "Relação albumina/creatinina em urina",
+          "Oximetria periférica"
+        ],
+        "answer": 2,
+        "why": [
+          "Ele auxilia na avaliação eletrolítica e de algumas causas, mas não mede albumina urinária.",
+          "Avalia ritmo e repercussões cardíacas.",
+          "A razão corrige parcialmente a concentração urinária e rastreia albuminúria.",
+          "Mede saturação, não lesão renal."
+        ],
+        "key": "A razão corrige parcialmente a concentração urinária e rastreia albuminúria.",
+        "ref": "Diretriz Brasileira de Hipertensão Arterial 2025, capítulos 3–4",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13671149/",
+        "checkedOn": "2026-12-04"
+      }
+    },
+    {
+      "id": "hipertensao-arterial-sistemica:q014",
+      "stem": "Qual mudança alimentar é pertinente em adultos com HAS?",
+      "options": [
+        "Aumentar sal diante de pressão alta assintomática",
+        "Reduzir alimentos muito ricos em sódio",
+        "Substituir água por bebidas alcoólicas",
+        "Aumentar ultraprocessados para equilibrar eletrólitos"
+      ],
+      "answer": 1,
+      "explanation": "Reduzir o consumo de sódio ajuda no controle pressórico.",
+      "difficulty": "Fácil",
+      "review": "editorial",
+      "editorial": {
+        "level": "Fácil",
+        "stem": "Qual mudança alimentar é pertinente em adultos com HAS?",
+        "options": [
+          "Aumentar sal diante de pressão alta assintomática",
+          "Reduzir alimentos muito ricos em sódio",
+          "Substituir água por bebidas alcoólicas",
+          "Aumentar ultraprocessados para equilibrar eletrólitos"
+        ],
+        "answer": 1,
+        "why": [
+          "Sal adicional pode elevar a PA e não é tratamento.",
+          "Reduzir o consumo de sódio ajuda no controle pressórico.",
+          "Álcool não é medida anti-hipertensiva.",
+          "Eles podem concentrar sódio e não substituem avaliação de eletrólitos."
+        ],
+        "key": "Reduzir o consumo de sódio ajuda no controle pressórico.",
+        "ref": "Diretriz Brasileira de Hipertensão Arterial 2025, capítulos 5–8",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13671149/",
+        "checkedOn": "2026-12-04"
+      }
+    },
+    {
+      "id": "hipertensao-arterial-sistemica:q015",
+      "stem": "Anlodipino pertence a qual classe?",
+      "options": [
+        "Bloqueador de canal de cálcio diidropiridínico",
+        "Antagonista mineralocorticoide",
+        "IECA",
+        "Diurético de alça"
+      ],
+      "answer": 0,
+      "explanation": "Seu efeito principal é vasodilatador arterial.",
+      "difficulty": "Fácil",
+      "review": "editorial",
+      "editorial": {
+        "level": "Fácil",
+        "stem": "Anlodipino pertence a qual classe?",
+        "options": [
+          "Bloqueador de canal de cálcio diidropiridínico",
+          "Antagonista mineralocorticoide",
+          "IECA",
+          "Diurético de alça"
+        ],
+        "answer": 0,
+        "why": [
+          "Seu efeito principal é vasodilatador arterial.",
+          "Esse grupo inclui espironolactona.",
+          "O anlodipino não inibe a ECA.",
+          "Essa classe inclui furosemida."
+        ],
+        "key": "Seu efeito principal é vasodilatador arterial.",
+        "ref": "Diretriz Brasileira de Hipertensão Arterial 2025, capítulos 5–8",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13671149/",
+        "checkedOn": "2026-12-04"
+      }
+    },
+    {
+      "id": "hipertensao-arterial-sistemica:q016",
+      "stem": "Qual hábito deve ser abordado para reduzir risco cardiovascular global em hipertenso que fuma?",
+      "options": [
+        "Cessação do tabagismo",
+        "Aumentar consumo alcoólico para substituir o cigarro",
+        "Suspender exercício de modo definitivo",
+        "Usar apenas a mudança do tabagismo para decidir o gabarito da PA"
+      ],
+      "answer": 0,
+      "explanation": "Tratar tabagismo reduz exposição vascular e risco global.",
+      "difficulty": "Fácil",
+      "review": "editorial",
+      "editorial": {
+        "level": "Fácil",
+        "stem": "Qual hábito deve ser abordado para reduzir risco cardiovascular global em hipertenso que fuma?",
+        "options": [
+          "Cessação do tabagismo",
+          "Aumentar consumo alcoólico para substituir o cigarro",
+          "Suspender exercício de modo definitivo",
+          "Usar apenas a mudança do tabagismo para decidir o gabarito da PA"
+        ],
+        "answer": 0,
+        "why": [
+          "Tratar tabagismo reduz exposição vascular e risco global.",
+          "Isso acrescenta risco e pode afetar o controle da PA.",
+          "Atividade adequada é parte do cuidado cardiovascular.",
+          "A avaliação pressórica e o risco global são complementares."
+        ],
+        "key": "Tratar tabagismo reduz exposição vascular e risco global.",
+        "ref": "Diretriz Brasileira de Hipertensão Arterial 2025, capítulos 5–8",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13671149/",
+        "checkedOn": "2026-12-04"
+      }
+    },
+    {
+      "id": "hipertensao-arterial-sistemica:q017",
+      "stem": "Qual achado torna a classificação de emergência hipertensiva mais provável?",
+      "options": [
+        "Hipertrofia ventricular antiga e estável",
+        "Uma medida isolada com técnica inadequada",
+        "História familiar de hipertensão",
+        "Lesão aguda de órgão-alvo no contexto da elevação pressórica"
+      ],
+      "answer": 3,
+      "explanation": "A lesão aguda, interpretada no cenário clínico, define a urgência da síndrome.",
+      "difficulty": "Fácil",
+      "review": "editorial",
+      "editorial": {
+        "level": "Fácil",
+        "stem": "Qual achado torna a classificação de emergência hipertensiva mais provável?",
+        "options": [
+          "Hipertrofia ventricular antiga e estável",
+          "Uma medida isolada com técnica inadequada",
+          "História familiar de hipertensão",
+          "Lesão aguda de órgão-alvo no contexto da elevação pressórica"
+        ],
+        "answer": 3,
+        "why": [
+          "Lesão crônica não equivale a lesão aguda.",
+          "A técnica inadequada pode superestimar a PA.",
+          "É fator de risco, não manifestação de lesão aguda.",
+          "A lesão aguda, interpretada no cenário clínico, define a urgência da síndrome."
+        ],
+        "key": "A lesão aguda, interpretada no cenário clínico, define a urgência da síndrome.",
+        "ref": "Diretriz Brasileira de Hipertensão Arterial 2025, capítulos 10–13",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13671149/",
+        "checkedOn": "2026-12-04"
+      }
+    },
+    {
+      "id": "hipertensao-arterial-sistemica:q018",
+      "stem": "Em adulto com medidas confirmadas de 148/104 mmHg, qual o estágio segundo a DBHA 2025?",
+      "options": [
+        "Estágio 1",
+        "Estágio 3",
+        "Estágio 2",
+        "Pré-hipertensão"
+      ],
+      "answer": 2,
+      "explanation": "A diastólica de 104 mmHg define estágio 2, mesmo com sistólica na faixa de estágio 1.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Em adulto com medidas confirmadas de 148/104 mmHg, qual o estágio segundo a DBHA 2025?",
+        "options": [
+          "Estágio 1",
+          "Estágio 3",
+          "Estágio 2",
+          "Pré-hipertensão"
+        ],
+        "answer": 2,
+        "why": [
+          "A classificação segue o componente de maior estágio.",
+          "Os limiares desse estágio não foram atingidos.",
+          "A diastólica de 104 mmHg define estágio 2, mesmo com sistólica na faixa de estágio 1.",
+          "Os valores já estão em faixa de hipertensão."
+        ],
+        "key": "A diastólica de 104 mmHg define estágio 2, mesmo com sistólica na faixa de estágio 1.",
+        "ref": "Diretriz Brasileira de Hipertensão Arterial 2025, capítulos 3–4",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13671149/",
+        "checkedOn": "2026-12-04"
+      }
+    },
+    {
+      "id": "hipertensao-arterial-sistemica:q019",
+      "stem": "PA de consultório repetida de 170/112 mmHg em adulto. Qual estágio pela DBHA 2025?",
+      "options": [
+        "Estágio 2",
+        "Estágio 3",
+        "Estágio 1",
+        "Avental branco comprovado"
+      ],
+      "answer": 1,
+      "explanation": "A diastólica ≥110 mmHg determina o estágio 3, independentemente da sistólica estar em estágio 2.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "PA de consultório repetida de 170/112 mmHg em adulto. Qual estágio pela DBHA 2025?",
+        "options": [
+          "Estágio 2",
+          "Estágio 3",
+          "Estágio 1",
+          "Avental branco comprovado"
+        ],
+        "answer": 1,
+        "why": [
+          "Esse seria o estágio sistólico de forma isolada.",
+          "A diastólica ≥110 mmHg determina o estágio 3, independentemente da sistólica estar em estágio 2.",
+          "Nenhum dos valores cai na faixa de estágio 1.",
+          "Esse fenótipo exige medidas fora do consultório."
+        ],
+        "key": "A diastólica ≥110 mmHg determina o estágio 3, independentemente da sistólica estar em estágio 2.",
+        "ref": "Diretriz Brasileira de Hipertensão Arterial 2025, capítulos 3–4",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13671149/",
+        "checkedOn": "2026-12-04"
+      }
+    },
+    {
+      "id": "hipertensao-arterial-sistemica:q020",
+      "stem": "Adulto com PA repetida de 150/82 mmHg em consultório. Qual padrão é descrito?",
+      "options": [
+        "Hipertensão diastólica isolada",
+        "Hipertensão sistólica isolada",
+        "Normotensão por diastólica normal",
+        "Hipotensão ortostática"
+      ],
+      "answer": 1,
+      "explanation": "A sistólica está elevada com diastólica abaixo do limiar de 90 mmHg.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Adulto com PA repetida de 150/82 mmHg em consultório. Qual padrão é descrito?",
+        "options": [
+          "Hipertensão diastólica isolada",
+          "Hipertensão sistólica isolada",
+          "Normotensão por diastólica normal",
+          "Hipotensão ortostática"
+        ],
+        "answer": 1,
+        "why": [
+          "O componente elevado é a sistólica.",
+          "A sistólica está elevada com diastólica abaixo do limiar de 90 mmHg.",
+          "Diastólica normal não neutraliza a elevação sistólica.",
+          "Seria preciso observar queda após adotar ortostatismo."
+        ],
+        "key": "A sistólica está elevada com diastólica abaixo do limiar de 90 mmHg.",
+        "ref": "Diretriz Brasileira de Hipertensão Arterial 2025, capítulos 3–4",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13671149/",
+        "checkedOn": "2026-12-04"
+      }
+    },
+    {
+      "id": "hipertensao-arterial-sistemica:q021",
+      "stem": "PA normal sentada e tontura logo ao levantar em idoso tratado. Qual avaliação de PA é mais pertinente?",
+      "options": [
+        "Comparar PA após repouso e em ortostatismo",
+        "Repetir apenas sentado várias vezes",
+        "Substituir a medida pelo ECG",
+        "Investigar apenas PA durante o sono"
+      ],
+      "answer": 0,
+      "explanation": "Medidas em pé ajudam a identificar queda postural associada aos sintomas.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "PA normal sentada e tontura logo ao levantar em idoso tratado. Qual avaliação de PA é mais pertinente?",
+        "options": [
+          "Comparar PA após repouso e em ortostatismo",
+          "Repetir apenas sentado várias vezes",
+          "Substituir a medida pelo ECG",
+          "Investigar apenas PA durante o sono"
+        ],
+        "answer": 0,
+        "why": [
+          "Medidas em pé ajudam a identificar queda postural associada aos sintomas.",
+          "Pode perder a alteração relacionada à posição.",
+          "O ECG não documenta a queda pressórica postural.",
+          "O fenômeno ocorre após levantar e pede avaliação do ortostatismo."
+        ],
+        "key": "Medidas em pé ajudam a identificar queda postural associada aos sintomas.",
+        "ref": "Diretriz Brasileira de Hipertensão Arterial 2025, capítulos 3–4",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13671149/",
+        "checkedOn": "2026-12-04"
+      }
+    },
+    {
+      "id": "hipertensao-arterial-sistemica:q022",
+      "stem": "Adulto sem tratamento tem PA de 146/92 mmHg em duas consultas e MRPA média de 137/84 mmHg. Qual fenótipo é compatível com a DBHA 2025?",
+      "options": [
+        "Hipertensão mascarada",
+        "Hipertensão do avental branco",
+        "Normotensão sustentada",
+        "Hipertensão sustentada"
+      ],
+      "answer": 3,
+      "explanation": "Há elevação no consultório e também pela referência residencial.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Adulto sem tratamento tem PA de 146/92 mmHg em duas consultas e MRPA média de 137/84 mmHg. Qual fenótipo é compatível com a DBHA 2025?",
+        "options": [
+          "Hipertensão mascarada",
+          "Hipertensão do avental branco",
+          "Normotensão sustentada",
+          "Hipertensão sustentada"
+        ],
+        "answer": 3,
+        "why": [
+          "Na forma mascarada a PA de consultório está abaixo do limiar.",
+          "Nessa forma a PA fora do consultório está abaixo do limiar.",
+          "As médias estão acima dos limiares correspondentes.",
+          "Há elevação no consultório e também pela referência residencial."
+        ],
+        "key": "Há elevação no consultório e também pela referência residencial.",
+        "ref": "Diretriz Brasileira de Hipertensão Arterial 2025, capítulos 3–4",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13671149/",
+        "checkedOn": "2026-12-04"
+      }
+    },
+    {
+      "id": "hipertensao-arterial-sistemica:q023",
+      "stem": "Na classificação por MAPA, compare vigília de 132/82 e sono de 118/72 mmHg. Qual média supera o limiar de seu período pela DBHA 2025?",
+      "options": [
+        "A média da vigília pelo componente sistólico",
+        "As duas médias pela sistólica",
+        "A média do sono pelo componente diastólico",
+        "Nenhuma, porque a sistólica é menor que 140 mmHg"
+      ],
+      "answer": 2,
+      "explanation": "Durante o sono, PAD ≥70 mmHg ultrapassa o limite, apesar da PAS abaixo de 120 mmHg.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Na classificação por MAPA, compare vigília de 132/82 e sono de 118/72 mmHg. Qual média supera o limiar de seu período pela DBHA 2025?",
+        "options": [
+          "A média da vigília pelo componente sistólico",
+          "As duas médias pela sistólica",
+          "A média do sono pelo componente diastólico",
+          "Nenhuma, porque a sistólica é menor que 140 mmHg"
+        ],
+        "answer": 2,
+        "why": [
+          "A referência de vigília para PAS é 135 mmHg.",
+          "Ambas as sistólicas estão abaixo dos respectivos limiares.",
+          "Durante o sono, PAD ≥70 mmHg ultrapassa o limite, apesar da PAS abaixo de 120 mmHg.",
+          "140 mmHg é limiar de consultório, não desses períodos da MAPA."
+        ],
+        "key": "Durante o sono, PAD ≥70 mmHg ultrapassa o limite, apesar da PAS abaixo de 120 mmHg.",
+        "ref": "Diretriz Brasileira de Hipertensão Arterial 2025, capítulos 3–4",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13671149/",
+        "checkedOn": "2026-12-04"
+      }
+    },
+    {
+      "id": "hipertensao-arterial-sistemica:q024",
+      "stem": "TFGe estimada preservada com albuminúria persistente em adulto hipertenso. Qual conclusão é mais apropriada?",
+      "options": [
+        "A filtração preservada exclui lesão renal",
+        "A albuminúria confirma lesão renal aguda",
+        "Há marcador de lesão renal mesmo com TFGe preservada",
+        "A albuminúria documenta hiperaldosteronismo"
+      ],
+      "answer": 2,
+      "explanation": "Albuminúria e TFGe avaliam dimensões diferentes da saúde renal.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "TFGe estimada preservada com albuminúria persistente em adulto hipertenso. Qual conclusão é mais apropriada?",
+        "options": [
+          "A filtração preservada exclui lesão renal",
+          "A albuminúria confirma lesão renal aguda",
+          "Há marcador de lesão renal mesmo com TFGe preservada",
+          "A albuminúria documenta hiperaldosteronismo"
+        ],
+        "answer": 2,
+        "why": [
+          "Lesão renal pode preceder a queda da filtração.",
+          "Persistência e contexto devem ser considerados, sem inferir instalação aguda.",
+          "Albuminúria e TFGe avaliam dimensões diferentes da saúde renal.",
+          "Não serve para confirmar essa etiologia."
+        ],
+        "key": "Albuminúria e TFGe avaliam dimensões diferentes da saúde renal.",
+        "ref": "Diretriz Brasileira de Hipertensão Arterial 2025, capítulos 3–4",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13671149/",
+        "checkedOn": "2026-12-04"
+      }
+    },
+    {
+      "id": "hipertensao-arterial-sistemica:q025",
+      "stem": "Adulto com HAS estágio 2, sem contraindicação às classes preferenciais. Que associação inicial é compatível com a DBHA 2025?",
+      "options": [
+        "IECA e BRA",
+        "BRA e BCC diidropiridínico",
+        "Dois BRA distintos",
+        "Dois BCC diidropiridínicos"
+      ],
+      "answer": 1,
+      "explanation": "São classes complementares de primeira linha na associação apropriada.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Adulto com HAS estágio 2, sem contraindicação às classes preferenciais. Que associação inicial é compatível com a DBHA 2025?",
+        "options": [
+          "IECA e BRA",
+          "BRA e BCC diidropiridínico",
+          "Dois BRA distintos",
+          "Dois BCC diidropiridínicos"
+        ],
+        "answer": 1,
+        "why": [
+          "O bloqueio duplo amplia risco renal e de hiperpotassemia.",
+          "São classes complementares de primeira linha na associação apropriada.",
+          "A duplicidade de classe não acrescenta complementaridade clínica.",
+          "Não é a associação preferencial entre mecanismos complementares."
+        ],
+        "key": "São classes complementares de primeira linha na associação apropriada.",
+        "ref": "Diretriz Brasileira de Hipertensão Arterial 2025, capítulos 5–8",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13671149/",
+        "checkedOn": "2026-12-04"
+      }
+    },
+    {
+      "id": "hipertensao-arterial-sistemica:q026",
+      "stem": "Após iniciar anlodipino, surge edema bilateral de tornozelos sem outros sinais de congestão. Qual hipótese deve ser avaliada?",
+      "options": [
+        "Efeito adverso do diidropiridínico",
+        "Alergia imediata obrigatória",
+        "Hipertensão mascarada confirmada",
+        "Resistência comprovada ao tratamento"
+      ],
+      "answer": 0,
+      "explanation": "Edema periférico pode ocorrer por vasodilatação arteriolar e merece correlação clínica.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Após iniciar anlodipino, surge edema bilateral de tornozelos sem outros sinais de congestão. Qual hipótese deve ser avaliada?",
+        "options": [
+          "Efeito adverso do diidropiridínico",
+          "Alergia imediata obrigatória",
+          "Hipertensão mascarada confirmada",
+          "Resistência comprovada ao tratamento"
+        ],
+        "answer": 0,
+        "why": [
+          "Edema periférico pode ocorrer por vasodilatação arteriolar e merece correlação clínica.",
+          "Edema dependente isolado pode refletir efeito farmacológico.",
+          "O edema não define o padrão pressórico.",
+          "Um evento adverso não demonstra resistência à terapia."
+        ],
+        "key": "Edema periférico pode ocorrer por vasodilatação arteriolar e merece correlação clínica.",
+        "ref": "Diretriz Brasileira de Hipertensão Arterial 2025, capítulos 5–8",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13671149/",
+        "checkedOn": "2026-12-04"
+      }
+    },
+    {
+      "id": "hipertensao-arterial-sistemica:q027",
+      "stem": "Qual acompanhamento é especialmente pertinente após início ou titulação de um BRA?",
+      "options": [
+        "Troponina seriada em todos os pacientes",
+        "Somente colesterol total",
+        "Apenas oximetria",
+        "Creatinina e potássio"
+      ],
+      "answer": 3,
+      "explanation": "O bloqueio do SRAA pode alterar hemodinâmica renal e elevar potássio.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Qual acompanhamento é especialmente pertinente após início ou titulação de um BRA?",
+        "options": [
+          "Troponina seriada em todos os pacientes",
+          "Somente colesterol total",
+          "Apenas oximetria",
+          "Creatinina e potássio"
+        ],
+        "answer": 3,
+        "why": [
+          "Não é rotina de segurança do BRA em pacientes estáveis.",
+          "Esses resultados não identificam hiperpotassemia ou piora renal.",
+          "Não acompanha efeitos renais ou eletrolíticos.",
+          "O bloqueio do SRAA pode alterar hemodinâmica renal e elevar potássio."
+        ],
+        "key": "O bloqueio do SRAA pode alterar hemodinâmica renal e elevar potássio.",
+        "ref": "Diretriz Brasileira de Hipertensão Arterial 2025, capítulos 5–8",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13671149/",
+        "checkedOn": "2026-12-04"
+      }
+    },
+    {
+      "id": "hipertensao-arterial-sistemica:q028",
+      "stem": "Qual relato reforça a suspeita de apneia obstrutiva do sono em paciente com controle difícil?",
+      "options": [
+        "Dor de joelho ao esforço sem queixa respiratória",
+        "Prurido vespertino isolado",
+        "Edema logo após uso de BCC, sem queixas do sono",
+        "Roncos intensos, pausas observadas e sonolência diurna"
+      ],
+      "answer": 3,
+      "explanation": "Esse conjunto dá suporte à avaliação dirigida para apneia.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Qual relato reforça a suspeita de apneia obstrutiva do sono em paciente com controle difícil?",
+        "options": [
+          "Dor de joelho ao esforço sem queixa respiratória",
+          "Prurido vespertino isolado",
+          "Edema logo após uso de BCC, sem queixas do sono",
+          "Roncos intensos, pausas observadas e sonolência diurna"
+        ],
+        "answer": 3,
+        "why": [
+          "Essa queixa não aponta para apneia.",
+          "É inespecífico para distúrbio respiratório do sono.",
+          "Pode sugerir efeito medicamentoso, sem caracterizar apneia.",
+          "Esse conjunto dá suporte à avaliação dirigida para apneia."
+        ],
+        "key": "Esse conjunto dá suporte à avaliação dirigida para apneia.",
+        "ref": "Diretriz Brasileira de Hipertensão Arterial 2025, capítulos 10–13",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13671149/",
+        "checkedOn": "2026-12-04"
+      }
+    },
+    {
+      "id": "hipertensao-arterial-sistemica:q029",
+      "stem": "Paciente esquece doses em vários dias da semana. Qual intervenção inicial é mais útil?",
+      "options": [
+        "Aumentar doses sem esclarecer o uso",
+        "Classificar automaticamente como hipertensão refratária",
+        "Investigar barreiras e simplificar o esquema quando possível",
+        "Suspender o acompanhamento após prescrever"
+      ],
+      "answer": 2,
+      "explanation": "Adesão depende de rotina, acesso e tolerabilidade, além do número de tomadas.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Paciente esquece doses em vários dias da semana. Qual intervenção inicial é mais útil?",
+        "options": [
+          "Aumentar doses sem esclarecer o uso",
+          "Classificar automaticamente como hipertensão refratária",
+          "Investigar barreiras e simplificar o esquema quando possível",
+          "Suspender o acompanhamento após prescrever"
+        ],
+        "answer": 2,
+        "why": [
+          "Pode causar efeitos adversos quando o paciente retomar a prescrição efetiva.",
+          "Adesão insuficiente deve ser caracterizada antes dessa classificação.",
+          "Adesão depende de rotina, acesso e tolerabilidade, além do número de tomadas.",
+          "O retorno é parte da avaliação da adesão e eficácia."
+        ],
+        "key": "Adesão depende de rotina, acesso e tolerabilidade, além do número de tomadas.",
+        "ref": "Diretriz Brasileira de Hipertensão Arterial 2025, capítulos 5–8",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13671149/",
+        "checkedOn": "2026-12-04"
+      }
+    },
+    {
+      "id": "hipertensao-arterial-sistemica:q030",
+      "stem": "PA alta em três consultas apesar de três classes prescritas. MAPA está controlada e adesão confirmada. Qual explicação considerar primeiro?",
+      "options": [
+        "Resistência verdadeira independentemente da MAPA",
+        "Efeito do avental branco em pessoa tratada",
+        "Hipertensão mascarada não controlada",
+        "Emergência hipertensiva inevitável"
+      ],
+      "answer": 1,
+      "explanation": "Controle fora do consultório com elevação em consulta indica discrepância que pode simular resistência.",
+      "difficulty": "Difícil",
+      "review": "editorial",
+      "editorial": {
+        "level": "Difícil",
+        "stem": "PA alta em três consultas apesar de três classes prescritas. MAPA está controlada e adesão confirmada. Qual explicação considerar primeiro?",
+        "options": [
+          "Resistência verdadeira independentemente da MAPA",
+          "Efeito do avental branco em pessoa tratada",
+          "Hipertensão mascarada não controlada",
+          "Emergência hipertensiva inevitável"
+        ],
+        "answer": 1,
+        "why": [
+          "A confirmação fora do consultório é importante para essa classificação.",
+          "Controle fora do consultório com elevação em consulta indica discrepância que pode simular resistência.",
+          "Nesse fenômeno, as medidas fora do consultório é que se elevam.",
+          "Ausência de lesão aguda e MAPA controlada não sustenta a conclusão."
+        ],
+        "key": "Controle fora do consultório com elevação em consulta indica discrepância que pode simular resistência.",
+        "ref": "Diretriz Brasileira de Hipertensão Arterial 2025, capítulos 10–13",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13671149/",
+        "checkedOn": "2026-12-04"
+      }
+    },
+    {
+      "id": "hipertensao-arterial-sistemica:q031",
+      "stem": "Hipertenso passa a tomar ibuprofeno quase diariamente e a PA sobe. Qual medida inicial ajuda a esclarecer o quadro?",
+      "options": [
+        "Rever uso de anti-inflamatório e possibilidade de alternativa",
+        "Atribuir obrigatoriamente a feocromocitoma",
+        "Dobrar o BRA e associar IECA",
+        "Suspender todas as medidas domiciliares"
+      ],
+      "answer": 0,
+      "explanation": "AINEs podem elevar a PA, reter sódio e interferir no efeito anti-hipertensivo.",
+      "difficulty": "Difícil",
+      "review": "editorial",
+      "editorial": {
+        "level": "Difícil",
+        "stem": "Hipertenso passa a tomar ibuprofeno quase diariamente e a PA sobe. Qual medida inicial ajuda a esclarecer o quadro?",
+        "options": [
+          "Rever uso de anti-inflamatório e possibilidade de alternativa",
+          "Atribuir obrigatoriamente a feocromocitoma",
+          "Dobrar o BRA e associar IECA",
+          "Suspender todas as medidas domiciliares"
+        ],
+        "answer": 0,
+        "why": [
+          "AINEs podem elevar a PA, reter sódio e interferir no efeito anti-hipertensivo.",
+          "Existe exposição comum plausível a revisar antes de assumir causa rara.",
+          "Essa associação acrescenta risco e não avalia o desencadeante.",
+          "O monitoramento pode ajudar a documentar a evolução."
+        ],
+        "key": "AINEs podem elevar a PA, reter sódio e interferir no efeito anti-hipertensivo.",
+        "ref": "Diretriz Brasileira de Hipertensão Arterial 2025, capítulos 10–13",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13671149/",
+        "checkedOn": "2026-12-04"
+      }
+    },
+    {
+      "id": "hipertensao-arterial-sistemica:q032",
+      "stem": "PA acima da meta e hipocalemia espontânea em paciente sem diurético. Qual investigação dirigida ganha prioridade?",
+      "options": [
+        "Hiperaldosteronismo primário",
+        "Hipertensão exclusivamente do avental branco",
+        "Apneia já confirmada",
+        "Doença coronariana aguda definida"
+      ],
+      "answer": 0,
+      "explanation": "Hipocalemia espontânea em hipertenso é uma pista, embora nem todo caso tenha hipocalemia.",
+      "difficulty": "Difícil",
+      "review": "editorial",
+      "editorial": {
+        "level": "Difícil",
+        "stem": "PA acima da meta e hipocalemia espontânea em paciente sem diurético. Qual investigação dirigida ganha prioridade?",
+        "options": [
+          "Hiperaldosteronismo primário",
+          "Hipertensão exclusivamente do avental branco",
+          "Apneia já confirmada",
+          "Doença coronariana aguda definida"
+        ],
+        "answer": 0,
+        "why": [
+          "Hipocalemia espontânea em hipertenso é uma pista, embora nem todo caso tenha hipocalemia.",
+          "Esse fenótipo não explica a pista eletrolítica por si só.",
+          "A hipocalemia não confirma apneia.",
+          "Hipocalemia e PA alta não definem isquemia aguda."
+        ],
+        "key": "Hipocalemia espontânea em hipertenso é uma pista, embora nem todo caso tenha hipocalemia.",
+        "ref": "Diretriz Brasileira de Hipertensão Arterial 2025, capítulos 10–13",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13671149/",
+        "checkedOn": "2026-12-04"
+      }
+    },
+    {
+      "id": "hipertensao-arterial-sistemica:q033",
+      "stem": "Pessoa frágil atinge médias de 124/73 mmHg após intensificar o esquema, mas passa a cair e tem tontura postural. Qual princípio adotar?",
+      "options": [
+        "Manter doses a qualquer custo pela meta numérica",
+        "Aumentar diurético para reduzir ainda mais a PA",
+        "Eliminar aferições em pé",
+        "Rever tolerabilidade e individualizar a meta"
+      ],
+      "answer": 3,
+      "explanation": "O risco do tratamento e o ortostatismo sintomático precisam entrar na decisão.",
+      "difficulty": "Difícil",
+      "review": "editorial",
+      "editorial": {
+        "level": "Difícil",
+        "stem": "Pessoa frágil atinge médias de 124/73 mmHg após intensificar o esquema, mas passa a cair e tem tontura postural. Qual princípio adotar?",
+        "options": [
+          "Manter doses a qualquer custo pela meta numérica",
+          "Aumentar diurético para reduzir ainda mais a PA",
+          "Eliminar aferições em pé",
+          "Rever tolerabilidade e individualizar a meta"
+        ],
+        "answer": 3,
+        "why": [
+          "A recomendação inclui tolerabilidade e contexto clínico.",
+          "Pode agravar sintomas e depleção de volume.",
+          "Elas ajudam a documentar a relação entre sintomas e tratamento.",
+          "O risco do tratamento e o ortostatismo sintomático precisam entrar na decisão."
+        ],
+        "key": "O risco do tratamento e o ortostatismo sintomático precisam entrar na decisão.",
+        "ref": "Diretriz Brasileira de Hipertensão Arterial 2025, capítulos 5–8",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13671149/",
+        "checkedOn": "2026-12-04"
+      }
+    },
+    {
+      "id": "hipertensao-arterial-sistemica:q034",
+      "stem": "Gestante que usava losartana para tratar HAS crônica comparece à consulta. Qual ação é pertinente?",
+      "options": [
+        "Trocar para enalapril porque é IECA",
+        "Manter losartana por toda a gestação sem reavaliação",
+        "Rever prontamente a medicação e usar alternativa apropriada à gestação",
+        "Adicionar outro BRA para reforçar o efeito"
+      ],
+      "answer": 2,
+      "explanation": "BRA é contraindicado na gestação. A troca deve ser orientada pelo contexto obstétrico.",
+      "difficulty": "Difícil",
+      "review": "editorial",
+      "editorial": {
+        "level": "Difícil",
+        "stem": "Gestante que usava losartana para tratar HAS crônica comparece à consulta. Qual ação é pertinente?",
+        "options": [
+          "Trocar para enalapril porque é IECA",
+          "Manter losartana por toda a gestação sem reavaliação",
+          "Rever prontamente a medicação e usar alternativa apropriada à gestação",
+          "Adicionar outro BRA para reforçar o efeito"
+        ],
+        "answer": 2,
+        "why": [
+          "IECA também é contraindicado na gestação.",
+          "A exposição pode causar dano fetal.",
+          "BRA é contraindicado na gestação. A troca deve ser orientada pelo contexto obstétrico.",
+          "A duplicidade mantém a exposição contraindicada."
+        ],
+        "key": "BRA é contraindicado na gestação. A troca deve ser orientada pelo contexto obstétrico.",
+        "ref": "Diretriz Brasileira de Hipertensão Arterial 2025, capítulos 10–13",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13671149/",
+        "checkedOn": "2026-12-04"
+      }
+    },
+    {
+      "id": "hipertensao-arterial-sistemica:q035",
+      "stem": "Hipertenso com DRC albuminúrica, sem contraindicação, precisa ajustar o tratamento. Que estratégia tem fundamento?",
+      "options": [
+        "Combinar IECA e BRA para dobrar a nefroproteção",
+        "Considerar IECA ou BRA com monitoração laboratorial",
+        "Evitar qualquer bloqueio do SRAA apenas pela albuminúria",
+        "Preferir um anti-inflamatório regular como nefroprotetor"
+      ],
+      "answer": 1,
+      "explanation": "O bloqueio do SRAA tem papel na nefroproteção nesse contexto, de forma individualizada.",
+      "difficulty": "Difícil",
+      "review": "editorial",
+      "editorial": {
+        "level": "Difícil",
+        "stem": "Hipertenso com DRC albuminúrica, sem contraindicação, precisa ajustar o tratamento. Que estratégia tem fundamento?",
+        "options": [
+          "Combinar IECA e BRA para dobrar a nefroproteção",
+          "Considerar IECA ou BRA com monitoração laboratorial",
+          "Evitar qualquer bloqueio do SRAA apenas pela albuminúria",
+          "Preferir um anti-inflamatório regular como nefroprotetor"
+        ],
+        "answer": 1,
+        "why": [
+          "O bloqueio duplo aumenta o risco de eventos renais e eletrolíticos.",
+          "O bloqueio do SRAA tem papel na nefroproteção nesse contexto, de forma individualizada.",
+          "Albuminúria pode reforçar a indicação em vez de impedi-la.",
+          "AINEs podem prejudicar a função renal."
+        ],
+        "key": "O bloqueio do SRAA tem papel na nefroproteção nesse contexto, de forma individualizada.",
+        "ref": "Diretriz Brasileira de Hipertensão Arterial 2025, capítulos 5–8",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13671149/",
+        "checkedOn": "2026-12-04"
+      }
+    },
+    {
+      "id": "hipertensao-arterial-sistemica:q036",
+      "stem": "Em HAS resistente confirmada, qual associação deve orientar a decisão sobre espironolactona?",
+      "options": [
+        "Introdução sem conhecer função renal",
+        "Indicação em pacientes elegíveis e vigilância de K e função renal",
+        "Uso obrigatório em qualquer caso de PA alta isolada",
+        "Substituição de toda a terapia por espironolactona"
+      ],
+      "answer": 1,
+      "explanation": "A espironolactona é opção adicional com seleção e monitorização.",
+      "difficulty": "Difícil",
+      "review": "editorial",
+      "editorial": {
+        "level": "Difícil",
+        "stem": "Em HAS resistente confirmada, qual associação deve orientar a decisão sobre espironolactona?",
+        "options": [
+          "Introdução sem conhecer função renal",
+          "Indicação em pacientes elegíveis e vigilância de K e função renal",
+          "Uso obrigatório em qualquer caso de PA alta isolada",
+          "Substituição de toda a terapia por espironolactona"
+        ],
+        "answer": 1,
+        "why": [
+          "Isso pode expor pacientes de maior risco à hiperpotassemia.",
+          "A espironolactona é opção adicional com seleção e monitorização.",
+          "O papel adicional tratado aqui pressupõe resistência confirmada.",
+          "O racional é adicional e depende do esquema anterior e do perfil."
+        ],
+        "key": "A espironolactona é opção adicional com seleção e monitorização.",
+        "ref": "Diretriz Brasileira de Hipertensão Arterial 2025, capítulos 10–13",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13671149/",
+        "checkedOn": "2026-12-04"
+      }
+    },
+    {
+      "id": "hipertensao-arterial-sistemica:q037",
+      "stem": "Paciente desenvolve tosse seca persistente logo após iniciar IECA. Outras causas foram consideradas. Qual troca preserva mecanismo próximo no tratamento da HAS?",
+      "options": [
+        "Para BRA quando indicado e tolerado",
+        "Associar BRA ao IECA",
+        "Trocar para segundo IECA assumindo risco zero de recorrência",
+        "Adicionar um AINE crônico"
+      ],
+      "answer": 0,
+      "explanation": "O BRA é alternativa para intolerância a IECA por tosse, com monitorização pertinente.",
+      "difficulty": "Difícil",
+      "review": "editorial",
+      "editorial": {
+        "level": "Difícil",
+        "stem": "Paciente desenvolve tosse seca persistente logo após iniciar IECA. Outras causas foram consideradas. Qual troca preserva mecanismo próximo no tratamento da HAS?",
+        "options": [
+          "Para BRA quando indicado e tolerado",
+          "Associar BRA ao IECA",
+          "Trocar para segundo IECA assumindo risco zero de recorrência",
+          "Adicionar um AINE crônico"
+        ],
+        "answer": 0,
+        "why": [
+          "O BRA é alternativa para intolerância a IECA por tosse, com monitorização pertinente.",
+          "Isso mantém o possível causador e cria bloqueio duplo.",
+          "Tosse pode ser efeito de classe.",
+          "Não trata a causa da tosse e pode interferir na PA."
+        ],
+        "key": "O BRA é alternativa para intolerância a IECA por tosse, com monitorização pertinente.",
+        "ref": "Diretriz Brasileira de Hipertensão Arterial 2025, capítulos 5–8",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13671149/",
+        "checkedOn": "2026-12-04"
+      }
+    },
+    {
+      "id": "hipertensao-arterial-sistemica:q038",
+      "stem": "PA 196/112 mmHg após interrupção de medicações, com reavaliação sem lesão aguda. Qual princípio é apropriado?",
+      "options": [
+        "Usar medicação IV imediatamente em todos os casos",
+        "Ignorar valor e suspender retorno",
+        "Diagnosticar avental branco por ausência de sintomas",
+        "Confirmar medida, reavaliar o esquema e organizar seguimento"
+      ],
+      "answer": 3,
+      "explanation": "Sem lesão aguda, avalie o contexto e evite redução abrupta apenas pelo valor.",
+      "difficulty": "Difícil",
+      "review": "editorial",
+      "editorial": {
+        "level": "Difícil",
+        "stem": "PA 196/112 mmHg após interrupção de medicações, com reavaliação sem lesão aguda. Qual princípio é apropriado?",
+        "options": [
+          "Usar medicação IV imediatamente em todos os casos",
+          "Ignorar valor e suspender retorno",
+          "Diagnosticar avental branco por ausência de sintomas",
+          "Confirmar medida, reavaliar o esquema e organizar seguimento"
+        ],
+        "answer": 3,
+        "why": [
+          "O número isolado não indica terapia IV automática.",
+          "Persistência de PA grave requer avaliação e plano.",
+          "O fenótipo depende da comparação com medidas fora do consultório.",
+          "Sem lesão aguda, avalie o contexto e evite redução abrupta apenas pelo valor."
+        ],
+        "key": "Sem lesão aguda, avalie o contexto e evite redução abrupta apenas pelo valor.",
+        "ref": "Diretriz Brasileira de Hipertensão Arterial 2025, capítulos 10–13",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13671149/",
+        "checkedOn": "2026-12-04"
+      }
+    },
+    {
+      "id": "hipertensao-arterial-sistemica:q039",
+      "stem": "Durante PA muito alta surgem confusão progressiva, convulsão e alteração visual. Qual prioridade?",
+      "options": [
+        "Considerar quadro crônico estável",
+        "Classificar o padrão apenas pela média domiciliar",
+        "Investigar lesão neurológica aguda e tratar em ambiente monitorado",
+        "Atribuir a não adesão e programar apenas retorno tardio"
+      ],
+      "answer": 2,
+      "explanation": "A combinação levanta suspeita de emergência e requer diagnóstico urgente dirigido.",
+      "difficulty": "Difícil",
+      "review": "editorial",
+      "editorial": {
+        "level": "Difícil",
+        "stem": "Durante PA muito alta surgem confusão progressiva, convulsão e alteração visual. Qual prioridade?",
+        "options": [
+          "Considerar quadro crônico estável",
+          "Classificar o padrão apenas pela média domiciliar",
+          "Investigar lesão neurológica aguda e tratar em ambiente monitorado",
+          "Atribuir a não adesão e programar apenas retorno tardio"
+        ],
+        "answer": 2,
+        "why": [
+          "Os sintomas neurológicos agudos mudam o risco.",
+          "A situação aguda se sobrepõe à definição ambulatorial de fenótipo.",
+          "A combinação levanta suspeita de emergência e requer diagnóstico urgente dirigido.",
+          "A etiologia da elevação não dispensa avaliação imediata do dano agudo."
+        ],
+        "key": "A combinação levanta suspeita de emergência e requer diagnóstico urgente dirigido.",
+        "ref": "Diretriz Brasileira de Hipertensão Arterial 2025, capítulos 10–13",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13671149/",
+        "checkedOn": "2026-12-04"
+      }
+    },
+    {
+      "id": "hipertensao-arterial-sistemica:q040",
+      "stem": "As medidas residenciais estão altas somente logo após exercício e café, sem repouso. Como interpretar?",
+      "options": [
+        "Confirmar imediatamente hipertensão irreversível",
+        "Preferir registrar somente o maior valor",
+        "Refazer as medidas em protocolo domiciliar padronizado",
+        "Diagnosticar doença renal pelo padrão"
+      ],
+      "answer": 2,
+      "explanation": "O contexto e a técnica podem enviesar o resultado antes de concluir hipertensão mascarada.",
+      "difficulty": "Difícil",
+      "review": "editorial",
+      "editorial": {
+        "level": "Difícil",
+        "stem": "As medidas residenciais estão altas somente logo após exercício e café, sem repouso. Como interpretar?",
+        "options": [
+          "Confirmar imediatamente hipertensão irreversível",
+          "Preferir registrar somente o maior valor",
+          "Refazer as medidas em protocolo domiciliar padronizado",
+          "Diagnosticar doença renal pelo padrão"
+        ],
+        "answer": 2,
+        "why": [
+          "O padrão depende de médias válidas e avaliação clínica.",
+          "O maior valor isolado não representa a média habitual.",
+          "O contexto e a técnica podem enviesar o resultado antes de concluir hipertensão mascarada.",
+          "Sem exames e técnica válida não há base para essa inferência."
+        ],
+        "key": "O contexto e a técnica podem enviesar o resultado antes de concluir hipertensão mascarada.",
+        "ref": "Diretriz Brasileira de Hipertensão Arterial 2025, capítulos 3–4",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13671149/",
+        "checkedOn": "2026-12-04"
+      }
+    },
+    {
+      "id": "hipertensao-arterial-sistemica:q041",
+      "stem": "Qual efeito laboratorial deve ser considerado em paciente com cãibras após titulação de diurético tiazídico?",
+      "options": [
+        "Elevação obrigatória de troponina",
+        "Alterações de sódio ou potássio",
+        "Albuminúria abolida em todos os casos",
+        "Normalização previsível do ácido úrico"
+      ],
+      "answer": 1,
+      "explanation": "Tiazídicos podem levar a hiponatremia e hipocalemia; avalie sintomas e contexto.",
+      "difficulty": "Difícil",
+      "review": "editorial",
+      "editorial": {
+        "level": "Difícil",
+        "stem": "Qual efeito laboratorial deve ser considerado em paciente com cãibras após titulação de diurético tiazídico?",
+        "options": [
+          "Elevação obrigatória de troponina",
+          "Alterações de sódio ou potássio",
+          "Albuminúria abolida em todos os casos",
+          "Normalização previsível do ácido úrico"
+        ],
+        "answer": 1,
+        "why": [
+          "Não é o efeito típico monitorado nessa classe.",
+          "Tiazídicos podem levar a hiponatremia e hipocalemia; avalie sintomas e contexto.",
+          "O diurético não torna a avaliação de albuminúria dispensável.",
+          "Tiazídicos podem elevar uricemia em suscetíveis."
+        ],
+        "key": "Tiazídicos podem levar a hiponatremia e hipocalemia; avalie sintomas e contexto.",
+        "ref": "Diretriz Brasileira de Hipertensão Arterial 2025, capítulos 5–8",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13671149/",
+        "checkedOn": "2026-12-04"
+      }
+    },
+    {
+      "id": "hipertensao-arterial-sistemica:q042",
+      "stem": "Adulto tratado tem PA de 128/78 mmHg no consultório e média residencial repetidamente elevada segundo o corte adotado. Qual conceito ajuda a organizar a investigação?",
+      "options": [
+        "Hipertensão mascarada não controlada",
+        "Hipertensão do avental branco não controlada",
+        "Controle sustentado comprovado",
+        "Pré-hipertensão pelo consultório, dispensando revisão"
+      ],
+      "answer": 0,
+      "explanation": "Controle aparente em consultório pode coexistir com PA elevada fora dele em quem já usa medicação.",
+      "difficulty": "Avançado",
+      "review": "editorial",
+      "editorial": {
+        "level": "Avançado",
+        "stem": "Adulto tratado tem PA de 128/78 mmHg no consultório e média residencial repetidamente elevada segundo o corte adotado. Qual conceito ajuda a organizar a investigação?",
+        "options": [
+          "Hipertensão mascarada não controlada",
+          "Hipertensão do avental branco não controlada",
+          "Controle sustentado comprovado",
+          "Pré-hipertensão pelo consultório, dispensando revisão"
+        ],
+        "answer": 0,
+        "why": [
+          "Controle aparente em consultório pode coexistir com PA elevada fora dele em quem já usa medicação.",
+          "Nesse padrão a discrepância ocorre no sentido inverso.",
+          "As medidas fora do consultório contradizem essa classificação.",
+          "Em acompanhamento, o tratamento e o controle fora do consultório influenciam a leitura."
+        ],
+        "key": "Controle aparente em consultório pode coexistir com PA elevada fora dele em quem já usa medicação.",
+        "ref": "Diretriz Brasileira de Hipertensão Arterial 2025, capítulos 3–4",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13671149/",
+        "checkedOn": "2026-12-04"
+      }
+    },
+    {
+      "id": "hipertensao-arterial-sistemica:q043",
+      "stem": "Qual cenário caracteriza resistência aparente e pede verificação antes de intensificar?",
+      "options": [
+        "PA controlada com uma classe em baixa dose",
+        "Um valor de PA elevado durante dor aguda sem tratamento prévio",
+        "Controle em consultório e fora dele sem medicamentos",
+        "PA alta com três classes no receituário, adesão desconhecida e sem MAPA/MRPA válida"
+      ],
+      "answer": 3,
+      "explanation": "Prescrição registrada não confirma tomada real e efeito do avental branco deve ser avaliado.",
+      "difficulty": "Avançado",
+      "review": "editorial",
+      "editorial": {
+        "level": "Avançado",
+        "stem": "Qual cenário caracteriza resistência aparente e pede verificação antes de intensificar?",
+        "options": [
+          "PA controlada com uma classe em baixa dose",
+          "Um valor de PA elevado durante dor aguda sem tratamento prévio",
+          "Controle em consultório e fora dele sem medicamentos",
+          "PA alta com três classes no receituário, adesão desconhecida e sem MAPA/MRPA válida"
+        ],
+        "answer": 3,
+        "why": [
+          "Esse cenário não sugere resistência.",
+          "A medida circunstancial não documenta falha de esquema.",
+          "Não preenche a suspeita de resistência.",
+          "Prescrição registrada não confirma tomada real e efeito do avental branco deve ser avaliado."
+        ],
+        "key": "Prescrição registrada não confirma tomada real e efeito do avental branco deve ser avaliado.",
+        "ref": "Diretriz Brasileira de Hipertensão Arterial 2025, capítulos 10–13",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13671149/",
+        "checkedOn": "2026-12-04"
+      }
+    },
+    {
+      "id": "hipertensao-arterial-sistemica:q044",
+      "stem": "Dois alunos aplicam 140/90 mmHg como diagnóstico em consultório e como meta para todo adulto tratado. Qual correção cabe segundo a DBHA 2025?",
+      "options": [
+        "Aceitar a mesma cifra como meta em todos os perfis",
+        "Usar 130/80 como limiar universal de consultório para diagnóstico na DBHA",
+        "Fixar uma meta apenas pela medida durante o sono",
+        "Separar limiar diagnóstico e meta individualizada, geralmente abaixo de 130/80 se tolerada"
+      ],
+      "answer": 3,
+      "explanation": "Diagnóstico e objetivos terapêuticos usam critérios diferentes.",
+      "difficulty": "Avançado",
+      "review": "editorial",
+      "editorial": {
+        "level": "Avançado",
+        "stem": "Dois alunos aplicam 140/90 mmHg como diagnóstico em consultório e como meta para todo adulto tratado. Qual correção cabe segundo a DBHA 2025?",
+        "options": [
+          "Aceitar a mesma cifra como meta em todos os perfis",
+          "Usar 130/80 como limiar universal de consultório para diagnóstico na DBHA",
+          "Fixar uma meta apenas pela medida durante o sono",
+          "Separar limiar diagnóstico e meta individualizada, geralmente abaixo de 130/80 se tolerada"
+        ],
+        "answer": 3,
+        "why": [
+          "Isso ignora metas de tratamento, risco e tolerabilidade.",
+          "Essa troca confunde meta com ponto de corte de consultório.",
+          "O tratamento integra vários métodos e contexto clínico.",
+          "Diagnóstico e objetivos terapêuticos usam critérios diferentes."
+        ],
+        "key": "Diagnóstico e objetivos terapêuticos usam critérios diferentes.",
+        "ref": "Diretriz Brasileira de Hipertensão Arterial 2025, capítulos 5–8",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13671149/",
+        "checkedOn": "2026-12-04"
+      }
+    },
+    {
+      "id": "hipertensao-arterial-sistemica:q045",
+      "stem": "PA acentuadamente elevada com dor torácica súbita irradiada para dorso e discrepância de pulsos. Qual interpretação orienta a prioridade?",
+      "options": [
+        "Rotular como hipertensão resistente sem investigar",
+        "Usar a mesma meta e velocidade de redução de qualquer cenário neurológico",
+        "Suspeitar de síndrome aórtica aguda e tratar como emergência",
+        "Restringir a investigação a uma MRPA ambulatorial"
+      ],
+      "answer": 2,
+      "explanation": "Dor característica e alterações vasculares exigem avaliação imediata e manejo específico.",
+      "difficulty": "Avançado",
+      "review": "editorial",
+      "editorial": {
+        "level": "Avançado",
+        "stem": "PA acentuadamente elevada com dor torácica súbita irradiada para dorso e discrepância de pulsos. Qual interpretação orienta a prioridade?",
+        "options": [
+          "Rotular como hipertensão resistente sem investigar",
+          "Usar a mesma meta e velocidade de redução de qualquer cenário neurológico",
+          "Suspeitar de síndrome aórtica aguda e tratar como emergência",
+          "Restringir a investigação a uma MRPA ambulatorial"
+        ],
+        "answer": 2,
+        "why": [
+          "Os sinais agudos têm prioridade sobre a classificação de resistência.",
+          "Dissecção e síndromes neurológicas têm estratégias distintas.",
+          "Dor característica e alterações vasculares exigem avaliação imediata e manejo específico.",
+          "Há risco agudo que não pode aguardar monitorização eletiva."
+        ],
+        "key": "Dor característica e alterações vasculares exigem avaliação imediata e manejo específico.",
+        "ref": "Diretriz Brasileira de Hipertensão Arterial 2025, capítulos 10–13",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13671149/",
+        "checkedOn": "2026-12-04"
+      }
+    },
+    {
+      "id": "hipertensao-arterial-sistemica:q046",
+      "stem": "Por que não aplicar a mesma redução de PA à dissecção aórtica e a todo AVC agudo?",
+      "options": [
+        "Porque nenhum AVC pode cursar com PA alta",
+        "Porque lesão, perfusão e indicação de reperfusão podem exigir estratégias distintas",
+        "Porque apenas o valor da PAD define o fármaco e a meta",
+        "Porque não se trata PA em dissecção"
+      ],
+      "answer": 1,
+      "explanation": "A síndrome específica determina pressão, ritmo de intervenção e monitorização.",
+      "difficulty": "Avançado",
+      "review": "editorial",
+      "editorial": {
+        "level": "Avançado",
+        "stem": "Por que não aplicar a mesma redução de PA à dissecção aórtica e a todo AVC agudo?",
+        "options": [
+          "Porque nenhum AVC pode cursar com PA alta",
+          "Porque lesão, perfusão e indicação de reperfusão podem exigir estratégias distintas",
+          "Porque apenas o valor da PAD define o fármaco e a meta",
+          "Porque não se trata PA em dissecção"
+        ],
+        "answer": 1,
+        "why": [
+          "Elevação de PA é comum em cenários de AVC.",
+          "A síndrome específica determina pressão, ritmo de intervenção e monitorização.",
+          "O valor isolado não contempla síndrome, hemodinâmica e intervenção.",
+          "O controle hemodinâmico é parte importante da abordagem especializada."
+        ],
+        "key": "A síndrome específica determina pressão, ritmo de intervenção e monitorização.",
+        "ref": "Diretriz Brasileira de Hipertensão Arterial 2025, capítulos 10–13",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13671149/",
+        "checkedOn": "2026-12-04"
+      }
+    },
+    {
+      "id": "hipertensao-arterial-sistemica:q047",
+      "stem": "Paciente com HAS estágio 1 de baixo risco solicita iniciar três medicamentos imediatamente por uma medida alta. Que raciocínio se alinha à DBHA 2025?",
+      "options": [
+        "Confirmar a PA e individualizar tratamento considerando risco, medidas não farmacológicas e tolerância",
+        "Escolher três classes independentemente de risco e confirmação",
+        "Desconsiderar a PA porque o risco atual é baixo",
+        "Usar beta-bloqueador como primeira escolha universal"
+      ],
+      "answer": 0,
+      "explanation": "Monoterapia pode ser apropriada em casos selecionados. A decisão parte de medidas válidas e perfil clínico.",
+      "difficulty": "Avançado",
+      "review": "editorial",
+      "editorial": {
+        "level": "Avançado",
+        "stem": "Paciente com HAS estágio 1 de baixo risco solicita iniciar três medicamentos imediatamente por uma medida alta. Que raciocínio se alinha à DBHA 2025?",
+        "options": [
+          "Confirmar a PA e individualizar tratamento considerando risco, medidas não farmacológicas e tolerância",
+          "Escolher três classes independentemente de risco e confirmação",
+          "Desconsiderar a PA porque o risco atual é baixo",
+          "Usar beta-bloqueador como primeira escolha universal"
+        ],
+        "answer": 0,
+        "why": [
+          "Monoterapia pode ser apropriada em casos selecionados. A decisão parte de medidas válidas e perfil clínico.",
+          "Essa intensidade não é padronizada para todo estágio 1 de baixo risco.",
+          "Risco baixo não elimina necessidade de acompanhamento.",
+          "A classe depende de indicação e perfil, sem indicação universal nesse cenário."
+        ],
+        "key": "Monoterapia pode ser apropriada em casos selecionados. A decisão parte de medidas válidas e perfil clínico.",
+        "ref": "Diretriz Brasileira de Hipertensão Arterial 2025, capítulos 5–8",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13671149/",
+        "checkedOn": "2026-12-04"
+      }
+    },
+    {
+      "id": "hipertensao-arterial-sistemica:q048",
+      "stem": "Em HAS de início abrupto, com elevação importante de creatinina após bloqueio do SRAA, qual é o raciocínio inicial?",
+      "options": [
+        "Rever volume, medicamentos e considerar doença renovascular conforme as pistas",
+        "Confirmar estenose renal bilateral somente com esse resultado",
+        "Manter titulação sem repetir exames",
+        "Usar albuminúria isolada para definir lateralidade da estenose"
+      ],
+      "answer": 0,
+      "explanation": "A mudança laboratorial exige avaliação das causas possíveis e da segurança do esquema.",
+      "difficulty": "Avançado",
+      "review": "editorial",
+      "editorial": {
+        "level": "Avançado",
+        "stem": "Em HAS de início abrupto, com elevação importante de creatinina após bloqueio do SRAA, qual é o raciocínio inicial?",
+        "options": [
+          "Rever volume, medicamentos e considerar doença renovascular conforme as pistas",
+          "Confirmar estenose renal bilateral somente com esse resultado",
+          "Manter titulação sem repetir exames",
+          "Usar albuminúria isolada para definir lateralidade da estenose"
+        ],
+        "answer": 0,
+        "why": [
+          "A mudança laboratorial exige avaliação das causas possíveis e da segurança do esquema.",
+          "O achado sugere investigação, mas não confirma isoladamente o diagnóstico.",
+          "Ignorar piora relevante pode acrescentar risco renal.",
+          "Albuminúria não estabelece lateralidade ou etiologia renovascular."
+        ],
+        "key": "A mudança laboratorial exige avaliação das causas possíveis e da segurança do esquema.",
+        "ref": "Diretriz Brasileira de Hipertensão Arterial 2025, capítulos 10–13",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13671149/",
+        "checkedOn": "2026-12-04"
+      }
+    },
+    {
+      "id": "hipertensao-arterial-sistemica:q049",
+      "stem": "Paciente com história de gota tem indicação de tratamento combinado. Como incorporar esse antecedente?",
+      "options": [
+        "Presumir que todo tiazídico reduz uricemia",
+        "Associar IECA e BRA para escapar de qualquer diurético",
+        "Excluir a meta de PA por haver gota",
+        "Considerar efeitos sobre urato ao selecionar e monitorar o esquema"
+      ],
+      "answer": 3,
+      "explanation": "Tiazídicos podem elevar uricemia. História clínica e situação atual orientam a escolha.",
+      "difficulty": "Avançado",
+      "review": "editorial",
+      "editorial": {
+        "level": "Avançado",
+        "stem": "Paciente com história de gota tem indicação de tratamento combinado. Como incorporar esse antecedente?",
+        "options": [
+          "Presumir que todo tiazídico reduz uricemia",
+          "Associar IECA e BRA para escapar de qualquer diurético",
+          "Excluir a meta de PA por haver gota",
+          "Considerar efeitos sobre urato ao selecionar e monitorar o esquema"
+        ],
+        "answer": 3,
+        "why": [
+          "O efeito metabólico pode ocorrer no sentido oposto.",
+          "O bloqueio duplo permanece desaconselhado.",
+          "O antecedente altera a seleção da classe, não apaga a indicação de controle.",
+          "Tiazídicos podem elevar uricemia. História clínica e situação atual orientam a escolha."
+        ],
+        "key": "Tiazídicos podem elevar uricemia. História clínica e situação atual orientam a escolha.",
+        "ref": "Diretriz Brasileira de Hipertensão Arterial 2025, capítulos 5–8",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13671149/",
+        "checkedOn": "2026-12-04"
+      }
+    },
+    {
+      "id": "hipertensao-arterial-sistemica:q050",
+      "stem": "Em consulta, PA do braço direito persiste 18 mmHg maior que a do esquerdo após repetição adequada. O que documentar?",
+      "options": [
+        "Calcular a média dos braços em todas as visitas e apagar a diferença",
+        "Usar sempre a medida mais baixa por segurança",
+        "O braço de maior PA para seguimento e a diferença interbraços para avaliação clínica",
+        "Diagnosticar dissecção aguda apenas pela diferença crônica assintomática"
+      ],
+      "answer": 2,
+      "explanation": "A medida padronizada em ambos os braços orienta a interpretação e pode apontar necessidade de avaliar doença vascular.",
+      "difficulty": "Avançado",
+      "review": "editorial",
+      "editorial": {
+        "level": "Avançado",
+        "stem": "Em consulta, PA do braço direito persiste 18 mmHg maior que a do esquerdo após repetição adequada. O que documentar?",
+        "options": [
+          "Calcular a média dos braços em todas as visitas e apagar a diferença",
+          "Usar sempre a medida mais baixa por segurança",
+          "O braço de maior PA para seguimento e a diferença interbraços para avaliação clínica",
+          "Diagnosticar dissecção aguda apenas pela diferença crônica assintomática"
+        ],
+        "answer": 2,
+        "why": [
+          "A média oculta a referência de seguimento e a discrepância.",
+          "Isso pode subestimar a pressão habitual.",
+          "A medida padronizada em ambos os braços orienta a interpretação e pode apontar necessidade de avaliar doença vascular.",
+          "A interpretação depende da história e dos demais achados."
+        ],
+        "key": "A medida padronizada em ambos os braços orienta a interpretação e pode apontar necessidade de avaliar doença vascular.",
+        "ref": "Diretriz Brasileira de Hipertensão Arterial 2025, capítulos 3–4",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13671149/",
+        "checkedOn": "2026-12-04"
+      }
     }
   ],
   "provenance": {
-    "origin": "MedStudy Hub 3.3, aprofundado com leitura textual dirigida de dois materiais compartilhados. Os limiares diagnósticos e a estratégia inicial desta atualização foram confrontados com a Diretriz Brasileira de Hipertensão Arterial 2025. Revisão clínica independente pendente.",
+    "origin": "Capítulo de Hipertensão ampliado no lote de Cardiologia. Dois materiais do Drive consultados em trechos e confrontados com a DBHA 2025 e o PCDT brasileiro nas informações aplicáveis. Revisão clínica independente pendente.",
     "reviewStatus": "independent-review-pending",
     "acervoConsultado": true,
     "reviewDate": "2026-12-04",
@@ -410,14 +2026,14 @@
         "driveFileId": "1XKUxNyL39JJXKpT-kDLy1GJVkeV4SxiL",
         "title": "Juan Demolinari Ferreira — HAS, Aula Resumo",
         "url": "https://drive.google.com/file/d/1XKUxNyL39JJXKpT-kDLy1GJVkeV4SxiL/view",
-        "scope": "Slides “Diagnóstico” e “Medidas fora do consultório”.",
+        "scope": "Slides de diagnóstico, medidas fora do consultório e classificação.",
         "status": "textual-partial"
       },
       {
         "driveFileId": "14lxJDj1Yu0cjc2HW8LyJtFXG7KDsQ2jk",
         "title": "Bruno Ferraz — Hipertensão Arterial Sistêmica, Parte II: Tratamento, 2026",
         "url": "https://drive.google.com/file/d/14lxJDj1Yu0cjc2HW8LyJtFXG7KDsQ2jk/view",
-        "scope": "Trechos sobre monoterapia, combinação inicial e seleção de classes.",
+        "scope": "Capítulos de intervenções não farmacológicas, tratamento inicial, classes e seguimento.",
         "status": "textual-partial"
       }
     ],
@@ -431,6 +2047,21 @@
         "title": "Diretriz Brasileira de Hipertensão Arterial 2025 — diagnóstico e tratamento, mensagens principais",
         "url": "https://sbn.org.br/conteudos/Diretriz-Brasileira-Hipertensao-Arterial/Diretriz-Brasileira-Hipertensao-Arterial-2025_KitSlide.pdf#page=163",
         "scope": "Escolha entre monoterapia e combinação inicial"
+      },
+      {
+        "title": "Diretriz Brasileira de Hipertensão Arterial 2025, capítulos 3–4",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13671149/",
+        "scope": "Classificação, técnica, medidas fora do consultório, risco e avaliação inicial"
+      },
+      {
+        "title": "Diretriz Brasileira de Hipertensão Arterial 2025, capítulos 5–8",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13671149/",
+        "scope": "Metas, medidas não farmacológicas e tratamento"
+      },
+      {
+        "title": "Diretriz Brasileira de Hipertensão Arterial 2025, capítulos 10–13",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13671149/",
+        "scope": "Subgrupos, hipertensão resistente e emergências"
       }
     ]
   },
@@ -450,6 +2081,40 @@
       "reference": {
         "title": "Diretriz Brasileira de Hipertensão Arterial 2025 — Quadro 3.4, limiares por método",
         "url": "https://sbn.org.br/conteudos/Diretriz-Brasileira-Hipertensao-Arterial/Diretriz-Brasileira-Hipertensao-Arterial-2025_KitSlide.pdf#page=15"
+      }
+    },
+    {
+      "title": "Resistência aparente por técnica e adesão",
+      "presentation": "Homem de 58 anos em uso prescrito de BRA, BCC e diurético tem PA 164/96 mmHg. O manguito disponível é pequeno para o braço, e ele esquece o diurético vários dias por semana. Está estável.",
+      "question": "Qual é a melhor primeira ação?",
+      "options": [
+        "Repetir medida adequada e verificar adesão e PA fora do consultório",
+        "Concluir refratariedade",
+        "Acrescentar um IECA ao BRA",
+        "Internar apenas pelo valor da PA"
+      ],
+      "answer": 0,
+      "explanation": "O caso apresenta duas causas potenciais de pseudorresistência. Reavalie a técnica e o uso real antes de intensificar, além de confirmar o padrão pressórico fora do consultório quando disponível.",
+      "reference": {
+        "title": "Diretriz Brasileira de Hipertensão Arterial 2025, capítulos 10–13",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13671149/"
+      }
+    },
+    {
+      "title": "PA alta com dispneia abrupta",
+      "presentation": "Mulher de 62 anos com PA 224/126 mmHg, dispneia súbita, estertores difusos e hipoxemia. A avaliação é compatível com edema pulmonar agudo.",
+      "question": "Qual interpretação dirige a conduta?",
+      "options": [
+        "Hipertensão mascarada",
+        "Emergência hipertensiva com lesão aguda de órgão-alvo",
+        "Avental branco",
+        "Hipertensão resistente comprovada"
+      ],
+      "answer": 1,
+      "explanation": "A lesão cardiopulmonar aguda em contexto de elevação importante da PA exige manejo urgente monitorado dirigido à síndrome. O valor de PA isolado não explicaria a urgência.",
+      "reference": {
+        "title": "Diretriz Brasileira de Hipertensão Arterial 2025, capítulos 10–13",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13671149/"
       }
     }
   ]

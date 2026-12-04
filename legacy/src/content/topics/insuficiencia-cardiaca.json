@@ -1,0 +1,2137 @@
+{
+  "schemaVersion": 1,
+  "id": "insuficiencia-cardiaca",
+  "legacyIndex": null,
+  "area": "Clínica Médica",
+  "specialty": "Cardiologia",
+  "title": "Insuficiência Cardíaca",
+  "subtitle": "Diagnóstico, fenótipos, terapia crônica e descompensação",
+  "summary": [
+    [
+      "Síndrome, sintomas e pistas de exame",
+      "Insuficiência cardíaca (IC) é uma síndrome clínica decorrente de anormalidade estrutural ou funcional do coração. Sintomas como dispneia, ortopneia, cansaço e edema levam à suspeita. Pressão venosa jugular elevada, refluxo hepatojugular e terceira bulha aumentam a probabilidade no contexto adequado."
+    ],
+    [
+      "Fenótipos pela fração de ejeção",
+      "A Diretriz Brasileira 2026 organiza a IC confirmada em ICFEr, com FEVE inferior a 50%, e ICFEp, com FEVE de pelo menos 50%. A categoria intermediária de 41–49% aparecia em referências anteriores. Em questões, verifique qual diretriz o enunciado adota."
+    ],
+    [
+      "Estágio evolutivo e capacidade funcional",
+      "Estágio A representa risco sem IC estabelecida. Estágio B corresponde à pré-IC, com alteração estrutural, funcional ou de biomarcadores pertinente na ausência de sintomas prévios. Estágio C abrange IC sintomática ou previamente sintomática. Estágio D indica quadro avançado, com sintomas e recorrência apesar do tratamento adequado."
+    ],
+    [
+      "Confirmação e interpretação dos peptídeos",
+      "Comece por história, exame, ECG e exames dirigidos. Em suspeita ambulatorial de IC crônica, BNP abaixo de 35 pg/mL ou NT-proBNP abaixo de 125 pg/mL tornam IC menos provável. Esses limiares não são os mesmos do pronto atendimento. Idade, fibrilação atrial e disfunção renal podem elevar os valores. Obesidade pode atenuá-los."
+    ],
+    [
+      "Causas e diagnósticos diferenciais",
+      "Investigue doença isquêmica, hipertensão, valvopatias, arritmias, álcool ou outros agentes cardiotóxicos e cardiomiopatias. No Brasil, explore história epidemiológica para doença de Chagas quando pertinente. Oriente exames de isquemia, ressonância ou avaliação especializada pela suspeita e pelo efeito esperado na conduta."
+    ],
+    [
+      "Terapia crônica na fração reduzida",
+      "Em pacientes elegíveis com ICFEr estável, a terapia fundamental associa bloqueio do SRAA por INRA, IECA ou BRA conforme o caso, betabloqueador com evidência, antagonista do receptor mineralocorticoide e inibidor de SGLT2. Inicie e ajuste com base em PA, frequência, função renal, potássio e estado volêmico."
+    ],
+    [
+      "Insuficiência cardíaca com fração preservada",
+      "Com o diagnóstico estabelecido, trate a congestão e as comorbidades relevantes, como hipertensão, obesidade, fibrilação atrial, diabetes e DRC. Os iSGLT2 têm papel na redução de eventos de IC em pacientes elegíveis, inclusive sem diabetes."
+    ],
+    [
+      "Segurança e acompanhamento do tratamento",
+      "Ajuste as doses individualmente e organize retorno para titulação, avaliação de sintomas e tolerabilidade. Pressão, frequência, peso, creatinina/TFGe, sódio e potássio ajudam a orientar ajustes. Em antagonistas mineralocorticoides, hiperpotassemia e disfunção renal podem limitar início, manutenção e progressão da dose."
+    ],
+    [
+      "Dispositivos e avaliação especializada",
+      "CDI e terapia de ressincronização têm objetivos diferentes. O CDI reduz risco de morte arrítmica em candidatos selecionados. A ressincronização corrige a dissincronia nos cenários elegíveis, considerando FEVE, sintomas, morfologia do QRS, duração e ritmo."
+    ],
+    [
+      "Descompensação e perfis à beira-leito",
+      "Avalie rapidamente pressão, oxigenação, esforço respiratório, perfusão e congestão. Perfis quentes têm perfusão relativamente preservada, frios têm hipoperfusão. Perfis úmidos têm congestão, secos não têm sinais clínicos principais de congestão. Procure precipitantes como isquemia, arritmia, infecção, crise hipertensiva, valvopatia aguda ou interrupção do tratamento."
+    ],
+    [
+      "Suporte respiratório e reavaliação inicial",
+      "Na descompensação, oxigênio é indicado diante de hipoxemia, como SpO₂ inferior a 90% na diretriz brasileira. Ventilação não invasiva pode ser considerada precocemente no edema pulmonar com desconforto e hipoxemia, desde que a hemodinâmica, a proteção de via aérea e o nível de consciência permitam."
+    ],
+    [
+      "Alta e continuidade do cuidado",
+      "Busque estabilidade clínica e redução da congestão, identifique o precipitante e reconcilie medicamentos. Indique como acompanhar peso e sinais de piora e combine retorno precoce para reavaliar sintomas, função renal, eletrólitos e titulação."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Síndrome, sintomas e pistas de exame",
+      "html": "<p>Insuficiência cardíaca (IC) é uma síndrome clínica decorrente de anormalidade estrutural ou funcional do coração. Sintomas como dispneia, ortopneia, cansaço e edema levam à suspeita. Pressão venosa jugular elevada, refluxo hepatojugular e terceira bulha aumentam a probabilidade no contexto adequado.</p><p>Congestão e hipoperfusão podem coexistir. Congestão decorre de pressões de enchimento elevadas e pode se manifestar no pulmão, nas veias sistêmicas ou em ambos. Hipoperfusão pode aparecer com extremidades frias, oligúria e alteração de consciência.</p>"
+    },
+    {
+      "title": "Fenótipos pela fração de ejeção",
+      "html": "<p>A Diretriz Brasileira 2026 organiza a IC confirmada em ICFEr, com FEVE inferior a 50%, e ICFEp, com FEVE de pelo menos 50%. A categoria intermediária de 41–49% aparecia em referências anteriores. Em questões, verifique qual diretriz o enunciado adota.</p><p>IC com FE melhorada é uma trajetória após redução prévia, a ser interpretada com registros anteriores, tratamento e etiologia. Melhorar a FE não justifica suspender automaticamente o tratamento que a recuperou. Fenótipo e critérios específicos para medicamentos, dispositivos e acesso no SUS são conceitos distintos.</p>"
+    },
+    {
+      "title": "Estágio evolutivo e capacidade funcional",
+      "html": "<p>Estágio A representa risco sem IC estabelecida. Estágio B corresponde à pré-IC, com alteração estrutural, funcional ou de biomarcadores pertinente na ausência de sintomas prévios. Estágio C abrange IC sintomática ou previamente sintomática. Estágio D indica quadro avançado, com sintomas e recorrência apesar do tratamento adequado.</p><p>A escala NYHA mede limitação funcional: I sem limitação habitual, II com limitação leve, III com limitação importante a esforços menores e IV com sintomas no repouso. Ela pode mudar com a evolução clínica.</p>"
+    },
+    {
+      "title": "Confirmação e interpretação dos peptídeos",
+      "html": "<p>Comece por história, exame, ECG e exames dirigidos. Em suspeita ambulatorial de IC crônica, BNP abaixo de 35 pg/mL ou NT-proBNP abaixo de 125 pg/mL tornam IC menos provável. Esses limiares não são os mesmos do pronto atendimento. Idade, fibrilação atrial e disfunção renal podem elevar os valores. Obesidade pode atenuá-los.</p><p>Ecocardiograma transtorácico avalia FEVE, função direita, valvas, estrutura e estimativas de enchimento. Em ICFEp, FE preservada isolada não fecha o diagnóstico. Procure evidência objetiva cardíaca e considere métodos funcionais ou hemodinâmicos quando a dúvida for relevante.</p>"
+    },
+    {
+      "title": "Causas e diagnósticos diferenciais",
+      "html": "<p>Investigue doença isquêmica, hipertensão, valvopatias, arritmias, álcool ou outros agentes cardiotóxicos e cardiomiopatias. No Brasil, explore história epidemiológica para doença de Chagas quando pertinente. Oriente exames de isquemia, ressonância ou avaliação especializada pela suspeita e pelo efeito esperado na conduta.</p><p>Anemia, doença pulmonar, obesidade, doença renal e insuficiência venosa podem gerar sintomas parecidos ou contribuir para o quadro. Estertores isolados, edema de membros inferiores isolado ou peptídeo elevado isolado não confirmam IC.</p>"
+    },
+    {
+      "title": "Terapia crônica na fração reduzida",
+      "html": "<p>Em pacientes elegíveis com ICFEr estável, a terapia fundamental associa bloqueio do SRAA por INRA, IECA ou BRA conforme o caso, betabloqueador com evidência, antagonista do receptor mineralocorticoide e inibidor de SGLT2. Inicie e ajuste com base em PA, frequência, função renal, potássio e estado volêmico.</p><p>Diurético de alça é usado para aliviar a congestão e deve ser ajustado à resposta. Não substitui a terapia fundamental. Evite iniciar ou aumentar betabloqueador durante choque ou hipoperfusão ativa. Em transição de IECA para sacubitril/valsartana, respeite intervalo mínimo de 36 horas da última dose de IECA.</p>"
+    },
+    {
+      "title": "Insuficiência cardíaca com fração preservada",
+      "html": "<p>Com o diagnóstico estabelecido, trate a congestão e as comorbidades relevantes, como hipertensão, obesidade, fibrilação atrial, diabetes e DRC. Os iSGLT2 têm papel na redução de eventos de IC em pacientes elegíveis, inclusive sem diabetes.</p><p>A diretriz de 2026 discute opções adicionais conforme o perfil clínico, incluindo antagonismo mineralocorticoide, com atenção ao potássio e à função renal. Evite aplicar indiscriminadamente as mesmas indicações de todo o esquema usado em FE reduzida.</p>"
+    },
+    {
+      "title": "Segurança e acompanhamento do tratamento",
+      "html": "<p>Ajuste as doses individualmente e organize retorno para titulação, avaliação de sintomas e tolerabilidade. Pressão, frequência, peso, creatinina/TFGe, sódio e potássio ajudam a orientar ajustes. Em antagonistas mineralocorticoides, hiperpotassemia e disfunção renal podem limitar início, manutenção e progressão da dose.</p><p>Inibidores de SGLT2 exigem avaliação volêmica e revisão em doença aguda grave, jejum prolongado ou perioperatório. Os principais pontos de orientação são depleção volêmica, infecção genital e risco raro de cetoacidose, inclusive sem hiperglicemia importante.</p>"
+    },
+    {
+      "title": "Dispositivos e avaliação especializada",
+      "html": "<p>CDI e terapia de ressincronização têm objetivos diferentes. O CDI reduz risco de morte arrítmica em candidatos selecionados. A ressincronização corrige a dissincronia nos cenários elegíveis, considerando FEVE, sintomas, morfologia do QRS, duração e ritmo.</p><p>Um exemplo de perfil a encaminhar para avaliação de ressincronização é FEVE ≤35%, sintomas persistentes após terapia otimizada, ritmo sinusal e bloqueio de ramo esquerdo com QRS ≥150 ms. Pondere etiologia, tempo de tratamento, prognóstico e preferências.</p>"
+    },
+    {
+      "title": "Descompensação e perfis à beira-leito",
+      "html": "<p>Avalie rapidamente pressão, oxigenação, esforço respiratório, perfusão e congestão. Perfis quentes têm perfusão relativamente preservada, frios têm hipoperfusão. Perfis úmidos têm congestão, secos não têm sinais clínicos principais de congestão. Procure precipitantes como isquemia, arritmia, infecção, crise hipertensiva, valvopatia aguda ou interrupção do tratamento.</p><p>O perfil quente e úmido favorece descongestão com diurético de alça, geralmente IV quando hospitalar. Edema pulmonar hipertensivo pode exigir suporte ventilatório e vasodilatação selecionada se a pressão permitir. Hipoperfusão com hipotensão e disfunção orgânica exige avaliação urgente de choque e tratamento monitorado.</p>"
+    },
+    {
+      "title": "Suporte respiratório e reavaliação inicial",
+      "html": "<p>Na descompensação, oxigênio é indicado diante de hipoxemia, como SpO₂ inferior a 90% na diretriz brasileira. Ventilação não invasiva pode ser considerada precocemente no edema pulmonar com desconforto e hipoxemia, desde que a hemodinâmica, a proteção de via aérea e o nível de consciência permitam.</p><p>Monitore sintomas, sinais vitais, diurese e eletrólitos após intervenções. Piora ventilatória apesar de suporte, fadiga, perda de proteção da via aérea ou instabilidade requerem escalonamento urgente em ambiente apropriado.</p>"
+    },
+    {
+      "title": "Alta e continuidade do cuidado",
+      "html": "<p>Busque estabilidade clínica e redução da congestão, identifique o precipitante e reconcilie medicamentos. Indique como acompanhar peso e sinais de piora e combine retorno precoce para reavaliar sintomas, função renal, eletrólitos e titulação.</p><p>Atividade física apropriada, reabilitação cardíaca quando indicada, vacinação conforme o calendário aplicável e educação para adesão complementam o cuidado. Deficiência de ferro é uma comorbidade relevante a investigar quando indicada; a reposição exige seleção do paciente e da formulação.</p>"
+    }
+  ],
+  "drugs": [
+    [
+      "Sacubitril/valsartana",
+      "INRA (ARNI)",
+      "24/26 mg VO 2x/dia como início em paciente elegível selecionado. Titular até 97/103 mg 2x/dia se tolerado.",
+      "Contínuo",
+      "Monitorar PA, creatinina e K. Aguardar pelo menos 36 horas após IECA. Conferir antecedente de angioedema."
+    ],
+    [
+      "Enalapril",
+      "IECA",
+      "2,5 mg VO 2x/dia como início de referência. Alvo de 10–20 mg 2x/dia conforme tolerância.",
+      "Contínuo",
+      "Alternativa quando INRA não for indicado ou viável. Monitorar PA, TFGe e K. Evitar na gestação."
+    ],
+    [
+      "Bisoprolol",
+      "Betabloqueador",
+      "1,25 mg VO 1x/dia no paciente estável, até 10 mg 1x/dia se tolerado.",
+      "Contínuo",
+      "Iniciar em estabilidade, monitorar bradicardia, hipotensão e sinais de congestão."
+    ],
+    [
+      "Succinato de metoprolol",
+      "Betabloqueador de liberação prolongada",
+      "25 mg VO 1x/dia como referência no Quadro 6.1. Alvo 200 mg 1x/dia se tolerado.",
+      "Contínuo",
+      "Ajuste individual conforme estabilidade e frequência. Diferenciar do tartarato."
+    ],
+    [
+      "Espironolactona",
+      "Antagonista mineralocorticoide",
+      "25 mg VO 1x/dia como referência inicial em elegíveis. Titular conforme função renal e potássio.",
+      "Contínuo",
+      "Controle laboratorial na introdução, após ajustes e periodicamente."
+    ],
+    [
+      "Dapagliflozina",
+      "iSGLT2",
+      "10 mg VO 1x/dia em elegíveis, sem titulação de rotina para IC.",
+      "Contínuo",
+      "Rever volume, função renal, contexto de jejum prolongado e doença aguda."
+    ],
+    [
+      "Empagliflozina",
+      "iSGLT2",
+      "10 mg VO 1x/dia em elegíveis, sem titulação de rotina para IC.",
+      "Contínuo",
+      "Monitorar tolerabilidade, volume e função renal. Não usar junto a outro iSGLT2."
+    ],
+    [
+      "Furosemida",
+      "Diurético de alça",
+      "Na descompensação hospitalar hipervolêmica sem uso prévio, referência de 20–40 mg IV em bólus inicial. Ajustar à exposição prévia, à perfusão, à função renal e à resposta precoce.",
+      "Conforme congestão e resposta",
+      "Monitorar diurese, peso, PA, creatinina, sódio e potássio. Ajustar após atingir euvolemia."
+    ]
+  ],
+  "notes": "As doses VO são referências didáticas para adultos, em cenários especificados. Titule com acompanhamento clínico, laboratorial e hemodinâmico. A classificação por FEVE segue a diretriz brasileira de 2026. Critérios terapêuticos e de acesso no SUS devem ser consultados no PCDT.",
+  "references": [
+    {
+      "title": "Diretriz Brasileira de Insuficiência Cardíaca 2026, capítulos 2–3",
+      "url": "https://journals.cardiol.br/wp-content/uploads/articles_xml/0066-782x-abc-123-10-e20260830/0066-782x-abc-123-10-e20260830.pdf#page=12"
+    },
+    {
+      "title": "Diretriz Brasileira de Insuficiência Cardíaca 2026, capítulo 6",
+      "url": "https://journals.cardiol.br/wp-content/uploads/articles_xml/0066-782x-abc-123-10-e20260830/0066-782x-abc-123-10-e20260830.pdf#page=27"
+    },
+    {
+      "title": "Diretriz Brasileira de Insuficiência Cardíaca 2026, seção 6.2",
+      "url": "https://journals.cardiol.br/wp-content/uploads/articles_xml/0066-782x-abc-123-10-e20260830/0066-782x-abc-123-10-e20260830.pdf#page=49"
+    },
+    {
+      "title": "Diretriz Brasileira de Insuficiência Cardíaca 2026, capítulo 7",
+      "url": "https://journals.cardiol.br/wp-content/uploads/articles_xml/0066-782x-abc-123-10-e20260830/0066-782x-abc-123-10-e20260830.pdf#page=61"
+    },
+    {
+      "title": "PCDT da insuficiência cardíaca com fração de ejeção reduzida — Ministério da Saúde",
+      "url": "https://www.gov.br/saude/pt-br/assuntos/pcdt/i/insuficiencia-cardiaca-com-fracao-de-ejecao-reduzida/view"
+    },
+    {
+      "title": "Bruno Ferraz — Insuficiência Cardíaca, parte 1, 2023",
+      "url": "https://drive.google.com/file/d/1IiuJN_f1iqM6am4Gb1debNtJN6YEYSBy/view"
+    },
+    {
+      "title": "Juan Demolinari — Insuficiência Cardíaca, parte 2, 2023",
+      "url": "https://drive.google.com/file/d/1EMOHl-OEB2WJ6tSJBLXgwUTSqzvG2_zZ/view"
+    },
+    {
+      "title": "Bruno Ferraz — Insuficiência Cardíaca Aguda, 2023",
+      "url": "https://drive.google.com/file/d/1gcvQ34DBP8ZJ1u3sK1dU5-iqHQRIdLi7/view"
+    }
+  ],
+  "case": {
+    "title": "ECG e ecocardiograma após suspeita ambulatorial",
+    "presentation": "Adulto com dispneia aos esforços, turgência jugular, NT-proBNP de 980 pg/mL e ecocardiograma mostrando FEVE 44% com disfunção ventricular. A avaliação é compatível com IC.",
+    "question": "Como classificar o fenótipo pela diretriz brasileira de 2026?",
+    "options": [
+      "ICFEr",
+      "ICFEp",
+      "Pré-IC assintomática",
+      "Ausência de IC"
+    ],
+    "answer": 0,
+    "explanation": "A síndrome foi confirmada clinicamente e a FEVE é inferior a 50%. A diretriz brasileira de 2026 inclui a antiga faixa intermediária no fenótipo de FE reduzida.",
+    "reference": {
+      "title": "Diretriz Brasileira de Insuficiência Cardíaca 2026, capítulos 2–3",
+      "url": "https://journals.cardiol.br/wp-content/uploads/articles_xml/0066-782x-abc-123-10-e20260830/0066-782x-abc-123-10-e20260830.pdf#page=12"
+    }
+  },
+  "additionalCases": [
+    {
+      "title": "Descompensação congestiva com perfusão preservada",
+      "presentation": "Paciente com IC conhecida, edema progressivo, ortopneia e turgência jugular. PA 132/82 mmHg, extremidades quentes e consciência normal.",
+      "question": "Qual combinação entre perfil e princípio inicial é mais apropriada?",
+      "options": [
+        "Frio e seco, volume empírico",
+        "Quente e úmido, descongestão monitorada",
+        "Frio e úmido, iniciar betabloqueador em alta dose",
+        "Quente e seco, ignorar turgência jugular"
+      ],
+      "answer": 1,
+      "explanation": "Os sinais de congestão com perfusão periférica preservada caracterizam perfil quente e úmido. Avalie o precipitante e a resposta ao diurético com monitorização da função renal, eletrólitos e diurese.",
+      "reference": {
+        "title": "Diretriz Brasileira de Insuficiência Cardíaca 2026, capítulo 7",
+        "url": "https://journals.cardiol.br/wp-content/uploads/articles_xml/0066-782x-abc-123-10-e20260830/0066-782x-abc-123-10-e20260830.pdf#page=61"
+      }
+    },
+    {
+      "title": "Dispneia em paciente com FE preservada",
+      "presentation": "Mulher com obesidade, hipertensão e dispneia aos esforços apresenta FEVE 60%. Os achados de repouso iniciais são inconclusivos e a limitação persiste.",
+      "question": "Qual é o princípio diagnóstico?",
+      "options": [
+        "A FEVE confirma ICFEp",
+        "Excluir IC porque a FEVE está preservada",
+        "Buscar evidência objetiva de alterações cardíacas e considerar avaliação funcional quando persistir dúvida",
+        "Iniciar inotrópico para confirmar resposta"
+      ],
+      "answer": 2,
+      "explanation": "A FEVE identifica o fenótipo após confirmar a síndrome. Se a avaliação em repouso for inconclusiva, a probabilidade clínica orienta exames funcionais ou hemodinâmicos selecionados e investigação de diagnósticos alternativos.",
+      "reference": {
+        "title": "Diretriz Brasileira de Insuficiência Cardíaca 2026, seção 6.2",
+        "url": "https://journals.cardiol.br/wp-content/uploads/articles_xml/0066-782x-abc-123-10-e20260830/0066-782x-abc-123-10-e20260830.pdf#page=49"
+      }
+    },
+    {
+      "title": "Transição do IECA para INRA",
+      "presentation": "Paciente estável com ICFEr tem proposta de trocar enalapril por sacubitril/valsartana. Está apto após avaliação clínica e laboratorial.",
+      "question": "Qual medida evita a superposição de risco?",
+      "options": [
+        "Dar os dois simultaneamente no primeiro dia",
+        "Respeitar ao menos 36 horas após a última dose de enalapril",
+        "Trocar imediatamente porque o novo comprimido também contém valsartana",
+        "Fazer intervalo de seis horas apenas"
+      ],
+      "answer": 1,
+      "explanation": "O período de pelo menos 36 horas entre IECA e INRA reduz o risco de angioedema. Reavalie PA, função renal e potássio após a mudança.",
+      "reference": {
+        "title": "Diretriz Brasileira de Insuficiência Cardíaca 2026, capítulo 6",
+        "url": "https://journals.cardiol.br/wp-content/uploads/articles_xml/0066-782x-abc-123-10-e20260830/0066-782x-abc-123-10-e20260830.pdf#page=27"
+      }
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "insuficiencia-cardiaca:f001",
+      "question": "Qual o corte para os dois fenótipos na diretriz brasileira de IC de 2026?",
+      "answer": "ICFEr com FEVE <50% e ICFEp com FEVE ≥50%, após confirmar a síndrome."
+    },
+    {
+      "id": "insuficiencia-cardiaca:f002",
+      "question": "Quais as duas dimensões do perfil hemodinâmico à beira-leito?",
+      "answer": "Congestão (úmido ou seco) e perfusão (quente ou frio)."
+    },
+    {
+      "id": "insuficiencia-cardiaca:f003",
+      "question": "Quais grupos compõem a terapia fundamental da ICFEr em elegíveis?",
+      "answer": "Bloqueio do SRAA, betabloqueador com evidência, antagonista mineralocorticoide e iSGLT2."
+    },
+    {
+      "id": "insuficiencia-cardiaca:f004",
+      "question": "Qual a finalidade principal do diurético de alça na IC?",
+      "answer": "Aliviar congestão. Titular à menor dose eficaz compatível com euvolemia."
+    },
+    {
+      "id": "insuficiencia-cardiaca:f005",
+      "question": "Qual o intervalo mínimo na troca de IECA por INRA?",
+      "answer": "36 horas da última dose do IECA, para reduzir o risco de angioedema."
+    },
+    {
+      "id": "insuficiencia-cardiaca:f006",
+      "question": "Quais os pontos de corte ambulatoriais que tornam IC improvável?",
+      "answer": "BNP <35 pg/mL ou NT-proBNP <125 pg/mL, com interpretação clínica."
+    },
+    {
+      "id": "insuficiencia-cardiaca:f007",
+      "question": "O que é NYHA IV?",
+      "answer": "Sintomas de insuficiência cardíaca em repouso."
+    },
+    {
+      "id": "insuficiencia-cardiaca:f008",
+      "question": "FE melhorada autoriza suspender a terapia de base?",
+      "answer": "Não automaticamente. A melhora pode representar remissão e a retirada pode provocar recaída."
+    },
+    {
+      "id": "insuficiencia-cardiaca:f009",
+      "question": "O que esperar de BNP em obesidade?",
+      "answer": "Pode estar mais baixo, exigindo integração com clínica e imagem."
+    },
+    {
+      "id": "insuficiencia-cardiaca:f010",
+      "question": "Quando se reavalia creatinina e potássio com antagonista mineralocorticoide?",
+      "answer": "No início, após ajustes e periodicamente, com intensidade adaptada ao risco."
+    },
+    {
+      "id": "insuficiencia-cardiaca:f011",
+      "question": "O que falta para diagnosticar ICFEp além de FE ≥50%?",
+      "answer": "Síndrome clínica com evidência objetiva de anormalidade cardíaca relevante ou elevação de pressões de enchimento."
+    },
+    {
+      "id": "insuficiencia-cardiaca:f012",
+      "question": "Qual o foco após a alta na descompensação?",
+      "answer": "Detectar recongestão cedo, confirmar adesão, revisar exames e reavaliar a titulação."
+    }
+  ],
+  "questions": [
+    {
+      "id": "insuficiencia-cardiaca:q001",
+      "stem": "Qual é a primeira definição que deve ser buscada na investigação de insuficiência cardíaca?",
+      "options": [
+        "Qualquer disfunção renal isolada",
+        "A presença de edema periférico isolado",
+        "Qualquer FEVE inferior a 60%, mesmo sem sintomas prévios",
+        "Uma síndrome clínica associada a anormalidade cardíaca"
+      ],
+      "answer": 3,
+      "explanation": "A investigação integra sintomas, sinais e evidência objetiva de disfunção ou alteração estrutural.",
+      "difficulty": "Fácil",
+      "review": "editorial",
+      "editorial": {
+        "level": "Fácil",
+        "stem": "Qual é a primeira definição que deve ser buscada na investigação de insuficiência cardíaca?",
+        "options": [
+          "Qualquer disfunção renal isolada",
+          "A presença de edema periférico isolado",
+          "Qualquer FEVE inferior a 60%, mesmo sem sintomas prévios",
+          "Uma síndrome clínica associada a anormalidade cardíaca"
+        ],
+        "answer": 3,
+        "why": [
+          "A função renal pode influenciar sintomas, mas não define a síndrome cardíaca.",
+          "Edema tem várias causas e exige contexto clínico.",
+          "Disfunção assintomática pode ser pré-IC; a faixa de FEVE isolada não define a síndrome.",
+          "A investigação integra sintomas, sinais e evidência objetiva de disfunção ou alteração estrutural."
+        ],
+        "key": "A investigação integra sintomas, sinais e evidência objetiva de disfunção ou alteração estrutural.",
+        "ref": "Diretriz Brasileira de Insuficiência Cardíaca 2026, capítulos 2–3",
+        "url": "https://journals.cardiol.br/wp-content/uploads/articles_xml/0066-782x-abc-123-10-e20260830/0066-782x-abc-123-10-e20260830.pdf#page=12",
+        "checkedOn": "2026-12-04"
+      }
+    },
+    {
+      "id": "insuficiencia-cardiaca:q002",
+      "stem": "Qual sintoma corresponde à ortopneia?",
+      "options": [
+        "Dor torácica ao inspirar",
+        "Fadiga isolada após tomar medicamento",
+        "Dispneia em decúbito que melhora ao sentar",
+        "Sensação de palpitação ao permanecer em pé"
+      ],
+      "answer": 2,
+      "explanation": "A posição horizontal pode intensificar congestão e desconforto respiratório.",
+      "difficulty": "Fácil",
+      "review": "editorial",
+      "editorial": {
+        "level": "Fácil",
+        "stem": "Qual sintoma corresponde à ortopneia?",
+        "options": [
+          "Dor torácica ao inspirar",
+          "Fadiga isolada após tomar medicamento",
+          "Dispneia em decúbito que melhora ao sentar",
+          "Sensação de palpitação ao permanecer em pé"
+        ],
+        "answer": 2,
+        "why": [
+          "Essa é uma característica de dor pleurítica.",
+          "Fadiga não define relação com a posição de deitar.",
+          "A posição horizontal pode intensificar congestão e desconforto respiratório.",
+          "Palpitação de pé não corresponde a dispneia em decúbito."
+        ],
+        "key": "A posição horizontal pode intensificar congestão e desconforto respiratório.",
+        "ref": "Diretriz Brasileira de Insuficiência Cardíaca 2026, capítulos 2–3",
+        "url": "https://journals.cardiol.br/wp-content/uploads/articles_xml/0066-782x-abc-123-10-e20260830/0066-782x-abc-123-10-e20260830.pdf#page=12",
+        "checkedOn": "2026-12-04"
+      }
+    },
+    {
+      "id": "insuficiencia-cardiaca:q003",
+      "stem": "Qual achado de exame sugere elevação da pressão venosa sistêmica?",
+      "options": [
+        "Miose bilateral",
+        "Turgência jugular",
+        "Pele descamativa isolada",
+        "Sopro carotídeo isolado"
+      ],
+      "answer": 1,
+      "explanation": "A jugular elevada apoia congestão sistêmica no contexto correto.",
+      "difficulty": "Fácil",
+      "review": "editorial",
+      "editorial": {
+        "level": "Fácil",
+        "stem": "Qual achado de exame sugere elevação da pressão venosa sistêmica?",
+        "options": [
+          "Miose bilateral",
+          "Turgência jugular",
+          "Pele descamativa isolada",
+          "Sopro carotídeo isolado"
+        ],
+        "answer": 1,
+        "why": [
+          "Não é marcador habitual da pressão venosa central.",
+          "A jugular elevada apoia congestão sistêmica no contexto correto.",
+          "Não indica congestão venosa.",
+          "Pode refletir doença arterial, não pressão venosa sistêmica."
+        ],
+        "key": "A jugular elevada apoia congestão sistêmica no contexto correto.",
+        "ref": "Diretriz Brasileira de Insuficiência Cardíaca 2026, capítulos 2–3",
+        "url": "https://journals.cardiol.br/wp-content/uploads/articles_xml/0066-782x-abc-123-10-e20260830/0066-782x-abc-123-10-e20260830.pdf#page=12",
+        "checkedOn": "2026-12-04"
+      }
+    },
+    {
+      "id": "insuficiencia-cardiaca:q004",
+      "stem": "Que exame é central para avaliar função ventricular e valvas em suspeita de IC?",
+      "options": [
+        "Doppler venoso de membros inferiores",
+        "Ecocardiograma transtorácico",
+        "Prova de função pulmonar isolada",
+        "Urina tipo 1"
+      ],
+      "answer": 1,
+      "explanation": "Mostra FEVE, estrutura e função dos ventrículos e alterações valvares.",
+      "difficulty": "Fácil",
+      "review": "editorial",
+      "editorial": {
+        "level": "Fácil",
+        "stem": "Que exame é central para avaliar função ventricular e valvas em suspeita de IC?",
+        "options": [
+          "Doppler venoso de membros inferiores",
+          "Ecocardiograma transtorácico",
+          "Prova de função pulmonar isolada",
+          "Urina tipo 1"
+        ],
+        "answer": 1,
+        "why": [
+          "Investiga o sistema venoso regional, sem medir FEVE.",
+          "Mostra FEVE, estrutura e função dos ventrículos e alterações valvares.",
+          "Pode investigar dispneia pulmonar, mas não caracteriza função ventricular.",
+          "É útil em situações específicas, sem avaliar valvas ou ventrículos."
+        ],
+        "key": "Mostra FEVE, estrutura e função dos ventrículos e alterações valvares.",
+        "ref": "Diretriz Brasileira de Insuficiência Cardíaca 2026, capítulos 2–3",
+        "url": "https://journals.cardiol.br/wp-content/uploads/articles_xml/0066-782x-abc-123-10-e20260830/0066-782x-abc-123-10-e20260830.pdf#page=12",
+        "checkedOn": "2026-12-04"
+      }
+    },
+    {
+      "id": "insuficiencia-cardiaca:q005",
+      "stem": "Qual é o ponto de corte para ICFEp na diretriz brasileira de 2026, com síndrome já confirmada?",
+      "options": [
+        "FEVE ≥50%",
+        "FEVE ≥35%",
+        "FEVE ≥40%",
+        "FEVE ≥60%"
+      ],
+      "answer": 0,
+      "explanation": "A diretriz brasileira de 2026 mantém 50% como limite inferior da FE preservada.",
+      "difficulty": "Fácil",
+      "review": "editorial",
+      "editorial": {
+        "level": "Fácil",
+        "stem": "Qual é o ponto de corte para ICFEp na diretriz brasileira de 2026, com síndrome já confirmada?",
+        "options": [
+          "FEVE ≥50%",
+          "FEVE ≥35%",
+          "FEVE ≥40%",
+          "FEVE ≥60%"
+        ],
+        "answer": 0,
+        "why": [
+          "A diretriz brasileira de 2026 mantém 50% como limite inferior da FE preservada.",
+          "35% entra em critérios de algumas intervenções e não define esse fenótipo.",
+          "A faixa de 40 a 49% está dentro da FE reduzida pela referência solicitada.",
+          "Esse limiar excluiria parte dos pacientes com ICFEp."
+        ],
+        "key": "A diretriz brasileira de 2026 mantém 50% como limite inferior da FE preservada.",
+        "ref": "Diretriz Brasileira de Insuficiência Cardíaca 2026, capítulos 2–3",
+        "url": "https://journals.cardiol.br/wp-content/uploads/articles_xml/0066-782x-abc-123-10-e20260830/0066-782x-abc-123-10-e20260830.pdf#page=12",
+        "checkedOn": "2026-12-04"
+      }
+    },
+    {
+      "id": "insuficiencia-cardiaca:q006",
+      "stem": "O que caracteriza NYHA IV?",
+      "options": [
+        "Limitação somente em atividade intensa",
+        "Alteração estrutural sem sintomas ou limitações",
+        "FEVE menor que 40% independentemente dos sintomas",
+        "Sintomas em repouso atribuídos à IC"
+      ],
+      "answer": 3,
+      "explanation": "É a maior limitação sintomática na classe funcional NYHA.",
+      "difficulty": "Fácil",
+      "review": "editorial",
+      "editorial": {
+        "level": "Fácil",
+        "stem": "O que caracteriza NYHA IV?",
+        "options": [
+          "Limitação somente em atividade intensa",
+          "Alteração estrutural sem sintomas ou limitações",
+          "FEVE menor que 40% independentemente dos sintomas",
+          "Sintomas em repouso atribuídos à IC"
+        ],
+        "answer": 3,
+        "why": [
+          "Sintomas em esforço intenso não definem a classe IV.",
+          "Nesse cenário não se presume a maior limitação funcional.",
+          "NYHA classifica limitação, não FEVE.",
+          "É a maior limitação sintomática na classe funcional NYHA."
+        ],
+        "key": "É a maior limitação sintomática na classe funcional NYHA.",
+        "ref": "Diretriz Brasileira de Insuficiência Cardíaca 2026, capítulos 2–3",
+        "url": "https://journals.cardiol.br/wp-content/uploads/articles_xml/0066-782x-abc-123-10-e20260830/0066-782x-abc-123-10-e20260830.pdf#page=12",
+        "checkedOn": "2026-12-04"
+      }
+    },
+    {
+      "id": "insuficiencia-cardiaca:q007",
+      "stem": "Qual descrição corresponde ao estágio A de IC?",
+      "options": [
+        "IC avançada com sintomas refratários",
+        "IC sintomática já confirmada",
+        "Risco para IC sem alterações cardíacas estabelecidas ou sintomas",
+        "Pré-IC por alteração estrutural sem sintomas"
+      ],
+      "answer": 2,
+      "explanation": "É o estágio em que o foco é prevenir progressão a partir de fatores de risco.",
+      "difficulty": "Fácil",
+      "review": "editorial",
+      "editorial": {
+        "level": "Fácil",
+        "stem": "Qual descrição corresponde ao estágio A de IC?",
+        "options": [
+          "IC avançada com sintomas refratários",
+          "IC sintomática já confirmada",
+          "Risco para IC sem alterações cardíacas estabelecidas ou sintomas",
+          "Pré-IC por alteração estrutural sem sintomas"
+        ],
+        "answer": 2,
+        "why": [
+          "Essa descrição é compatível com estágio D.",
+          "Sintomas atuais ou prévios se relacionam ao estágio C ou D.",
+          "É o estágio em que o foco é prevenir progressão a partir de fatores de risco.",
+          "Esse padrão corresponde ao estágio B."
+        ],
+        "key": "É o estágio em que o foco é prevenir progressão a partir de fatores de risco.",
+        "ref": "Diretriz Brasileira de Insuficiência Cardíaca 2026, capítulos 2–3",
+        "url": "https://journals.cardiol.br/wp-content/uploads/articles_xml/0066-782x-abc-123-10-e20260830/0066-782x-abc-123-10-e20260830.pdf#page=12",
+        "checkedOn": "2026-12-04"
+      }
+    },
+    {
+      "id": "insuficiencia-cardiaca:q008",
+      "stem": "Qual o papel habitual da furosemida na IC com retenção de líquido?",
+      "options": [
+        "Substituir as demais classes fundamentais",
+        "Tratar diretamente bloqueio de ramo esquerdo",
+        "Aliviar a congestão",
+        "Confirmar a origem de toda dispneia"
+      ],
+      "answer": 2,
+      "explanation": "O diurético de alça promove natriurese e ajuda a melhorar sintomas congestivos.",
+      "difficulty": "Fácil",
+      "review": "editorial",
+      "editorial": {
+        "level": "Fácil",
+        "stem": "Qual o papel habitual da furosemida na IC com retenção de líquido?",
+        "options": [
+          "Substituir as demais classes fundamentais",
+          "Tratar diretamente bloqueio de ramo esquerdo",
+          "Aliviar a congestão",
+          "Confirmar a origem de toda dispneia"
+        ],
+        "answer": 2,
+        "why": [
+          "A descongestão não substitui a terapia modificadora da doença.",
+          "Disfunção de condução exige avaliação própria.",
+          "O diurético de alça promove natriurese e ajuda a melhorar sintomas congestivos.",
+          "Resposta ao diurético deve ser interpretada com outros dados."
+        ],
+        "key": "O diurético de alça promove natriurese e ajuda a melhorar sintomas congestivos.",
+        "ref": "Diretriz Brasileira de Insuficiência Cardíaca 2026, capítulo 6",
+        "url": "https://journals.cardiol.br/wp-content/uploads/articles_xml/0066-782x-abc-123-10-e20260830/0066-782x-abc-123-10-e20260830.pdf#page=27",
+        "checkedOn": "2026-12-04"
+      }
+    },
+    {
+      "id": "insuficiencia-cardiaca:q009",
+      "stem": "Dapagliflozina pertence a qual classe?",
+      "options": [
+        "Betabloqueador",
+        "Inibidor de SGLT2",
+        "Antagonista de mineralocorticoide",
+        "Inibidor da neprilisina isolado"
+      ],
+      "answer": 1,
+      "explanation": "A dapagliflozina é da classe dos inibidores do cotransportador de sódio-glicose 2.",
+      "difficulty": "Fácil",
+      "review": "editorial",
+      "editorial": {
+        "level": "Fácil",
+        "stem": "Dapagliflozina pertence a qual classe?",
+        "options": [
+          "Betabloqueador",
+          "Inibidor de SGLT2",
+          "Antagonista de mineralocorticoide",
+          "Inibidor da neprilisina isolado"
+        ],
+        "answer": 1,
+        "why": [
+          "Exemplos são bisoprolol e carvedilol.",
+          "A dapagliflozina é da classe dos inibidores do cotransportador de sódio-glicose 2.",
+          "Espironolactona é um exemplo desse grupo.",
+          "Sacubitril compõe uma associação com valsartana, diferente da dapagliflozina."
+        ],
+        "key": "A dapagliflozina é da classe dos inibidores do cotransportador de sódio-glicose 2.",
+        "ref": "Diretriz Brasileira de Insuficiência Cardíaca 2026, capítulo 6",
+        "url": "https://journals.cardiol.br/wp-content/uploads/articles_xml/0066-782x-abc-123-10-e20260830/0066-782x-abc-123-10-e20260830.pdf#page=27",
+        "checkedOn": "2026-12-04"
+      }
+    },
+    {
+      "id": "insuficiencia-cardiaca:q010",
+      "stem": "Qual combinação descreve um paciente quente e úmido?",
+      "options": [
+        "Perfusão preservada e congestão",
+        "Hipoperfusão sem congestão",
+        "Perfusão preservada sem congestão",
+        "Hipoperfusão com congestão"
+      ],
+      "answer": 0,
+      "explanation": "Quente se refere à perfusão clínica e úmido à congestão.",
+      "difficulty": "Fácil",
+      "review": "editorial",
+      "editorial": {
+        "level": "Fácil",
+        "stem": "Qual combinação descreve um paciente quente e úmido?",
+        "options": [
+          "Perfusão preservada e congestão",
+          "Hipoperfusão sem congestão",
+          "Perfusão preservada sem congestão",
+          "Hipoperfusão com congestão"
+        ],
+        "answer": 0,
+        "why": [
+          "Quente se refere à perfusão clínica e úmido à congestão.",
+          "Esse é o perfil frio e seco.",
+          "Esse é o perfil quente e seco.",
+          "Esse é o perfil frio e úmido."
+        ],
+        "key": "Quente se refere à perfusão clínica e úmido à congestão.",
+        "ref": "Diretriz Brasileira de Insuficiência Cardíaca 2026, capítulo 7",
+        "url": "https://journals.cardiol.br/wp-content/uploads/articles_xml/0066-782x-abc-123-10-e20260830/0066-782x-abc-123-10-e20260830.pdf#page=61",
+        "checkedOn": "2026-12-04"
+      }
+    },
+    {
+      "id": "insuficiencia-cardiaca:q011",
+      "stem": "Que parâmetro se deve monitorar especialmente com espironolactona?",
+      "options": [
+        "Troponina como parâmetro rotineiro de toxicidade",
+        "Hemoglobina glicada após cada titulação",
+        "Perfil lipídico semanal por risco de acúmulo de espironolactona",
+        "Potássio sérico"
+      ],
+      "answer": 3,
+      "explanation": "O bloqueio mineralocorticoide pode elevar o potássio, sobretudo na disfunção renal.",
+      "difficulty": "Fácil",
+      "review": "editorial",
+      "editorial": {
+        "level": "Fácil",
+        "stem": "Que parâmetro se deve monitorar especialmente com espironolactona?",
+        "options": [
+          "Troponina como parâmetro rotineiro de toxicidade",
+          "Hemoglobina glicada após cada titulação",
+          "Perfil lipídico semanal por risco de acúmulo de espironolactona",
+          "Potássio sérico"
+        ],
+        "answer": 3,
+        "why": [
+          "A troponina é útil quando há suspeita de lesão miocárdica, mas não monitora o risco eletrolítico típico do fármaco.",
+          "A hemoglobina glicada informa o controle glicêmico, não o risco de hiperpotassemia.",
+          "O perfil lipídico não mede a toxicidade que limita essa prescrição.",
+          "O bloqueio mineralocorticoide pode elevar o potássio, sobretudo na disfunção renal."
+        ],
+        "key": "O bloqueio mineralocorticoide pode elevar o potássio, sobretudo na disfunção renal.",
+        "ref": "Diretriz Brasileira de Insuficiência Cardíaca 2026, capítulo 6",
+        "url": "https://journals.cardiol.br/wp-content/uploads/articles_xml/0066-782x-abc-123-10-e20260830/0066-782x-abc-123-10-e20260830.pdf#page=27",
+        "checkedOn": "2026-12-04"
+      }
+    },
+    {
+      "id": "insuficiencia-cardiaca:q012",
+      "stem": "Qual sinal de acompanhamento pode alertar para retenção hídrica ao longo de dias?",
+      "options": [
+        "Queda persistente do peso sem outros sintomas",
+        "Mudança de uma classe de NYHA em uma resposta isolada",
+        "Aumento isolado da frequência com febre",
+        "Aumento recente do peso com edema"
+      ],
+      "answer": 3,
+      "explanation": "O padrão de ganho rápido de peso e edema pode sinalizar congestão e deve ser contextualizado.",
+      "difficulty": "Fácil",
+      "review": "editorial",
+      "editorial": {
+        "level": "Fácil",
+        "stem": "Qual sinal de acompanhamento pode alertar para retenção hídrica ao longo de dias?",
+        "options": [
+          "Queda persistente do peso sem outros sintomas",
+          "Mudança de uma classe de NYHA em uma resposta isolada",
+          "Aumento isolado da frequência com febre",
+          "Aumento recente do peso com edema"
+        ],
+        "answer": 3,
+        "why": [
+          "Em geral pede investigação nutricional ou de perdas, sem sugerir retenção do mesmo modo.",
+          "A classe isolada pode variar por outras limitações e não mede diretamente retenção hídrica.",
+          "Pode apontar uma infecção precipitante, mas não informa volume acumulado sem outros sinais.",
+          "O padrão de ganho rápido de peso e edema pode sinalizar congestão e deve ser contextualizado."
+        ],
+        "key": "O padrão de ganho rápido de peso e edema pode sinalizar congestão e deve ser contextualizado.",
+        "ref": "Diretriz Brasileira de Insuficiência Cardíaca 2026, capítulo 7",
+        "url": "https://journals.cardiol.br/wp-content/uploads/articles_xml/0066-782x-abc-123-10-e20260830/0066-782x-abc-123-10-e20260830.pdf#page=61",
+        "checkedOn": "2026-12-04"
+      }
+    },
+    {
+      "id": "insuficiencia-cardiaca:q013",
+      "stem": "Adulto com síndrome de IC confirmada e FEVE 45%. Qual fenótipo na DBIC 2026?",
+      "options": [
+        "ICFEp",
+        "Categoria intermediária obrigatória na DBIC 2026",
+        "ICFEr",
+        "Pré-IC, porque a FEVE supera 40%"
+      ],
+      "answer": 2,
+      "explanation": "A faixa antiga de 41–49% foi incluída no fenótipo de FE reduzida pela referência de 2026.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Adulto com síndrome de IC confirmada e FEVE 45%. Qual fenótipo na DBIC 2026?",
+        "options": [
+          "ICFEp",
+          "Categoria intermediária obrigatória na DBIC 2026",
+          "ICFEr",
+          "Pré-IC, porque a FEVE supera 40%"
+        ],
+        "answer": 2,
+        "why": [
+          "A DBIC 2026 usa FEVE ≥50% para o fenótipo preservado.",
+          "Essa categoria era usada em diretrizes anteriores.",
+          "A faixa antiga de 41–49% foi incluída no fenótipo de FE reduzida pela referência de 2026.",
+          "Pré-IC se refere a estágio sem sintomas prévios, não a esse corte."
+        ],
+        "key": "A faixa antiga de 41–49% foi incluída no fenótipo de FE reduzida pela referência de 2026.",
+        "ref": "Diretriz Brasileira de Insuficiência Cardíaca 2026, capítulos 2–3",
+        "url": "https://journals.cardiol.br/wp-content/uploads/articles_xml/0066-782x-abc-123-10-e20260830/0066-782x-abc-123-10-e20260830.pdf#page=12",
+        "checkedOn": "2026-12-04"
+      }
+    },
+    {
+      "id": "insuficiencia-cardiaca:q014",
+      "stem": "Paciente teve IC sintomática e FEVE reduzida. Após tratamento recuperou a FEVE e está sem sintomas. Que princípio adotar?",
+      "options": [
+        "Suspender automaticamente todos os modificadores de doença",
+        "Considerar a trajetória e manter a terapia que levou à melhora, se tolerada",
+        "Reclassificar como estágio A sem histórico de IC",
+        "Introduzir inotrópico crônico por ausência de dispneia"
+      ],
+      "answer": 1,
+      "explanation": "Melhora funcional pode representar remissão. O histórico orienta manutenção e monitoramento.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Paciente teve IC sintomática e FEVE reduzida. Após tratamento recuperou a FEVE e está sem sintomas. Que princípio adotar?",
+        "options": [
+          "Suspender automaticamente todos os modificadores de doença",
+          "Considerar a trajetória e manter a terapia que levou à melhora, se tolerada",
+          "Reclassificar como estágio A sem histórico de IC",
+          "Introduzir inotrópico crônico por ausência de dispneia"
+        ],
+        "answer": 1,
+        "why": [
+          "Há risco de recidiva após retirada, e FE atual não apaga a trajetória.",
+          "Melhora funcional pode representar remissão. O histórico orienta manutenção e monitoramento.",
+          "Sintomas prévios confirmados continuam relevantes ao estágio.",
+          "Ausência de sintomas não indica suporte inotrópico."
+        ],
+        "key": "Melhora funcional pode representar remissão. O histórico orienta manutenção e monitoramento.",
+        "ref": "Diretriz Brasileira de Insuficiência Cardíaca 2026, capítulos 2–3",
+        "url": "https://journals.cardiol.br/wp-content/uploads/articles_xml/0066-782x-abc-123-10-e20260830/0066-782x-abc-123-10-e20260830.pdf#page=12",
+        "checkedOn": "2026-12-04"
+      }
+    },
+    {
+      "id": "insuficiencia-cardiaca:q015",
+      "stem": "Adulto com dispneia ambulatorial sem sinais inequívocos de congestão passa por dosagem de NT-proBNP. Que valor em geral torna IC menos provável na DBIC 2026?",
+      "options": [
+        "Abaixo de 125 pg/mL",
+        "Abaixo de 450 pg/mL em todo contexto",
+        "Qualquer valor detectável",
+        "Abaixo de 35 pg/mL como corte de NT-proBNP"
+      ],
+      "answer": 0,
+      "explanation": "É o limiar de exclusão usado no contexto ambulatorial, interpretado com a clínica.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Adulto com dispneia ambulatorial sem sinais inequívocos de congestão passa por dosagem de NT-proBNP. Que valor em geral torna IC menos provável na DBIC 2026?",
+        "options": [
+          "Abaixo de 125 pg/mL",
+          "Abaixo de 450 pg/mL em todo contexto",
+          "Qualquer valor detectável",
+          "Abaixo de 35 pg/mL como corte de NT-proBNP"
+        ],
+        "answer": 0,
+        "why": [
+          "É o limiar de exclusão usado no contexto ambulatorial, interpretado com a clínica.",
+          "Limiares variam com cenário; 450 não é o corte ambulatorial solicitado.",
+          "A interpretação usa faixas e contexto clínico.",
+          "35 pg/mL é limiar ambulatorial de BNP, um marcador diferente."
+        ],
+        "key": "É o limiar de exclusão usado no contexto ambulatorial, interpretado com a clínica.",
+        "ref": "Diretriz Brasileira de Insuficiência Cardíaca 2026, capítulos 2–3",
+        "url": "https://journals.cardiol.br/wp-content/uploads/articles_xml/0066-782x-abc-123-10-e20260830/0066-782x-abc-123-10-e20260830.pdf#page=12",
+        "checkedOn": "2026-12-04"
+      }
+    },
+    {
+      "id": "insuficiencia-cardiaca:q016",
+      "stem": "Que comorbidade pode elevar peptídeos natriuréticos e reduzir a especificidade de um resultado isolado?",
+      "options": [
+        "Fibrilação atrial",
+        "Rinite alérgica sem repercussão sistêmica",
+        "Obesidade isolada",
+        "Insuficiência venosa periférica sem congestão cardíaca"
+      ],
+      "answer": 0,
+      "explanation": "A arritmia pode aumentar os peptídeos, exigindo correlação clínica e ecocardiográfica.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Que comorbidade pode elevar peptídeos natriuréticos e reduzir a especificidade de um resultado isolado?",
+        "options": [
+          "Fibrilação atrial",
+          "Rinite alérgica sem repercussão sistêmica",
+          "Obesidade isolada",
+          "Insuficiência venosa periférica sem congestão cardíaca"
+        ],
+        "answer": 0,
+        "why": [
+          "A arritmia pode aumentar os peptídeos, exigindo correlação clínica e ecocardiográfica.",
+          "Pode afetar conforto respiratório, mas não costuma elevar peptídeos por estresse de parede cardíaca.",
+          "Em geral pode atenuar os níveis, favorecendo resultado menor que o esperado.",
+          "Pode explicar edema sem elevar diretamente a pressão de enchimento do coração."
+        ],
+        "key": "A arritmia pode aumentar os peptídeos, exigindo correlação clínica e ecocardiográfica.",
+        "ref": "Diretriz Brasileira de Insuficiência Cardíaca 2026, capítulos 2–3",
+        "url": "https://journals.cardiol.br/wp-content/uploads/articles_xml/0066-782x-abc-123-10-e20260830/0066-782x-abc-123-10-e20260830.pdf#page=12",
+        "checkedOn": "2026-12-04"
+      }
+    },
+    {
+      "id": "insuficiencia-cardiaca:q017",
+      "stem": "Dispneia aos esforços, FEVE 58% e avaliação inicial inconclusiva. Como avançar na hipótese de ICFEp?",
+      "options": [
+        "Fechar ICFEp exclusivamente pela FEVE",
+        "Excluir IC por FEVE normal",
+        "Usar teste terapêutico com inotrópico",
+        "Buscar evidência objetiva de anormalidade cardíaca ou elevação de pressões de enchimento"
+      ],
+      "answer": 3,
+      "explanation": "FE preservada não basta para diagnosticar IC. A probabilidade orienta investigação adicional.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Dispneia aos esforços, FEVE 58% e avaliação inicial inconclusiva. Como avançar na hipótese de ICFEp?",
+        "options": [
+          "Fechar ICFEp exclusivamente pela FEVE",
+          "Excluir IC por FEVE normal",
+          "Usar teste terapêutico com inotrópico",
+          "Buscar evidência objetiva de anormalidade cardíaca ou elevação de pressões de enchimento"
+        ],
+        "answer": 3,
+        "why": [
+          "O valor indica fenótipo apenas se a síndrome for estabelecida.",
+          "A ICFEp pode ocorrer com FEVE normal.",
+          "Resposta a inotrópico não é método confirmatório apropriado.",
+          "FE preservada não basta para diagnosticar IC. A probabilidade orienta investigação adicional."
+        ],
+        "key": "FE preservada não basta para diagnosticar IC. A probabilidade orienta investigação adicional.",
+        "ref": "Diretriz Brasileira de Insuficiência Cardíaca 2026, seção 6.2",
+        "url": "https://journals.cardiol.br/wp-content/uploads/articles_xml/0066-782x-abc-123-10-e20260830/0066-782x-abc-123-10-e20260830.pdf#page=49",
+        "checkedOn": "2026-12-04"
+      }
+    },
+    {
+      "id": "insuficiencia-cardiaca:q018",
+      "stem": "Em paciente com IC de etiologia ainda indefinida, qual pergunta é relevante no contexto brasileiro?",
+      "options": [
+        "A preferência alimentar por sal como prova etiológica",
+        "Resposta a diurético como substituto de investigação etiológica",
+        "História epidemiológica compatível com exposição à doença de Chagas",
+        "Queixa isolada de dor pleurítica para concluir doença de Chagas"
+      ],
+      "answer": 2,
+      "explanation": "A epidemiologia ajuda a selecionar investigação etiológica quando pertinente.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Em paciente com IC de etiologia ainda indefinida, qual pergunta é relevante no contexto brasileiro?",
+        "options": [
+          "A preferência alimentar por sal como prova etiológica",
+          "Resposta a diurético como substituto de investigação etiológica",
+          "História epidemiológica compatível com exposição à doença de Chagas",
+          "Queixa isolada de dor pleurítica para concluir doença de Chagas"
+        ],
+        "answer": 2,
+        "why": [
+          "O consumo de sal influencia congestão e risco, mas não basta para identificar a causa da cardiomiopatia.",
+          "Melhora da congestão não discrimina as causas que podem ter levado à IC.",
+          "A epidemiologia ajuda a selecionar investigação etiológica quando pertinente.",
+          "A etiologia requer contexto epidemiológico e confirmação dirigida."
+        ],
+        "key": "A epidemiologia ajuda a selecionar investigação etiológica quando pertinente.",
+        "ref": "Diretriz Brasileira de Insuficiência Cardíaca 2026, capítulos 2–3",
+        "url": "https://journals.cardiol.br/wp-content/uploads/articles_xml/0066-782x-abc-123-10-e20260830/0066-782x-abc-123-10-e20260830.pdf#page=12",
+        "checkedOn": "2026-12-04"
+      }
+    },
+    {
+      "id": "insuficiencia-cardiaca:q019",
+      "stem": "Qual opção corresponde à terapia fundamental da ICFEr estável em paciente elegível?",
+      "options": [
+        "Apenas diurético de alça e reposição empírica de potássio",
+        "Bloqueio do SRAA, betabloqueador com evidência, antagonista mineralocorticoide e iSGLT2",
+        "IECA e BRA juntos com diurético isolado",
+        "Anlodipino e digoxina como esquema de base universal"
+      ],
+      "answer": 1,
+      "explanation": "As quatro classes têm papéis complementares na estratégia modificadora da doença, conforme tolerância.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Qual opção corresponde à terapia fundamental da ICFEr estável em paciente elegível?",
+        "options": [
+          "Apenas diurético de alça e reposição empírica de potássio",
+          "Bloqueio do SRAA, betabloqueador com evidência, antagonista mineralocorticoide e iSGLT2",
+          "IECA e BRA juntos com diurético isolado",
+          "Anlodipino e digoxina como esquema de base universal"
+        ],
+        "answer": 1,
+        "why": [
+          "A estratégia pode aliviar sintomas, mas não cobre os quatro mecanismos e reposição requer indicação.",
+          "As quatro classes têm papéis complementares na estratégia modificadora da doença, conforme tolerância.",
+          "O bloqueio duplo não substitui o esquema fundamental e amplia riscos.",
+          "Nenhum deles substitui a combinação fundamental recomendada."
+        ],
+        "key": "As quatro classes têm papéis complementares na estratégia modificadora da doença, conforme tolerância.",
+        "ref": "Diretriz Brasileira de Insuficiência Cardíaca 2026, capítulo 6",
+        "url": "https://journals.cardiol.br/wp-content/uploads/articles_xml/0066-782x-abc-123-10-e20260830/0066-782x-abc-123-10-e20260830.pdf#page=27",
+        "checkedOn": "2026-12-04"
+      }
+    },
+    {
+      "id": "insuficiencia-cardiaca:q020",
+      "stem": "Que betabloqueador tem formulação específica com evidência na ICFEr e merece atenção ao nome?",
+      "options": [
+        "Tartarato de metoprolol como equivalente automático",
+        "Succinato de metoprolol de liberação prolongada",
+        "Atenolol como substituto obrigatório",
+        "Propranolol como fármaco preferido universal"
+      ],
+      "answer": 1,
+      "explanation": "A formulação é a estudada e indicada como opção de base.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Que betabloqueador tem formulação específica com evidência na ICFEr e merece atenção ao nome?",
+        "options": [
+          "Tartarato de metoprolol como equivalente automático",
+          "Succinato de metoprolol de liberação prolongada",
+          "Atenolol como substituto obrigatório",
+          "Propranolol como fármaco preferido universal"
+        ],
+        "answer": 1,
+        "why": [
+          "Não se presume intercambialidade de formulações no objetivo prognóstico.",
+          "A formulação é a estudada e indicada como opção de base.",
+          "Atenolol não é uma das opções fundamentais com a mesma evidência nessa população.",
+          "Ele não é a opção padrão de terapia fundamental da ICFEr."
+        ],
+        "key": "A formulação é a estudada e indicada como opção de base.",
+        "ref": "Diretriz Brasileira de Insuficiência Cardíaca 2026, capítulo 6",
+        "url": "https://journals.cardiol.br/wp-content/uploads/articles_xml/0066-782x-abc-123-10-e20260830/0066-782x-abc-123-10-e20260830.pdf#page=27",
+        "checkedOn": "2026-12-04"
+      }
+    },
+    {
+      "id": "insuficiencia-cardiaca:q021",
+      "stem": "Ao trocar enalapril por sacubitril/valsartana, qual intervalo mínimo protege contra angioedema?",
+      "options": [
+        "36 horas após a última dose do IECA",
+        "Seis horas",
+        "Não há intervalo",
+        "Administrar os dois juntos por 48 horas"
+      ],
+      "answer": 0,
+      "explanation": "O intervalo evita superposição entre inibição da ECA e da neprilisina.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Ao trocar enalapril por sacubitril/valsartana, qual intervalo mínimo protege contra angioedema?",
+        "options": [
+          "36 horas após a última dose do IECA",
+          "Seis horas",
+          "Não há intervalo",
+          "Administrar os dois juntos por 48 horas"
+        ],
+        "answer": 0,
+        "why": [
+          "O intervalo evita superposição entre inibição da ECA e da neprilisina.",
+          "Esse tempo é menor que o intervalo recomendado.",
+          "O início imediato aumenta risco de superposição.",
+          "A administração concomitante é contraindicada."
+        ],
+        "key": "O intervalo evita superposição entre inibição da ECA e da neprilisina.",
+        "ref": "Diretriz Brasileira de Insuficiência Cardíaca 2026, capítulo 6",
+        "url": "https://journals.cardiol.br/wp-content/uploads/articles_xml/0066-782x-abc-123-10-e20260830/0066-782x-abc-123-10-e20260830.pdf#page=27",
+        "checkedOn": "2026-12-04"
+      }
+    },
+    {
+      "id": "insuficiencia-cardiaca:q022",
+      "stem": "Qual dose de dapagliflozina corresponde à referência para adultos elegíveis com IC na DBIC 2026?",
+      "options": [
+        "1 mg VO de seis em seis horas",
+        "20 mg IM em dias alternados",
+        "10 mg de cada iSGLT2 simultaneamente",
+        "10 mg VO uma vez ao dia"
+      ],
+      "answer": 3,
+      "explanation": "É a dose de referência sem titulação rotineira para IC.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Qual dose de dapagliflozina corresponde à referência para adultos elegíveis com IC na DBIC 2026?",
+        "options": [
+          "1 mg VO de seis em seis horas",
+          "20 mg IM em dias alternados",
+          "10 mg de cada iSGLT2 simultaneamente",
+          "10 mg VO uma vez ao dia"
+        ],
+        "answer": 3,
+        "why": [
+          "Não corresponde à posologia indicada em IC.",
+          "A apresentação e a frequência propostas não correspondem ao esquema.",
+          "A duplicação da classe não faz parte da estratégia recomendada.",
+          "É a dose de referência sem titulação rotineira para IC."
+        ],
+        "key": "É a dose de referência sem titulação rotineira para IC.",
+        "ref": "Diretriz Brasileira de Insuficiência Cardíaca 2026, capítulo 6",
+        "url": "https://journals.cardiol.br/wp-content/uploads/articles_xml/0066-782x-abc-123-10-e20260830/0066-782x-abc-123-10-e20260830.pdf#page=27",
+        "checkedOn": "2026-12-04"
+      }
+    },
+    {
+      "id": "insuficiencia-cardiaca:q023",
+      "stem": "Paciente com ICFEp confirmada e congestão. O que faz sentido na estratégia inicial?",
+      "options": [
+        "Usar rotina de volume rápido para todo paciente",
+        "Prescrever inotrópico de rotina por ter FE preservada",
+        "Descongestionar e avaliar iSGLT2 e comorbidades conforme elegibilidade",
+        "Dispensar tratamento por FEVE acima de 50%"
+      ],
+      "answer": 2,
+      "explanation": "O cuidado combina controle de volume, redução de eventos e abordagem do perfil clínico.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Paciente com ICFEp confirmada e congestão. O que faz sentido na estratégia inicial?",
+        "options": [
+          "Usar rotina de volume rápido para todo paciente",
+          "Prescrever inotrópico de rotina por ter FE preservada",
+          "Descongestionar e avaliar iSGLT2 e comorbidades conforme elegibilidade",
+          "Dispensar tratamento por FEVE acima de 50%"
+        ],
+        "answer": 2,
+        "why": [
+          "A expansão pode piorar congestão.",
+          "FE preservada não constitui indicação de inotrópico.",
+          "O cuidado combina controle de volume, redução de eventos e abordagem do perfil clínico.",
+          "A síndrome requer manejo mesmo com FE preservada."
+        ],
+        "key": "O cuidado combina controle de volume, redução de eventos e abordagem do perfil clínico.",
+        "ref": "Diretriz Brasileira de Insuficiência Cardíaca 2026, seção 6.2",
+        "url": "https://journals.cardiol.br/wp-content/uploads/articles_xml/0066-782x-abc-123-10-e20260830/0066-782x-abc-123-10-e20260830.pdf#page=49",
+        "checkedOn": "2026-12-04"
+      }
+    },
+    {
+      "id": "insuficiencia-cardiaca:q024",
+      "stem": "Qual fator deve ser investigado como possível precipitante de descompensação?",
+      "options": [
+        "Congestão resolvida em avaliação de rotina sem mudança de sintomas",
+        "Dislipidemia estável sem alteração clínica",
+        "Taquiarritmia recente",
+        "FEVE estável em exames seriados antes dos sintomas"
+      ],
+      "answer": 2,
+      "explanation": "Arritmias podem reduzir eficiência hemodinâmica e precipitar a descompensação.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Qual fator deve ser investigado como possível precipitante de descompensação?",
+        "options": [
+          "Congestão resolvida em avaliação de rotina sem mudança de sintomas",
+          "Dislipidemia estável sem alteração clínica",
+          "Taquiarritmia recente",
+          "FEVE estável em exames seriados antes dos sintomas"
+        ],
+        "answer": 2,
+        "why": [
+          "Resolução recente da congestão não é, por si só, precipitante.",
+          "É fator de risco crônico, mas não explica isoladamente a transição aguda.",
+          "Arritmias podem reduzir eficiência hemodinâmica e precipitar a descompensação.",
+          "FEVE estável não é precipitante e também não impede descompensação."
+        ],
+        "key": "Arritmias podem reduzir eficiência hemodinâmica e precipitar a descompensação.",
+        "ref": "Diretriz Brasileira de Insuficiência Cardíaca 2026, capítulo 7",
+        "url": "https://journals.cardiol.br/wp-content/uploads/articles_xml/0066-782x-abc-123-10-e20260830/0066-782x-abc-123-10-e20260830.pdf#page=61",
+        "checkedOn": "2026-12-04"
+      }
+    },
+    {
+      "id": "insuficiencia-cardiaca:q025",
+      "stem": "IC descompensada, SpO₂ 96% em ar ambiente e sem esforço respiratório anormal. Qual conduta em relação ao oxigênio?",
+      "options": [
+        "O₂ de alto fluxo obrigatório para todo paciente",
+        "Sem suplementação rotineira nesse cenário, mantendo vigilância",
+        "Intubação por diagnóstico de IC isolado",
+        "Reduzir SpO₂ para menos de 90% antes da avaliação"
+      ],
+      "answer": 1,
+      "explanation": "Oxigênio é indicado na hipoxemia, não no paciente estável e normoxêmico por rotina.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "IC descompensada, SpO₂ 96% em ar ambiente e sem esforço respiratório anormal. Qual conduta em relação ao oxigênio?",
+        "options": [
+          "O₂ de alto fluxo obrigatório para todo paciente",
+          "Sem suplementação rotineira nesse cenário, mantendo vigilância",
+          "Intubação por diagnóstico de IC isolado",
+          "Reduzir SpO₂ para menos de 90% antes da avaliação"
+        ],
+        "answer": 1,
+        "why": [
+          "Essa prescrição independe da necessidade e não é rotina recomendada.",
+          "Oxigênio é indicado na hipoxemia, não no paciente estável e normoxêmico por rotina.",
+          "Não há evidência no caso de falência ventilatória ou de perda da via aérea.",
+          "Monitorize e aja conforme quadro clínico, sem induzir hipoxemia."
+        ],
+        "key": "Oxigênio é indicado na hipoxemia, não no paciente estável e normoxêmico por rotina.",
+        "ref": "Diretriz Brasileira de Insuficiência Cardíaca 2026, capítulo 7",
+        "url": "https://journals.cardiol.br/wp-content/uploads/articles_xml/0066-782x-abc-123-10-e20260830/0066-782x-abc-123-10-e20260830.pdf#page=61",
+        "checkedOn": "2026-12-04"
+      }
+    },
+    {
+      "id": "insuficiencia-cardiaca:q026",
+      "stem": "Qual componente deve estar no plano de alta após descompensação?",
+      "options": [
+        "Reavaliação precoce com revisão do estado volêmico e da medicação",
+        "Suspender avaliação até surgir nova internação",
+        "Manter todas as doses hospitalares fixas por tempo indeterminado",
+        "Eliminar o monitoramento de peso em todos"
+      ],
+      "answer": 0,
+      "explanation": "A transição exige acompanhamento de sinais, exames pertinentes e titulação.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Qual componente deve estar no plano de alta após descompensação?",
+        "options": [
+          "Reavaliação precoce com revisão do estado volêmico e da medicação",
+          "Suspender avaliação até surgir nova internação",
+          "Manter todas as doses hospitalares fixas por tempo indeterminado",
+          "Eliminar o monitoramento de peso em todos"
+        ],
+        "answer": 0,
+        "why": [
+          "A transição exige acompanhamento de sinais, exames pertinentes e titulação.",
+          "A piora pode ser detectada antes com seguimento.",
+          "Doses variam após a descongestão e conforme tolerabilidade.",
+          "Peso pode ajudar a detectar retenção em pacientes selecionados."
+        ],
+        "key": "A transição exige acompanhamento de sinais, exames pertinentes e titulação.",
+        "ref": "Diretriz Brasileira de Insuficiência Cardíaca 2026, capítulo 7",
+        "url": "https://journals.cardiol.br/wp-content/uploads/articles_xml/0066-782x-abc-123-10-e20260830/0066-782x-abc-123-10-e20260830.pdf#page=61",
+        "checkedOn": "2026-12-04"
+      }
+    },
+    {
+      "id": "insuficiencia-cardiaca:q027",
+      "stem": "FEVE 37% em paciente sem sintomas atuais ou prévios de IC e com disfunção ventricular confirmada. Como classificar o estágio?",
+      "options": [
+        "Estágio A apenas",
+        "Estágio C obrigatório só pela FEVE",
+        "Estágio D",
+        "Estágio B, pré-IC"
+      ],
+      "answer": 3,
+      "explanation": "Alteração estrutural ou funcional sem sintomas prévios é compatível com pré-IC.",
+      "difficulty": "Difícil",
+      "review": "editorial",
+      "editorial": {
+        "level": "Difícil",
+        "stem": "FEVE 37% em paciente sem sintomas atuais ou prévios de IC e com disfunção ventricular confirmada. Como classificar o estágio?",
+        "options": [
+          "Estágio A apenas",
+          "Estágio C obrigatório só pela FEVE",
+          "Estágio D",
+          "Estágio B, pré-IC"
+        ],
+        "answer": 3,
+        "why": [
+          "Já há disfunção cardíaca objetiva.",
+          "O estágio C exige sintomas atuais ou prévios atribuíveis à IC.",
+          "Não há história de IC avançada ou refratária.",
+          "Alteração estrutural ou funcional sem sintomas prévios é compatível com pré-IC."
+        ],
+        "key": "Alteração estrutural ou funcional sem sintomas prévios é compatível com pré-IC.",
+        "ref": "Diretriz Brasileira de Insuficiência Cardíaca 2026, capítulos 2–3",
+        "url": "https://journals.cardiol.br/wp-content/uploads/articles_xml/0066-782x-abc-123-10-e20260830/0066-782x-abc-123-10-e20260830.pdf#page=12",
+        "checkedOn": "2026-12-04"
+      }
+    },
+    {
+      "id": "insuficiencia-cardiaca:q028",
+      "stem": "Adulto com obesidade importante e suspeita clínica relevante de ICFEp tem peptídeo menor que o esperado. Qual raciocínio é melhor?",
+      "options": [
+        "Usar resultado baixo para excluir sem exceção",
+        "Usar obesidade como confirmação de IC",
+        "Diagnosticar apenas pelo peso",
+        "Interpretar com cautela e integrar imagem e probabilidade clínica"
+      ],
+      "answer": 3,
+      "explanation": "A obesidade pode atenuar os peptídeos e um valor baixo pode exigir investigação adicional.",
+      "difficulty": "Difícil",
+      "review": "editorial",
+      "editorial": {
+        "level": "Difícil",
+        "stem": "Adulto com obesidade importante e suspeita clínica relevante de ICFEp tem peptídeo menor que o esperado. Qual raciocínio é melhor?",
+        "options": [
+          "Usar resultado baixo para excluir sem exceção",
+          "Usar obesidade como confirmação de IC",
+          "Diagnosticar apenas pelo peso",
+          "Interpretar com cautela e integrar imagem e probabilidade clínica"
+        ],
+        "answer": 3,
+        "why": [
+          "Resultados dependem de contexto, fenótipo e fatores modificadores.",
+          "Obesidade eleva probabilidade, mas não confirma a síndrome.",
+          "O peso não documenta diagnóstico nem pressões de enchimento.",
+          "A obesidade pode atenuar os peptídeos e um valor baixo pode exigir investigação adicional."
+        ],
+        "key": "A obesidade pode atenuar os peptídeos e um valor baixo pode exigir investigação adicional.",
+        "ref": "Diretriz Brasileira de Insuficiência Cardíaca 2026, capítulos 2–3",
+        "url": "https://journals.cardiol.br/wp-content/uploads/articles_xml/0066-782x-abc-123-10-e20260830/0066-782x-abc-123-10-e20260830.pdf#page=12",
+        "checkedOn": "2026-12-04"
+      }
+    },
+    {
+      "id": "insuficiencia-cardiaca:q029",
+      "stem": "IC com dispneia, peptídeo elevado e função renal reduzida. Qual interpretação é mais adequada?",
+      "options": [
+        "A DRC prova que o peptídeo elevado vem exclusivamente da IC",
+        "A disfunção renal invalida toda imagem cardíaca",
+        "A disfunção renal pode elevar peptídeos e o resultado deve ser integrado à clínica e ao eco",
+        "Peptídeo elevado determina por si só o fenótipo de FEVE"
+      ],
+      "answer": 2,
+      "explanation": "O valor tem múltiplos determinantes. O conjunto orienta a probabilidade de IC.",
+      "difficulty": "Difícil",
+      "review": "editorial",
+      "editorial": {
+        "level": "Difícil",
+        "stem": "IC com dispneia, peptídeo elevado e função renal reduzida. Qual interpretação é mais adequada?",
+        "options": [
+          "A DRC prova que o peptídeo elevado vem exclusivamente da IC",
+          "A disfunção renal invalida toda imagem cardíaca",
+          "A disfunção renal pode elevar peptídeos e o resultado deve ser integrado à clínica e ao eco",
+          "Peptídeo elevado determina por si só o fenótipo de FEVE"
+        ],
+        "answer": 2,
+        "why": [
+          "A DRC influencia a especificidade e não confirma a origem.",
+          "Ecocardiograma continua útil na avaliação.",
+          "O valor tem múltiplos determinantes. O conjunto orienta a probabilidade de IC.",
+          "O fenótipo depende da FEVE e da identificação da síndrome."
+        ],
+        "key": "O valor tem múltiplos determinantes. O conjunto orienta a probabilidade de IC.",
+        "ref": "Diretriz Brasileira de Insuficiência Cardíaca 2026, capítulos 2–3",
+        "url": "https://journals.cardiol.br/wp-content/uploads/articles_xml/0066-782x-abc-123-10-e20260830/0066-782x-abc-123-10-e20260830.pdf#page=12",
+        "checkedOn": "2026-12-04"
+      }
+    },
+    {
+      "id": "insuficiencia-cardiaca:q030",
+      "stem": "Paciente evolui com choque cardiogênico em contexto de descompensação. Qual decisão sobre dose de betabloqueador é prudente?",
+      "options": [
+        "Dobrar dose para proteger imediatamente a perfusão",
+        "Evitar início ou aumento na instabilidade e reavaliar após estabilização",
+        "Começar já pela dose-alvo crônica",
+        "Decidir apenas pela FEVE antiga, ignorando PA atual"
+      ],
+      "answer": 1,
+      "explanation": "Introdução ou titulação em hipoperfusão ativa pode piorar a hemodinâmica.",
+      "difficulty": "Difícil",
+      "review": "editorial",
+      "editorial": {
+        "level": "Difícil",
+        "stem": "Paciente evolui com choque cardiogênico em contexto de descompensação. Qual decisão sobre dose de betabloqueador é prudente?",
+        "options": [
+          "Dobrar dose para proteger imediatamente a perfusão",
+          "Evitar início ou aumento na instabilidade e reavaliar após estabilização",
+          "Começar já pela dose-alvo crônica",
+          "Decidir apenas pela FEVE antiga, ignorando PA atual"
+        ],
+        "answer": 1,
+        "why": [
+          "Bloqueio adicional durante choque pode piorar o débito.",
+          "Introdução ou titulação em hipoperfusão ativa pode piorar a hemodinâmica.",
+          "A titulação exige estabilidade e monitorização.",
+          "A hemodinâmica presente orienta a segurança."
+        ],
+        "key": "Introdução ou titulação em hipoperfusão ativa pode piorar a hemodinâmica.",
+        "ref": "Diretriz Brasileira de Insuficiência Cardíaca 2026, capítulo 6",
+        "url": "https://journals.cardiol.br/wp-content/uploads/articles_xml/0066-782x-abc-123-10-e20260830/0066-782x-abc-123-10-e20260830.pdf#page=27",
+        "checkedOn": "2026-12-04"
+      }
+    },
+    {
+      "id": "insuficiencia-cardiaca:q031",
+      "stem": "Em ICFEr estável, potássio atual de 5,7 mEq/L antes de prescrever antagonista mineralocorticoide. Qual ação é mais apropriada?",
+      "options": [
+        "Adiar introdução e investigar ou tratar a hiperpotassemia",
+        "Iniciar em dose plena porque a FEVE é baixa",
+        "Acrescentar suplemento de potássio de rotina",
+        "Repetir exames somente depois de seis meses"
+      ],
+      "answer": 0,
+      "explanation": "Potássio já elevado aumenta o risco de introdução e exige correção e reavaliação.",
+      "difficulty": "Difícil",
+      "review": "editorial",
+      "editorial": {
+        "level": "Difícil",
+        "stem": "Em ICFEr estável, potássio atual de 5,7 mEq/L antes de prescrever antagonista mineralocorticoide. Qual ação é mais apropriada?",
+        "options": [
+          "Adiar introdução e investigar ou tratar a hiperpotassemia",
+          "Iniciar em dose plena porque a FEVE é baixa",
+          "Acrescentar suplemento de potássio de rotina",
+          "Repetir exames somente depois de seis meses"
+        ],
+        "answer": 0,
+        "why": [
+          "Potássio já elevado aumenta o risco de introdução e exige correção e reavaliação.",
+          "A evidência de benefício não elimina o risco metabólico.",
+          "Pode agravar a hiperpotassemia.",
+          "A alteração atual pede avaliação e monitoramento precoce."
+        ],
+        "key": "Potássio já elevado aumenta o risco de introdução e exige correção e reavaliação.",
+        "ref": "Diretriz Brasileira de Insuficiência Cardíaca 2026, capítulo 6",
+        "url": "https://journals.cardiol.br/wp-content/uploads/articles_xml/0066-782x-abc-123-10-e20260830/0066-782x-abc-123-10-e20260830.pdf#page=27",
+        "checkedOn": "2026-12-04"
+      }
+    },
+    {
+      "id": "insuficiencia-cardiaca:q032",
+      "stem": "Paciente em uso de BRA sem antecedente de angioedema vai migrar para INRA. Qual diferença em relação à migração de IECA?",
+      "options": [
+        "O intervalo obrigatório de 36 horas é específico do IECA, evitando superposição com a ECA",
+        "BRA e INRA podem ser usados simultaneamente de forma crônica",
+        "O intervalo de 36 horas é exclusivo da troca de qualquer diurético",
+        "Toda troca exige introdução simultânea dos dois para evitar rebote"
+      ],
+      "answer": 0,
+      "explanation": "A troca do BRA requer descontinuação do BRA antigo, sem o mesmo intervalo obrigatório.",
+      "difficulty": "Difícil",
+      "review": "editorial",
+      "editorial": {
+        "level": "Difícil",
+        "stem": "Paciente em uso de BRA sem antecedente de angioedema vai migrar para INRA. Qual diferença em relação à migração de IECA?",
+        "options": [
+          "O intervalo obrigatório de 36 horas é específico do IECA, evitando superposição com a ECA",
+          "BRA e INRA podem ser usados simultaneamente de forma crônica",
+          "O intervalo de 36 horas é exclusivo da troca de qualquer diurético",
+          "Toda troca exige introdução simultânea dos dois para evitar rebote"
+        ],
+        "answer": 0,
+        "why": [
+          "A troca do BRA requer descontinuação do BRA antigo, sem o mesmo intervalo obrigatório.",
+          "O INRA já contém um BRA e a sobreposição é inadequada.",
+          "O risco decorre da combinação IECA-inibição de neprilisina.",
+          "A superposição não é indicada e aumenta riscos."
+        ],
+        "key": "A troca do BRA requer descontinuação do BRA antigo, sem o mesmo intervalo obrigatório.",
+        "ref": "Diretriz Brasileira de Insuficiência Cardíaca 2026, capítulo 6",
+        "url": "https://journals.cardiol.br/wp-content/uploads/articles_xml/0066-782x-abc-123-10-e20260830/0066-782x-abc-123-10-e20260830.pdf#page=27",
+        "checkedOn": "2026-12-04"
+      }
+    },
+    {
+      "id": "insuficiencia-cardiaca:q033",
+      "stem": "Paciente em terapia para ICFEr e agora euvolêmico desenvolve tontura após alta. Qual revisão é pertinente?",
+      "options": [
+        "Suspender todos os fármacos de base sem examinar",
+        "Manter dose máxima de diurético independentemente do volume",
+        "Agregar outro diurético sem investigar sintomas",
+        "Reavaliar PA, volume e necessidade da dose de diurético"
+      ],
+      "answer": 3,
+      "explanation": "Hipotensão pode decorrer de depleção volêmica ou fármacos, com ajustes individualizados.",
+      "difficulty": "Difícil",
+      "review": "editorial",
+      "editorial": {
+        "level": "Difícil",
+        "stem": "Paciente em terapia para ICFEr e agora euvolêmico desenvolve tontura após alta. Qual revisão é pertinente?",
+        "options": [
+          "Suspender todos os fármacos de base sem examinar",
+          "Manter dose máxima de diurético independentemente do volume",
+          "Agregar outro diurético sem investigar sintomas",
+          "Reavaliar PA, volume e necessidade da dose de diurético"
+        ],
+        "answer": 3,
+        "why": [
+          "Retirada indiscriminada pode comprometer controle e prognóstico.",
+          "Excesso de diurese pode piorar PA e perfusão.",
+          "Aumentar diurese pode agravar o quadro.",
+          "Hipotensão pode decorrer de depleção volêmica ou fármacos, com ajustes individualizados."
+        ],
+        "key": "Hipotensão pode decorrer de depleção volêmica ou fármacos, com ajustes individualizados.",
+        "ref": "Diretriz Brasileira de Insuficiência Cardíaca 2026, capítulo 6",
+        "url": "https://journals.cardiol.br/wp-content/uploads/articles_xml/0066-782x-abc-123-10-e20260830/0066-782x-abc-123-10-e20260830.pdf#page=27",
+        "checkedOn": "2026-12-04"
+      }
+    },
+    {
+      "id": "insuficiencia-cardiaca:q034",
+      "stem": "Paciente elegível em uso de iSGLT2 fará procedimento com jejum prolongado. Qual cautela é apropriada?",
+      "options": [
+        "Dobrar a dose no período de jejum para compensar",
+        "Manter e usar glicemia normal como garantia absoluta",
+        "Planejar a pausa e reavaliação de acordo com protocolo perioperatório",
+        "Trocar por outro iSGLT2 apenas durante o jejum"
+      ],
+      "answer": 2,
+      "explanation": "Jejum prolongado e doença aguda aumentam o risco de cetoacidose associada à classe.",
+      "difficulty": "Difícil",
+      "review": "editorial",
+      "editorial": {
+        "level": "Difícil",
+        "stem": "Paciente elegível em uso de iSGLT2 fará procedimento com jejum prolongado. Qual cautela é apropriada?",
+        "options": [
+          "Dobrar a dose no período de jejum para compensar",
+          "Manter e usar glicemia normal como garantia absoluta",
+          "Planejar a pausa e reavaliação de acordo com protocolo perioperatório",
+          "Trocar por outro iSGLT2 apenas durante o jejum"
+        ],
+        "answer": 2,
+        "why": [
+          "Isso não é indicado e amplia risco em contexto de jejum.",
+          "Cetoacidose associada pode ocorrer sem hiperglicemia marcante.",
+          "Jejum prolongado e doença aguda aumentam o risco de cetoacidose associada à classe.",
+          "A troca dentro da classe não remove esse risco."
+        ],
+        "key": "Jejum prolongado e doença aguda aumentam o risco de cetoacidose associada à classe.",
+        "ref": "Diretriz Brasileira de Insuficiência Cardíaca 2026, capítulo 6",
+        "url": "https://journals.cardiol.br/wp-content/uploads/articles_xml/0066-782x-abc-123-10-e20260830/0066-782x-abc-123-10-e20260830.pdf#page=27",
+        "checkedOn": "2026-12-04"
+      }
+    },
+    {
+      "id": "insuficiencia-cardiaca:q035",
+      "stem": "Paciente com FEVE 30%, sintomas após terapia otimizada, ritmo sinusal e BRE com QRS de 160 ms. Qual opção deve ser avaliada?",
+      "options": [
+        "Apenas avaliação de insuficiência venosa periférica",
+        "Terapia de ressincronização cardíaca",
+        "Marcapasso implantado por qualquer QRS alargado, sem avaliar o contexto",
+        "Nenhuma avaliação de dispositivo por ritmo sinusal"
+      ],
+      "answer": 1,
+      "explanation": "O perfil é exemplo clássico para avaliação de elegibilidade à TRC.",
+      "difficulty": "Difícil",
+      "review": "editorial",
+      "editorial": {
+        "level": "Difícil",
+        "stem": "Paciente com FEVE 30%, sintomas após terapia otimizada, ritmo sinusal e BRE com QRS de 160 ms. Qual opção deve ser avaliada?",
+        "options": [
+          "Apenas avaliação de insuficiência venosa periférica",
+          "Terapia de ressincronização cardíaca",
+          "Marcapasso implantado por qualquer QRS alargado, sem avaliar o contexto",
+          "Nenhuma avaliação de dispositivo por ritmo sinusal"
+        ],
+        "answer": 1,
+        "why": [
+          "O problema descrito inclui dissincronia e disfunção cardíaca.",
+          "O perfil é exemplo clássico para avaliação de elegibilidade à TRC.",
+          "A indicação integra sintomas, FEVE, ritmo, QRS e tratamento.",
+          "Ritmo sinusal faz parte do perfil com evidência robusta para TRC."
+        ],
+        "key": "O perfil é exemplo clássico para avaliação de elegibilidade à TRC.",
+        "ref": "Diretriz Brasileira de Insuficiência Cardíaca 2026, capítulo 6",
+        "url": "https://journals.cardiol.br/wp-content/uploads/articles_xml/0066-782x-abc-123-10-e20260830/0066-782x-abc-123-10-e20260830.pdf#page=27",
+        "checkedOn": "2026-12-04"
+      }
+    },
+    {
+      "id": "insuficiencia-cardiaca:q036",
+      "stem": "Paciente tem dispneia, turgência jugular, extremidades frias e oligúria. Qual perfil é mais provável?",
+      "options": [
+        "Quente e úmido",
+        "Frio e úmido",
+        "Frio e seco",
+        "Quente e seco"
+      ],
+      "answer": 1,
+      "explanation": "Congestão e sinais de hipoperfusão coexistem.",
+      "difficulty": "Difícil",
+      "review": "editorial",
+      "editorial": {
+        "level": "Difícil",
+        "stem": "Paciente tem dispneia, turgência jugular, extremidades frias e oligúria. Qual perfil é mais provável?",
+        "options": [
+          "Quente e úmido",
+          "Frio e úmido",
+          "Frio e seco",
+          "Quente e seco"
+        ],
+        "answer": 1,
+        "why": [
+          "Extremidades frias e oligúria indicam perfusão comprometida.",
+          "Congestão e sinais de hipoperfusão coexistem.",
+          "A turgência jugular apoia a presença de congestão.",
+          "O quadro apresenta tanto congestão quanto baixa perfusão."
+        ],
+        "key": "Congestão e sinais de hipoperfusão coexistem.",
+        "ref": "Diretriz Brasileira de Insuficiência Cardíaca 2026, capítulo 7",
+        "url": "https://journals.cardiol.br/wp-content/uploads/articles_xml/0066-782x-abc-123-10-e20260830/0066-782x-abc-123-10-e20260830.pdf#page=61",
+        "checkedOn": "2026-12-04"
+      }
+    },
+    {
+      "id": "insuficiencia-cardiaca:q037",
+      "stem": "Na IC descompensada com congestão, perfusão preservada e PA suficiente, qual abordagem hospitalar é coerente?",
+      "options": [
+        "Descongestão com diurético de alça IV e reavaliação de resposta",
+        "Reposição rápida de volume como regra",
+        "Inotrópico de rotina mesmo sem hipoperfusão",
+        "Suspender avaliação de eletrólitos"
+      ],
+      "answer": 0,
+      "explanation": "É a abordagem inicial habitual no perfil quente e úmido, conforme contexto.",
+      "difficulty": "Difícil",
+      "review": "editorial",
+      "editorial": {
+        "level": "Difícil",
+        "stem": "Na IC descompensada com congestão, perfusão preservada e PA suficiente, qual abordagem hospitalar é coerente?",
+        "options": [
+          "Descongestão com diurético de alça IV e reavaliação de resposta",
+          "Reposição rápida de volume como regra",
+          "Inotrópico de rotina mesmo sem hipoperfusão",
+          "Suspender avaliação de eletrólitos"
+        ],
+        "answer": 0,
+        "why": [
+          "É a abordagem inicial habitual no perfil quente e úmido, conforme contexto.",
+          "Pode agravar congestão sistêmica e pulmonar.",
+          "Riscos não se justificam por rotina no perfil quente.",
+          "Diurese e ajustes podem perturbar sódio e potássio."
+        ],
+        "key": "É a abordagem inicial habitual no perfil quente e úmido, conforme contexto.",
+        "ref": "Diretriz Brasileira de Insuficiência Cardíaca 2026, capítulo 7",
+        "url": "https://journals.cardiol.br/wp-content/uploads/articles_xml/0066-782x-abc-123-10-e20260830/0066-782x-abc-123-10-e20260830.pdf#page=61",
+        "checkedOn": "2026-12-04"
+      }
+    },
+    {
+      "id": "insuficiencia-cardiaca:q038",
+      "stem": "Edema pulmonar agudo, esforço respiratório intenso, FR 32 e SpO₂ 86%, sem contraindicação identificada à VNI. Qual estratégia de suporte é pertinente?",
+      "options": [
+        "Evitar oxigênio e suporte até obter ecocardiograma",
+        "Usar VNI mesmo quando houver perda de proteção da via aérea",
+        "Manter apenas observação em ar ambiente",
+        "Considerar VNI precocemente em ambiente monitorado"
+      ],
+      "answer": 3,
+      "explanation": "Hipoxemia e desconforto importante favorecem essa abordagem com reavaliação rápida.",
+      "difficulty": "Difícil",
+      "review": "editorial",
+      "editorial": {
+        "level": "Difícil",
+        "stem": "Edema pulmonar agudo, esforço respiratório intenso, FR 32 e SpO₂ 86%, sem contraindicação identificada à VNI. Qual estratégia de suporte é pertinente?",
+        "options": [
+          "Evitar oxigênio e suporte até obter ecocardiograma",
+          "Usar VNI mesmo quando houver perda de proteção da via aérea",
+          "Manter apenas observação em ar ambiente",
+          "Considerar VNI precocemente em ambiente monitorado"
+        ],
+        "answer": 3,
+        "why": [
+          "Hipoxemia requer intervenção antes de exame complementar eletivo.",
+          "A via aérea desprotegida exige outra estratégia em ambiente apropriado.",
+          "Pode prolongar hipoxemia e esforço ventilatório.",
+          "Hipoxemia e desconforto importante favorecem essa abordagem com reavaliação rápida."
+        ],
+        "key": "Hipoxemia e desconforto importante favorecem essa abordagem com reavaliação rápida.",
+        "ref": "Diretriz Brasileira de Insuficiência Cardíaca 2026, capítulo 7",
+        "url": "https://journals.cardiol.br/wp-content/uploads/articles_xml/0066-782x-abc-123-10-e20260830/0066-782x-abc-123-10-e20260830.pdf#page=61",
+        "checkedOn": "2026-12-04"
+      }
+    },
+    {
+      "id": "insuficiencia-cardiaca:q039",
+      "stem": "Após diurético IV em IC congestiva, qual conjunto ajuda a decidir se é preciso ajustar o tratamento?",
+      "options": [
+        "Somente FEVE medida imediatamente após a primeira dose",
+        "Somente saturação em um momento",
+        "Diurese, sinais de congestão, pressão, função renal e eletrólitos",
+        "Apenas ECG sem avaliar volume"
+      ],
+      "answer": 2,
+      "explanation": "Esses dados orientam resposta, tolerabilidade e segurança da descongestão.",
+      "difficulty": "Difícil",
+      "review": "editorial",
+      "editorial": {
+        "level": "Difícil",
+        "stem": "Após diurético IV em IC congestiva, qual conjunto ajuda a decidir se é preciso ajustar o tratamento?",
+        "options": [
+          "Somente FEVE medida imediatamente após a primeira dose",
+          "Somente saturação em um momento",
+          "Diurese, sinais de congestão, pressão, função renal e eletrólitos",
+          "Apenas ECG sem avaliar volume"
+        ],
+        "answer": 2,
+        "why": [
+          "A FEVE não mede diretamente resposta aguda ao diurético.",
+          "A saturação não resume estado volêmico nem função renal.",
+          "Esses dados orientam resposta, tolerabilidade e segurança da descongestão.",
+          "O ECG não quantifica a resposta clínica à descongestão."
+        ],
+        "key": "Esses dados orientam resposta, tolerabilidade e segurança da descongestão.",
+        "ref": "Diretriz Brasileira de Insuficiência Cardíaca 2026, capítulo 7",
+        "url": "https://journals.cardiol.br/wp-content/uploads/articles_xml/0066-782x-abc-123-10-e20260830/0066-782x-abc-123-10-e20260830.pdf#page=61",
+        "checkedOn": "2026-12-04"
+      }
+    },
+    {
+      "id": "insuficiencia-cardiaca:q040",
+      "stem": "Qual é a razão para avaliar a formulação e a dose-alvo das drogas de base?",
+      "options": [
+        "Todas as drogas da mesma classe são equivalentes em qualquer dose",
+        "Dose inicial é sempre dose-alvo",
+        "Os estudos avaliaram esquemas específicos e a titulação depende de tolerância",
+        "Todos os medicamentos devem atingir a meta no primeiro dia"
+      ],
+      "answer": 2,
+      "explanation": "Usar a referência de ensaio e individualizar a meta preserva a segurança e o racional de eficácia.",
+      "difficulty": "Difícil",
+      "review": "editorial",
+      "editorial": {
+        "level": "Difícil",
+        "stem": "Qual é a razão para avaliar a formulação e a dose-alvo das drogas de base?",
+        "options": [
+          "Todas as drogas da mesma classe são equivalentes em qualquer dose",
+          "Dose inicial é sempre dose-alvo",
+          "Os estudos avaliaram esquemas específicos e a titulação depende de tolerância",
+          "Todos os medicamentos devem atingir a meta no primeiro dia"
+        ],
+        "answer": 2,
+        "why": [
+          "Evidência clínica e formulação podem diferir.",
+          "O início costuma ser gradual, especialmente em bloqueadores neuro-hormonais.",
+          "Usar a referência de ensaio e individualizar a meta preserva a segurança e o racional de eficácia.",
+          "Pressão, função renal e sintomas exigem ajustes progressivos."
+        ],
+        "key": "Usar a referência de ensaio e individualizar a meta preserva a segurança e o racional de eficácia.",
+        "ref": "Diretriz Brasileira de Insuficiência Cardíaca 2026, capítulo 6",
+        "url": "https://journals.cardiol.br/wp-content/uploads/articles_xml/0066-782x-abc-123-10-e20260830/0066-782x-abc-123-10-e20260830.pdf#page=27",
+        "checkedOn": "2026-12-04"
+      }
+    },
+    {
+      "id": "insuficiencia-cardiaca:q041",
+      "stem": "A FEVE do mesmo paciente mede 48% em um exame e 51% em outro próximo, sem mudança de sintomas. Qual interpretação é mais acertada?",
+      "options": [
+        "Suspender toda terapia fundamental imediatamente",
+        "Interpretar a variação à luz da técnica, trajetória e contexto, sem redefinir toda conduta com diferença mínima isolada",
+        "Concluir novo infarto pela diferença de três pontos",
+        "Implantar CDI pelo maior valor encontrado"
+      ],
+      "answer": 1,
+      "explanation": "FEVE tem variabilidade e o tratamento considera a síndrome, a trajetória e critérios próprios de cada opção.",
+      "difficulty": "Avançado",
+      "review": "editorial",
+      "editorial": {
+        "level": "Avançado",
+        "stem": "A FEVE do mesmo paciente mede 48% em um exame e 51% em outro próximo, sem mudança de sintomas. Qual interpretação é mais acertada?",
+        "options": [
+          "Suspender toda terapia fundamental imediatamente",
+          "Interpretar a variação à luz da técnica, trajetória e contexto, sem redefinir toda conduta com diferença mínima isolada",
+          "Concluir novo infarto pela diferença de três pontos",
+          "Implantar CDI pelo maior valor encontrado"
+        ],
+        "answer": 1,
+        "why": [
+          "Oscilação discreta não comprova cura nem justifica retirada abrupta.",
+          "FEVE tem variabilidade e o tratamento considera a síndrome, a trajetória e critérios próprios de cada opção.",
+          "A variação isolada não diagnostica isquemia aguda.",
+          "Elegibilidade a CDI segue critérios específicos e não se baseia em FE próxima de 50% isolada."
+        ],
+        "key": "FEVE tem variabilidade e o tratamento considera a síndrome, a trajetória e critérios próprios de cada opção.",
+        "ref": "Diretriz Brasileira de Insuficiência Cardíaca 2026, capítulos 2–3",
+        "url": "https://journals.cardiol.br/wp-content/uploads/articles_xml/0066-782x-abc-123-10-e20260830/0066-782x-abc-123-10-e20260830.pdf#page=12",
+        "checkedOn": "2026-12-04"
+      }
+    },
+    {
+      "id": "insuficiencia-cardiaca:q042",
+      "stem": "Como relacionar a classificação da DBIC 2026 e o PCDT do SUS na decisão sobre acesso a um medicamento?",
+      "options": [
+        "Consultar separadamente os critérios da diretriz clínica e os de elegibilidade do PCDT",
+        "Presumir cobertura automática de qualquer classe pela nova classificação",
+        "Usar o PCDT como regra única para interpretar todos os fenótipos",
+        "Considerar contraindicações dispensáveis quando o medicamento está incorporado"
+      ],
+      "answer": 0,
+      "explanation": "Uma mudança de nomenclatura não altera automaticamente requisitos administrativos e clínicos do protocolo.",
+      "difficulty": "Avançado",
+      "review": "editorial",
+      "editorial": {
+        "level": "Avançado",
+        "stem": "Como relacionar a classificação da DBIC 2026 e o PCDT do SUS na decisão sobre acesso a um medicamento?",
+        "options": [
+          "Consultar separadamente os critérios da diretriz clínica e os de elegibilidade do PCDT",
+          "Presumir cobertura automática de qualquer classe pela nova classificação",
+          "Usar o PCDT como regra única para interpretar todos os fenótipos",
+          "Considerar contraindicações dispensáveis quando o medicamento está incorporado"
+        ],
+        "answer": 0,
+        "why": [
+          "Uma mudança de nomenclatura não altera automaticamente requisitos administrativos e clínicos do protocolo.",
+          "A incorporação e a autorização obedecem ao protocolo aplicável.",
+          "O protocolo tem recorte próprio de escopo e acesso.",
+          "Incorporação não substitui avaliação de segurança individual."
+        ],
+        "key": "Uma mudança de nomenclatura não altera automaticamente requisitos administrativos e clínicos do protocolo.",
+        "ref": "PCDT da insuficiência cardíaca com fração de ejeção reduzida — Ministério da Saúde",
+        "url": "https://www.gov.br/saude/pt-br/assuntos/pcdt/i/insuficiencia-cardiaca-com-fracao-de-ejecao-reduzida/view",
+        "checkedOn": "2026-12-04"
+      }
+    },
+    {
+      "id": "insuficiencia-cardiaca:q043",
+      "stem": "Suspeita moderada de ICFEp com eco de repouso inconclusivo e dispneia principalmente no esforço. Qual é a vantagem de avaliação funcional selecionada?",
+      "options": [
+        "Substitui toda investigação pulmonar e hematológica",
+        "Confirma ICFEp pelo simples fato de o paciente parar o exercício",
+        "É obrigatória em todos os casos com FE preservada",
+        "Pode revelar alteração de pressões de enchimento que não aparece em repouso"
+      ],
+      "answer": 3,
+      "explanation": "ICFEp inicial pode manifestar anormalidade sobretudo sob estresse.",
+      "difficulty": "Avançado",
+      "review": "editorial",
+      "editorial": {
+        "level": "Avançado",
+        "stem": "Suspeita moderada de ICFEp com eco de repouso inconclusivo e dispneia principalmente no esforço. Qual é a vantagem de avaliação funcional selecionada?",
+        "options": [
+          "Substitui toda investigação pulmonar e hematológica",
+          "Confirma ICFEp pelo simples fato de o paciente parar o exercício",
+          "É obrigatória em todos os casos com FE preservada",
+          "Pode revelar alteração de pressões de enchimento que não aparece em repouso"
+        ],
+        "answer": 3,
+        "why": [
+          "Diagnósticos concorrentes continuam relevantes.",
+          "Limitação inespecífica não basta; os parâmetros objetivos são necessários.",
+          "Indicação depende da dúvida diagnóstica e da capacidade do exame de mudar a conduta.",
+          "ICFEp inicial pode manifestar anormalidade sobretudo sob estresse."
+        ],
+        "key": "ICFEp inicial pode manifestar anormalidade sobretudo sob estresse.",
+        "ref": "Diretriz Brasileira de Insuficiência Cardíaca 2026, seção 6.2",
+        "url": "https://journals.cardiol.br/wp-content/uploads/articles_xml/0066-782x-abc-123-10-e20260830/0066-782x-abc-123-10-e20260830.pdf#page=49",
+        "checkedOn": "2026-12-04"
+      }
+    },
+    {
+      "id": "insuficiencia-cardiaca:q044",
+      "stem": "Após IECA, paciente apresentou angioedema atribuído ao fármaco. Como isso afeta proposta de sacubitril/valsartana?",
+      "options": [
+        "Aguardar 36 horas torna o uso universalmente seguro",
+        "Introduzir com outro IECA concomitante para reduzir reação",
+        "Trocar por dose-alvo em uma tomada para evitar o problema",
+        "É uma contraindicação pertinente mesmo que se cogite aguardar 36 horas"
+      ],
+      "answer": 3,
+      "explanation": "O intervalo reduz superposição em pacientes elegíveis e não neutraliza antecedente de angioedema relacionado.",
+      "difficulty": "Avançado",
+      "review": "editorial",
+      "editorial": {
+        "level": "Avançado",
+        "stem": "Após IECA, paciente apresentou angioedema atribuído ao fármaco. Como isso afeta proposta de sacubitril/valsartana?",
+        "options": [
+          "Aguardar 36 horas torna o uso universalmente seguro",
+          "Introduzir com outro IECA concomitante para reduzir reação",
+          "Trocar por dose-alvo em uma tomada para evitar o problema",
+          "É uma contraindicação pertinente mesmo que se cogite aguardar 36 horas"
+        ],
+        "answer": 3,
+        "why": [
+          "O período de espera não anula contraindicações.",
+          "A concomitância aumenta risco de angioedema.",
+          "A frequencia de administração não remove a contraindicação.",
+          "O intervalo reduz superposição em pacientes elegíveis e não neutraliza antecedente de angioedema relacionado."
+        ],
+        "key": "O intervalo reduz superposição em pacientes elegíveis e não neutraliza antecedente de angioedema relacionado.",
+        "ref": "Diretriz Brasileira de Insuficiência Cardíaca 2026, capítulo 6",
+        "url": "https://journals.cardiol.br/wp-content/uploads/articles_xml/0066-782x-abc-123-10-e20260830/0066-782x-abc-123-10-e20260830.pdf#page=27",
+        "checkedOn": "2026-12-04"
+      }
+    },
+    {
+      "id": "insuficiencia-cardiaca:q045",
+      "stem": "Paciente com dispneia súbita, PA muito elevada e edema pulmonar, sem ganho de peso recente relevante. Qual mecanismo pode explicar o quadro?",
+      "options": [
+        "Ausência de congestão porque o peso não aumentou",
+        "Perda obrigatória de volume sanguíneo total",
+        "Redistribuição de volume pulmonar com aumento abrupto da pós-carga",
+        "Cardiomiopatia dilatada avançada obrigatória"
+      ],
+      "answer": 2,
+      "explanation": "A pressão de enchimento pode subir rapidamente mesmo sem acúmulo global importante de líquido.",
+      "difficulty": "Avançado",
+      "review": "editorial",
+      "editorial": {
+        "level": "Avançado",
+        "stem": "Paciente com dispneia súbita, PA muito elevada e edema pulmonar, sem ganho de peso recente relevante. Qual mecanismo pode explicar o quadro?",
+        "options": [
+          "Ausência de congestão porque o peso não aumentou",
+          "Perda obrigatória de volume sanguíneo total",
+          "Redistribuição de volume pulmonar com aumento abrupto da pós-carga",
+          "Cardiomiopatia dilatada avançada obrigatória"
+        ],
+        "answer": 2,
+        "why": [
+          "Congestão pulmonar pode ocorrer por redistribuição.",
+          "O mecanismo não exige hipovolemia.",
+          "A pressão de enchimento pode subir rapidamente mesmo sem acúmulo global importante de líquido.",
+          "O padrão também pode ocorrer com outros substratos e FE preservada."
+        ],
+        "key": "A pressão de enchimento pode subir rapidamente mesmo sem acúmulo global importante de líquido.",
+        "ref": "Diretriz Brasileira de Insuficiência Cardíaca 2026, capítulo 7",
+        "url": "https://journals.cardiol.br/wp-content/uploads/articles_xml/0066-782x-abc-123-10-e20260830/0066-782x-abc-123-10-e20260830.pdf#page=61",
+        "checkedOn": "2026-12-04"
+      }
+    },
+    {
+      "id": "insuficiencia-cardiaca:q046",
+      "stem": "PA muito baixa, lactato elevado, oligúria e congestão em IC descompensada. Qual prioridade deve orientar o manejo?",
+      "options": [
+        "Titular imediatamente terapia oral à dose-alvo sem estabilizar",
+        "Avaliar choque, restaurar perfusão e tratar o precipitante em ambiente monitorado",
+        "Vasodilatar agressivamente apesar da hipotensão",
+        "Considerar o quadro apenas como edema periférico crônico"
+      ],
+      "answer": 1,
+      "explanation": "A disfunção orgânica associada à hipoperfusão muda prioridade e exige ação urgente.",
+      "difficulty": "Avançado",
+      "review": "editorial",
+      "editorial": {
+        "level": "Avançado",
+        "stem": "PA muito baixa, lactato elevado, oligúria e congestão em IC descompensada. Qual prioridade deve orientar o manejo?",
+        "options": [
+          "Titular imediatamente terapia oral à dose-alvo sem estabilizar",
+          "Avaliar choque, restaurar perfusão e tratar o precipitante em ambiente monitorado",
+          "Vasodilatar agressivamente apesar da hipotensão",
+          "Considerar o quadro apenas como edema periférico crônico"
+        ],
+        "answer": 1,
+        "why": [
+          "Instabilidade prejudica a segurança da titulação de rotina.",
+          "A disfunção orgânica associada à hipoperfusão muda prioridade e exige ação urgente.",
+          "Pode comprometer ainda mais a perfusão.",
+          "O quadro sistêmico sugere hipoperfusão aguda."
+        ],
+        "key": "A disfunção orgânica associada à hipoperfusão muda prioridade e exige ação urgente.",
+        "ref": "Diretriz Brasileira de Insuficiência Cardíaca 2026, capítulo 7",
+        "url": "https://journals.cardiol.br/wp-content/uploads/articles_xml/0066-782x-abc-123-10-e20260830/0066-782x-abc-123-10-e20260830.pdf#page=61",
+        "checkedOn": "2026-12-04"
+      }
+    },
+    {
+      "id": "insuficiencia-cardiaca:q047",
+      "stem": "Qual distinção entre CDI e TRC é clinicamente correta?",
+      "options": [
+        "O CDI trata arritmias ventriculares ameaçadoras e a TRC busca corrigir dissincronia em perfis elegíveis",
+        "O CDI é a principal medida de descongestão imediata",
+        "A TRC é indicada pelo diagnóstico de qualquer arritmia",
+        "Ambos dispensam a terapia farmacológica fundamentada"
+      ],
+      "answer": 0,
+      "explanation": "Embora possam ser combinados em um dispositivo, objetivos e critérios de indicação diferem.",
+      "difficulty": "Avançado",
+      "review": "editorial",
+      "editorial": {
+        "level": "Avançado",
+        "stem": "Qual distinção entre CDI e TRC é clinicamente correta?",
+        "options": [
+          "O CDI trata arritmias ventriculares ameaçadoras e a TRC busca corrigir dissincronia em perfis elegíveis",
+          "O CDI é a principal medida de descongestão imediata",
+          "A TRC é indicada pelo diagnóstico de qualquer arritmia",
+          "Ambos dispensam a terapia farmacológica fundamentada"
+        ],
+        "answer": 0,
+        "why": [
+          "Embora possam ser combinados em um dispositivo, objetivos e critérios de indicação diferem.",
+          "Seu objetivo é proteção arrítmica, não alívio imediato de congestão.",
+          "A indicação depende de critérios de FE, QRS, ritmo, sintomas e tratamento.",
+          "São adições selecionadas, integradas ao cuidado de base."
+        ],
+        "key": "Embora possam ser combinados em um dispositivo, objetivos e critérios de indicação diferem.",
+        "ref": "Diretriz Brasileira de Insuficiência Cardíaca 2026, capítulo 6",
+        "url": "https://journals.cardiol.br/wp-content/uploads/articles_xml/0066-782x-abc-123-10-e20260830/0066-782x-abc-123-10-e20260830.pdf#page=27",
+        "checkedOn": "2026-12-04"
+      }
+    },
+    {
+      "id": "insuficiencia-cardiaca:q048",
+      "stem": "Mesmo após melhora significativa da dispneia, paciente mantém turgência jugular e edema. Qual interpretação é importante antes da alta?",
+      "options": [
+        "Pode persistir congestão residual que merece reavaliação",
+        "A dispneia melhorou, portanto é impossível haver congestão",
+        "A turgência jugular define melhora da perfusão periférica",
+        "O exame físico pode ser ignorado se houve diurese no primeiro dia"
+      ],
+      "answer": 0,
+      "explanation": "Sintomas respiratórios podem melhorar antes da completa descongestão clínica.",
+      "difficulty": "Avançado",
+      "review": "editorial",
+      "editorial": {
+        "level": "Avançado",
+        "stem": "Mesmo após melhora significativa da dispneia, paciente mantém turgência jugular e edema. Qual interpretação é importante antes da alta?",
+        "options": [
+          "Pode persistir congestão residual que merece reavaliação",
+          "A dispneia melhorou, portanto é impossível haver congestão",
+          "A turgência jugular define melhora da perfusão periférica",
+          "O exame físico pode ser ignorado se houve diurese no primeiro dia"
+        ],
+        "answer": 0,
+        "why": [
+          "Sintomas respiratórios podem melhorar antes da completa descongestão clínica.",
+          "Melhora de um sintoma não garante euvolemia.",
+          "É parâmetro mais ligado à pressão venosa sistêmica.",
+          "A reavaliação seriada integra o planejamento da alta."
+        ],
+        "key": "Sintomas respiratórios podem melhorar antes da completa descongestão clínica.",
+        "ref": "Diretriz Brasileira de Insuficiência Cardíaca 2026, capítulo 7",
+        "url": "https://journals.cardiol.br/wp-content/uploads/articles_xml/0066-782x-abc-123-10-e20260830/0066-782x-abc-123-10-e20260830.pdf#page=61",
+        "checkedOn": "2026-12-04"
+      }
+    },
+    {
+      "id": "insuficiencia-cardiaca:q049",
+      "stem": "Dois iSGLT2 aparecem na conciliação por prescritores diferentes. Qual atitude é apropriada?",
+      "options": [
+        "Manter os dois para somar os efeitos sem monitorar",
+        "Associar um terceiro iSGLT2 se a FE continuar reduzida",
+        "Suspender todo o tratamento de IC pela duplicidade",
+        "Identificar a duplicidade e reconciliar para uma opção indicada"
+      ],
+      "answer": 3,
+      "explanation": "A associação de dois fármacos da mesma classe não é a estratégia de benefício estudada.",
+      "difficulty": "Avançado",
+      "review": "editorial",
+      "editorial": {
+        "level": "Avançado",
+        "stem": "Dois iSGLT2 aparecem na conciliação por prescritores diferentes. Qual atitude é apropriada?",
+        "options": [
+          "Manter os dois para somar os efeitos sem monitorar",
+          "Associar um terceiro iSGLT2 se a FE continuar reduzida",
+          "Suspender todo o tratamento de IC pela duplicidade",
+          "Identificar a duplicidade e reconciliar para uma opção indicada"
+        ],
+        "answer": 3,
+        "why": [
+          "O aumento de exposição adiciona risco sem fundamento nesse esquema.",
+          "Persistência de FE baixa não justifica triplicação da classe.",
+          "Corrigir a duplicidade preservando a terapia necessária conforme o contexto.",
+          "A associação de dois fármacos da mesma classe não é a estratégia de benefício estudada."
+        ],
+        "key": "A associação de dois fármacos da mesma classe não é a estratégia de benefício estudada.",
+        "ref": "Diretriz Brasileira de Insuficiência Cardíaca 2026, capítulo 6",
+        "url": "https://journals.cardiol.br/wp-content/uploads/articles_xml/0066-782x-abc-123-10-e20260830/0066-782x-abc-123-10-e20260830.pdf#page=27",
+        "checkedOn": "2026-12-04"
+      }
+    },
+    {
+      "id": "insuficiencia-cardiaca:q050",
+      "stem": "Paciente relata dispneia com FEVE 55%, peptídeo elevado e regurgitação mitral importante. Por que investigar a valvopatia antes de atribuir tudo a ICFEp primária?",
+      "options": [
+        "Porque FE preservada exclui repercussão clínica valvar",
+        "Porque todo peptídeo elevado confirma ICFEp primária",
+        "Porque a etiologia pode dirigir tratamento específico mesmo que a FE esteja preservada",
+        "Porque cirurgias e intervenções valvares são guiadas apenas pela idade"
+      ],
+      "answer": 2,
+      "explanation": "Valvopatia pode explicar a síndrome e modificar a indicação de intervenções.",
+      "difficulty": "Avançado",
+      "review": "editorial",
+      "editorial": {
+        "level": "Avançado",
+        "stem": "Paciente relata dispneia com FEVE 55%, peptídeo elevado e regurgitação mitral importante. Por que investigar a valvopatia antes de atribuir tudo a ICFEp primária?",
+        "options": [
+          "Porque FE preservada exclui repercussão clínica valvar",
+          "Porque todo peptídeo elevado confirma ICFEp primária",
+          "Porque a etiologia pode dirigir tratamento específico mesmo que a FE esteja preservada",
+          "Porque cirurgias e intervenções valvares são guiadas apenas pela idade"
+        ],
+        "answer": 2,
+        "why": [
+          "Lesão valvar pode ser relevante mesmo com FEVE preservada.",
+          "O biomarcador não distingue todas as etiologias.",
+          "Valvopatia pode explicar a síndrome e modificar a indicação de intervenções.",
+          "A decisão depende da lesão, repercussão, sintomas e outros critérios."
+        ],
+        "key": "Valvopatia pode explicar a síndrome e modificar a indicação de intervenções.",
+        "ref": "Diretriz Brasileira de Insuficiência Cardíaca 2026, capítulos 2–3",
+        "url": "https://journals.cardiol.br/wp-content/uploads/articles_xml/0066-782x-abc-123-10-e20260830/0066-782x-abc-123-10-e20260830.pdf#page=12",
+        "checkedOn": "2026-12-04"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Lote de Cardiologia. Leitura dirigida de três resumos do Drive de 2023 e confronto com a Diretriz Brasileira de Insuficiência Cardíaca 2026. O recorte de acesso no SUS é mantido separado por referência ao PCDT vigente identificado. Revisão clínica independente pendente.",
+    "reviewStatus": "independent-review-pending",
+    "acervoConsultado": true,
+    "reviewDate": "2026-12-04",
+    "sourceCoverage": [
+      {
+        "driveFileId": "1IiuJN_f1iqM6am4Gb1debNtJN6YEYSBy",
+        "title": "Bruno Ferraz — Insuficiência Cardíaca, parte 1, 2023",
+        "url": "https://drive.google.com/file/d/1IiuJN_f1iqM6am4Gb1debNtJN6YEYSBy/view",
+        "scope": "Classificação funcional e por FEVE e algoritmo diagnóstico, pp. 5–6 e 21–22. As categorias antigas de FEVE foram atualizadas conforme a diretriz de 2026.",
+        "status": "textual-partial"
+      },
+      {
+        "driveFileId": "1EMOHl-OEB2WJ6tSJBLXgwUTSqzvG2_zZ",
+        "title": "Juan Demolinari — Insuficiência Cardíaca, parte 2, 2023",
+        "url": "https://drive.google.com/file/d/1EMOHl-OEB2WJ6tSJBLXgwUTSqzvG2_zZ/view",
+        "scope": "Reabilitação, intervenções não farmacológicas e introdução a dispositivos, incluindo a seção 4.1.",
+        "status": "textual-partial"
+      },
+      {
+        "driveFileId": "1gcvQ34DBP8ZJ1u3sK1dU5-iqHQRIdLi7",
+        "title": "Bruno Ferraz — Insuficiência Cardíaca Aguda, 2023",
+        "url": "https://drive.google.com/file/d/1gcvQ34DBP8ZJ1u3sK1dU5-iqHQRIdLi7/view",
+        "scope": "Seções 3.0 e 5.1 sobre apresentações, mecanismos e suporte respiratório.",
+        "status": "textual-partial"
+      }
+    ],
+    "externalReview": [
+      {
+        "title": "Diretriz Brasileira de Insuficiência Cardíaca 2026, capítulos 2–3",
+        "url": "https://journals.cardiol.br/wp-content/uploads/articles_xml/0066-782x-abc-123-10-e20260830/0066-782x-abc-123-10-e20260830.pdf#page=12",
+        "scope": "Fenótipos, trajetória, estágios e investigação"
+      },
+      {
+        "title": "Diretriz Brasileira de Insuficiência Cardíaca 2026, capítulo 6",
+        "url": "https://journals.cardiol.br/wp-content/uploads/articles_xml/0066-782x-abc-123-10-e20260830/0066-782x-abc-123-10-e20260830.pdf#page=27",
+        "scope": "Tratamento, segurança, doses do Quadro 6.1 e dispositivos"
+      },
+      {
+        "title": "Diretriz Brasileira de Insuficiência Cardíaca 2026, seção 6.2",
+        "url": "https://journals.cardiol.br/wp-content/uploads/articles_xml/0066-782x-abc-123-10-e20260830/0066-782x-abc-123-10-e20260830.pdf#page=49",
+        "scope": "Investigação e tratamento da ICFEp"
+      },
+      {
+        "title": "Diretriz Brasileira de Insuficiência Cardíaca 2026, capítulo 7",
+        "url": "https://journals.cardiol.br/wp-content/uploads/articles_xml/0066-782x-abc-123-10-e20260830/0066-782x-abc-123-10-e20260830.pdf#page=61",
+        "scope": "Perfis, descongestão, suporte ventilatório e transição pós-alta; Figura 7.5 e texto sobre furosemida IV inicial"
+      }
+    ]
+  }
+}

@@ -1,5 +1,6 @@
 """Headless Chromium smoke/regression. Uses set_content and in-memory storage because this sandbox blocks file:// and localhost navigation. Run after npm run build. Requires Python Playwright and Chromium."""
 import os
+import json
 from pathlib import Path
 from playwright.sync_api import sync_playwright
 ROOT=Path(__file__).resolve().parents[1]
@@ -11,7 +12,10 @@ with sync_playwright() as p:
     page=b.new_page(viewport={'width':1280,'height':900});errors=[];page.on('pageerror',lambda e:errors.append(str(e)))
     page.set_content(HTML.replace('<script>',INIT,1),wait_until='load')
     counts=page.evaluate('({chapters:topics.length,questions:totalQuestions,editorial:Object.keys(editorial31).length})')
-    assert counts=={'chapters':27,'questions':227,'editorial':107};print('PASS: dashboard and content counts',counts)
+    expected = json.loads((ROOT/'dist/content-report.json').read_text())
+    assert counts == {'chapters': expected['chapters'], 'questions': expected['questions'], 'editorial': expected['editorialQuestions']}
+    consulted = page.evaluate('topicRecords.filter(topic=>topic.provenance.acervoConsultado).length')
+    print('PASS: dashboard and content counts',counts)
     page.evaluate('library()');assert 'Biblioteca médica' in page.locator('#content').inner_text()
     page.set_viewport_size({'width':390,'height':844})
     for i in range(counts['chapters']):
@@ -60,23 +64,23 @@ with sync_playwright() as p:
     assert page.evaluate("storage4.exportBackup().state.cmA_quiz_v2['derrame-pleural:q050']") is not None
     print('PASS: 50 editorial questions in the bank; last new question graded and stored by stable ID')
     page.get_by_role('button',name='Revisão científica',exact=True).click()
-    assert page.locator('#scienceCount').inner_text()=='1 de 27 capítulos'
+    assert page.locator('#scienceCount').inner_text()==f"1 de {counts['chapters']} capítulos"
     assert page.locator('.science-record[open] a').count()>0
     assert 'Leitura textual parcial' in page.locator('.science-record[open]').inner_text()
     page.locator('#scienceQuery').fill('')
-    assert page.locator('.science-record').count()==27
+    assert page.locator('.science-record').count()==counts['chapters']
     page.select_option('#scienceCoverage','yes')
-    assert page.locator('.science-record').count()==1
+    assert page.locator('.science-record').count()==consulted
     page.select_option('#scienceArea','Pediatria')
     assert page.locator('.science-record').count()==0
     page.select_option('#scienceArea','')
     page.select_option('#scienceCoverage','no')
-    assert page.locator('.science-record').count()==26
+    assert page.locator('.science-record').count()==counts['chapters']-consulted
     page.select_option('#scienceStatus','independent-review-pending')
-    assert page.locator('.science-record').count()==26
+    assert page.locator('.science-record').count()==counts['chapters']-consulted
     page.select_option('#scienceCoverage','')
     page.locator('#scienceQuery').fill('pneumologia')
-    assert 0<page.locator('.science-record').count()<27
+    assert 0<page.locator('.science-record').count()<counts['chapters']
     row = page.locator('.science-record',has_text='Derrame pleural')
     row.locator('summary').click()
     row.get_by_role('button',name='Abrir capítulo').click()
