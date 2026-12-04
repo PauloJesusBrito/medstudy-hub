@@ -1,0 +1,216 @@
+{
+  "schemaVersion": 1,
+  "id": "apendicite-aguda",
+  "legacyIndex": 14,
+  "area": "Cirurgia",
+  "specialty": "Cirurgia geral",
+  "title": "Apendicite aguda",
+  "subtitle": "Abdome agudo inflamatório, imagem e controle de foco",
+  "summary": [
+    [
+      "Fisiopatologia",
+      "Obstrução luminal e inflamação podem aumentar pressão intraluminal, comprometer perfusão e culminar em necrose ou perfuração. Nem toda apendicite segue a mesma evolução."
+    ],
+    [
+      "História e exame",
+      "Dor inicialmente periumbilical com migração para fossa ilíaca direita é clássica, mas não universal. Avaliar anorexia, náuseas, febre e sinais peritoneais. Idosos, gestantes e crianças podem ter manifestações atípicas."
+    ],
+    [
+      "Investigação",
+      "Hemograma, PCR, urina e teste de gravidez conforme contexto. Escores de risco auxiliam estratificação, não substituem exame e imagem. US é útil em crianças e gestantes; TC em adultos quando indicada; RM é alternativa na gestação."
+    ],
+    [
+      "Diferenciais",
+      "Gastroenterite, adenite mesentérica, diverticulite, cálculo ureteral, doença inflamatória pélvica, torção anexial e gestação ectópica. Instabilidade exige abordagem imediata."
+    ],
+    [
+      "Tratamento",
+      "Apendicectomia laparoscópica é tratamento definitivo habitual. Antibióticos sem cirurgia podem ser discutidos em pacientes selecionados com apendicite não complicada, após imagem e decisão compartilhada; risco de recorrência e apendicolito importam."
+    ],
+    [
+      "Antibioticoterapia e pós-operatório",
+      "Administrar profilaxia perioperatória com cobertura de flora entérica conforme protocolo. Na apendicite não complicada com ressecção adequada, não prolongar antibiótico rotineiramente. Complicada requer controle de foco e curso individualizado, geralmente curto após controle adequado."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Fisiopatologia",
+      "html": "<p>Obstrução luminal e inflamação podem aumentar pressão intraluminal, comprometer perfusão e culminar em necrose ou perfuração. Nem toda apendicite segue a mesma evolução.</p>"
+    },
+    {
+      "title": "História e exame",
+      "html": "<p>Dor inicialmente periumbilical com migração para fossa ilíaca direita é clássica, mas não universal. Avaliar anorexia, náuseas, febre e sinais peritoneais. Idosos, gestantes e crianças podem ter manifestações atípicas.</p>"
+    },
+    {
+      "title": "Investigação",
+      "html": "<p>Hemograma, PCR, urina e teste de gravidez conforme contexto. Escores de risco auxiliam estratificação, não substituem exame e imagem. US é útil em crianças e gestantes; TC em adultos quando indicada; RM é alternativa na gestação.</p>"
+    },
+    {
+      "title": "Diferenciais",
+      "html": "<p>Gastroenterite, adenite mesentérica, diverticulite, cálculo ureteral, doença inflamatória pélvica, torção anexial e gestação ectópica. Instabilidade exige abordagem imediata.</p>"
+    },
+    {
+      "title": "Tratamento",
+      "html": "<p>Apendicectomia laparoscópica é tratamento definitivo habitual. Antibióticos sem cirurgia podem ser discutidos em pacientes selecionados com apendicite não complicada, após imagem e decisão compartilhada; risco de recorrência e apendicolito importam.</p>"
+    },
+    {
+      "title": "Antibioticoterapia e pós-operatório",
+      "html": "<p>Administrar profilaxia perioperatória com cobertura de flora entérica conforme protocolo. Na apendicite não complicada com ressecção adequada, não prolongar antibiótico rotineiramente. Complicada requer controle de foco e curso individualizado, geralmente curto após controle adequado.</p>"
+    }
+  ],
+  "drugs": [
+    [
+      "Cefazolina + metronidazol",
+      "Cefalosporina de 1ª geração + nitroimidazólico",
+      "Exemplo profilático adulto: cefazolina 2 g IV (3 g se ≥120 kg) + metronidazol 500 mg IV antes da incisão",
+      "Dose perioperatória; redose conforme duração e perdas",
+      "Conferir protocolo cirúrgico, alergia e ajuste. Não é esquema universal de tratamento da peritonite."
+    ]
+  ],
+  "notes": "Material educacional. Esquemas ilustrativos em adultos quando aplicáveis, salvo indicação explícita. Conferir diretriz integral, bula e protocolo local. Revisão clínica independente pendente.",
+  "references": [
+    {
+      "title": "WSES Jerusalem Guidelines — edição 2025",
+      "url": "https://doi.org/10.1001/jamasurg.2025.6218"
+    }
+  ],
+  "case": {
+    "title": "Apendicite aguda — aplicação clínica",
+    "presentation": "Adulto com dor migratória para FID, febre e defesa localizada.",
+    "question": "Qual estratégia?",
+    "options": [
+      "Alta sem avaliação",
+      "Avaliação cirúrgica, exames e imagem conforme risco",
+      "Aguardar ruptura",
+      "Laxante como tratamento definitivo"
+    ],
+    "answer": 1,
+    "explanation": "A combinação sugere apendicite; estratificar complicações e encaminhar para avaliação cirúrgica."
+  },
+  "flashcards": [
+    {
+      "id": "apendicite-aguda:f001",
+      "question": "Dor migratória indica o quê?",
+      "answer": "Progressão de irritação visceral para parietal."
+    },
+    {
+      "id": "apendicite-aguda:f002",
+      "question": "Antibióticos substituem cirurgia em todos?",
+      "answer": "Não; apenas seleção cuidadosa e decisão compartilhada."
+    },
+    {
+      "id": "apendicite-aguda:f003",
+      "question": "O que muda na perfuração?",
+      "answer": "Controle de foco e terapia antimicrobiana para infecção complicada."
+    }
+  ],
+  "questions": [
+    {
+      "id": "apendicite-aguda:q001",
+      "stem": "Qual sintoma é clássico, embora não obrigatório, na apendicite?",
+      "options": [
+        "Dor migratória para FID",
+        "Hemoptise",
+        "Poliúria",
+        "Diplopia"
+      ],
+      "answer": 0,
+      "explanation": "Reflete evolução da dor visceral para parietal.",
+      "difficulty": "Fácil",
+      "review": "editorial",
+      "editorial": {
+        "level": "Fácil",
+        "stem": "Qual sintoma é clássico, embora não obrigatório, na apendicite?",
+        "options": [
+          "Dor migratória para FID",
+          "Hemoptise",
+          "Poliúria",
+          "Diplopia"
+        ],
+        "answer": 0,
+        "why": [
+          "Reflete evolução da dor visceral para parietal.",
+          "Sugere causa respiratória.",
+          "Não é manifestação típica.",
+          "Não é manifestação típica."
+        ],
+        "key": "Apresentações atípicas existem.",
+        "ref": "WSES Jerusalem Guidelines — edição 2025",
+        "url": "https://doi.org/10.1001/jamasurg.2025.6218"
+      }
+    },
+    {
+      "id": "apendicite-aguda:q002",
+      "stem": "Paciente jovem com dor em FID e possibilidade de gestação. Qual exame é essencial no raciocínio inicial?",
+      "options": [
+        "TSH",
+        "Teste de gravidez",
+        "Troponina isolada",
+        "Espirometria"
+      ],
+      "answer": 1,
+      "explanation": "Permite considerar gestação ectópica e adaptar imagem.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Paciente jovem com dor em FID e possibilidade de gestação. Qual exame é essencial no raciocínio inicial?",
+        "options": [
+          "TSH",
+          "Teste de gravidez",
+          "Troponina isolada",
+          "Espirometria"
+        ],
+        "answer": 1,
+        "why": [
+          "Não é prioritário.",
+          "Permite considerar gestação ectópica e adaptar imagem.",
+          "Não esclarece dor em FID.",
+          "Não tem indicação inicial."
+        ],
+        "key": "Excluir causas gineco-obstétricas.",
+        "ref": "WSES Jerusalem Guidelines — edição 2025",
+        "url": "https://doi.org/10.1001/jamasurg.2025.6218"
+      }
+    },
+    {
+      "id": "apendicite-aguda:q003",
+      "stem": "Após apendicectomia não complicada com controle adequado, qual estratégia?",
+      "options": [
+        "Antibiótico por 30 dias",
+        "Antibiótico vitalício",
+        "Não prolongar antibiótico rotineiramente",
+        "Antifúngico obrigatório"
+      ],
+      "answer": 2,
+      "explanation": "Profilaxia perioperatória é suficiente em geral.",
+      "difficulty": "Difícil",
+      "review": "editorial",
+      "editorial": {
+        "level": "Difícil",
+        "stem": "Após apendicectomia não complicada com controle adequado, qual estratégia?",
+        "options": [
+          "Antibiótico por 30 dias",
+          "Antibiótico vitalício",
+          "Não prolongar antibiótico rotineiramente",
+          "Antifúngico obrigatório"
+        ],
+        "answer": 2,
+        "why": [
+          "Não há indicação rotineira.",
+          "Não há indicação.",
+          "Profilaxia perioperatória é suficiente em geral.",
+          "Não é indicado de rotina."
+        ],
+        "key": "Diferenciar profilaxia de tratamento.",
+        "ref": "WSES Jerusalem Guidelines — edição 2025",
+        "url": "https://doi.org/10.1001/jamasurg.2025.6218"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "MedStudy Hub 3.3",
+    "reviewStatus": "independent-review-pending",
+    "acervoConsultado": false
+  }
+}

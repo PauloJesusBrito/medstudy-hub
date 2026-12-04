@@ -1,0 +1,409 @@
+{
+  "schemaVersion": 1,
+  "id": "diabetes-mellitus",
+  "legacyIndex": 1,
+  "area": "Clínica Médica",
+  "specialty": "Endocrinologia",
+  "title": "Diabetes mellitus",
+  "subtitle": "Classificação, diagnóstico, tratamento e complicações",
+  "summary": [
+    [
+      "Definição e tipos",
+      "DM é hiperglicemia crônica por deficiência de secreção de insulina, resistência à insulina ou ambas. DM1: destruição geralmente autoimune das células beta e deficiência absoluta. DM2: resistência insulínica e falência progressiva das células beta. Há diabetes gestacional e formas secundárias/monogênicas."
+    ],
+    [
+      "Diagnóstico",
+      "Critérios em não gestantes: jejum ≥126 mg/dL; HbA1c ≥6,5%; glicemia 2h após 75 g ≥200 mg/dL; ou glicemia casual ≥200 mg/dL com sintomas clássicos/crise. Sem hiperglicemia inequívoca, confirmar com segundo teste alterado. Pré-diabetes: jejum 100–125, HbA1c 5,7–6,4% ou TOTG 2h 140–199 mg/dL (ADA)."
+    ],
+    [
+      "Avaliação e metas",
+      "Avaliar PA, peso, risco cardiovascular, tabagismo, alimentação, atividade física, função renal (TFGe e albuminúria), lipídios, retina, pés e neuropatia. HbA1c <7% é meta frequente em muitos adultos, mas deve ser individualizada conforme idade, comorbidades, risco de hipoglicemia e preferências."
+    ],
+    [
+      "Tratamento",
+      "Educação, alimentação individualizada, exercício, sono e cessação do tabagismo. DM1 requer insulinoterapia basal-bolus ou bomba. No DM2, metformina é opção comum quando apropriada; iSGLT2 e agonistas GLP-1 têm prioridade em perfis com insuficiência cardíaca, DRC, doença cardiovascular ou necessidade de perda ponderal. Insulina se catabolismo, cetose, hiperglicemia sintomática importante ou controle inadequado."
+    ],
+    [
+      "Complicações",
+      "Agudas: hipoglicemia, cetoacidose diabética (cetose + acidose) e estado hiperglicêmico hiperosmolar (hiperosmolalidade/desidratação). Crônicas microvasculares: retinopatia, nefropatia e neuropatia. Macrovasculares: coronariopatia, AVC e doença arterial periférica."
+    ],
+    [
+      "Raciocínio clínico",
+      "Poliúria, polidipsia e perda ponderal sugerem hiperglicemia. Vômitos, dor abdominal e respiração de Kussmaul exigem investigar CAD. Confusão e desidratação intensa sugerem EHH. Pesquisar precipitantes como infecção, omissão de insulina, infarto, AVC e corticoides."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "1. Fisiopatologia e classificação",
+      "html": "<p>O diabetes mellitus (DM) é um conjunto heterogêneo de doenças caracterizadas por hiperglicemia persistente. A glicose elevada decorre de produção insuficiente de insulina, resistência à ação da insulina ou ambas. A insulina normalmente favorece a captação periférica de glicose, reduz a produção hepática de glicose e inibe a lipólise e a cetogênese.</p><p><b>DM1:</b> destruição autoimune das células beta pancreáticas, frequentemente associada a autoanticorpos (anti-GAD65, IA-2, ZnT8 e/ou anti-insulina) e deficiência absoluta de insulina. Pode começar em qualquer idade. A deficiência de insulina favorece lipólise e cetogênese, explicando o risco de cetoacidose.</p><p><b>DM2:</b> resistência insulínica em músculo, fígado e tecido adiposo, acompanhada de perda progressiva da capacidade secretória das células beta. Obesidade visceral, predisposição genética, sedentarismo, sono inadequado e envelhecimento contribuem. Hiperinsulinemia compensatória pode preceder a hiperglicemia.</p><p>Outras categorias incluem diabetes gestacional, formas monogênicas (p. ex., MODY), doenças do pâncreas exócrino, endocrinopatias e diabetes induzido por medicamentos, como glicocorticoides.</p>"
+    },
+    {
+      "title": "2. Diagnóstico, confirmação e classificação clínica",
+      "html": "<p>Em adultos não gestantes, os critérios diagnósticos incluem glicemia plasmática de jejum ≥126 mg/dL (jejum de pelo menos 8 horas), HbA1c ≥6,5% por método padronizado, glicemia 2 horas após 75 g de glicose ≥200 mg/dL, ou glicemia casual ≥200 mg/dL na presença de sintomas clássicos ou crise hiperglicêmica. Na ausência de hiperglicemia inequívoca, confirmar com segundo resultado alterado, no mesmo teste em outra amostra ou por teste diferente.</p><p>Pré-diabetes: glicemia de jejum 100–125 mg/dL, HbA1c 5,7–6,4% ou glicemia 2 horas no TOTG 140–199 mg/dL (critérios ADA). A HbA1c pode ser enganosa em anemia, hemoglobinopatias, transfusão recente, gestação, doença renal avançada e situações que alteram a sobrevida eritrocitária; nesses contextos, priorizar critérios de glicose plasmática.</p><p>A classificação deve integrar idade de início, velocidade de progressão, IMC, história familiar, cetose, autoanticorpos e peptídeo C quando houver dúvida. Não rotular automaticamente todo adulto com excesso de peso como DM2 nem todo jovem como DM1.</p>"
+    },
+    {
+      "title": "3. Avaliação inicial e metas individualizadas",
+      "html": "<p>Na avaliação inicial, documentar sintomas, peso/IMC e circunferência abdominal, pressão arterial, tabagismo, padrão alimentar, atividade física, uso de medicamentos, hipoglicemia, saúde mental e determinantes sociais. Solicitar HbA1c, perfil lipídico, creatinina/TFGe, relação albumina-creatinina urinária (RAC), eletrólitos quando indicado e avaliação hepática conforme contexto. Examinar pés, pulsos, pele, sensibilidade com monofilamento e vibração; organizar rastreio oftalmológico.</p><p>HbA1c <7% é meta frequente para muitos adultos não gestantes, mas não é universal. Meta mais rigorosa pode ser razoável quando alcançável sem hipoglicemia ou carga excessiva; metas menos rigorosas são apropriadas em fragilidade, comorbidades avançadas, expectativa de vida limitada ou hipoglicemias graves. Para muitos adultos, glicemia pré-prandial de 80–130 mg/dL e pico pós-prandial <180 mg/dL são referências usuais, a individualizar.</p><p>Rever adesão, tolerabilidade, custo e resultados em intervalos regulares, frequentemente a cada 3–6 meses. Não adiar intensificação quando as metas não são atingidas; igualmente, desintensificar quando o risco de hipoglicemia ou o ônus terapêutico supera o benefício.</p>"
+    },
+    {
+      "title": "4. Escolha farmacológica no DM2: raciocínio por comorbidade",
+      "html": "<p>A farmacoterapia deve começar no diagnóstico, acompanhada de educação em diabetes e intervenção sobre estilo de vida. A metformina continua uma opção eficaz, de baixo custo e baixo risco de hipoglicemia, mas não precisa ser a primeira escolha em todos: em insuficiência cardíaca, doença renal crônica ou doença cardiovascular aterosclerótica, um inibidor de SGLT2 e/ou agonista do receptor GLP-1 com benefício comprovado pode ter prioridade, independentemente da HbA1c ou do uso concomitante de metformina.</p><p>Quando a necessidade principal é perda ponderal e redução glicêmica potente, agonistas GLP-1 (p. ex., semaglutida) ou agonistas duais GIP/GLP-1 (p. ex., tirzepatida, conforme indicação e disponibilidade) têm alta eficácia. iSGLT2 são especialmente relevantes para proteção cardiorrenal. DPP-4 têm eficácia glicêmica mais modesta e são neutros no peso. Sulfonilureias são acessíveis, mas causam hipoglicemia e ganho ponderal. Pioglitazona pode ajudar em contextos selecionados, mas pode causar edema, ganho de peso e piorar insuficiência cardíaca.</p><p>Considerar insulinoterapia desde o início se houver sintomas catabólicos, perda ponderal inexplicada, cetose, glicemia muito elevada (por exemplo, ≥300 mg/dL) ou HbA1c >10%, ou falha de outras opções. Na intensificação em usuário de insulina basal, avaliar GLP-1 antes de adicionar múltiplas doses prandiais, se apropriado.</p>"
+    },
+    {
+      "title": "5. Insulinoterapia e situações especiais",
+      "html": "<p>No DM1, a insulinoterapia é indispensável e deve reproduzir a secreção basal e prandial: esquema basal-bolus com análogo basal e insulina rápida/ultrarrápida antes das refeições, ou bomba de infusão. A dose total diária frequentemente fica em torno de 0,4–1,0 U/kg/dia, mas varia muito com puberdade, gestação, doença intercorrente, exercício, função renal e sensibilidade. Uma divisão inicial aproximada pode ser 40–50% basal e o restante prandial, ajustada por contagem de carboidratos e monitorização.</p><p>No DM2, a insulina basal pode começar com 0,1–0,2 U/kg/dia ou 10 unidades/dia, com titulação orientada pela glicemia de jejum. Antes de aumentar indefinidamente a basal, procurar hipoglicemia noturna, grande diferença entre glicemia ao deitar e ao acordar ou hiperglicemia pós-prandial — sinais de sobrebasalização. A insulina prandial pode ser iniciada com 4 unidades ou cerca de 10% da dose basal na maior refeição, com titulação individual.</p><p>Na gestação, a insulina é a opção farmacológica de referência quando a intervenção não farmacológica não basta; metas glicêmicas e esquemas são específicos. Em doença renal, a depuração de insulina pode diminuir e o risco de hipoglicemia aumenta. Instruir sobre armazenamento, rodízio de locais, técnica, reconhecimento/tratamento de hipoglicemia e plano para dias de doença.</p>"
+    },
+    {
+      "title": "6. Complicações, rastreamento e urgências",
+      "html": "<p><b>Microvasculares:</b> retinopatia, doença renal diabética e neuropatia periférica/autonômica. <b>Macrovasculares:</b> doença coronariana, AVC e doença arterial periférica. A prevenção é multifatorial: controle glicêmico e pressórico, cessação do tabagismo, estatina quando indicada, bloqueio do sistema renina-angiotensina em albuminúria e iSGLT2/GLP-1 em perfis apropriados.</p><p>Na doença renal, medir TFGe e RAC pelo menos anualmente em todos com DM2 e após 5 anos de DM1, com maior frequência quando alteradas. Avaliação retiniana deve ocorrer no diagnóstico do DM2 e, em geral, até 5 anos após início do DM1; periodicidade posterior depende do achado. Examinar os pés ao menos anualmente e em toda consulta de alto risco.</p><p><b>Cetoacidose diabética (CAD):</b> hiperglicemia ou diabetes conhecido, cetonemia/cetonúria e acidose metabólica; pode ocorrer com glicemia não muito elevada, especialmente com iSGLT2. <b>Estado hiperglicêmico hiperosmolar (EHH):</b> hiperglicemia intensa, hiperosmolalidade e desidratação, com cetose/acidose menos proeminentes. Ambos exigem tratamento hospitalar protocolado com fluidos, insulina, eletrólitos e busca do precipitante. Hipoglicemia grave exige glicose ou glucagon conforme via disponível.</p>"
+    },
+    {
+      "title": "Atualização de evidências — Diabetes",
+      "html": "<div class='call good'><b>Revisão de fontes — 21/11/2026</b></div><p>A ADA publica Standards of Care anualmente; esta edição utiliza os Standards 2026. Escolhas de fármacos no DM2 devem integrar ASCVD, insuficiência cardíaca, DRC, peso, risco de hipoglicemia, custo e preferência. A diretriz americana não substitui bula Anvisa, PCDT e protocolos brasileiros.</p>"
+    }
+  ],
+  "drugs": [
+    [
+      "Metformina",
+      "Biguanida; reduz produção hepática de glicose e melhora sensibilidade à insulina",
+      "IR: 500 mg VO com refeição 1x/dia ou 500 mg 2x/dia; aumentar 500 mg a cada 1–2 semanas conforme tolerância. ER: 500 mg à noite, titulação gradual. Alvo comum 1.500–2.000 mg/dia (limite depende da formulação).",
+      "Uso crônico; revisar a cada 3–6 meses.",
+      "Contraindicada com TFGe <30 mL/min/1,73 m². Em TFGe 30–45, geralmente não iniciar; se já usa, reavaliar risco/benefício e dose. Suspender temporariamente em hipóxia, sepse, desidratação/IRA e situações específicas com contraste. Monitorar B12 em uso prolongado."
+    ],
+    [
+      "Empagliflozina",
+      "Inibidor de SGLT2; glicosúria/natriurese e benefício cardiorrenal",
+      "10 mg VO 1x/dia; pode-se considerar 25 mg/dia se necessidade glicêmica adicional e tolerabilidade.",
+      "Uso crônico; benefícios cardiorrenais dependem de elegibilidade e persistência.",
+      "Avaliar TFGe e volemia. Risco de micose genital, depleção volêmica e cetoacidose euglicêmica. Pausar antes de cirurgia/jejum prolongado e em doença aguda grave; orientar higiene e sintomas de cetose."
+    ],
+    [
+      "Dapagliflozina",
+      "Inibidor de SGLT2",
+      "10 mg VO 1x/dia nas indicações cardiorrenais e renais; a dose glicêmica depende da indicação e da função renal.",
+      "Uso crônico.",
+      "Não usar para “tratar” CAD. A eficácia glicêmica cai com TFGe baixa, mas benefício renal/cardiovascular pode persistir conforme indicação aprovada. Pausar em jejum prolongado/cirurgia/doença crítica."
+    ],
+    [
+      "Semaglutida subcutânea",
+      "Agonista do receptor GLP-1",
+      "0,25 mg SC 1x/semana por 4 semanas; depois 0,5 mg/semana. Se necessário e disponível na apresentação/indicação, aumentar após pelo menos 4 semanas por etapa (1 mg e, em algumas indicações, 2 mg/semana).",
+      "Crônico; reavaliar resposta, peso e tolerabilidade em 3–6 meses. 0,25 mg é dose de início, não dose de manutenção glicêmica.",
+      "Náuseas/vômitos, doença biliar e desidratação; considerar risco de retinopatia se queda glicêmica rápida. Evitar em história pessoal/familiar de carcinoma medular de tireoide ou MEN2 conforme bula local."
+    ],
+    [
+      "Liraglutida",
+      "Agonista do receptor GLP-1",
+      "0,6 mg SC 1x/dia por 1 semana; subir para 1,2 mg/dia; pode aumentar para 1,8 mg/dia se necessário.",
+      "Crônico; reavaliar benefício e tolerância.",
+      "Efeitos gastrointestinais, doença biliar e desidratação. Não associar a outro agonista GLP-1."
+    ],
+    [
+      "Sitagliptina",
+      "Inibidor da DPP-4",
+      "100 mg VO 1x/dia; ajustar à função renal (50 mg/dia ou 25 mg/dia nas faixas de TFGe mais baixas).",
+      "Crônico, enquanto houver benefício e tolerabilidade.",
+      "Efeito glicêmico intermediário/baixo, peso neutro e baixo risco isolado de hipoglicemia. Não combinar de rotina com agonista GLP-1."
+    ],
+    [
+      "Gliclazida MR",
+      "Sulfonilureia; aumenta secreção pancreática de insulina",
+      "30 mg VO pela manhã com café; aumentar gradualmente conforme glicemia, até 120 mg/dia conforme apresentação/bula.",
+      "Crônico, com reavaliação frequente; reduzir/suspender se hipoglicemia.",
+      "Hipoglicemia e ganho de peso; cautela em idosos, alimentação irregular e DRC. Reavaliar dose quando adicionar insulina ou fármaco de maior eficácia."
+    ],
+    [
+      "Insulina basal (glargina/NPH/degludeca)",
+      "Insulina de ação basal",
+      "DM2: início frequente 0,1–0,2 U/kg/dia ou 10 U/dia SC, com titulação pela glicemia de jejum. DM1: esquema basal-bolus; dose total inicial frequentemente 0,4–1 U/kg/dia, individualizada.",
+      "DM1: permanente. DM2: conforme necessidade, muitas vezes longa duração.",
+      "A dose deve ser ajustada por glicemia/CGM, refeições, atividade, função renal e risco de hipoglicemia. Não há dose fixa universal. Educação é obrigatória."
+    ]
+  ],
+  "notes": "A tabela mostra doses usuais de adultos para estudo. A escolha depende de comorbidades, função renal/hepática, gestação, acesso e bula brasileira. Não usar doses de apresentações de obesidade como se fossem equivalentes às apresentações para DM.",
+  "references": [
+    {
+      "title": "ADA — Standards of Care in Diabetes 2026",
+      "url": "https://professional.diabetes.org/standards-of-care"
+    },
+    {
+      "title": "ADA 2026 — Pharmacologic Approaches to Glycemic Treatment",
+      "url": "https://diabetesjournals.org/care/issue/49/Supplement_1"
+    },
+    {
+      "title": "KDIGO 2024 — CKD Evaluation and Management",
+      "url": "https://kdigo.org/guidelines/ckd-evaluation-and-management/"
+    },
+    {
+      "title": "KDIGO 2027 CKD medications focused update — draft under revision, not final",
+      "url": "https://kdigo.org/guidelines/ckd-evaluation-and-management/"
+    }
+  ],
+  "case": {
+    "title": "Hiperglicemia com doença cardiovascular e renal",
+    "presentation": "Homem de 62 anos com DM2, IMC 32 kg/m², insuficiência cardíaca com fração de ejeção reduzida e DRC G3b A3. HbA1c 7,2% em metformina, TFGe 38 mL/min/1,73 m² e RAC 620 mg/g. Sem sintomas de hiperglicemia.",
+    "question": "Qual é a principal prioridade farmacológica a considerar, além do cuidado multifatorial?",
+    "options": [
+      "Intensificar sulfonilureia apenas para reduzir HbA1c",
+      "Considerar iSGLT2 com benefício cardiorrenal, se elegível, sem basear a decisão somente na HbA1c",
+      "Suspender todo tratamento e observar",
+      "Adicionar insulina prandial em todas as refeições obrigatoriamente"
+    ],
+    "answer": 1,
+    "explanation": "iSGLT2 com benefício cardiorrenal são indicados em perfis elegíveis com insuficiência cardíaca e DRC, mesmo quando a HbA1c está próxima da meta. Verificar eTFG, volemia, risco de cetoacidose e precauções perioperatórias. Considerar também bloqueio do SRAA em albuminúria, controle pressórico e manejo global."
+  },
+  "flashcards": [
+    {
+      "id": "diabetes-mellitus:f001",
+      "question": "Quais são os quatro critérios laboratoriais diagnósticos clássicos de DM em adultos não gestantes?",
+      "answer": "Jejum ≥126 mg/dL; HbA1c ≥6,5%; glicemia 2 h após 75 g ≥200 mg/dL; ou glicemia casual ≥200 mg/dL com sintomas clássicos/crise. Sem hiperglicemia inequívoca, confirmar."
+    },
+    {
+      "id": "diabetes-mellitus:f002",
+      "question": "Quando a HbA1c pode ser pouco confiável?",
+      "answer": "Quando há alterações da sobrevida eritrocitária ou interferências: anemia importante, hemoglobinopatias, transfusão recente, gestação e alguns cenários de DRC avançada, entre outros."
+    },
+    {
+      "id": "diabetes-mellitus:f003",
+      "question": "Qual é o papel cardiorrenal dos iSGLT2?",
+      "answer": "Em pessoas elegíveis com insuficiência cardíaca e/ou DRC, reduzem eventos de insuficiência cardíaca e progressão renal, além do efeito glicêmico. A indicação não depende apenas da HbA1c."
+    },
+    {
+      "id": "diabetes-mellitus:f004",
+      "question": "Como se inicia frequentemente insulina basal no DM2?",
+      "answer": "Com 10 unidades/dia ou 0,1–0,2 U/kg/dia SC, ajustando conforme glicemia de jejum, hipoglicemia, alimentação e função renal; não há dose fixa universal."
+    },
+    {
+      "id": "diabetes-mellitus:f005",
+      "question": "Quais são os sinais de alerta de CAD em pessoa usando iSGLT2?",
+      "answer": "Náuseas, vômitos, dor abdominal, mal-estar, taquipneia e cetonemia/acidose, mesmo com glicemia não muito elevada; requer avaliação urgente."
+    }
+  ],
+  "questions": [
+    {
+      "id": "diabetes-mellitus:q001",
+      "stem": "Pessoa assintomática tem glicemia de jejum 132 mg/dL. Conduta?",
+      "options": [
+        "Diagnosticar definitivamente com um único resultado",
+        "Repetir/confirmar com segundo teste alterado",
+        "Solicitar apenas insulina sérica",
+        "Classificar como pré-diabetes"
+      ],
+      "answer": 1,
+      "explanation": "Sem hiperglicemia inequívoca, um resultado na faixa diagnóstica deve ser confirmado.",
+      "difficulty": "Médio",
+      "review": "legacy",
+      "editorial": null
+    },
+    {
+      "id": "diabetes-mellitus:q002",
+      "stem": "Qual mecanismo caracteriza DM1?",
+      "options": [
+        "Resistência insulínica isolada",
+        "Destruição autoimune das células beta",
+        "Excesso de cortisol em todos os casos",
+        "Hiperglicemia apenas na gestação"
+      ],
+      "answer": 1,
+      "explanation": "DM1 resulta geralmente de destruição autoimune das células beta e deficiência absoluta de insulina.",
+      "difficulty": "Fácil",
+      "review": "legacy",
+      "editorial": null
+    },
+    {
+      "id": "diabetes-mellitus:q003",
+      "stem": "DM2 com insuficiência cardíaca: classe com benefício cardiorrenal?",
+      "options": [
+        "Sulfonilureia obrigatória",
+        "Inibidor de SGLT2",
+        "Acarbose em todos",
+        "Insulina regular isolada"
+      ],
+      "answer": 1,
+      "explanation": "iSGLT2 reduz hospitalização por insuficiência cardíaca e oferece proteção renal em pacientes elegíveis.",
+      "difficulty": "Fácil",
+      "review": "legacy",
+      "editorial": null
+    },
+    {
+      "id": "diabetes-mellitus:q004",
+      "stem": "Cetose e acidose metabólica indicam:",
+      "options": [
+        "Estado hiperosmolar típico",
+        "Cetoacidose diabética",
+        "Retinopatia",
+        "Nefropatia"
+      ],
+      "answer": 1,
+      "explanation": "CAD é caracterizada por cetose e acidose metabólica no contexto de diabetes/hiperglicemia.",
+      "difficulty": "Médio",
+      "review": "legacy",
+      "editorial": null
+    },
+    {
+      "id": "diabetes-mellitus:q005",
+      "stem": "Complicações microvasculares clássicas:",
+      "options": [
+        "Infarto, AVC e doença arterial periférica",
+        "Retinopatia, nefropatia e neuropatia",
+        "Pneumonia e pancreatite",
+        "Hipertensão e obesidade"
+      ],
+      "answer": 1,
+      "explanation": "As três complicações microvasculares clássicas são retinopatia, nefropatia e neuropatia.",
+      "difficulty": "Fácil",
+      "review": "legacy",
+      "editorial": null
+    },
+    {
+      "id": "diabetes-mellitus:q006",
+      "stem": "Homem de 47 anos, assintomático, apresenta HbA1c de 6,8% em exame isolado. Qual é a conduta diagnóstica mais adequada?",
+      "options": [
+        "Diagnosticar imediatamente sem confirmação em qualquer cenário",
+        "Confirmar a alteração com um segundo resultado diagnóstico, salvo hiperglicemia inequívoca",
+        "Solicitar peptídeo C para todos os pacientes",
+        "Repetir somente após 12 meses"
+      ],
+      "answer": 1,
+      "explanation": "Na ausência de sintomas clássicos ou crise hiperglicêmica, um resultado isolado deve ser confirmado. Pode-se repetir o mesmo teste ou utilizar outro teste diagnóstico.",
+      "difficulty": "Médio",
+      "review": "legacy",
+      "editorial": null
+    },
+    {
+      "id": "diabetes-mellitus:q007",
+      "stem": "Paciente com DM2 e TFGe de 28 mL/min/1,73 m² usa metformina. Qual conduta é correta?",
+      "options": [
+        "Aumentar a dose para melhorar a HbA1c",
+        "Manter sem reavaliação",
+        "Suspender metformina, pois TFGe abaixo de 30 mL/min/1,73 m² é contraindicação",
+        "Associar outro comprimido e manter a mesma dose"
+      ],
+      "answer": 2,
+      "explanation": "A metformina é contraindicada quando TFGe <30 mL/min/1,73 m². É necessário rever o esquema e selecionar alternativas considerando função renal, risco cardiovascular e indicação aprovada.",
+      "difficulty": "Médio",
+      "review": "legacy",
+      "editorial": null
+    },
+    {
+      "id": "diabetes-mellitus:q008",
+      "stem": "Paciente com DM2, insuficiência cardíaca e HbA1c 6,9% já usa metformina. Qual princípio orienta a escolha de um iSGLT2?",
+      "options": [
+        "Só deve ser iniciado se HbA1c for maior que 10%",
+        "O benefício cardiorrenal pode justificar seu uso independentemente de a HbA1c já estar próxima da meta",
+        "É contraindicado em toda insuficiência cardíaca",
+        "Deve substituir toda a terapia de base"
+      ],
+      "answer": 1,
+      "explanation": "Em pacientes elegíveis com insuficiência cardíaca ou DRC, iSGLT2 com benefício demonstrado são escolhidos também por proteção cardiorrenal, não apenas pela redução da glicose.",
+      "difficulty": "Médio",
+      "review": "legacy",
+      "editorial": null
+    },
+    {
+      "id": "diabetes-mellitus:q009",
+      "stem": "Pessoa com diabetes em uso de empagliflozina apresenta náuseas, dor abdominal, taquipneia e cetonemia, com glicemia de 184 mg/dL. Qual hipótese deve ser priorizada?",
+      "options": [
+        "Hipoglicemia grave",
+        "Cetoacidose diabética euglicêmica associada ao iSGLT2",
+        "Efeito gastrointestinal benigno sem necessidade de avaliação",
+        "Estado hiperosmolar típico"
+      ],
+      "answer": 1,
+      "explanation": "A CAD associada a iSGLT2 pode ocorrer sem hiperglicemia acentuada. Suspender o fármaco e conduzir como emergência com avaliação de acidose, cetonas, volume e eletrólitos.",
+      "difficulty": "Difícil",
+      "review": "legacy",
+      "editorial": null
+    },
+    {
+      "id": "diabetes-mellitus:q010",
+      "stem": "Paciente em uso de insulina basal apresenta glicemia de jejum na meta, mas HbA1c permanece elevada e há hipoglicemias noturnas. Qual é a melhor abordagem inicial?",
+      "options": [
+        "Aumentar imediatamente a dose basal",
+        "Investigar padrão glicêmico e sobrebasalização antes de simplesmente elevar a insulina basal",
+        "Suspender toda insulina",
+        "Adicionar sulfonilureia sem revisar o esquema"
+      ],
+      "answer": 1,
+      "explanation": "A glicemia de jejum na meta com hipoglicemias noturnas sugere que elevar basal pode piorar o risco. Avaliar glicemia pós-prandial, CGM, alimentação, técnica e considerar ajuste prandial ou outra estratégia.",
+      "difficulty": "Difícil",
+      "review": "legacy",
+      "editorial": null
+    },
+    {
+      "id": "diabetes-mellitus:q011",
+      "stem": "Qual resultado de glicemia de jejum atinge o limiar diagnóstico de diabetes em adulto não gestante?",
+      "options": [
+        "99 mg/dL",
+        "110 mg/dL",
+        "126 mg/dL",
+        "85 mg/dL"
+      ],
+      "answer": 2,
+      "explanation": "Atinge o limiar diagnóstico; sem hiperglicemia inequívoca, confirmar o resultado.",
+      "difficulty": "Fácil",
+      "review": "editorial",
+      "editorial": {
+        "topic": "Diabetes mellitus",
+        "level": "Fácil",
+        "stem": "Qual resultado de glicemia de jejum atinge o limiar diagnóstico de diabetes em adulto não gestante?",
+        "options": [
+          "99 mg/dL",
+          "110 mg/dL",
+          "126 mg/dL",
+          "85 mg/dL"
+        ],
+        "answer": 2,
+        "why": [
+          "Abaixo do limiar de glicemia de jejum alterada adotado pela ADA.",
+          "Corresponde à faixa de pré-diabetes, não à de diabetes.",
+          "Atinge o limiar diagnóstico; sem hiperglicemia inequívoca, confirmar o resultado.",
+          "Não atinge o limiar diagnóstico."
+        ],
+        "ref": "ADA Standards of Care 2026 — diagnóstico e classificação",
+        "url": "https://professional.diabetes.org/standards-of-care",
+        "key": "Glicemia de jejum ≥126 mg/dL é critério diagnóstico, sujeito a confirmação quando indicada."
+      }
+    },
+    {
+      "id": "diabetes-mellitus:q012",
+      "stem": "Adulto com poliúria, polidipsia e perda ponderal, glicemia plasmática casual de 285 mg/dL. Qual interpretação é adequada?",
+      "options": [
+        "Diabetes pode ser diagnosticado pelos sintomas clássicos e glicemia casual",
+        "É necessário esperar três meses para repetir HbA1c",
+        "O resultado define diabetes tipo 2 obrigatoriamente",
+        "O resultado exclui cetoacidose"
+      ],
+      "answer": 0,
+      "explanation": "Sintomas clássicos e glicemia casual ≥200 mg/dL satisfazem critério diagnóstico.",
+      "difficulty": "Difícil",
+      "review": "editorial",
+      "editorial": {
+        "topic": "Diabetes mellitus",
+        "level": "Difícil",
+        "stem": "Adulto com poliúria, polidipsia e perda ponderal, glicemia plasmática casual de 285 mg/dL. Qual interpretação é adequada?",
+        "options": [
+          "Diabetes pode ser diagnosticado pelos sintomas clássicos e glicemia casual",
+          "É necessário esperar três meses para repetir HbA1c",
+          "O resultado define diabetes tipo 2 obrigatoriamente",
+          "O resultado exclui cetoacidose"
+        ],
+        "answer": 0,
+        "why": [
+          "Sintomas clássicos e glicemia casual ≥200 mg/dL satisfazem critério diagnóstico.",
+          "Não é necessário adiar diagnóstico diante de hiperglicemia inequívoca.",
+          "O critério identifica diabetes, mas não determina etiologia ou tipo.",
+          "Cetoacidose exige avaliação de cetonas e acidose; a glicemia isolada não a exclui."
+        ],
+        "ref": "ADA Standards of Care 2026 — diagnóstico e classificação",
+        "url": "https://professional.diabetes.org/standards-of-care",
+        "key": "Diagnóstico de diabetes não equivale à classificação do seu tipo."
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "MedStudy Hub 3.3",
+    "reviewStatus": "independent-review-pending",
+    "acervoConsultado": false
+  }
+}

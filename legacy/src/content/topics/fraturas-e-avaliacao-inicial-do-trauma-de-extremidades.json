@@ -1,0 +1,216 @@
+{
+  "schemaVersion": 1,
+  "id": "fraturas-e-avaliacao-inicial-do-trauma-de-extremidades",
+  "legacyIndex": 22,
+  "area": "Ortopedia e Traumatologia",
+  "specialty": "Trauma musculoesquelético",
+  "title": "Fraturas e avaliação inicial do trauma de extremidades",
+  "subtitle": "Exame neurovascular, imagem, imobilização e sinais de emergência",
+  "summary": [
+    [
+      "Conceito",
+      "Fraturas podem ser completas ou incompletas, desviadas ou não, intra-articulares, fechadas ou expostas. Mecanismo, energia e condições ósseas orientam suspeita e gravidade."
+    ],
+    [
+      "Avaliação inicial",
+      "Em trauma de alta energia, seguir avaliação primária e controlar ameaças à vida antes da lesão isolada. Inspecionar deformidade, pele, edema, ferida e sangramento. Não manipular repetidamente segmento instável."
+    ],
+    [
+      "Exame neurovascular",
+      "Documentar pulsos, perfusão, enchimento capilar, sensibilidade e função motora antes e depois de imobilização ou redução. Dor desproporcional, parestesias progressivas e dor à mobilização passiva exigem avaliação urgente para síndrome compartimental."
+    ],
+    [
+      "Imagem",
+      "Radiografias em incidências adequadas conforme segmento. Regras de Ottawa podem orientar radiografia de tornozelo/pé em pacientes elegíveis. TC ou RM são reservadas a situações específicas, como planejamento articular ou fratura oculta."
+    ],
+    [
+      "Manejo",
+      "Analgesia, imobilização adequada e avaliação ortopédica. Fratura exposta necessita proteção estéril, antibioticoterapia precoce conforme protocolo, profilaxia antitetânica conforme histórico e avaliação cirúrgica urgente. Comprometimento vascular exige ação imediata."
+    ],
+    [
+      "Seguimento",
+      "Orientar sinais de isquemia, dor crescente, parestesia, compressão pelo gesso e infecção. Reabilitação e retorno de carga dependem de estabilidade, localização e orientação ortopédica."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Conceito",
+      "html": "<p>Fraturas podem ser completas ou incompletas, desviadas ou não, intra-articulares, fechadas ou expostas. Mecanismo, energia e condições ósseas orientam suspeita e gravidade.</p>"
+    },
+    {
+      "title": "Avaliação inicial",
+      "html": "<p>Em trauma de alta energia, seguir avaliação primária e controlar ameaças à vida antes da lesão isolada. Inspecionar deformidade, pele, edema, ferida e sangramento. Não manipular repetidamente segmento instável.</p>"
+    },
+    {
+      "title": "Exame neurovascular",
+      "html": "<p>Documentar pulsos, perfusão, enchimento capilar, sensibilidade e função motora antes e depois de imobilização ou redução. Dor desproporcional, parestesias progressivas e dor à mobilização passiva exigem avaliação urgente para síndrome compartimental.</p>"
+    },
+    {
+      "title": "Imagem",
+      "html": "<p>Radiografias em incidências adequadas conforme segmento. Regras de Ottawa podem orientar radiografia de tornozelo/pé em pacientes elegíveis. TC ou RM são reservadas a situações específicas, como planejamento articular ou fratura oculta.</p>"
+    },
+    {
+      "title": "Manejo",
+      "html": "<p>Analgesia, imobilização adequada e avaliação ortopédica. Fratura exposta necessita proteção estéril, antibioticoterapia precoce conforme protocolo, profilaxia antitetânica conforme histórico e avaliação cirúrgica urgente. Comprometimento vascular exige ação imediata.</p>"
+    },
+    {
+      "title": "Seguimento",
+      "html": "<p>Orientar sinais de isquemia, dor crescente, parestesia, compressão pelo gesso e infecção. Reabilitação e retorno de carga dependem de estabilidade, localização e orientação ortopédica.</p>"
+    }
+  ],
+  "drugs": [
+    [
+      "Paracetamol",
+      "Analgésico não opioide",
+      "500–1000 mg VO a cada 6–8 h se necessário; limite conservador 3 g/dia em adulto sem fatores de risco",
+      "Curto período, reavaliar dor",
+      "Ajustar em hepatopatia, consumo de álcool e associação com produtos contendo paracetamol."
+    ]
+  ],
+  "notes": "Material educacional. Esquemas ilustrativos em adultos quando aplicáveis, salvo indicação explícita. Conferir diretriz integral, bula e protocolo local. Revisão clínica independente pendente.",
+  "references": [
+    {
+      "title": "NICE NG38 — Fractures (non-complex)",
+      "url": "https://www.nice.org.uk/guidance/ng38/chapter/recommendations"
+    }
+  ],
+  "case": {
+    "title": "Fraturas e avaliação inicial do trauma de extremidades — aplicação clínica",
+    "presentation": "Paciente após queda apresenta deformidade de tornozelo e parestesia distal.",
+    "question": "Qual prioridade?",
+    "options": [
+      "Avaliar perfusão e função neurológica, imobilizar e encaminhar",
+      "Apenas analgesia e alta",
+      "Forçar apoio",
+      "Ignorar parestesia"
+    ],
+    "answer": 0,
+    "explanation": "Déficit neurovascular pode exigir redução urgente e avaliação especializada."
+  },
+  "flashcards": [
+    {
+      "id": "fraturas-e-avaliacao-inicial-do-trauma-de-extremidades:f001",
+      "question": "Qual exame antes/depois da tala?",
+      "answer": "Neurovascular distal."
+    },
+    {
+      "id": "fraturas-e-avaliacao-inicial-do-trauma-de-extremidades:f002",
+      "question": "Ausência de pulso é sinal precoce obrigatório de síndrome compartimental?",
+      "answer": "Não; pulso pode estar presente."
+    },
+    {
+      "id": "fraturas-e-avaliacao-inicial-do-trauma-de-extremidades:f003",
+      "question": "Fratura exposta precisa de avaliação urgente?",
+      "answer": "Sim."
+    }
+  ],
+  "questions": [
+    {
+      "id": "fraturas-e-avaliacao-inicial-do-trauma-de-extremidades:q001",
+      "stem": "O que deve ser documentado antes e após imobilização?",
+      "options": [
+        "Somente peso",
+        "Exame neurovascular distal",
+        "Somente temperatura ambiente",
+        "Somente altura"
+      ],
+      "answer": 1,
+      "explanation": "Identifica comprometimento e alterações após intervenção.",
+      "difficulty": "Fácil",
+      "review": "editorial",
+      "editorial": {
+        "level": "Fácil",
+        "stem": "O que deve ser documentado antes e após imobilização?",
+        "options": [
+          "Somente peso",
+          "Exame neurovascular distal",
+          "Somente temperatura ambiente",
+          "Somente altura"
+        ],
+        "answer": 1,
+        "why": [
+          "Não avalia complicação local.",
+          "Identifica comprometimento e alterações após intervenção.",
+          "Não avalia perfusão.",
+          "Não é exame prioritário."
+        ],
+        "key": "Documentar função neurovascular.",
+        "ref": "NICE NG38 — Fractures (non-complex)",
+        "url": "https://www.nice.org.uk/guidance/ng38/chapter/recommendations"
+      }
+    },
+    {
+      "id": "fraturas-e-avaliacao-inicial-do-trauma-de-extremidades:q002",
+      "stem": "Dor desproporcional e dor ao estiramento passivo após fratura sugerem?",
+      "options": [
+        "Síndrome compartimental",
+        "Hipotireoidismo",
+        "Rinite",
+        "Catarata"
+      ],
+      "answer": 0,
+      "explanation": "São sinais precoces preocupantes.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Dor desproporcional e dor ao estiramento passivo após fratura sugerem?",
+        "options": [
+          "Síndrome compartimental",
+          "Hipotireoidismo",
+          "Rinite",
+          "Catarata"
+        ],
+        "answer": 0,
+        "why": [
+          "São sinais precoces preocupantes.",
+          "Não explica quadro focal agudo.",
+          "Não é diferencial.",
+          "Não é diferencial."
+        ],
+        "key": "Síndrome compartimental é emergência.",
+        "ref": "NICE NG38 — Fractures (non-complex)",
+        "url": "https://www.nice.org.uk/guidance/ng38/chapter/recommendations"
+      }
+    },
+    {
+      "id": "fraturas-e-avaliacao-inicial-do-trauma-de-extremidades:q003",
+      "stem": "Fratura com ferida comunicante deve ser tratada como?",
+      "options": [
+        "Contusão simples",
+        "Fratura exposta com avaliação urgente",
+        "Fratura fechada sempre",
+        "Lesão sem risco de infecção"
+      ],
+      "answer": 1,
+      "explanation": "Exige antibiótico precoce e avaliação cirúrgica.",
+      "difficulty": "Difícil",
+      "review": "editorial",
+      "editorial": {
+        "level": "Difícil",
+        "stem": "Fratura com ferida comunicante deve ser tratada como?",
+        "options": [
+          "Contusão simples",
+          "Fratura exposta com avaliação urgente",
+          "Fratura fechada sempre",
+          "Lesão sem risco de infecção"
+        ],
+        "answer": 1,
+        "why": [
+          "Há risco de contaminação.",
+          "Exige antibiótico precoce e avaliação cirúrgica.",
+          "A comunicação define exposição.",
+          "Há risco de infecção."
+        ],
+        "key": "Fratura exposta requer protocolo específico.",
+        "ref": "NICE NG38 — Fractures (non-complex)",
+        "url": "https://www.nice.org.uk/guidance/ng38/chapter/recommendations"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "MedStudy Hub 3.3",
+    "reviewStatus": "independent-review-pending",
+    "acervoConsultado": false
+  }
+}

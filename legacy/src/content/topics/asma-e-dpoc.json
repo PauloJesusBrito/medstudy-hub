@@ -1,0 +1,468 @@
+{
+  "schemaVersion": 1,
+  "id": "asma-e-dpoc",
+  "legacyIndex": 0,
+  "area": "Clínica Médica",
+  "specialty": "Pneumologia",
+  "title": "Asma e DPOC",
+  "subtitle": "Exame físico, exames complementares, espirometria, tratamento de manutenção e exacerbações conforme GINA 2026 e GOLD 2027",
+  "summary": [
+    [
+      "Fisiopatologia e diferenças",
+      "Asma: inflamação crônica heterogênea, hiperresponsividade brônquica e limitação variável do fluxo, frequentemente reversível. DPOC: sintomas respiratórios persistentes e limitação ao fluxo aéreo por alterações de vias aéreas e/ou alvéolos, em geral associadas a exposições nocivas."
+    ],
+    [
+      "Diagnóstico da asma",
+      "Sintomas variáveis (sibilância, dispneia, tosse, aperto torácico), variabilidade temporal e demonstração objetiva de limitação variável do fluxo expiratório. Espirometria antes/depois do broncodilatador é preferida; um teste normal isolado não exclui asma."
+    ],
+    [
+      "Diagnóstico da DPOC e espirometria",
+      "Suspeitar diante de dispneia, tosse/expectoração crônicas, infecções respiratórias recorrentes e exposição. GOLD 2027: confirmar com relação VEF1/CVF pós-broncodilatador <0,70, interpretando contexto e repetindo se limítrofe."
+    ],
+    [
+      "Exame físico e exames complementares",
+      "Pesquisar frequência respiratória, uso de musculatura acessória, fala, cianose, saturação, sibilos, expiração prolongada, murmúrio reduzido, tórax hiperinsuflado, sinais de cor pulmonale e comorbidades. Radiografia não confirma DPOC/asma, mas avalia diferenciais/complicações; gasometria em exacerbação grave ou suspeita de retenção de CO2."
+    ],
+    [
+      "Estratificação e controle",
+      "Asma: controle de sintomas, risco futuro de exacerbação, função pulmonar, técnica, adesão, exposição e comorbidades. DPOC: sintomas (CAT/CAAT ou mMRC), exacerbações, VEF1, eosinófilos em cenários de decisão sobre corticoide inalatório, tabagismo e comorbidades; grupos ABE orientam terapia inicial."
+    ],
+    [
+      "Tratamento de manutenção da asma",
+      "Todo paciente deve receber tratamento contendo corticoide inalatório; evitar SABA isolado. GINA 2026 prefere Track 1 com CI-formoterol como alívio (AIR) e, conforme etapa, manutenção e alívio (MART). Antes de subir etapa, revisar técnica, adesão, exposição, diagnóstico e comorbidades."
+    ],
+    [
+      "Tratamento de manutenção da DPOC",
+      "Cessação do tabagismo, vacinação, atividade física/reabilitação pulmonar, técnica inalatória e manejo de comorbidades. Broncodilatadores de longa ação: LABA e/ou LAMA conforme sintomas/exacerbações; considerar LABA+LAMA em pacientes mais sintomáticos ou grupo E. CI não deve ser usado isoladamente para DPOC; considerar associação tripla em pacientes selecionados, sobretudo com exacerbações e eosinófilos elevados. Asma concomitante exige CI."
+    ],
+    [
+      "Exacerbações e gravidade",
+      "Asma grave: dificuldade para falar, exaustão, tórax silencioso, alteração de consciência, hipoxemia ou PFE/VEF1 muito reduzido exigem emergência. DPOC: piora aguda de dispneia/tosse/expectoração; procurar pneumonia, IC, TEP, pneumotórax e arritmia. Hipercapnia com acidose pode indicar VNI."
+    ],
+    [
+      "Seguimento e prevenção",
+      "Reavaliar sintomas, exacerbações, espirometria, técnica e adesão; plano escrito para asma. Na DPOC, vacinação, cessação tabágica, reabilitação, suporte nutricional e oxigenoterapia de longa duração apenas quando critérios de hipoxemia crônica forem cumpridos."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "1. Fisiopatologia e diferenças clínicas",
+      "html": "<p><b>Asma</b> é uma doença heterogênea, geralmente inflamatória, marcada por sintomas respiratórios variáveis e limitação variável do fluxo expiratório. Inflamação tipo 2 pode envolver eosinófilos, mastócitos, IL-4, IL-5 e IL-13, mas fenótipos não-T2 também existem. Hiperresponsividade, broncoconstrição, edema e muco contribuem para a obstrução; remodelamento pode ocorrer em doença persistente.</p><p><b>DPOC</b> resulta de alterações de pequenas vias aéreas (bronquiolite obstrutiva) e/ou destruição parenquimatosa (enfisema), geralmente após tabaco, biomassa, poeiras/fumos ocupacionais ou fatores precoces. A limitação tende a ser persistente, mas pode haver resposta broncodilatadora. Não é correto separar as doenças apenas pela reversibilidade: integrar história, exposições, padrão temporal, espirometria e contexto.</p>"
+    },
+    {
+      "title": "2. Diagnóstico de asma: clínica + demonstração objetiva",
+      "html": "<p>Suspeitar com episódios recorrentes de sibilância, dispneia, aperto torácico e tosse que variam em intensidade/tempo, pioram à noite ou ao despertar e podem ser desencadeados por exercício, alérgenos, infecções, ar frio, fumaça e irritantes. O exame físico pode ser normal entre episódios.</p><p>Em adultos, demonstrar variabilidade do fluxo expiratório: resposta broncodilatadora no VEF1 de pelo menos 12% e 200 mL em relação ao basal é um dos critérios usados pela GINA. Quando a espirometria é normal, repetir durante sintomas, usar diário de pico de fluxo (PEF) ou considerar teste de provocação brônquica. FeNO/eosinófilos podem apoiar inflamação tipo 2, mas não confirmam isoladamente nem valores baixos excluem asma.</p><p><b>Diagnósticos diferenciais:</b> DPOC, disfunção de pregas vocais/obstrução laríngea induzível, insuficiência cardíaca, bronquiectasias, refluxo, rinossinusite, TEP e causas de tosse crônica.</p>"
+    },
+    {
+      "title": "3. DPOC: espirometria, graduação e avaliação",
+      "html": "<p>Suspeitar diante de dispneia progressiva, tosse crônica, expectoração, sibilância ou infecções respiratórias recorrentes, especialmente com exposição a fatores de risco. <b>GOLD 2027</b> confirma DPOC com VEF1/CVF pós-broncodilatador &lt;0,70 em contexto clínico compatível. Relação limítrofe requer atenção à qualidade do teste e, em alguns casos, repetição.</p><p>Classificação espirométrica pós-BD pelo VEF1: GOLD 1 ≥80% previsto; GOLD 2 50–79%; GOLD 3 30–49%; GOLD 4 &lt;30%. A gravidade clínica também exige sintomas, exacerbações e comorbidades; VEF1 isolado não define o tratamento.</p><p>Grupos ABE: A = poucos sintomas e baixo risco de exacerbação; B = mais sintomas, sem histórico de exacerbações frequentes/graves; E = risco elevado de exacerbação. Use CAT/CAAT ou mMRC, história de exacerbações e eosinófilos quando se considera CI.</p>"
+    },
+    {
+      "title": "4. Exame físico e exames complementares",
+      "html": "<p><b>Exame físico:</b> frequência respiratória, frequência cardíaca, fala em frases/palavras, estado mental, uso de musculatura acessória, tiragens, postura, saturação, cianose, ausculta (sibilos, roncos, expiração prolongada, murmúrio vesicular reduzido ou tórax silencioso), sinais de hiperinsuflação, edema/JVP e sinais de cor pulmonale. Ausência de sibilos em paciente exausto pode ser sinal ominoso.</p><p><b>Espirometria:</b> documentar curvas fluxo-volume, VEF1, CVF e VEF1/CVF; verificar aceitabilidade e reprodutibilidade. <b>Radiografia de tórax</b> não confirma asma/DPOC, mas ajuda a identificar pneumonia, pneumotórax, massa, edema ou hiperinsuflação. Hemograma (eosinófilos), gasometria, ECG, BNP/troponina, TC e alfa-1-antitripsina entram conforme fenótipo/pergunta clínica.</p>"
+    },
+    {
+      "title": "5. Asma: controle, gravidade e tratamento de manutenção",
+      "html": "<p>GINA 2026 estrutura o cuidado em ciclo avaliar–ajustar–revisar: sintomas diurnos, despertares, limitação de atividade e uso de alívio; risco futuro (exacerbação prévia, uso excessivo de SABA, baixa adesão, tabagismo, FEV1 baixo, eosinofilia/FeNO quando aplicável); função pulmonar; técnica e objetivos do paciente.</p><p><b>Track 1 preferida:</b> CI-formoterol em baixa dose como alívio (AIR-only nas etapas iniciais) ou CI-formoterol de manutenção e alívio (MART) nas etapas superiores, ajustado à formulação. A combinação tem efeito anti-inflamatório no momento dos sintomas. Alternativa Track 2: CI diário (ou CI-LABA) com alívio apropriado, ou combinação CI-SABA onde disponível. SABA isolado não é tratamento adequado.</p><p>Se não controlada, verificar primeiro diagnóstico, técnica, adesão, exposição a fumaça/alérgenos, rinossinusite, obesidade, refluxo e saúde mental. Asma grave deve ser confirmada após otimização; fenotipagem e biológicos exigem especialista.</p>"
+    },
+    {
+      "title": "6. DPOC: tratamento de manutenção e prevenção",
+      "html": "<p><b>Base não farmacológica:</b> cessação do tabagismo, redução de biomassa/exposições, vacinação conforme calendário, exercício, reabilitação pulmonar, educação, nutrição, técnica inalatória e plano de ação. Considerar oxigenoterapia domiciliar prolongada apenas em hipoxemia crônica grave confirmada e estável (p. ex., PaO2 ≤55 mmHg ou SaO2 ≤88%; critérios adicionais em valores 55–60 mmHg com complicações).</p><p><b>Farmacoterapia:</b> broncodilatador de longa ação individual em grupo A; LABA+LAMA tende a ser opção inicial em grupo B e E, conforme GOLD 2027. CI é considerado quando exacerbações persistem e eosinófilos sugerem maior benefício; o benefício é mais provável com contagens mais elevadas (especialmente ≥300 células/µL) e pode existir em 100–300 conforme risco. Considerar terapia tripla LABA+LAMA+CI em pacientes selecionados. Evitar CI isolado na DPOC; se asma concomitante, incluir CI.</p><p>Reavaliar dispneia, exacerbações, adesão, técnica, tabagismo, eosinófilos quando pertinentes e eventos adversos (pneumonia com CI, tremor/taquicardia com beta-agonistas, retenção urinária/glaucoma com antimuscarínicos).</p>"
+    },
+    {
+      "title": "7. Exacerbação de asma: abordagem inicial",
+      "html": "<p>Avaliar ABC, fala, consciência, FR/FC, SpO2 e PFE/VEF1 se possível sem atrasar tratamento. Sinais de risco: tórax silencioso, exaustão, confusão/sonolência, cianose, hipotensão, PFE muito baixo e hipoxemia. Oxigênio controlado com alvo de 93–95% em adultos/adolescentes. Administrar broncodilatador inalatório de ação curta repetidamente, associar ipratrópio em exacerbação grave, corticoide sistêmico quando indicado e considerar magnésio IV em casos graves sem resposta inicial. Reavaliar continuamente.</p><p>Após estabilização, revisar gatilhos, adesão e técnica; prescrever/otimizar terapia contendo CI, plano de ação e seguimento precoce. Prednisona/prednisolona 40–50 mg/dia por 5–7 dias é o curso usual para adultos quando corticoide oral está indicado, conforme GINA 2026.</p>"
+    },
+    {
+      "title": "8. Exacerbação de DPOC: conduta e critérios de gravidade",
+      "html": "<p>Procurar infecção, pneumonia, IC, TEP, pneumotórax e arritmia. Avaliar FR, estado mental, hemodinâmica, SpO2, gasometria quando grave/hipercápnico e radiografia conforme suspeita. Broncodilatador inicial: SABA com ou sem SAMA; corticoide sistêmico por 5 dias; antibiótico quando escarro purulento, cultura prévia positiva ou necessidade de ventilação. GOLD 2027 recomenda 5 dias quando antibiótico indicado.</p><p>Oxigênio titulado, frequentemente alvo 88–92% quando há risco de hipercapnia, com gasometria de controle. VNI é preferida em insuficiência respiratória hipercápnica acidótica se não houver contraindicação; não atrasar intubação quando há deterioração, incapacidade de proteger via aérea ou falha da VNI. Monitorar fluidos, comorbidades e risco tromboembólico.</p>"
+    },
+    {
+      "title": "9. Erros comuns e pontos de prova",
+      "html": "<p>Não diagnosticar DPOC apenas por tabagismo ou radiografia; precisa de espirometria. Não descartar asma por espirometria normal fora de crise; repetir quando sintomático. Não manter SABA como única terapia para asma. Não prescrever CI a todos os pacientes com DPOC sem considerar exacerbações/eosinófilos/asma. Não fornecer oxigênio indiscriminadamente sem alvo. Na exacerbação, pensar em diagnósticos alternativos e documentar resposta terapêutica.</p>"
+    }
+  ],
+  "drugs": [
+    [
+      "Budesonida/formoterol 200/6 µg (dose liberada usual 160/4,5)",
+      "Corticoide inalatório + beta2-agonista de longa ação e início rápido",
+      "GINA Track 1: adulto/adolescente, 1 inalação sob demanda para alívio nas etapas iniciais; nas etapas MART, dose de manutenção 1 inalação 2x/dia na etapa 3 ou 2 inalações 2x/dia na etapa 4, além de 1 inalação sob demanda. Respeitar dose máxima diária da formulação e plano GINA (com frequência até 12 inalações totais/dia em adultos, conforme produto).",
+      "Uso contínuo enquanto indicado; reavaliar em 1–3 meses e considerar redução após controle sustentado ≥2–3 meses.",
+      "Enxaguar a boca após dose de manutenção. Rever técnica, candidíase/disfonia e exposição sistêmica. A equivalência metered/delivered varia por dispositivo; seguir bula e disponibilidade local."
+    ],
+    [
+      "Salbutamol inalatório 100 µg/jato",
+      "Agonista beta2 de curta ação (SABA)",
+      "Alívio: 1–2 jatos por demanda conforme plano individual. Exacerbação: 4–10 jatos via espaçador a cada 20 min na primeira hora, com reavaliação; nebulização pode ser usada em cenários selecionados.",
+      "Uso de resgate; necessidade crescente exige reavaliação. Não usar isoladamente como tratamento crônico da asma.",
+      "Tremor, taquicardia, hipocalemia em doses altas. Na asma, associar estratégia com CI; na exacerbação grave monitorar resposta e potássio se doses intensivas."
+    ],
+    [
+      "Prednisona/prednisolona",
+      "Corticosteroide sistêmico",
+      "Asma exacerbada em adulto: 40–50 mg VO 1x/dia. DPOC exacerbada: 40 mg/dia equivalente de prednisona.",
+      "Asma: 5–7 dias. DPOC: 5 dias (GOLD 2027). Em cursos <2 semanas, em geral não é necessário desmame, salvo contexto individual.",
+      "Hiperglicemia, alteração de humor/sono, retenção hidrossalina e infecção. Não manter rotineiramente como terapia de controle; reavaliar necessidade e risco."
+    ],
+    [
+      "Ipratrópio 20 µg/jato",
+      "Antimuscarínico de curta ação (SAMA)",
+      "Exacerbação grave de asma: geralmente 4 jatos (80 µg) a cada 20 min nas primeiras 3 doses, associado a SABA; DPOC exacerbada: dose repetida conforme protocolo/dispositivo.",
+      "Uso agudo por horas/dias conforme resposta; não substitui manutenção de longa ação.",
+      "Boca seca, retenção urinária; evitar aerossol nos olhos em glaucoma de ângulo fechado. Monitorar resposta clínica."
+    ],
+    [
+      "Tiotrópio (pó seco 18 µg ou névoa 2,5 µg/jato)",
+      "Antimuscarínico de longa ação (LAMA)",
+      "DPOC estável: 18 µg inalatório 1x/dia (dispositivo DPI) ou 2 jatos de 2,5 µg 1x/dia (dispositivo névoa), conforme apresentação; não somar apresentações.",
+      "Manutenção contínua com revisão periódica de benefício/tolerância.",
+      "Boca seca, retenção urinária, glaucoma por exposição ocular. Conferir função renal e bula; não é medicamento de resgate."
+    ],
+    [
+      "Umeclidínio/vilanterol 62,5/25 µg",
+      "LAMA + LABA",
+      "DPOC estável: 1 inalação 1x/dia, conforme dispositivo e registro local.",
+      "Manutenção contínua; avaliar sintomas, exacerbações e técnica em cada revisão.",
+      "Não associar outro LABA/LAMA sem revisar duplicidade. Beta-agonista pode causar tremor/taquicardia; LAMA pode causar boca seca/retenção urinária."
+    ],
+    [
+      "Budesonida/formoterol (manutenção na DPOC selecionada)",
+      "CI + LABA",
+      "Dose depende da formulação e fenótipo; exemplo de combinação 160/4,5 µg: 2 inalações 2x/dia em pacientes selecionados conforme bula/protocolo. Para DPOC, não usar como alívio MART automaticamente; seguir bula e diretriz local.",
+      "Manutenção se houver indicação de CI, sobretudo exacerbações/eosinófilos ou asma concomitante; reavaliar pneumonia e benefício.",
+      "CI aumenta risco de candidíase e pneumonia em DPOC. Enxaguar a boca. Não extrapolar doses de asma para DPOC."
+    ],
+    [
+      "Amoxicilina/clavulanato ou doxiciclina (exemplos em DPOC exacerbada)",
+      "Antibióticos beta-lactâmico/inibidor de beta-lactamase ou tetraciclina",
+      "Quando indicado e conforme risco/local: amoxicilina/clavulanato 875/125 mg VO 12/12 h ou doxiciclina 100 mg VO 12/12 h; ajustar escolha por alergias, cultura, função renal e resistência.",
+      "GOLD 2027: em geral 5 dias quando antibiótico é indicado; prolongar apenas por justificativa clínica/microbiológica.",
+      "Não prescrever para exacerbação não bacteriana por rotina. Considerar risco de Pseudomonas, antibiótico recente, bronquiectasias e resistência local; reavaliar resposta."
+    ]
+  ],
+  "notes": "Material educacional para adultos e doses de referência. As doses variam por dispositivo, concentração liberada, bula Anvisa e protocolo. Asma grave, exacerbação com hipoxemia/hipercapnia e DPOC instável exigem atendimento imediato; não substitui conduta de emergência.",
+  "references": [
+    {
+      "title": "GINA 2026 — Global Strategy for Asthma Management and Prevention",
+      "url": "https://ginasthma.org/2026-gina-strategy-report/"
+    },
+    {
+      "title": "GINA 2026 — Summary Guide",
+      "url": "https://ginasthma.org/wp-content/uploads/2026/07/GINA-Summary-Guide-2026-WEB-WMS.pdf"
+    },
+    {
+      "title": "GOLD 2027 — Report and Pocket Guide",
+      "url": "https://goldcopd.org/2027-gold-report-and-pocket-guide/"
+    },
+    {
+      "title": "GOLD 2027 — Report PDF",
+      "url": "https://goldcopd.org/wp-content/uploads/2026/11/GOLD-Report-2027-FINAL-v1.0-15Nov2026_WMV.pdf"
+    },
+    {
+      "title": "SBPT — Sociedade Brasileira de Pneumologia e Tisiologia",
+      "url": "https://sbpt.org.br/"
+    }
+  ],
+  "case": {
+    "title": "Dispneia e exacerbação em paciente tabagista",
+    "presentation": "Homem de 68 anos, tabagista de 45 maços-ano, com tosse e expectoração crônicas. Relata piora há 3 dias da dispneia e aumento do volume e purulência do escarro. FR 28 irpm, SpO₂ 87% em ar ambiente, uso de musculatura acessória. Gasometria: pH 7,31, PaCO₂ 59 mmHg. Radiografia sem consolidação evidente.",
+    "question": "Qual é a interpretação e a conduta inicial mais apropriada?",
+    "options": [
+      "DPOC confirmada apenas pelo tabagismo; alta com antibiótico",
+      "Exacerbação de DPOC com insuficiência respiratória hipercápnica acidótica: broncodilatador de curta ação, oxigênio titulado, corticoide sistêmico, avaliar antibiótico e VNI",
+      "Asma leve; usar SABA isolado",
+      "Iniciar corticoide inalatório como única medida e dispensar gasometria"
+    ],
+    "answer": 1,
+    "explanation": "O quadro é compatível com exacerbação grave e acidose respiratória hipercápnica. Realizar tratamento hospitalar, broncodilatador SABA ± SAMA, oxigênio controlado com alvo geralmente 88–92% enquanto se avalia retenção de CO₂, corticoide sistêmico por curso curto, antibiótico diante de purulência e VNI se apropriada. Confirmar DPOC com espirometria pós-broncodilatador após estabilização e investigar diagnósticos associados."
+  },
+  "flashcards": [
+    {
+      "id": "asma-e-dpoc:f001",
+      "question": "Qual critério espirométrico confirma DPOC pelo GOLD?",
+      "answer": "VEF1/CVF pós-broncodilatador <0,70, em contexto clínico compatível; repetir se limítrofe e interpretar a qualidade do exame."
+    },
+    {
+      "id": "asma-e-dpoc:f002",
+      "question": "Quais são os componentes objetivos que apoiam diagnóstico de asma?",
+      "answer": "História de sintomas respiratórios variáveis associada à demonstração de variabilidade do fluxo expiratório, p. ex., resposta broncodilatadora de VEF1 ≥12% e ≥200 mL em adulto."
+    },
+    {
+      "id": "asma-e-dpoc:f003",
+      "question": "Qual é a orientação essencial da GINA para alívio da asma?",
+      "answer": "Evitar SABA isolado; utilizar tratamento que contenha corticoide inalatório. A Track 1 com CI-formoterol é preferida para muitos adultos/adolescentes."
+    },
+    {
+      "id": "asma-e-dpoc:f004",
+      "question": "Qual dose de prednisona-equivalente e duração o GOLD recomenda para exacerbação de DPOC?",
+      "answer": "40 mg/dia por 5 dias, com reavaliação clínica e atenção a hiperglicemia, infecção e efeitos adversos."
+    },
+    {
+      "id": "asma-e-dpoc:f005",
+      "question": "Quando considerar VNI em exacerbação de DPOC?",
+      "answer": "Em insuficiência respiratória aguda, especialmente hipercápnica com acidose respiratória, quando o paciente é candidato e há equipe/monitorização; observar contraindicações e falha terapêutica."
+    }
+  ],
+  "questions": [
+    {
+      "id": "asma-e-dpoc:q001",
+      "stem": "Adulto com episódios variáveis de sibilância e VEF1/CVF baixo-normal. Qual achado apoia objetivamente asma?",
+      "options": [
+        "VEF1/CVF pós-BD persistentemente <0,70",
+        "Aumento do VEF1 ≥12% e ≥200 mL após broncodilatador",
+        "Radiografia normal isoladamente",
+        "Eosinofilia obrigatória em todos"
+      ],
+      "answer": 1,
+      "explanation": "A variabilidade do fluxo expiratório pode ser demonstrada por resposta broncodilatadora significativa. Resultado negativo isolado não exclui asma; repetir durante sintomas ou usar outros testes quando necessário.",
+      "difficulty": "Médio",
+      "review": "legacy",
+      "editorial": null
+    },
+    {
+      "id": "asma-e-dpoc:q002",
+      "stem": "Qual é o critério espirométrico GOLD para confirmar DPOC?",
+      "options": [
+        "VEF1/CVF pré-broncodilatador <0,80",
+        "VEF1 <80% isoladamente",
+        "VEF1/CVF pós-broncodilatador <0,70",
+        "CVF <80% isoladamente"
+      ],
+      "answer": 2,
+      "explanation": "GOLD exige obstrução persistente pós-broncodilatador. Deve-se considerar qualidade técnica, contexto clínico e repetir se o resultado estiver próximo do limiar.",
+      "difficulty": "Médio",
+      "review": "legacy",
+      "editorial": null
+    },
+    {
+      "id": "asma-e-dpoc:q003",
+      "stem": "Qual conduta farmacológica não é recomendada para asma em adultos?",
+      "options": [
+        "Tratamento contendo corticoide inalatório",
+        "CI-formoterol como alívio quando disponível e apropriado",
+        "SABA isolado como único tratamento",
+        "Revisar técnica e adesão"
+      ],
+      "answer": 2,
+      "explanation": "GINA recomenda tratamento com CI para reduzir risco de exacerbações e desaconselha SABA isolado.",
+      "difficulty": "Médio",
+      "review": "legacy",
+      "editorial": null
+    },
+    {
+      "id": "asma-e-dpoc:q004",
+      "stem": "Qual é a estratégia preferida pela GINA 2026 para muitos adultos/adolescentes?",
+      "options": [
+        "SABA isolado em todos",
+        "Antibiótico contínuo",
+        "Track 1 com CI-formoterol como alívio e, nas etapas superiores, MART",
+        "Corticoide oral diário como primeira linha"
+      ],
+      "answer": 2,
+      "explanation": "A estratégia Track 1 reduz exacerbações graves e simplifica o regime, desde que a formulação e a dose sejam adequadas e disponíveis.",
+      "difficulty": "Fácil",
+      "review": "legacy",
+      "editorial": null
+    },
+    {
+      "id": "asma-e-dpoc:q005",
+      "stem": "DPOC estável, dispneia persistente apesar de broncodilatador único. Qual classe/combinação costuma ser considerada?",
+      "options": [
+        "Corticoide oral contínuo",
+        "LABA + LAMA",
+        "Antibiótico diário para todos",
+        "CI isolado como monoterapia universal"
+      ],
+      "answer": 1,
+      "explanation": "A associação LABA+LAMA melhora broncodilatação e sintomas em pacientes selecionados; a indicação de CI depende de exacerbações, eosinófilos e asma concomitante.",
+      "difficulty": "Médio",
+      "review": "legacy",
+      "editorial": null
+    },
+    {
+      "id": "asma-e-dpoc:q006",
+      "stem": "Na exacerbação de DPOC, qual dose/duração sistêmica recomendada pelo GOLD 2027?",
+      "options": [
+        "Prednisona 5 mg/dia por 30 dias",
+        "Prednisona-equivalente 40 mg/dia por 5 dias",
+        "Dexametasona em dose única para todos",
+        "Corticoide sistêmico é sempre contraindicado"
+      ],
+      "answer": 1,
+      "explanation": "GOLD 2027 recomenda curso de 5 dias com 40 mg/dia de prednisona-equivalente; cursos mais longos aumentam exposição sem benefício rotineiro.",
+      "difficulty": "Fácil",
+      "review": "legacy",
+      "editorial": null
+    },
+    {
+      "id": "asma-e-dpoc:q007",
+      "stem": "Na exacerbação de DPOC, quando antibiótico é mais justificável?",
+      "options": [
+        "Toda tosse seca",
+        "Eosinofilia isolada",
+        "Escarro purulento, cultura prévia positiva ou necessidade de ventilação",
+        "Dispneia crônica estável"
+      ],
+      "answer": 2,
+      "explanation": "A indicação deve considerar purulência, microbiologia prévia, gravidade e necessidade ventilatória; a duração usual GOLD é 5 dias, com escolha guiada por resistência e protocolo local.",
+      "difficulty": "Fácil",
+      "review": "legacy",
+      "editorial": null
+    },
+    {
+      "id": "asma-e-dpoc:q008",
+      "stem": "Paciente com DPOC exacerbada, pH 7,29 e PaCO2 68 mmHg, consciente e sem contraindicação. Qual suporte ventilatório considerar?",
+      "options": [
+        "Oxigênio em alto fluxo sem monitorização",
+        "Ventilação não invasiva",
+        "Intubação obrigatória em todos",
+        "Alta com broncodilatador"
+      ],
+      "answer": 1,
+      "explanation": "Acidose respiratória hipercápnica em exacerbação é indicação frequente de VNI quando não há contraindicação e há monitorização adequada.",
+      "difficulty": "Difícil",
+      "review": "legacy",
+      "editorial": null
+    },
+    {
+      "id": "asma-e-dpoc:q009",
+      "stem": "Qual alvo de SpO2 é geralmente usado inicialmente em exacerbação de DPOC com risco de hipercapnia?",
+      "options": [
+        "100%",
+        "96–100% para todos",
+        "88–92%",
+        "80–84%"
+      ],
+      "answer": 2,
+      "explanation": "Oxigênio deve ser titulado e reavaliado por gasometria quando indicado; hiperóxia pode agravar retenção de CO2 em pacientes suscetíveis.",
+      "difficulty": "Médio",
+      "review": "legacy",
+      "editorial": null
+    },
+    {
+      "id": "asma-e-dpoc:q010",
+      "stem": "Antes de aumentar a etapa do tratamento da asma não controlada, o que revisar?",
+      "options": [
+        "Apenas radiografia",
+        "Diagnóstico, técnica inalatória, adesão, fatores de risco e comorbidades",
+        "Iniciar antibiótico prolongado",
+        "Suspender corticoide inalatório"
+      ],
+      "answer": 1,
+      "explanation": "A revisão sistemática desses fatores evita escalonamento desnecessário e identifica causas corrigíveis de mau controle.",
+      "difficulty": "Médio",
+      "review": "legacy",
+      "editorial": null
+    },
+    {
+      "id": "asma-e-dpoc:q011",
+      "stem": "Adulto com asma confirmada, sintomas em dois dias por semana, sem exacerbação atual. Qual estratégia inicial é preferida no Track 1 da GINA, se disponível e apropriada?",
+      "options": [
+        "Salbutamol isolado",
+        "Corticoide inalatório em baixa dose associado a formoterol, conforme necessidade",
+        "Prednisona diária indefinidamente",
+        "Formoterol isolado"
+      ],
+      "answer": 1,
+      "explanation": "A associação trata inflamação e broncoconstrição e reduz risco de exacerbações em comparação com estratégias baseadas em SABA.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "topic": "Asma",
+        "level": "Médio",
+        "stem": "Adulto com asma confirmada, sintomas em dois dias por semana, sem exacerbação atual. Qual estratégia inicial é preferida no Track 1 da GINA, se disponível e apropriada?",
+        "options": [
+          "Salbutamol isolado",
+          "Corticoide inalatório em baixa dose associado a formoterol, conforme necessidade",
+          "Prednisona diária indefinidamente",
+          "Formoterol isolado"
+        ],
+        "answer": 1,
+        "why": [
+          "Alivia broncoespasmo, mas não oferece tratamento anti-inflamatório.",
+          "A associação trata inflamação e broncoconstrição e reduz risco de exacerbações em comparação com estratégias baseadas em SABA.",
+          "Corticoide sistêmico crônico expõe a toxicidade e não é tratamento inicial da asma leve.",
+          "LABA isolado não é tratamento seguro da asma."
+        ],
+        "ref": "GINA 2026 — tratamento inicial, Box 4-4",
+        "url": "https://ginasthma.org/2026-gina-strategy-report/",
+        "key": "O alívio deve incluir ação anti-inflamatória na estratégia preferencial."
+      }
+    },
+    {
+      "id": "asma-e-dpoc:q012",
+      "stem": "Adulto recém-diagnosticado com asma, sintomas na maioria dos dias e despertares noturnos semanais, sem crise atual. Qual estratégia inicial do Track 1 é apropriada?",
+      "options": [
+        "Apenas SABA conforme necessidade",
+        "ICS-formoterol em baixa dose como manutenção e alívio (MART)",
+        "Antibiótico diário",
+        "Retirar toda terapia após a primeira melhora"
+      ],
+      "answer": 1,
+      "explanation": "A frequência dos sintomas justifica manutenção regular associada ao mesmo inalador de alívio, com reavaliação.",
+      "difficulty": "Difícil",
+      "review": "editorial",
+      "editorial": {
+        "topic": "Asma",
+        "level": "Difícil",
+        "stem": "Adulto recém-diagnosticado com asma, sintomas na maioria dos dias e despertares noturnos semanais, sem crise atual. Qual estratégia inicial do Track 1 é apropriada?",
+        "options": [
+          "Apenas SABA conforme necessidade",
+          "ICS-formoterol em baixa dose como manutenção e alívio (MART)",
+          "Antibiótico diário",
+          "Retirar toda terapia após a primeira melhora"
+        ],
+        "answer": 1,
+        "why": [
+          "Não controla a inflamação nem corresponde ao degrau indicado.",
+          "A frequência dos sintomas justifica manutenção regular associada ao mesmo inalador de alívio, com reavaliação.",
+          "Não há evidência de infecção bacteriana como causa dos sintomas.",
+          "A melhora inicial não demonstra controle sustentado; a redução de tratamento requer reavaliação."
+        ],
+        "ref": "GINA 2026 — tratamento inicial, Box 4-4",
+        "url": "https://ginasthma.org/2026-gina-strategy-report/",
+        "key": "MART combina manutenção e alívio com ICS-formoterol."
+      }
+    },
+    {
+      "id": "asma-e-dpoc:q013",
+      "stem": "Tabagista de 65 anos com tosse crônica e dispneia. Qual resultado espirométrico, no contexto clínico adequado, estabelece obstrução persistente compatível com DPOC?",
+      "options": [
+        "CVF reduzida isoladamente",
+        "VEF1/CVF pós-broncodilatador de 0,59",
+        "Radiografia normal",
+        "VEF1/CVF pós-broncodilatador de 0,85"
+      ],
+      "answer": 1,
+      "explanation": "A razão pós-broncodilatador abaixo de 0,70 atende ao critério espirométrico GOLD.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "topic": "Asma",
+        "level": "Médio",
+        "stem": "Tabagista de 65 anos com tosse crônica e dispneia. Qual resultado espirométrico, no contexto clínico adequado, estabelece obstrução persistente compatível com DPOC?",
+        "options": [
+          "CVF reduzida isoladamente",
+          "VEF1/CVF pós-broncodilatador de 0,59",
+          "Radiografia normal",
+          "VEF1/CVF pós-broncodilatador de 0,85"
+        ],
+        "answer": 1,
+        "why": [
+          "CVF baixa isoladamente não confirma obstrução; pode sugerir restrição ou esforço inadequado.",
+          "A razão pós-broncodilatador abaixo de 0,70 atende ao critério espirométrico GOLD.",
+          "Radiografia não substitui espirometria para confirmação.",
+          "A razão está acima do limiar fixo usado pelo GOLD."
+        ],
+        "ref": "GOLD 2027 — diagnóstico e espirometria",
+        "url": "https://goldcopd.org/",
+        "key": "Confirmar DPOC com espirometria pós-broncodilatador no contexto apropriado."
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "MedStudy Hub 3.3",
+    "reviewStatus": "independent-review-pending",
+    "acervoConsultado": false
+  }
+}

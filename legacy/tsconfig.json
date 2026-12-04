@@ -1,0 +1,17 @@
+{
+  "compilerOptions": {
+    "target": "ES2020",
+    "module": "none",
+    "strict": true,
+    "outFile": "build/core.js",
+    "lib": [
+      "ES2020",
+      "DOM"
+    ],
+    "skipLibCheck": true
+  },
+  "files": [
+    "src/core/domain.ts",
+    "src/core/analytics.ts"
+  ]
+}

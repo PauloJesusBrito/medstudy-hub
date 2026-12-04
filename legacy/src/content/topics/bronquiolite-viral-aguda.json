@@ -1,0 +1,208 @@
+{
+  "schemaVersion": 1,
+  "id": "bronquiolite-viral-aguda",
+  "legacyIndex": 18,
+  "area": "Pediatria",
+  "specialty": "Pneumologia pediátrica",
+  "title": "Bronquiolite viral aguda",
+  "subtitle": "Diagnóstico clínico, sinais de gravidade, suporte respiratório",
+  "summary": [
+    [
+      "Conceito",
+      "Infecção viral de pequenas vias aéreas, frequentemente por VSR, predominante em lactentes. Edema, muco e debris causam obstrução, aprisionamento aéreo e desequilíbrio ventilação-perfusão."
+    ],
+    [
+      "Clínica",
+      "Pródromo de coriza seguido de tosse, taquipneia, retrações e sibilos ou estertores. Apneia pode ocorrer em lactentes jovens. Piora tipicamente nos primeiros dias."
+    ],
+    [
+      "Diagnóstico",
+      "Clínico na apresentação típica. Radiografia, exames laboratoriais e identificação viral não são de rotina. Pensar em pneumonia bacteriana diante de febre alta persistente ou sinais focais, e em asma/episódios de sibilância recorrente em crianças mais velhas."
+    ],
+    [
+      "Gravidade",
+      "Avaliar apneia, exaustão, cianose, ingestão e hidratação, trabalho respiratório e saturação. Prematuridade, baixa idade, cardiopatia e doença pulmonar crônica aumentam risco. Critérios de oxigênio e internação variam com idade e comorbidades."
+    ],
+    [
+      "Tratamento",
+      "Suporte com oxigênio quando indicado, hidratação oral/enteral ou IV se necessário, higiene nasal e vigilância. Não usar rotineiramente salbutamol, adrenalina nebulizada, corticoides ou antibióticos. Considerar suporte ventilatório em insuficiência respiratória."
+    ],
+    [
+      "Alta e segurança",
+      "Alta exige estabilidade clínica, ingestão adequada, oxigenação aceitável em ar ambiente pelo período recomendado e cuidadores capazes de reconhecer sinais de alerta. Orientar retorno imediato por apneia, cianose, piora respiratória ou redução importante da ingestão."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Conceito",
+      "html": "<p>Infecção viral de pequenas vias aéreas, frequentemente por VSR, predominante em lactentes. Edema, muco e debris causam obstrução, aprisionamento aéreo e desequilíbrio ventilação-perfusão.</p>"
+    },
+    {
+      "title": "Clínica",
+      "html": "<p>Pródromo de coriza seguido de tosse, taquipneia, retrações e sibilos ou estertores. Apneia pode ocorrer em lactentes jovens. Piora tipicamente nos primeiros dias.</p>"
+    },
+    {
+      "title": "Diagnóstico",
+      "html": "<p>Clínico na apresentação típica. Radiografia, exames laboratoriais e identificação viral não são de rotina. Pensar em pneumonia bacteriana diante de febre alta persistente ou sinais focais, e em asma/episódios de sibilância recorrente em crianças mais velhas.</p>"
+    },
+    {
+      "title": "Gravidade",
+      "html": "<p>Avaliar apneia, exaustão, cianose, ingestão e hidratação, trabalho respiratório e saturação. Prematuridade, baixa idade, cardiopatia e doença pulmonar crônica aumentam risco. Critérios de oxigênio e internação variam com idade e comorbidades.</p>"
+    },
+    {
+      "title": "Tratamento",
+      "html": "<p>Suporte com oxigênio quando indicado, hidratação oral/enteral ou IV se necessário, higiene nasal e vigilância. Não usar rotineiramente salbutamol, adrenalina nebulizada, corticoides ou antibióticos. Considerar suporte ventilatório em insuficiência respiratória.</p>"
+    },
+    {
+      "title": "Alta e segurança",
+      "html": "<p>Alta exige estabilidade clínica, ingestão adequada, oxigenação aceitável em ar ambiente pelo período recomendado e cuidadores capazes de reconhecer sinais de alerta. Orientar retorno imediato por apneia, cianose, piora respiratória ou redução importante da ingestão.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional. Esquemas ilustrativos em adultos quando aplicáveis, salvo indicação explícita. Conferir diretriz integral, bula e protocolo local. Revisão clínica independente pendente.",
+  "references": [
+    {
+      "title": "NICE NG9 — Bronchiolitis in children",
+      "url": "https://www.nice.org.uk/guidance/ng9/chapter/recommendations"
+    }
+  ],
+  "case": {
+    "title": "Bronquiolite viral aguda — aplicação clínica",
+    "presentation": "Lactente de 4 meses com coriza, tosse, retrações e ingestão reduzida.",
+    "question": "Qual abordagem inicial?",
+    "options": [
+      "Avaliar esforço, saturação e hidratação",
+      "Iniciar antibiótico automaticamente",
+      "Solicitar TC de rotina",
+      "Prescrever corticoide para todos"
+    ],
+    "answer": 0,
+    "explanation": "A avaliação clínica de gravidade define necessidade de suporte e internação."
+  },
+  "flashcards": [
+    {
+      "id": "bronquiolite-viral-aguda:f001",
+      "question": "Principal agente frequente?",
+      "answer": "Vírus sincicial respiratório."
+    },
+    {
+      "id": "bronquiolite-viral-aguda:f002",
+      "question": "Salbutamol é rotina?",
+      "answer": "Não."
+    },
+    {
+      "id": "bronquiolite-viral-aguda:f003",
+      "question": "Apneia é sinal de quê?",
+      "answer": "Gravidade e risco respiratório."
+    }
+  ],
+  "questions": [
+    {
+      "id": "bronquiolite-viral-aguda:q001",
+      "stem": "Qual tratamento é central na bronquiolite típica?",
+      "options": [
+        "Suporte clínico",
+        "Antibiótico para todos",
+        "Corticoide sistêmico para todos",
+        "Salbutamol obrigatório"
+      ],
+      "answer": 0,
+      "explanation": "Hidratação e oxigênio quando necessários são pilares.",
+      "difficulty": "Fácil",
+      "review": "editorial",
+      "editorial": {
+        "level": "Fácil",
+        "stem": "Qual tratamento é central na bronquiolite típica?",
+        "options": [
+          "Suporte clínico",
+          "Antibiótico para todos",
+          "Corticoide sistêmico para todos",
+          "Salbutamol obrigatório"
+        ],
+        "answer": 0,
+        "why": [
+          "Hidratação e oxigênio quando necessários são pilares.",
+          "Etiologia geralmente viral.",
+          "Não há benefício rotineiro.",
+          "Não é recomendado de rotina."
+        ],
+        "key": "Bronquiolite é predominantemente tratamento de suporte.",
+        "ref": "NICE NG9 — Bronchiolitis in children",
+        "url": "https://www.nice.org.uk/guidance/ng9/chapter/recommendations"
+      }
+    },
+    {
+      "id": "bronquiolite-viral-aguda:q002",
+      "stem": "É indicada radiografia de tórax rotineira em bronquiolite típica?",
+      "options": [
+        "Sim, sempre",
+        "Não, reservar para situações selecionadas",
+        "Somente para indicar antibiótico em todos",
+        "Sim, a cada dia"
+      ],
+      "answer": 1,
+      "explanation": "Achados podem mimetizar pneumonia e induzir antibiótico desnecessário.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "É indicada radiografia de tórax rotineira em bronquiolite típica?",
+        "options": [
+          "Sim, sempre",
+          "Não, reservar para situações selecionadas",
+          "Somente para indicar antibiótico em todos",
+          "Sim, a cada dia"
+        ],
+        "answer": 1,
+        "why": [
+          "Não melhora manejo típico.",
+          "Achados podem mimetizar pneumonia e induzir antibiótico desnecessário.",
+          "Não é estratégia adequada.",
+          "Não há indicação."
+        ],
+        "key": "Evitar exames desnecessários.",
+        "ref": "NICE NG9 — Bronchiolitis in children",
+        "url": "https://www.nice.org.uk/guidance/ng9/chapter/recommendations"
+      }
+    },
+    {
+      "id": "bronquiolite-viral-aguda:q003",
+      "stem": "Lactente com bronquiolite, apneias e exaustão. Qual prioridade?",
+      "options": [
+        "Alta",
+        "Antitussígeno",
+        "Avaliação emergencial e suporte respiratório",
+        "Aguardar PCR viral"
+      ],
+      "answer": 2,
+      "explanation": "Há risco de falência respiratória.",
+      "difficulty": "Difícil",
+      "review": "editorial",
+      "editorial": {
+        "level": "Difícil",
+        "stem": "Lactente com bronquiolite, apneias e exaustão. Qual prioridade?",
+        "options": [
+          "Alta",
+          "Antitussígeno",
+          "Avaliação emergencial e suporte respiratório",
+          "Aguardar PCR viral"
+        ],
+        "answer": 2,
+        "why": [
+          "Apneia é sinal grave.",
+          "Não corrige insuficiência respiratória.",
+          "Há risco de falência respiratória.",
+          "Não atrasar suporte."
+        ],
+        "key": "Reconhecer insuficiência respiratória iminente.",
+        "ref": "NICE NG9 — Bronchiolitis in children",
+        "url": "https://www.nice.org.uk/guidance/ng9/chapter/recommendations"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "MedStudy Hub 3.3",
+    "reviewStatus": "independent-review-pending",
+    "acervoConsultado": false
+  }
+}

@@ -1,0 +1,360 @@
+{
+  "schemaVersion": 1,
+  "id": "hiv-e-criptococose",
+  "legacyIndex": 4,
+  "area": "Clínica Médica",
+  "specialty": "Infectologia",
+  "title": "HIV e criptococose",
+  "subtitle": "Diagnóstico e acompanhamento da infecção pelo HIV, terapia antirretroviral, imunossupressão avançada e manejo da criptococose",
+  "summary": [
+    [
+      "Infecção pelo HIV e história natural",
+      "O HIV infecta células CD4, integra seu material genético e causa depleção/imunodisfunção progressiva sem TARV. A contagem de CD4, carga viral, infecções oportunistas e condições definidoras organizam o estágio clínico e o risco."
+    ],
+    [
+      "Diagnóstico e avaliação inicial",
+      "Confirmar conforme algoritmo nacional com testes rápidos/imunoensaios e testes suplementares quando necessário; em resultados discordantes, investigar RNA-HIV. Avaliação basal inclui CD4, carga viral, hemograma, função renal/hepática, hepatites, TB, IST, gestação e interações."
+    ],
+    [
+      "Terapia antirretroviral",
+      "TARV é indicada para todas as pessoas vivendo com HIV. O PCDT brasileiro atualizado mantém esquema inicial preferencial com tenofovir + lamivudina + dolutegravir para a maioria, com exceções e ajustes em tuberculose, gestação, doença renal e outras situações."
+    ],
+    [
+      "Imunossupressão avançada e infecções oportunistas",
+      "CD4 baixo amplia risco de pneumocistose, toxoplasmose, criptococose, micobacterioses, CMV e outras infecções. Profilaxias e rastreamento são orientados pelo CD4, sorologias, contexto epidemiológico e PCDT."
+    ],
+    [
+      "Criptococose: transmissão e apresentações",
+      "Cryptococcus neoformans e C. gattii são leveduras ambientais adquiridas principalmente por inalação. HIV avançado favorece disseminação e meningite subaguda; C. gattii também pode ocorrer em imunocompetentes. Apresentações: pulmonar, meníngea, disseminada e cutânea/óssea."
+    ],
+    [
+      "Diagnóstico de meningite criptocócica",
+      "Cefaleia subaguda, febre, náuseas, alteração cognitiva ou sinais de hipertensão intracraniana. Solicitar antígeno criptocócico (CrAg) sérico e no LCR, pressão de abertura, celularidade, proteína/glicose, tinta da China e cultura. CrAg é mais sensível que tinta da China."
+    ],
+    [
+      "Tratamento antifúngico em fases",
+      "Meningite: indução com anfotericina B + flucitosina (ou esquema WHO de dose única lipossomal associada a flucitosina/fluconazol conforme contexto), seguida de consolidação com fluconazol em dose alta por ≥8 semanas e manutenção com fluconazol 200 mg/dia por ≥1 ano e até recuperação imune sustentada."
+    ],
+    [
+      "Pressão intracraniana e momento da TARV",
+      "Medir pressão de abertura em toda suspeita de meningite. Pressão elevada requer punções lombares terapêuticas repetidas conforme sintomas/pressão; não usar corticoide ou acetazolamida rotineiramente para hipertensão intracraniana criptocócica. Na meningite criptocócica associada ao HIV, em geral adiar início/reinício da TARV por 4–6 semanas após início do antifúngico."
+    ],
+    [
+      "Monitorização e prevenção",
+      "Acompanhar resposta clínica, cultura do LCR quando indicada, função renal, potássio, magnésio, hemograma e toxicidade dos antifúngicos; carga viral e CD4 para resposta à TARV. Avaliar adesão, interações, vacinação, saúde mental, prevenção combinada e rastreamento de comorbidades."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "1. HIV: patogênese, transmissão e evolução",
+      "html": "<p>O HIV é um retrovírus que utiliza CD4 e correceptores CCR5/CXCR4 para entrar em linfócitos T CD4, macrófagos e células dendríticas. A transcriptase reversa converte RNA viral em DNA; a integrase incorpora o DNA proviral ao genoma celular. Replicação persistente, ativação imune e destruição celular reduzem CD4 e comprometem imunidade celular.</p><p>Transmissão: sexual, sanguínea e vertical (gestação, parto e amamentação). Não ocorre por contato casual, saliva em situações usuais, talheres ou convivência. A infecção aguda pode causar síndrome retroviral com febre, rash, faringite, linfadenopatia e úlceras; a fase crônica pode ser assintomática por anos. TARV eficaz com carga viral sustentadamente indetectável impede transmissão sexual (I=I), mas não elimina necessidade de prevenção combinada para outras IST.</p>"
+    },
+    {
+      "title": "2. Diagnóstico, estadiamento e avaliação basal",
+      "html": "<p>Usar o algoritmo diagnóstico vigente do Ministério da Saúde: testes rápidos/imunoensaios em sequência e teste suplementar/molecular quando resultados não concordam. Uma única triagem reativa não deve ser tratada fora do algoritmo confirmatório. Em suspeita de infecção aguda com testes sorológicos negativos/indeterminados, considerar RNA-HIV.</p><p>Avaliação inicial: história sexual e de exposições, sintomas de infecção oportunista, exame físico completo, CD4, carga viral, hemograma, creatinina/eTFG, urina, AST/ALT/bilirrubinas, HBsAg/anti-HBc/anti-HBs, anti-HCV, sífilis e outras IST, TB (sintomas e testes conforme risco), toxoplasmose IgG, gestação quando pertinente, perfil lipídico/glicêmico e revisão de medicamentos/interações. Investigar resistência genotípica conforme protocolo/contexto.</p><p>CD4 ajuda a estimar risco de oportunistas; carga viral quantifica replicação e resposta. Estadiamento clínico não se resume ao número de CD4: integrar doenças definidoras de AIDS e condições clínicas.</p>"
+    },
+    {
+      "title": "3. Terapia antirretroviral (TARV): princípios",
+      "html": "<p>TARV é indicada a todas as pessoas com HIV, independentemente do CD4, com início oportuno e decisão compartilhada. O PCDT brasileiro Módulo 1 atualizado em 2026 mantém, para a maioria dos adultos, esquema preferencial de dois ITRN/ITRNt — tenofovir (TDF) + lamivudina (3TC) — associados ao inibidor de integrase dolutegravir (DTG). Exceções incluem coinfecção TB-HIV (rifampicina interage com DTG), gestação, doença renal, hepatite B, resistência, intolerância e interações.</p><p>Esquema é de uso diário contínuo, não curso com data de término. Antes de prescrever, avaliar função renal/óssea (TDF), HBV (TDF/3TC também têm atividade), interações e necessidade de ajuste. Não interromper abruptamente sem plano, sobretudo em coinfecção HBV. Acompanhamento inclui carga viral, CD4 quando indicado, tolerância, adesão, saúde mental, saúde sexual e comorbidades.</p>"
+    },
+    {
+      "title": "4. Doença avançada pelo HIV e prevenção de oportunistas",
+      "html": "<p>Imunossupressão profunda aumenta risco de pneumocistose, toxoplasmose cerebral, criptococose, tuberculose, micobacteriose disseminada e CMV. Rastreio e profilaxia dependem de CD4, sorologia, sintomas e epidemiologia. No CD4 baixo com cefaleia, febre, alteração cognitiva ou déficit focal, investigar criptococose antes de iniciar TARV imediatamente; punção lombar com pressão de abertura é central se segura.</p><p>Profilaxia de pneumocistose com sulfametoxazol-trimetoprima é indicada em limiares de CD4 e situações clínicas definidas pelo PCDT. Profilaxia de toxoplasmose exige considerar IgG positiva e CD4 muito baixo. A profilaxia deve ser suspensa apenas após recuperação imune sustentada segundo critérios do protocolo. Não iniciar profilaxia ou suspender sem conferir o PCDT vigente.</p>"
+    },
+    {
+      "title": "5. Criptococose: patogênese e manifestações",
+      "html": "<p>Cryptococcus neoformans é associado a nichos ambientais, incluindo solo enriquecido por excretas de aves; C. gattii relaciona-se a árvores/ambiente e pode acometer pessoas sem imunossupressão conhecida. A aquisição é por inalação; a infecção pulmonar pode ser assintomática ou apresentar nódulos/infiltrados. Disseminação hematogênica pode alcançar SNC.</p><p>Na meningite criptocócica, evolução costuma ser subaguda: cefaleia persistente, febre, náuseas/vômitos, fotofobia, alteração do estado mental e sinais de hipertensão intracraniana. Rigidez de nuca pode ser discreta ou ausente em imunossuprimidos. Papiledema, paresias de nervos cranianos e rebaixamento são sinais de gravidade.</p>"
+    },
+    {
+      "title": "6. Diagnóstico da criptococose e avaliação da pressão",
+      "html": "<p>Solicitar CrAg sérico e no LCR (teste de fluxo lateral ou aglutinação), cultura fúngica e análise do LCR. Medir pressão de abertura na punção lombar; documentar celularidade, glicose, proteína, tinta da China e cultura. Tinta da China negativa não exclui doença. Em imunossupressão avançada com CrAg sérico positivo, avaliar LCR para excluir doença do SNC; titulação do antígeno não substitui cultura para avaliar esterilização/resposta.</p><p>Neuroimagem antes da punção quando houver déficit focal, convulsão, papiledema, rebaixamento importante ou risco de lesão expansiva. Avaliar criptococose pulmonar/disseminada, hemoculturas fúngicas e extensão para outros órgãos conforme quadro.</p>"
+    },
+    {
+      "title": "7. Tratamento da meningite criptocócica: indução, consolidação e manutenção",
+      "html": "<p><b>Indução:</b> preferir esquema antifúngico fungicida com anfotericina B + flucitosina. A OMS recomenda, em contextos apropriados, dose única de anfotericina B lipossomal 10 mg/kg IV no dia 1, associada a flucitosina 25 mg/kg VO 6/6 h e fluconazol 1.200 mg/dia por 14 dias. Em centros com monitorização diária e protocolos de alta complexidade, diretriz NIH usa anfotericina B lipossomal 3–4 mg/kg IV/dia + flucitosina 25 mg/kg 6/6 h por 14 dias. Não misturar regimes: escolher conforme protocolo, disponibilidade, função renal e equipe.</p><p><b>Consolidação:</b> fluconazol 800 mg VO/dia por pelo menos 8 semanas após indução eficaz; diretrizes permitem redução em situações clínicas e microbiológicas específicas após esterilização do LCR/início da TARV. <b>Manutenção:</b> fluconazol 200 mg/dia por pelo menos 1 ano e até critérios de recuperação imune/virológica. Cultura positiva ou resposta incompleta exige avaliação especializada e possível prolongamento/reindução.</p><p>Monitorar função renal, K/Mg, hemograma, enzimas hepáticas, reações infusionais e níveis de flucitosina quando disponíveis. Ajustar flucitosina à função renal; seu acúmulo pode causar mielotoxicidade e hepatotoxicidade.</p>"
+    },
+    {
+      "title": "8. Pressão intracraniana, TARV e IRIS",
+      "html": "<p>Hipertensão intracraniana é importante causa de morte e sequelas. Medir a pressão de abertura em toda meningite criptocócica. Se elevada/sintomática, fazer punção terapêutica retirando LCR para reduzir pressão (meta frequentemente &lt;20 cm H₂O ou redução substancial), repetir diariamente se sintomas persistirem e considerar dreno/shunt se refratária. Corticoides, manitol e acetazolamida não devem ser usados rotineiramente para controle da pressão, por ausência de benefício e possíveis danos.</p><p>Na meningite criptocócica associada ao HIV, iniciar TARV muito precocemente pode precipitar IRIS e aumentar mortalidade: em geral, adiar por 4–6 semanas após início do antifúngico, idealmente após resposta clínica e controle da pressão/esterilização do LCR. Esse intervalo não deve ser extrapolado automaticamente a todas as outras infecções oportunistas.</p>"
+    },
+    {
+      "title": "9. Integração, seguimento e prevenção",
+      "html": "<p>Revisar adesão e barreiras, carga viral, CD4, interações (rifampicina, anticonvulsivantes, antiácidos/cátions com DTG), vacinação, rastreamento cardiovascular/metabólico, função renal/óssea, saúde mental, IST e prevenção combinada. Pessoas com criptococose disseminada devem ter seguimento infectológico, confirmação de resposta microbiológica quando indicada e plano claro de antifúngico de manutenção.</p><p><b>Alertas:</b> cefaleia nova em pessoa com CD4 muito baixo, rebaixamento, convulsão, déficit focal, sinais de hipertensão intracraniana, hipercalemia/nefrotoxicidade por antifúngicos e suspeita de IRIS exigem avaliação urgente.</p>"
+    }
+  ],
+  "drugs": [
+    [
+      "Tenofovir disoproxil 300 mg + lamivudina 300 mg + dolutegravir 50 mg",
+      "2 ITRN/ITRNt + inibidor de integrase",
+      "Esquema inicial preferencial para a maioria dos adultos no PCDT: TDF 300 mg + 3TC 300 mg VO 1x/dia e DTG 50 mg VO 1x/dia (comprimidos separados ou apresentação combinada disponível).",
+      "Uso contínuo enquanto indicado; não é curso finito. Reavaliar resposta por carga viral e tolerância.",
+      "TDF exige avaliação renal/óssea; PCDT prevê alternativas em disfunção renal (eTFG <60 mL/min/1,73 m²) e situações especiais. Rifampicina, gestação, HBV, resistência e outras interações mudam o esquema. Conferir PCDT 2026 e serviço especializado."
+    ],
+    [
+      "Anfotericina B lipossomal",
+      "Antifúngico poliênico",
+      "Meningite criptocócica: esquema OMS em contextos elegíveis — 10 mg/kg IV dose única no dia 1 associada a flucitosina + fluconazol por 14 dias; alternativa em centros com monitorização diária: 3–4 mg/kg IV 1x/dia por 14 dias associada a flucitosina.",
+      "Indução geralmente 14 dias, com duração ajustada por cultura, resposta e protocolo. Não é monoterapia de consolidação.",
+      "Internação/monitorização; nefrotoxicidade e hipoK/hipoMg, anemia e reações infusionais. Hidratação e eletrólitos conforme protocolo. Não intercambiar formulações lipossomal, complexo lipídico e desoxicolato como se fossem equivalentes."
+    ],
+    [
+      "Flucitosina 25 mg/kg/dose",
+      "Antimetabólito antifúngico (análogo de pirimidina)",
+      "25 mg/kg VO a cada 6 horas (100 mg/kg/dia), associada à anfotericina no esquema de indução; ajustar intervalo/dose conforme depuração renal.",
+      "Geralmente 14 dias na indução da meningite, de acordo com o esquema escolhido e cultura.",
+      "Mielotoxicidade, hepatotoxicidade e toxicidade GI; monitorar hemograma, função renal/hepática e níveis séricos se disponíveis. Ajuste renal é essencial; não usar monoterapia."
+    ],
+    [
+      "Fluconazol 1.200 mg/dia",
+      "Antifúngico triazólico",
+      "Meningite: 1.200 mg VO/IV uma vez ao dia em conjunto com flucitosina no esquema OMS de indução ou em alternativas específicas. Não substituir anfotericina/flucitosina por fluconazol isolado quando terapia padrão estiver disponível.",
+      "14 dias no esquema OMS de indução; depois usualmente 800 mg/dia por ≥8 semanas (consolidação) e 200 mg/dia por ≥1 ano (manutenção). Ajustar sequência conforme cultura, resposta e diretriz.",
+      "Ajustar em insuficiência renal; monitorar QT, enzimas hepáticas e interações CYP. Dose alta exige revisão de interações e tolerabilidade."
+    ],
+    [
+      "Fluconazol 800 mg/dia (consolidação)",
+      "Antifúngico triazólico",
+      "800 mg VO 1x/dia após indução bem-sucedida; em algumas diretrizes manter 800 mg até cultura do LCR estéril e TARV iniciada, com possível redução para 400 mg em contexto estável e protocolo especializado.",
+      "Pelo menos 8 semanas após indução eficaz; prolongar se cultura persistir positiva ou evolução inadequada.",
+      "Monitorar função hepática, QT e interações; ajustar em disfunção renal. Não reduzir dose prematuramente sem critério clínico/microbiológico."
+    ],
+    [
+      "Fluconazol 200 mg/dia (manutenção)",
+      "Antifúngico triazólico supressivo",
+      "200 mg VO 1x/dia após consolidação.",
+      "Pelo menos 1 ano desde início do antifúngico e até assintomático, CD4 ≥100 células/mm³ e HIV RNA suprimido sob TARV eficaz, conforme diretriz; reiniciar se CD4 cair abaixo de 100.",
+      "Ajustar em disfunção renal e monitorar enzimas hepáticas/interações. A suspensão depende de critérios imunovirológicos, nunca apenas do tempo decorrido."
+    ],
+    [
+      "Sulfametoxazol-trimetoprima 800/160 mg",
+      "Sulfonamida + inibidor da di-hidrofolato redutase",
+      "Profilaxia de pneumocistose: um comprimido DS VO 1x/dia é esquema frequentemente usado em adultos; limiares de início/suspensão devem seguir CD4, condições clínicas e PCDT vigente.",
+      "Enquanto persistirem critérios de risco; suspender apenas após recuperação imune sustentada conforme protocolo.",
+      "Alergia a sulfonamida, rash, citopenias, hipercalemia e aumento de creatinina; ajustar à função renal. Dose terapêutica de pneumocistose é muito maior e exige protocolo específico."
+    ]
+  ],
+  "notes": "Capítulo de alto risco clínico. Meningite criptocócica é emergência hospitalar: não tratar ambulatorialmente. Os esquemas OMS, NIH e protocolos brasileiros diferem conforme recursos e formulações disponíveis; escolher um regime completo, não combinar fragmentos. Ajuste renal e monitorização são mandatórios.",
+  "references": [
+    {
+      "title": "Ministério da Saúde — PCDT HIV Adultos, Módulo 1: Tratamento (atualizado em 10/07/2026)",
+      "url": "https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/svsa/aids/protocolo-clinico-e-diretrizes-terapeuticas-para-manejo-da-infeccao-pelo-hiv-em-adultos-modulo-1-tratamento/view"
+    },
+    {
+      "title": "Ministério da Saúde — PCDT HIV Adultos, Módulo 2: Coinfecções e Infecções Oportunistas",
+      "url": "https://www.gov.br/saude/pt-br/assuntos/pcdt/m/manejo-da-infeccao-pelo-hiv-em-adultos-modulo-2/view"
+    },
+    {
+      "title": "OMS 2022 — Guidelines for diagnosing, preventing and managing cryptococcal disease",
+      "url": "https://www.who.int/publications/i/item/9789240052178/"
+    },
+    {
+      "title": "ECMM/ISHAM/ASM 2024 — Global guideline for diagnosis and management of cryptococcosis",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11526416/"
+    },
+    {
+      "title": "NIH 2026 — Cryptococcosis: Adult and Adolescent Opportunistic Infections",
+      "url": "https://clinicalinfo.hiv.gov/en/guidelines/hiv-clinical-guidelines-adult-and-adolescent-opportunistic-infections/cryptococcosis"
+    },
+    {
+      "title": "Ministério da Saúde — Criptococose",
+      "url": "https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/c/criptococose"
+    }
+  ],
+  "case": {
+    "title": "Imunossupressão avançada e meningite subaguda",
+    "presentation": "Homem de 39 anos, sem acompanhamento médico, procura emergência com cefaleia progressiva há 3 semanas, febre baixa, náuseas e lentificação. Teste confirmatório para HIV positivo; CD4 28 células/mm³. CrAg sérico reagente. Está hemodinamicamente estável, sem déficit focal.",
+    "question": "Qual é a prioridade diagnóstica e terapêutica?",
+    "options": [
+      "Iniciar TARV imediatamente e dar alta, pois não há rigidez nucal intensa",
+      "Investigar meningite criptocócica com punção lombar e pressão de abertura se segura, CrAg/cultura no LCR e iniciar indução antifúngica hospitalar se confirmada",
+      "Aguardar 3 meses para repetir CD4",
+      "Tratar empiricamente com fluconazol 150 mg em dose única"
+    ],
+    "answer": 1,
+    "explanation": "O quadro e o CD4 sugerem meningite criptocócica. Avaliar neuroimagem antes da punção se houver sinais de risco, medir pressão de abertura, coletar LCR para CrAg/cultura e tratar com esquema de indução adequado e monitorização. Controlar hipertensão intracraniana com punções terapêuticas quando indicada. Em meningite criptocócica, a TARV costuma ser adiada 4–6 semanas após iniciar antifúngico para reduzir risco de IRIS; decisão deve ser da equipe especializada."
+  },
+  "flashcards": [
+    {
+      "id": "hiv-e-criptococose:f001",
+      "question": "Qual é a combinação preferencial de TARV inicial no PCDT brasileiro para a maioria dos adultos?",
+      "answer": "Tenofovir (TDF) + lamivudina (3TC) + dolutegravir (DTG), com avaliação de exceções, função renal, gestação, TB, HBV e interações."
+    },
+    {
+      "id": "hiv-e-criptococose:f002",
+      "question": "Qual teste é muito útil para diagnosticar meningite criptocócica?",
+      "answer": "Antígeno criptocócico (CrAg) no soro e no LCR, junto de cultura e avaliação da pressão de abertura."
+    },
+    {
+      "id": "hiv-e-criptococose:f003",
+      "question": "Qual esquema de indução WHO de dose única para meningite criptocócica em adultos com HIV?",
+      "answer": "Anfotericina B lipossomal 10 mg/kg IV no dia 1 + flucitosina 25 mg/kg VO 6/6 h + fluconazol 1.200 mg/dia por 14 dias, em contextos elegíveis e com monitorização."
+    },
+    {
+      "id": "hiv-e-criptococose:f004",
+      "question": "Qual é a duração mínima de manutenção com fluconazol?",
+      "answer": "Pelo menos 1 ano e até recuperação clínica/imunovirológica que permita suspensão segura (assintomático, CD4 ≥100 e HIV RNA suprimido, conforme diretriz)."
+    },
+    {
+      "id": "hiv-e-criptococose:f005",
+      "question": "Por que a TARV é geralmente adiada na meningite criptocócica?",
+      "answer": "Para reduzir risco de IRIS e mortalidade associada à inflamação intracraniana; em geral 4–6 semanas após iniciar antifúngico, com decisão especializada."
+    }
+  ],
+  "questions": [
+    {
+      "id": "hiv-e-criptococose:q001",
+      "stem": "Qual exame é central para monitorar resposta virológica à TARV?",
+      "options": [
+        "Contagem total de leucócitos",
+        "Carga viral do HIV",
+        "PCR isolada",
+        "Radiografia de tórax"
+      ],
+      "answer": 1,
+      "explanation": "Carga viral avalia supressão virológica. CD4 acompanha recuperação imune e risco de infecções oportunistas, mas não substitui carga viral.",
+      "difficulty": "Médio",
+      "review": "legacy",
+      "editorial": null
+    },
+    {
+      "id": "hiv-e-criptococose:q002",
+      "stem": "Qual esquema inicial preferencial para a maioria dos adultos no PCDT brasileiro?",
+      "options": [
+        "Monoterapia com dolutegravir",
+        "Tenofovir + lamivudina + dolutegravir",
+        "Fluconazol + rifampicina",
+        "Efavirenz isolado"
+      ],
+      "answer": 1,
+      "explanation": "O PCDT brasileiro recomenda combinação de dois ITRN/ITRNt (TDF + 3TC) com inibidor de integrase (DTG) para a maioria, considerando exceções e contraindicações.",
+      "difficulty": "Fácil",
+      "review": "legacy",
+      "editorial": null
+    },
+    {
+      "id": "hiv-e-criptococose:q003",
+      "stem": "Pessoa com HIV avançado apresenta cefaleia subaguda, febre e rigidez nucal discreta. Qual diagnóstico oportunista deve ser lembrado?",
+      "options": [
+        "Meningite criptocócica",
+        "Otite externa",
+        "Enxaqueca primária como diagnóstico presumido",
+        "Neuralgia do trigêmeo"
+      ],
+      "answer": 0,
+      "explanation": "Criptococose meníngea é uma causa importante de meningite subaguda em imunossupressão avançada; medir pressão de abertura e solicitar CrAg no LCR/soro.",
+      "difficulty": "Difícil",
+      "review": "legacy",
+      "editorial": null
+    },
+    {
+      "id": "hiv-e-criptococose:q004",
+      "stem": "Qual exame rápido é particularmente útil para criptococose?",
+      "options": [
+        "D-dímero",
+        "Antígeno criptocócico (CrAg) no soro e/ou LCR",
+        "Fator reumatoide",
+        "Procalcitonina como teste confirmatório"
+      ],
+      "answer": 1,
+      "explanation": "CrAg por aglutinação ou fluxo lateral é altamente útil; cultura continua necessária para diagnóstico microbiológico e avaliação de esterilização.",
+      "difficulty": "Médio",
+      "review": "legacy",
+      "editorial": null
+    },
+    {
+      "id": "hiv-e-criptococose:q005",
+      "stem": "Qual é o esquema de indução WHO para meningite criptocócica em adultos com HIV em contextos elegíveis?",
+      "options": [
+        "Fluconazol 150 mg dose única",
+        "Anfotericina B lipossomal 10 mg/kg IV dose única + flucitosina 25 mg/kg 4x/dia + fluconazol 1.200 mg/dia por 14 dias",
+        "Itraconazol 100 mg/dia por 3 dias",
+        "Ceftriaxona isolada por 7 dias"
+      ],
+      "answer": 1,
+      "explanation": "A OMS recomenda esquema de dose única alta de anfotericina B lipossomal com 14 dias de flucitosina e fluconazol; deve ser aplicado com monitorização hospitalar e conforme disponibilidade/protocolo.",
+      "difficulty": "Médio",
+      "review": "legacy",
+      "editorial": null
+    },
+    {
+      "id": "hiv-e-criptococose:q006",
+      "stem": "Qual é a duração mínima usual da consolidação após indução bem-sucedida?",
+      "options": [
+        "Fluconazol 150 mg semanal por 2 semanas",
+        "Fluconazol 800 mg/dia por pelo menos 8 semanas",
+        "Nenhuma terapia após indução",
+        "Anfotericina B semanal por 6 meses para todos"
+      ],
+      "answer": 1,
+      "explanation": "A consolidação usa fluconazol em dose alta por pelo menos 8 semanas, guiada por resposta clínica e esterilização do LCR; a dose pode ser ajustada após cultura estéril e início da TARV em protocolos específicos.",
+      "difficulty": "Fácil",
+      "review": "legacy",
+      "editorial": null
+    },
+    {
+      "id": "hiv-e-criptococose:q007",
+      "stem": "Qual duração mínima da manutenção com fluconazol na meningite criptocócica associada ao HIV?",
+      "options": [
+        "7 dias",
+        "1 mês",
+        "Pelo menos 1 ano, com critérios imunovirológicos para suspensão",
+        "Sempre por 5 dias"
+      ],
+      "answer": 2,
+      "explanation": "Manutenção: fluconazol 200 mg/dia por ≥1 ano; suspender apenas se assintomático, CD4 ≥100 células/mm³ e RNA-HIV suprimido após TARV eficaz, conforme diretriz.",
+      "difficulty": "Médio",
+      "review": "legacy",
+      "editorial": null
+    },
+    {
+      "id": "hiv-e-criptococose:q008",
+      "stem": "Quando geralmente iniciar/reiniciar TARV após meningite criptocócica?",
+      "options": [
+        "No mesmo dia obrigatoriamente",
+        "Adiar em geral 4–6 semanas após início do antifúngico",
+        "Somente depois de 12 meses",
+        "Nunca iniciar TARV"
+      ],
+      "answer": 1,
+      "explanation": "Início muito precoce aumenta risco de IRIS grave/mortalidade em meningite criptocócica. Individualizar com infectologia e documentar controle da infecção/pressão intracraniana.",
+      "difficulty": "Fácil",
+      "review": "legacy",
+      "editorial": null
+    },
+    {
+      "id": "hiv-e-criptococose:q009",
+      "stem": "Qual é uma medida essencial diante de hipertensão intracraniana criptocócica?",
+      "options": [
+        "Corticoide sistêmico rotineiro",
+        "Acetazolamida para todos",
+        "Punções lombares terapêuticas seriadas conforme pressão e sintomas",
+        "Restrição absoluta de líquidos como tratamento único"
+      ],
+      "answer": 2,
+      "explanation": "Drenagem de LCR por punção terapêutica é intervenção central. Corticoides e acetazolamida não são recomendados rotineiramente para controlar a pressão nessa situação.",
+      "difficulty": "Fácil",
+      "review": "legacy",
+      "editorial": null
+    },
+    {
+      "id": "hiv-e-criptococose:q010",
+      "stem": "Qual toxicidade exige monitorização durante anfotericina B?",
+      "options": [
+        "Hipoglicemia isolada",
+        "Nefrotoxicidade e distúrbios de potássio/magnésio",
+        "Hipertireoidismo",
+        "Surdez como evento universal"
+      ],
+      "answer": 1,
+      "explanation": "Monitorar creatinina, eletrólitos, hemograma e reações infusionais; hidratação e reposição eletrolítica conforme formulação/protocolo.",
+      "difficulty": "Fácil",
+      "review": "legacy",
+      "editorial": null
+    }
+  ],
+  "provenance": {
+    "origin": "MedStudy Hub 3.3",
+    "reviewStatus": "independent-review-pending",
+    "acervoConsultado": false
+  }
+}

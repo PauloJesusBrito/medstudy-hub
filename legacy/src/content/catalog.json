@@ -1,0 +1,180 @@
+{
+  "schemaVersion": 1,
+  "order": [
+    "asma-e-dpoc",
+    "diabetes-mellitus",
+    "dengue-zika-chikungunya-e-febre-amarela",
+    "doencas-do-pericardio-miocardites-e-endocardites",
+    "hiv-e-criptococose",
+    "cirrose-e-complicacoes",
+    "doencas-eritematodescamativas",
+    "injuria-renal-aguda-e-doenca-renal-cronica",
+    "doencas-tubulointersticiais-e-glomerulares",
+    "infeccao-do-trato-urinario-e-nefrolitiase",
+    "sindrome-metabolica-e-dislipidemias",
+    "doencas-da-hipofise-e-da-tireoide",
+    "hipertensao-arterial-sistemica",
+    "pneumonia-adquirida-na-comunidade",
+    "apendicite-aguda",
+    "trombose-venosa-profunda-e-tromboembolismo-pulmonar",
+    "sepse-e-choque-septico",
+    "parada-cardiorrespiratoria-e-acls-adulto",
+    "bronquiolite-viral-aguda",
+    "hemorragia-pos-parto",
+    "sus-atencao-primaria-e-coordenacao-do-cuidado",
+    "transtorno-depressivo-maior",
+    "fraturas-e-avaliacao-inicial-do-trauma-de-extremidades",
+    "monitorizacao-hemodinamica-e-vasopressores",
+    "ecg-na-dor-toracica-e-sindrome-coronariana-aguda",
+    "derrame-pleural",
+    "tuberculose"
+  ],
+  "areas": [
+    [
+      "Clínica Médica",
+      "Cardiologia: insuficiência cardíaca; fibrilação atrial; valvopatias; SCA; cardiomiopatias. Pneumologia: TEP; tuberculose; derrame pleural; doenças intersticiais. Gastroenterologia: hepatites, pancreatite, hemorragia digestiva, DII. Neurologia: AVC, epilepsia, cefaleia, demência. Hematologia: anemias, hemopatias, coagulação. Endocrinologia: tireoide, adrenal, cálcio. Nefrologia: eletrólitos e acidose. Reumatologia: lúpus, AR, gota e vasculites. Infectologia: sífilis, meningite, malária e leishmaniose."
+    ],
+    [
+      "Cirurgia",
+      "Abdome agudo; colecistite e colangite; obstrução intestinal; hérnias; diverticulite; perioperatório; cicatrização; vascular: doença arterial periférica, aneurismas, pé diabético, insuficiência venosa; urologia; neurocirurgia; oncologia cirúrgica."
+    ],
+    [
+      "Urgência e Emergência",
+      "ABCDE; trauma torácico, abdominal e raquimedular; queimaduras; START; anafilaxia; intoxicações; estado de mal epiléptico; emergência hipertensiva; cetoacidose; insuficiência respiratória; emergências ambientais."
+    ],
+    [
+      "Pediatria",
+      "Neonatologia; reanimação neonatal; icterícia; sepse; puericultura; crescimento e desenvolvimento; aleitamento; vacinação; pneumonia; diarreia e desidratação; asma; exantemas; emergências pediátricas."
+    ],
+    [
+      "Ginecologia e Obstetrícia",
+      "Pré-natal; diabetes gestacional; pré-eclâmpsia; parto e partograma; sangramento gestacional; contracepção; SOP; endometriose; amenorreia; DIP; rastreamento e climatério."
+    ],
+    [
+      "Medicina Preventiva e APS",
+      "Epidemiologia; bioestatística; vigilância; imunização; rastreamento; medicina baseada em evidências; saúde do idoso; saúde mental na APS; cuidados paliativos; saúde do trabalhador."
+    ],
+    [
+      "Psiquiatria",
+      "Ansiedade; bipolaridade; esquizofrenia; transtornos por substâncias; abstinência; transtornos alimentares; sono; emergências psiquiátricas."
+    ],
+    [
+      "Ortopedia e Traumatologia",
+      "Fraturas por segmento; luxações; lesões ligamentares; lombalgia; osteomielite; artrite séptica; síndrome compartimental; ortopedia pediátrica."
+    ],
+    [
+      "Medicina Intensiva",
+      "Ventilação mecânica; SDRA; sedoanalgesia; delirium; nutrição; desmame; distúrbios metabólicos; injúria renal; cuidados pós-parada."
+    ],
+    [
+      "Fundamentos e habilidades médicas",
+      "Gasometria; eletrólitos; radiologia; farmacologia; antibioticoterapia; prescrição; acessos; procedimentos; semiologia; estações OSCE; ética e segurança do paciente."
+    ]
+  ],
+  "evidenceUpdates": [
+    [
+      "Atualização de evidências — Diabetes",
+      "A ADA publica Standards of Care anualmente; esta edição utiliza os Standards 2026. Escolhas de fármacos no DM2 devem integrar ASCVD, insuficiência cardíaca, DRC, peso, risco de hipoglicemia, custo e preferência. A diretriz americana não substitui bula Anvisa, PCDT e protocolos brasileiros."
+    ],
+    [
+      "Atualização de evidências — Arboviroses",
+      "O Ministério da Saúde atualizou o manejo clínico da dengue em 10/07/2026, reforçando grupos de risco, vulnerabilidade de idosos, hidratação IV em cardiopatas, anticoagulantes/antiagregantes e diagnóstico diferencial. A OMS publicou diretriz clínica de manejo de dengue, chikungunya, Zika e febre amarela em 2025. Em divergência, priorizar o protocolo nacional e a rede local."
+    ],
+    [
+      "Atualização de evidências — Cardiologia",
+      "A diretriz ESC 2025 aborda miocardite e pericardite. Para endocardite infecciosa, a referência ESC vigente identificada é a diretriz de 2023. Tratamento antimicrobiano de endocardite deve ser individualizado por culturas, MIC, válvula nativa/prótese, complicações, função renal e equipe especializada; não transpor uma tabela de exemplo para terapia empírica universal."
+    ],
+    [
+      "Atualização de evidências — Dermatologia",
+      "A AAD publicou atualização focada em 2025 para dermatite atópica adulta, incluindo evidência sobre tapinarof, roflumilaste, lebrikizumabe e nemolizumabe com terapia tópica concomitante. A disponibilidade, indicação aprovada e acesso no Brasil podem diferir. A AAD informa que nova atualização ampla de dermatite atópica está em desenvolvimento; revalidar antes de adicionar novos agentes."
+    ],
+    [
+      "Atualização de evidências — IRA e DRC",
+      "A diretriz publicada de DRC continua sendo KDIGO 2024. A revisão focada de medicamentos KDIGO 2027 teve consulta pública encerrada em 04/11/2026 e estava em revisão, portanto NÃO é diretriz final. A atualização KDIGO 2026 de IRA/AKD também permanece em fase de preparação após revisão pública; usar critérios KDIGO publicados e protocolos atuais, sem apresentar o draft como norma final."
+    ],
+    [
+      "Atualização de evidências — Glomerulopatias",
+      "A diretriz KDIGO 2025 de nefropatia por IgA/vasculite por IgA atualiza o capítulo anterior de 2021 e incorpora terapias específicas como budesonida de liberação direcionada e sparsentan em pacientes elegíveis e onde aprovados. Para nefrite lúpica, usar KDIGO 2024; outras glomerulopatias seguem a diretriz geral KDIGO 2021 e atualizações específicas. Imunossupressão depende de histologia, risco e avaliação nefrológica."
+    ],
+    [
+      "Atualização de evidências — Urologia",
+      "As diretrizes EAU 2026 atualizaram cistite/terapia antimicrobiana e incluíram capítulo de ITU fúngica; urolitíase teve revisão de cólica, expulsão medicamentosa, procedimentos e prevenção. Também foi localizada uma atualização AUA 2026 para manejo médico de cálculos. Resistência bacteriana brasileira pode diferir dos dados europeus: usar cultura, antibiograma e protocolos locais."
+    ],
+    [
+      "Atualização de evidências — Dislipidemia",
+      "A diretriz multissocietária ACC/AHA 2026 substitui a de colesterol de 2018 e inclui PREVENT-ASCVD em prevenção primária, Lp(a) ao menos uma vez na vida adulta, ApoB seletiva, CAC e metas explícitas de LDL-C/não-HDL. É referência internacional; a decisão no Brasil deve integrar estratificação e recomendações nacionais, disponibilidade e risco absoluto."
+    ],
+    [
+      "Atualização de evidências — Hipófise e tireoide",
+      "O consenso internacional Pituitary Society 2025 é a referência mais recente identificada para incidentaloma hipofisário e atualiza a prática em relação ao documento Endocrine Society 2011. Para nódulos tireoidianos adultos, a página oficial da ATA ainda lista a diretriz de 2015; a diretriz ATA 2025 localizada trata de câncer diferenciado, não da avaliação inicial de nódulos. Manter ACR TI-RADS como sistema ultrassonográfico adicional."
+    ],
+    [
+      "Atualização de evidências — Asma",
+      "GINA 2026 (maio de 2026) é a estratégia atual consultada. Confirmação objetiva da variabilidade do fluxo é preferível antes de iniciar CI quando seguro; tratamento com CI é recomendado, evitando SABA isolado. Conferir concentração liberada e bula do dispositivo."
+    ],
+    [
+      "Atualização de evidências — DPOC",
+      "A versão consultada é GOLD 2027, publicada em 15/11/2026. Confirmação requer VEF1/CVF pós-broncodilatador <0,70. O relatório enfatiza avaliação ABE, sintomas, exacerbações e ajuste contínuo; na exacerbação, corticoide sistêmico por 5 dias e antibiótico por 5 dias quando indicado."
+    ],
+    [
+      "Atualização de evidências — HIV e criptococose",
+      "O PCDT brasileiro de HIV adulto Módulo 1 foi atualizado em 10/07/2026 e mantém TDF + 3TC + DTG como esquema inicial preferencial para a maioria, com exceções clínicas. Módulo 2 cobre coinfecções/oportunistas. OMS 2022, ECMM/ISHAM/ASM 2024 e NIH para OIs orientam terapia antifúngica, controle de pressão intracraniana e adiamento da TARV por 4–6 semanas na meningite criptocócica."
+    ],
+    [
+      "Atualização de evidências — Cirrose e complicações",
+      "Para ascite/PBE/HRS, foi consultada a orientação AASLD (2021) e o consenso ADQI–ICA (2024), que atualiza critérios de HRS-AKI e não exige albumina sistemática por 48 h como pré-requisito. Para encefalopatia, incluir ACG 2026: lactulose titulada para 2–4 evacuações amolecidas/dia e rifaximina adjuvante em episódios recorrentes/selecionados. Revalidar diretrizes e disponibilidade nacional antes de uso clínico."
+    ],
+    [
+      "Referência editorial do capítulo",
+      "ESC 2024 — Elevated Blood Pressure and Hypertension; NICE NG136 — consultar texto integral; revisão clínica independente pendente."
+    ],
+    [
+      "Referência editorial do capítulo",
+      "NICE NG250 — Pneumonia: diagnosis and management (2025) — consultar texto integral; revisão clínica independente pendente."
+    ],
+    [
+      "Referência editorial do capítulo",
+      "WSES Jerusalem Guidelines — edição 2025 — consultar texto integral; revisão clínica independente pendente."
+    ],
+    [
+      "Referência editorial do capítulo",
+      "NICE NG158 — Venous thromboembolic diseases — consultar texto integral; revisão clínica independente pendente."
+    ],
+    [
+      "Referência editorial do capítulo",
+      "Surviving Sepsis Campaign — diretrizes adultas 2026 — consultar texto integral; revisão clínica independente pendente."
+    ],
+    [
+      "Referência editorial do capítulo",
+      "AHA 2025 — Adult Advanced Life Support — consultar texto integral; revisão clínica independente pendente."
+    ],
+    [
+      "Referência editorial do capítulo",
+      "NICE NG9 — Bronchiolitis in children — consultar texto integral; revisão clínica independente pendente."
+    ],
+    [
+      "Referência editorial do capítulo",
+      "OMS/FIGO/ICM — Hemorragia pós-parto (2025) — consultar texto integral; revisão clínica independente pendente."
+    ],
+    [
+      "Referência editorial do capítulo",
+      "Ministério da Saúde — SUS e Atenção Primária — consultar texto integral; revisão clínica independente pendente."
+    ],
+    [
+      "Referência editorial do capítulo",
+      "NICE NG222 — Depression in adults — consultar texto integral; revisão clínica independente pendente."
+    ],
+    [
+      "Referência editorial do capítulo",
+      "NICE NG38 — Fractures (non-complex) — consultar texto integral; revisão clínica independente pendente."
+    ],
+    [
+      "Referência editorial do capítulo",
+      "Surviving Sepsis Campaign — diretrizes adultas 2026 — consultar texto integral; revisão clínica independente pendente."
+    ],
+    [
+      "Referência editorial do capítulo",
+      "ACC/AHA 2025 — Acute Coronary Syndromes — consultar texto integral; revisão clínica independente pendente."
+    ]
+  ]
+}

@@ -1,0 +1,223 @@
+{
+  "schemaVersion": 1,
+  "id": "pneumonia-adquirida-na-comunidade",
+  "legacyIndex": 13,
+  "area": "Clínica Médica",
+  "specialty": "Pneumologia",
+  "title": "Pneumonia adquirida na comunidade",
+  "subtitle": "Reconhecimento, gravidade, antibióticos e seguimento",
+  "summary": [
+    [
+      "Definição e etiologia",
+      "Infecção do parênquima pulmonar adquirida fora do ambiente hospitalar. Pneumococo, outros agentes bacterianos e vírus respiratórios são relevantes. Inflamação alveolar prejudica troca gasosa e pode produzir consolidação."
+    ],
+    [
+      "Manifestações clínicas",
+      "Tosse, febre, dispneia, expectoração e dor pleurítica; idosos podem ter delirium ou declínio funcional. Avaliar frequência respiratória, PA, estado mental, saturação e esforço respiratório."
+    ],
+    [
+      "Diagnóstico e diferenciais",
+      "Radiografia de tórax é importante em contexto hospitalar ou dúvida diagnóstica. Diferenciar de edema pulmonar, TEP, tuberculose, exacerbação de DPOC e neoplasia. Exames microbiológicos são seletivos, mais úteis na doença grave ou falha terapêutica."
+    ],
+    [
+      "Estratificação",
+      "CRB65 em atenção primária e CURB65 quando ureia disponível complementam julgamento clínico. Hipoxemia, instabilidade, comorbidades descompensadas e incapacidade de tratamento oral influenciam internação independentemente do escore."
+    ],
+    [
+      "Terapêutica",
+      "Iniciar antibiótico quando pneumonia bacteriana for provável; escolher conforme gravidade, alergias, exposição prévia e resistência local. A amoxicilina é opção em adultos de baixo risco na diretriz NICE. Casos graves requerem protocolo hospitalar e cobertura individualizada."
+    ],
+    [
+      "Reavaliação",
+      "Reavaliar se piora ou ausência de melhora em 48–72 h. Cursos curtos são adequados quando há estabilidade clínica; febre persistente, empiema ou abscesso alteram duração. Radiografia de controle não é universal, sendo considerada em persistência de sintomas ou risco de neoplasia."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Definição e etiologia",
+      "html": "<p>Infecção do parênquima pulmonar adquirida fora do ambiente hospitalar. Pneumococo, outros agentes bacterianos e vírus respiratórios são relevantes. Inflamação alveolar prejudica troca gasosa e pode produzir consolidação.</p>"
+    },
+    {
+      "title": "Manifestações clínicas",
+      "html": "<p>Tosse, febre, dispneia, expectoração e dor pleurítica; idosos podem ter delirium ou declínio funcional. Avaliar frequência respiratória, PA, estado mental, saturação e esforço respiratório.</p>"
+    },
+    {
+      "title": "Diagnóstico e diferenciais",
+      "html": "<p>Radiografia de tórax é importante em contexto hospitalar ou dúvida diagnóstica. Diferenciar de edema pulmonar, TEP, tuberculose, exacerbação de DPOC e neoplasia. Exames microbiológicos são seletivos, mais úteis na doença grave ou falha terapêutica.</p>"
+    },
+    {
+      "title": "Estratificação",
+      "html": "<p>CRB65 em atenção primária e CURB65 quando ureia disponível complementam julgamento clínico. Hipoxemia, instabilidade, comorbidades descompensadas e incapacidade de tratamento oral influenciam internação independentemente do escore.</p>"
+    },
+    {
+      "title": "Terapêutica",
+      "html": "<p>Iniciar antibiótico quando pneumonia bacteriana for provável; escolher conforme gravidade, alergias, exposição prévia e resistência local. A amoxicilina é opção em adultos de baixo risco na diretriz NICE. Casos graves requerem protocolo hospitalar e cobertura individualizada.</p>"
+    },
+    {
+      "title": "Reavaliação",
+      "html": "<p>Reavaliar se piora ou ausência de melhora em 48–72 h. Cursos curtos são adequados quando há estabilidade clínica; febre persistente, empiema ou abscesso alteram duração. Radiografia de controle não é universal, sendo considerada em persistência de sintomas ou risco de neoplasia.</p>"
+    }
+  ],
+  "drugs": [
+    [
+      "Amoxicilina",
+      "Aminopenicilina",
+      "500 mg VO 8/8 h no esquema NICE de baixa gravidade; protocolos locais podem empregar doses maiores",
+      "5 dias, reavaliar estabilidade",
+      "Alergia a betalactâmicos e ajuste renal."
+    ],
+    [
+      "Doxiciclina",
+      "Tetraciclina",
+      "200 mg VO no primeiro dia, depois 100 mg VO 1x/dia",
+      "5 dias no total (NICE, alternativa selecionada)",
+      "Evitar na gestação; avaliar interações e esofagite."
+    ]
+  ],
+  "notes": "Material educacional. Esquemas ilustrativos em adultos quando aplicáveis, salvo indicação explícita. Conferir diretriz integral, bula e protocolo local. Revisão clínica independente pendente.",
+  "references": [
+    {
+      "title": "NICE NG250 — Pneumonia: diagnosis and management (2025)",
+      "url": "https://www.nice.org.uk/guidance/ng250/chapter/recommendations"
+    }
+  ],
+  "case": {
+    "title": "Pneumonia adquirida na comunidade — aplicação clínica",
+    "presentation": "Mulher de 72 anos, tosse, febre, confusão nova e saturação 86%.",
+    "question": "Qual prioridade?",
+    "options": [
+      "Manejo ambulatorial sem avaliação",
+      "Avaliação hospitalar urgente e suporte",
+      "Somente radiografia em uma semana",
+      "Antitussígeno"
+    ],
+    "answer": 1,
+    "explanation": "Hipoxemia e alteração mental são sinais de gravidade que exigem suporte e investigação urgente."
+  },
+  "flashcards": [
+    {
+      "id": "pneumonia-adquirida-na-comunidade:f001",
+      "question": "O que significa CURB65?",
+      "answer": "Confusão, ureia elevada, frequência respiratória ≥30, PA baixa, idade ≥65."
+    },
+    {
+      "id": "pneumonia-adquirida-na-comunidade:f002",
+      "question": "Quando reavaliar falta de melhora?",
+      "answer": "Em 48–72 horas ou antes se houver piora."
+    },
+    {
+      "id": "pneumonia-adquirida-na-comunidade:f003",
+      "question": "Todo paciente precisa de RX de controle?",
+      "answer": "Não; considerar risco e sintomas persistentes."
+    }
+  ],
+  "questions": [
+    {
+      "id": "pneumonia-adquirida-na-comunidade:q001",
+      "stem": "Qual achado representa maior preocupação imediata na pneumonia?",
+      "options": [
+        "Cor da expectoração isolada",
+        "Hipoxemia significativa",
+        "Tosse leve",
+        "Coriza prévia"
+      ],
+      "answer": 1,
+      "explanation": "Indica comprometimento de troca gasosa.",
+      "difficulty": "Fácil",
+      "review": "editorial",
+      "editorial": {
+        "level": "Fácil",
+        "stem": "Qual achado representa maior preocupação imediata na pneumonia?",
+        "options": [
+          "Cor da expectoração isolada",
+          "Hipoxemia significativa",
+          "Tosse leve",
+          "Coriza prévia"
+        ],
+        "answer": 1,
+        "why": [
+          "Não define gravidade.",
+          "Indica comprometimento de troca gasosa.",
+          "Isoladamente não indica gravidade.",
+          "Não indica disfunção orgânica."
+        ],
+        "key": "Gravidade depende da fisiologia.",
+        "ref": "NICE NG250 — Pneumonia: diagnosis and management (2025)",
+        "url": "https://www.nice.org.uk/guidance/ng250/chapter/recommendations"
+      }
+    },
+    {
+      "id": "pneumonia-adquirida-na-comunidade:q002",
+      "stem": "Adulto estável com pneumonia de baixa gravidade, sem alergia ou fatores de resistência. Opção oral conforme NICE?",
+      "options": [
+        "Amoxicilina",
+        "Vancomicina IV obrigatória",
+        "Fluconazol",
+        "Aciclovir"
+      ],
+      "answer": 0,
+      "explanation": "É primeira opção para baixa gravidade.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Adulto estável com pneumonia de baixa gravidade, sem alergia ou fatores de resistência. Opção oral conforme NICE?",
+        "options": [
+          "Amoxicilina",
+          "Vancomicina IV obrigatória",
+          "Fluconazol",
+          "Aciclovir"
+        ],
+        "answer": 0,
+        "why": [
+          "É primeira opção para baixa gravidade.",
+          "Não é cobertura universal.",
+          "Antifúngico sem indicação.",
+          "Antiviral sem indicação nesse cenário."
+        ],
+        "key": "Escolher espectro proporcional.",
+        "ref": "NICE NG250 — Pneumonia: diagnosis and management (2025)",
+        "url": "https://www.nice.org.uk/guidance/ng250/chapter/recommendations"
+      }
+    },
+    {
+      "id": "pneumonia-adquirida-na-comunidade:q003",
+      "stem": "Paciente piora após 72 h de antibiótico. Qual conduta?",
+      "options": [
+        "Dobrar duração automaticamente",
+        "Suspender toda investigação",
+        "Reavaliar diagnóstico, complicações e adequação antimicrobiana",
+        "Prescrever corticoide para todos"
+      ],
+      "answer": 2,
+      "explanation": "Pode haver empiema, resistência ou diagnóstico alternativo.",
+      "difficulty": "Difícil",
+      "review": "editorial",
+      "editorial": {
+        "level": "Difícil",
+        "stem": "Paciente piora após 72 h de antibiótico. Qual conduta?",
+        "options": [
+          "Dobrar duração automaticamente",
+          "Suspender toda investigação",
+          "Reavaliar diagnóstico, complicações e adequação antimicrobiana",
+          "Prescrever corticoide para todos"
+        ],
+        "answer": 2,
+        "why": [
+          "Duração não resolve necessariamente falha.",
+          "Piora exige investigação.",
+          "Pode haver empiema, resistência ou diagnóstico alternativo.",
+          "Corticoide não é universal."
+        ],
+        "key": "Falha exige reavaliação clínica.",
+        "ref": "NICE NG250 — Pneumonia: diagnosis and management (2025)",
+        "url": "https://www.nice.org.uk/guidance/ng250/chapter/recommendations"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "MedStudy Hub 3.3",
+    "reviewStatus": "independent-review-pending",
+    "acervoConsultado": false
+  }
+}

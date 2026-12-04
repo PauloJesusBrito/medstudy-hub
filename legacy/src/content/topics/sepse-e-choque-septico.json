@@ -1,0 +1,223 @@
+{
+  "schemaVersion": 1,
+  "id": "sepse-e-choque-septico",
+  "legacyIndex": 16,
+  "area": "Urgência e Emergência",
+  "specialty": "Emergências infecciosas",
+  "title": "Sepse e choque séptico",
+  "subtitle": "Reconhecimento, disfunção orgânica, antimicrobianos e ressuscitação",
+  "summary": [
+    [
+      "Definição",
+      "Sepse é disfunção orgânica potencialmente fatal decorrente de resposta desregulada à infecção. Aumento agudo de SOFA ≥2 contextualiza a disfunção. Choque séptico é subgrupo com necessidade de vasopressor para PAM ≥65 mmHg e lactato &gt;2 mmol/L apesar de ressuscitação volêmica adequada."
+    ],
+    [
+      "Reconhecimento",
+      "Pesquisar infecção provável, hipotensão, alteração mental, oligúria, taquipneia, hipoxemia e hipoperfusão. Lactato ajuda na avaliação, mas não é diagnóstico isolado. qSOFA não deve ser único método de triagem."
+    ],
+    [
+      "Investigação e antibiótico",
+      "Coletar culturas antes de antimicrobianos se isso não atrasar terapia. Em choque ou alta probabilidade, antibiótico imediato, idealmente na primeira hora. Na possível sepse sem choque, investigação rápida e tratamento em até 3 h se suspeita persistir. Escolher espectro pelo foco, resistência, exposições e alergias."
+    ],
+    [
+      "Ressuscitação",
+      "Cristaloides, preferencialmente balanceados quando apropriado, com reavaliação frequente de perfusão e responsividade. Volume inicial frequentemente orientado por peso em hipoperfusão, porém evitar bolus repetidos sem benefício, sobretudo em congestão. Monitorar perfusão periférica, PAM, diurese e lactato."
+    ],
+    [
+      "Vasopressores e foco",
+      "Noradrenalina é primeira escolha habitual. Adicionar outros agentes conforme resposta. Obter controle de foco assim que clinicamente viável: drenagem, cirurgia ou retirada de dispositivo infectado. Ajustar antimicrobianos após dados microbiológicos."
+    ],
+    [
+      "Seguimento",
+      "Reavaliar necessidade de antibióticos diariamente, usar duração proporcional ao foco e controle, evitar escalada indiscriminada. Avaliar delirium, mobilização, nutrição e sequelas pós-sepse."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Definição",
+      "html": "<p>Sepse é disfunção orgânica potencialmente fatal decorrente de resposta desregulada à infecção. Aumento agudo de SOFA ≥2 contextualiza a disfunção. Choque séptico é subgrupo com necessidade de vasopressor para PAM ≥65 mmHg e lactato &gt;2 mmol/L apesar de ressuscitação volêmica adequada.</p>"
+    },
+    {
+      "title": "Reconhecimento",
+      "html": "<p>Pesquisar infecção provável, hipotensão, alteração mental, oligúria, taquipneia, hipoxemia e hipoperfusão. Lactato ajuda na avaliação, mas não é diagnóstico isolado. qSOFA não deve ser único método de triagem.</p>"
+    },
+    {
+      "title": "Investigação e antibiótico",
+      "html": "<p>Coletar culturas antes de antimicrobianos se isso não atrasar terapia. Em choque ou alta probabilidade, antibiótico imediato, idealmente na primeira hora. Na possível sepse sem choque, investigação rápida e tratamento em até 3 h se suspeita persistir. Escolher espectro pelo foco, resistência, exposições e alergias.</p>"
+    },
+    {
+      "title": "Ressuscitação",
+      "html": "<p>Cristaloides, preferencialmente balanceados quando apropriado, com reavaliação frequente de perfusão e responsividade. Volume inicial frequentemente orientado por peso em hipoperfusão, porém evitar bolus repetidos sem benefício, sobretudo em congestão. Monitorar perfusão periférica, PAM, diurese e lactato.</p>"
+    },
+    {
+      "title": "Vasopressores e foco",
+      "html": "<p>Noradrenalina é primeira escolha habitual. Adicionar outros agentes conforme resposta. Obter controle de foco assim que clinicamente viável: drenagem, cirurgia ou retirada de dispositivo infectado. Ajustar antimicrobianos após dados microbiológicos.</p>"
+    },
+    {
+      "title": "Seguimento",
+      "html": "<p>Reavaliar necessidade de antibióticos diariamente, usar duração proporcional ao foco e controle, evitar escalada indiscriminada. Avaliar delirium, mobilização, nutrição e sequelas pós-sepse.</p>"
+    }
+  ],
+  "drugs": [
+    [
+      "Noradrenalina",
+      "Agonista adrenérgico predominantemente alfa",
+      "Infusão IV titulada conforme PAM e perfusão; início habitual 0,05–0,1 micrograma/kg/min em protocolo hospitalar",
+      "Enquanto houver indicação hemodinâmica; desmame conforme resposta",
+      "Monitorização contínua; risco de extravasamento e isquemia."
+    ],
+    [
+      "Hidrocortisona",
+      "Glicocorticoide",
+      "200 mg/dia IV, por exemplo 50 mg 6/6 h, em choque com necessidade persistente de vasopressores conforme protocolo",
+      "Até resolução do choque ou duração do protocolo",
+      "Monitorar glicemia, sódio, infecções e efeitos adversos."
+    ]
+  ],
+  "notes": "Material educacional. Esquemas ilustrativos em adultos quando aplicáveis, salvo indicação explícita. Conferir diretriz integral, bula e protocolo local. Revisão clínica independente pendente.",
+  "references": [
+    {
+      "title": "Surviving Sepsis Campaign — diretrizes adultas 2026",
+      "url": "https://www.sccm.org/clinical-resources/guidelines/guidelines/surviving-sepsis-campaign-international-guidelines-for-management-of-sepsis-and-septic-shock-2026"
+    }
+  ],
+  "case": {
+    "title": "Sepse e choque séptico — aplicação clínica",
+    "presentation": "Paciente com infecção urinária provável, hipotensão, confusão e lactato elevado.",
+    "question": "Qual prioridade?",
+    "options": [
+      "Tratar como cistite simples",
+      "Reconhecer possível sepse, iniciar suporte e terapia conforme protocolo",
+      "Aguardar cultura por 48 h",
+      "Somente antitérmico"
+    ],
+    "answer": 1,
+    "explanation": "Disfunção e hipoperfusão requerem avaliação e intervenção imediatas; não aguardar cultura para tratar choque."
+  },
+  "flashcards": [
+    {
+      "id": "sepse-e-choque-septico:f001",
+      "question": "PAM inicial usual no choque séptico?",
+      "answer": "65 mmHg, individualizar."
+    },
+    {
+      "id": "sepse-e-choque-septico:f002",
+      "question": "Vasopressor inicial?",
+      "answer": "Noradrenalina."
+    },
+    {
+      "id": "sepse-e-choque-septico:f003",
+      "question": "O que significa descalonamento?",
+      "answer": "Reduzir espectro ou suspender conforme evidências e evolução."
+    }
+  ],
+  "questions": [
+    {
+      "id": "sepse-e-choque-septico:q001",
+      "stem": "Qual elemento diferencia sepse de infecção não complicada?",
+      "options": [
+        "Febre isolada",
+        "Disfunção orgânica associada à infecção",
+        "Cultura positiva obrigatória",
+        "Leucocitose isolada"
+      ],
+      "answer": 1,
+      "explanation": "É componente central da definição.",
+      "difficulty": "Fácil",
+      "review": "editorial",
+      "editorial": {
+        "level": "Fácil",
+        "stem": "Qual elemento diferencia sepse de infecção não complicada?",
+        "options": [
+          "Febre isolada",
+          "Disfunção orgânica associada à infecção",
+          "Cultura positiva obrigatória",
+          "Leucocitose isolada"
+        ],
+        "answer": 1,
+        "why": [
+          "Febre não implica disfunção.",
+          "É componente central da definição.",
+          "Sepse pode ter culturas negativas.",
+          "É inespecífica."
+        ],
+        "key": "Sepse exige disfunção orgânica.",
+        "ref": "Surviving Sepsis Campaign — diretrizes adultas 2026",
+        "url": "https://www.sccm.org/clinical-resources/guidelines/guidelines/surviving-sepsis-campaign-international-guidelines-for-management-of-sepsis-and-septic-shock-2026"
+      }
+    },
+    {
+      "id": "sepse-e-choque-septico:q002",
+      "stem": "Qual vasopressor é primeira escolha usual no choque séptico?",
+      "options": [
+        "Noradrenalina",
+        "Furosemida",
+        "Metoprolol",
+        "Nitroglicerina"
+      ],
+      "answer": 0,
+      "explanation": "Vasopressor de primeira linha habitual.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Qual vasopressor é primeira escolha usual no choque séptico?",
+        "options": [
+          "Noradrenalina",
+          "Furosemida",
+          "Metoprolol",
+          "Nitroglicerina"
+        ],
+        "answer": 0,
+        "why": [
+          "Vasopressor de primeira linha habitual.",
+          "Não corrige vasoplegia.",
+          "Pode reduzir resposta hemodinâmica.",
+          "Vasodilata."
+        ],
+        "key": "Noradrenalina é primeira linha.",
+        "ref": "Surviving Sepsis Campaign — diretrizes adultas 2026",
+        "url": "https://www.sccm.org/clinical-resources/guidelines/guidelines/surviving-sepsis-campaign-international-guidelines-for-management-of-sepsis-and-septic-shock-2026"
+      }
+    },
+    {
+      "id": "sepse-e-choque-septico:q003",
+      "stem": "Choque séptico com abscesso intra-abdominal drenável. Além da ressuscitação e antibiótico, qual medida é decisiva?",
+      "options": [
+        "Manter antibiótico sem reavaliar",
+        "Evitar culturas sempre",
+        "Controle precoce do foco",
+        "Aguardar resolução espontânea"
+      ],
+      "answer": 2,
+      "explanation": "Drenagem ou cirurgia controla o foco.",
+      "difficulty": "Avançado",
+      "review": "editorial",
+      "editorial": {
+        "level": "Avançado",
+        "stem": "Choque séptico com abscesso intra-abdominal drenável. Além da ressuscitação e antibiótico, qual medida é decisiva?",
+        "options": [
+          "Manter antibiótico sem reavaliar",
+          "Evitar culturas sempre",
+          "Controle precoce do foco",
+          "Aguardar resolução espontânea"
+        ],
+        "answer": 2,
+        "why": [
+          "Antibiótico isolado pode falhar.",
+          "Culturas auxiliam ajuste.",
+          "Drenagem ou cirurgia controla o foco.",
+          "A demora pode agravar disfunção."
+        ],
+        "key": "Controle de foco é parte do tratamento.",
+        "ref": "Surviving Sepsis Campaign — diretrizes adultas 2026",
+        "url": "https://www.sccm.org/clinical-resources/guidelines/guidelines/surviving-sepsis-campaign-international-guidelines-for-management-of-sepsis-and-septic-shock-2026"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "MedStudy Hub 3.3",
+    "reviewStatus": "independent-review-pending",
+    "acervoConsultado": false
+  }
+}

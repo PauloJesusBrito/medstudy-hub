@@ -1,0 +1,223 @@
+{
+  "schemaVersion": 1,
+  "id": "parada-cardiorrespiratoria-e-acls-adulto",
+  "legacyIndex": 17,
+  "area": "Urgência e Emergência",
+  "specialty": "Reanimação",
+  "title": "Parada cardiorrespiratória e ACLS adulto",
+  "subtitle": "Reconhecimento, RCP, ritmos e cuidados pós-parada",
+  "summary": [
+    [
+      "Reconhecimento",
+      "Paciente irresponsivo, sem respiração normal e sem pulso definitivamente identificado em até 10 segundos por profissional: iniciar RCP e acionar equipe. Gasping não é respiração normal."
+    ],
+    [
+      "Compressões",
+      "Comprimir tórax a 100–120/min, profundidade de cerca de 5–6 cm em adultos, permitir retorno completo, minimizar interrupções e evitar ventilação excessiva. Alternar compressor periodicamente."
+    ],
+    [
+      "Ritmos",
+      "Fibrilação ventricular e taquicardia ventricular sem pulso são chocáveis. Assistolia e atividade elétrica sem pulso não são chocáveis. Reavaliar ritmo em ciclos de aproximadamente 2 minutos."
+    ],
+    [
+      "Desfibrilação e fármacos",
+      "Desfibrilar ritmos chocáveis assim que possível. Adrenalina é usada em ritmos não chocáveis precocemente e após tentativas iniciais de choque em ritmos chocáveis. Amiodarona ou lidocaína podem ser consideradas na FV/TVSP refratária."
+    ],
+    [
+      "Causas reversíveis",
+      "Investigar hipóxia, hipovolemia, acidose, distúrbios de potássio, hipotermia, pneumotórax hipertensivo, tamponamento, toxinas e tromboses. Não interromper compressões desnecessariamente para ultrassom."
+    ],
+    [
+      "Pós-retorno da circulação",
+      "Estabilizar oxigenação, ventilação e perfusão, obter ECG, avaliar causa coronariana, temperatura, convulsões e prognóstico multimodal. Evitar prognóstico neurológico prematuro e seguir protocolo especializado."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Reconhecimento",
+      "html": "<p>Paciente irresponsivo, sem respiração normal e sem pulso definitivamente identificado em até 10 segundos por profissional: iniciar RCP e acionar equipe. Gasping não é respiração normal.</p>"
+    },
+    {
+      "title": "Compressões",
+      "html": "<p>Comprimir tórax a 100–120/min, profundidade de cerca de 5–6 cm em adultos, permitir retorno completo, minimizar interrupções e evitar ventilação excessiva. Alternar compressor periodicamente.</p>"
+    },
+    {
+      "title": "Ritmos",
+      "html": "<p>Fibrilação ventricular e taquicardia ventricular sem pulso são chocáveis. Assistolia e atividade elétrica sem pulso não são chocáveis. Reavaliar ritmo em ciclos de aproximadamente 2 minutos.</p>"
+    },
+    {
+      "title": "Desfibrilação e fármacos",
+      "html": "<p>Desfibrilar ritmos chocáveis assim que possível. Adrenalina é usada em ritmos não chocáveis precocemente e após tentativas iniciais de choque em ritmos chocáveis. Amiodarona ou lidocaína podem ser consideradas na FV/TVSP refratária.</p>"
+    },
+    {
+      "title": "Causas reversíveis",
+      "html": "<p>Investigar hipóxia, hipovolemia, acidose, distúrbios de potássio, hipotermia, pneumotórax hipertensivo, tamponamento, toxinas e tromboses. Não interromper compressões desnecessariamente para ultrassom.</p>"
+    },
+    {
+      "title": "Pós-retorno da circulação",
+      "html": "<p>Estabilizar oxigenação, ventilação e perfusão, obter ECG, avaliar causa coronariana, temperatura, convulsões e prognóstico multimodal. Evitar prognóstico neurológico prematuro e seguir protocolo especializado.</p>"
+    }
+  ],
+  "drugs": [
+    [
+      "Adrenalina",
+      "Agonista alfa/beta-adrenérgico",
+      "1 mg IV/IO a cada 3–5 min durante PCR adulta",
+      "Durante ressuscitação, conforme algoritmo",
+      "Não confundir concentração, via ou dose com tratamento da anafilaxia."
+    ],
+    [
+      "Amiodarona",
+      "Antiarrítmico classe III",
+      "FV/TV sem pulso refratária: 300 mg IV/IO, depois 150 mg se necessário",
+      "Doses durante PCR conforme algoritmo",
+      "Não substitui choque; não indicada de rotina na assistolia."
+    ]
+  ],
+  "notes": "Material educacional. Esquemas ilustrativos em adultos quando aplicáveis, salvo indicação explícita. Conferir diretriz integral, bula e protocolo local. Revisão clínica independente pendente.",
+  "references": [
+    {
+      "title": "AHA 2025 — Adult Advanced Life Support",
+      "url": "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-advanced-life-support"
+    }
+  ],
+  "case": {
+    "title": "Parada cardiorrespiratória e ACLS adulto — aplicação clínica",
+    "presentation": "Adulto inconsciente sem pulso, monitor com FV.",
+    "question": "Qual prioridade imediata?",
+    "options": [
+      "Desfibrilação e RCP",
+      "Atropina como primeira ação",
+      "TC de crânio",
+      "Aguardar acesso central"
+    ],
+    "answer": 0,
+    "explanation": "Desfibrilação precoce associada a compressões de alta qualidade melhora chances de retorno da circulação."
+  },
+  "flashcards": [
+    {
+      "id": "parada-cardiorrespiratoria-e-acls-adulto:f001",
+      "question": "Quais ritmos chocáveis?",
+      "answer": "FV e TV sem pulso."
+    },
+    {
+      "id": "parada-cardiorrespiratoria-e-acls-adulto:f002",
+      "question": "Dose de adrenalina na PCR adulta?",
+      "answer": "1 mg IV/IO a cada 3–5 min."
+    },
+    {
+      "id": "parada-cardiorrespiratoria-e-acls-adulto:f003",
+      "question": "Gasping exclui PCR?",
+      "answer": "Não."
+    }
+  ],
+  "questions": [
+    {
+      "id": "parada-cardiorrespiratoria-e-acls-adulto:q001",
+      "stem": "Qual ritmo é chocável?",
+      "options": [
+        "Assistolia",
+        "AESP",
+        "Fibrilação ventricular",
+        "Ritmo sinusal com pulso"
+      ],
+      "answer": 2,
+      "explanation": "Desfibrilação é indicada.",
+      "difficulty": "Fácil",
+      "review": "editorial",
+      "editorial": {
+        "level": "Fácil",
+        "stem": "Qual ritmo é chocável?",
+        "options": [
+          "Assistolia",
+          "AESP",
+          "Fibrilação ventricular",
+          "Ritmo sinusal com pulso"
+        ],
+        "answer": 2,
+        "why": [
+          "Não é chocável.",
+          "Não é chocável.",
+          "Desfibrilação é indicada.",
+          "Não há PCR."
+        ],
+        "key": "FV/TVSP são chocáveis.",
+        "ref": "AHA 2025 — Adult Advanced Life Support",
+        "url": "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-advanced-life-support"
+      }
+    },
+    {
+      "id": "parada-cardiorrespiratoria-e-acls-adulto:q002",
+      "stem": "Qual frequência de compressões em adulto?",
+      "options": [
+        "60/min",
+        "100–120/min",
+        "150–180/min",
+        "30/min"
+      ],
+      "answer": 1,
+      "explanation": "Faixa recomendada.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Qual frequência de compressões em adulto?",
+        "options": [
+          "60/min",
+          "100–120/min",
+          "150–180/min",
+          "30/min"
+        ],
+        "answer": 1,
+        "why": [
+          "Insuficiente.",
+          "Faixa recomendada.",
+          "Prejudica qualidade e retorno.",
+          "Insuficiente."
+        ],
+        "key": "RCP de alta qualidade.",
+        "ref": "AHA 2025 — Adult Advanced Life Support",
+        "url": "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-advanced-life-support"
+      }
+    },
+    {
+      "id": "parada-cardiorrespiratoria-e-acls-adulto:q003",
+      "stem": "Após identificar assistolia verdadeira, qual intervenção é apropriada?",
+      "options": [
+        "Choque repetido",
+        "Adrenalina precoce e RCP",
+        "Amiodarona como primeira medida",
+        "Aguardar ECG de 12 derivações"
+      ],
+      "answer": 1,
+      "explanation": "Priorizar RCP, adrenalina e causas reversíveis.",
+      "difficulty": "Difícil",
+      "review": "editorial",
+      "editorial": {
+        "level": "Difícil",
+        "stem": "Após identificar assistolia verdadeira, qual intervenção é apropriada?",
+        "options": [
+          "Choque repetido",
+          "Adrenalina precoce e RCP",
+          "Amiodarona como primeira medida",
+          "Aguardar ECG de 12 derivações"
+        ],
+        "answer": 1,
+        "why": [
+          "Assistolia não é chocável.",
+          "Priorizar RCP, adrenalina e causas reversíveis.",
+          "Amiodarona não é rotina nesse ritmo.",
+          "Não atrasar RCP."
+        ],
+        "key": "Ritmo define algoritmo.",
+        "ref": "AHA 2025 — Adult Advanced Life Support",
+        "url": "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-advanced-life-support"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "MedStudy Hub 3.3",
+    "reviewStatus": "independent-review-pending",
+    "acervoConsultado": false
+  }
+}

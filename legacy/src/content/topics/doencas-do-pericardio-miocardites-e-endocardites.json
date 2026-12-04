@@ -1,0 +1,331 @@
+{
+  "schemaVersion": 1,
+  "id": "doencas-do-pericardio-miocardites-e-endocardites",
+  "legacyIndex": 3,
+  "area": "Clínica Médica",
+  "specialty": "Cardiologia",
+  "title": "Doenças do pericárdio, miocardites e endocardites",
+  "subtitle": "Doenças do pericárdio, miocardites e endocardites: diagnóstico, estratificação e tratamento",
+  "summary": [
+    [
+      "Pericardite aguda",
+      "Dor torácica pleurítica, pior em decúbito e aliviada ao inclinar para frente; atrito pericárdico; alterações difusas de ST/PR; derrame. Causas: idiopática/viral, TB, neoplasia, uremia, autoimune e pós-lesão cardíaca. Diagnóstico integra critérios clínicos, ECG, marcadores e imagem."
+    ],
+    [
+      "Investigação e tratamento",
+      "ECG, troponina, PCR/VHS e ecocardiograma; investigar etiologia conforme risco. Forma idiopática/viral não complicada: AINE ou aspirina em dose anti-inflamatória + colchicina, com gastroproteção quando indicada. Corticoide não é primeira linha rotineira; excluir TB/infeção quando considerado."
+    ],
+    [
+      "Tamponamento",
+      "Líquido sob pressão compromete enchimento diastólico e débito. Hipotensão, turgência jugular, taquicardia, pulso paradoxal e choque; tríade de Beck pode faltar. Eco é central. Instabilidade hemodinâmica exige drenagem urgente."
+    ],
+    [
+      "Miocardite",
+      "Inflamação do miocárdio por vírus, mecanismos imunes, fármacos ou outras causas. Dor, dispneia, palpitações, síncope, arritmia ou choque. ECG/troponina não são específicos; eco avalia função; ressonância cardíaca caracteriza tecido. Biópsia em casos selecionados de alto risco."
+    ],
+    [
+      "Endocardite infecciosa",
+      "Infecção endocárdica/valvar. Riscos: prótese, endocardite prévia, cardiopatia congênita específica, dispositivo e drogas injetáveis. Febre, sopro novo, embolia e insuficiência cardíaca. Hemoculturas antes de antibiótico se estável; eco transtorácico/transesofágico."
+    ],
+    [
+      "Tratamento e complicações",
+      "Antibiótico IV prolongado guiado por culturas e equipe multidisciplinar. Cirurgia se insuficiência cardíaca por disfunção valvar, infecção não controlada/abscesso ou risco embólico selecionado. Complicações: IC, abscesso, embolia, AVC e glomerulonefrite. Profilaxia é restrita a grupos cardíacos de alto risco em procedimentos dentários específicos."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "1. Pericardite: mecanismo, apresentação e diagnóstico",
+      "html": "<p>A pericardite é inflamação do pericárdio. Pode ser idiopática/viral, pós-infarto, pós-procedimento, autoimune, neoplásica, tuberculosa, urêmica ou bacteriana. Dor típica é pleurítica, piora em decúbito e melhora ao sentar/inclinar para frente. Atrito pericárdico, elevação difusa do ST e depressão do PR podem ocorrer, mas nem sempre estão presentes.</p><p>O diagnóstico clínico clássico exige pelo menos dois entre: dor torácica típica, atrito pericárdico, alterações eletrocardiográficas típicas e novo/aumento de derrame pericárdico. PCR/VHS ajudam a demonstrar atividade inflamatória; troponina elevada sugere envolvimento miocárdico (miopericardite). Ecocardiograma avalia derrame e repercussão hemodinâmica. Investigar etiologia específica quando há febre alta, evolução subaguda, imunossupressão, trauma, anticoagulação, derrame volumoso/tamponamento ou ausência de resposta.</p><p>Hospitalizar/avaliar urgentemente em febre >38 °C, curso subagudo, grande derrame, tamponamento, ausência de resposta a AINE após cerca de 1 semana, imunossupressão, trauma, anticoagulante ou suspeita de miocardite/bacteriana/tuberculosa. Tamponamento é diagnóstico clínico-ecocardiográfico e pode exigir drenagem imediata.</p>"
+    },
+    {
+      "title": "2. Tratamento da pericardite aguda e recorrente",
+      "html": "<p>Na primeira crise idiopática/viral não complicada, o tratamento de base é AAS ou AINE em dose anti-inflamatória plena, geralmente associado a colchicina para reduzir recorrência. Utilizar gastroproteção com inibidor de bomba de prótons quando há AINE/AAS. Manter dose plena até resolução de sintomas e normalização da PCR; depois reduzir gradualmente. A colchicina é mantida por período definido e retirada por último.</p><p>Se AINE/AAS for contraindicado ou houver indicação específica, prednisona em dose baixa a moderada (0,2–0,5 mg/kg/dia) pode ser associada à colchicina, mas corticoide em dose alta ou introdução precoce aumenta risco de dependência/recidiva. Reduzir lentamente e somente se assintomático e com PCR normal; reduções devem ser especialmente lentas abaixo de 15–25 mg/dia.</p><p>Na recorrência, procurar etiologia e adesão, manter colchicina por pelo menos 6 meses e reduzir AINE/corticoide guiado por sintomas e inflamação. Casos refratários selecionados podem exigir inibidores de IL-1 (anakinra/rilonacept), azatioprina ou outras terapias em centro especializado.</p>"
+    },
+    {
+      "title": "3. Miocardite: fisiopatologia e avaliação",
+      "html": "<p>Miocardite é inflamação do miocárdio, causada por vírus, bactérias, parasitas, fármacos, doenças autoimunes, imunoterapias ou mecanismos pós-infecciosos. Pode variar de dor torácica e troponina elevada a insuficiência cardíaca, arritmias ventriculares e choque cardiogênico. A apresentação pode mimetizar síndrome coronariana aguda.</p><p>ECG, troponina, BNP/NT-proBNP, ecocardiograma e ressonância cardíaca (critérios de Lake Louise atualizados) são centrais. Biópsia endomiocárdica não é rotina para todos; considerar em apresentações graves, fulminantes, arritmias/ bloqueios importantes ou suspeita de etiologia em que o resultado altera tratamento (p. ex., células gigantes, eosinofílica).</p><p>Até recuperação clínica e investigação, restringir exercício intenso; retorno a esporte é guiado por sintomas, biomarcadores, função ventricular, ECG/Holter e imagem, frequentemente após 3–6 meses ou mais. Evitar exercício durante inflamação ativa. Não há antiviral ou imunossupressor empírico universal para miocardite presumidamente viral.</p>"
+    },
+    {
+      "title": "4. Tratamento da miocardite e prevenção de complicações",
+      "html": "<p>Tratar insuficiência cardíaca conforme fenótipo e diretrizes (p. ex., IECA/ARA-II/ARNI, betabloqueador, antagonista mineralocorticoide e iSGLT2 quando indicados e após estabilidade hemodinâmica). Tratar arritmias, trombos e choque em ambiente especializado. Na miocardite fulminante, suporte circulatório e avaliação precoce para dispositivos de assistência podem ser necessários.</p><p>Imunossupressão deve ser reservada a etiologias específicas demonstradas ou fortemente suspeitas (miocardite de células gigantes, eosinofílica, sarcoidose cardíaca, relacionada a imunoterapia ou outras formas imunes), idealmente guiada por biópsia/avaliação multidisciplinar. AINEs não são tratamento rotineiro da miocardite com disfunção ventricular; podem ser considerados quando há pericardite concomitante sem insuficiência cardíaca relevante.</p>"
+    },
+    {
+      "title": "5. Endocardite infecciosa: suspeita e diagnóstico",
+      "html": "<p>Endocardite infecciosa (EI) é infecção do endocárdio, geralmente valvar, com vegetações, destruição tecidual e risco de embolização. Suspeitar diante de febre persistente, sopro novo/modificado, fenômenos embólicos, imunológicos, prótese valvar, dispositivo intracardíaco, bacteremia por <i>Staphylococcus aureus</i> ou fatores predisponentes.</p><p>Em paciente estável, colher idealmente três conjuntos de hemoculturas de punções periféricas distintas antes do antibiótico; não atrasar antibiótico em choque/instabilidade após coleta imediata possível. Ecocardiograma transtorácico é inicial; transesofágico é indicado se suspeita permanece alta, prótese/dispositivo, complicação ou exame não diagnóstico. Repetir imagem se o quadro evoluir. Avaliar função renal, hemograma, inflamação, urina, ECG e possíveis focos embólicos.</p><p>Equipe multidisciplinar de endocardite deve integrar infectologia, cardiologia, cirurgia cardíaca e microbiologia. Insuficiência cardíaca por lesão valvar, infecção não controlada/abscesso, fungos ou microrganismos difíceis e prevenção de embolia em vegetações selecionadas são indicações importantes de avaliação cirúrgica.</p>"
+    },
+    {
+      "title": "6. Antibioticoterapia da endocardite e tempo de tratamento",
+      "html": "<p>O antibiótico deve ser bactericida, guiado por hemocultura, MIC, válvula nativa versus prótese, origem comunitária versus hospitalar, alergias e função renal. A duração da EI em válvula nativa costuma ser 2–6 semanas, conforme agente; na prótese, em geral ≥6 semanas. Conta-se o tratamento efetivo a partir do início de terapia eficaz (frequentemente quando hemoculturas se tornam negativas), não automaticamente da cirurgia.</p><p>Os esquemas abaixo são exemplos para adultos com função renal adequada, não uma prescrição empírica universal. Ajustes por peso, função renal, alergias, susceptibilidade e monitorização farmacocinética são obrigatórios. Em suspeita de EI, não iniciar esquema domiciliar sem avaliação hospitalar e hemoculturas.</p>"
+    },
+    {
+      "title": "Atualização de evidências — Cardiologia",
+      "html": "<div class='call good'><b>Revisão de fontes — 21/11/2026</b></div><p>A diretriz ESC 2025 aborda miocardite e pericardite. Para endocardite infecciosa, a referência ESC vigente identificada é a diretriz de 2023. Tratamento antimicrobiano de endocardite deve ser individualizado por culturas, MIC, válvula nativa/prótese, complicações, função renal e equipe especializada; não transpor uma tabela de exemplo para terapia empírica universal.</p>"
+    }
+  ],
+  "drugs": [
+    [
+      "Ibuprofeno",
+      "AINE; inibição de COX",
+      "600–800 mg VO a cada 8 h com alimento, como esquema anti-inflamatório inicial frequente.",
+      "Em geral 1–2 semanas em primeiro episódio, depois reduzir 200 mg a cada 1–2 semanas conforme sintomas e PCR.",
+      "Usar gastroproteção (p. ex., IBP). Evitar em úlcera/sangramento, DRC importante, anticoagulação de alto risco, gestação avançada e outras contraindicações."
+    ],
+    [
+      "AAS em dose anti-inflamatória",
+      "Salicilato/AINE",
+      "750–1.000 mg VO a cada 8 h. Preferível se já usa AAS antiplaquetário e não houver contraindicação.",
+      "Em geral 1–2 semanas, depois reduzir 250 mg a cada 1–2 semanas guiado por sintomas/PCR.",
+      "Gastroproteção. Doses anti-inflamatórias não são iguais a 81–100 mg/dia antitrombótico. Atenção a sangramento e contraindicações."
+    ],
+    [
+      "Colchicina",
+      "Antimitótico/anti-inflamatório que modula microtúbulos",
+      "0,5 mg VO 1x/dia se <70 kg ou insuficiência renal relevante; 0,5 mg 2x/dia se ≥70 kg, com ajustes individuais.",
+      "Primeiro episódio: pelo menos 3 meses. Recorrente/incessante: pelo menos 6 meses; retirar por último após remissão estável.",
+      "Ajustar em DRC/hepatopatia e interações CYP3A4/P-gp (p. ex., macrolídeos, azólicos, ciclosporina); toxicidade GI, citopenias e miotoxicidade."
+    ],
+    [
+      "Prednisona",
+      "Glicocorticoide sistêmico",
+      "0,2–0,5 mg/kg/dia VO quando AINE/AAS contraindicado ou em situações selecionadas, geralmente associada a colchicina.",
+      "Dose inicial por 2–4 semanas; desmame lento por meses, condicionado a ausência de sintomas e PCR normal.",
+      "Evitar dose alta/uso precoce sem indicação; risco de dependência/recorrência, infecção, hiperglicemia e osteoporose. Se uso prolongado, prevenção óssea e vigilância."
+    ],
+    [
+      "Oxacilina (EI por MSSA em válvula nativa)",
+      "Penicilina antiestafilocócica",
+      "2 g IV a cada 4 h (12 g/dia), em esquema típico para MSSA susceptível.",
+      "Geralmente 4–6 semanas, individualizado por válvula/complicações.",
+      "Internação, hemoculturas de controle, função hepática/renal, hemograma e decisão com infectologia. Não acrescentar aminoglicosídeo rotineiramente em EI estafilocócica de válvula nativa."
+    ],
+    [
+      "Vancomicina (EI por MRSA)",
+      "Glicopeptídeo",
+      "Dose IV baseada em peso e função renal; frequentemente 15–20 mg/kg a cada 8–12 h, com ajuste para alvo AUC/MIC e protocolo local.",
+      "Frequentemente 6 semanas em EI esquerda por MRSA; duração definitiva por equipe especializada.",
+      "Monitorar AUC/níveis, creatinina e hemograma. Risco de nefrotoxicidade; nunca usar dose fixa sem ajuste."
+    ],
+    [
+      "Ceftriaxona (estreptococos sensíveis/HACEK selecionados)",
+      "Cefalosporina de 3ª geração",
+      "2 g IV 1x/dia em esquemas selecionados de EI por estreptococos susceptíveis ou HACEK.",
+      "Em geral 4 semanas para válvula nativa; 6 semanas para prótese, conforme agente e susceptibilidade.",
+      "Confirmar organismo e MIC; HACEK, estreptococos e próteses têm recomendações próprias."
+    ],
+    [
+      "Ampicilina + ceftriaxona (E. faecalis susceptível)",
+      "Beta-lactâmicos sinérgicos",
+      "Ampicilina 2 g IV a cada 4 h + ceftriaxona 2 g IV a cada 12 h.",
+      "6 semanas no esquema combinado clássico.",
+      "Tratamento hospitalar e guiado por cultura; alternativa para evitar aminoglicosídeo em muitos casos. Ajustar em DRC e avaliar alergias."
+    ]
+  ],
+  "notes": "Os esquemas para endocardite são exemplos de tratamento dirigido, não de cobertura empírica. A prescrição real deve ser feita em hospital após hemoculturas, com ajuste renal, antibiograma, prótese/dispositivo e discussão com infectologia/cirurgia cardíaca.",
+  "references": [
+    {
+      "title": "ESC 2025 — Myocarditis and Pericarditis",
+      "url": "https://academic.oup.com/eurheartj/article/46/40/3952/8234483"
+    },
+    {
+      "title": "ESC 2023 — Infective Endocarditis",
+      "url": "https://www.escardio.org/guidelines/clinical-practice-guidelines/all-esc-practice-guidelines/endocarditis/"
+    }
+  ],
+  "case": {
+    "title": "Suspeita de endocardite infecciosa",
+    "presentation": "Homem de 58 anos com febre há 10 dias, sopro novo e fenômenos embólicos periféricos. Está estável, sem antibiótico prévio. A equipe suspeita de endocardite em válvula nativa.",
+    "question": "Qual etapa diagnóstica deve ocorrer antes do antimicrobiano, se não atrasar suporte urgente?",
+    "options": [
+      "Coletar conjuntos de hemoculturas periféricas adequados e solicitar ecocardiografia",
+      "Iniciar antibiótico e coletar cultura após 48 horas",
+      "Solicitar apenas hemograma",
+      "Fazer anticoagulação plena antes de confirmar"
+    ],
+    "answer": 0,
+    "explanation": "Coletar hemoculturas antes do antibiótico, se possível, e realizar ecocardiografia (transtorácica e transesofágica conforme suspeita/qualidade). Antimicrobiano empírico é escolhido conforme cenário clínico e epidemiologia; depois deve ser dirigido por agente e sensibilidade. Avaliar complicações e necessidade de equipe de endocardite."
+  },
+  "flashcards": [
+    {
+      "id": "doencas-do-pericardio-miocardites-e-endocardites:f001",
+      "question": "Quais são critérios diagnósticos usuais para pericardite aguda?",
+      "answer": "Dois ou mais entre dor torácica típica, atrito pericárdico, alterações ECG típicas e novo/aumento de derrame pericárdico; integrar inflamação e imagem."
+    },
+    {
+      "id": "doencas-do-pericardio-miocardites-e-endocardites:f002",
+      "question": "Qual é o tratamento de primeira linha comum da pericardite aguda não complicada?",
+      "answer": "AAS ou AINE em dose anti-inflamatória associado à colchicina, com gastroproteção quando indicada e seguimento clínico/PCR."
+    },
+    {
+      "id": "doencas-do-pericardio-miocardites-e-endocardites:f003",
+      "question": "Qual é a duração habitual da colchicina no primeiro episódio de pericardite?",
+      "answer": "Pelo menos 3 meses; em recorrente/incessante, pelo menos 6 meses, com ajustes de dose por peso, função renal e interações."
+    },
+    {
+      "id": "doencas-do-pericardio-miocardites-e-endocardites:f004",
+      "question": "Qual coleta microbiológica antecede o antibiótico na endocardite estável?",
+      "answer": "Múltiplos conjuntos de hemoculturas periféricas coletados antes do antimicrobiano; não atrasar suporte e terapia em paciente instável."
+    },
+    {
+      "id": "doencas-do-pericardio-miocardites-e-endocardites:f005",
+      "question": "Quais complicações podem exigir cirurgia na endocardite?",
+      "answer": "Insuficiência cardíaca por disfunção valvar, infecção não controlada/abscesso e prevenção de embolização em situações selecionadas, entre outras indicações da equipe especializada."
+    }
+  ],
+  "questions": [
+    {
+      "id": "doencas-do-pericardio-miocardites-e-endocardites:q001",
+      "stem": "Dor pleurítica posicional, atrito e ST difuso sugerem:",
+      "options": [
+        "Infarto territorial típico",
+        "Pericardite aguda",
+        "Estenose mitral",
+        "Pneumotórax hipertensivo"
+      ],
+      "answer": 1,
+      "explanation": "Dor posicional/pleurítica, atrito e alterações difusas de ST/PR são clássicos de pericardite.",
+      "difficulty": "Fácil",
+      "review": "legacy",
+      "editorial": null
+    },
+    {
+      "id": "doencas-do-pericardio-miocardites-e-endocardites:q002",
+      "stem": "Derrame, hipotensão e colapso de câmaras direitas: prioridade?",
+      "options": [
+        "Alta com anti-inflamatório",
+        "Drenagem urgente se tamponamento instável",
+        "Diurético em alta dose",
+        "Teste ergométrico"
+      ],
+      "answer": 1,
+      "explanation": "Tamponamento com instabilidade é emergência e exige drenagem.",
+      "difficulty": "Fácil",
+      "review": "legacy",
+      "editorial": null
+    },
+    {
+      "id": "doencas-do-pericardio-miocardites-e-endocardites:q003",
+      "stem": "Exame útil para caracterizar miocardite:",
+      "options": [
+        "Ressonância magnética cardíaca",
+        "Radiografia de mãos",
+        "Colonoscopia",
+        "Espirometria"
+      ],
+      "answer": 0,
+      "explanation": "Ressonância caracteriza edema e lesão miocárdica, integrada ao quadro clínico.",
+      "difficulty": "Médio",
+      "review": "legacy",
+      "editorial": null
+    },
+    {
+      "id": "doencas-do-pericardio-miocardites-e-endocardites:q004",
+      "stem": "Endocardite suspeita em paciente estável: antes do antibiótico, fazer:",
+      "options": [
+        "Coletar hemoculturas",
+        "Corticoide",
+        "Teste ergométrico",
+        "Anticoagulação"
+      ],
+      "answer": 0,
+      "explanation": "Hemoculturas prévias ajudam a identificar o agente e orientar terapia.",
+      "difficulty": "Médio",
+      "review": "legacy",
+      "editorial": null
+    },
+    {
+      "id": "doencas-do-pericardio-miocardites-e-endocardites:q005",
+      "stem": "Indicação clássica de cirurgia na endocardite:",
+      "options": [
+        "Febre isolada por 12 horas",
+        "Insuficiência cardíaca por disfunção valvar",
+        "PCR discretamente elevada",
+        "Sopro antigo sem mudança"
+      ],
+      "answer": 1,
+      "explanation": "Insuficiência cardíaca por destruição/disfunção valvar requer avaliação cirúrgica urgente.",
+      "difficulty": "Médio",
+      "review": "legacy",
+      "editorial": null
+    },
+    {
+      "id": "doencas-do-pericardio-miocardites-e-endocardites:q006",
+      "stem": "Paciente com dor torácica pleurítica que melhora ao sentar-se inclinado para frente, atrito pericárdico e elevação difusa do ST. Qual diagnóstico é mais provável?",
+      "options": [
+        "Infarto com supra territorial típico",
+        "Pericardite aguda",
+        "Dissecção aórtica confirmada",
+        "Angina estável"
+      ],
+      "answer": 1,
+      "explanation": "Dor típica, atrito e alterações eletrocardiográficas difusas são critérios compatíveis com pericardite. Avaliar derrame, troponina, sinais de tamponamento e fatores de mau prognóstico.",
+      "difficulty": "Difícil",
+      "review": "legacy",
+      "editorial": null
+    },
+    {
+      "id": "doencas-do-pericardio-miocardites-e-endocardites:q007",
+      "stem": "Em primeiro episódio de pericardite aguda idiopática não complicada, qual combinação costuma ser primeira linha?",
+      "options": [
+        "Antibiótico de amplo espectro isolado",
+        "AAS ou AINE em dose anti-inflamatória associado à colchicina",
+        "Corticoide em alta dose para todos",
+        "Anticoagulação plena de rotina"
+      ],
+      "answer": 1,
+      "explanation": "AINE/AAS associado à colchicina reduz sintomas e recorrência; gastroproteção, contraindicações e seguimento com sintomas e PCR devem ser considerados.",
+      "difficulty": "Médio",
+      "review": "legacy",
+      "editorial": null
+    },
+    {
+      "id": "doencas-do-pericardio-miocardites-e-endocardites:q008",
+      "stem": "Paciente com suspeita de endocardite infecciosa está hemodinamicamente estável. Qual é a conduta microbiológica antes do antibiótico, quando não houver urgência que impeça?",
+      "options": [
+        "Coletar apenas uma hemocultura após antibiótico",
+        "Coletar múltiplos conjuntos de hemoculturas periféricas antes do início do antimicrobiano",
+        "Aguardar ecocardiograma para decidir se coleta cultura",
+        "Solicitar somente urocultura"
+      ],
+      "answer": 1,
+      "explanation": "Hemoculturas antes da antibioticoterapia aumentam a chance de identificar o agente e direcionar tratamento. Em instabilidade, a coleta deve ser rápida e não atrasar suporte e antimicrobianos necessários.",
+      "difficulty": "Difícil",
+      "review": "legacy",
+      "editorial": null
+    },
+    {
+      "id": "doencas-do-pericardio-miocardites-e-endocardites:q009",
+      "stem": "Paciente com miocardite aguda apresenta disfunção ventricular e arritmia ventricular sustentada. Qual é o ambiente de tratamento apropriado?",
+      "options": [
+        "Alta com retorno em 30 dias",
+        "Internação com monitorização e avaliação cardiológica especializada",
+        "Exercício intenso para reabilitação imediata",
+        "AINE em monoterapia para todo caso"
+      ],
+      "answer": 1,
+      "explanation": "Disfunção ventricular e arritmias significativas são sinais de gravidade e exigem monitorização, suporte de insuficiência cardíaca e investigação etiológica.",
+      "difficulty": "Difícil",
+      "review": "legacy",
+      "editorial": null
+    },
+    {
+      "id": "doencas-do-pericardio-miocardites-e-endocardites:q010",
+      "stem": "Qual complicação da endocardite infecciosa constitui indicação de avaliação cirúrgica urgente?",
+      "options": [
+        "Febre isolada de poucas horas",
+        "Insuficiência cardíaca por disfunção ou destruição valvar",
+        "Leucocitose discreta isolada",
+        "Sopro antigo sem mudança"
+      ],
+      "answer": 1,
+      "explanation": "Insuficiência cardíaca causada por lesão valvar é uma das principais indicações de cirurgia na endocardite. Abscesso, infecção não controlada e prevenção de embolia também podem indicar intervenção.",
+      "difficulty": "Médio",
+      "review": "legacy",
+      "editorial": null
+    }
+  ],
+  "provenance": {
+    "origin": "MedStudy Hub 3.3",
+    "reviewStatus": "independent-review-pending",
+    "acervoConsultado": false
+  }
+}

@@ -1,0 +1,372 @@
+{
+  "schemaVersion": 1,
+  "id": "tuberculose",
+  "legacyIndex": null,
+  "area": "Clínica Médica",
+  "specialty": "Infectologia",
+  "title": "Tuberculose",
+  "subtitle": "Diagnóstico microbiológico, tratamento sensível e vigilância",
+  "summary": [
+    [
+      "Etiologia e transmissão",
+      "Mycobacterium tuberculosis é transmitido por aerossóis, sobretudo na doença pulmonar ou laríngea. Infecção latente não é contagiosa; doença ativa resulta de progressão inicial ou reativação, favorecida por imunossupressão."
+    ],
+    [
+      "Suspeita clínica",
+      "Tosse persistente, febre, sudorese noturna, perda ponderal e hemoptise motivam investigação. Pessoas com HIV e outros grupos vulneráveis podem apresentar sintomas atípicos e necessitar investigação mesmo sem tosse prolongada."
+    ],
+    [
+      "Diagnóstico microbiológico",
+      "TRM-TB detecta material genético do complexo M. tuberculosis e resistência à rifampicina. Baciloscopia e cultura complementam investigação; cultura e teste de sensibilidade orientam resistência. TRM negativo não exclui TB em forte suspeita."
+    ],
+    [
+      "Imagem e formas extrapulmonares",
+      "Radiografia ajuda a localizar alterações, mas não confirma etiologia. Investigar amostra do sítio suspeito em TB extrapulmonar. Pleural, ganglionar, meníngea e osteoarticular têm apresentações e estratégias distintas."
+    ],
+    [
+      "Esquema básico no Brasil",
+      "Para maioria dos casos sensíveis em adultos e adolescentes a partir de 10 anos: dois meses de RHZE seguidos por quatro de RH. Dose fixa combinada diária segundo peso. Formas meningoencefálica e osteoarticular e situações especiais exigem esquema específico."
+    ],
+    [
+      "Segurança farmacológica",
+      "Rifampicina tem interações importantes, inclusive com antirretrovirais e contraceptivos. Isoniazida pode causar neuropatia e hepatotoxicidade; piridoxina em grupos de risco conforme protocolo. Pirazinamida pode causar hepatotoxicidade e hiperuricemia; etambutol, toxicidade óptica. Sintomas hepáticos ou visuais exigem avaliação rápida."
+    ],
+    [
+      "Resistência",
+      "Resistência à rifampicina demanda investigação especializada e teste de sensibilidade. Em outubro de 2026, o Ministério da Saúde anunciou disponibilização do esquema BPaLM para TB resistente no SUS. Elegibilidade e manejo devem seguir nota técnica e serviço de referência, não o esquema básico empírico."
+    ],
+    [
+      "Acompanhamento",
+      "Notificar casos conforme vigilância. Monitorar sintomas, peso, adesão, toxicidade e exames microbiológicos segundo protocolo. Oferecer tratamento diretamente observado centrado na pessoa e abordar barreiras sociais. TRM não é exame de monitoramento de cura."
+    ],
+    [
+      "Prevenção",
+      "Investigar contatos, excluir doença ativa antes de tratar infecção latente, promover ventilação e precauções respiratórias nos serviços. Oferecer testagem HIV e vinculação ao cuidado. BCG protege especialmente contra formas graves na infância."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Etiologia e transmissão",
+      "html": "<p>Mycobacterium tuberculosis é transmitido por aerossóis, sobretudo na doença pulmonar ou laríngea. Infecção latente não é contagiosa; doença ativa resulta de progressão inicial ou reativação, favorecida por imunossupressão.</p>"
+    },
+    {
+      "title": "Suspeita clínica",
+      "html": "<p>Tosse persistente, febre, sudorese noturna, perda ponderal e hemoptise motivam investigação. Pessoas com HIV e outros grupos vulneráveis podem apresentar sintomas atípicos e necessitar investigação mesmo sem tosse prolongada.</p>"
+    },
+    {
+      "title": "Diagnóstico microbiológico",
+      "html": "<p>TRM-TB detecta material genético do complexo M. tuberculosis e resistência à rifampicina. Baciloscopia e cultura complementam investigação; cultura e teste de sensibilidade orientam resistência. TRM negativo não exclui TB em forte suspeita.</p>"
+    },
+    {
+      "title": "Imagem e formas extrapulmonares",
+      "html": "<p>Radiografia ajuda a localizar alterações, mas não confirma etiologia. Investigar amostra do sítio suspeito em TB extrapulmonar. Pleural, ganglionar, meníngea e osteoarticular têm apresentações e estratégias distintas.</p>"
+    },
+    {
+      "title": "Esquema básico no Brasil",
+      "html": "<p>Para maioria dos casos sensíveis em adultos e adolescentes a partir de 10 anos: dois meses de RHZE seguidos por quatro de RH. Dose fixa combinada diária segundo peso. Formas meningoencefálica e osteoarticular e situações especiais exigem esquema específico.</p>"
+    },
+    {
+      "title": "Segurança farmacológica",
+      "html": "<p>Rifampicina tem interações importantes, inclusive com antirretrovirais e contraceptivos. Isoniazida pode causar neuropatia e hepatotoxicidade; piridoxina em grupos de risco conforme protocolo. Pirazinamida pode causar hepatotoxicidade e hiperuricemia; etambutol, toxicidade óptica. Sintomas hepáticos ou visuais exigem avaliação rápida.</p>"
+    },
+    {
+      "title": "Resistência",
+      "html": "<p>Resistência à rifampicina demanda investigação especializada e teste de sensibilidade. Em outubro de 2026, o Ministério da Saúde anunciou disponibilização do esquema BPaLM para TB resistente no SUS. Elegibilidade e manejo devem seguir nota técnica e serviço de referência, não o esquema básico empírico.</p>"
+    },
+    {
+      "title": "Acompanhamento",
+      "html": "<p>Notificar casos conforme vigilância. Monitorar sintomas, peso, adesão, toxicidade e exames microbiológicos segundo protocolo. Oferecer tratamento diretamente observado centrado na pessoa e abordar barreiras sociais. TRM não é exame de monitoramento de cura.</p>"
+    },
+    {
+      "title": "Prevenção",
+      "html": "<p>Investigar contatos, excluir doença ativa antes de tratar infecção latente, promover ventilação e precauções respiratórias nos serviços. Oferecer testagem HIV e vinculação ao cuidado. BCG protege especialmente contra formas graves na infância.</p>"
+    }
+  ],
+  "drugs": [
+    [
+      "RHZE 150/75/400/275 mg",
+      "Antituberculosos em dose fixa",
+      "VO diariamente: 20–35 kg: 2; 36–50 kg: 3; 51–70 kg: 4; acima de 70 kg: 5 comprimidos",
+      "2 meses (fase intensiva)",
+      "Esquema básico sensível; confirmar peso, idade, função hepática/renal e interações."
+    ],
+    [
+      "RH 150/75 mg",
+      "Rifampicina + isoniazida",
+      "VO diariamente: 2, 3, 4 ou 5 comprimidos nas mesmas faixas de peso",
+      "4 meses (manutenção)",
+      "Não confundir com apresentação 300/150 mg; ajustar conforme protocolo."
+    ]
+  ],
+  "notes": "Material de estudo, não prescrição individual. Revisão clínica independente pendente. Síntese autoral de fontes oficiais do Ministério da Saúde; pasta Estratégia Med identificada, conteúdo de TB ainda não consultado.",
+  "references": [
+    {
+      "title": "Ministério da Saúde — diagnóstico de tuberculose (atualização 2026)",
+      "url": "https://www.gov.br/aids/pt-br/assuntos/tuberculose/diagnostico"
+    },
+    {
+      "title": "Ministério da Saúde — tratamento da tuberculose",
+      "url": "https://www.gov.br/aids/pt-br/assuntos/tuberculose/tratamento"
+    },
+    {
+      "title": "Ministério da Saúde — esquema básico por faixa de peso",
+      "url": "https://linhasdecuidado.saude.gov.br/portal/hiv/unidade-de-atencao-primaria/planejamento-terapeutico/"
+    },
+    {
+      "title": "Ministério da Saúde — atualização TB resistente, outubro 2026",
+      "url": "https://www.gov.br/aids/pt-br/assuntos/noticias/2026/outubro/ministerio-da-saude-atualiza-recomendacoes-para-tratamento-da-tuberculose-resistente-e-amplia-opcoes-no-sus"
+    }
+  ],
+  "case": {
+    "title": "Investigação de TB",
+    "presentation": "Homem de 45 anos, tosse há cinco semanas, emagrecimento e sudorese noturna.",
+    "question": "Qual próximo passo?",
+    "options": [
+      "Somente antitussígeno",
+      "Investigar escarro com TRM-TB e avaliar imagem e precauções",
+      "Aguardar seis meses",
+      "Tratar infecção latente sem investigação"
+    ],
+    "answer": 1,
+    "explanation": "Suspeita de doença ativa exige investigação microbiológica e avaliação do risco de transmissão."
+  },
+  "flashcards": [
+    {
+      "id": "tuberculose:f001",
+      "question": "Regime básico adulto sensível?",
+      "answer": "2RHZE/4RH."
+    },
+    {
+      "id": "tuberculose:f002",
+      "question": "TRM serve para monitorar cura?",
+      "answer": "Não."
+    },
+    {
+      "id": "tuberculose:f003",
+      "question": "Fármaco associado à neuropatia óptica?",
+      "answer": "Etambutol."
+    },
+    {
+      "id": "tuberculose:f004",
+      "question": "Qual resistência o TRM convencional sinaliza?",
+      "answer": "Rifampicina."
+    },
+    {
+      "id": "tuberculose:f005",
+      "question": "ILTB transmite TB?",
+      "answer": "Não."
+    }
+  ],
+  "questions": [
+    {
+      "id": "tuberculose:q001",
+      "stem": "Qual via predomina na transmissão de TB pulmonar?",
+      "options": [
+        "Aerossóis",
+        "Água contaminada",
+        "Picada de mosquito",
+        "Contato com pele íntegra"
+      ],
+      "answer": 0,
+      "explanation": "Partículas respiratórias podem permanecer suspensas.",
+      "difficulty": "Fácil",
+      "review": "editorial",
+      "editorial": {
+        "level": "Fácil",
+        "stem": "Qual via predomina na transmissão de TB pulmonar?",
+        "options": [
+          "Aerossóis",
+          "Água contaminada",
+          "Picada de mosquito",
+          "Contato com pele íntegra"
+        ],
+        "answer": 0,
+        "why": [
+          "Partículas respiratórias podem permanecer suspensas.",
+          "Não é a via usual.",
+          "Não há vetor obrigatório.",
+          "Não corresponde à transmissão habitual."
+        ],
+        "key": "Precauções respiratórias.",
+        "ref": "Ministério da Saúde — diagnóstico de tuberculose (atualização 2026)",
+        "url": "https://www.gov.br/aids/pt-br/assuntos/tuberculose/diagnostico"
+      }
+    },
+    {
+      "id": "tuberculose:q002",
+      "stem": "Qual vantagem do TRM-TB na investigação inicial?",
+      "options": [
+        "Confirma cura após tratamento",
+        "Detecta DNA do bacilo e resistência à rifampicina",
+        "Substitui todos os testes de sensibilidade",
+        "Distingue sempre infecção latente de ativa"
+      ],
+      "answer": 1,
+      "explanation": "É uma ferramenta microbiológica rápida.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Qual vantagem do TRM-TB na investigação inicial?",
+        "options": [
+          "Confirma cura após tratamento",
+          "Detecta DNA do bacilo e resistência à rifampicina",
+          "Substitui todos os testes de sensibilidade",
+          "Distingue sempre infecção latente de ativa"
+        ],
+        "answer": 1,
+        "why": [
+          "DNA residual pode persistir.",
+          "É uma ferramenta microbiológica rápida.",
+          "Não determina todas as resistências.",
+          "Não é exame de rastreio de ILTB."
+        ],
+        "key": "TRM auxilia diagnóstico e triagem de resistência.",
+        "ref": "Ministério da Saúde — diagnóstico de tuberculose (atualização 2026)",
+        "url": "https://www.gov.br/aids/pt-br/assuntos/tuberculose/diagnostico"
+      }
+    },
+    {
+      "id": "tuberculose:q003",
+      "stem": "Esquema básico usual da TB pulmonar sensível em adulto no Brasil?",
+      "options": [
+        "RH isolado por 2 meses",
+        "Etambutol isolado",
+        "2RHZE/4RH",
+        "Antibiótico por 7 dias"
+      ],
+      "answer": 2,
+      "explanation": "Regime básico de seis meses.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Esquema básico usual da TB pulmonar sensível em adulto no Brasil?",
+        "options": [
+          "RH isolado por 2 meses",
+          "Etambutol isolado",
+          "2RHZE/4RH",
+          "Antibiótico por 7 dias"
+        ],
+        "answer": 2,
+        "why": [
+          "Insuficiente para doença ativa.",
+          "Monoterapia seleciona resistência.",
+          "Regime básico de seis meses.",
+          "Não trata TB adequadamente."
+        ],
+        "key": "Duas fases terapêuticas.",
+        "ref": "Ministério da Saúde — tratamento da tuberculose",
+        "url": "https://www.gov.br/aids/pt-br/assuntos/tuberculose/tratamento"
+      }
+    },
+    {
+      "id": "tuberculose:q004",
+      "stem": "Adulto de 60 kg elegível para esquema básico RHZE 150/75/400/275 mg. Quantos comprimidos por dia na fase intensiva?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "answer": 3,
+      "explanation": "Faixa 51–70 kg.",
+      "difficulty": "Difícil",
+      "review": "editorial",
+      "editorial": {
+        "level": "Difícil",
+        "stem": "Adulto de 60 kg elegível para esquema básico RHZE 150/75/400/275 mg. Quantos comprimidos por dia na fase intensiva?",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "answer": 3,
+        "why": [
+          "Dose abaixo da faixa.",
+          "Faixa de peso menor.",
+          "Faixa 36–50 kg.",
+          "Faixa 51–70 kg."
+        ],
+        "key": "Conferir peso e apresentação.",
+        "ref": "Ministério da Saúde — esquema básico por faixa de peso",
+        "url": "https://linhasdecuidado.saude.gov.br/portal/hiv/unidade-de-atencao-primaria/planejamento-terapeutico/"
+      }
+    },
+    {
+      "id": "tuberculose:q005",
+      "stem": "TRM detecta resistência à rifampicina. Qual estratégia?",
+      "options": [
+        "Encaminhar à referência e investigar sensibilidade",
+        "Ignorar resistência",
+        "Usar monoterapia com isoniazida",
+        "Considerar cura"
+      ],
+      "answer": 0,
+      "explanation": "É necessária avaliação para TB resistente.",
+      "difficulty": "Difícil",
+      "review": "editorial",
+      "editorial": {
+        "level": "Difícil",
+        "stem": "TRM detecta resistência à rifampicina. Qual estratégia?",
+        "options": [
+          "Encaminhar à referência e investigar sensibilidade",
+          "Ignorar resistência",
+          "Usar monoterapia com isoniazida",
+          "Considerar cura"
+        ],
+        "answer": 0,
+        "why": [
+          "É necessária avaliação para TB resistente.",
+          "Risco de falha e transmissão.",
+          "Monoterapia inadequada.",
+          "Resistência não significa cura."
+        ],
+        "key": "Resistência modifica fluxo terapêutico.",
+        "ref": "Ministério da Saúde — atualização TB resistente, outubro 2026",
+        "url": "https://www.gov.br/aids/pt-br/assuntos/noticias/2026/outubro/ministerio-da-saude-atualiza-recomendacoes-para-tratamento-da-tuberculose-resistente-e-amplia-opcoes-no-sus"
+      }
+    },
+    {
+      "id": "tuberculose:q006",
+      "stem": "Pessoa em tratamento desenvolve alteração visual nova. Qual fármaco merece suspeita e avaliação imediata?",
+      "options": [
+        "Rifampicina exclusivamente",
+        "Etambutol",
+        "Piridoxina obrigatoriamente",
+        "Nenhum; aguardar fim do tratamento"
+      ],
+      "answer": 1,
+      "explanation": "Pode causar neuropatia óptica.",
+      "difficulty": "Avançado",
+      "review": "editorial",
+      "editorial": {
+        "level": "Avançado",
+        "stem": "Pessoa em tratamento desenvolve alteração visual nova. Qual fármaco merece suspeita e avaliação imediata?",
+        "options": [
+          "Rifampicina exclusivamente",
+          "Etambutol",
+          "Piridoxina obrigatoriamente",
+          "Nenhum; aguardar fim do tratamento"
+        ],
+        "answer": 1,
+        "why": [
+          "Tem outros efeitos adversos importantes.",
+          "Pode causar neuropatia óptica.",
+          "Não é causa clássica desse quadro.",
+          "Atrasar avaliação pode causar dano."
+        ],
+        "key": "Monitorar toxicidade óptica.",
+        "ref": "Ministério da Saúde — tratamento da tuberculose",
+        "url": "https://www.gov.br/aids/pt-br/assuntos/tuberculose/tratamento"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese autoral de fontes oficiais do Ministério da Saúde; pasta Estratégia Med identificada, conteúdo de TB ainda não consultado.",
+    "reviewStatus": "independent-review-pending",
+    "acervoConsultado": false,
+    "reviewDate": "2026-12-03"
+  }
+}

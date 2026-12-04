@@ -1,0 +1,360 @@
+{
+  "schemaVersion": 1,
+  "id": "infeccao-do-trato-urinario-e-nefrolitiase",
+  "legacyIndex": 9,
+  "area": "Clínica Médica",
+  "specialty": "Nefrologia / Urologia",
+  "title": "Infecção do trato urinário e nefrolitíase",
+  "subtitle": "Cistite, pielonefrite, bacteriúria e cálculo urinário",
+  "summary": [
+    [
+      "Classificação e agentes",
+      "ITU localizada (cistite) ou sistêmica (pielonefrite/urosepse); simples ou complicada conforme hospedeiro/anatomia. E. coli é agente mais comum. Obstrução, cálculo, cateter, anomalia, gestação e imunossupressão elevam risco."
+    ],
+    [
+      "Cistite e pielonefrite",
+      "Cistite: disúria, polaciúria, urgência e dor suprapúbica, geralmente sem febre alta/dor lombar. Pielonefrite: febre, calafrios, dor em flanco, náuseas/vômitos e sensibilidade lombar. Urocultura em pielonefrite, gestação, recorrência, falha ou ITU complicada."
+    ],
+    [
+      "Bacteriúria assintomática",
+      "Bactéria em urocultura sem sintomas atribuíveis. Em geral não tratar. Exceções clássicas: gestantes e antes de procedimento urológico endoscópico com trauma de mucosa. Cultura positiva isolada em idoso, diabético ou cateterizado não é indicação automática de antibiótico."
+    ],
+    [
+      "Nefrolitíase",
+      "Cálculos de cálcio, ácido úrico, estruvita ou cistina. Cólica: dor intensa em flanco irradiada à virilha, inquietação, náuseas e hematúria. TC sem contraste tem alta acurácia em adultos; ultrassom é preferível na gestação e útil em cenários selecionados."
+    ],
+    [
+      "Tratamento e prevenção",
+      "Analgesia (AINE se não contraindicado), antiemético e hidratação sem forçar excesso. Alfa-bloqueador pode ser considerado em cálculo ureteral distal selecionado. Prevenção: água para diurese adequada, reduzir sódio, manter cálcio alimentar normal, avaliar cálculo e investigação metabólica em recorrentes."
+    ],
+    [
+      "Emergência",
+      "Obstrução associada a infecção/sepse ou anúria é emergência: antibiótico, culturas e descompressão urgente (duplo J ou nefrostomia). Não tratar como cólica simples. Rim único obstruído, piora renal e dor/vômitos intratáveis também exigem avaliação urgente."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "1. Classificação clínica e diagnóstico",
+      "html": "<p>A EAU 2026 enfatiza separar ITU localizada (principalmente cistite) de ITU sistêmica (p. ex., pielonefrite, prostatite), além de fatores de risco, em vez de depender apenas dos termos “complicada” e “não complicada”. Cistite costuma causar disúria, polaciúria, urgência e desconforto suprapúbico, sem febre/dor lombar. Febre, calafrios, dor em flanco, náuseas/vômitos ou sinais sistêmicos sugerem pielonefrite/ITU sistêmica.</p><p>Urina tipo 1 com piúria e nitrito pode apoiar o diagnóstico, mas nitrito negativo não exclui ITU. Urocultura é importante em pielonefrite, gestação, homens, recorrência, falha terapêutica, resistência prévia, anomalia urológica ou quadro sistêmico. Colher antes do antibiótico quando possível, sem atrasar tratamento em sepse.</p><p>Diferenciar bacteriúria assintomática: em regra, não tratar, exceto situações definidas como gestação e antes de procedimentos urológicos com trauma de mucosa. Tratar indiscriminadamente promove resistência e eventos adversos.</p>"
+    },
+    {
+      "title": "2. Cistite localizada em mulher não gestante",
+      "html": "<p>Na mulher adulta, não gestante, sem sinais sistêmicos e sem fatores de risco relevantes, o diagnóstico pode ser clínico em apresentação típica. A escolha antibiótica considera alergias, função renal, cultura prévia, uso recente de antibióticos e resistência local. Nitrofurantoína e fosfomicina são opções de primeira linha em diretrizes EAU; fluoroquinolonas e aminopenicilinas não devem ser rotineiras para cistite simples devido a resistência e dano ecológico.</p><p>Reavaliar se persistem sintomas após 48–72 h, se houver piora, febre, dor lombar ou vômitos. Fazer cultura e investigar diagnóstico alternativo (vaginite, uretrite/IST, cálculo, síndrome da bexiga dolorosa). Sintomas recorrentes exigem avaliação de fatores predisponentes e estratégia preventiva específica.</p>"
+    },
+    {
+      "title": "3. Pielonefrite e infecção urinária sistêmica",
+      "html": "<p>Pielonefrite pode evoluir para urossepse, especialmente com obstrução por cálculo, hidronefrose, gestação, imunossupressão ou anomalia anatômica. Solicitar urocultura e antibiograma; hemoculturas se doença grave/sepse. Imagem (ultrassom/TC) quando suspeita de obstrução, abscesso, cálculo, piora ou falta de resposta em 48–72 h.</p><p>Paciente estável e apto a via oral pode receber esquema ambulatorial, orientado por resistência local. Hospitalizar quando há sepse, instabilidade, vômitos/desidratação, gravidez com gravidade, obstrução, imunossupressão ou incapacidade de tratamento oral. Iniciar IV quando hospitalizado e fazer descalonamento para oral após melhora e antibiograma. Nitrofurantoína e fosfomicina oral não atingem concentração adequada no parênquima renal e não servem para pielonefrite.</p><p>Obstrução infectada é emergência urológica: antibiótico isolado não basta; requer descompressão urgente (cateter duplo J ou nefrostomia) e controle do foco.</p>"
+    },
+    {
+      "title": "4. Situações especiais: homens, gestação, recorrência",
+      "html": "<p>Em homens, ITU deve levar a considerar prostatite, obstrução, retenção e fatores urológicos; cultura é fundamental. Suspeita de prostatite bacteriana exige esquema com penetração prostática e duração maior que cistite feminina, guiado por cultura e avaliação clínica.</p><p>Na gestação, bacteriúria assintomática deve ser rastreada/tratada conforme pré-natal. Cistite exige antibiótico compatível com idade gestacional e cultura; nitrofurantoína não é apropriada em deficiência de G6PD e deve ser evitada próximo ao termo conforme protocolo; trimetoprim e sulfonamidas têm restrições por trimestre. Pielonefrite na gestação geralmente requer avaliação hospitalar.</p><p>Na ITU recorrente, confirmar episódios sintomáticos com cultura e procurar fatores anatômicos, hormonais ou comportamentais. Opções preventivas incluem estrogênio vaginal em pós-menopausa selecionada, profilaxia pós-coital ou contínua em casos bem definidos, e estratégias não antibióticas; revisar resistência e efeitos adversos.</p>"
+    },
+    {
+      "title": "5. Nefrolitíase: composição, apresentação e investigação",
+      "html": "<p>Cálculos podem ser de oxalato/fosfato de cálcio, ácido úrico, estruvita (infecção por bactérias urease-positivas), cistina ou outros. Cólica renal típica é dor súbita em flanco irradiada para virilha, inquietação, náuseas e hematúria; febre sugere infecção associada e muda completamente a urgência.</p><p>TC sem contraste é muito sensível para cálculo em adultos; ultrassom reduz radiação e é útil em gestação/crianças e para hidronefrose. Avaliar creatinina, urina, cultura se febre, e teste de gravidez quando aplicável. Recuperar e analisar o cálculo; em recorrência/alto risco, fazer estudo metabólico com urina de 24 h.</p><p>Febre/sepse com obstrução, anúria, rim único obstruído, dor refratária, vômitos persistentes ou piora da função renal requerem avaliação urológica urgente. Dor intensa não deve mascarar pielonefrite obstrutiva.</p>"
+    },
+    {
+      "title": "6. Tratamento da cólica, expulsão e prevenção",
+      "html": "<p>AINE é primeira linha analgésica para cólica renal se não houver contraindicação; paracetamol é alternativa/adjuvante. Opioide pode ser necessário como resgate. Hidratação deve corrigir desidratação, não forçar diurese para “empurrar” o cálculo. Observação é aceitável em cálculo pequeno com dor controlada, ausência de infecção e função renal preservada, com plano de seguimento e imagem.</p><p>Bloqueador alfa (p. ex., tansulosina) pode ser oferecido como terapia expulsiva para cálculo ureteral distal >5 mm; uso é off-label em muitos países e benefício varia por tamanho/localização. Intervenção (ureteroscopia, litotripsia extracorpórea ou nefrolitotomia percutânea) depende de tamanho, local, composição, anatomia, sintomas e preferência.</p><p>Prevenção: ingestão hídrica para volume urinário >2,5 L/24 h, reduzir excesso de sal, manter cálcio dietético normal (não restringir sem indicação), moderar proteína animal e corrigir alterações metabólicas. Citrato alcalino, tiazídico e alopurinol são usados seletivamente conforme urina de 24 h e tipo de cálculo; não prescrever prevenção sem fenotipar quando possível.</p>"
+    },
+    {
+      "title": "Atualização de evidências — Urologia",
+      "html": "<div class='call good'><b>Revisão de fontes — 21/11/2026</b></div><p>As diretrizes EAU 2026 atualizaram cistite/terapia antimicrobiana e incluíram capítulo de ITU fúngica; urolitíase teve revisão de cólica, expulsão medicamentosa, procedimentos e prevenção. Também foi localizada uma atualização AUA 2026 para manejo médico de cálculos. Resistência bacteriana brasileira pode diferir dos dados europeus: usar cultura, antibiograma e protocolos locais.</p>"
+    }
+  ],
+  "drugs": [
+    [
+      "Nitrofurantoína monoidratada/macrocristais",
+      "Nitrofurano antibacteriano urinário",
+      "100 mg VO a cada 12 h.",
+      "5 dias para cistite localizada em mulher adulta não gestante.",
+      "Não usar para pielonefrite/ITU sistêmica. Checar TFGe (evitar em função renal muito reduzida conforme bula/diretriz), deficiência de G6PD, gravidez próxima ao termo e efeitos pulmonares/hepáticos em uso prolongado."
+    ],
+    [
+      "Fosfomicina trometamol",
+      "Antibiótico fosfônico",
+      "3 g VO em dose única.",
+      "Dose única para cistite localizada selecionada.",
+      "Não usar para pielonefrite. Evitar repetição de doses sem cultura/indicação; resistência e falha devem levar a reavaliação."
+    ],
+    [
+      "Sulfametoxazol-trimetoprima",
+      "Sulfonamida + inibidor da diidrofolato redutase",
+      "160/800 mg VO a cada 12 h, se susceptibilidade conhecida ou resistência local aceitável.",
+      "3 dias para cistite em mulher; 7 dias em homens em esquemas selecionados, conforme contexto/cultura.",
+      "Ajustar à função renal; alergia a sulfa, hipercalemia, interações com varfarina/IECA/espironolactona. Restrições na gestação por trimestre."
+    ],
+    [
+      "Ciprofloxacino",
+      "Fluoroquinolona",
+      "500–750 mg VO a cada 12 h em pielonefrite ambulatorial selecionada, somente se resistência local e risco individual permitirem.",
+      "7 dias em esquema EAU típico; ajustar pela resposta, cultura e gravidade.",
+      "Evitar em cistite simples. Tendinopatia/ruptura, neuropatia, efeitos SNC, QT e risco aórtico; considerar alternativas mais seguras."
+    ],
+    [
+      "Levofloxacino",
+      "Fluoroquinolona",
+      "500 mg VO 1x/dia em esquema padrão; esquemas de maior dose dependem da diretriz e gravidade.",
+      "5 dias em esquema EAU selecionado; confirmar sensibilidade e contexto local.",
+      "Mesmas precauções de classe; ajustar na DRC. Não usar nitrofurantoína/fosfomicina como substituto para pielonefrite."
+    ],
+    [
+      "Ceftriaxona",
+      "Cefalosporina de 3ª geração",
+      "2 g IV 1x/dia em pielonefrite hospitalizada/terapia inicial, conforme protocolo e resistência.",
+      "Reavaliar cultura e resposta; transição para oral quando estável. Duração total depende do agente e complicações.",
+      "Antibiótico IV; ajustar conforme agente e contexto. Considerar BLEE/risco de resistência e descalonar após antibiograma."
+    ],
+    [
+      "Diclofenaco",
+      "AINE; inibidor COX",
+      "75 mg IM dose única pode ser usado em cólica aguda; formulação oral depende de apresentação e protocolo.",
+      "Menor duração possível, geralmente 1–3 dias para crise dolorosa.",
+      "Evitar em DRC, úlcera/sangramento, gestação, anticoagulação e risco cardiovascular. Não usar em obstrução infectada como substituto de descompressão."
+    ],
+    [
+      "Tansulosina",
+      "Bloqueador alfa-1A",
+      "0,4 mg VO 1x/dia após refeição, para cálculo ureteral distal >5 mm selecionado.",
+      "Até expulsão ou cerca de 4 semanas, com reavaliação e imagem.",
+      "Uso expulsivo off-label em muitas jurisdições; tontura/hipotensão ortostática e ejaculação anormal. Interromper se eventos adversos."
+    ],
+    [
+      "Citrato alcalino (potássio/sódio conforme produto)",
+      "Alcalinizante urinário/citrato",
+      "Dose guiada por pH e excreção urinária; EAU cita 10–30 mmol/dia (formulações equivalentes variam).",
+      "Uso crônico preventivo com pH e eletrólitos seriados.",
+      "Indicado conforme hipocitratúria/cálculo de ácido úrico/cistina; risco de hipercalemia com citrato de potássio em DRC/IECA/BRA. Ajustar para evitar pH excessivo e fosfato de cálcio."
+    ],
+    [
+      "Alopurinol",
+      "Inibidor da xantina-oxidase",
+      "100–300 mg VO/dia em hiperuricosúria/indicação definida; iniciar baixo e ajustar à função renal.",
+      "Uso crônico enquanto persiste fator metabólico, com reavaliação.",
+      "Não usar indiscriminadamente em todo cálculo; ajustar na DRC. Rash grave (SJS/DRESS), interações com azatioprina/6-MP."
+    ],
+    [
+      "Hidroclorotiazida",
+      "Diurético tiazídico; reduz calciúria",
+      "Historicamente 25 mg VO/dia, com ajuste segundo calciúria, PA e protocolo; a evidência atual exige seleção cuidadosa.",
+      "Longo prazo em hipercalciúria selecionada, após avaliação metabólica.",
+      "Monitorar Na/K, ácido úrico, glicose, creatinina e PA. Efeito preventivo deve ser reavaliado à luz da evidência recente e da dieta/adesão."
+    ]
+  ],
+  "notes": "Doses são esquemas adultos de referência. No Brasil, resistência bacteriana local pode diferir dos dados europeus; sempre considerar antibiograma e protocolos locais. Nunca tratar cólica com febre/obstrução como caso ambulatorial simples.",
+  "references": [
+    {
+      "title": "EAU 2026 — Urological Infections",
+      "url": "https://uroweb.org/guidelines/urological-infections/chapter/the-guideline"
+    },
+    {
+      "title": "EAU 2026 — Summary of changes: urinary infections",
+      "url": "https://uroweb.org/guidelines/urological-infections/summary-of-changes/2026."
+    },
+    {
+      "title": "EAU 2026 — Urolithiasis",
+      "url": "https://uroweb.org/guidelines/urolithiasis/summary-of-changes/2026"
+    },
+    {
+      "title": "AUA 2026 — Medical Management of Kidney Stones, Part II",
+      "url": "https://doi.org/10.1097/ju.0000000000005228"
+    }
+  ],
+  "case": {
+    "title": "Obstrução urinária infectada",
+    "presentation": "Homem de 45 anos com febre, calafrios, dor lombar, hipotensão e cálculo ureteral de 9 mm com hidronefrose. Urina com piúria.",
+    "question": "Qual conduta é necessária além do antimicrobiano?",
+    "options": [
+      "Apenas analgesia e alta",
+      "Descompressão urgente do sistema coletor por cateter ureteral ou nefrostomia, conforme equipe",
+      "Aguardar expulsão espontânea",
+      "Prescrever tansulosina e retorno em 30 dias"
+    ],
+    "answer": 1,
+    "explanation": "Obstrução associada a infecção sistêmica é emergência urológica. Coletar culturas, iniciar antimicrobiano e estabilização, e descomprimir o sistema. O tratamento definitivo do cálculo costuma ser adiado até controle da infecção."
+  },
+  "flashcards": [
+    {
+      "id": "infeccao-do-trato-urinario-e-nefrolitiase:f001",
+      "question": "Quais sintomas favorecem cistite localizada?",
+      "answer": "Disúria, polaciúria, urgência e dor suprapúbica sem febre, calafrios ou dor lombar sistêmica."
+    },
+    {
+      "id": "infeccao-do-trato-urinario-e-nefrolitiase:f002",
+      "question": "Por que nitrofurantoína e fosfomicina não são adequadas para pielonefrite?",
+      "answer": "Não alcançam concentrações teciduais renais/ séricas confiáveis para tratar infecção do parênquima renal ou ITU sistêmica."
+    },
+    {
+      "id": "infeccao-do-trato-urinario-e-nefrolitiase:f003",
+      "question": "Qual é a conduta em obstrução urinária infectada?",
+      "answer": "Antibiótico e descompressão urgente do trato urinário (cateter ureteral ou nefrostomia) com avaliação urológica."
+    },
+    {
+      "id": "infeccao-do-trato-urinario-e-nefrolitiase:f004",
+      "question": "Quais são medidas gerais para prevenir cálculos?",
+      "answer": "Hidratação para obter volume urinário elevado, reduzir excesso de sódio, manter cálcio alimentar normal e ajustar dieta/fármacos conforme análise do cálculo e avaliação metabólica."
+    },
+    {
+      "id": "infeccao-do-trato-urinario-e-nefrolitiase:f005",
+      "question": "Como deve ser indicada terapia farmacológica preventiva de cálculos?",
+      "answer": "Com base na composição do cálculo e perfil metabólico urinário; citrato, tiazídico e alopurinol não devem ser usados indiscriminadamente."
+    }
+  ],
+  "questions": [
+    {
+      "id": "infeccao-do-trato-urinario-e-nefrolitiase:q001",
+      "stem": "Febre, dor em flanco e sintomas urinários sugerem:",
+      "options": [
+        "Cistite sem complicação",
+        "Pielonefrite",
+        "Dermatite",
+        "Litíase assintomática"
+      ],
+      "answer": 1,
+      "explanation": "Febre e dor lombar/flanco sugerem infecção urinária alta.",
+      "difficulty": "Fácil",
+      "review": "legacy",
+      "editorial": null
+    },
+    {
+      "id": "infeccao-do-trato-urinario-e-nefrolitiase:q002",
+      "stem": "Bacteriúria assintomática deve ser tratada classicamente em:",
+      "options": [
+        "Todo idoso",
+        "Todo diabético",
+        "Gestação",
+        "Todo portador de cateter"
+      ],
+      "answer": 2,
+      "explanation": "Principais exceções são gestação e antes de procedimento urológico endoscópico com trauma de mucosa.",
+      "difficulty": "Fácil",
+      "review": "legacy",
+      "editorial": null
+    },
+    {
+      "id": "infeccao-do-trato-urinario-e-nefrolitiase:q003",
+      "stem": "Cálculo obstrutivo, febre, hipotensão e piúria:",
+      "options": [
+        "Analgesia e alta",
+        "Antibiótico e descompressão urgente",
+        "Aguardar expulsão",
+        "Diurético em alta dose"
+      ],
+      "answer": 1,
+      "explanation": "Sistema obstruído e infectado é emergência urológica e exige drenagem urgente.",
+      "difficulty": "Fácil",
+      "review": "legacy",
+      "editorial": null
+    },
+    {
+      "id": "infeccao-do-trato-urinario-e-nefrolitiase:q004",
+      "stem": "Exame de alta acurácia para cálculo em adulto não gestante:",
+      "options": [
+        "TC sem contraste",
+        "EEG",
+        "Ecocardiograma",
+        "Endoscopia"
+      ],
+      "answer": 0,
+      "explanation": "TC sem contraste tem alta sensibilidade/especificidade; US é preferível em gestação.",
+      "difficulty": "Médio",
+      "review": "legacy",
+      "editorial": null
+    },
+    {
+      "id": "infeccao-do-trato-urinario-e-nefrolitiase:q005",
+      "stem": "Prevenção de cálculos de cálcio:",
+      "options": [
+        "Zerar cálcio alimentar",
+        "Cálcio alimentar normal e reduzir sódio",
+        "Aumentar sal",
+        "Evitar água"
+      ],
+      "answer": 1,
+      "explanation": "Restrição excessiva de cálcio pode elevar absorção de oxalato; hidratação e redução de sódio são importantes.",
+      "difficulty": "Fácil",
+      "review": "legacy",
+      "editorial": null
+    },
+    {
+      "id": "infeccao-do-trato-urinario-e-nefrolitiase:q006",
+      "stem": "Mulher não gestante com disúria e polaciúria, sem febre, dor lombar ou fatores complicadores. Qual é o quadro mais provável?",
+      "options": [
+        "Pielonefrite com sepse",
+        "Cistite localizada não complicada",
+        "Nefrite intersticial",
+        "Glomerulonefrite"
+      ],
+      "answer": 1,
+      "explanation": "Sintomas urinários baixos sem sinais sistêmicos favorecem cistite localizada. Selecionar antibiótico conforme diretriz, função renal, alergias e resistência local.",
+      "difficulty": "Difícil",
+      "review": "legacy",
+      "editorial": null
+    },
+    {
+      "id": "infeccao-do-trato-urinario-e-nefrolitiase:q007",
+      "stem": "Paciente com febre, calafrios, dor lombar e vômitos, com suspeita de pielonefrite. Qual exame microbiológico é indicado antes do antibiótico, se possível sem atrasar o tratamento?",
+      "options": [
+        "Nenhum exame é útil",
+        "Urocultura com antibiograma",
+        "Somente citologia urinária",
+        "Somente cultura de pele"
+      ],
+      "answer": 1,
+      "explanation": "Em pielonefrite/ITU sistêmica, a urocultura orienta terapia dirigida. Em pacientes graves, não se deve atrasar antibiótico e suporte necessários.",
+      "difficulty": "Difícil",
+      "review": "legacy",
+      "editorial": null
+    },
+    {
+      "id": "infeccao-do-trato-urinario-e-nefrolitiase:q008",
+      "stem": "Paciente apresenta cálculo ureteral obstrutivo, febre, hipotensão e piúria. Qual é a conduta prioritária?",
+      "options": [
+        "Tansulosina isolada e observação domiciliar",
+        "Antibiótico urgente e descompressão do trato urinário, não apenas analgesia",
+        "Aguardar eliminação espontânea por um mês",
+        "Aumentar ingestão hídrica e dar alta"
+      ],
+      "answer": 1,
+      "explanation": "Obstrução infectada é emergência urológica. Exige antibiótico sistêmico, culturas e drenagem urgente (cateter duplo J ou nefrostomia) conforme equipe.",
+      "difficulty": "Médio",
+      "review": "legacy",
+      "editorial": null
+    },
+    {
+      "id": "infeccao-do-trato-urinario-e-nefrolitiase:q009",
+      "stem": "Qual é o cenário em que a tansulosina pode ser considerada para terapia expulsiva?",
+      "options": [
+        "Qualquer cálculo renal, independentemente do tamanho",
+        "Cálculo ureteral distal selecionado, especialmente >5 mm, sem infecção ou obstrução complicada",
+        "Cálculo obstrutivo febril com sepse",
+        "Anúria por obstrução bilateral sem drenagem"
+      ],
+      "answer": 1,
+      "explanation": "Alfa-bloqueador pode aumentar a chance de expulsão em cálculos distais selecionados. A decisão considera tamanho, localização, contraindicações e acompanhamento.",
+      "difficulty": "Fácil",
+      "review": "legacy",
+      "editorial": null
+    },
+    {
+      "id": "infeccao-do-trato-urinario-e-nefrolitiase:q010",
+      "stem": "Paciente com cálculos recorrentes deve receber qual estratégia para prevenir recorrência?",
+      "options": [
+        "Alopurinol para todos sem investigação",
+        "Restrição universal de cálcio alimentar",
+        "Análise do cálculo e avaliação metabólica individualizada, associadas a medidas dietéticas e tratamento dirigido",
+        "Antibiótico contínuo"
+      ],
+      "answer": 2,
+      "explanation": "Prevenção é guiada pela composição do cálculo e perfil urinário. Recomendações de líquidos, sódio, cálcio alimentar, citrato, tiazídicos e alopurinol dependem do fenótipo metabólico.",
+      "difficulty": "Médio",
+      "review": "legacy",
+      "editorial": null
+    }
+  ],
+  "provenance": {
+    "origin": "MedStudy Hub 3.3",
+    "reviewStatus": "independent-review-pending",
+    "acervoConsultado": false
+  }
+}

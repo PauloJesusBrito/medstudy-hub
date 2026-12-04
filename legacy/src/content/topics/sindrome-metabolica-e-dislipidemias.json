@@ -1,0 +1,335 @@
+{
+  "schemaVersion": 1,
+  "id": "sindrome-metabolica-e-dislipidemias",
+  "legacyIndex": 10,
+  "area": "Clínica Médica",
+  "specialty": "Endocrinologia",
+  "title": "Síndrome metabólica e dislipidemias",
+  "subtitle": "Risco cardiometabólico e prevenção cardiovascular",
+  "summary": [
+    [
+      "Síndrome metabólica",
+      "Critérios harmonizados: pelo menos 3 de 5 — cintura aumentada (ponto de corte populacional), TG ≥150 mg/dL/tratamento, HDL <40 homem ou <50 mulher/tratamento, PA ≥130/85 ou tratamento, glicemia jejum ≥100 ou tratamento."
+    ],
+    [
+      "Fisiopatologia e avaliação",
+      "Resistência à insulina, adiposidade visceral, inflamação de baixo grau e disfunção endotelial. Avaliar cintura, IMC, PA, glicemia/HbA1c, lipídios, tabagismo, história familiar, sono, dieta, atividade e causas secundárias."
+    ],
+    [
+      "Dislipidemia",
+      "Alteração de LDL, HDL, TG, não-HDL, ApoB ou Lp(a). LDL/ApoB e partículas remanescentes são aterogênicas. Hipertrigliceridemia muito grave eleva risco de pancreatite. Lp(a) é em grande parte genética; medir ao menos uma vez pode refinar risco."
+    ],
+    [
+      "Estratificação e tratamento",
+      "Terapia depende de prevenção primária/secundária, idade, diabetes, DRC, ASCVD, LDL e risco global. Estatinas são base; ezetimiba, inibidores PCSK9, ácido bempedoico e outros podem ser adicionados. Diretriz ACC/AHA 2026 incorpora PREVENT-ASCVD, Lp(a), ApoB seletiva e metas de LDL por risco."
+    ],
+    [
+      "Triglicerídeos",
+      "Investigar álcool, diabetes, hipotireoidismo, obesidade, doença renal, dieta e fármacos. Reduzir álcool/açúcares, peso e controlar glicemia. TG muito altos (especialmente ≥1.000) exigem prevenção de pancreatite com dieta e terapia específica; estatina segue importante para risco aterosclerótico."
+    ],
+    [
+      "Estilo de vida",
+      "Padrão alimentar cardioprotetor, menos ultraprocessados, gorduras trans e açúcares; exercício aeróbico e resistido; perda de peso sustentável, sono e cessação do tabagismo. Tratar todos os componentes e risco global."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "1. Síndrome metabólica: conceito e fisiopatologia",
+      "html": "<p>Síndrome metabólica representa agrupamento de fatores de risco relacionados à adiposidade visceral e resistência à insulina: circunferência abdominal elevada, triglicerídeos elevados, HDL baixo, pressão arterial elevada e glicemia de jejum elevada/diabetes. Critérios diagnósticos variam (ATP III, IDF e harmonizados); em geral, três de cinco componentes definem a síndrome nos critérios harmonizados.</p><p>O tecido adiposo visceral atua como órgão endócrino, liberando ácidos graxos livres e mediadores inflamatórios, contribuindo para resistência insulínica, produção hepática de VLDL, hipertensão, disfunção endotelial e esteatose hepática metabólica. A presença de síndrome metabólica aumenta risco de DM2, doença cardiovascular, apneia do sono e doença hepática esteatótica.</p><p>O diagnóstico da síndrome não substitui a avaliação global de risco cardiovascular nem determina sozinho terapia medicamentosa. Tratar cada componente e procurar causas secundárias (hipotireoidismo, álcool, fármacos, doença renal, diabetes descompensado) é essencial.</p>"
+    },
+    {
+      "title": "2. Avaliação do risco cardiovascular e lipidograma",
+      "html": "<p>Avaliar história de doença aterosclerótica (infarto, AVC, doença arterial periférica), diabetes, DRC, tabagismo, hipertensão, história familiar de doença prematura, pressão arterial, peso, circunferência abdominal e perfil lipídico. LDL-C é o principal alvo farmacológico em grande parte dos cenários; colesterol não-HDL e ApoB podem acrescentar valor quando triglicerídeos estão elevados ou há discordância metabólica. Lp(a) deve ser considerada ao menos uma vez na vida em muitos adultos, conforme diretriz.</p><p>Triglicerídeos muito elevados (≥500 mg/dL, especialmente ≥1.000 mg/dL) aumentam risco de pancreatite; corrigir álcool, dieta, hiperglicemia e causas secundárias com rapidez. Em hipertrigliceridemia moderada, estatina e redução de risco aterosclerótico são prioritárias; fibrato/ômega-3 são reservados a situações específicas.</p><p>O risco deve ser calculado com ferramenta recomendada pela diretriz aplicável, reconhecendo que escores e metas variam entre países. A diretriz ACC/AHA 2026 atualizou metas e intensificação por risco; no Brasil, considerar também diretrizes nacionais e disponibilidade SUS/convênio.</p>"
+    },
+    {
+      "title": "3. Intervenção não farmacológica: base de toda estratégia",
+      "html": "<p>Perda de peso de 5–10% já pode melhorar pressão, glicemia, triglicerídeos e gordura hepática; perda maior pode produzir benefício adicional. Priorizar padrão alimentar rico em vegetais, frutas, legumes, fibras, grãos integrais, proteínas adequadas e gorduras insaturadas; reduzir ultraprocessados, bebidas açucaradas, excesso de sal, gordura trans e álcool, especialmente se triglicerídeos altos.</p><p>Recomendar pelo menos 150 minutos semanais de atividade aeróbica moderada (ou equivalente), treinamento resistido 2–3 vezes/semana e redução do tempo sedentário, ajustados à condição física. Sono e tratamento de apneia, cessação do tabagismo e intervenções comportamentais são parte do cuidado. Dietas extremas e suplementos sem evidência não substituem intervenções comprovadas.</p>"
+    },
+    {
+      "title": "4. Estatinas: primeira linha para redução do risco aterosclerótico",
+      "html": "<p>Estatinas inibem HMG-CoA redutase e aumentam receptores hepáticos de LDL. Alta intensidade reduz LDL-C em cerca de ≥50%: atorvastatina 40–80 mg/dia ou rosuvastatina 20–40 mg/dia. Intensidade moderada reduz aproximadamente 30–49%: atorvastatina 10–20 mg, rosuvastatina 5–10 mg, sinvastatina 20–40 mg, entre outras.</p><p>Na prevenção secundária, usar estatina de alta intensidade ou dose máxima tolerada; acrescentar ezetimiba e/ou terapia PCSK9 quando LDL permanece acima da meta de risco. Em prevenção primária, decisão depende de risco, idade, diabetes, LDL basal, história familiar, Lp(a), calcificação coronária em casos selecionados e preferências.</p><p>Dosar perfil lipídico em 4–12 semanas após iniciar/ajustar, depois a cada 3–12 meses conforme adesão e resposta. CPK não precisa ser de rotina em assintomáticos; investigar sintomas musculares, interações, hipotireoidismo e hepatopatia.</p>"
+    },
+    {
+      "title": "5. Terapias adicionais e hipertrigliceridemia",
+      "html": "<p>Ezetimiba reduz absorção intestinal do colesterol via NPC1L1; acrescenta redução de LDL de cerca de 15–25% e é primeira adição comum. Anticorpos monoclonais anti-PCSK9 (evolocumabe/alirocumabe) e inclisirana (siRNA) reduzem LDL substancialmente em pacientes selecionados. Ácido bempedoico é opção adicional em intolerância/necessidade específica, ponderando eventos adversos e gota.</p><p>Para TG ≥500 mg/dL, focar na redução de pancreatite: suspender álcool, reduzir açúcar/refinados e gordura conforme intensidade, controlar DM e causas secundárias; considerar fenofibrato ou ômega-3 prescrito em pacientes selecionados. Icosapenta etila 2 g 2x/dia pode reduzir eventos cardiovasculares em subgrupos de alto risco com TG moderadamente elevados em tratamento com estatina, mas não deve ser confundido com suplementos genéricos de óleo de peixe.</p><p>Fibratos podem elevar creatinina e aumentar risco de miopatia em associação com estatina, especialmente gemfibrozila; fenofibrato costuma ser preferido quando combinação é necessária e função renal permite. Ajustar dose conforme TFGe.</p>"
+    },
+    {
+      "title": "6. Monitorização, metas e armadilhas",
+      "html": "<p>Metas de LDL dependem do risco. A diretriz ACC/AHA 2026 recomenda em prevenção secundária e grupos de risco muito elevado intensificação para metas mais baixas, incluindo <70 mg/dL ou <55 mg/dL conforme categoria. Não aplicar uma meta de alto risco a todos sem estratificação. Redução percentual e valor absoluto são complementares.</p><p>Investigar causas secundárias antes de declarar dislipidemia resistente: hipotireoidismo, síndrome nefrótica, DRC, colestase, álcool, estrogênios, corticoides, retinoides, antipsicóticos e controle glicêmico. Avaliar adesão real e tolerância antes de adicionar fármacos caros.</p><p>Em diabetes, a escolha de estatina é guiada por idade e risco cardiovascular; iSGLT2/GLP-1 podem ser indicados por benefício cardiorrenal independentemente da HbA1c. Não tratar “síndrome metabólica” com um único comprimido: abordar cada fator.</p>"
+    },
+    {
+      "title": "Atualização de evidências — Dislipidemia",
+      "html": "<div class='call good'><b>Revisão de fontes — 21/11/2026</b></div><p>A diretriz multissocietária ACC/AHA 2026 substitui a de colesterol de 2018 e inclui PREVENT-ASCVD em prevenção primária, Lp(a) ao menos uma vez na vida adulta, ApoB seletiva, CAC e metas explícitas de LDL-C/não-HDL. É referência internacional; a decisão no Brasil deve integrar estratificação e recomendações nacionais, disponibilidade e risco absoluto.</p>"
+    }
+  ],
+  "drugs": [
+    [
+      "Atorvastatina",
+      "Estatina de alta/moderada intensidade; inibe HMG-CoA redutase",
+      "10–20 mg VO 1x/dia (moderada); 40–80 mg VO 1x/dia (alta intensidade).",
+      "Uso crônico/indefinido enquanto benefício superar risco; repetir perfil lipídico em 4–12 semanas e depois a cada 3–12 meses.",
+      "Monitorar sintomas musculares, interações e transaminases se indicado. Cautela em doença hepática ativa e gestação."
+    ],
+    [
+      "Rosuvastatina",
+      "Estatina de alta/moderada intensidade",
+      "5–10 mg VO 1x/dia (moderada); 20–40 mg VO 1x/dia (alta).",
+      "Crônico; monitorar resposta em 4–12 semanas.",
+      "Ajustar em DRC e interações; miopatia rara, maior risco com doses altas e fatores predisponentes."
+    ],
+    [
+      "Ezetimiba",
+      "Inibidor da absorção intestinal de colesterol",
+      "10 mg VO 1x/dia, isolada ou associada à estatina.",
+      "Crônico; reavaliar LDL em 4–12 semanas após adição.",
+      "Pode elevar transaminases em associação com estatina; monitorar conforme contexto."
+    ],
+    [
+      "Evolocumabe",
+      "Anticorpo monoclonal anti-PCSK9",
+      "140 mg SC a cada 2 semanas OU 420 mg SC 1x/mês.",
+      "Crônico em pacientes selecionados com risco elevado/LDL acima da meta.",
+      "Alto custo/acesso; reavaliar LDL e adesão. Reações no local de aplicação."
+    ],
+    [
+      "Alirocumabe",
+      "Anticorpo monoclonal anti-PCSK9",
+      "75 mg SC a cada 2 semanas; pode aumentar para 150 mg a cada 2 semanas conforme resposta/bula.",
+      "Crônico, com titulação guiada por LDL.",
+      "Escolher com base em necessidade de redução, acesso e resposta; reações no local de aplicação."
+    ],
+    [
+      "Ácido bempedoico",
+      "Inibidor da ATP-citrato liase",
+      "180 mg VO 1x/dia, em associação ou isolado em casos selecionados.",
+      "Crônico; reavaliar lipídios e eventos adversos.",
+      "Pode elevar ácido úrico/gota, transaminases e risco de tendinopatia; atenção a interações com sinvastatina/pravastatina conforme bula."
+    ],
+    [
+      "Fenofibrato",
+      "Fibrato; agonista PPAR-α",
+      "Dose usual 145 mg VO 1x/dia (ou equivalente da apresentação); reduzir em DRC segundo formulação.",
+      "Enquanto TG exigirem tratamento; monitorar resposta e função renal/hepática.",
+      "Principalmente para hipertrigliceridemia grave selecionada; não substitui estatina para prevenção aterosclerótica. Evitar em doença biliar/hepática importante e ajustar na DRC."
+    ],
+    [
+      "Icosapenta etila",
+      "Ômega-3 purificado (EPA) em dose farmacológica",
+      "2 g VO 2x/dia com refeições (total 4 g/dia) em pacientes com indicação específica.",
+      "Crônico em pacientes elegíveis; reavaliar TG e risco.",
+      "Não equivale a suplemento genérico de óleo de peixe. Pode aumentar sangramento e fibrilação atrial em alguns pacientes."
+    ]
+  ],
+  "notes": "O esquema é guiado por risco absoluto, LDL basal, doença aterosclerótica, diabetes/DRC e metas. A diretriz ACC/AHA 2026 traz metas específicas; a disponibilidade e o protocolo brasileiro podem diferir.",
+  "references": [
+    {
+      "title": "ACC/AHA 2026 — Guideline on the Management of Dyslipidemia",
+      "url": "https://professional.heart.org/en/science-news/2026-guideline-on-the-management-of-dyslipidemia"
+    },
+    {
+      "title": "JACC — Full 2026 multisociety dyslipidemia guideline",
+      "url": "https://www.jacc.org/doi/10.1016/j.jacc.2025.11.016"
+    },
+    {
+      "title": "AHA — PREVENT-ASCVD calculator",
+      "url": "https://professional.heart.org/en/guidelines-and-statements/prevent-calculator"
+    }
+  ],
+  "case": {
+    "title": "Prevenção secundária de aterosclerose",
+    "presentation": "Homem de 59 anos com infarto prévio, em estatina de alta intensidade, LDL-C 82 mg/dL, boa adesão e sem efeitos adversos. Tem doença aterosclerótica estabelecida e múltiplos fatores de risco.",
+    "question": "Qual é o princípio de intensificação terapêutica segundo a diretriz ACC/AHA 2026 para risco muito alto?",
+    "options": [
+      "Parar estatina porque o LDL é inferior a 100 mg/dL",
+      "Avaliar intensificação com terapia adicional para atingir meta LDL-C <55 mg/dL e redução ≥50%, conforme elegibilidade",
+      "Usar fibrato como substituto automático",
+      "Não acompanhar perfil lipídico"
+    ],
+    "answer": 1,
+    "explanation": "Na ASCVD clínica com risco muito alto, a diretriz 2026 propõe redução ≥50% e LDL-C <55 mg/dL. Se não alcançada com estatina máxima tolerada, considerar ezetimiba, PCSK9 ou outras opções conforme risco, resposta, acesso e preferências."
+  },
+  "flashcards": [
+    {
+      "id": "sindrome-metabolica-e-dislipidemias:f001",
+      "question": "Quais são as novidades da diretriz ACC/AHA 2026 de dislipidemia?",
+      "answer": "Uso de PREVENT-ASCVD em prevenção primária, dosagem de Lp(a) ao menos uma vez na vida, ApoB seletiva, retorno de metas LDL-C/não-HDL e maior uso de CAC para reclassificar risco."
+    },
+    {
+      "id": "sindrome-metabolica-e-dislipidemias:f002",
+      "question": "Qual é a redução de LDL-C esperada com estatina de alta intensidade?",
+      "answer": "Em geral redução ≥50% do LDL-C basal; escolha e meta dependem do risco e da diretriz aplicada."
+    },
+    {
+      "id": "sindrome-metabolica-e-dislipidemias:f003",
+      "question": "Qual é a meta de LDL-C para ASCVD clínica com risco muito alto na diretriz ACC/AHA 2026?",
+      "answer": "LDL-C <55 mg/dL e redução ≥50% em pacientes de risco muito alto, com intensificação conforme resposta e tolerância."
+    },
+    {
+      "id": "sindrome-metabolica-e-dislipidemias:f004",
+      "question": "Qual é a preocupação com TG muito elevados?",
+      "answer": "Risco de pancreatite aguda, especialmente a partir de valores muito elevados (p. ex., ≥1.000 mg/dL); investigar causas secundárias e iniciar manejo específico."
+    },
+    {
+      "id": "sindrome-metabolica-e-dislipidemias:f005",
+      "question": "O que fazer diante de sintomas musculares associados à estatina?",
+      "answer": "Avaliar intensidade, CK quando indicado, interações e causas secundárias; procurar máxima dose tolerada e, se necessário, associar terapias não estatínicas."
+    }
+  ],
+  "questions": [
+    {
+      "id": "sindrome-metabolica-e-dislipidemias:q001",
+      "stem": "Quantos critérios definem síndrome metabólica?",
+      "options": [
+        "Um",
+        "Dois",
+        "Três de cinco",
+        "Todos os cinco"
+      ],
+      "answer": 2,
+      "explanation": "São necessários pelo menos três componentes entre cintura, TG, HDL, PA e glicemia.",
+      "difficulty": "Médio",
+      "review": "legacy",
+      "editorial": null
+    },
+    {
+      "id": "sindrome-metabolica-e-dislipidemias:q002",
+      "stem": "Principal alvo lipídico clássico de redução farmacológica:",
+      "options": [
+        "LDL-C",
+        "HDL-C",
+        "Albumina",
+        "Bilirrubina"
+      ],
+      "answer": 0,
+      "explanation": "Reduzir LDL com estatinas e terapias adicionais reduz eventos cardiovasculares.",
+      "difficulty": "Fácil",
+      "review": "legacy",
+      "editorial": null
+    },
+    {
+      "id": "sindrome-metabolica-e-dislipidemias:q003",
+      "stem": "Complicação de hipertrigliceridemia muito grave:",
+      "options": [
+        "Asma",
+        "Pancreatite aguda",
+        "Endocardite",
+        "Glaucoma"
+      ],
+      "answer": 1,
+      "explanation": "TG muito elevados, particularmente ≥1.000 mg/dL, aumentam risco de pancreatite.",
+      "difficulty": "Fácil",
+      "review": "legacy",
+      "editorial": null
+    },
+    {
+      "id": "sindrome-metabolica-e-dislipidemias:q004",
+      "stem": "Classe base para reduzir LDL e eventos:",
+      "options": [
+        "Antibióticos",
+        "Estatinas",
+        "Corticoides",
+        "Anti-histamínicos"
+      ],
+      "answer": 1,
+      "explanation": "Estatinas são base da prevenção farmacológica, com intensidade conforme risco.",
+      "difficulty": "Fácil",
+      "review": "legacy",
+      "editorial": null
+    },
+    {
+      "id": "sindrome-metabolica-e-dislipidemias:q005",
+      "stem": "Sobre HDL, é correto:",
+      "options": [
+        "Quanto maior, elimina risco",
+        "HDL baixo é componente; elevar HDL isoladamente não é alvo comprovado",
+        "HDL substitui LDL",
+        "HDL não tem relação com risco"
+      ],
+      "answer": 1,
+      "explanation": "HDL baixo é componente da síndrome metabólica, mas fármacos para elevar HDL isoladamente não demonstraram benefício consistente.",
+      "difficulty": "Fácil",
+      "review": "legacy",
+      "editorial": null
+    },
+    {
+      "id": "sindrome-metabolica-e-dislipidemias:q006",
+      "stem": "Na atualização ACC/AHA 2026, qual exame é recomendado pelo menos uma vez na vida adulta para refinar risco aterosclerótico?",
+      "options": [
+        "Troponina ultrassensível",
+        "Lipoproteína(a) [Lp(a)]",
+        "CK-MB",
+        "D-dímero"
+      ],
+      "answer": 1,
+      "explanation": "A diretriz 2026 recomenda dosar Lp(a) ao menos uma vez em adultos. Valores elevados atuam como fator agravante de risco e justificam intensificar o controle dos fatores modificáveis.",
+      "difficulty": "Difícil",
+      "review": "legacy",
+      "editorial": null
+    },
+    {
+      "id": "sindrome-metabolica-e-dislipidemias:q007",
+      "stem": "Paciente com doença aterosclerótica clínica e risco muito alto está em prevenção secundária. Qual meta de LDL-C aparece na diretriz ACC/AHA 2026?",
+      "options": [
+        "LDL-C abaixo de 190 mg/dL",
+        "LDL-C abaixo de 130 mg/dL",
+        "LDL-C abaixo de 55 mg/dL, com redução de pelo menos 50%",
+        "Não é necessário avaliar LDL-C"
+      ],
+      "answer": 2,
+      "explanation": "Para ASCVD clínica com risco muito alto, a diretriz 2026 recomenda alta intensidade, redução de pelo menos 50% e alvo LDL-C <55 mg/dL. A aplicação exige estratificação individual.",
+      "difficulty": "Difícil",
+      "review": "legacy",
+      "editorial": null
+    },
+    {
+      "id": "sindrome-metabolica-e-dislipidemias:q008",
+      "stem": "Qual ferramenta de risco cardiovascular é adotada pela diretriz ACC/AHA 2026 para prevenção primária nos EUA?",
+      "options": [
+        "CURB-65",
+        "Equações PREVENT-ASCVD",
+        "Wells",
+        "CHA2DS2-VASc"
+      ],
+      "answer": 1,
+      "explanation": "PREVENT-ASCVD passa a orientar decisões em prevenção primária na diretriz americana. Não substitui automaticamente ferramentas e protocolos brasileiros; contexto e validação local importam.",
+      "difficulty": "Médio",
+      "review": "legacy",
+      "editorial": null
+    },
+    {
+      "id": "sindrome-metabolica-e-dislipidemias:q009",
+      "stem": "Paciente com triglicerídeos de 1.200 mg/dL apresenta maior preocupação imediata com qual complicação?",
+      "options": [
+        "Hipotireoidismo central",
+        "Pancreatite aguda",
+        "Anemia ferropriva",
+        "Hipocalcemia crônica"
+      ],
+      "answer": 1,
+      "explanation": "Hipertrigliceridemia grave, especialmente ≥1.000 mg/dL, eleva o risco de pancreatite e exige intervenção dietética e investigação de causas secundárias, além de terapia selecionada.",
+      "difficulty": "Médio",
+      "review": "legacy",
+      "editorial": null
+    },
+    {
+      "id": "sindrome-metabolica-e-dislipidemias:q010",
+      "stem": "Paciente refere mialgia durante estatina. Qual abordagem inicial é mais adequada?",
+      "options": [
+        "Suspender definitivamente todas as terapias lipídicas sem avaliação",
+        "Avaliar gravidade, CK quando indicado, interações e causas secundárias; tentar estratégia de máxima dose tolerada",
+        "Trocar por fibrato automaticamente",
+        "Ignorar sintomas e aumentar a dose"
+      ],
+      "answer": 1,
+      "explanation": "Sintomas musculares exigem investigação de fatores predisponentes, interações, função tireoidiana e CK conforme gravidade. Tenta-se manter estatina máxima tolerada e associar não estatina se necessário.",
+      "difficulty": "Médio",
+      "review": "legacy",
+      "editorial": null
+    }
+  ],
+  "provenance": {
+    "origin": "MedStudy Hub 3.3",
+    "reviewStatus": "independent-review-pending",
+    "acervoConsultado": false
+  }
+}

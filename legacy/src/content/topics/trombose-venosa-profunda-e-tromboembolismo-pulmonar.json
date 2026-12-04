@@ -1,0 +1,223 @@
+{
+  "schemaVersion": 1,
+  "id": "trombose-venosa-profunda-e-tromboembolismo-pulmonar",
+  "legacyIndex": 15,
+  "area": "Cirurgia",
+  "specialty": "Cirurgia vascular",
+  "title": "Trombose venosa profunda e tromboembolismo pulmonar",
+  "subtitle": "Probabilidade clínica, imagem, anticoagulação e prevenção de recorrência",
+  "summary": [
+    [
+      "Fisiopatologia",
+      "A tríade de Virchow reúne estase, lesão endotelial e hipercoagulabilidade. Trombos venosos podem embolizar para artérias pulmonares, provocando aumento da resistência vascular pulmonar e sobrecarga do ventrículo direito."
+    ],
+    [
+      "Clínica e diferenciais",
+      "TVP: edema unilateral, dor e aumento de circunferência; considerar celulite, ruptura de cisto de Baker e insuficiência venosa. TEP: dispneia, dor pleurítica, síncope, taquicardia ou hipoxemia. Sinais isolados não confirmam diagnóstico."
+    ],
+    [
+      "Diagnóstico",
+      "Estimar probabilidade clínica com Wells ou estratégia validada. Dímero D negativo pode excluir TEV em pacientes selecionados de baixa probabilidade; não confirma TEV quando positivo. Ultrassom compressivo para TVP e angio-TC pulmonar para TEP, considerando alternativas e contraindicações."
+    ],
+    [
+      "Gravidade",
+      "TEP com instabilidade hemodinâmica necessita abordagem emergencial e avaliação para reperfusão. Em pacientes estáveis, sinais de disfunção ventricular direita e biomarcadores auxiliam estratificação."
+    ],
+    [
+      "Tratamento",
+      "Anticoagulação em TVP proximal/TEP confirmado, salvo contraindicação. DOAC são opção para muitos adultos; gestação, síndrome antifosfolípide de alto risco, insuficiência renal grave e interações podem exigir outros esquemas. Trombólise não é rotineira em TEP estável."
+    ],
+    [
+      "Duração e seguimento",
+      "Em geral tratar TVP proximal/TEP por pelo menos 3 meses. Avaliar risco de recorrência, fatores provocadores transitórios, sangramento e preferência para decidir extensão. Orientar sinais de hemorragia e recorrência; investigar dispneia persistente."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Fisiopatologia",
+      "html": "<p>A tríade de Virchow reúne estase, lesão endotelial e hipercoagulabilidade. Trombos venosos podem embolizar para artérias pulmonares, provocando aumento da resistência vascular pulmonar e sobrecarga do ventrículo direito.</p>"
+    },
+    {
+      "title": "Clínica e diferenciais",
+      "html": "<p>TVP: edema unilateral, dor e aumento de circunferência; considerar celulite, ruptura de cisto de Baker e insuficiência venosa. TEP: dispneia, dor pleurítica, síncope, taquicardia ou hipoxemia. Sinais isolados não confirmam diagnóstico.</p>"
+    },
+    {
+      "title": "Diagnóstico",
+      "html": "<p>Estimar probabilidade clínica com Wells ou estratégia validada. Dímero D negativo pode excluir TEV em pacientes selecionados de baixa probabilidade; não confirma TEV quando positivo. Ultrassom compressivo para TVP e angio-TC pulmonar para TEP, considerando alternativas e contraindicações.</p>"
+    },
+    {
+      "title": "Gravidade",
+      "html": "<p>TEP com instabilidade hemodinâmica necessita abordagem emergencial e avaliação para reperfusão. Em pacientes estáveis, sinais de disfunção ventricular direita e biomarcadores auxiliam estratificação.</p>"
+    },
+    {
+      "title": "Tratamento",
+      "html": "<p>Anticoagulação em TVP proximal/TEP confirmado, salvo contraindicação. DOAC são opção para muitos adultos; gestação, síndrome antifosfolípide de alto risco, insuficiência renal grave e interações podem exigir outros esquemas. Trombólise não é rotineira em TEP estável.</p>"
+    },
+    {
+      "title": "Duração e seguimento",
+      "html": "<p>Em geral tratar TVP proximal/TEP por pelo menos 3 meses. Avaliar risco de recorrência, fatores provocadores transitórios, sangramento e preferência para decidir extensão. Orientar sinais de hemorragia e recorrência; investigar dispneia persistente.</p>"
+    }
+  ],
+  "drugs": [
+    [
+      "Apixabana",
+      "Inibidor direto do fator Xa",
+      "10 mg VO 12/12 h por 7 dias; depois 5 mg VO 12/12 h",
+      "Pelo menos 3 meses; extensão individualizada",
+      "Conferir função renal/hepática, sangramento, interações e bula."
+    ],
+    [
+      "Rivaroxabana",
+      "Inibidor direto do fator Xa",
+      "15 mg VO 12/12 h por 21 dias; depois 20 mg VO 1x/dia, com alimento",
+      "Pelo menos 3 meses; extensão individualizada",
+      "Não combinar rotineiramente com outro anticoagulante; cautela renal/hepática."
+    ]
+  ],
+  "notes": "Material educacional. Esquemas ilustrativos em adultos quando aplicáveis, salvo indicação explícita. Conferir diretriz integral, bula e protocolo local. Revisão clínica independente pendente.",
+  "references": [
+    {
+      "title": "NICE NG158 — Venous thromboembolic diseases",
+      "url": "https://www.nice.org.uk/guidance/ng158/chapter/recommendations"
+    }
+  ],
+  "case": {
+    "title": "Trombose venosa profunda e tromboembolismo pulmonar — aplicação clínica",
+    "presentation": "Paciente após cirurgia apresenta edema unilateral e dor em panturrilha.",
+    "question": "Qual exame de imagem inicial para suspeita de TVP?",
+    "options": [
+      "RX de tórax",
+      "Ultrassom venoso compressivo",
+      "ECG",
+      "Endoscopia"
+    ],
+    "answer": 1,
+    "explanation": "Ultrassonografia venosa avalia compressibilidade e trombo; a estratégia depende da probabilidade clínica."
+  },
+  "flashcards": [
+    {
+      "id": "trombose-venosa-profunda-e-tromboembolismo-pulmonar:f001",
+      "question": "Duração mínima usual de TVP proximal?",
+      "answer": "3 meses, depois individualizar."
+    },
+    {
+      "id": "trombose-venosa-profunda-e-tromboembolismo-pulmonar:f002",
+      "question": "Dímero D positivo confirma?",
+      "answer": "Não."
+    },
+    {
+      "id": "trombose-venosa-profunda-e-tromboembolismo-pulmonar:f003",
+      "question": "TEP instável é qual categoria?",
+      "answer": "Alto risco hemodinâmico."
+    }
+  ],
+  "questions": [
+    {
+      "id": "trombose-venosa-profunda-e-tromboembolismo-pulmonar:q001",
+      "stem": "Qual componente da tríade de Virchow se relaciona à imobilização?",
+      "options": [
+        "Estase venosa",
+        "Hipoglicemia",
+        "Hipercalcemia",
+        "Broncoespasmo"
+      ],
+      "answer": 0,
+      "explanation": "Imobilização reduz fluxo venoso.",
+      "difficulty": "Fácil",
+      "review": "editorial",
+      "editorial": {
+        "level": "Fácil",
+        "stem": "Qual componente da tríade de Virchow se relaciona à imobilização?",
+        "options": [
+          "Estase venosa",
+          "Hipoglicemia",
+          "Hipercalcemia",
+          "Broncoespasmo"
+        ],
+        "answer": 0,
+        "why": [
+          "Imobilização reduz fluxo venoso.",
+          "Não integra a tríade.",
+          "Não integra a tríade.",
+          "Não integra a tríade."
+        ],
+        "key": "Estase favorece trombose.",
+        "ref": "NICE NG158 — Venous thromboembolic diseases",
+        "url": "https://www.nice.org.uk/guidance/ng158/chapter/recommendations"
+      }
+    },
+    {
+      "id": "trombose-venosa-profunda-e-tromboembolismo-pulmonar:q002",
+      "stem": "Dímero D positivo isolado confirma TVP?",
+      "options": [
+        "Sim, em todos",
+        "Não; requer interpretação e imagem quando indicada",
+        "Sim, se houver febre",
+        "Apenas em idosos"
+      ],
+      "answer": 1,
+      "explanation": "Eleva-se em diversas situações e deve integrar estratégia diagnóstica.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Dímero D positivo isolado confirma TVP?",
+        "options": [
+          "Sim, em todos",
+          "Não; requer interpretação e imagem quando indicada",
+          "Sim, se houver febre",
+          "Apenas em idosos"
+        ],
+        "answer": 1,
+        "why": [
+          "É inespecífico.",
+          "Eleva-se em diversas situações e deve integrar estratégia diagnóstica.",
+          "Febre não torna o teste específico.",
+          "Idade aumenta falsos positivos."
+        ],
+        "key": "Dímero D é teste de exclusão em cenários selecionados.",
+        "ref": "NICE NG158 — Venous thromboembolic diseases",
+        "url": "https://www.nice.org.uk/guidance/ng158/chapter/recommendations"
+      }
+    },
+    {
+      "id": "trombose-venosa-profunda-e-tromboembolismo-pulmonar:q003",
+      "stem": "TEP confirmado com hipotensão persistente por choque obstrutivo. Qual conduta?",
+      "options": [
+        "Somente alta com DOAC",
+        "Aguardar controle em 3 meses",
+        "Avaliação emergencial de reperfusão e suporte",
+        "Antibiótico isolado"
+      ],
+      "answer": 2,
+      "explanation": "TEP de alto risco pode requerer trombólise ou intervenção conforme contraindicações.",
+      "difficulty": "Avançado",
+      "review": "editorial",
+      "editorial": {
+        "level": "Avançado",
+        "stem": "TEP confirmado com hipotensão persistente por choque obstrutivo. Qual conduta?",
+        "options": [
+          "Somente alta com DOAC",
+          "Aguardar controle em 3 meses",
+          "Avaliação emergencial de reperfusão e suporte",
+          "Antibiótico isolado"
+        ],
+        "answer": 2,
+        "why": [
+          "Instabilidade impede manejo ambulatorial.",
+          "A espera é perigosa.",
+          "TEP de alto risco pode requerer trombólise ou intervenção conforme contraindicações.",
+          "Não corrige obstrução trombótica."
+        ],
+        "key": "Hemodinâmica orienta reperfusão.",
+        "ref": "NICE NG158 — Venous thromboembolic diseases",
+        "url": "https://www.nice.org.uk/guidance/ng158/chapter/recommendations"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "MedStudy Hub 3.3",
+    "reviewStatus": "independent-review-pending",
+    "acervoConsultado": false
+  }
+}

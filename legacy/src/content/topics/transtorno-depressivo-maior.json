@@ -1,0 +1,223 @@
+{
+  "schemaVersion": 1,
+  "id": "transtorno-depressivo-maior",
+  "legacyIndex": 21,
+  "area": "Psiquiatria",
+  "specialty": "Transtornos do humor",
+  "title": "Transtorno depressivo maior",
+  "subtitle": "Diagnóstico, risco suicida, psicoterapia e tratamento farmacológico",
+  "summary": [
+    [
+      "Conceito",
+      "Depressão envolve humor deprimido e/ou perda de interesse, com sintomas cognitivos, somáticos e comportamentais e prejuízo funcional. Avaliar duração, intensidade, contexto e curso; não reduzir diagnóstico a um escore."
+    ],
+    [
+      "Avaliação",
+      "Investigar sono, apetite, energia, culpa, concentração, psicomotricidade, anedonia e ideação de morte. Avaliar funcionamento, uso de substâncias, doenças clínicas, medicações e histórico de mania/hipomania. Escalas como PHQ-9 apoiam acompanhamento."
+    ],
+    [
+      "Diagnósticos diferenciais",
+      "Transtorno bipolar, luto, transtorno de adaptação, hipotireoidismo, anemia e condições relacionadas a substâncias. História de elevação patológica de humor e redução da necessidade de sono exige avaliação de bipolaridade."
+    ],
+    [
+      "Segurança",
+      "Perguntar diretamente sobre ideação suicida, plano, intenção, meios e fatores protetores. Risco iminente, psicose, catatonia ou incapacidade de autocuidado exigem avaliação urgente e plano de segurança."
+    ],
+    [
+      "Tratamento",
+      "Em quadros menos graves, intervenções psicológicas e autocuidado estruturado podem ser primeira escolha. Em depressão mais grave, psicoterapia e antidepressivos, isolados ou combinados, conforme preferência e quadro. Não usar antidepressivo como monoterapia se houver suspeita importante de transtorno bipolar sem avaliação."
+    ],
+    [
+      "Seguimento",
+      "Reavaliar efeitos adversos, risco suicida, adesão e resposta nas primeiras semanas. Após remissão, manter tratamento habitualmente pelo menos seis meses, mais tempo quando risco de recorrência. Reduzir gradualmente quando indicado para minimizar sintomas de retirada."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Conceito",
+      "html": "<p>Depressão envolve humor deprimido e/ou perda de interesse, com sintomas cognitivos, somáticos e comportamentais e prejuízo funcional. Avaliar duração, intensidade, contexto e curso; não reduzir diagnóstico a um escore.</p>"
+    },
+    {
+      "title": "Avaliação",
+      "html": "<p>Investigar sono, apetite, energia, culpa, concentração, psicomotricidade, anedonia e ideação de morte. Avaliar funcionamento, uso de substâncias, doenças clínicas, medicações e histórico de mania/hipomania. Escalas como PHQ-9 apoiam acompanhamento.</p>"
+    },
+    {
+      "title": "Diagnósticos diferenciais",
+      "html": "<p>Transtorno bipolar, luto, transtorno de adaptação, hipotireoidismo, anemia e condições relacionadas a substâncias. História de elevação patológica de humor e redução da necessidade de sono exige avaliação de bipolaridade.</p>"
+    },
+    {
+      "title": "Segurança",
+      "html": "<p>Perguntar diretamente sobre ideação suicida, plano, intenção, meios e fatores protetores. Risco iminente, psicose, catatonia ou incapacidade de autocuidado exigem avaliação urgente e plano de segurança.</p>"
+    },
+    {
+      "title": "Tratamento",
+      "html": "<p>Em quadros menos graves, intervenções psicológicas e autocuidado estruturado podem ser primeira escolha. Em depressão mais grave, psicoterapia e antidepressivos, isolados ou combinados, conforme preferência e quadro. Não usar antidepressivo como monoterapia se houver suspeita importante de transtorno bipolar sem avaliação.</p>"
+    },
+    {
+      "title": "Seguimento",
+      "html": "<p>Reavaliar efeitos adversos, risco suicida, adesão e resposta nas primeiras semanas. Após remissão, manter tratamento habitualmente pelo menos seis meses, mais tempo quando risco de recorrência. Reduzir gradualmente quando indicado para minimizar sintomas de retirada.</p>"
+    }
+  ],
+  "drugs": [
+    [
+      "Sertralina",
+      "ISRS",
+      "50 mg VO 1x/dia; alguns pacientes iniciam 25 mg/dia; titular até 200 mg/dia conforme resposta",
+      "Em geral ≥6 meses após remissão; individualizar",
+      "Náusea, disfunção sexual, hiponatremia, interações serotoninérgicas; avaliar bipolaridade."
+    ],
+    [
+      "Escitalopram",
+      "ISRS",
+      "10 mg VO 1x/dia; ajustar conforme idade, risco e bula, até 20 mg/dia em adultos elegíveis",
+      "Em geral ≥6 meses após remissão",
+      "Cautela QT, idosos, hepatopatia, interações e sintomas de retirada."
+    ]
+  ],
+  "notes": "Material educacional. Esquemas ilustrativos em adultos quando aplicáveis, salvo indicação explícita. Conferir diretriz integral, bula e protocolo local. Revisão clínica independente pendente.",
+  "references": [
+    {
+      "title": "NICE NG222 — Depression in adults",
+      "url": "https://www.nice.org.uk/guidance/ng222/chapter/recommendations"
+    }
+  ],
+  "case": {
+    "title": "Transtorno depressivo maior — aplicação clínica",
+    "presentation": "Paciente com humor deprimido, anedonia e insônia há seis semanas, sem avaliação anterior.",
+    "question": "Qual é parte indispensável da primeira avaliação?",
+    "options": [
+      "Investigar risco suicida e bipolaridade",
+      "Prescrever sem anamnese",
+      "Excluir psicoterapia",
+      "Garantir cura em sete dias"
+    ],
+    "answer": 0,
+    "explanation": "A avaliação de segurança e diagnóstico diferencial precede a escolha terapêutica."
+  },
+  "flashcards": [
+    {
+      "id": "transtorno-depressivo-maior:f001",
+      "question": "Quanto tempo manter após remissão?",
+      "answer": "Habitualmente pelo menos seis meses; individualizar."
+    },
+    {
+      "id": "transtorno-depressivo-maior:f002",
+      "question": "PHQ-9 faz diagnóstico isoladamente?",
+      "answer": "Não."
+    },
+    {
+      "id": "transtorno-depressivo-maior:f003",
+      "question": "Redução abrupta de ISRS é desejável?",
+      "answer": "Não; planejar retirada gradual."
+    }
+  ],
+  "questions": [
+    {
+      "id": "transtorno-depressivo-maior:q001",
+      "stem": "Qual é um sintoma nuclear da depressão?",
+      "options": [
+        "Anedonia",
+        "Hemoptise",
+        "Poliúria",
+        "Icterícia"
+      ],
+      "answer": 0,
+      "explanation": "Perda de interesse ou prazer é sintoma central.",
+      "difficulty": "Fácil",
+      "review": "editorial",
+      "editorial": {
+        "level": "Fácil",
+        "stem": "Qual é um sintoma nuclear da depressão?",
+        "options": [
+          "Anedonia",
+          "Hemoptise",
+          "Poliúria",
+          "Icterícia"
+        ],
+        "answer": 0,
+        "why": [
+          "Perda de interesse ou prazer é sintoma central.",
+          "Não é critério nuclear.",
+          "Não é critério nuclear.",
+          "Não é critério nuclear."
+        ],
+        "key": "Anedonia pode ser central.",
+        "ref": "NICE NG222 — Depression in adults",
+        "url": "https://www.nice.org.uk/guidance/ng222/chapter/recommendations"
+      }
+    },
+    {
+      "id": "transtorno-depressivo-maior:q002",
+      "stem": "Antes de iniciar antidepressivo, qual história deve ser investigada?",
+      "options": [
+        "Somente grupo sanguíneo",
+        "Mania/hipomania prévia",
+        "Somente cirurgias",
+        "Somente vacinação"
+      ],
+      "answer": 1,
+      "explanation": "Sugere bipolaridade e muda tratamento.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Antes de iniciar antidepressivo, qual história deve ser investigada?",
+        "options": [
+          "Somente grupo sanguíneo",
+          "Mania/hipomania prévia",
+          "Somente cirurgias",
+          "Somente vacinação"
+        ],
+        "answer": 1,
+        "why": [
+          "Não orienta diagnóstico.",
+          "Sugere bipolaridade e muda tratamento.",
+          "Não é o foco desse diferencial.",
+          "Não diferencia transtornos do humor."
+        ],
+        "key": "Excluir bipolaridade.",
+        "ref": "NICE NG222 — Depression in adults",
+        "url": "https://www.nice.org.uk/guidance/ng222/chapter/recommendations"
+      }
+    },
+    {
+      "id": "transtorno-depressivo-maior:q003",
+      "stem": "Paciente relata plano suicida atual e intenção de executá-lo. Qual conduta?",
+      "options": [
+        "Aguardar consulta em meses",
+        "Somente receitar antidepressivo",
+        "Avaliação urgente e proteção conforme risco",
+        "Minimizar relato"
+      ],
+      "answer": 2,
+      "explanation": "Avaliação imediata e plano de proteção são prioritários.",
+      "difficulty": "Difícil",
+      "review": "editorial",
+      "editorial": {
+        "level": "Difícil",
+        "stem": "Paciente relata plano suicida atual e intenção de executá-lo. Qual conduta?",
+        "options": [
+          "Aguardar consulta em meses",
+          "Somente receitar antidepressivo",
+          "Avaliação urgente e proteção conforme risco",
+          "Minimizar relato"
+        ],
+        "answer": 2,
+        "why": [
+          "Risco iminente exige ação.",
+          "Medicação isolada não garante segurança.",
+          "Avaliação imediata e plano de proteção são prioritários.",
+          "Relato deve ser valorizado."
+        ],
+        "key": "Segurança vem antes da farmacoterapia.",
+        "ref": "NICE NG222 — Depression in adults",
+        "url": "https://www.nice.org.uk/guidance/ng222/chapter/recommendations"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "MedStudy Hub 3.3",
+    "reviewStatus": "independent-review-pending",
+    "acervoConsultado": false
+  }
+}

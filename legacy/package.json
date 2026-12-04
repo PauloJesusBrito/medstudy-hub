@@ -1,0 +1,18 @@
+{
+  "name": "medstudy-hub",
+  "version": "4.4.0-alpha.1",
+  "private": true,
+  "description": "Plataforma modular de estudos médicos",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "test": "node --test tests/core.test.mjs",
+    "serve": "python3 -m http.server 8080 --directory dist",
+    "add-topic": "node scripts/add-topic.mjs"
+  },
+  "devDependencies": {
+    "typescript": "^5.0.0"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

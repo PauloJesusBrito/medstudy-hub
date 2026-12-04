@@ -1,0 +1,223 @@
+{
+  "schemaVersion": 1,
+  "id": "ecg-na-dor-toracica-e-sindrome-coronariana-aguda",
+  "legacyIndex": 24,
+  "area": "Fundamentos e habilidades médicas",
+  "specialty": "Eletrocardiografia",
+  "title": "ECG na dor torácica e síndrome coronariana aguda",
+  "subtitle": "Leitura sistemática, isquemia, armadilhas e conduta inicial",
+  "summary": [
+    [
+      "Princípios",
+      "ECG de 12 derivações registra atividade elétrica em diferentes planos. Conferir identificação, calibração e artefatos. A leitura sistemática inclui frequência, ritmo, eixo, intervalos, morfologia QRS e repolarização."
+    ],
+    [
+      "Leitura na dor torácica",
+      "Avaliar alterações ST-T em derivações contíguas e comparar traçados prévios. Obter ECG rapidamente, idealmente em até 10 minutos na suspeita de SCA. ECG inicial normal não exclui síndrome coronariana."
+    ],
+    [
+      "Isquemia e infarto",
+      "Supradesnivelamento de ST em padrões compatíveis com oclusão coronariana pode exigir reperfusão imediata. Depressão ST e inversão T podem representar isquemia. Interpretar padrões posteriores e de ventrículo direito quando apropriado."
+    ],
+    [
+      "Biomarcadores",
+      "Troponina de alta sensibilidade com medidas seriadas conforme algoritmo local. Lesão miocárdica não é sinônimo de infarto tipo 1; requer contexto de isquemia para diagnóstico de infarto."
+    ],
+    [
+      "Condutas iniciais",
+      "Avaliar ABC, monitorar, obter acesso e acionar fluxo de reperfusão quando indicado. AAS é tratamento antiplquetário inicial em SCA elegível; anticoagulação, P2Y12 e estratégia invasiva dependem da apresentação e risco hemorrágico. Oxigênio não é rotina na normoxemia."
+    ],
+    [
+      "Armadilhas",
+      "Pericardite, repolarização precoce, hipertrofia, distúrbios eletrolíticos e bloqueios podem simular isquemia. Suspeita de dissecção aórtica exige investigação antes de antitrombóticos. Não atrasar reperfusão necessária aguardando troponina."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Princípios",
+      "html": "<p>ECG de 12 derivações registra atividade elétrica em diferentes planos. Conferir identificação, calibração e artefatos. A leitura sistemática inclui frequência, ritmo, eixo, intervalos, morfologia QRS e repolarização.</p>"
+    },
+    {
+      "title": "Leitura na dor torácica",
+      "html": "<p>Avaliar alterações ST-T em derivações contíguas e comparar traçados prévios. Obter ECG rapidamente, idealmente em até 10 minutos na suspeita de SCA. ECG inicial normal não exclui síndrome coronariana.</p>"
+    },
+    {
+      "title": "Isquemia e infarto",
+      "html": "<p>Supradesnivelamento de ST em padrões compatíveis com oclusão coronariana pode exigir reperfusão imediata. Depressão ST e inversão T podem representar isquemia. Interpretar padrões posteriores e de ventrículo direito quando apropriado.</p>"
+    },
+    {
+      "title": "Biomarcadores",
+      "html": "<p>Troponina de alta sensibilidade com medidas seriadas conforme algoritmo local. Lesão miocárdica não é sinônimo de infarto tipo 1; requer contexto de isquemia para diagnóstico de infarto.</p>"
+    },
+    {
+      "title": "Condutas iniciais",
+      "html": "<p>Avaliar ABC, monitorar, obter acesso e acionar fluxo de reperfusão quando indicado. AAS é tratamento antiplquetário inicial em SCA elegível; anticoagulação, P2Y12 e estratégia invasiva dependem da apresentação e risco hemorrágico. Oxigênio não é rotina na normoxemia.</p>"
+    },
+    {
+      "title": "Armadilhas",
+      "html": "<p>Pericardite, repolarização precoce, hipertrofia, distúrbios eletrolíticos e bloqueios podem simular isquemia. Suspeita de dissecção aórtica exige investigação antes de antitrombóticos. Não atrasar reperfusão necessária aguardando troponina.</p>"
+    }
+  ],
+  "drugs": [
+    [
+      "Ácido acetilsalicílico",
+      "Antiagregante plaquetário, inibidor COX-1",
+      "162–325 mg VO mastigável como ataque em SCA elegível; manutenção habitual 75–100 mg/dia",
+      "Ataque único; manutenção conforme estratégia",
+      "Alergia grave, sangramento ativo e suspeita de dissecção exigem avaliação."
+    ],
+    [
+      "Nitroglicerina",
+      "Nitrato vasodilatador",
+      "0,3–0,4 mg sublingual a cada 5 min, até 3 doses, se indicada e hemodinamicamente segura",
+      "Alívio agudo; reavaliar",
+      "Evitar hipotensão, suspeita de infarto de VD e uso recente de inibidor PDE5."
+    ]
+  ],
+  "notes": "Material educacional. Esquemas ilustrativos em adultos quando aplicáveis, salvo indicação explícita. Conferir diretriz integral, bula e protocolo local. Revisão clínica independente pendente.",
+  "references": [
+    {
+      "title": "ACC/AHA 2025 — Acute Coronary Syndromes",
+      "url": "https://professional.heart.org/en/science-news/2025-guideline-for-the-management-of-patients-with"
+    }
+  ],
+  "case": {
+    "title": "ECG na dor torácica e síndrome coronariana aguda — aplicação clínica",
+    "presentation": "Paciente com dor torácica opressiva e supradesnivelamento em derivações contíguas.",
+    "question": "Qual prioridade?",
+    "options": [
+      "Acionar fluxo de SCA com reperfusão conforme avaliação",
+      "Aguardar consulta eletiva",
+      "Prescrever antiácido apenas",
+      "Solicitar somente hemograma"
+    ],
+    "answer": 0,
+    "explanation": "A suspeita de oclusão coronariana demanda fluxo emergencial e avaliação imediata."
+  },
+  "flashcards": [
+    {
+      "id": "ecg-na-dor-toracica-e-sindrome-coronariana-aguda:f001",
+      "question": "Tempo ideal para ECG na SCA?",
+      "answer": "Até 10 minutos da apresentação."
+    },
+    {
+      "id": "ecg-na-dor-toracica-e-sindrome-coronariana-aguda:f002",
+      "question": "Troponina elevada é sempre infarto tipo 1?",
+      "answer": "Não."
+    },
+    {
+      "id": "ecg-na-dor-toracica-e-sindrome-coronariana-aguda:f003",
+      "question": "Oxigênio em normoxemia é rotina?",
+      "answer": "Não."
+    }
+  ],
+  "questions": [
+    {
+      "id": "ecg-na-dor-toracica-e-sindrome-coronariana-aguda:q001",
+      "stem": "ECG inicial normal exclui SCA?",
+      "options": [
+        "Sim",
+        "Não",
+        "Sim, se paciente jovem",
+        "Sim, se sem febre"
+      ],
+      "answer": 1,
+      "explanation": "Repetir ECG e troponina conforme probabilidade.",
+      "difficulty": "Fácil",
+      "review": "editorial",
+      "editorial": {
+        "level": "Fácil",
+        "stem": "ECG inicial normal exclui SCA?",
+        "options": [
+          "Sim",
+          "Não",
+          "Sim, se paciente jovem",
+          "Sim, se sem febre"
+        ],
+        "answer": 1,
+        "why": [
+          "Pode haver SCA sem alterações iniciais.",
+          "Repetir ECG e troponina conforme probabilidade.",
+          "Idade não exclui.",
+          "Febre não define SCA."
+        ],
+        "key": "ECG normal não exclui SCA.",
+        "ref": "ACC/AHA 2025 — Acute Coronary Syndromes",
+        "url": "https://professional.heart.org/en/science-news/2025-guideline-for-the-management-of-patients-with"
+      }
+    },
+    {
+      "id": "ecg-na-dor-toracica-e-sindrome-coronariana-aguda:q002",
+      "stem": "Troponina elevada isoladamente indica necessariamente infarto tipo 1?",
+      "options": [
+        "Sim",
+        "Não, é necessária interpretação clínica e de isquemia",
+        "Somente se mulher",
+        "Sempre indica TEP"
+      ],
+      "answer": 1,
+      "explanation": "Definição de infarto exige evidência de isquemia.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Troponina elevada isoladamente indica necessariamente infarto tipo 1?",
+        "options": [
+          "Sim",
+          "Não, é necessária interpretação clínica e de isquemia",
+          "Somente se mulher",
+          "Sempre indica TEP"
+        ],
+        "answer": 1,
+        "why": [
+          "Há outras causas de lesão miocárdica.",
+          "Definição de infarto exige evidência de isquemia.",
+          "Sexo não determina etiologia.",
+          "TEP é apenas um diferencial."
+        ],
+        "key": "Distinguir lesão de infarto.",
+        "ref": "ACC/AHA 2025 — Acute Coronary Syndromes",
+        "url": "https://professional.heart.org/en/science-news/2025-guideline-for-the-management-of-patients-with"
+      }
+    },
+    {
+      "id": "ecg-na-dor-toracica-e-sindrome-coronariana-aguda:q003",
+      "stem": "Dor típica e ECG compatível com STEMI. Qual conduta?",
+      "options": [
+        "Aguardar troponina para acionar reperfusão",
+        "Acionar estratégia de reperfusão urgente",
+        "Alta se dor melhorar",
+        "Somente RX"
+      ],
+      "answer": 1,
+      "explanation": "O contexto e ECG justificam reperfusão urgente.",
+      "difficulty": "Difícil",
+      "review": "editorial",
+      "editorial": {
+        "level": "Difícil",
+        "stem": "Dor típica e ECG compatível com STEMI. Qual conduta?",
+        "options": [
+          "Aguardar troponina para acionar reperfusão",
+          "Acionar estratégia de reperfusão urgente",
+          "Alta se dor melhorar",
+          "Somente RX"
+        ],
+        "answer": 1,
+        "why": [
+          "A espera pode atrasar tratamento.",
+          "O contexto e ECG justificam reperfusão urgente.",
+          "Melhora não exclui oclusão.",
+          "Não resolve a emergência."
+        ],
+        "key": "Tempo é miocárdio.",
+        "ref": "ACC/AHA 2025 — Acute Coronary Syndromes",
+        "url": "https://professional.heart.org/en/science-news/2025-guideline-for-the-management-of-patients-with"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "MedStudy Hub 3.3",
+    "reviewStatus": "independent-review-pending",
+    "acervoConsultado": false
+  }
+}

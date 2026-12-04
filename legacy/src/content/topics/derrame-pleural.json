@@ -1,0 +1,2147 @@
+{
+  "schemaVersion": 1,
+  "id": "derrame-pleural",
+  "legacyIndex": null,
+  "area": "Clínica Médica",
+  "specialty": "Pneumologia",
+  "title": "Derrame pleural",
+  "subtitle": "Fisiopatologia, semiologia, análise do líquido, etiologias e controle de foco — capítulo aprofundado",
+  "summary": [
+    [
+      "1. Conceito, objetivos e relevância clínica",
+      "Derrame pleural é uma síndrome, não uma etiologia. O excesso de líquido no espaço pleural compromete a mecânica respiratória em grau variável. O raciocínio começa por reconhecer o impacto ventilatório, depois determinar se há necessidade de amostragem e finalmente identificar a doença de base."
+    ],
+    [
+      "2. Anatomia, fisiologia e forças de Starling",
+      "A pleura visceral acompanha a superfície pulmonar; a parietal reveste a parede torácica, o diafragma e o mediastino. A camada líquida facilita o deslizamento. A pressão intrapleural resulta da interação das forças elásticas da caixa torácica e do pulmão; não é simplesmente produzida pelo líquido."
+    ],
+    [
+      "4. Epidemiologia contextual e anamnese",
+      "Insuficiência cardíaca, neoplasia, pneumonia, tuberculose e embolia pulmonar merecem consideração frequente. A distribuição varia conforme idade, prevalência local de TB, hospitalização e perfil do serviço. A probabilidade pré-teste é mais útil do que uma porcentagem universal."
+    ],
+    [
+      "5. Semiologia respiratória",
+      "A dispneia pode refletir restrição ventilatória, alteração diafragmática e doença pulmonar concomitante. Tosse seca e dor pleurítica são possíveis, mas sua ausência não exclui líquido. A velocidade de instalação e a reserva cardiopulmonar influenciam os sintomas."
+    ],
+    [
+      "6. Imagem e hemitórax opaco",
+      "Na radiografia em ortostase, apagamento costofrênico e contorno superior em menisco sugerem líquido livre. Em decúbito, a distribuição posterior pode produzir opacidade difusa. Grande derrame tende a deslocar o mediastino para o lado oposto; atelectasia obstrutiva tende a puxá-lo para o lado afetado. Doenças concomitantes podem neutralizar o desvio."
+    ],
+    [
+      "7. Quando investigar por toracocentese",
+      "Um derrame inexplicado, unilateral ou assimétrico, com febre, dor ou evolução discordante do diagnóstico presumido geralmente requer avaliação diagnóstica invasiva se houver janela segura. Na congestão típica bilateral com boa resposta ao tratamento, reavaliar antes de puncionar pode ser razoável. Persistência, sinais de infecção ou incerteza mudam essa decisão."
+    ],
+    [
+      "8. Critérios de Light: interpretação e cálculo",
+      "Compare amostras contemporâneas de sangue e líquido. Classifique como exsudato quando pelo menos um dos três critérios for positivo:"
+    ],
+    [
+      "9. Análise do líquido: bioquímica e aspecto",
+      "Solicite conforme indicação: proteína, LDH, celularidade diferencial, Gram e cultura, citologia e pH quando suspeita de infecção. Glicose, ADA, triglicerídeos, colesterol, amilase e hematócrito respondem a hipóteses específicas. O aspecto macroscópico orienta, mas não define a causa: líquido turvo pode conter células ou lipídios, e líquido sanguinolento não é sinônimo de hemotórax."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "1. Conceito, objetivos e relevância clínica",
+      "html": "<p>Derrame pleural é uma síndrome, não uma etiologia. O excesso de líquido no espaço pleural compromete a mecânica respiratória em grau variável. O raciocínio começa por reconhecer o impacto ventilatório, depois determinar se há necessidade de amostragem e finalmente identificar a doença de base.</p><p><b>Objetivos:</b> reconhecer padrões de exame físico e imagem, calcular a classificação bioquímica, avaliar risco de infecção e selecionar investigação dirigida. Em um paciente instável, estabilização e avaliação urgente precedem a investigação eletiva.</p><p class=\"small\"><b>Base:</b> Extensivo 2026, pp. 8–13; resumo 2026, pp. 8–11.</p>"
+    },
+    {
+      "title": "2. Anatomia, fisiologia e forças de Starling",
+      "html": "<p>A pleura visceral acompanha a superfície pulmonar; a parietal reveste a parede torácica, o diafragma e o mediastino. A camada líquida facilita o deslizamento. A pressão intrapleural resulta da interação das forças elásticas da caixa torácica e do pulmão; não é simplesmente produzida pelo líquido.</p><p>A filtração capilar depende do gradiente hidrostático e oncótico, da permeabilidade e da superfície disponível. A drenagem ocorre principalmente pelos linfáticos parietais. A pleura parietal é sensível à dor: irritação costal provoca dor ventilatório-dependente e irritação diafragmática central pode causar dor referida no ombro pelo nervo frênico.</p><p class=\"small\"><b>Base:</b> Extensivo 2026, pp. 8–13; síntese fisiológica autoral.</p>"
+    },
+    {
+      "title": "3. Mecanismos e principais causas",
+      "html": "<div class=\"table-wrap\"><table><thead><tr><th>Mecanismo</th><th>Exemplo</th><th>Interpretação</th></tr></thead><tbody><tr><td>Pressão hidrostática elevada</td><td>Insuficiência cardíaca</td><td>Filtração supera reabsorção; usualmente transudato</td></tr><tr><td>Pressão oncótica reduzida</td><td>Síndrome nefrótica</td><td>Menor retenção de líquido intravascular</td></tr><tr><td>Permeabilidade aumentada</td><td>Pneumonia, pleurite</td><td>Proteínas e células atravessam a barreira</td></tr><tr><td>Obstrução linfática</td><td>Neoplasia</td><td>Redução da depuração do líquido</td></tr><tr><td>Comunicação ou lesão de ductos</td><td>Hidrotórax hepático, quilotórax</td><td>Passagem de fluido de outro compartimento</td></tr></tbody></table></div><p>O mecanismo não é necessariamente único. Uma pessoa com insuficiência cardíaca também pode apresentar pneumonia ou câncer; não atribuir automaticamente todo derrame à comorbidade conhecida.</p><p class=\"small\"><b>Base:</b> Extensivo 2026, pp. 10–12; ERS, derrames benignos.</p>"
+    },
+    {
+      "title": "4. Epidemiologia contextual e anamnese",
+      "html": "<p>Insuficiência cardíaca, neoplasia, pneumonia, tuberculose e embolia pulmonar merecem consideração frequente. A distribuição varia conforme idade, prevalência local de TB, hospitalização e perfil do serviço. A probabilidade pré-teste é mais útil do que uma porcentagem universal.</p><ul><li>Ortopneia, edema e ganho ponderal orientam congestão.</li><li>Febre, expectoração e quadro agudo orientam infecção; emagrecimento e evolução prolongada sugerem TB ou malignidade.</li><li>Dispneia abrupta, dor pleurítica e fatores trombóticos exigem considerar embolia.</li><li>Cirurgia torácica recente ou trauma orientam causas iatrogênicas, hemotórax e quilotórax.</li></ul><p class=\"small\"><b>Base:</b> Resumo 2026, pp. 28–35; ERS; raciocínio clínico autoral.</p>"
+    },
+    {
+      "title": "5. Semiologia respiratória",
+      "html": "<p>A dispneia pode refletir restrição ventilatória, alteração diafragmática e doença pulmonar concomitante. Tosse seca e dor pleurítica são possíveis, mas sua ausência não exclui líquido. A velocidade de instalação e a reserva cardiopulmonar influenciam os sintomas.</p><p>O conjunto macicez, frêmito reduzido e murmúrio vesicular reduzido favorece derrame. Na consolidação, o frêmito pode aumentar; no pneumotórax, a percussão tende à hipersonoridade. Examine expansibilidade e simetria, frequência respiratória, oximetria, perfusão e sinais de congestão. Derrames pequenos podem não alterar o exame.</p><p class=\"small\"><b>Base:</b> Resumo 2026, pp. 10–12; extensivo 2026, pp. 12–13.</p>"
+    },
+    {
+      "title": "6. Imagem e hemitórax opaco",
+      "html": "<p>Na radiografia em ortostase, apagamento costofrênico e contorno superior em menisco sugerem líquido livre. Em decúbito, a distribuição posterior pode produzir opacidade difusa. Grande derrame tende a deslocar o mediastino para o lado oposto; atelectasia obstrutiva tende a puxá-lo para o lado afetado. Doenças concomitantes podem neutralizar o desvio.</p><p>O ultrassom detecta líquido, distingue coleções livres e complexas, identifica septos e orienta a escolha de uma janela de punção. A TC contrastada investiga pleura, parênquima, linfonodos e complicações, mas não exclui câncer por si só. Ausência de septos não descarta infecção.</p><p class=\"small\"><b>Base:</b> Resumo 2026, pp. 13–16; AAFP 2023; BTS 2023.</p>"
+    },
+    {
+      "title": "7. Quando investigar por toracocentese",
+      "html": "<p>Um derrame inexplicado, unilateral ou assimétrico, com febre, dor ou evolução discordante do diagnóstico presumido geralmente requer avaliação diagnóstica invasiva se houver janela segura. Na congestão típica bilateral com boa resposta ao tratamento, reavaliar antes de puncionar pode ser razoável. Persistência, sinais de infecção ou incerteza mudam essa decisão.</p><p>A indicação terapêutica é aliviar dispneia atribuível ao líquido. Punção deve ser planejada por profissional treinado, guiada por ultrassom, com revisão de anticoagulação, risco de sangramento, consentimento e condições de monitorização. Não realizar sem acesso seguro. Aqui o foco é reconhecer indicação, não ensinar procedimento autônomo.</p><p class=\"small\"><b>Base:</b> Resumo 2026, pp. 24–27; BTS — procedimentos 2023.</p>"
+    },
+    {
+      "title": "8. Critérios de Light: interpretação e cálculo",
+      "html": "<p>Compare amostras contemporâneas de sangue e líquido. Classifique como exsudato quando pelo menos um dos três critérios for positivo:</p><ul><li>Proteína pleural/proteína sérica &gt; 0,5.</li><li>LDH pleural/LDH sérico &gt; 0,6.</li><li>LDH pleural &gt; dois terços do limite superior de normalidade do LDH sérico do laboratório.</li></ul><p><b>Exemplo autoral:</b> proteína pleural 2,8 e sérica 6,4 g/dL (0,44); LDH pleural 180 e sérico 250 U/L (0,72); limite superior 240 U/L (dois terços = 160). Dois critérios positivos: exsudato. Isso não informa se é maligno, infeccioso ou outra causa.</p><p>Em congestão tratada com diurético, o gradiente soro–pleura de albumina acima de 1,2 g/dL pode favorecer transudato quando o contexto é compatível; não elimina investigação de hipóteses concorrentes. O gradiente de proteína acima de 3,1 g/dL é outra pista.</p><p class=\"small\"><b>Base:</b> Resumo 2026, pp. 17–19; AAFP 2023; ERS.</p>"
+    },
+    {
+      "title": "9. Análise do líquido: bioquímica e aspecto",
+      "html": "<p>Solicite conforme indicação: proteína, LDH, celularidade diferencial, Gram e cultura, citologia e pH quando suspeita de infecção. Glicose, ADA, triglicerídeos, colesterol, amilase e hematócrito respondem a hipóteses específicas. O aspecto macroscópico orienta, mas não define a causa: líquido turvo pode conter células ou lipídios, e líquido sanguinolento não é sinônimo de hemotórax.</p><p>Glicose muito baixa e acidificação podem refletir metabolismo celular e dificuldade de transporte através da pleura. Isso ocorre em infecção, artrite reumatoide e algumas neoplasias; interpretar no contexto. Neutrófilos predominam frequentemente em processos agudos; linfócitos orientam investigação de TB, neoplasia e outras causas crônicas.</p><p class=\"small\"><b>Base:</b> Resumo 2026, pp. 17–23; AAFP 2023.</p>"
+    },
+    {
+      "title": "10. Parapneumônico, empiema e critérios de drenagem",
+      "html": "<p>Inflamação inicial pode gerar líquido estéril. Invasão bacteriana e deposição de fibrina favorecem loculação; organização posterior pode aprisionar o pulmão. A decisão terapêutica depende da infecção e da anatomia, não apenas da denominação da fase.</p><div class=\"table-wrap\"><table><thead><tr><th>Achado na suspeita de infecção</th><th>Conduta educacional (BTS 2023)</th></tr></thead><tbody><tr><td>Pus ou microbiologia convincente</td><td>Antibiótico e controle de foco; avaliar drenagem</td></tr><tr><td>pH ≤ 7,20</td><td>Alto risco: drenar se acesso seguro</td></tr><tr><td>7,20 &lt; pH &lt; 7,40</td><td>Integrar LDH &gt; 900 U/L, febre, septos, volume e glicose baixa</td></tr><tr><td>pH ≥ 7,40</td><td>Baixo risco bioquímico: sem indicação imediata por pH isolado; reavaliar</td></tr></tbody></table></div><p>Colher pH rapidamente em condições adequadas de gasometria; anestésico local e atraso podem distorcer resultados. Se não houver pH confiável, a glicose e o contexto podem orientar. Não atrasar antibiótico em doença grave para obter amostra.</p><p class=\"small\"><b>Base:</b> Resumo 2026, pp. 29–31; atualização BTS 2023; ERS 2025/2026.</p>"
+    },
+    {
+      "title": "11. Controle de foco e antibióticos",
+      "html": "<p>Infecção pleural exige antimicrobiano sistêmico escolhido segundo aquisição comunitária ou hospitalar, exposição prévia, alergias, função orgânica e resistência local. Cobrir anaeróbios quando apropriado. Na aquisição hospitalar, avaliar Gram-negativos resistentes e MRSA. Culturas permitem ajuste; uma cultura negativa não elimina infecção.</p><p>Antibióticos não substituem drenagem quando há coleção infectada que necessita controle de foco. A duração costuma ser de semanas e depende da resposta, não de um prazo universal. A persistência de coleção após drenagem adequada requer reavaliação do dreno, imagem, equipe especializada e eventual terapia intrapleural combinada ou cirurgia.</p><p>Exemplos de doses na tabela são para adultos, em condições selecionadas, não constituem prescrição pronta.</p><p class=\"small\"><b>Base:</b> Resumo 2026, pp. 30–31; BTS 2023; ERS — infecção pleural; ICMR.</p>"
+    },
+    {
+      "title": "12. Tuberculose pleural",
+      "html": "<p>Considerar TB em exsudato linfocitário com sintomas constitucionais, exposição ou epidemiologia compatível. ADA elevado apoia a hipótese, mas não prova TB; empiema e doenças inflamatórias também podem elevar ADA. A fase inicial pode ser neutrofílica.</p><p>O líquido frequentemente tem baixa carga bacilar. Cultura, amostras respiratórias e investigação histológica/microbiológica de tecido podem esclarecer o diagnóstico. Granuloma não é exclusivo de TB. Avalie possível doença pulmonar concomitante, HIV, resistência e necessidade de medidas de vigilância. Para TB pleural sensível em adultos, o esquema básico brasileiro usual é 2RHZE/4RH, não quatro drogas durante seis meses. Consulte o capítulo Tuberculose para doses por peso, interações e monitorização.</p><p class=\"small\"><b>Base:</b> Resumo 2026, pp. 31–32; Ministério da Saúde — tratamento e Linhas de Cuidado.</p>"
+    },
+    {
+      "title": "13. Derrame maligno",
+      "html": "<p>Suspeitar diante de derrame recorrente, unilateral, perda ponderal, neoplasia conhecida ou alterações pleurais na imagem. Citologia positiva pode estabelecer a origem; resultado negativo não exclui malignidade, particularmente em tumores de baixo rendimento citológico. A necessidade de biópsia guiada ou toracoscopia é discutida com especialista.</p><p>O objetivo do manejo de derrame maligno sintomático recorrente inclui alívio sustentado e qualidade de vida. Considere capacidade de reexpansão pulmonar, prognóstico, preferência do paciente e opções como cateter pleural de permanência ou pleurodese. Pulmão não expansível muda a escolha terapêutica.</p><p class=\"small\"><b>Base:</b> Resumo 2026, pp. 31–32; BTS 2023.</p>"
+    },
+    {
+      "title": "14. Quilotórax, pseudoquilotórax e hemotórax",
+      "html": "<p>Quilotórax decorre de extravasamento de linfa, por lesão ou obstrução linfática. Triglicerídeos pleurais acima de 110 mg/dL favorecem o diagnóstico; quilomícrons confirmam quando necessário. Nem todo quilo é leitoso, sobretudo em jejum. Pseudoquilotórax costuma acompanhar derrames crônicos ricos em colesterol, como TB antiga ou artrite reumatoide.</p><p>Hemotórax clássico corresponde a hematócrito pleural de pelo menos metade do periférico; diluição pode reduzir essa razão. Em trauma e instabilidade, avaliação urgente é essencial. Perdas de quilo persistentes podem comprometer nutrição e imunidade; manejo dietético e intervencionista é especializado e dirigido à causa.</p><p class=\"small\"><b>Base:</b> Extensivo 2026, pp. 11–12; resumo 2026, pp. 32–34; AAFP 2023.</p>"
+    },
+    {
+      "title": "15. Outras etiologias e diagnósticos diferenciais",
+      "html": "<p>Embolia pulmonar pode gerar derrame pequeno acompanhado de dispneia e dor súbitas; o diagnóstico depende de probabilidade clínica e testes próprios para embolia, não do líquido. Na artrite reumatoide, glicose e pH muito baixos podem imitar infecção. Em pancreatite ou fístula pancreatopleural, amilase elevada orienta investigação; ruptura esofágica é outra possibilidade grave.</p><p>No hidrotórax hepático, o líquido pode passar por defeitos diafragmáticos mesmo quando a ascite não é evidente. A insuficiência cardíaca e doenças renais requerem manejo da causa de base, não antibiótico automático. Distinguir derrame de consolidação, atelectasia, elevação diafragmática e pneumotórax pela integração clínica e radiológica.</p><p class=\"small\"><b>Base:</b> Resumo 2026, pp. 28–35; ERS.</p>"
+    },
+    {
+      "title": "16. Segurança dos procedimentos e complicações",
+      "html": "<p>Toracocentese pode causar pneumotórax, sangramento, dor, reação vasovagal e, raramente, edema de reexpansão. A orientação ultrassonográfica e a avaliação da janela reduzem riscos. Para alívio, remoção lenta e monitorizada, em geral sem ultrapassar 1,5 L em uma sessão; interromper antes se dor, tosse persistente, desconforto ou dispneia surgirem.</p><p>Suspeita de edema de reexpansão exige parar a drenagem, avaliação urgente, oxigenação e suporte conforme gravidade. Não assumir que diuréticos e vasodilatadores sejam tratamento obrigatório; individualizar. Biópsias e procedimentos avançados dependem de competência, indicação e infraestrutura apropriadas.</p><p class=\"small\"><b>Base:</b> Resumo 2026, pp. 24–27; atualização BTS — procedimentos 2023.</p>"
+    },
+    {
+      "title": "17. Algoritmo de raciocínio e acompanhamento",
+      "html": "<ol><li>Avaliar gravidade, oximetria, hemodinâmica e possibilidade de sepse.</li><li>Confirmar líquido e distribuição por imagem; levantar hipóteses etiológicas.</li><li>Definir necessidade de amostra com ultrassom e equipe treinada.</li><li>Interpretar Light; considerar pseudoexsudato se congestão tratada.</li><li>Se infecção, decidir controle de foco e cobertura antimicrobiana.</li><li>Se exsudato inexplicado, investigar TB, neoplasia e demais hipóteses conforme contexto.</li><li>Reavaliar dispneia, febre, exames e imagem; encaminhar se persistência, recorrência ou causa indeterminada.</li></ol><p>O prognóstico acompanha a etiologia, a reserva fisiológica, a velocidade de diagnóstico e o sucesso do tratamento. Um derrame pequeno não exclui doença grave.</p><p class=\"small\"><b>Base:</b> Síntese autoral integrando resumo 2026, BTS 2023 e ERS.</p>"
+    },
+    {
+      "title": "18. Revisão para residência e auditoria de evidências",
+      "html": "<p><b>Pontos de prova:</b> um critério de Light positivo basta; diurético pode gerar pseudoexsudato; pH baixo em suspeita infecciosa muda a decisão de drenagem; ADA elevado deve ser interpretado junto à celularidade; citologia negativa não exclui câncer; ultrassom é central para segurança.</p><p><b>Divergências revisadas:</b> o resumo apresenta cortes clássicos de LDH e glicose para infecção. A atualização BTS explicita risco intermediário com pH entre 7,20 e 7,40. A associação tPA/DNase substitui a ideia genérica de fibrinolítico isolado. No edema de reexpansão, suporte e avaliação imediata são essenciais; diuréticos não são regra. A TB sensível tem fase intensiva e manutenção distintas.</p><p><b>Limites da revisão:</b> leitura textual das seções centrais do resumo e das páginas iniciais do extensivo; não houve leitura integral do livro extensivo, videoaulas ou imagens. Atualização direcionada, não revisão sistemática nem validação clínica independente. Revisado editorialmente em 03/12/2026.</p><p class=\"small\"><b>Base:</b> Acervo consultado; BTS 2023; ERS; Ministério da Saúde.</p>"
+    }
+  ],
+  "drugs": [
+    [
+      "Ceftriaxona",
+      "Cefalosporina de 3ª geração",
+      "Exemplo adulto: 2 g IV a cada 24 h; associar cobertura anaeróbia conforme protocolo",
+      "Individualizada; infecção pleural geralmente semanas",
+      "ICMR; alergia a betalactâmicos, função hepatorrenal e eventos biliares; ajustar à cultura. Não cobre MRSA nem Pseudomonas."
+    ],
+    [
+      "Metronidazol",
+      "Nitroimidazol; anaeróbios",
+      "Via IV ou VO conforme estabilidade; dose e intervalo devem seguir protocolo local e função hepática",
+      "Conforme resposta e controle do foco",
+      "Associação quando necessário; vigiar neuropatia, intolerância GI e interação com varfarina. Posologia numérica não auditada nesta etapa."
+    ],
+    [
+      "Alteplase + dornase alfa",
+      "Fibrinolítico + DNase",
+      "10 mg + 5 mg intrapleurais, cada um 2 vezes/dia",
+      "3 dias, conforme equipe especializada",
+      "BTS 2023: coleção residual após drenagem; risco hemorrágico, consentimento e revisão de anticoagulação. Não uso isolado nem IV para esta indicação."
+    ],
+    [
+      "RHZE / RH",
+      "Antituberculosos combinados",
+      "VO diária por faixa de peso — consultar capítulo Tuberculose",
+      "2 meses RHZE + 4 meses RH (forma sensível usual)",
+      "MS; monitorar toxicidade hepática, visão (E), interações (R) e adesão. Resistência exige protocolo específico."
+    ]
+  ],
+  "notes": "Revisão editorial 03/12/2026. Base do Drive: resumo 2026 (seções centrais até p. 37) e extensivo 2026 (pp. 6–13). Comparação dirigida BTS/ERS/MS. Livro completo e recursos audiovisuais não integralmente analisados. Conteúdo educacional; revisão clínica independente pendente. Doses e procedimentos exigem protocolo local e supervisão.",
+  "references": [
+    {
+      "title": "BTS — Pleural disease, 2023",
+      "url": "https://thorax.bmj.com/content/78/Suppl_3/s1"
+    },
+    {
+      "title": "BTS — Procedimentos pleurais, 2023",
+      "url": "https://thorax.bmj.com/content/78/Suppl_3/s43"
+    },
+    {
+      "title": "AAFP — Pleural Effusion: Diagnostic Approach in Adults, 2023",
+      "url": "https://www.aafp.org/afp/2023/1100/pleural-effusion"
+    },
+    {
+      "title": "ERS — Benign pleural effusions in adults",
+      "url": "https://publications.ersnet.org/lookup/doi/10.1183/13993003.02307-2023"
+    },
+    {
+      "title": "ERS — What is new in pleural infections?",
+      "url": "https://publications.ersnet.org/content/breathe/22/1/250038"
+    },
+    {
+      "title": "Ministério da Saúde — Tratamento da tuberculose",
+      "url": "https://www.gov.br/aids/pt-br/assuntos/tuberculose/tratamento"
+    },
+    {
+      "title": "Ricardo Siufi — Derrame pleural, Curso Extensivo 2026 (pp. 6–13, leitura parcial)",
+      "url": "https://drive.google.com/file/d/1gYRLTx2UVEEfKRAqp5xMv6U-cLSH3ntR/view"
+    },
+    {
+      "title": "Philippe Colares — Derrame pleural, Resumo Estratégico 2026 (pp. 13–37 nesta etapa; pp. iniciais na etapa anterior)",
+      "url": "https://drive.google.com/file/d/1eaEz_SztQ-5C47GMWfPyQgnuJO7Gqko3/view"
+    },
+    {
+      "title": "ICMR — Antimicrobial guidelines, parapneumonic effusion/empyema",
+      "url": "https://amrtg.icmr.org.in/section-info/12/7"
+    },
+    {
+      "title": "Ministério da Saúde — Linhas de Cuidado: planejamento terapêutico",
+      "url": "https://linhasdecuidado.saude.gov.br/portal/hiv/unidade-de-atencao-primaria/planejamento-terapeutico/"
+    }
+  ],
+  "case": {
+    "title": "Infecção pleural",
+    "presentation": "Homem de 62 anos com pneumonia, febre persistente, derrame septado e pH pleural 7,12.",
+    "question": "Qual estratégia é prioritária?",
+    "options": [
+      "Antibiótico e controle de foco com drenagem segura",
+      "Apenas antitussígeno",
+      "Alta imediata",
+      "Repetir radiografia em seis meses"
+    ],
+    "answer": 0,
+    "explanation": "O conjunto sugere infecção pleural complicada e necessidade de avaliação urgente para drenagem."
+  },
+  "flashcards": [
+    {
+      "id": "derrame-pleural:f001",
+      "question": "Quantos critérios de Light precisam ser positivos?",
+      "answer": "Um."
+    },
+    {
+      "id": "derrame-pleural:f002",
+      "question": "Qual pH indica alto risco de infecção pleural complicada?",
+      "answer": "≤7,20 no contexto clínico apropriado."
+    },
+    {
+      "id": "derrame-pleural:f003",
+      "question": "Qual exame orienta punção?",
+      "answer": "Ultrassom torácico."
+    },
+    {
+      "id": "derrame-pleural:f004",
+      "question": "Citologia negativa exclui câncer?",
+      "answer": "Não."
+    },
+    {
+      "id": "derrame-pleural:f005",
+      "question": "Pus pleural indica o quê?",
+      "answer": "Empiema."
+    },
+    {
+      "id": "derrame-pleural:f006",
+      "question": "Quais são os três critérios de Light?",
+      "answer": "Razões proteína >0,5 e LDH >0,6; LDH pleural >2/3 do limite sérico normal."
+    },
+    {
+      "id": "derrame-pleural:f007",
+      "question": "Gradiente de albumina que favorece pseudoexsudato?",
+      "answer": "Soro − pleura >1,2 g/dL, em contexto compatível."
+    },
+    {
+      "id": "derrame-pleural:f008",
+      "question": "pH 7,30 na suspeita de infecção: próximo raciocínio?",
+      "answer": "Integrar LDH, glicose, febre, volume e septos."
+    },
+    {
+      "id": "derrame-pleural:f009",
+      "question": "Qual o limite usual de drenagem em uma sessão?",
+      "answer": "Até 1,5 L em geral, interrompendo antes se sintomas."
+    },
+    {
+      "id": "derrame-pleural:f010",
+      "question": "Qual achado lipídico confirma quilo?",
+      "answer": "Quilomícrons pleurais."
+    },
+    {
+      "id": "derrame-pleural:f011",
+      "question": "ADA alto confirma TB?",
+      "answer": "Não; interpretar com celularidade e epidemiologia, e buscar confirmação."
+    },
+    {
+      "id": "derrame-pleural:f012",
+      "question": "Qual mecanismo no hidrotórax hepático?",
+      "answer": "Passagem de ascite para pleura por comunicação diafragmática."
+    },
+    {
+      "id": "derrame-pleural:f013",
+      "question": "Qual a combinação intrapleural adjuvante?",
+      "answer": "Alteplase + dornase alfa em casos selecionados."
+    },
+    {
+      "id": "derrame-pleural:f014",
+      "question": "Citologia negativa e suspeita persistente?",
+      "answer": "Prosseguir investigação, incluindo biópsia conforme indicação."
+    },
+    {
+      "id": "derrame-pleural:f015",
+      "question": "Qual mecanismo da dor pleurítica?",
+      "answer": "Irritação da pleura parietal sensível à dor."
+    },
+    {
+      "id": "derrame-pleural:f016",
+      "question": "Qual esquema usual da TB pleural sensível?",
+      "answer": "2RHZE/4RH, conforme protocolo brasileiro."
+    },
+    {
+      "id": "derrame-pleural:f017",
+      "question": "Desvio mediastinal para o lado opaco sugere?",
+      "answer": "Perda de volume, como atelectasia; integrar outros achados."
+    }
+  ],
+  "questions": [
+    {
+      "id": "derrame-pleural:q001",
+      "stem": "Qual conjunto semiológico sugere derrame pleural volumoso?",
+      "options": [
+        "Macicez e redução do frêmito",
+        "Hipersonoridade e frêmito aumentado",
+        "Sibilos difusos isolados",
+        "Estridor inspiratório"
+      ],
+      "answer": 0,
+      "explanation": "Líquido atenua transmissão de vibrações e gera macicez.",
+      "difficulty": "Fácil",
+      "review": "editorial",
+      "editorial": {
+        "level": "Fácil",
+        "stem": "Qual conjunto semiológico sugere derrame pleural volumoso?",
+        "options": [
+          "Macicez e redução do frêmito",
+          "Hipersonoridade e frêmito aumentado",
+          "Sibilos difusos isolados",
+          "Estridor inspiratório"
+        ],
+        "answer": 0,
+        "why": [
+          "Líquido atenua transmissão de vibrações e gera macicez.",
+          "Hipersonoridade sugere ar; frêmito não aumenta tipicamente.",
+          "Sugere obstrução de vias aéreas.",
+          "Sugere obstrução alta."
+        ],
+        "key": "Relacionar exame físico à ocupação pleural.",
+        "ref": "Estratégia Med — Derrame Pleural, resumo 2026 (trechos consultados)",
+        "url": "https://drive.google.com/file/d/1eaEz_SztQ-5C47GMWfPyQgnuJO7Gqko3/view"
+      }
+    },
+    {
+      "id": "derrame-pleural:q002",
+      "stem": "Proteína pleural 4 g/dL e sérica 6 g/dL. Qual classificação pelo critério de Light?",
+      "options": [
+        "Transudato obrigatório",
+        "Exsudato",
+        "Hemotórax confirmado",
+        "Quilotórax confirmado"
+      ],
+      "answer": 1,
+      "explanation": "Basta um critério positivo.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Proteína pleural 4 g/dL e sérica 6 g/dL. Qual classificação pelo critério de Light?",
+        "options": [
+          "Transudato obrigatório",
+          "Exsudato",
+          "Hemotórax confirmado",
+          "Quilotórax confirmado"
+        ],
+        "answer": 1,
+        "why": [
+          "A razão 0,67 excede 0,5.",
+          "Basta um critério positivo.",
+          "Exige avaliação de hematócrito.",
+          "Exige avaliação de lipídios."
+        ],
+        "key": "Um critério positivo é suficiente.",
+        "ref": "BTS guideline for pleural disease (2023)",
+        "url": "https://doi.org/10.1136/thorax-2022-219784"
+      }
+    },
+    {
+      "id": "derrame-pleural:q003",
+      "stem": "Qual recurso deve orientar uma toracocentese?",
+      "options": [
+        "ECG",
+        "Espirometria",
+        "Ultrassonografia torácica",
+        "Teste ergométrico"
+      ],
+      "answer": 2,
+      "explanation": "Localiza janela e reduz risco de punção.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Qual recurso deve orientar uma toracocentese?",
+        "options": [
+          "ECG",
+          "Espirometria",
+          "Ultrassonografia torácica",
+          "Teste ergométrico"
+        ],
+        "answer": 2,
+        "why": [
+          "Não localiza líquido.",
+          "Mede função pulmonar.",
+          "Localiza janela e reduz risco de punção.",
+          "Não orienta procedimento."
+        ],
+        "key": "Segurança por imagem.",
+        "ref": "BTS guideline for pleural disease (2023)",
+        "url": "https://doi.org/10.1136/thorax-2022-219784"
+      }
+    },
+    {
+      "id": "derrame-pleural:q004",
+      "stem": "Pneumonia com líquido pleural não purulento, pH 7,10 e coleção acessível. Qual conduta?",
+      "options": [
+        "Apenas observar",
+        "Alta sem antibiótico",
+        "Corticoide isolado",
+        "Antibiótico e avaliar drenagem imediata"
+      ],
+      "answer": 3,
+      "explanation": "Drenagem é indicada quando segura.",
+      "difficulty": "Difícil",
+      "review": "editorial",
+      "editorial": {
+        "level": "Difícil",
+        "stem": "Pneumonia com líquido pleural não purulento, pH 7,10 e coleção acessível. Qual conduta?",
+        "options": [
+          "Apenas observar",
+          "Alta sem antibiótico",
+          "Corticoide isolado",
+          "Antibiótico e avaliar drenagem imediata"
+        ],
+        "answer": 3,
+        "why": [
+          "pH baixo sinaliza alto risco.",
+          "Infecção complicada exige controle de foco.",
+          "Não trata coleção infectada.",
+          "Drenagem é indicada quando segura."
+        ],
+        "key": "pH ≤7,20 em contexto infeccioso.",
+        "ref": "BTS guideline for pleural disease (2023)",
+        "url": "https://doi.org/10.1136/thorax-2022-219784"
+      }
+    },
+    {
+      "id": "derrame-pleural:q005",
+      "stem": "Paciente com insuficiência cardíaca em diurético, derrame bilateral e Light positivo. Qual interpretação?",
+      "options": [
+        "Neoplasia comprovada",
+        "Considerar pseudoexsudato e contexto clínico",
+        "TB obrigatória",
+        "Suspender investigação de qualquer causa"
+      ],
+      "answer": 1,
+      "explanation": "Diurese concentra proteínas e LDH.",
+      "difficulty": "Avançado",
+      "review": "editorial",
+      "editorial": {
+        "level": "Avançado",
+        "stem": "Paciente com insuficiência cardíaca em diurético, derrame bilateral e Light positivo. Qual interpretação?",
+        "options": [
+          "Neoplasia comprovada",
+          "Considerar pseudoexsudato e contexto clínico",
+          "TB obrigatória",
+          "Suspender investigação de qualquer causa"
+        ],
+        "answer": 1,
+        "why": [
+          "Light não define etiologia.",
+          "Diurese concentra proteínas e LDH.",
+          "Não há confirmação microbiológica.",
+          "Achados atípicos ainda merecem avaliação."
+        ],
+        "key": "Interpretar bioquímica junto à clínica.",
+        "ref": "BTS guideline for pleural disease (2023)",
+        "url": "https://doi.org/10.1136/thorax-2022-219784"
+      }
+    },
+    {
+      "id": "derrame-pleural:q006",
+      "stem": "Citologia pleural negativa com espessamento nodular persistente. Qual próximo princípio?",
+      "options": [
+        "Excluir câncer",
+        "Repetir antibiótico indefinidamente",
+        "Prosseguir investigação especializada, inclusive biópsia quando indicada",
+        "Considerar cura"
+      ],
+      "answer": 2,
+      "explanation": "Histologia pode esclarecer a causa.",
+      "difficulty": "Difícil",
+      "review": "editorial",
+      "editorial": {
+        "level": "Difícil",
+        "stem": "Citologia pleural negativa com espessamento nodular persistente. Qual próximo princípio?",
+        "options": [
+          "Excluir câncer",
+          "Repetir antibiótico indefinidamente",
+          "Prosseguir investigação especializada, inclusive biópsia quando indicada",
+          "Considerar cura"
+        ],
+        "answer": 2,
+        "why": [
+          "Sensibilidade da citologia é limitada.",
+          "Não resolve suspeita neoplásica.",
+          "Histologia pode esclarecer a causa.",
+          "Negatividade não equivale a cura."
+        ],
+        "key": "Citologia negativa não encerra investigação.",
+        "ref": "BTS guideline for pleural disease (2023)",
+        "url": "https://doi.org/10.1136/thorax-2022-219784"
+      }
+    },
+    {
+      "id": "derrame-pleural:q007",
+      "stem": "Qual estrutura desempenha papel central na drenagem do líquido pleural?",
+      "options": [
+        "Alvéolos",
+        "Linfonodos intrabrônquicos isoladamente",
+        "Linfáticos da pleura parietal",
+        "Válvula mitral"
+      ],
+      "answer": 2,
+      "explanation": "Os estomas parietais comunicam o espaço pleural com linfáticos.",
+      "difficulty": "Fácil",
+      "review": "editorial",
+      "editorial": {
+        "level": "Fácil",
+        "stem": "Qual estrutura desempenha papel central na drenagem do líquido pleural?",
+        "options": [
+          "Alvéolos",
+          "Linfonodos intrabrônquicos isoladamente",
+          "Linfáticos da pleura parietal",
+          "Válvula mitral"
+        ],
+        "answer": 2,
+        "why": [
+          "Alvéolos são unidades de troca gasosa.",
+          "Não constituem a principal via de saída do espaço pleural.",
+          "Os estomas parietais comunicam o espaço pleural com linfáticos.",
+          "A válvula influencia hemodinâmica, não drena o espaço pleural."
+        ],
+        "key": "Anatomia funcional",
+        "ref": "Ricardo Siufi — Derrame pleural, Curso Extensivo 2026 (pp. 6–13, leitura parcial)",
+        "url": "https://drive.google.com/file/d/1gYRLTx2UVEEfKRAqp5xMv6U-cLSH3ntR/view"
+      }
+    },
+    {
+      "id": "derrame-pleural:q008",
+      "stem": "Em uma síndrome nefrótica com hipoalbuminemia, qual mecanismo contribui para o derrame?",
+      "options": [
+        "Redução da pressão oncótica plasmática",
+        "Ruptura obrigatória do ducto torácico",
+        "Aumento obrigatório da pressão oncótica",
+        "Formação inevitável de pus"
+      ],
+      "answer": 0,
+      "explanation": "A menor retenção oncótica favorece filtração.",
+      "difficulty": "Fácil",
+      "review": "editorial",
+      "editorial": {
+        "level": "Fácil",
+        "stem": "Em uma síndrome nefrótica com hipoalbuminemia, qual mecanismo contribui para o derrame?",
+        "options": [
+          "Redução da pressão oncótica plasmática",
+          "Ruptura obrigatória do ducto torácico",
+          "Aumento obrigatório da pressão oncótica",
+          "Formação inevitável de pus"
+        ],
+        "answer": 0,
+        "why": [
+          "A menor retenção oncótica favorece filtração.",
+          "Quilotórax tem mecanismo distinto.",
+          "O mecanismo é redução, não aumento.",
+          "Pus indica infecção pleural, não hipoalbuminemia."
+        ],
+        "key": "Forças de Starling",
+        "ref": "Ricardo Siufi — Derrame pleural, Curso Extensivo 2026 (pp. 6–13, leitura parcial)",
+        "url": "https://drive.google.com/file/d/1gYRLTx2UVEEfKRAqp5xMv6U-cLSH3ntR/view"
+      }
+    },
+    {
+      "id": "derrame-pleural:q009",
+      "stem": "Radiografia mostra hemitórax opaco com redução do volume e traqueia desviada para o mesmo lado. Qual hipótese é favorecida?",
+      "options": [
+        "Grande derrame livre isolado",
+        "Pneumotórax hipertensivo",
+        "Hiperventilação",
+        "Atelectasia obstrutiva"
+      ],
+      "answer": 3,
+      "explanation": "Perda de volume traciona o mediastino para o lado afetado.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Radiografia mostra hemitórax opaco com redução do volume e traqueia desviada para o mesmo lado. Qual hipótese é favorecida?",
+        "options": [
+          "Grande derrame livre isolado",
+          "Pneumotórax hipertensivo",
+          "Hiperventilação",
+          "Atelectasia obstrutiva"
+        ],
+        "answer": 3,
+        "why": [
+          "Grande derrame tende a ocupar volume.",
+          "Pneumotórax hipertensivo tende a hipertransparência e desvio contralateral.",
+          "Não explica perda de volume focal.",
+          "Perda de volume traciona o mediastino para o lado afetado."
+        ],
+        "key": "Hemitorax opaco",
+        "ref": "Philippe Colares — Derrame pleural, Resumo Estratégico 2026 (pp. 13–37 nesta etapa; pp. iniciais na etapa anterior)",
+        "url": "https://drive.google.com/file/d/1eaEz_SztQ-5C47GMWfPyQgnuJO7Gqko3/view"
+      }
+    },
+    {
+      "id": "derrame-pleural:q010",
+      "stem": "Proteína pleural 2,8 g/dL, sérica 6,4; LDH pleural 180, sérico 250; limite superior normal 240 U/L. Qual interpretação?",
+      "options": [
+        "Transudato porque proteína é inferior a 0,5",
+        "Exsudato por dois critérios de LDH",
+        "Hemotórax pelo LDH",
+        "Todos os critérios são negativos"
+      ],
+      "answer": 1,
+      "explanation": "180/250 = 0,72 e 180 > 160; dois critérios positivos.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Proteína pleural 2,8 g/dL, sérica 6,4; LDH pleural 180, sérico 250; limite superior normal 240 U/L. Qual interpretação?",
+        "options": [
+          "Transudato porque proteína é inferior a 0,5",
+          "Exsudato por dois critérios de LDH",
+          "Hemotórax pelo LDH",
+          "Todos os critérios são negativos"
+        ],
+        "answer": 1,
+        "why": [
+          "A proteína negativa não invalida os outros critérios.",
+          "180/250 = 0,72 e 180 > 160; dois critérios positivos.",
+          "Hemotórax requer avaliação de hematócrito.",
+          "Há dois critérios positivos."
+        ],
+        "key": "Cálculo de Light",
+        "ref": "AAFP — Pleural Effusion: Diagnostic Approach in Adults, 2023",
+        "url": "https://www.aafp.org/afp/2023/1100/pleural-effusion"
+      }
+    },
+    {
+      "id": "derrame-pleural:q011",
+      "stem": "Paciente com pneumonia e coleção pleural acessível, pH 7,30, LDH 1.100 U/L, febre persistente e septações. Qual abordagem?",
+      "options": [
+        "Alta porque pH acima de 7,20",
+        "Não medir LDH nunca",
+        "Avaliar drenagem e tratar infecção",
+        "Aguardar um mês sem reavaliação"
+      ],
+      "answer": 2,
+      "explanation": "LDH elevado e demais achados favorecem controle de foco.",
+      "difficulty": "Difícil",
+      "review": "editorial",
+      "editorial": {
+        "level": "Difícil",
+        "stem": "Paciente com pneumonia e coleção pleural acessível, pH 7,30, LDH 1.100 U/L, febre persistente e septações. Qual abordagem?",
+        "options": [
+          "Alta porque pH acima de 7,20",
+          "Não medir LDH nunca",
+          "Avaliar drenagem e tratar infecção",
+          "Aguardar um mês sem reavaliação"
+        ],
+        "answer": 2,
+        "why": [
+          "Faixa intermediária não exclui infecção complicada.",
+          "LDH ajuda a decidir quando pH é intermediário.",
+          "LDH elevado e demais achados favorecem controle de foco.",
+          "A demora pode permitir progressão."
+        ],
+        "key": "Risco intermediário de infecção",
+        "ref": "BTS — Pleural disease, 2023",
+        "url": "https://thorax.bmj.com/content/78/Suppl_3/s1"
+      }
+    },
+    {
+      "id": "derrame-pleural:q012",
+      "stem": "Líquido francamente purulento obtido em paciente febril. Qual interpretação?",
+      "options": [
+        "Empiema, independentemente de pH",
+        "Transudato por insuficiência cardíaca",
+        "Quilotórax confirmado pela cor",
+        "Aguardar pH para reconhecer pus"
+      ],
+      "answer": 0,
+      "explanation": "Purulência estabelece empiema no contexto adequado.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Líquido francamente purulento obtido em paciente febril. Qual interpretação?",
+        "options": [
+          "Empiema, independentemente de pH",
+          "Transudato por insuficiência cardíaca",
+          "Quilotórax confirmado pela cor",
+          "Aguardar pH para reconhecer pus"
+        ],
+        "answer": 0,
+        "why": [
+          "Purulência estabelece empiema no contexto adequado.",
+          "Transudato não é purulento.",
+          "Quilo requer investigação lipídica.",
+          "Não é necessário pH para reconhecer pus."
+        ],
+        "key": "Empiema",
+        "ref": "BTS — Pleural disease, 2023",
+        "url": "https://thorax.bmj.com/content/78/Suppl_3/s1"
+      }
+    },
+    {
+      "id": "derrame-pleural:q013",
+      "stem": "Na suspeita de infecção pleural, qual erro pré-analítico pode alterar a interpretação do pH?",
+      "options": [
+        "Coleta contemporânea de sangue para LDH",
+        "Contaminação por anestésico local",
+        "Registro do tempo de coleta",
+        "Análise rápida em aparelho apropriado"
+      ],
+      "answer": 1,
+      "explanation": "Anestésico pode reduzir artificialmente o pH.",
+      "difficulty": "Difícil",
+      "review": "editorial",
+      "editorial": {
+        "level": "Difícil",
+        "stem": "Na suspeita de infecção pleural, qual erro pré-analítico pode alterar a interpretação do pH?",
+        "options": [
+          "Coleta contemporânea de sangue para LDH",
+          "Contaminação por anestésico local",
+          "Registro do tempo de coleta",
+          "Análise rápida em aparelho apropriado"
+        ],
+        "answer": 1,
+        "why": [
+          "A amostra sanguínea auxilia Light.",
+          "Anestésico pode reduzir artificialmente o pH.",
+          "O registro ajuda a interpretar qualidade da amostra.",
+          "Análise rápida é recomendada."
+        ],
+        "key": "Qualidade da amostra",
+        "ref": "BTS — Pleural disease, 2023",
+        "url": "https://thorax.bmj.com/content/78/Suppl_3/s1"
+      }
+    },
+    {
+      "id": "derrame-pleural:q014",
+      "stem": "Derrame linfocitário recorrente e espessamento pleural nodular. Citologia inicial negativa. Qual decisão?",
+      "options": [
+        "Encerrar investigação",
+        "Tratar toda linfocitose como TB",
+        "Diagnosticar empiema apenas pelo linfócito",
+        "Discutir obtenção de tecido pleural"
+      ],
+      "answer": 3,
+      "explanation": "Persistência de suspeita exige investigação adicional, incluindo tecido quando indicado.",
+      "difficulty": "Avançado",
+      "review": "editorial",
+      "editorial": {
+        "level": "Avançado",
+        "stem": "Derrame linfocitário recorrente e espessamento pleural nodular. Citologia inicial negativa. Qual decisão?",
+        "options": [
+          "Encerrar investigação",
+          "Tratar toda linfocitose como TB",
+          "Diagnosticar empiema apenas pelo linfócito",
+          "Discutir obtenção de tecido pleural"
+        ],
+        "answer": 3,
+        "why": [
+          "A citologia tem sensibilidade variável.",
+          "Linfocitose não confirma TB.",
+          "Empiema não se define pela linfocitose.",
+          "Persistência de suspeita exige investigação adicional, incluindo tecido quando indicado."
+        ],
+        "key": "Diagnóstico etiológico",
+        "ref": "BTS — Pleural disease, 2023",
+        "url": "https://thorax.bmj.com/content/78/Suppl_3/s1"
+      }
+    },
+    {
+      "id": "derrame-pleural:q015",
+      "stem": "Derrame de aspecto leitoso após cirurgia torácica. Qual exame ajuda a confirmar quilotórax em situação duvidosa?",
+      "options": [
+        "Troponina",
+        "Glicemia capilar",
+        "Pesquisa de quilomícrons no líquido",
+        "Apenas radiografia"
+      ],
+      "answer": 2,
+      "explanation": "Quilomícrons evidenciam conteúdo quiloso.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Derrame de aspecto leitoso após cirurgia torácica. Qual exame ajuda a confirmar quilotórax em situação duvidosa?",
+        "options": [
+          "Troponina",
+          "Glicemia capilar",
+          "Pesquisa de quilomícrons no líquido",
+          "Apenas radiografia"
+        ],
+        "answer": 2,
+        "why": [
+          "Troponina avalia lesão miocárdica.",
+          "Não distingue derrames lipídicos.",
+          "Quilomícrons evidenciam conteúdo quiloso.",
+          "Imagem não identifica composição lipídica."
+        ],
+        "key": "Quilotórax",
+        "ref": "AAFP — Pleural Effusion: Diagnostic Approach in Adults, 2023",
+        "url": "https://www.aafp.org/afp/2023/1100/pleural-effusion"
+      }
+    },
+    {
+      "id": "derrame-pleural:q016",
+      "stem": "Exsudato com ADA elevado e neutrofilia acentuada em paciente com febre e pneumonia. Qual afirmação é mais adequada?",
+      "options": [
+        "ADA confirma TB sem investigação",
+        "Infecção bacteriana pleural continua hipótese importante",
+        "Neutrofilia exclui qualquer TB",
+        "O líquido é necessariamente transudato"
+      ],
+      "answer": 1,
+      "explanation": "Empiema pode elevar ADA e deve ser avaliado.",
+      "difficulty": "Difícil",
+      "review": "editorial",
+      "editorial": {
+        "level": "Difícil",
+        "stem": "Exsudato com ADA elevado e neutrofilia acentuada em paciente com febre e pneumonia. Qual afirmação é mais adequada?",
+        "options": [
+          "ADA confirma TB sem investigação",
+          "Infecção bacteriana pleural continua hipótese importante",
+          "Neutrofilia exclui qualquer TB",
+          "O líquido é necessariamente transudato"
+        ],
+        "answer": 1,
+        "why": [
+          "ADA não é específico.",
+          "Empiema pode elevar ADA e deve ser avaliado.",
+          "TB inicial pode ser neutrofílica.",
+          "Celularidade não converte a classificação de Light."
+        ],
+        "key": "ADA e contexto",
+        "ref": "Philippe Colares — Derrame pleural, Resumo Estratégico 2026 (pp. 13–37 nesta etapa; pp. iniciais na etapa anterior)",
+        "url": "https://drive.google.com/file/d/1eaEz_SztQ-5C47GMWfPyQgnuJO7Gqko3/view"
+      }
+    },
+    {
+      "id": "derrame-pleural:q017",
+      "stem": "Qual é o esquema básico usual para TB pleural sensível em adulto sem situação especial, no Brasil?",
+      "options": [
+        "2 meses RHZE e 4 meses RH",
+        "Somente rifampicina por 7 dias",
+        "RHZE para todos por 12 meses",
+        "Suspender todos ao cessar febre"
+      ],
+      "answer": 0,
+      "explanation": "Fase intensiva seguida de manutenção é o padrão usual.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Qual é o esquema básico usual para TB pleural sensível em adulto sem situação especial, no Brasil?",
+        "options": [
+          "2 meses RHZE e 4 meses RH",
+          "Somente rifampicina por 7 dias",
+          "RHZE para todos por 12 meses",
+          "Suspender todos ao cessar febre"
+        ],
+        "answer": 0,
+        "why": [
+          "Fase intensiva seguida de manutenção é o padrão usual.",
+          "Monoterapia favorece resistência.",
+          "Duração e fármacos variam conforme forma e resistência; não é universal.",
+          "Melhora clínica não substitui completar o tratamento."
+        ],
+        "key": "Fases do tratamento da TB",
+        "ref": "Ministério da Saúde — Linhas de Cuidado: planejamento terapêutico",
+        "url": "https://linhasdecuidado.saude.gov.br/portal/hiv/unidade-de-atencao-primaria/planejamento-terapeutico/"
+      }
+    },
+    {
+      "id": "derrame-pleural:q018",
+      "stem": "Coleção pleural infectada residual após drenagem inicial, em avaliação especializada. Qual opção possui suporte para uso intrapleural combinado?",
+      "options": [
+        "Estreptoquinase obrigatória isoladamente",
+        "Dornase isolada para todos",
+        "Antibiótico intrapleural de rotina",
+        "Alteplase associada a dornase alfa em paciente selecionado"
+      ],
+      "answer": 3,
+      "explanation": "Combinação pode ser considerada se coleção persiste, após avaliar sangramento.",
+      "difficulty": "Avançado",
+      "review": "editorial",
+      "editorial": {
+        "level": "Avançado",
+        "stem": "Coleção pleural infectada residual após drenagem inicial, em avaliação especializada. Qual opção possui suporte para uso intrapleural combinado?",
+        "options": [
+          "Estreptoquinase obrigatória isoladamente",
+          "Dornase isolada para todos",
+          "Antibiótico intrapleural de rotina",
+          "Alteplase associada a dornase alfa em paciente selecionado"
+        ],
+        "answer": 3,
+        "why": [
+          "Fibrinolítico isolado não é padrão recomendado.",
+          "A associação tem suporte; dornase isolada não é padrão.",
+          "Antibiótico sistêmico e foco são prioritários.",
+          "Combinação pode ser considerada se coleção persiste, após avaliar sangramento."
+        ],
+        "key": "Tratamento adjuvante",
+        "ref": "BTS — Pleural disease, 2023",
+        "url": "https://thorax.bmj.com/content/78/Suppl_3/s1"
+      }
+    },
+    {
+      "id": "derrame-pleural:q019",
+      "stem": "Durante drenagem terapêutica, paciente desenvolve dor torácica e dispneia antes de atingir 1,5 L. Qual princípio?",
+      "options": [
+        "Prosseguir até 1,5 L obrigatoriamente",
+        "Acelerar drenagem",
+        "Interromper e avaliar complicações",
+        "Dar alta sem avaliação"
+      ],
+      "answer": 2,
+      "explanation": "Sintomas exigem interrupção e avaliação.",
+      "difficulty": "Difícil",
+      "review": "editorial",
+      "editorial": {
+        "level": "Difícil",
+        "stem": "Durante drenagem terapêutica, paciente desenvolve dor torácica e dispneia antes de atingir 1,5 L. Qual princípio?",
+        "options": [
+          "Prosseguir até 1,5 L obrigatoriamente",
+          "Acelerar drenagem",
+          "Interromper e avaliar complicações",
+          "Dar alta sem avaliação"
+        ],
+        "answer": 2,
+        "why": [
+          "O limite não é uma meta obrigatória.",
+          "Aumentar drenagem pode agravar complicações.",
+          "Sintomas exigem interrupção e avaliação.",
+          "Dispneia nova pode ser sinal de complicação."
+        ],
+        "key": "Segurança da toracocentese",
+        "ref": "BTS — Procedimentos pleurais, 2023",
+        "url": "https://thorax.bmj.com/content/78/Suppl_3/s43"
+      }
+    },
+    {
+      "id": "derrame-pleural:q020",
+      "stem": "Em paciente com derrame maligno recorrente, qual fator muda a estratégia de pleurodese?",
+      "options": [
+        "Cor dos olhos",
+        "Capacidade de reexpansão pulmonar",
+        "Apenas idade cronológica",
+        "Somente contagem de hemácias"
+      ],
+      "answer": 1,
+      "explanation": "A aposição das pleuras depende da expansão; pulmão não expansível muda opções.",
+      "difficulty": "Avançado",
+      "review": "editorial",
+      "editorial": {
+        "level": "Avançado",
+        "stem": "Em paciente com derrame maligno recorrente, qual fator muda a estratégia de pleurodese?",
+        "options": [
+          "Cor dos olhos",
+          "Capacidade de reexpansão pulmonar",
+          "Apenas idade cronológica",
+          "Somente contagem de hemácias"
+        ],
+        "answer": 1,
+        "why": [
+          "Não tem relação com o procedimento.",
+          "A aposição das pleuras depende da expansão; pulmão não expansível muda opções.",
+          "Prognóstico e preferências importam além da idade.",
+          "A estratégia não depende isoladamente de hemácias."
+        ],
+        "key": "Pulmão não expansível",
+        "ref": "BTS — Pleural disease, 2023",
+        "url": "https://thorax.bmj.com/content/78/Suppl_3/s1"
+      }
+    },
+    {
+      "id": "derrame-pleural:q021",
+      "stem": "Após diurese, derrame bilateral de paciente congesto tem Light positivo, albumina sérica 3,4 e pleural 1,8 g/dL. Qual interpretação?",
+      "options": [
+        "Gradiente 1,6 g/dL apoia pseudoexsudato se contexto compatível",
+        "Gradiente 0,2 g/dL confirma câncer",
+        "Não é possível subtrair as duas medidas",
+        "A diferença confirma TB"
+      ],
+      "answer": 0,
+      "explanation": "A diferença de 1,6 favorece origem transudativa no cenário adequado.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Após diurese, derrame bilateral de paciente congesto tem Light positivo, albumina sérica 3,4 e pleural 1,8 g/dL. Qual interpretação?",
+        "options": [
+          "Gradiente 1,6 g/dL apoia pseudoexsudato se contexto compatível",
+          "Gradiente 0,2 g/dL confirma câncer",
+          "Não é possível subtrair as duas medidas",
+          "A diferença confirma TB"
+        ],
+        "answer": 0,
+        "why": [
+          "A diferença de 1,6 favorece origem transudativa no cenário adequado.",
+          "A conta está errada e o gradiente não confirma câncer.",
+          "As unidades são iguais.",
+          "Não é um teste confirmatório de TB."
+        ],
+        "key": "Gradiente de albumina",
+        "ref": "ERS — Benign pleural effusions in adults",
+        "url": "https://publications.ersnet.org/lookup/doi/10.1183/13993003.02307-2023"
+      }
+    },
+    {
+      "id": "derrame-pleural:q022",
+      "stem": "Qual achado é típico de derrame pleural, em contraste com pneumotórax?",
+      "options": [
+        "Hipersonoridade",
+        "Estridor",
+        "Timpanismo obrigatório",
+        "Macicez à percussão"
+      ],
+      "answer": 3,
+      "explanation": "Líquido reduz ressonância à percussão.",
+      "difficulty": "Fácil",
+      "review": "editorial",
+      "editorial": {
+        "level": "Fácil",
+        "stem": "Qual achado é típico de derrame pleural, em contraste com pneumotórax?",
+        "options": [
+          "Hipersonoridade",
+          "Estridor",
+          "Timpanismo obrigatório",
+          "Macicez à percussão"
+        ],
+        "answer": 3,
+        "why": [
+          "Hipersonoridade sugere ar.",
+          "Estridor aponta via aérea superior.",
+          "Não é típico de líquido.",
+          "Líquido reduz ressonância à percussão."
+        ],
+        "key": "Semiologia",
+        "ref": "Philippe Colares — Derrame pleural, Resumo Estratégico 2026 (pp. 13–37 nesta etapa; pp. iniciais na etapa anterior)",
+        "url": "https://drive.google.com/file/d/1eaEz_SztQ-5C47GMWfPyQgnuJO7Gqko3/view"
+      }
+    },
+    {
+      "id": "derrame-pleural:q023",
+      "stem": "Como a congestão por insuficiência cardíaca pode gerar um transudato pleural?",
+      "options": [
+        "Pelo aumento da pressão hidrostática capilar",
+        "Pela destruição bacteriana da pleura",
+        "Pelo extravasamento de quilo após ruptura do ducto torácico",
+        "Pela produção de mucina por células malignas"
+      ],
+      "answer": 0,
+      "explanation": "A pressão elevada favorece a filtração de líquido que supera a capacidade de depuração pleural.",
+      "difficulty": "Fácil",
+      "review": "editorial",
+      "editorial": {
+        "level": "Fácil",
+        "stem": "Como a congestão por insuficiência cardíaca pode gerar um transudato pleural?",
+        "options": [
+          "Pelo aumento da pressão hidrostática capilar",
+          "Pela destruição bacteriana da pleura",
+          "Pelo extravasamento de quilo após ruptura do ducto torácico",
+          "Pela produção de mucina por células malignas"
+        ],
+        "answer": 0,
+        "why": [
+          "A pressão elevada favorece a filtração de líquido que supera a capacidade de depuração pleural.",
+          "Esse mecanismo corresponde a infecção e pode gerar exsudato.",
+          "Esse mecanismo caracteriza quilotórax, não a congestão habitual.",
+          "Congestão cardíaca não depende de infiltração neoplásica."
+        ],
+        "key": "Aumento da pressão hidrostática",
+        "ref": "AAFP — Pleural Effusion: Diagnostic Approach in Adults, 2023",
+        "url": "https://www.aafp.org/afp/2023/1100/pleural-effusion",
+        "checkedOn": "2026-12-04"
+      }
+    },
+    {
+      "id": "derrame-pleural:q024",
+      "stem": "As razões pleural/sérica de proteína e LDH são 0,50 e 0,60. O LDH pleural é 120 U/L e o limite superior sérico é 210 U/L. Como classificar o líquido por Light?",
+      "options": [
+        "Exsudato pela razão de proteína",
+        "Transudato",
+        "Exsudato pela razão de LDH",
+        "Exsudato pelo LDH pleural absoluto"
+      ],
+      "answer": 1,
+      "explanation": "Os dois quocientes igualam os pontos de corte, sem superá-los. O LDH pleural fica abaixo de 140 U/L, dois terços de 210.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "As razões pleural/sérica de proteína e LDH são 0,50 e 0,60. O LDH pleural é 120 U/L e o limite superior sérico é 210 U/L. Como classificar o líquido por Light?",
+        "options": [
+          "Exsudato pela razão de proteína",
+          "Transudato",
+          "Exsudato pela razão de LDH",
+          "Exsudato pelo LDH pleural absoluto"
+        ],
+        "answer": 1,
+        "why": [
+          "O critério exige razão de proteína acima de 0,50.",
+          "Os dois quocientes igualam os pontos de corte, sem superá-los. O LDH pleural fica abaixo de 140 U/L, dois terços de 210.",
+          "O critério exige razão de LDH acima de 0,60.",
+          "O LDH pleural teria de superar 140 U/L para preencher esse critério."
+        ],
+        "key": "Três limiares de Light",
+        "ref": "AAFP — Pleural Effusion: Diagnostic Approach in Adults, 2023",
+        "url": "https://www.aafp.org/afp/2023/1100/pleural-effusion",
+        "checkedOn": "2026-12-04"
+      }
+    },
+    {
+      "id": "derrame-pleural:q025",
+      "stem": "Proteína pleural/sérica 0,42, LDH pleural 170 U/L e sérico 310 U/L. O limite superior de referência do LDH sérico é 240 U/L. Qual critério está presente?",
+      "options": [
+        "Razão de LDH acima de 0,60",
+        "Razão de proteína acima de 0,50",
+        "LDH pleural acima de dois terços do limite superior de referência",
+        "Nenhum critério de exsudato"
+      ],
+      "answer": 2,
+      "explanation": "Dois terços de 240 são 160 U/L. O valor de 170 satisfaz esse critério isoladamente.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Proteína pleural/sérica 0,42, LDH pleural 170 U/L e sérico 310 U/L. O limite superior de referência do LDH sérico é 240 U/L. Qual critério está presente?",
+        "options": [
+          "Razão de LDH acima de 0,60",
+          "Razão de proteína acima de 0,50",
+          "LDH pleural acima de dois terços do limite superior de referência",
+          "Nenhum critério de exsudato"
+        ],
+        "answer": 2,
+        "why": [
+          "170 dividido por 310 é aproximadamente 0,55.",
+          "A razão informada é 0,42.",
+          "Dois terços de 240 são 160 U/L. O valor de 170 satisfaz esse critério isoladamente.",
+          "O critério do LDH absoluto é positivo mesmo com ambas as razões negativas."
+        ],
+        "key": "LDH absoluto depende do limite de referência",
+        "ref": "AAFP — Pleural Effusion: Diagnostic Approach in Adults, 2023",
+        "url": "https://www.aafp.org/afp/2023/1100/pleural-effusion",
+        "checkedOn": "2026-12-04"
+      }
+    },
+    {
+      "id": "derrame-pleural:q026",
+      "stem": "Pessoa com insuficiência cardíaca conhecida, ortopneia, edema e pequenos derrames bilaterais simétricos, sem febre nem dor pleurítica. Qual estratégia diagnóstica inicial cabe nesse quadro típico?",
+      "options": [
+        "Drenar ambos os lados antes de tratar a congestão",
+        "Solicitar biópsia pleural como primeiro exame",
+        "Iniciar antibioticoterapia por presumir empiema bilateral",
+        "Tratar a congestão e reavaliar a resposta clínica e do derrame"
+      ],
+      "answer": 3,
+      "explanation": "Em quadro típico de causa sistêmica, pode-se acompanhar a resposta inicial e reconsiderar a punção se surgirem dados atípicos ou ausência de melhora.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Pessoa com insuficiência cardíaca conhecida, ortopneia, edema e pequenos derrames bilaterais simétricos, sem febre nem dor pleurítica. Qual estratégia diagnóstica inicial cabe nesse quadro típico?",
+        "options": [
+          "Drenar ambos os lados antes de tratar a congestão",
+          "Solicitar biópsia pleural como primeiro exame",
+          "Iniciar antibioticoterapia por presumir empiema bilateral",
+          "Tratar a congestão e reavaliar a resposta clínica e do derrame"
+        ],
+        "answer": 3,
+        "why": [
+          "O pequeno volume e o padrão típico não justificam drenagem bilateral inicial obrigatória.",
+          "Biópsia se reserva a hipóteses específicas, como suspeita pleural persistente de malignidade.",
+          "Faltam dados que sustentem infecção pleural.",
+          "Em quadro típico de causa sistêmica, pode-se acompanhar a resposta inicial e reconsiderar a punção se surgirem dados atípicos ou ausência de melhora."
+        ],
+        "key": "Quando observar a resposta ao tratamento sistêmico",
+        "ref": "AAFP — Pleural Effusion: Diagnostic Approach in Adults, 2023",
+        "url": "https://www.aafp.org/afp/2023/1100/pleural-effusion",
+        "checkedOn": "2026-12-04"
+      }
+    },
+    {
+      "id": "derrame-pleural:q027",
+      "stem": "Pessoa com cardiopatia apresenta derrame direito que aumenta apesar de melhora do edema e de resolução do pequeno derrame esquerdo. Há febre e dor pleurítica novas. Qual é o próximo princípio?",
+      "options": [
+        "Investigar causa adicional e avaliar toracocentese diagnóstica se houver janela segura",
+        "Aumentar o diurético como única investigação",
+        "Interpretar como marcador específico de malignidade",
+        "Adiar toda avaliação até o desaparecimento da congestão"
+      ],
+      "answer": 0,
+      "explanation": "Assimetria progressiva, febre e curso discordante do tratamento da congestão mudam a probabilidade de outra etiologia.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Pessoa com cardiopatia apresenta derrame direito que aumenta apesar de melhora do edema e de resolução do pequeno derrame esquerdo. Há febre e dor pleurítica novas. Qual é o próximo princípio?",
+        "options": [
+          "Investigar causa adicional e avaliar toracocentese diagnóstica se houver janela segura",
+          "Aumentar o diurético como única investigação",
+          "Interpretar como marcador específico de malignidade",
+          "Adiar toda avaliação até o desaparecimento da congestão"
+        ],
+        "answer": 0,
+        "why": [
+          "Assimetria progressiva, febre e curso discordante do tratamento da congestão mudam a probabilidade de outra etiologia.",
+          "A resposta discordante sugere que a sobrecarga sistêmica pode não explicar o lado direito.",
+          "O padrão merece investigação, mas também é compatível com infecção e outras causas.",
+          "Os sinais novos justificam avaliação dirigida enquanto se trata a cardiopatia."
+        ],
+        "key": "Reavaliar derrame desproporcional",
+        "ref": "AAFP — Pleural Effusion: Diagnostic Approach in Adults, 2023",
+        "url": "https://www.aafp.org/afp/2023/1100/pleural-effusion",
+        "checkedOn": "2026-12-04"
+      }
+    },
+    {
+      "id": "derrame-pleural:q028",
+      "stem": "Em derrame unilateral com suspeita cardíaca, como usar o NT-proBNP?",
+      "options": [
+        "Usar um valor sérico elevado para excluir coexistência de infecção",
+        "Usar o valor sérico como apoio e integrar achados clínicos e de imagem",
+        "Solicitar rotineiramente NT-proBNP pleural em lugar do sérico",
+        "Usar NT-proBNP para confirmar infiltração tumoral da pleura"
+      ],
+      "answer": 1,
+      "explanation": "O marcador sérico pode reforçar a hipótese cardíaca. Etiologias concomitantes continuam possíveis.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Em derrame unilateral com suspeita cardíaca, como usar o NT-proBNP?",
+        "options": [
+          "Usar um valor sérico elevado para excluir coexistência de infecção",
+          "Usar o valor sérico como apoio e integrar achados clínicos e de imagem",
+          "Solicitar rotineiramente NT-proBNP pleural em lugar do sérico",
+          "Usar NT-proBNP para confirmar infiltração tumoral da pleura"
+        ],
+        "answer": 1,
+        "why": [
+          "A coexistência de causas impede essa conclusão.",
+          "O marcador sérico pode reforçar a hipótese cardíaca. Etiologias concomitantes continuam possíveis.",
+          "A dosagem pleural não mostrou desempenho superior que justifique seu uso rotineiro.",
+          "Esse marcador se aplica à investigação de insuficiência cardíaca."
+        ],
+        "key": "Biomarcador sérico como apoio",
+        "ref": "BTS — Pleural disease, 2023",
+        "url": "https://thorax.bmj.com/content/78/Suppl_3/s1",
+        "checkedOn": "2026-12-04"
+      }
+    },
+    {
+      "id": "derrame-pleural:q029",
+      "stem": "Em paciente acamado, a radiografia em decúbito dorsal é inconclusiva para derrame. Qual exame à beira-leito esclarece se existe líquido pleural e onde ele está?",
+      "options": [
+        "Eletrocardiograma",
+        "Espirometria",
+        "Ultrassonografia torácica",
+        "Gasometria arterial"
+      ],
+      "answer": 2,
+      "explanation": "O ultrassom identifica e localiza líquido, inclusive em volumes pequenos, e avalia septações.",
+      "difficulty": "Fácil",
+      "review": "editorial",
+      "editorial": {
+        "level": "Fácil",
+        "stem": "Em paciente acamado, a radiografia em decúbito dorsal é inconclusiva para derrame. Qual exame à beira-leito esclarece se existe líquido pleural e onde ele está?",
+        "options": [
+          "Eletrocardiograma",
+          "Espirometria",
+          "Ultrassonografia torácica",
+          "Gasometria arterial"
+        ],
+        "answer": 2,
+        "why": [
+          "O ECG ajuda a investigar causas cardíacas, mas não demonstra líquido pleural.",
+          "Volumes pulmonares não distinguem diretamente líquido pleural de atelectasia.",
+          "O ultrassom identifica e localiza líquido, inclusive em volumes pequenos, e avalia septações.",
+          "Avalia troca gasosa, sem localizar a origem anatômica da alteração."
+        ],
+        "key": "Radiografia e posição do paciente",
+        "ref": "AAFP — Pleural Effusion: Diagnostic Approach in Adults, 2023",
+        "url": "https://www.aafp.org/afp/2023/1100/pleural-effusion",
+        "checkedOn": "2026-12-04"
+      }
+    },
+    {
+      "id": "derrame-pleural:q030",
+      "stem": "Há indicação diagnóstica para colher líquido em paciente estável, mas a avaliação ultrassonográfica mostra lâmina mínima e nenhuma janela segura. Qual é a melhor abordagem?",
+      "options": [
+        "Puncionar pelo ponto de maior macicez à percussão",
+        "Usar a radiografia antiga para marcar a pele e puncionar",
+        "Usar volume teórico estimado como confirmação de acesso seguro",
+        "Evitar punção às cegas e discutir via alternativa ou reavaliação orientada por imagem"
+      ],
+      "answer": 3,
+      "explanation": "A identificação de um trajeto seguro precede a punção. Loculações complexas podem exigir avaliação especializada.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Há indicação diagnóstica para colher líquido em paciente estável, mas a avaliação ultrassonográfica mostra lâmina mínima e nenhuma janela segura. Qual é a melhor abordagem?",
+        "options": [
+          "Puncionar pelo ponto de maior macicez à percussão",
+          "Usar a radiografia antiga para marcar a pele e puncionar",
+          "Usar volume teórico estimado como confirmação de acesso seguro",
+          "Evitar punção às cegas e discutir via alternativa ou reavaliação orientada por imagem"
+        ],
+        "answer": 3,
+        "why": [
+          "A macicez não avalia interposição de pulmão, diafragma ou vísceras.",
+          "O líquido e as estruturas mudam com posição e evolução.",
+          "A segurança depende da anatomia observada no local e na posição do procedimento.",
+          "A identificação de um trajeto seguro precede a punção. Loculações complexas podem exigir avaliação especializada."
+        ],
+        "key": "Ausência de janela segura",
+        "ref": "BTS — Procedimentos pleurais, 2023",
+        "url": "https://thorax.bmj.com/content/78/Suppl_3/s43",
+        "checkedOn": "2026-12-04"
+      }
+    },
+    {
+      "id": "derrame-pleural:q031",
+      "stem": "Ao obter amostra suficiente de líquido em suspeita de infecção pleural, qual acondicionamento a BTS recomenda para microbiologia?",
+      "options": [
+        "Recipiente estéril convencional e frascos de hemocultura aeróbio e anaeróbio",
+        "Apenas frasco com formol",
+        "Apenas tubo para contagem celular",
+        "Apenas frasco aeróbio"
+      ],
+      "answer": 0,
+      "explanation": "A combinação preserva a amostra convencional e pode aumentar a recuperação microbiológica.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Ao obter amostra suficiente de líquido em suspeita de infecção pleural, qual acondicionamento a BTS recomenda para microbiologia?",
+        "options": [
+          "Recipiente estéril convencional e frascos de hemocultura aeróbio e anaeróbio",
+          "Apenas frasco com formol",
+          "Apenas tubo para contagem celular",
+          "Apenas frasco aeróbio"
+        ],
+        "answer": 0,
+        "why": [
+          "A combinação preserva a amostra convencional e pode aumentar a recuperação microbiológica.",
+          "Formol serve para fixação e impossibilita cultura de microrganismos viáveis.",
+          "O tubo para contagem não substitui a amostragem microbiológica.",
+          "Esse envio perde a investigação dirigida de anaeróbios e a amostra convencional."
+        ],
+        "key": "Amostragem microbiológica complementar",
+        "ref": "BTS — Pleural disease, 2023",
+        "url": "https://thorax.bmj.com/content/78/Suppl_3/s1",
+        "checkedOn": "2026-12-04"
+      }
+    },
+    {
+      "id": "derrame-pleural:q032",
+      "stem": "Líquido parapneumônico foi colhido com bolha de ar na seringa e analisado com atraso. Como o resultado deve ser interpretado?",
+      "options": [
+        "A presença de ar reduz obrigatoriamente o pH",
+        "O pH pode estar falsamente elevado e subestimar o risco",
+        "A demora só interfere na dosagem de LDH",
+        "Amostra com bolha serve para descartar complicação se o pH for alto"
+      ],
+      "answer": 1,
+      "explanation": "Ar residual e atraso podem aumentar o pH medido. Reavalie a confiabilidade antes de usar o resultado na decisão.",
+      "difficulty": "Difícil",
+      "review": "editorial",
+      "editorial": {
+        "level": "Difícil",
+        "stem": "Líquido parapneumônico foi colhido com bolha de ar na seringa e analisado com atraso. Como o resultado deve ser interpretado?",
+        "options": [
+          "A presença de ar reduz obrigatoriamente o pH",
+          "O pH pode estar falsamente elevado e subestimar o risco",
+          "A demora só interfere na dosagem de LDH",
+          "Amostra com bolha serve para descartar complicação se o pH for alto"
+        ],
+        "answer": 1,
+        "why": [
+          "Ar residual tende a elevar o pH, em contraste com contaminação por anestésico local.",
+          "Ar residual e atraso podem aumentar o pH medido. Reavalie a confiabilidade antes de usar o resultado na decisão.",
+          "A demora é erro pré-analítico relevante para a própria medida de pH.",
+          "Um valor potencialmente enviesado não permite esse descarte."
+        ],
+        "key": "Contaminação por ar e pH pleural",
+        "ref": "BTS — Pleural disease, 2023",
+        "url": "https://thorax.bmj.com/content/78/Suppl_3/s1",
+        "checkedOn": "2026-12-04"
+      }
+    },
+    {
+      "id": "derrame-pleural:q033",
+      "stem": "Adulto com pneumonia evoluindo bem, pequeno derrame livre, sem pus e pH pleural de 7,40 medido adequadamente. Qual é a decisão segundo a estratificação inicial da BTS?",
+      "options": [
+        "Drenagem imediata porque 7,40 pertence à faixa intermediária",
+        "Drenagem imediata porque todo líquido parapneumônico é empiema",
+        "Sem indicação imediata de dreno pelo pH, com reavaliações clínicas",
+        "Encerrar o seguimento pleural após a primeira coleta"
+      ],
+      "answer": 2,
+      "explanation": "pH de 7,40 integra a faixa de baixo risco. A decisão inicial deve ser revista se houver piora.",
+      "difficulty": "Difícil",
+      "review": "editorial",
+      "editorial": {
+        "level": "Difícil",
+        "stem": "Adulto com pneumonia evoluindo bem, pequeno derrame livre, sem pus e pH pleural de 7,40 medido adequadamente. Qual é a decisão segundo a estratificação inicial da BTS?",
+        "options": [
+          "Drenagem imediata porque 7,40 pertence à faixa intermediária",
+          "Drenagem imediata porque todo líquido parapneumônico é empiema",
+          "Sem indicação imediata de dreno pelo pH, com reavaliações clínicas",
+          "Encerrar o seguimento pleural após a primeira coleta"
+        ],
+        "answer": 2,
+        "why": [
+          "A faixa intermediária é maior que 7,20 e estritamente menor que 7,40.",
+          "Derrames parapneumônicos podem ser não complicados. Empiema implica pus.",
+          "pH de 7,40 integra a faixa de baixo risco. A decisão inicial deve ser revista se houver piora.",
+          "Reavaliações ajudam a detectar evolução complicada apesar de um resultado inicial favorável."
+        ],
+        "key": "Limite exato de pH e vigilância clínica",
+        "ref": "BTS — Pleural disease, 2023",
+        "url": "https://thorax.bmj.com/content/78/Suppl_3/s1",
+        "checkedOn": "2026-12-04"
+      }
+    },
+    {
+      "id": "derrame-pleural:q034",
+      "stem": "Adulto com pneumonia e coleção acessível, sem pus. pH confiável não está disponível. A glicose pleural é de 48 mg/dL e a febre persiste. Como interpretar?",
+      "options": [
+        "A glicose abaixo de 60 mg/dL demonstra necessariamente pleurite reumatoide",
+        "A glicose é inútil sempre que não há pH",
+        "Deve-se aguardar pus macroscópico para discutir o dreno",
+        "A glicose baixa apoia alta probabilidade de infecção complicada e pode orientar drenagem no contexto"
+      ],
+      "answer": 3,
+      "explanation": "Na falta de pH confiável, glicose abaixo de aproximadamente 60 mg/dL é um dado de apoio, integrado à clínica.",
+      "difficulty": "Difícil",
+      "review": "editorial",
+      "editorial": {
+        "level": "Difícil",
+        "stem": "Adulto com pneumonia e coleção acessível, sem pus. pH confiável não está disponível. A glicose pleural é de 48 mg/dL e a febre persiste. Como interpretar?",
+        "options": [
+          "A glicose abaixo de 60 mg/dL demonstra necessariamente pleurite reumatoide",
+          "A glicose é inútil sempre que não há pH",
+          "Deve-se aguardar pus macroscópico para discutir o dreno",
+          "A glicose baixa apoia alta probabilidade de infecção complicada e pode orientar drenagem no contexto"
+        ],
+        "answer": 3,
+        "why": [
+          "Glicose baixa é inespecífica e, no cenário, aumenta a suspeita de complicação infecciosa.",
+          "A BTS admite glicose como dado de apoio nessa situação.",
+          "Infecção complicada pode exigir controle de foco antes e na ausência de pus visível.",
+          "Na falta de pH confiável, glicose abaixo de aproximadamente 60 mg/dL é um dado de apoio, integrado à clínica."
+        ],
+        "key": "Glicose como alternativa quando o pH é indisponível",
+        "ref": "BTS — Pleural disease, 2023",
+        "url": "https://thorax.bmj.com/content/78/Suppl_3/s1",
+        "checkedOn": "2026-12-04"
+      }
+    },
+    {
+      "id": "derrame-pleural:q035",
+      "stem": "Qual abordagem inicial a BTS sugere para um adulto com infecção pleural estabelecida e coleção acessível que requer drenagem?",
+      "options": [
+        "Dreno torácico de pequeno calibre, até 14 Fr",
+        "Dreno acima de 28 Fr obrigatório em todos os casos",
+        "Toracotomia obrigatória antes de qualquer dreno",
+        "Aspiração isolada com agulha como estratégia padrão de controle de foco"
+      ],
+      "answer": 0,
+      "explanation": "A BTS sugere pequeno calibre para a drenagem inicial de infecção pleural em adultos.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Qual abordagem inicial a BTS sugere para um adulto com infecção pleural estabelecida e coleção acessível que requer drenagem?",
+        "options": [
+          "Dreno torácico de pequeno calibre, até 14 Fr",
+          "Dreno acima de 28 Fr obrigatório em todos os casos",
+          "Toracotomia obrigatória antes de qualquer dreno",
+          "Aspiração isolada com agulha como estratégia padrão de controle de foco"
+        ],
+        "answer": 0,
+        "why": [
+          "A BTS sugere pequeno calibre para a drenagem inicial de infecção pleural em adultos.",
+          "Calibre grande obrigatório não corresponde à recomendação inicial para infecção pleural.",
+          "A BTS não prioriza cirurgia sobre dreno em todos os tratamentos iniciais.",
+          "Na infecção estabelecida com indicação de drenagem, o padrão inicial proposto é dreno."
+        ],
+        "key": "Calibre na drenagem inicial de infecção pleural",
+        "ref": "BTS — Pleural disease, 2023",
+        "url": "https://thorax.bmj.com/content/78/Suppl_3/s1",
+        "checkedOn": "2026-12-04"
+      }
+    },
+    {
+      "id": "derrame-pleural:q036",
+      "stem": "Qual pergunta clínica o escore RAPID ajuda a responder na infecção pleural em adultos?",
+      "options": [
+        "Qual é a probabilidade de que o derrame seja tuberculoso?",
+        "Qual é o risco prognóstico do paciente com infecção pleural?",
+        "Qual é a janela ultrassonográfica para drenagem?",
+        "Qual antibiótico o antibiograma deverá indicar?"
+      ],
+      "answer": 1,
+      "explanation": "RAPID estratifica risco e auxilia discussão prognóstica. A decisão de drenagem usa outros dados.",
+      "difficulty": "Difícil",
+      "review": "editorial",
+      "editorial": {
+        "level": "Difícil",
+        "stem": "Qual pergunta clínica o escore RAPID ajuda a responder na infecção pleural em adultos?",
+        "options": [
+          "Qual é a probabilidade de que o derrame seja tuberculoso?",
+          "Qual é o risco prognóstico do paciente com infecção pleural?",
+          "Qual é a janela ultrassonográfica para drenagem?",
+          "Qual antibiótico o antibiograma deverá indicar?"
+        ],
+        "answer": 1,
+        "why": [
+          "RAPID não diferencia as etiologias tuberculosas e bacterianas.",
+          "RAPID estratifica risco e auxilia discussão prognóstica. A decisão de drenagem usa outros dados.",
+          "O escore não avalia segurança anatômica.",
+          "A escolha dirigida de antibiótico depende de microbiologia e perfil de sensibilidade."
+        ],
+        "key": "RAPID estima prognóstico",
+        "ref": "BTS — Pleural disease, 2023",
+        "url": "https://thorax.bmj.com/content/78/Suppl_3/s1",
+        "checkedOn": "2026-12-04"
+      }
+    },
+    {
+      "id": "derrame-pleural:q037",
+      "stem": "Há coleção infectada residual após drenagem. Depois de reavaliar a via de drenagem, a equipe considera inadequados tanto tPA mais DNase quanto cirurgia. Que alternativa a diretriz admite discutir?",
+      "options": [
+        "Estreptoquinase intrapleural como substituição padrão",
+        "DNase isolada como equivalente à combinação",
+        "Irrigação pleural com solução salina em casos selecionados",
+        "Talco intrapleural para dissolver septos infectados"
+      ],
+      "answer": 2,
+      "explanation": "É opção condicional quando terapia combinada ou cirurgia não são adequadas.",
+      "difficulty": "Avançado",
+      "review": "editorial",
+      "editorial": {
+        "level": "Avançado",
+        "stem": "Há coleção infectada residual após drenagem. Depois de reavaliar a via de drenagem, a equipe considera inadequados tanto tPA mais DNase quanto cirurgia. Que alternativa a diretriz admite discutir?",
+        "options": [
+          "Estreptoquinase intrapleural como substituição padrão",
+          "DNase isolada como equivalente à combinação",
+          "Irrigação pleural com solução salina em casos selecionados",
+          "Talco intrapleural para dissolver septos infectados"
+        ],
+        "answer": 2,
+        "why": [
+          "A BTS desaconselha estreptoquinase na infecção pleural.",
+          "A monoterapia não tem o mesmo suporte da associação.",
+          "É opção condicional quando terapia combinada ou cirurgia não são adequadas.",
+          "Talco promove pleurodese e não é tratamento de coleção infectada residual."
+        ],
+        "key": "Irrigação como alternativa selecionada",
+        "ref": "BTS — Pleural disease, 2023",
+        "url": "https://thorax.bmj.com/content/78/Suppl_3/s1",
+        "checkedOn": "2026-12-04"
+      }
+    },
+    {
+      "id": "derrame-pleural:q038",
+      "stem": "Após tratar infecção pleural, o paciente mantém sintomas e apresenta achado pleural radiológico preocupante. Qual é o papel da imagem no seguimento?",
+      "options": [
+        "Solicitar PET-CT rotineiro durante a infecção para diferenciar as causas",
+        "Atribuir sintomas à infecção passada sem nova avaliação",
+        "Assumir que o primeiro exame excluiu neoplasia definitivamente",
+        "Considerar tomografia de seguimento para investigar malignidade oculta"
+      ],
+      "answer": 3,
+      "explanation": "Sintomas ou achados persistentes justificam considerar TC e complementar a investigação conforme os resultados.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Após tratar infecção pleural, o paciente mantém sintomas e apresenta achado pleural radiológico preocupante. Qual é o papel da imagem no seguimento?",
+        "options": [
+          "Solicitar PET-CT rotineiro durante a infecção para diferenciar as causas",
+          "Atribuir sintomas à infecção passada sem nova avaliação",
+          "Assumir que o primeiro exame excluiu neoplasia definitivamente",
+          "Considerar tomografia de seguimento para investigar malignidade oculta"
+        ],
+        "answer": 3,
+        "why": [
+          "PET-CT não é indicado para avaliar infecção pleural e pode captar inflamação.",
+          "Persistência com achado suspeito exige considerar diagnósticos adicionais.",
+          "Uma TC inicial negativa não exclui malignidade pleural.",
+          "Sintomas ou achados persistentes justificam considerar TC e complementar a investigação conforme os resultados."
+        ],
+        "key": "Investigação após infecção pleural de curso atípico",
+        "ref": "BTS — Pleural disease, 2023",
+        "url": "https://thorax.bmj.com/content/78/Suppl_3/s1",
+        "checkedOn": "2026-12-04"
+      }
+    },
+    {
+      "id": "derrame-pleural:q039",
+      "stem": "Em suspeita de derrame maligno secundário, há líquido suficiente para análise citológica inicial. Qual envio está alinhado à BTS?",
+      "options": [
+        "Enviar 25–50 mL e solicitar processamento com esfregaço e bloco celular",
+        "Enviar apenas uma gota para esfregaço, independentemente da disponibilidade",
+        "Enviar todo o material apenas para gasometria",
+        "Descartar a amostra se houver menos de 50 mL"
+      ],
+      "answer": 0,
+      "explanation": "Esse volume é recomendado para o envio inicial quando disponível, com processamento complementar.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Em suspeita de derrame maligno secundário, há líquido suficiente para análise citológica inicial. Qual envio está alinhado à BTS?",
+        "options": [
+          "Enviar 25–50 mL e solicitar processamento com esfregaço e bloco celular",
+          "Enviar apenas uma gota para esfregaço, independentemente da disponibilidade",
+          "Enviar todo o material apenas para gasometria",
+          "Descartar a amostra se houver menos de 50 mL"
+        ],
+        "answer": 0,
+        "why": [
+          "Esse volume é recomendado para o envio inicial quando disponível, com processamento complementar.",
+          "Volumes pequenos podem reduzir a sensibilidade quando há mais amostra disponível.",
+          "A gasometria mede pH e não substitui a análise citológica.",
+          "Menores volumes ainda podem ser avaliados, com menor sensibilidade possível."
+        ],
+        "key": "Volume e preparo para citologia",
+        "ref": "BTS — Pleural disease, 2023",
+        "url": "https://thorax.bmj.com/content/78/Suppl_3/s1",
+        "checkedOn": "2026-12-04"
+      }
+    },
+    {
+      "id": "derrame-pleural:q040",
+      "stem": "Com exposição ocupacional a amianto e forte suspeita clínica de mesotelioma, qual premissa deve influenciar o planejamento diagnóstico do derrame?",
+      "options": [
+        "A sensibilidade da citologia é igual para todos os tumores pleurais",
+        "A citologia tem rendimento variável e a equipe pode planejar obter tecido precocemente",
+        "Um resultado citológico negativo exclui mesotelioma",
+        "O histórico ocupacional confirma a histologia"
+      ],
+      "answer": 1,
+      "explanation": "Mesotelioma está entre os tumores de menor rendimento citológico. Histologia pode ser necessária desde o planejamento inicial.",
+      "difficulty": "Difícil",
+      "review": "editorial",
+      "editorial": {
+        "level": "Difícil",
+        "stem": "Com exposição ocupacional a amianto e forte suspeita clínica de mesotelioma, qual premissa deve influenciar o planejamento diagnóstico do derrame?",
+        "options": [
+          "A sensibilidade da citologia é igual para todos os tumores pleurais",
+          "A citologia tem rendimento variável e a equipe pode planejar obter tecido precocemente",
+          "Um resultado citológico negativo exclui mesotelioma",
+          "O histórico ocupacional confirma a histologia"
+        ],
+        "answer": 1,
+        "why": [
+          "O desempenho depende do subtipo tumoral.",
+          "Mesotelioma está entre os tumores de menor rendimento citológico. Histologia pode ser necessária desde o planejamento inicial.",
+          "A baixa sensibilidade nesse tumor impede usar o negativo como exclusão.",
+          "A exposição muda a suspeita, mas não estabelece o diagnóstico tecidual."
+        ],
+        "key": "Sensibilidade variável da citologia",
+        "ref": "BTS — Pleural disease, 2023",
+        "url": "https://thorax.bmj.com/content/78/Suppl_3/s1",
+        "checkedOn": "2026-12-04"
+      }
+    },
+    {
+      "id": "derrame-pleural:q041",
+      "stem": "Em suspeita persistente de tuberculose pleural, é viável obter tecido. Qual estratégia apoiada pela BTS favorece confirmação microbiológica e avaliação de sensibilidade?",
+      "options": [
+        "Apenas IGRA sérico para confirmar doença pleural ativa",
+        "Apenas ADA para determinar o perfil de resistência",
+        "Amostragem pleural para cultura micobacteriana, com avaliação histológica apropriada",
+        "Apenas Gram para definir sensibilidade a antituberculosos"
+      ],
+      "answer": 2,
+      "explanation": "A cultura em tecido pode identificar o agente e subsidiar o teste de sensibilidade. Histologia agrega informação diagnóstica.",
+      "difficulty": "Avançado",
+      "review": "editorial",
+      "editorial": {
+        "level": "Avançado",
+        "stem": "Em suspeita persistente de tuberculose pleural, é viável obter tecido. Qual estratégia apoiada pela BTS favorece confirmação microbiológica e avaliação de sensibilidade?",
+        "options": [
+          "Apenas IGRA sérico para confirmar doença pleural ativa",
+          "Apenas ADA para determinar o perfil de resistência",
+          "Amostragem pleural para cultura micobacteriana, com avaliação histológica apropriada",
+          "Apenas Gram para definir sensibilidade a antituberculosos"
+        ],
+        "answer": 2,
+        "why": [
+          "IGRA demonstra resposta imune e não confirma por si só doença ativa ou localização pleural.",
+          "ADA é marcador indireto e não informa resistência do microrganismo.",
+          "A cultura em tecido pode identificar o agente e subsidiar o teste de sensibilidade. Histologia agrega informação diagnóstica.",
+          "Gram não é um método para estabelecer sensibilidade de micobactérias."
+        ],
+        "key": "Confirmação etiológica da TB pleural",
+        "ref": "BTS — Pleural disease, 2023",
+        "url": "https://thorax.bmj.com/content/78/Suppl_3/s1",
+        "checkedOn": "2026-12-04"
+      }
+    },
+    {
+      "id": "derrame-pleural:q042",
+      "stem": "Em toracocentese terapêutica eletiva sem equipe especializada em drenagem de grandes volumes, qual estratégia reduz riscos segundo a BTS?",
+      "options": [
+        "Aplicar sucção de parede até esvaziamento completo",
+        "Acelerar a aspiração com frascos a vácuo para encurtar o procedimento",
+        "Usar manometria rotineira para dispensar avaliação de sintomas",
+        "Aspiração lenta por via manual ou gravidade, em geral até 1,5 L por tentativa"
+      ],
+      "answer": 3,
+      "explanation": "A abordagem é controlada pelo volume e pelos sintomas, que podem impor interrupção mais cedo.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Em toracocentese terapêutica eletiva sem equipe especializada em drenagem de grandes volumes, qual estratégia reduz riscos segundo a BTS?",
+        "options": [
+          "Aplicar sucção de parede até esvaziamento completo",
+          "Acelerar a aspiração com frascos a vácuo para encurtar o procedimento",
+          "Usar manometria rotineira para dispensar avaliação de sintomas",
+          "Aspiração lenta por via manual ou gravidade, em geral até 1,5 L por tentativa"
+        ],
+        "answer": 3,
+        "why": [
+          "A BTS desaconselha sucção de parede para aspiração terapêutica.",
+          "A drenagem a vácuo é desaconselhada no procedimento descrito.",
+          "Manometria de rotina não demonstrou reduzir complicações e não substitui vigilância de sintomas.",
+          "A abordagem é controlada pelo volume e pelos sintomas, que podem impor interrupção mais cedo."
+        ],
+        "key": "Volume programado e aspiração controlada",
+        "ref": "BTS — Procedimentos pleurais, 2023",
+        "url": "https://thorax.bmj.com/content/78/Suppl_3/s43",
+        "checkedOn": "2026-12-04"
+      }
+    },
+    {
+      "id": "derrame-pleural:q043",
+      "stem": "Após toracocentese simples, sem intercorrências, o paciente permanece assintomático e não há outro objetivo de imagem. Qual rotina é aceitável pela BTS?",
+      "options": [
+        "Dispensar radiografia de rotina e manter observação clínica conforme o protocolo",
+        "Solicitar radiografia obrigatória após toda toracocentese",
+        "Solicitar tomografia de rotina para detectar qualquer bolha de ar",
+        "Instalar dreno profilático antes da observação"
+      ],
+      "answer": 0,
+      "explanation": "A indicação de radiografia pós-aspiração depende do contexto. Sintomas persistentes ou procedimento difícil mudam a decisão.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Após toracocentese simples, sem intercorrências, o paciente permanece assintomático e não há outro objetivo de imagem. Qual rotina é aceitável pela BTS?",
+        "options": [
+          "Dispensar radiografia de rotina e manter observação clínica conforme o protocolo",
+          "Solicitar radiografia obrigatória após toda toracocentese",
+          "Solicitar tomografia de rotina para detectar qualquer bolha de ar",
+          "Instalar dreno profilático antes da observação"
+        ],
+        "answer": 0,
+        "why": [
+          "A indicação de radiografia pós-aspiração depende do contexto. Sintomas persistentes ou procedimento difícil mudam a decisão.",
+          "Essa obrigação não se aplica à aspiração simples de paciente assintomático.",
+          "TC não é investigação de rotina nesse cenário.",
+          "Paciente sem sinais de complicação não tem indicação de dreno profilático pelo relato."
+        ],
+        "key": "Imagem pós-aspiração conforme contexto",
+        "ref": "BTS — Procedimentos pleurais, 2023",
+        "url": "https://thorax.bmj.com/content/78/Suppl_3/s43",
+        "checkedOn": "2026-12-04"
+      }
+    },
+    {
+      "id": "derrame-pleural:q044",
+      "stem": "Após aspiração de derrame maligno surge pequena área de ar pleural no espaço antes ocupado pelo líquido. O pulmão mantém o contorno retraído, sem piora clínica imediata. Qual mecanismo considerar?",
+      "options": [
+        "Edema de reexpansão como causa direta do ar pleural",
+        "Pneumotórax ex vacuo associado a pulmão não expansível",
+        "Embolia pulmonar como explicação direta para o ar após a punção",
+        "Hemotórax agudo com ar pleural isolado"
+      ],
+      "answer": 1,
+      "explanation": "O pulmão restrito pode não preencher o espaço liberado. A interpretação exige confrontar imagem, evolução e estado clínico.",
+      "difficulty": "Avançado",
+      "review": "editorial",
+      "editorial": {
+        "level": "Avançado",
+        "stem": "Após aspiração de derrame maligno surge pequena área de ar pleural no espaço antes ocupado pelo líquido. O pulmão mantém o contorno retraído, sem piora clínica imediata. Qual mecanismo considerar?",
+        "options": [
+          "Edema de reexpansão como causa direta do ar pleural",
+          "Pneumotórax ex vacuo associado a pulmão não expansível",
+          "Embolia pulmonar como explicação direta para o ar após a punção",
+          "Hemotórax agudo com ar pleural isolado"
+        ],
+        "answer": 1,
+        "why": [
+          "Esse edema produz alteração parenquimatosa, geralmente com repercussão respiratória.",
+          "O pulmão restrito pode não preencher o espaço liberado. A interpretação exige confrontar imagem, evolução e estado clínico.",
+          "Embolia pode causar derrame, mas não explica diretamente a área de ar nessa dinâmica.",
+          "Hemotórax implica acúmulo de sangue, o qual não explica o achado isolado descrito."
+        ],
+        "key": "Ar pleural por pulmão não expansível",
+        "ref": "BTS — Procedimentos pleurais, 2023",
+        "url": "https://thorax.bmj.com/content/78/Suppl_3/s43",
+        "checkedOn": "2026-12-04"
+      }
+    },
+    {
+      "id": "derrame-pleural:q045",
+      "stem": "Após traumatismo, o líquido pleural é sanguinolento. O hematócrito pleural é 24% e o periférico é 38%. Qual interpretação é sustentada pela relação entre eles?",
+      "options": [
+        "O hematócrito pleural precisaria ser maior que 50% em valor absoluto",
+        "A relação é aproximadamente 14% e favorece somente derrame hemorrágico",
+        "A relação de aproximadamente 63% sustenta hemotórax",
+        "A cor sanguinolenta confirma malignidade independentemente do hematócrito"
+      ],
+      "answer": 2,
+      "explanation": "24 dividido por 38 supera 50%, proporção que indica hemotórax nesse contexto.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Após traumatismo, o líquido pleural é sanguinolento. O hematócrito pleural é 24% e o periférico é 38%. Qual interpretação é sustentada pela relação entre eles?",
+        "options": [
+          "O hematócrito pleural precisaria ser maior que 50% em valor absoluto",
+          "A relação é aproximadamente 14% e favorece somente derrame hemorrágico",
+          "A relação de aproximadamente 63% sustenta hemotórax",
+          "A cor sanguinolenta confirma malignidade independentemente do hematócrito"
+        ],
+        "answer": 2,
+        "why": [
+          "O limiar refere-se à proporção com o hematócrito do sangue periférico.",
+          "14 pontos percentuais são a diferença absoluta, não a relação.",
+          "24 dividido por 38 supera 50%, proporção que indica hemotórax nesse contexto.",
+          "Trauma e outras causas também produzem líquido sanguinolento."
+        ],
+        "key": "Comparar hematócritos em líquido hemorrágico",
+        "ref": "AAFP — Pleural Effusion: Diagnostic Approach in Adults, 2023",
+        "url": "https://www.aafp.org/afp/2023/1100/pleural-effusion",
+        "checkedOn": "2026-12-04"
+      }
+    },
+    {
+      "id": "derrame-pleural:q046",
+      "stem": "Derrame antigo em pessoa com artrite reumatoide, de aspecto leitoso, com colesterol pleural de 270 mg/dL e sem elevação de triglicerídeos. Qual hipótese é favorecida?",
+      "options": [
+        "Quilotórax por lesão recente do ducto torácico",
+        "Transudato cardiogênico com padrão lipídico típico",
+        "Empiema confirmado apenas pela cor",
+        "Pseudoquilotórax"
+      ],
+      "answer": 3,
+      "explanation": "Colesterol elevado em derrame crônico, com triglicerídeos sem elevação, favorece derrame quiliforme.",
+      "difficulty": "Difícil",
+      "review": "editorial",
+      "editorial": {
+        "level": "Difícil",
+        "stem": "Derrame antigo em pessoa com artrite reumatoide, de aspecto leitoso, com colesterol pleural de 270 mg/dL e sem elevação de triglicerídeos. Qual hipótese é favorecida?",
+        "options": [
+          "Quilotórax por lesão recente do ducto torácico",
+          "Transudato cardiogênico com padrão lipídico típico",
+          "Empiema confirmado apenas pela cor",
+          "Pseudoquilotórax"
+        ],
+        "answer": 3,
+        "why": [
+          "O quilotórax costuma ter triglicerídeos elevados e a história não sugere lesão recente.",
+          "Esse perfil de colesterol em líquido crônico sugere outra etiologia.",
+          "O aspecto leitoso também ocorre em derrames com lipídios e não confirma empiema.",
+          "Colesterol elevado em derrame crônico, com triglicerídeos sem elevação, favorece derrame quiliforme."
+        ],
+        "key": "Padrão lipídico no derrame crônico",
+        "ref": "AAFP — Pleural Effusion: Diagnostic Approach in Adults, 2023",
+        "url": "https://www.aafp.org/afp/2023/1100/pleural-effusion",
+        "checkedOn": "2026-12-04"
+      }
+    },
+    {
+      "id": "derrame-pleural:q047",
+      "stem": "Dor torácica intensa após vômitos repetidos, derrame pleural esquerdo e amilase pleural muito elevada. Qual hipótese precisa ser avaliada com urgência?",
+      "options": [
+        "Perfuração do esôfago",
+        "Insuficiência cardíaca descompensada como explicação unificadora",
+        "Quilotórax confirmado pela amilase",
+        "Pleurite reumatoide confirmada pela amilase"
+      ],
+      "answer": 0,
+      "explanation": "A sequência após vômitos e o derrame com amilase elevada devem levantar suspeita de ruptura esofágica.",
+      "difficulty": "Difícil",
+      "review": "editorial",
+      "editorial": {
+        "level": "Difícil",
+        "stem": "Dor torácica intensa após vômitos repetidos, derrame pleural esquerdo e amilase pleural muito elevada. Qual hipótese precisa ser avaliada com urgência?",
+        "options": [
+          "Perfuração do esôfago",
+          "Insuficiência cardíaca descompensada como explicação unificadora",
+          "Quilotórax confirmado pela amilase",
+          "Pleurite reumatoide confirmada pela amilase"
+        ],
+        "answer": 0,
+        "why": [
+          "A sequência após vômitos e o derrame com amilase elevada devem levantar suspeita de ruptura esofágica.",
+          "Congestão não explica adequadamente a sequência de vômitos, dor intensa e amilase elevada.",
+          "Quilotórax é investigado com triglicerídeos e quilomícrons.",
+          "Amilase não é critério confirmatório de pleurite reumatoide."
+        ],
+        "key": "Derrame com amilase elevada e sintomas após vômitos",
+        "ref": "AAFP — Pleural Effusion: Diagnostic Approach in Adults, 2023",
+        "url": "https://www.aafp.org/afp/2023/1100/pleural-effusion",
+        "checkedOn": "2026-12-04"
+      }
+    },
+    {
+      "id": "derrame-pleural:q048",
+      "stem": "Paciente no pós-operatório apresenta dispneia súbita, taquicardia, dor pleurítica e pequeno derrame unilateral. Qual hipótese não deve ser perdida na avaliação inicial?",
+      "options": [
+        "Empiema estabelecido pelo pequeno volume",
+        "Tromboembolismo pulmonar",
+        "Quilotórax confirmado por unilateralidade",
+        "Tuberculose confirmada pelo caráter súbito"
+      ],
+      "answer": 1,
+      "explanation": "Cirurgia recente e instalação súbita de sintomas sugerem embolia, que pode acompanhar-se de derrame pequeno.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Paciente no pós-operatório apresenta dispneia súbita, taquicardia, dor pleurítica e pequeno derrame unilateral. Qual hipótese não deve ser perdida na avaliação inicial?",
+        "options": [
+          "Empiema estabelecido pelo pequeno volume",
+          "Tromboembolismo pulmonar",
+          "Quilotórax confirmado por unilateralidade",
+          "Tuberculose confirmada pelo caráter súbito"
+        ],
+        "answer": 1,
+        "why": [
+          "Volume pequeno não diagnostica infecção pleural.",
+          "Cirurgia recente e instalação súbita de sintomas sugerem embolia, que pode acompanhar-se de derrame pequeno.",
+          "A lateralidade não indica a composição do líquido.",
+          "O quadro agudo e os fatores de risco direcionam primeiro à hipótese vascular."
+        ],
+        "key": "Causas múltiplas e diferencial vascular",
+        "ref": "AAFP — Pleural Effusion: Diagnostic Approach in Adults, 2023",
+        "url": "https://www.aafp.org/afp/2023/1100/pleural-effusion",
+        "checkedOn": "2026-12-04"
+      }
+    },
+    {
+      "id": "derrame-pleural:q049",
+      "stem": "Em derrame maligno sintomático recorrente com boa reexpansão pulmonar, a pessoa deseja entender opções definitivas para reduzir reintervenções. Qual discussão é adequada?",
+      "options": [
+        "Impor cateter a todos os pacientes com pulmão expansível",
+        "Oferecer apenas toracocenteses seriadas mesmo que a pessoa deseje estratégia definitiva",
+        "Comparar cateter pleural de longa permanência e pleurodese, considerando prioridades e logística",
+        "Adiar sempre intervenção pleural até concluir o tratamento sistêmico"
+      ],
+      "answer": 2,
+      "explanation": "Quando o pulmão é expansível, ambas são opções de primeira linha para discussão conforme o caso.",
+      "difficulty": "Difícil",
+      "review": "editorial",
+      "editorial": {
+        "level": "Difícil",
+        "stem": "Em derrame maligno sintomático recorrente com boa reexpansão pulmonar, a pessoa deseja entender opções definitivas para reduzir reintervenções. Qual discussão é adequada?",
+        "options": [
+          "Impor cateter a todos os pacientes com pulmão expansível",
+          "Oferecer apenas toracocenteses seriadas mesmo que a pessoa deseje estratégia definitiva",
+          "Comparar cateter pleural de longa permanência e pleurodese, considerando prioridades e logística",
+          "Adiar sempre intervenção pleural até concluir o tratamento sistêmico"
+        ],
+        "answer": 2,
+        "why": [
+          "A escolha deve considerar a preferência, o suporte disponível e as características do paciente.",
+          "Punções podem aliviar sintomas, mas uma estratégia definitiva é apropriada para discutir a recorrência.",
+          "Quando o pulmão é expansível, ambas são opções de primeira linha para discussão conforme o caso.",
+          "A BTS recomenda que tratamento sistêmico não seja motivo para adiar sistematicamente a intervenção definitiva."
+        ],
+        "key": "Decisão compartilhada em derrame maligno",
+        "ref": "BTS — Pleural disease, 2023",
+        "url": "https://thorax.bmj.com/content/78/Suppl_3/s1",
+        "checkedOn": "2026-12-04"
+      }
+    },
+    {
+      "id": "derrame-pleural:q050",
+      "stem": "Em pessoa com cateter pleural de longa permanência para derrame maligno, o objetivo principal é controlar dispneia. Como orientar a frequência em decisão compartilhada?",
+      "options": [
+        "Drenagem diária é obrigatória para obter qualquer alívio",
+        "Suspender permanentemente a drenagem assim que houver uma sessão sem dispneia",
+        "A rotina diária garante retirada rápida em todos os pacientes",
+        "A frequência pode ser guiada por sintomas; drenagem diária pode ser discutida se a meta for pleurodese e retirada"
+      ],
+      "answer": 3,
+      "explanation": "O alívio sintomático não exige drenagem diária em todos. Quando a retirada é prioritária, maior frequência pode aumentar a chance de pleurodese.",
+      "difficulty": "Avançado",
+      "review": "editorial",
+      "editorial": {
+        "level": "Avançado",
+        "stem": "Em pessoa com cateter pleural de longa permanência para derrame maligno, o objetivo principal é controlar dispneia. Como orientar a frequência em decisão compartilhada?",
+        "options": [
+          "Drenagem diária é obrigatória para obter qualquer alívio",
+          "Suspender permanentemente a drenagem assim que houver uma sessão sem dispneia",
+          "A rotina diária garante retirada rápida em todos os pacientes",
+          "A frequência pode ser guiada por sintomas; drenagem diária pode ser discutida se a meta for pleurodese e retirada"
+        ],
+        "answer": 3,
+        "why": [
+          "A BTS não exige rotina diária apenas para controlar sintomas.",
+          "A avaliação deve considerar a evolução, volume drenado, imagem e objetivos.",
+          "A chance depende da reexpansão e de fatores individuais; não há garantia.",
+          "O alívio sintomático não exige drenagem diária em todos. Quando a retirada é prioritária, maior frequência pode aumentar a chance de pleurodese."
+        ],
+        "key": "Drenagem diária depende do objetivo do cateter",
+        "ref": "BTS — Pleural disease, 2023",
+        "url": "https://thorax.bmj.com/content/78/Suppl_3/s1",
+        "checkedOn": "2026-12-04"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Revisão editorial 03/12/2026. Base do Drive: resumo 2026 (seções centrais até p. 37) e extensivo 2026 (pp. 6–13). Comparação dirigida BTS/ERS/MS. Livro completo e recursos audiovisuais não integralmente analisados. Conteúdo educacional; revisão clínica independente pendente. Doses e procedimentos exigem protocolo local e supervisão. Em 04/12/2026, a versão 4.4 acrescentou questões e casos originais com confronto dirigido à BTS e à AAFP. As leituras do Drive acima correspondem a etapas anteriores.",
+    "reviewStatus": "independent-review-pending",
+    "acervoConsultado": true,
+    "reviewDate": "2026-12-04",
+    "sourceCoverage": [
+      {
+        "title": "Philippe Colares — Derrame pleural, Resumo Estratégico 2026 (pp. 13–37 nesta etapa; pp. iniciais na etapa anterior)",
+        "url": "https://drive.google.com/file/d/1eaEz_SztQ-5C47GMWfPyQgnuJO7Gqko3/view",
+        "scope": "pp. 13–37 nesta etapa; início consultado anteriormente",
+        "status": "textual-partial"
+      },
+      {
+        "title": "Ricardo Siufi — Derrame pleural, Curso Extensivo 2026 (pp. 6–13, leitura parcial)",
+        "url": "https://drive.google.com/file/d/1gYRLTx2UVEEfKRAqp5xMv6U-cLSH3ntR/view",
+        "scope": "pp. 6–13 (sumário, anatomia, fisiopatologia e clínica)",
+        "status": "partial"
+      }
+    ],
+    "externalReview": [
+      {
+        "title": "BTS — Pleural disease, 2023",
+        "url": "https://thorax.bmj.com/content/78/Suppl_3/s1",
+        "scope": "Versão 4.4: investigação do derrame unilateral, infecção pleural e derrame maligno."
+      },
+      {
+        "title": "BTS — Procedimentos pleurais, 2023",
+        "url": "https://thorax.bmj.com/content/78/Suppl_3/s43",
+        "scope": "Versão 4.4: segurança, complicações e imagem após aspiração pleural."
+      },
+      {
+        "title": "AAFP — Pleural Effusion: Diagnostic Approach in Adults, 2023",
+        "url": "https://www.aafp.org/afp/2023/1100/pleural-effusion",
+        "scope": "Versão 4.4: critérios de Light, decisão de amostragem e análise dirigida do líquido."
+      },
+      {
+        "title": "ERS — Benign pleural effusions in adults",
+        "url": "https://publications.ersnet.org/lookup/doi/10.1183/13993003.02307-2023"
+      },
+      {
+        "title": "ERS — What is new in pleural infections?",
+        "url": "https://publications.ersnet.org/content/breathe/22/1/250038"
+      },
+      {
+        "title": "Ministério da Saúde — Tratamento da tuberculose",
+        "url": "https://www.gov.br/aids/pt-br/assuntos/tuberculose/tratamento"
+      },
+      {
+        "title": "ICMR — Antimicrobial guidelines, parapneumonic effusion/empyema",
+        "url": "https://amrtg.icmr.org.in/section-info/12/7"
+      },
+      {
+        "title": "Ministério da Saúde — Linhas de Cuidado: planejamento terapêutico",
+        "url": "https://linhasdecuidado.saude.gov.br/portal/hiv/unidade-de-atencao-primaria/planejamento-terapeutico/"
+      }
+    ]
+  },
+  "additionalCases": [
+    {
+      "title": "Congestão com novo achado unilateral",
+      "presentation": "Mulher de 73 anos com insuficiência cardíaca é internada por ortopneia e edema. Após diurese, fica sem ortopneia e o derrame esquerdo desaparece. O derrame direito cresce e ela apresenta febre e dor ao respirar. O ultrassom revela coleção direita com septações.",
+      "question": "Qual decisão evita atribuir todos os achados à cardiopatia?",
+      "options": [
+        "Intensificar a diurese antes de qualquer investigação pleural",
+        "Investigar a coleção direita e avaliar amostragem guiada por imagem se houver acesso seguro",
+        "Presumir malignidade com base apenas nas septações",
+        "Puncionar ambos os hemitórax na mesma sessão"
+      ],
+      "answer": 1,
+      "explanation": "A melhora da congestão contrasta com a progressão unilateral e a febre. É preciso buscar uma causa concomitante, como infecção. Ultrassom caracteriza a coleção e avalia janela de coleta. Na suspeita de infecção, a análise inclui pH imediato quando não há pus e amostragem microbiológica.",
+      "reference": {
+        "title": "BTS — Pleural disease, 2023",
+        "url": "https://thorax.bmj.com/content/78/Suppl_3/s1"
+      }
+    },
+    {
+      "title": "Coleção infectada após o dreno inicial",
+      "presentation": "Homem de 59 anos recebe antibiótico e dreno por infecção pleural. Após saída inicial de líquido, o fluxo cessa. Ele segue febril e o ultrassom mostra coleção loculada residual. A equipe ainda não confirmou posição e permeabilidade do dreno.",
+      "question": "Qual é a melhor sequência para reavaliar o controle do foco?",
+      "options": [
+        "Retirar o dreno porque o fluxo parou",
+        "Usar DNase isolada antes de conferir o dreno",
+        "Esperar a cultura final mesmo que a coleção persista",
+        "Conferir posição e permeabilidade, reavaliar a coleção e discutir terapia intrapleural combinada ou avaliação cirúrgica conforme a evolução"
+      ],
+      "answer": 3,
+      "explanation": "Fluxo cessado com coleção residual pode indicar obstrução, má posição ou loculação. Primeiro, confirme se a via de drenagem é funcional. Se persistir coleção após drenagem inicial, tPA mais DNase é uma opção condicional com avaliação de sangramento. A resposta clínica e a anatomia orientam a discussão cirúrgica.",
+      "reference": {
+        "title": "BTS — Pleural disease, 2023",
+        "url": "https://thorax.bmj.com/content/78/Suppl_3/s1"
+      }
+    },
+    {
+      "title": "Derrame maligno e reexpansão limitada",
+      "presentation": "Homem de 68 anos com adenocarcinoma pulmonar tem derrame maligno de repetição. A aspiração alivia a dispneia, mas a imagem pós-procedimento mostra não reexpansão significativa. Ele prefere reduzir idas ao hospital e tem apoio domiciliar.",
+      "question": "Qual estratégia merece discussão prioritária?",
+      "options": [
+        "Cateter pleural de longa permanência e plano de acompanhamento ambulatorial",
+        "Pleurodese com talco contando com aposição pleural apesar da não reexpansão",
+        "Aguardar quimioterapia, mesmo com recorrência sintomática",
+        "Drenagem com sucção contínua para forçar reexpansão"
+      ],
+      "answer": 0,
+      "explanation": "Quando a não reexpansão é significativa, a falta de aposição pleural limita a chance de pleurodese. O cateter pode aliviar sintomas e combinar com a preferência ambulatorial. A conversa inclui quem fará a drenagem, cuidados locais e quando retornar.",
+      "reference": {
+        "title": "BTS — Pleural disease, 2023",
+        "url": "https://thorax.bmj.com/content/78/Suppl_3/s1"
+      }
+    },
+    {
+      "title": "Dor torácica e hipoxemia durante a aspiração",
+      "presentation": "Mulher de 55 anos com derrame volumoso inicia aspiração terapêutica monitorada. Com 750 mL drenados, apresenta tosse persistente, dor torácica e dessaturação.",
+      "question": "Qual é a prioridade imediata?",
+      "options": [
+        "Prosseguir até 1,5 L porque o teto ainda não foi atingido",
+        "Trocar para sucção de parede e acelerar o esvaziamento",
+        "Interromper a aspiração, avaliar e estabilizar a paciente e investigar complicações",
+        "Concluir a aspiração e observar sem reavaliar a hipóxia"
+      ],
+      "answer": 2,
+      "explanation": "Sintomas como dor e dispneia durante a aspiração indicam interrupção mesmo abaixo do limite habitual. A dessaturação exige avaliação imediata da oxigenação e investigação de complicações, como pneumotórax ou edema de reexpansão, conforme exame e imagem.",
+      "reference": {
+        "title": "BTS — Procedimentos pleurais, 2023",
+        "url": "https://thorax.bmj.com/content/78/Suppl_3/s43"
+      }
+    }
+  ]
+}

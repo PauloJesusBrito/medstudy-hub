@@ -1,0 +1,440 @@
+{
+  "schemaVersion": 1,
+  "id": "injuria-renal-aguda-e-doenca-renal-cronica",
+  "legacyIndex": 7,
+  "area": "Clínica Médica",
+  "specialty": "Nefrologia",
+  "title": "Injúria renal aguda e doença renal crônica",
+  "subtitle": "Definições, classificação, investigação e tratamento",
+  "summary": [
+    [
+      "IRA: definição",
+      "Critérios KDIGO clássicos: creatinina sobe ≥0,3 mg/dL em 48h; ou ≥1,5 vez basal em 7 dias; ou diurese <0,5 mL/kg/h por ≥6h. O projeto KDIGO 2026 AKI/AKD estava em revisão pública na data deste caderno; não confundir minuta com guideline final."
+    ],
+    [
+      "Causas e investigação",
+      "Pré-renal: hipovolemia, choque, IC. Intrínseca: necrose tubular, nefrite intersticial, glomerulonefrite, doença vascular. Pós-renal: obstrução. Avaliar perdas, fármacos, volemia, creatinina basal, eletrólitos, urina/sedimento e imagem se obstrução. Suspender nefrotóxicos e tratar causa."
+    ],
+    [
+      "Estadiamento e complicações",
+      "Estágio 1: 1,5–1,9 vez basal ou +0,3 mg/dL; estágio 2: 2–2,9 vezes; estágio 3: ≥3 vezes, creatinina ≥4 mg/dL ou terapia renal substitutiva. Oligúria também participa do estadiamento. Complicações: hipercalemia, acidose, sobrecarga e uremia."
+    ],
+    [
+      "DRC: definição e classificação",
+      "Anormalidade estrutural/funcional por ≥3 meses. Critérios: TFGe <60 mL/min/1,73m² ou marcador de lesão (albuminúria, sedimento, imagem, histologia, transplante). Classificar por causa, TFG G1–G5 e albuminúria A1–A3."
+    ],
+    [
+      "Tratamento da DRC",
+      "Controlar PA, sal, tabagismo, glicemia e risco cardiovascular. IECA/BRA em albuminúria quando indicados; iSGLT2 em muitos perfis de DRC conforme TFGe/indicação. Monitorar creatinina e potássio após bloqueio do SRAA. Ajustar doses e evitar nefrotóxicos."
+    ],
+    [
+      "Diálise e seguimento",
+      "Não decidir diálise por creatinina isolada. Indicações: hipercalemia refratária, acidose grave, edema pulmonar/sobrecarga refratária, complicações urêmicas e intoxicações selecionadas. Após IRA, reavaliar função renal e albuminúria."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "1. Injúria renal aguda: definição e mecanismos",
+      "html": "<p>Injúria renal aguda (IRA) é queda abrupta da função renal, reconhecida por aumento da creatinina e/ou redução da diurese. Critérios KDIGO clássicos: aumento de creatinina ≥0,3 mg/dL em 48 h, aumento ≥1,5 vez o basal em até 7 dias, ou diurese <0,5 mL/kg/h por pelo menos 6 h. A creatinina pode demorar a subir, e valores basais desconhecidos dificultam o diagnóstico.</p><p><b>Pré-renal:</b> perfusão reduzida por hipovolemia, hemorragia, sepse, insuficiência cardíaca ou cirrose. <b>Intrínseca:</b> lesão tubular isquêmica/tóxica, nefrite intersticial, glomerulonefrite, microangiopatia ou doença vascular. <b>Pós-renal:</b> obstrução por próstata, cálculo, tumor ou coágulo. As categorias podem coexistir; hipoperfusão prolongada evolui para lesão tubular.</p><p>Estadiamento KDIGO: estágio 1 (creatinina 1,5–1,9 vez basal ou +0,3 mg/dL; ou oligúria 6–12 h), estágio 2 (2,0–2,9 vezes; ou oligúria ≥12 h) e estágio 3 (≥3 vezes, creatinina ≥4 mg/dL, início de terapia renal substitutiva ou oligúria grave/prolongada). Estágio e gravidade clínica não são sinônimos perfeitos.</p>"
+    },
+    {
+      "title": "2. Investigação diagnóstica e abordagem inicial",
+      "html": "<p>Comparar creatinina com valores prévios, quantificar diurese, avaliar pressão/perfusão, peso, balanço hídrico, perdas, uso de contraste, anti-inflamatórios, IECA/ARA-II, diuréticos, antibióticos e suplementos. Examinar sinais de congestão e hipovolemia. Solicitar ureia, creatinina, sódio, potássio, bicarbonato, hemograma, urina tipo 1 e sedimento; quantificar albuminúria/proteinúria se indicado.</p><p>Na urina, cilindros granulosos “muddy brown” favorecem lesão tubular; cilindros hemáticos/hemácias dismórficas sugerem glomerulonefrite; piúria estéril e cilindros leucocitários podem ocorrer em nefrite intersticial. Frações de excreção de sódio/ureia podem ajudar, mas sofrem influência de diuréticos, sepse, DRC e tempo de coleta; não devem ser interpretadas isoladamente.</p><p>Ultrassonografia renal/vesical é importante quando obstrução é possível, há anúria, próstata aumentada, dor ou ausência de causa clara. IRA com hematúria/proteinúria importante, rash, eosinofilia, hemoptise, hipercalemia, edema pulmonar ou rápida progressão requer investigação urgente e nefrologia.</p>"
+    },
+    {
+      "title": "3. Tratamento da IRA: corrigir causa e evitar dano adicional",
+      "html": "<p>Tratar a causa: repor volume se hipovolemia, controlar sepse e foco infeccioso, otimizar débito cardíaco, aliviar obstrução e suspender/ajustar nefrotóxicos. Cristaloide isotônico é usual quando há hipovolemia, mas volume deve ser guiado por perfusão e reavaliação; não administrar fluidos indefinidamente em paciente congesto. Vasopressor pode ser necessário em choque após reposição apropriada.</p><p>Revisar doses de todos os fármacos pela função renal e pelo estado não estacionário da creatinina. Evitar contraste ou outros nefrotóxicos quando não essenciais, mas não negar exame que muda manejo sem ponderar risco/benefício. Diuréticos não previnem IRA nem “recuperam” rim; usar para controlar sobrecarga se houver resposta, não para tratar oligúria isolada.</p><p>Monitorar diurese, balanço, peso, potássio, bicarbonato, ureia e creatinina. Nutrição e aporte proteico devem ser individualizados; restrição proteica extrema não é estratégia para “poupar rim” na IRA crítica.</p>"
+    },
+    {
+      "title": "4. Complicações urgentes e indicação de diálise",
+      "html": "<p>Complicações incluem hipercalemia, acidose metabólica, sobrecarga volêmica/edema pulmonar, uremia (encefalopatia, pericardite, sangramento) e distúrbios de sódio/fósforo. Hipercalemia com alteração eletrocardiográfica exige estabilizar membrana com cálcio IV, deslocar potássio para dentro das células e remover potássio do organismo; monitorar glicemia após insulina.</p><p>Indicações clássicas de terapia renal substitutiva podem ser lembradas como AEIOU: <b>A</b>cidose grave refratária; <b>E</b>letrólitos, especialmente hipercalemia refratária; <b>I</b>ntoxicações dializáveis; <b>O</b>verload/sobrecarga refratária; <b>U</b>remia sintomática. A decisão integra trajetória clínica, exames, resposta ao tratamento e contexto — não apenas um número isolado de creatinina ou ureia.</p>"
+    },
+    {
+      "title": "5. Doença renal crônica: definição e classificação",
+      "html": "<p>DRC é anormalidade estrutural ou funcional renal por pelo menos 3 meses, com repercussão para saúde. Critérios incluem TFGe <60 mL/min/1,73 m² ou marcador de lesão renal persistente (RAC ≥30 mg/g, alterações do sedimento, imagem, histologia ou transplante). Classificar por causa, categoria de TFG (G1–G5) e albuminúria (A1–A3), a matriz CGA.</p><p>G1 ≥90 e G2 60–89 exigem marcador de lesão renal para diagnóstico de DRC; G3a 45–59, G3b 30–44, G4 15–29, G5 <15 mL/min/1,73 m². Albuminúria A1 <30, A2 30–300 e A3 >300 mg/g. Um resultado isolado alterado durante exercício, febre ou infecção urinária deve ser confirmado quando apropriado.</p><p>Etiologias comuns: diabetes e hipertensão; também glomerulopatias, doença tubulointersticial, obstrução, doença policística e causas vasculares. Avaliar velocidade de declínio, potássio, bicarbonato, hemoglobina, cálcio, fósforo, PTH e risco cardiovascular conforme estágio.</p>"
+    },
+    {
+      "title": "6. Proteção renal, progressão e acompanhamento",
+      "html": "<p>Intervenções incluem controle pressórico, redução de sal, cessar tabagismo, atividade física, controle glicêmico e de peso, vacinação e evitar nefrotóxicos. Em albuminúria A2/A3, IECA ou BRA em dose máxima tolerada reduzem progressão; não combinar IECA com BRA. Verificar PA, creatinina e potássio em 2–4 semanas após iniciar/aumentar e manter, em regra, salvo aumento de creatinina >30% em 4 semanas, hipotensão sintomática ou hipercalemia não controlada.</p><p>iSGLT2 são recomendados em DM2+DRC com TFGe ≥20; também em adultos com DRC e TFGe ≥20 com RAC ≥200 mg/g ou insuficiência cardíaca, independentemente de albuminúria, e podem ser considerados em TFGe 20–45 com RAC menor. Uma queda inicial reversível da TFGe não significa necessariamente dano. Finerenona é opção em DM2 com albuminúria persistente, TFGe e potássio adequados, apesar de bloqueio RAS otimizado.</p><p>Encaminhar nefrologia em TFGe <30, albuminúria muito elevada, queda rápida/risco elevado de falência renal, hematúria glomerular, hipertensão resistente, alterações persistentes de potássio/acidose ou etiologia incerta. Planejar precocemente terapia renal substitutiva/transplante quando risco de falência renal é alto.</p>"
+    },
+    {
+      "title": "Atualização de evidências — IRA e DRC",
+      "html": "<div class='call good'><b>Revisão de fontes — 21/11/2026</b></div><p>A diretriz publicada de DRC continua sendo KDIGO 2024. A revisão focada de medicamentos KDIGO 2027 teve consulta pública encerrada em 04/11/2026 e estava em revisão, portanto NÃO é diretriz final. A atualização KDIGO 2026 de IRA/AKD também permanece em fase de preparação após revisão pública; usar critérios KDIGO publicados e protocolos atuais, sem apresentar o draft como norma final.</p>"
+    }
+  ],
+  "drugs": [
+    [
+      "Cristaloide isotônico (preferir balanceado quando apropriado)",
+      "Reposição intravascular",
+      "Bólus pequeno (p. ex., 250–500 mL) com reavaliação imediata em adulto com hipovolemia; repetir apenas se houver resposta e ausência de congestão.",
+      "Reavaliar a cada bolus; interromper quando perfusão corrigida ou houver congestão.",
+      "Não é protocolo universal. Em choque, sepse, cardiopatia/DRC e idosos, individualizar e seguir protocolo de emergência."
+    ],
+    [
+      "Gluconato de cálcio 10%",
+      "Estabilizador de membrana miocárdica",
+      "10 mL IV em 2–5 min se hipercalemia com alterações ECG/toxicidade; pode repetir se ECG não melhorar.",
+      "Efeito temporário; repetir apenas conforme ECG e protocolo enquanto outras medidas atuam.",
+      "Não reduz potássio sérico. Monitorar ECG; usar cloreto de cálcio preferencialmente em acesso central quando protocolo indicar."
+    ],
+    [
+      "Insulina regular + glicose",
+      "Insulina; desloca K⁺ para o meio intracelular",
+      "Insulina regular 10 U IV + glicose 25 g IV (p. ex., 50 mL de glicose 50%), conforme protocolo local e glicemia.",
+      "Efeito temporário (horas); monitorar glicemia por pelo menos 4–6 h e repetir K⁺.",
+      "Risco de hipoglicemia, sobretudo na DRC. Ajuste da glicose conforme glicemia basal e protocolo."
+    ],
+    [
+      "Salbutamol nebulizado",
+      "Agonista beta-2; desloca K⁺ intracelular",
+      "10–20 mg nebulizados em dose para hipercalemia, como adjuvante, conforme protocolo de emergência.",
+      "Temporário; reavaliar potássio e resposta.",
+      "Não usar como monoterapia; pode causar taquicardia/tremor e resposta é variável."
+    ],
+    [
+      "Losartana",
+      "BRA; bloqueio do receptor AT1",
+      "Iniciar frequentemente 25–50 mg VO 1x/dia; titular até 100 mg/dia conforme PA, potássio, TFGe e tolerância.",
+      "Uso crônico na DRC albuminúrica/hipertensão; manter se tolerado.",
+      "Monitorar creatinina e potássio em 2–4 semanas. Não associar a IECA. Contraindicada na gestação; cautela em hipercalemia/estenose bilateral de artéria renal."
+    ],
+    [
+      "Enalapril",
+      "IECA",
+      "Iniciar 2,5–5 mg VO 1–2x/dia; titular gradualmente até dose máxima tolerada segundo PA, potássio e função renal.",
+      "Uso crônico em indicação apropriada.",
+      "Monitorar creatinina e K⁺ em 2–4 semanas; tosse/angioedema, hiperpotassemia. Não combinar com BRA; contraindicado na gestação."
+    ],
+    [
+      "Empagliflozina / dapagliflozina",
+      "Inibidor SGLT2 com proteção renal/cardíaca",
+      "Empagliflozina 10 mg VO 1x/dia ou dapagliflozina 10 mg VO 1x/dia, desde que critérios de TFGe/indicação sejam atendidos.",
+      "Crônico, mesmo com queda subsequente da TFGe abaixo do limiar de início, se tolerado e não iniciada diálise.",
+      "Pausar em cirurgia, jejum prolongado e doença crítica; avaliar hipovolemia, infecção genital e cetoacidose."
+    ],
+    [
+      "Finerenona",
+      "Antagonista não esteroidal do receptor mineralocorticoide",
+      "10 mg VO/dia se TFGe 25–59; 20 mg VO/dia se TFGe ≥60, quando K⁺ permite. Ajustar após 4 semanas conforme potássio/TFGe.",
+      "Crônico, com monitorização contínua.",
+      "Não iniciar se K⁺ >5,0 mmol/L; checar K⁺/TFGe em 4 semanas e periodicamente. Risco de hipercalemia e interações CYP3A4."
+    ]
+  ],
+  "notes": "A recomendação KDIGO 2026 para IRA ainda estava em revisão pública; definições e estadiamento clássicos usados neste capítulo são os critérios KDIGO publicados anteriormente. Em IRA, a creatinina não está em estado estável e a TFGe calculada pode ser imprecisa para ajuste de doses.",
+  "references": [
+    {
+      "title": "KDIGO 2024 — CKD Evaluation and Management (published guideline)",
+      "url": "https://kdigo.org/guidelines/ckd-evaluation-and-management/"
+    },
+    {
+      "title": "KDIGO — AKI/AKD 2026 update (public-review draft; not final)",
+      "url": "https://kdigo.org/guidelines/acute-kidney-injury/"
+    },
+    {
+      "title": "KDIGO 2027 CKD medication update (draft under revision; not final)",
+      "url": "https://kdigo.org/guidelines/ckd-evaluation-and-management/"
+    }
+  ],
+  "case": {
+    "title": "IRA com hipercalemia e alterações no ECG",
+    "presentation": "Homem de 71 anos com vômitos e oligúria há dois dias. Creatinina aumentou de 1,0 para 2,2 mg/dL, potássio 6,8 mEq/L e ECG com ondas T apiculadas.",
+    "question": "Qual é a prioridade imediata?",
+    "options": [
+      "Repetir exames em uma semana",
+      "Tratar a hipercalemia com risco elétrico imediatamente, estabilizando membrana e reduzindo potássio, além de tratar a causa da IRA",
+      "Iniciar IECA",
+      "Restringir potássio e dar alta"
+    ],
+    "answer": 1,
+    "explanation": "Hipercalemia com alterações eletrocardiográficas é emergência. Cálcio IV estabiliza a membrana; insulina com glicose e beta-agonista deslocam potássio para o intracelular; avaliar medidas de remoção e diálise se refratária. Corrigir hipovolemia/causa e suspender nefrotóxicos."
+  },
+  "flashcards": [
+    {
+      "id": "injuria-renal-aguda-e-doenca-renal-cronica:f001",
+      "question": "Quais critérios definem IRA pelo KDIGO clássico?",
+      "answer": "Creatinina ↑≥0,3 mg/dL em 48 h; ou ≥1,5 vez basal em 7 dias; ou diurese <0,5 mL/kg/h por ≥6 h."
+    },
+    {
+      "id": "injuria-renal-aguda-e-doenca-renal-cronica:f002",
+      "question": "Quais são os três grupos etiológicos de IRA?",
+      "answer": "Pré-renal (hipoperfusão), intrínseca (lesão parenquimatosa) e pós-renal (obstrução). Podem coexistir."
+    },
+    {
+      "id": "injuria-renal-aguda-e-doenca-renal-cronica:f003",
+      "question": "Como se define DRC?",
+      "answer": "Anormalidade de estrutura ou função renal por pelo menos 3 meses, com impacto na saúde; classificar por causa, TFG (G1–G5) e albuminúria (A1–A3)."
+    },
+    {
+      "id": "injuria-renal-aguda-e-doenca-renal-cronica:f004",
+      "question": "Quais são indicações clássicas para diálise urgente?",
+      "answer": "Complicações refratárias: acidose grave, distúrbios eletrolíticos (especialmente hipercalemia), intoxicações dializáveis, sobrecarga de volume/edema pulmonar e complicações urêmicas."
+    },
+    {
+      "id": "injuria-renal-aguda-e-doenca-renal-cronica:f005",
+      "question": "Por que eTFG calculada é limitada durante IRA?",
+      "answer": "Porque creatinina não está em estado estacionário; a equação pode não refletir a função renal instantânea e pode induzir erro na interpretação e ajuste medicamentoso."
+    }
+  ],
+  "questions": [
+    {
+      "id": "injuria-renal-aguda-e-doenca-renal-cronica:q001",
+      "stem": "Critério clássico de IRA:",
+      "options": [
+        "Creatinina +0,3 mg/dL em 48 horas",
+        "Creatinina sempre >5 mg/dL",
+        "TFGe <90 por um dia",
+        "Proteinúria isolada"
+      ],
+      "answer": 0,
+      "explanation": "Critérios incluem aumento ≥0,3 mg/dL em 48h, ≥1,5 vez basal em 7 dias ou oligúria.",
+      "difficulty": "Médio",
+      "review": "legacy",
+      "editorial": null
+    },
+    {
+      "id": "injuria-renal-aguda-e-doenca-renal-cronica:q002",
+      "stem": "Diarreia intensa, hipotensão e mucosas secas com IRA sugerem:",
+      "options": [
+        "Pós-renal",
+        "IRA pré-renal",
+        "Glomerulonefrite obrigatória",
+        "Doença policística"
+      ],
+      "answer": 1,
+      "explanation": "Perdas e hipovolemia reduzem perfusão renal.",
+      "difficulty": "Fácil",
+      "review": "legacy",
+      "editorial": null
+    },
+    {
+      "id": "injuria-renal-aguda-e-doenca-renal-cronica:q003",
+      "stem": "Definição temporal de DRC:",
+      "options": [
+        "Alteração renal por pelo menos 3 meses",
+        "Creatinina alta por 24h",
+        "Oligúria por 2h",
+        "Hematúria isolada"
+      ],
+      "answer": 0,
+      "explanation": "DRC exige anormalidade por ≥3 meses.",
+      "difficulty": "Fácil",
+      "review": "legacy",
+      "editorial": null
+    },
+    {
+      "id": "injuria-renal-aguda-e-doenca-renal-cronica:q004",
+      "stem": "Indicação clássica de diálise se refratária:",
+      "options": [
+        "Hipercalemia grave",
+        "Creatinina 1,3 isolada",
+        "Proteinúria leve",
+        "Hipertensão controlada"
+      ],
+      "answer": 0,
+      "explanation": "Hipercalemia refratária pode causar arritmia fatal.",
+      "difficulty": "Médio",
+      "review": "legacy",
+      "editorial": null
+    },
+    {
+      "id": "injuria-renal-aguda-e-doenca-renal-cronica:q005",
+      "stem": "Classificação prognóstica KDIGO da DRC usa:",
+      "options": [
+        "Apenas ureia",
+        "Causa, TFG e albuminúria",
+        "Somente pressão arterial",
+        "Apenas idade"
+      ],
+      "answer": 1,
+      "explanation": "Classificação CGA: causa, categoria de TFG e albuminúria.",
+      "difficulty": "Fácil",
+      "review": "legacy",
+      "editorial": null
+    },
+    {
+      "id": "injuria-renal-aguda-e-doenca-renal-cronica:q006",
+      "stem": "Paciente com diarreia intensa e hipotensão apresenta creatinina que aumentou 0,4 mg/dL em 48 horas. Como interpretar?",
+      "options": [
+        "Não caracteriza IRA porque creatinina está abaixo de 2 mg/dL",
+        "Preenche critério de injúria renal aguda",
+        "Define doença renal crônica por si só",
+        "Só tem IRA se houver anúria"
+      ],
+      "answer": 1,
+      "explanation": "A elevação de creatinina ≥0,3 mg/dL em 48 horas preenche critério KDIGO clássico de IRA, mesmo quando o valor absoluto não parece muito elevado.",
+      "difficulty": "Médio",
+      "review": "legacy",
+      "editorial": null
+    },
+    {
+      "id": "injuria-renal-aguda-e-doenca-renal-cronica:q007",
+      "stem": "Paciente com IRA apresenta potássio de 7,0 mEq/L e ondas T apiculadas no ECG. Qual é a prioridade imediata?",
+      "options": [
+        "Aguardar nova dosagem em 24 horas",
+        "Estabilizar membrana miocárdica com cálcio IV e iniciar medidas de deslocamento/remoção de potássio",
+        "Administrar apenas resina por via oral",
+        "Orientar dieta pobre em potássio e dar alta"
+      ],
+      "answer": 1,
+      "explanation": "Hipercalemia com alterações eletrocardiográficas é emergência: cálcio IV estabiliza membrana, enquanto insulina/glicose e beta-agonista deslocam K; medidas definitivas removem potássio e tratam a causa.",
+      "difficulty": "Médio",
+      "review": "legacy",
+      "editorial": null
+    },
+    {
+      "id": "injuria-renal-aguda-e-doenca-renal-cronica:q008",
+      "stem": "Paciente com DRC apresenta albuminúria persistente e hipertensão. Qual classe farmacológica é frequentemente nefroprotetora, conforme contexto?",
+      "options": [
+        "AINE de uso contínuo",
+        "IECA ou BRA, com monitorização de creatinina e potássio",
+        "Combinação de IECA e BRA de rotina",
+        "Corticoide em todos os pacientes"
+      ],
+      "answer": 1,
+      "explanation": "Bloqueio do sistema renina-angiotensina é indicado em perfis com albuminúria e hipertensão; não combinar IECA+BRA rotineiramente e monitorar creatinina e potássio após início/ajuste.",
+      "difficulty": "Difícil",
+      "review": "legacy",
+      "editorial": null
+    },
+    {
+      "id": "injuria-renal-aguda-e-doenca-renal-cronica:q009",
+      "stem": "Qual conjunto de achados configura indicação clássica para considerar terapia renal substitutiva urgente?",
+      "options": [
+        "Creatinina elevada isoladamente",
+        "TFGe abaixo de 60 em uma única coleta",
+        "Hipercalemia refratária, acidose grave refratária, edema pulmonar refratário ou complicações urêmicas",
+        "Oligúria de uma hora sem outros dados"
+      ],
+      "answer": 2,
+      "explanation": "A decisão é clínica e guiada por complicações refratárias, não por um valor isolado de creatinina ou ureia. O mnemônico AEIOU pode ajudar a organizar a avaliação.",
+      "difficulty": "Médio",
+      "review": "legacy",
+      "editorial": null
+    },
+    {
+      "id": "injuria-renal-aguda-e-doenca-renal-cronica:q010",
+      "stem": "Para classificar DRC, qual elemento temporal é necessário?",
+      "options": [
+        "Uma creatinina discretamente elevada em um dia",
+        "Anormalidade de estrutura ou função renal presente por pelo menos 3 meses",
+        "Qualquer episódio isolado de hematúria",
+        "TFGe menor que 90 por 24 horas"
+      ],
+      "answer": 1,
+      "explanation": "A cronicidade de pelo menos três meses diferencia DRC de alterações agudas. Classificar causa, categoria de TFG e albuminúria auxilia prognóstico e manejo.",
+      "difficulty": "Fácil",
+      "review": "legacy",
+      "editorial": null
+    },
+    {
+      "id": "injuria-renal-aguda-e-doenca-renal-cronica:q011",
+      "stem": "Paciente com TFGe de 48 mL/min/1,73 m² documentada pela primeira vez, sem exames anteriores. Qual conclusão é correta?",
+      "options": [
+        "DRC confirmada sem necessidade de investigar cronicidade",
+        "A redução da TFGe exige investigação e confirmação de cronicidade",
+        "Diálise obrigatória",
+        "Função renal normal"
+      ],
+      "answer": 1,
+      "explanation": "Investigar causa, função renal prévia e marcadores de lesão; distinguir IRA de DRC.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "topic": "Injúria renal",
+        "level": "Médio",
+        "stem": "Paciente com TFGe de 48 mL/min/1,73 m² documentada pela primeira vez, sem exames anteriores. Qual conclusão é correta?",
+        "options": [
+          "DRC confirmada sem necessidade de investigar cronicidade",
+          "A redução da TFGe exige investigação e confirmação de cronicidade",
+          "Diálise obrigatória",
+          "Função renal normal"
+        ],
+        "answer": 1,
+        "why": [
+          "Uma medida isolada não estabelece persistência por pelo menos três meses.",
+          "Investigar causa, função renal prévia e marcadores de lesão; distinguir IRA de DRC.",
+          "Indicação de diálise depende de quadro clínico e complicações, não desse valor isolado.",
+          "A TFGe está abaixo de 60 e merece investigação."
+        ],
+        "ref": "KDIGO 2024 — avaliação e manejo da DRC",
+        "url": "https://kdigo.org/guidelines/ckd-evaluation-and-management/",
+        "key": "A DRC exige demonstração de cronicidade."
+      }
+    },
+    {
+      "id": "injuria-renal-aguda-e-doenca-renal-cronica:q012",
+      "stem": "Qual categoria de albuminúria corresponde a uma relação albumina/creatinina urinária de 420 mg/g persistente?",
+      "options": [
+        "A1",
+        "A2",
+        "A3",
+        "G3b"
+      ],
+      "answer": 2,
+      "explanation": "A3 corresponde a valores acima de 300 mg/g.",
+      "difficulty": "Fácil",
+      "review": "editorial",
+      "editorial": {
+        "topic": "Injúria renal",
+        "level": "Fácil",
+        "stem": "Qual categoria de albuminúria corresponde a uma relação albumina/creatinina urinária de 420 mg/g persistente?",
+        "options": [
+          "A1",
+          "A2",
+          "A3",
+          "G3b"
+        ],
+        "answer": 2,
+        "why": [
+          "A1 corresponde a menos de 30 mg/g.",
+          "A2 corresponde a 30–300 mg/g.",
+          "A3 corresponde a valores acima de 300 mg/g.",
+          "G3b é categoria de filtração glomerular, não de albuminúria."
+        ],
+        "ref": "KDIGO 2024 — avaliação e manejo da DRC",
+        "url": "https://kdigo.org/guidelines/ckd-evaluation-and-management/",
+        "key": "Classificar DRC por causa, categoria G e categoria A."
+      }
+    },
+    {
+      "id": "injuria-renal-aguda-e-doenca-renal-cronica:q013",
+      "stem": "Adulto com DM2, DRC confirmada, TFGe 26, albuminúria 530 mg/g, clinicamente estável, sem contraindicações. Qual classe tem recomendação de proteção renal específica nesse cenário?",
+      "options": [
+        "Inibidor de SGLT2",
+        "AINE de uso contínuo",
+        "Sulfonilureia como única medida nefroprotetora",
+        "Diurético de alça obrigatoriamente, independentemente de volemia"
+      ],
+      "answer": 0,
+      "explanation": "KDIGO recomenda SGLT2i em DM2 e DRC com TFGe ≥20; conferir indicação e segurança do agente.",
+      "difficulty": "Avançado",
+      "review": "editorial",
+      "editorial": {
+        "topic": "Injúria renal",
+        "level": "Avançado",
+        "stem": "Adulto com DM2, DRC confirmada, TFGe 26, albuminúria 530 mg/g, clinicamente estável, sem contraindicações. Qual classe tem recomendação de proteção renal específica nesse cenário?",
+        "options": [
+          "Inibidor de SGLT2",
+          "AINE de uso contínuo",
+          "Sulfonilureia como única medida nefroprotetora",
+          "Diurético de alça obrigatoriamente, independentemente de volemia"
+        ],
+        "answer": 0,
+        "why": [
+          "KDIGO recomenda SGLT2i em DM2 e DRC com TFGe ≥20; conferir indicação e segurança do agente.",
+          "AINE pode agravar função renal e não é nefroprotetor.",
+          "Controle glicêmico isolado não substitui estratégia com benefício renal demonstrado; sulfonilureias também podem causar hipoglicemia.",
+          "Diurético de alça trata sobrecarga volêmica quando indicada, não é obrigatório na euvolemia."
+        ],
+        "ref": "KDIGO 2024 — avaliação e manejo da DRC",
+        "url": "https://kdigo.org/guidelines/ckd-evaluation-and-management/",
+        "key": "Benefício renal dos SGLT2i deve ser distinguido de mero controle glicêmico."
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "MedStudy Hub 3.3",
+    "reviewStatus": "independent-review-pending",
+    "acervoConsultado": false
+  }
+}

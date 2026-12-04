@@ -1,0 +1,332 @@
+{
+  "schemaVersion": 1,
+  "id": "doencas-tubulointersticiais-e-glomerulares",
+  "legacyIndex": 8,
+  "area": "Clínica Médica",
+  "specialty": "Nefrologia",
+  "title": "Doenças tubulointersticiais e glomerulares",
+  "subtitle": "Nefrites intersticiais, síndromes glomerulares e abordagem diagnóstica",
+  "summary": [
+    [
+      "Síndrome nefrítica",
+      "Inflamação glomerular: hematúria dismórfica, cilindros hemáticos, proteinúria variável, edema, hipertensão e queda da TFG. Causas: pós-infecciosa, IgA, lúpus, ANCA e anti-MBG."
+    ],
+    [
+      "Síndrome nefrótica",
+      "Proteinúria importante (classicamente ≥3,5 g/24h em adultos), hipoalbuminemia, edema e frequentemente hiperlipidemia/lipidúria. Complicações: trombose, infecção, desnutrição e IRA. Causas: lesões mínimas, GESF, membranosa, diabetes, lúpus e amiloidose."
+    ],
+    [
+      "Investigação",
+      "Quantificar proteinúria (RAC ou relação proteína/creatinina), sedimento, creatinina/TFGe, albumina, complemento C3/C4 e sorologias/autoanticorpos conforme hipótese (ANA, anti-dsDNA, ANCA, anti-MBG, hepatites, HIV). Biópsia quando muda diagnóstico/prognóstico/tratamento."
+    ],
+    [
+      "Glomerulopatias relevantes",
+      "Pós-infecciosa: após infecção, C3 baixo. IgA: hematúria próxima a infecção de mucosa, complemento geralmente normal. Lúpus: manifestações sistêmicas, complemento baixo. ANCA: vasculite e glomerulonefrite rapidamente progressiva. Anti-MBG: síndrome pulmão-rim, emergência."
+    ],
+    [
+      "Tubulointersticial",
+      "Nefrite intersticial aguda pode decorrer de antibióticos, AINE, IBP, infecção ou doença sistêmica. Pode causar IRA, piúria estéril, cilindros leucocitários e proteinúria menor; febre/rash/eosinofilia podem faltar. Suspender agente causal quando possível."
+    ],
+    [
+      "Gravidade",
+      "Queda rápida da TFG, cilindros hemáticos, hemoptise/hemorragia alveolar, hipercalemia ou edema pulmonar exigem avaliação urgente. Imunossupressão depende de diagnóstico específico e avaliação especializada; não iniciar corticoide empírico sem excluir infecção."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "1. Síndromes glomerulares: reconhecer o padrão",
+      "html": "<p><b>Síndrome nefrítica:</b> hematúria glomerular (hemácias dismórficas/acantócitos e cilindros hemáticos), proteinúria variável, edema, hipertensão e queda de TFG. Reflete inflamação glomerular com redução da filtração e retenção hidrossalina.</p><p><b>Síndrome nefrótica:</b> proteinúria intensa (em adulto, geralmente ≥3,5 g/24h ou relação proteína/creatinina equivalente), hipoalbuminemia, edema e frequentemente hiperlipidemia/lipidúria. Perda urinária de anticoagulantes naturais aumenta trombose; perda de imunoglobulinas aumenta risco infeccioso. Diferenciar proteinúria glomerular de tubular ou overflow.</p><p>Hematúria macroscópica coincidente com infecção de mucosa sugere nefropatia por IgA; hematúria semanas após infecção pode sugerir glomerulonefrite pós-infecciosa. Hemoptise + anemia + IRA + hematúria é síndrome pulmão-rim até prova em contrário e exige urgência.</p>"
+    },
+    {
+      "title": "2. Investigação e decisão de biópsia renal",
+      "html": "<p>Confirmar função renal, urina tipo 1 e sedimento, RAC ou relação proteína/creatinina, albumina sérica, hemograma, complemento C3/C4 e sorologias/autoanticorpos conforme hipótese: ANA/anti-dsDNA, ANCA, anti-MBG, hepatites B/C, HIV, crioglobulinas e eletroforese quando indicado. Investigar infecções ativas antes de imunossupressão.</p><p>A biópsia renal é frequentemente decisiva em síndrome nefrótica de adulto, queda rápida de TFG, sedimento ativo, suspeita de vasculite/lúpus ou quadro sem diagnóstico etiológico claro. Indicação considera risco hemorrágico, tamanho renal, pressão e se o resultado mudará tratamento/prognóstico. Não tratar o padrão laboratorial isolado sem integrar clínica e histologia.</p><p>Red flags: cilindros hemáticos, creatinina em rápida elevação, oligúria, hipercalemia, edema pulmonar, hemoptise/hemorragia alveolar, hipertensão grave ou manifestações sistêmicas de vasculite. Encaminhamento nefrológico urgente.</p>"
+    },
+    {
+      "title": "3. Principais glomerulopatias e lógica terapêutica",
+      "html": "<p><b>Doença por lesões mínimas:</b> causa frequente de síndrome nefrótica em crianças, mas ocorre em adultos; geralmente responde a corticoide. <b>GESF:</b> padrão histológico, não uma única doença; investigar causas primárias, genéticas e adaptativas (obesidade, redução de massa renal, HIV, fármacos). Imunossupressão não é indicada para GESF secundária/adaptativa.</p><p><b>Nefropatia membranosa:</b> frequentemente autoimune (anti-PLA2R em muitos casos), com risco trombótico e estratificação por proteinúria, eGFR e anticorpos; parte entra em remissão espontânea. Terapia imunossupressora é reservada para risco de progressão ou complicações, com rituximabe ou esquema cíclico conforme perfil.</p><p><b>IgA:</b> hematúria episódica ou proteinúria/DRC; suporte renoprotetor é base. <b>Pós-infecciosa:</b> frequentemente suporte e tratamento da infecção; imunossupressão não é rotina. <b>Lúpus:</b> classes histológicas III/IV geralmente exigem imunossupressão para preservar função renal.</p>"
+    },
+    {
+      "title": "4. Nefrite lúpica: terapia combinada e manutenção",
+      "html": "<p>Na nefrite lúpica proliferativa (classes III/IV, com ou sem V), a terapia inicial combina glicocorticoide em dose reduzida/taper mais um imunossupressor: micofenolato (MPAA), ciclofosfamida em baixa dose ou regimes combinados com belimumabe/inibidor de calcineurina em pacientes selecionados. A escolha depende de classe histológica, proteinúria, função renal, fertilidade, adesão, comorbidades e acesso.</p><p>Micofenolato é teratogênico e deve ser substituído antes da concepção; ciclofosfamida tem toxicidade gonadal cumulativa. Após resposta, manutenção geralmente usa micofenolato; azatioprina é alternativa importante, inclusive quando planejamento gestacional. Glicocorticoide deve ser reduzido à menor dose possível; retirada completa pode ser considerada após resposta renal completa sustentada por pelo menos 12 meses, se manifestações extrarrenais permitirem.</p><p>Monitorar proteinúria, creatinina/eGFR, complemento, anti-dsDNA, hemograma, enzimas hepáticas, infecção e toxicidade. Falha em reduzir proteinúria/recuperar função no tempo esperado exige revisão de adesão, diagnóstico, dose e possível re-biópsia antes de escalada empírica.</p>"
+    },
+    {
+      "title": "5. Vasculites ANCA e doença anti-MBG: emergências",
+      "html": "<p>Vasculites associadas a ANCA (granulomatose com poliangiite, poliangiite microscópica) podem causar glomerulonefrite necrosante pauci-imune rapidamente progressiva. Indução costuma combinar rituximabe ou ciclofosfamida com glicocorticoide em regime reduzido; avacopan pode substituir parte da exposição a glicocorticoide em pacientes elegíveis. Manutenção pode usar rituximabe ou azatioprina por período individualizado, pois recaídas são comuns.</p><p>Doença anti-membrana basal glomerular pode causar síndrome pulmão-rim fulminante. Conduta clássica inclui plasmaférese urgente, ciclofosfamida e glicocorticoide, exceto situações específicas com dano renal irreversível sem hemorragia pulmonar. Coletar amostras, mas não atrasar tratamento em quadro ameaçador à vida após avaliação especializada.</p><p>Imunossupressão pode ser catastrófica se a causa for infecciosa. Culturas, sorologias, imagem e biópsia quando viável ajudam a distinguir vasculite de endocardite, infecções e outras causas.</p>"
+    },
+    {
+      "title": "6. Doença tubulointersticial e nefrite intersticial aguda",
+      "html": "<p>Nefrite intersticial aguda (NIA) decorre frequentemente de reação medicamentosa (antibióticos beta-lactâmicos, sulfonamidas, rifampicina, AINE, IBP), infecção ou doença sistêmica. Pode causar IRA, piúria estéril, cilindros leucocitários e proteinúria geralmente menor que nas glomerulopatias. A tríade febre–rash–eosinofilia é pouco sensível e sua ausência não exclui NIA.</p><p>A primeira conduta é retirar o agente causal quando possível, corrigir fatores hemodinâmicos e revisar outros nefrotóxicos. Biópsia é considerada quando diagnóstico é incerto, lesão persiste ou imunossupressão será ponderada. Corticoide pode ser considerado em casos selecionados, especialmente quando não há recuperação após retirada do fármaco; evidência é menos robusta que em doenças imunomediadas específicas. Individualizar com nefrologia.</p>"
+    },
+    {
+      "title": "Atualização de evidências — Glomerulopatias",
+      "html": "<div class='call good'><b>Revisão de fontes — 21/11/2026</b></div><p>A diretriz KDIGO 2025 de nefropatia por IgA/vasculite por IgA atualiza o capítulo anterior de 2021 e incorpora terapias específicas como budesonida de liberação direcionada e sparsentan em pacientes elegíveis e onde aprovados. Para nefrite lúpica, usar KDIGO 2024; outras glomerulopatias seguem a diretriz geral KDIGO 2021 e atualizações específicas. Imunossupressão depende de histologia, risco e avaliação nefrológica.</p>"
+    }
+  ],
+  "drugs": [
+    [
+      "Prednisona (lesões mínimas em adulto)",
+      "Glicocorticoide sistêmico",
+      "1 mg/kg/dia VO (máximo usual 80 mg/dia) ou 2 mg/kg em dias alternados (máximo usual 120 mg), após avaliação de infecção/contraindicações.",
+      "Manter até remissão, respeitando limite de indução recomendado (frequentemente até 16 semanas); após remissão, continuar por período curto e fazer desmame gradual. Curso total é de meses, não dias.",
+      "Esquema é específico para doença por lesões mínimas e não deve ser extrapolado para toda proteinúria. Monitorar glicemia, PA, infecção, osso, humor e peso."
+    ],
+    [
+      "Micofenolato mofetil",
+      "Antimetabólito/imunossupressor",
+      "Nefrite lúpica proliferativa: 1,0–1,5 g VO 2x/dia (2–3 g/dia) como regime frequente, com ajuste por tolerância e protocolo.",
+      "Indução usual por 6 meses; depois manutenção por anos, conforme resposta e risco de recaída.",
+      "Teratogênico; contracepção e planejamento pré-concepcional. Monitorar hemograma, fígado, infecções e efeitos GI. Doses variam por formulação e protocolo."
+    ],
+    [
+      "Ciclofosfamida IV (esquema Euro-Lupus)",
+      "Alquilante/imunossupressor",
+      "500 mg IV a cada 2 semanas por 6 doses (total 3 g) em pacientes selecionados com nefrite lúpica proliferativa.",
+      "Indução de 3 meses; depois transição para manutenção (geralmente micofenolato/azatioprina).",
+      "Risco gonadal, mielossupressão, infecção, cistite hemorrágica e neoplasia. Hidratação/uroproteção conforme protocolo; monitorar hemograma."
+    ],
+    [
+      "Rituximabe (vasculite ANCA)",
+      "Anticorpo anti-CD20",
+      "Indução: 375 mg/m² IV semanal por 4 semanas OU 1.000 mg IV nos dias 1 e 15, conforme protocolo.",
+      "Indução; manutenção posterior pode ser necessária por 18–48 meses ou mais, conforme fenótipo e risco.",
+      "Rastrear hepatite B, TB conforme risco, imunoglobulinas e infecções; pré-medicação e infusão monitorizada. Associar corticoide em esquema reduzido quando indicado."
+    ],
+    [
+      "Avacopan (vasculite ANCA)",
+      "Antagonista do receptor C5a",
+      "30 mg VO 2x/dia com alimento, como parte de regime combinado e quando disponível/indicado.",
+      "Até 52 semanas em estudos/uso protocolado; não usar como monoterapia.",
+      "Monitorar fígado, infecções e interações; não elimina necessidade de terapia de indução com rituximabe/ciclofosfamida."
+    ],
+    [
+      "Prednisona / metilprednisolona (anti-MBG)",
+      "Glicocorticoide sistêmico",
+      "Protocolos incluem metilprednisolona IV em pulsos (p. ex., 500–1.000 mg/dia por 3 dias) seguida de prednisona oral em dose alta com redução gradual.",
+      "Meses, usualmente em combinação com ciclofosfamida e plasmaférese; definido por anticorpos, sangramento e função renal.",
+      "Emergência hospitalar. Não iniciar isoladamente; balanço risco/benefício considera potencial de recuperação renal e hemorragia alveolar."
+    ],
+    [
+      "Plasmaférese (anti-MBG/algumas vasculites)",
+      "Terapia extracorpórea de remoção de anticorpos",
+      "Trocas plasmáticas diárias ou em frequência protocolada, geralmente 1 volume plasmático por sessão; reposição com albumina e plasma conforme risco hemorrágico.",
+      "Anti-MBG: frequentemente diária por cerca de 14 dias ou até anticorpos indetectáveis; ajustar à resposta.",
+      "Procedimento hospitalar/UTI, com monitorização de cálcio, coagulação, fibrinogênio, acesso vascular e infecção."
+    ]
+  ],
+  "notes": "Este capítulo contém terapias de alta complexidade e doses de indução de adultos. Biópsia, microbiologia, classe histológica, fertilidade, risco infeccioso e função renal definem tratamento. Não iniciar imunossupressão empírica sem excluir infecção e discutir com nefrologia.",
+  "references": [
+    {
+      "title": "KDIGO 2025 — IgA Nephropathy / IgA Vasculitis",
+      "url": "https://kdigo.org/guidelines/iga-nephropathy/"
+    },
+    {
+      "title": "KDIGO 2025 — Executive Summary IgAN/IgAV (PDF)",
+      "url": "https://kdigo.org/wp-content/uploads/2025/09/KDIGO-2025-IgAN-IgAV-Guideline-Executive-Summary.pdf"
+    },
+    {
+      "title": "KDIGO 2024 — Lupus Nephritis",
+      "url": "https://kdigo.org/wp-content/uploads/2024/01/KDIGO-2024-Lupus-Nephritis-Guideline.pdf"
+    },
+    {
+      "title": "KDIGO 2021 — Glomerular Diseases",
+      "url": "https://kdigo.org/guidelines/gd/"
+    }
+  ],
+  "case": {
+    "title": "Síndrome pulmão-rim",
+    "presentation": "Paciente de 32 anos com hemoptise, queda de hemoglobina, creatinina em elevação rápida, hematúria dismórfica e cilindros hemáticos. Complemento está normal.",
+    "question": "Qual é o próximo passo de maior prioridade?",
+    "options": [
+      "Tratar como cistite ambulatorial",
+      "Reconhecer síndrome pulmão-rim e providenciar investigação urgente de vasculite ANCA/anti-MBG, com nefrologia e equipe hospitalar",
+      "Aguardar seis meses para confirmar DRC",
+      "Iniciar AINE"
+    ],
+    "answer": 1,
+    "explanation": "O padrão sugere hemorragia alveolar associada a glomerulonefrite rapidamente progressiva, uma emergência. Solicitar sorologias conforme hipótese (ANCA, anti-MBG, ANA/anti-dsDNA, complemento), avaliar biópsia e iniciar terapia especializada quando diagnóstico e gravidade sustentarem, sem atrasos perigosos."
+  },
+  "flashcards": [
+    {
+      "id": "doencas-tubulointersticiais-e-glomerulares:f001",
+      "question": "O que caracteriza síndrome nefrítica?",
+      "answer": "Hematúria glomerular (hemácias dismórficas/cilindros hemáticos), proteinúria variável, edema, hipertensão e possível queda de TFG."
+    },
+    {
+      "id": "doencas-tubulointersticiais-e-glomerulares:f002",
+      "question": "O que caracteriza síndrome nefrótica?",
+      "answer": "Proteinúria em faixa nefrótica, hipoalbuminemia e edema; pode haver dislipidemia e maior risco trombótico/infeccioso."
+    },
+    {
+      "id": "doencas-tubulointersticiais-e-glomerulares:f003",
+      "question": "Quais exames imunológicos podem integrar investigação glomerular?",
+      "answer": "Complemento C3/C4, ANA/anti-dsDNA, ANCA, anti-MBG, sorologias para hepatites/HIV e outros conforme hipótese clínica."
+    },
+    {
+      "id": "doencas-tubulointersticiais-e-glomerulares:f004",
+      "question": "Qual é a atualização KDIGO específica de IgA?",
+      "answer": "A diretriz KDIGO 2025 atualizou IgA nefropatia/vasculite por IgA, integrando suporte nefroprotetor e terapias específicas, incluindo budesonida de liberação direcionada e sparsentan onde aprovados."
+    },
+    {
+      "id": "doencas-tubulointersticiais-e-glomerulares:f005",
+      "question": "Qual é a primeira medida na suspeita de nefrite intersticial medicamentosa?",
+      "answer": "Suspender o agente suspeito quando possível, revisar exposição a fármacos e investigar causas; corticoide só em casos selecionados após avaliação especializada."
+    }
+  ],
+  "questions": [
+    {
+      "id": "doencas-tubulointersticiais-e-glomerulares:q001",
+      "stem": "Hematúria dismórfica, cilindros hemáticos, edema e hipertensão indicam:",
+      "options": [
+        "Síndrome nefrótica",
+        "Síndrome nefrítica",
+        "Cistite simples",
+        "Diabetes insípido"
+      ],
+      "answer": 1,
+      "explanation": "Síndrome nefrítica é inflamatória e apresenta hematúria glomerular, cilindros, hipertensão e queda de TFG.",
+      "difficulty": "Médio",
+      "review": "legacy",
+      "editorial": null
+    },
+    {
+      "id": "doencas-tubulointersticiais-e-glomerulares:q002",
+      "stem": "Proteinúria maciça, hipoalbuminemia e edema definem:",
+      "options": [
+        "Hematúria isolada",
+        "Síndrome nefrótica",
+        "Piúria e disúria",
+        "Hipercalcemia"
+      ],
+      "answer": 1,
+      "explanation": "Tríade central da síndrome nefrótica é proteinúria intensa, hipoalbuminemia e edema.",
+      "difficulty": "Fácil",
+      "review": "legacy",
+      "editorial": null
+    },
+    {
+      "id": "doencas-tubulointersticiais-e-glomerulares:q003",
+      "stem": "Hemoptise, anemia, creatinina crescente e hematúria sugerem:",
+      "options": [
+        "Síndrome pulmão-rim",
+        "Cistite",
+        "Nefrolitíase simples",
+        "Diabetes"
+      ],
+      "answer": 0,
+      "explanation": "Pode indicar anti-MBG ou vasculite ANCA com hemorragia alveolar e glomerulonefrite.",
+      "difficulty": "Fácil",
+      "review": "legacy",
+      "editorial": null
+    },
+    {
+      "id": "doencas-tubulointersticiais-e-glomerulares:q004",
+      "stem": "Achado que favorece origem glomerular da hematúria:",
+      "options": [
+        "Cilindros hemáticos",
+        "Cristais isolados",
+        "Bactérias isoladas",
+        "Glicosúria"
+      ],
+      "answer": 0,
+      "explanation": "Cilindros hemáticos e hemácias dismórficas indicam sangramento glomerular.",
+      "difficulty": "Fácil",
+      "review": "legacy",
+      "editorial": null
+    },
+    {
+      "id": "doencas-tubulointersticiais-e-glomerulares:q005",
+      "stem": "Suspeita de nefrite intersticial medicamentosa:",
+      "options": [
+        "Manter o fármaco suspeito",
+        "Suspender/rever agente e avaliar função renal",
+        "Antibiótico sempre",
+        "Ignorar creatinina"
+      ],
+      "answer": 1,
+      "explanation": "Retirada do agente causal é central; avaliação especializada/biópsia pode ser necessária.",
+      "difficulty": "Fácil",
+      "review": "legacy",
+      "editorial": null
+    },
+    {
+      "id": "doencas-tubulointersticiais-e-glomerulares:q006",
+      "stem": "Paciente com edema, proteinúria de 5 g/dia e albumina sérica de 2,1 g/dL apresenta qual síndrome?",
+      "options": [
+        "Síndrome nefrítica",
+        "Síndrome nefrótica",
+        "Cistite",
+        "Diabetes insípido"
+      ],
+      "answer": 1,
+      "explanation": "Proteinúria em faixa nefrótica, hipoalbuminemia e edema compõem a síndrome nefrótica. Investigar causa e complicações como trombose e infecção.",
+      "difficulty": "Médio",
+      "review": "legacy",
+      "editorial": null
+    },
+    {
+      "id": "doencas-tubulointersticiais-e-glomerulares:q007",
+      "stem": "Paciente apresenta hematúria dismórfica, cilindros hemáticos, hipertensão e queda da TFGe. Qual padrão sindrômico é mais provável?",
+      "options": [
+        "Síndrome nefrótica isolada",
+        "Síndrome nefrítica",
+        "Cólica ureteral simples",
+        "Síndrome de Fanconi"
+      ],
+      "answer": 1,
+      "explanation": "Hematúria glomerular com cilindros, hipertensão e perda de função é padrão nefrítico e exige investigação etiológica, incluindo complemento e sorologias conforme hipótese.",
+      "difficulty": "Difícil",
+      "review": "legacy",
+      "editorial": null
+    },
+    {
+      "id": "doencas-tubulointersticiais-e-glomerulares:q008",
+      "stem": "Paciente com suspeita de nefrite lúpica apresenta proteinúria e hematúria. Qual exame geralmente define classe histológica e orienta terapia?",
+      "options": [
+        "Radiografia simples",
+        "Biópsia renal, quando indicada e segura",
+        "Urocultura isolada",
+        "Dosagem de TSH"
+      ],
+      "answer": 1,
+      "explanation": "A biópsia renal classifica a nefrite lúpica e informa atividade/cronicidade, fundamentais para escolher imunossupressão. A decisão considera contraindicações e contexto clínico.",
+      "difficulty": "Difícil",
+      "review": "legacy",
+      "editorial": null
+    },
+    {
+      "id": "doencas-tubulointersticiais-e-glomerulares:q009",
+      "stem": "Paciente com hemoptise, anemia, creatinina rapidamente crescente e cilindros hemáticos. Qual síndrome deve ser tratada como emergência?",
+      "options": [
+        "Síndrome metabólica",
+        "Síndrome pulmão-rim por vasculite ANCA ou doença anti-MBG, entre outras causas",
+        "Cistite recorrente",
+        "Nefrolitíase não complicada"
+      ],
+      "answer": 1,
+      "explanation": "Hemorragia alveolar associada a glomerulonefrite rapidamente progressiva é uma emergência. Requer investigação rápida, muitas vezes biópsia e tratamento hospitalar especializado.",
+      "difficulty": "Difícil",
+      "review": "legacy",
+      "editorial": null
+    },
+    {
+      "id": "doencas-tubulointersticiais-e-glomerulares:q010",
+      "stem": "Em suspeita de nefrite intersticial aguda medicamentosa, qual é a primeira medida frequentemente indicada?",
+      "options": [
+        "Manter o agente até a creatinina normalizar",
+        "Suspender o possível fármaco causador e avaliar a necessidade de investigação/tratamento adicional",
+        "Iniciar antibiótico em todos os casos",
+        "Indicar diálise automaticamente"
+      ],
+      "answer": 1,
+      "explanation": "A retirada precoce do agente suspeito é central. Corticoide pode ser considerado em casos selecionados após avaliação nefrológica e exclusão de infecção ou outras causas.",
+      "difficulty": "Médio",
+      "review": "legacy",
+      "editorial": null
+    }
+  ],
+  "provenance": {
+    "origin": "MedStudy Hub 3.3",
+    "reviewStatus": "independent-review-pending",
+    "acervoConsultado": false
+  }
+}

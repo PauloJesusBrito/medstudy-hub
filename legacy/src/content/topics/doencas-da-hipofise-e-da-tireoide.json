@@ -1,0 +1,322 @@
+{
+  "schemaVersion": 1,
+  "id": "doencas-da-hipofise-e-da-tireoide",
+  "legacyIndex": 11,
+  "area": "Clínica Médica",
+  "specialty": "Endocrinologia",
+  "title": "Doenças da hipófise e da tireoide",
+  "subtitle": "Síndromes hipofisárias e rastreio/investigação de nódulos tireoidianos; distinguir investigação de nódulo identificado de rastreamento populacional",
+  "summary": [
+    [
+      "Hipófise e abordagem",
+      "Adeno-hipófise: ACTH, TSH, prolactina, GH, LH e FSH. Neuro-hipófise libera ADH e ocitocina produzidos no hipotálamo. Lesões causam hiperfunção, hipopituitarismo ou efeito de massa (cefaleia/campo visual)."
+    ],
+    [
+      "Hiperprolactinemia",
+      "Causas: prolactinoma, gravidez, hipotireoidismo, doença renal, estresse e fármacos antidopaminérgicos. Pode causar amenorreia, galactorreia, infertilidade e hipogonadismo. Revisar medicamentos e causas secundárias; considerar macroprolactina. Cabergolina é tratamento usual do prolactinoma."
+    ],
+    [
+      "Acromegalia e Cushing",
+      "Acromegalia: excesso de GH, aumento de mãos/pés, traços faciais, sudorese, apneia, artralgia e diabetes. IGF-1 é rastreio; confirmação por supressão de GH após glicose e RM. Doença de Cushing: adenoma hipofisário produtor de ACTH; confirmar hipercortisolismo antes de localizar a causa."
+    ],
+    [
+      "Hipopituitarismo e apoplexia",
+      "Deficiência hormonal pode causar fadiga, hipotensão, hiponatremia, amenorreia e hipotireoidismo central. Crise adrenal exige hidrocortisona sem atraso. Apoplexia: cefaleia súbita intensa, vômitos, alteração visual/oftalmoplegia e possível insuficiência adrenal: emergência."
+    ],
+    [
+      "Nódulo tireoidiano",
+      "A maioria é benigna. Não se recomenda rastreamento populacional de câncer tireoidiano em assintomáticos sem achado; isso é diferente de investigar nódulo palpável/incidental. Avaliar história, exame, TSH e ultrassom com estratificação de risco. Se TSH baixo, considerar cintilografia."
+    ],
+    [
+      "PAAF e seguimento",
+      "PAAF depende do padrão ultrassonográfico e tamanho (ATA/ACR TI-RADS); não biopsiar todo nódulo. Citologia Bethesda orienta seguimento/repetição/testes/cirurgia. Sinais suspeitos incluem microcalcificações, margens irregulares, hipoecogenicidade acentuada, formato mais alto que largo e linfonodos suspeitos."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "1. Anatomia funcional e eixo hipotálamo-hipófise",
+      "html": "<p>A hipófise anterior secreta ACTH, TSH, LH, FSH, GH e prolactina sob controle hipotalâmico; a posterior armazena/libera vasopressina e ocitocina produzidas no hipotálamo. Lesões hipofisárias podem causar hipersecreção hormonal, compressão do quiasma óptico ou hipopituitarismo. Macroadenoma é ≥10 mm; microadenoma é <10 mm.</p><p>Sintomas dependem do hormônio: prolactina elevada causa hipogonadismo, amenorreia/galactorreia, infertilidade e disfunção sexual; excesso de GH causa acromegalia; ACTH pode causar hipercortisolismo; lesões não funcionantes podem se manifestar por cefaleia, alteração visual ou deficiência hormonal. Apoplexia hipofisária (cefaleia súbita intensa, oftalmoplegia, perda visual, hipotensão) é emergência.</p>"
+    },
+    {
+      "title": "2. Incidentaloma hipofisário: avaliação inicial e seguimento",
+      "html": "<p>Um incidentaloma é achado hipofisário em imagem solicitada por outro motivo. Avaliar história, exame neurológico/visual e sinais de hipersecreção e deficiência hormonal. Laboratório frequentemente inclui prolactina, IGF-1, cortisol matinal/avaliação do eixo adrenal, TSH e T4 livre, gonadotrofinas e hormônios sexuais conforme sexo/idade e contexto. Interpretar prolactina considerando efeito gancho em macroadenoma grande e medicamentos que aumentam prolactina.</p><p>Solicitar avaliação de campo visual formal se lesão toca/comprime nervos ópticos ou quiasma. RM com protocolo hipofisário caracteriza tamanho e extensão. Macroincidentaloma em geral tem RM de controle em 6 meses; microincidentaloma, em 1 ano; espaçar se estável, com avaliação endocrinológica periódica conforme tamanho e função.</p><p>Cirurgia é indicada quando há déficit visual/neurológico compressivo, lesão tocando/comprimindo quiasma em contexto apropriado, apoplexia com alteração visual ou tumor hipersecretor que não seja prolactinoma. Prolactinoma costuma ser tratado primeiro com agonista dopaminérgico.</p>"
+    },
+    {
+      "title": "3. Prolactinoma: diagnóstico e tratamento",
+      "html": "<p>Prolactina elevada pode decorrer de prolactinoma, gravidez, hipotireoidismo, DRC, macroprolactina, estresse de punção, antipsicóticos, metoclopramida, opioides e outras causas. Repetir coleta em condições adequadas e revisar medicamentos antes de atribuir a adenoma. Em tumor grande com prolactina apenas discretamente elevada, solicitar diluição da amostra para excluir efeito gancho.</p><p>Cabergolina é agonista dopaminérgico D2 e geralmente primeira linha por maior eficácia e tolerabilidade. Reduz prolactina e volume tumoral, podendo restaurar função gonadal e visão. Começar baixo e titular conforme prolactina, sintomas e RM. Cirurgia é opção em resistência/intolerância selecionada, vazamento liquórico, apoplexia/comprometimento visual ou preferência após discussão multidisciplinar.</p><p>Após normalização sustentada e redução importante do tumor, pode-se considerar retirada em pessoas selecionadas após pelo menos 2 anos de tratamento, com prolactina/RM e seguimento porque recidiva é possível. Não suspender automaticamente quando o exame normaliza.</p>"
+    },
+    {
+      "title": "4. Acromegalia e outros tumores funcionantes",
+      "html": "<p>Acromegalia decorre de excesso de GH, geralmente por adenoma somatotrófico, com IGF-1 elevado. Achados: aumento de mãos/pés, traços faciais grosseiros, prognatismo, macroglossia, sudorese, artralgia, apneia do sono, hipertensão, cardiomiopatia, resistência insulínica e maior risco de pólipos colorretais. Dosar IGF-1 ajustado por idade; confirmar com falta de supressão do GH após glicose quando necessário.</p><p>Cirurgia transesfenoidal é tratamento primário em muitos casos. Se doença persistente ou cirurgia não é possível, considerar análogos de somatostatina (octreotida LAR/lanreotida), pegvisomanto, pasireotida ou cabergolina conforme IGF-1, tumor, diabetes e acesso. Monitorar IGF-1, GH, RM, glicemia e efeitos biliares/hepáticos.</p><p>Suspeita de Cushing hipofisário, TSHoma e outros tumores secretantes requer avaliação endocrinológica, testes dinâmicos e tratamento específico. Não interpretar um cortisol aleatório como diagnóstico de Cushing.</p>"
+    },
+    {
+      "title": "5. Nódulo tireoidiano: avaliação clínica, laboratorial e ultrassonográfica",
+      "html": "<p>A maioria dos nódulos é benigna. Avaliar sintomas compressivos, crescimento rápido, disfonia, irradiação cervical prévia, história familiar de câncer/síndromes e linfonodos cervicais. Dosar TSH inicialmente. Se TSH suprimido, considerar cintilografia: nódulo hiperfuncionante tem menor probabilidade de malignidade e costuma não precisar de PAAF; se TSH normal/elevado, ultrassonografia é o exame central.</p><p>Estratificar ultrassom por características: composição, ecogenicidade, margens, forma mais alta que larga, focos ecogênicos/microcalcificações e extensão extratireoidiana. O sistema ACR TI-RADS sugere PAAF em TR3 ≥2,5 cm, TR4 ≥1,5 cm e TR5 ≥1,0 cm; TR1/TR2 não indicam punção de rotina. ATA usa padrões e limiares próprios. Escolher um sistema e aplicá-lo consistentemente, considerando linfonodos suspeitos e fatores clínicos.</p><p>PAAF é classificada pelo sistema Bethesda. Resultado benigno geralmente segue vigilância guiada por padrão ultrassonográfico; indeterminado pode exigir repetição, teste molecular quando disponível ou cirurgia; suspeito/maligno requer avaliação especializada. Nódulo não é sinônimo de câncer.</p>"
+    },
+    {
+      "title": "6. Conduta e tratamento dos nódulos tireoidianos",
+      "html": "<p>Nódulo benigno e eutireoidiano geralmente não requer medicamento. Não se recomenda suprimir TSH rotineiramente com levotiroxina para reduzir nódulos benignos: benefício é modesto e riscos de fibrilação atrial/perda óssea podem superar benefício. Acompanhar com ultrassom conforme risco, citologia, crescimento e sintomas.</p><p>Cirurgia pode ser considerada em nódulo grande (>4 cm em contextos selecionados), compressivo, crescimento relevante, citologia suspeita/maligna ou preocupação clínica. Nódulos autônomos sintomáticos podem ser tratados com radioiodo, cirurgia ou outras técnicas, após avaliação. Nódulo cístico sintomático pode ser aspirado/abordado com técnicas minimamente invasivas em casos selecionados.</p><p>Levotiroxina é indicada para hipotireoidismo, não para “dissolver” todo nódulo. Dose de reposição, se necessária, é determinada por idade, peso, cardiopatia, TSH e contexto, com reavaliação após 6–8 semanas de ajuste.</p>"
+    },
+    {
+      "title": "Atualização de evidências — Hipófise e tireoide",
+      "html": "<div class='call good'><b>Revisão de fontes — 21/11/2026</b></div><p>O consenso internacional Pituitary Society 2025 é a referência mais recente identificada para incidentaloma hipofisário e atualiza a prática em relação ao documento Endocrine Society 2011. Para nódulos tireoidianos adultos, a página oficial da ATA ainda lista a diretriz de 2015; a diretriz ATA 2025 localizada trata de câncer diferenciado, não da avaliação inicial de nódulos. Manter ACR TI-RADS como sistema ultrassonográfico adicional.</p>"
+    }
+  ],
+  "drugs": [
+    [
+      "Cabergolina",
+      "Agonista dopaminérgico D2",
+      "0,25 mg VO 2x/semana, preferencialmente com alimento/à noite; aumentar em passos de 0,25 mg 2x/semana não antes de 4 semanas, conforme prolactina e tolerância.",
+      "Frequentemente anos; avaliar retirada em casos selecionados após ≥2 anos de controle sustentado e redução tumoral.",
+      "Náusea, tontura, hipotensão postural e efeitos comportamentais/impulsividade; avaliar doença valvar e ecocardiograma conforme dose/duração e protocolo. Monitorar prolactina e RM."
+    ],
+    [
+      "Bromocriptina",
+      "Agonista dopaminérgico D2",
+      "Iniciar 1,25 mg VO à noite com alimento; titular gradualmente para 2,5 mg/dia ou 2,5 mg 2x/dia conforme resposta.",
+      "Crônico; pode ser alternativa em intolerância/acesso ou situações específicas, com reavaliação.",
+      "Mais efeitos GI/hipotensão que cabergolina em geral. Não usar para supressão fisiológica de lactação; indicação é tratamento de hiperprolactinemia/prolactinoma."
+    ],
+    [
+      "Octreotida LAR",
+      "Análogo de somatostatina",
+      "20 mg IM a cada 4 semanas inicialmente; ajustar geralmente para 10–40 mg a cada 4 semanas conforme GH/IGF-1 e sintomas.",
+      "Crônico se acromegalia persiste após cirurgia ou cirurgia não é opção; reavaliar após 3 meses e periodicamente.",
+      "Pode causar colelitíase, alterações glicêmicas, bradicardia e sintomas GI; monitorar IGF-1/GH, glicemia e vesícula conforme risco."
+    ],
+    [
+      "Lanreotida autogel",
+      "Análogo de somatostatina",
+      "90 mg SC profunda a cada 4 semanas por 3 meses; ajustar para 60 ou 120 mg a cada 4 semanas conforme GH/IGF-1 e resposta.",
+      "Crônico, guiado por controle bioquímico/tumoral.",
+      "Monitorar glicemia, função hepática, vesícula e sintomas gastrointestinais. Administração profunda e técnica adequada."
+    ],
+    [
+      "Levotiroxina",
+      "Hormônio tireoidiano sintético T4",
+      "Reposição plena em adulto jovem sem cardiopatia: cerca de 1,6 mcg/kg/dia VO; idoso/coronariopata iniciar frequentemente 12,5–25 mcg/dia e titular lentamente.",
+      "Crônico, frequentemente por toda a vida em hipotireoidismo permanente.",
+      "Tomar em jejum, de forma consistente, separado de ferro/cálcio. Reavaliar TSH 6–8 semanas após ajuste. Não usar para suprimir nódulo benigno eutireoidiano."
+    ]
+  ],
+  "notes": "Tratamentos hipofisários e de nódulos são dependentes da função hormonal, tamanho, compressão, histologia e preferências. A maior parte dos nódulos benignos não necessita fármaco. Doses de acromegalia são específicas para terapias especializadas.",
+  "references": [
+    {
+      "title": "Pituitary Society 2025 — Pituitary incidentaloma consensus",
+      "url": "https://www.nature.com/articles/s41574-025-01134-8"
+    },
+    {
+      "title": "Pituitary Society 2023 — Prolactinoma consensus",
+      "url": "https://www.nature.com/articles/s41574-023-00886-5"
+    },
+    {
+      "title": "ATA 2015 — Thyroid nodules guideline (still listed by ATA for adult nodules)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/4739132/"
+    },
+    {
+      "title": "ATA — Current guideline directory (2025 differentiated cancer guideline is a separate topic)",
+      "url": "https://www.thyroid.org/professionals/ata-professional-guidelines/"
+    },
+    {
+      "title": "ACR — TI-RADS resources",
+      "url": "https://www.acr.org/Clinical-Resources/Reporting-and-Data-Systems/TI-RADS"
+    }
+  ],
+  "case": {
+    "title": "Incidentaloma hipofisário",
+    "presentation": "Mulher de 49 anos realiza RM por cefaleia inespecífica e apresenta lesão hipofisária de 13 mm próxima ao quiasma. Refere visão periférica reduzida e fadiga.",
+    "question": "Qual conjunto de avaliações é prioritário?",
+    "options": [
+      "Apenas repetir RM em cinco anos",
+      "Avaliação formal de campo visual, eixos hormonais e avaliação endocrinológica/neurocirúrgica conforme compressão",
+      "Iniciar cabergolina sem medir prolactina",
+      "Tratar empiricamente com levotiroxina"
+    ],
+    "answer": 1,
+    "explanation": "Macroincidentaloma próximo ao quiasma e sintoma visual exige avaliação formal do campo visual, investigação de hipersecreção e hipopituitarismo, RM dedicada e avaliação multidisciplinar. Indicação cirúrgica depende da compressão, déficits e tipo de lesão."
+  },
+  "flashcards": [
+    {
+      "id": "doencas-da-hipofise-e-da-tireoide:f001",
+      "question": "Qual avaliação inicial deve ser feita em incidentaloma hipofisário?",
+      "answer": "História/exame para hipersecreção e deficiência hormonal, avaliação bioquímica dos eixos, RM dedicada e campo visual se a lesão tocar/comprimir o quiasma."
+    },
+    {
+      "id": "doencas-da-hipofise-e-da-tireoide:f002",
+      "question": "Qual é o agonista dopaminérgico geralmente preferido no prolactinoma?",
+      "answer": "Cabergolina, pela eficácia e tolerabilidade em comparação com bromocriptina, salvo contraindicações/contexto específico."
+    },
+    {
+      "id": "doencas-da-hipofise-e-da-tireoide:f003",
+      "question": "Qual hormônio sérico é usado como marcador central para rastrear acromegalia?",
+      "answer": "IGF-1 ajustado para idade; confirmação pode exigir teste de supressão de GH com glicose."
+    },
+    {
+      "id": "doencas-da-hipofise-e-da-tireoide:f004",
+      "question": "O que fazer diante de TSH suprimido em paciente com nódulo?",
+      "answer": "Considerar cintilografia para identificar nódulo hiperfuncionante antes de decidir PAAF; nódulos quentes usualmente têm menor risco de malignidade."
+    },
+    {
+      "id": "doencas-da-hipofise-e-da-tireoide:f005",
+      "question": "Qual é o status atual da diretriz ATA de nódulos tireoidianos adultos?",
+      "answer": "A página oficial da ATA continua listando a diretriz de 2015 para nódulos; a atualização ATA 2025 para câncer diferenciado não substitui essa diretriz de nódulos."
+    }
+  ],
+  "questions": [
+    {
+      "id": "doencas-da-hipofise-e-da-tireoide:q001",
+      "stem": "Macroadenoma hipofisário com defeito de campo visual: mecanismo?",
+      "options": [
+        "Compressão do quiasma óptico",
+        "Obstrução ureteral",
+        "Hipertensão portal",
+        "Lesão periférica"
+      ],
+      "answer": 0,
+      "explanation": "Tumores selares podem comprimir quiasma e causar hemianopsia bitemporal.",
+      "difficulty": "Fácil",
+      "review": "legacy",
+      "editorial": null
+    },
+    {
+      "id": "doencas-da-hipofise-e-da-tireoide:q002",
+      "stem": "Teste bioquímico inicial para acromegalia:",
+      "options": [
+        "IGF-1 sérico",
+        "TSH isolado",
+        "Troponina",
+        "Amilase"
+      ],
+      "answer": 0,
+      "explanation": "IGF-1 ajustado por idade é teste inicial; confirmação e imagem seguem.",
+      "difficulty": "Fácil",
+      "review": "legacy",
+      "editorial": null
+    },
+    {
+      "id": "doencas-da-hipofise-e-da-tireoide:q003",
+      "stem": "Causa secundária importante de hiperprolactinemia:",
+      "options": [
+        "Hipotireoidismo e medicamentos",
+        "Asma",
+        "Nefrolitíase sempre",
+        "Miopia"
+      ],
+      "answer": 0,
+      "explanation": "Hipotireoidismo e fármacos antidopaminérgicos são causas frequentes.",
+      "difficulty": "Fácil",
+      "review": "legacy",
+      "editorial": null
+    },
+    {
+      "id": "doencas-da-hipofise-e-da-tireoide:q004",
+      "stem": "Avaliação laboratorial inicial de nódulo tireoidiano:",
+      "options": [
+        "TSH sérico",
+        "CEA em todos",
+        "Calcitonina obrigatória em todos",
+        "Cortisol salivar"
+      ],
+      "answer": 0,
+      "explanation": "TSH é medido inicialmente; se baixo, considerar cintilografia; ultrassom estratifica risco.",
+      "difficulty": "Fácil",
+      "review": "legacy",
+      "editorial": null
+    },
+    {
+      "id": "doencas-da-hipofise-e-da-tireoide:q005",
+      "stem": "Sobre rastreamento de câncer de tireoide:",
+      "options": [
+        "Ultrassom anual para todos",
+        "Não se recomenda rastreamento populacional em assintomáticos",
+        "PAAF de todo nódulo",
+        "TSH normal exclui câncer"
+      ],
+      "answer": 1,
+      "explanation": "Rastreamento populacional não é recomendado; nódulo já identificado deve ser investigado individualmente.",
+      "difficulty": "Fácil",
+      "review": "legacy",
+      "editorial": null
+    },
+    {
+      "id": "doencas-da-hipofise-e-da-tireoide:q006",
+      "stem": "Mulher com galactorreia, amenorreia e prolactina elevada usa antipsicótico. Qual deve ser a primeira etapa do raciocínio?",
+      "options": [
+        "Diagnosticar prolactinoma sem revisar medicamentos",
+        "Rever causas secundárias e medicamentos antes de concluir prolactinoma",
+        "Indicar cirurgia imediata",
+        "Iniciar levotiroxina sem dosar TSH"
+      ],
+      "answer": 1,
+      "explanation": "Antipsicóticos, gravidez, hipotireoidismo, DRC, macroprolactina e estresse podem elevar prolactina. Revisar causas secundárias e repetir/confirmar conforme contexto.",
+      "difficulty": "Difícil",
+      "review": "legacy",
+      "editorial": null
+    },
+    {
+      "id": "doencas-da-hipofise-e-da-tireoide:q007",
+      "stem": "Paciente tem macroadenoma hipofisário tocando o quiasma óptico. Qual avaliação adicional é especialmente importante?",
+      "options": [
+        "Somente glicemia capilar",
+        "Campo visual formal e avaliação da função hipofisária",
+        "Densitometria isolada",
+        "Urocultura"
+      ],
+      "answer": 1,
+      "explanation": "Lesões em contato com o quiasma exigem avaliação visual formal e investigação de hipersecreção/hipopituitarismo, com acompanhamento multidisciplinar.",
+      "difficulty": "Médio",
+      "review": "legacy",
+      "editorial": null
+    },
+    {
+      "id": "doencas-da-hipofise-e-da-tireoide:q008",
+      "stem": "Paciente com nódulo tireoidiano apresenta TSH suprimido. Qual exame pode ser indicado para avaliar autonomia funcional?",
+      "options": [
+        "Cintilografia tireoidiana",
+        "PET cerebral de rotina",
+        "Colonoscopia",
+        "Eletromiografia"
+      ],
+      "answer": 0,
+      "explanation": "TSH suprimido sugere possível nódulo hiperfuncionante. A cintilografia pode identificar autonomia; nódulos quentes têm risco menor de malignidade e geralmente não demandam PAAF de rotina.",
+      "difficulty": "Médio",
+      "review": "legacy",
+      "editorial": null
+    },
+    {
+      "id": "doencas-da-hipofise-e-da-tireoide:q009",
+      "stem": "Nódulo tireoidiano TR5 pelo ACR TI-RADS mede 1,3 cm. Em geral, qual conduta é sugerida pelo sistema?",
+      "options": [
+        "Nenhum seguimento ou avaliação",
+        "Indicar PAAF, considerando contexto clínico e características adicionais",
+        "Prescrever levotiroxina supressiva para todos",
+        "Fazer tireoidectomia sem citologia em todos"
+      ],
+      "answer": 1,
+      "explanation": "No ACR TI-RADS, TR5 geralmente atinge limiar de PAAF a partir de 1,0 cm. A decisão final considera linfonodos, fatores clínicos e diretrizes locais.",
+      "difficulty": "Médio",
+      "review": "legacy",
+      "editorial": null
+    },
+    {
+      "id": "doencas-da-hipofise-e-da-tireoide:q010",
+      "stem": "Paciente com prolactinoma inicia cabergolina e normaliza prolactina. Qual afirmação é correta?",
+      "options": [
+        "Suspender após a primeira dosagem normal",
+        "A retirada não é automática; considerar duração do controle, redução tumoral e risco de recorrência",
+        "A dose deve ser aumentada indefinidamente",
+        "Não é necessário acompanhar prolactina"
+      ],
+      "answer": 1,
+      "explanation": "Agonista dopaminérgico costuma ser mantido por período prolongado. Suspensão pode ser considerada em casos selecionados após controle sustentado e redução tumoral, com seguimento após retirada.",
+      "difficulty": "Médio",
+      "review": "legacy",
+      "editorial": null
+    }
+  ],
+  "provenance": {
+    "origin": "MedStudy Hub 3.3",
+    "reviewStatus": "independent-review-pending",
+    "acervoConsultado": false
+  }
+}

@@ -1,0 +1,342 @@
+{
+  "schemaVersion": 1,
+  "id": "doencas-eritematodescamativas",
+  "legacyIndex": 6,
+  "area": "Clínica Médica",
+  "specialty": "Dermatologia",
+  "title": "Doenças eritematodescamativas",
+  "subtitle": "Psoríase e dermatite atópica",
+  "summary": [
+    [
+      "Psoríase: reconhecimento",
+      "Doença imunomediada crônica. Placas eritematosas bem delimitadas com escamas esbranquiçadas, sobretudo cotovelos, joelhos, couro cabeludo e sacro. Pode haver pitting/onicólise e artrite psoriásica. Trauma pode induzir lesões (Koebner)."
+    ],
+    [
+      "Gravidade e comorbidades",
+      "Avaliar BSA, PGA, DLQI, sintomas, localização e impacto. Face, genitais, palmas/plantas, couro cabeludo e unhas podem ser graves mesmo com pequena área. Investigar artrite psoriásica, obesidade e risco cardiometabólico."
+    ],
+    [
+      "Tratamento da psoríase",
+      "Leve/localizada: corticoide tópico apropriado, análogos de vitamina D e emolientes; cautela em face/dobras. Moderada/grave: fototerapia, metotrexato, ciclosporina, acitretina ou biológicos (anti-TNF, anti-IL-17, anti-IL-23), individualizados. Evitar retirada abrupta de corticoide sistêmico."
+    ],
+    [
+      "Dermatite atópica",
+      "Doença crônica pruriginosa associada a disfunção de barreira e inflamação tipo 2. Xerose, eczema e prurido; lactentes frequentemente face/extensores, crianças maiores/adultos flexuras. Não é contagiosa."
+    ],
+    [
+      "Tratamento da dermatite",
+      "Emolientes regulares, banhos mornos curtos e limpeza suave. Surtos: corticoide tópico conforme local/gravidade; inibidor de calcineurina em áreas sensíveis/manutenção. Moderada/grave: fototerapia, imunossupressores ou biológicos/inibidores JAK sob especialista. Antibiótico só se infecção."
+    ],
+    [
+      "Diferenciação",
+      "Psoríase: placas bem delimitadas, escama espessa, extensores, alterações ungueais/articulares. Atópica: prurido intenso, xerose e eczema flexural, frequentemente história de atopia."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "1. Psoríase: imunopatogênese e fenótipo clínico",
+      "html": "<p>Psoríase é doença inflamatória imunomediada crônica, com interação entre predisposição genética, eixo IL-23/Th17 e queratinócitos. Resulta em hiperproliferação e diferenciação epidérmica anormal. A forma em placas é a mais comum: placas eritematosas, bem delimitadas, com escama esbranquiçada/prateada em couro cabeludo, cotovelos, joelhos e região lombossacra. Fenômeno de Koebner ocorre após trauma.</p><p>Unhas podem apresentar pitting, onicólise e manchas em óleo. Artrite psoriásica pode causar dor, rigidez matinal, dactilite e entesite; investigar sistematicamente. Psoríase também se associa a obesidade, síndrome metabólica, depressão, doença cardiovascular e esteatose hepática.</p><p>A gravidade não depende apenas da área corporal: face, genitais, palmas/plantas, couro cabeludo, unhas e impacto funcional/psicológico podem tornar doença aparentemente pequena clinicamente importante. BSA, PGA, PASI e DLQI ajudam a quantificar; PASI é especialmente empregado em ensaios e seguimento especializado.</p>"
+    },
+    {
+      "title": "2. Diagnóstico diferencial e avaliação de gravidade",
+      "html": "<p>O diagnóstico costuma ser clínico; biópsia é reservada a apresentações atípicas. Diferenciais incluem dermatite seborreica, eczema, tinha, líquen simples crônico, sífilis secundária e erupção medicamentosa. Avaliar infecção, artrite, comorbidades cardiometabólicas, saúde mental, álcool, tabagismo e medicamentos desencadeantes (p. ex., lítio, alguns betabloqueadores e antimaláricos).</p><p>Doença eritrodérmica, pustulosa generalizada, rápida piora extensa, febre, desidratação ou sinais sistêmicos exige avaliação urgente. Evitar retirada abrupta de glicocorticoide sistêmico usado por outra indicação sem planejamento: pode precipitar exacerbação.</p>"
+    },
+    {
+      "title": "3. Tratamento da psoríase: estratégia escalonada",
+      "html": "<p>Em doença leve/localizada, tratamento tópico é central: corticosteroide tópico de potência apropriada, análogo de vitamina D, tazaroteno ou combinações. Corticoide potente deve ser usado por tempo limitado, sobretudo em face, dobras e genitais; alternância com poupadores de corticoide pode reduzir atrofia e taquifilaxia. Em placas espessas, emolientes e queratolíticos podem facilitar penetração, considerando irritação.</p><p>Doença moderada/grave, áreas especiais, falha tópica ou impacto relevante pode exigir fototerapia UVB de banda estreita ou terapia sistêmica. Metotrexato é opção convencional; ciclosporina oferece ação rápida, mas deve ser limitada pelo risco renal/hipertensão; acitretina pode ser útil em formas pustulosas/hiperqueratóticas e não é imunossupressora. Biológicos anti-TNF, anti-IL-17, anti-IL-23 e anti-IL-12/23 oferecem alta eficácia, com seleção por comorbidades, risco infeccioso e artrite.</p><p>Antes de imunossupressão/biológicos, avaliar TB latente, hepatites, HIV conforme risco e vacinação; monitorar hemograma, função hepática e renal conforme fármaco. A escolha e a meta terapêutica devem ser compartilhadas com dermatologia.</p>"
+    },
+    {
+      "title": "4. Dermatite atópica: barreira cutânea e inflamação tipo 2",
+      "html": "<p>Dermatite atópica é doença inflamatória crônica e pruriginosa. Disfunção de barreira (incluindo filagrina e lipídios epidérmicos), aumento de perda transepidérmica de água e resposta imune tipo 2 contribuem para xerose, eczema e prurido. O ciclo prurido–coçadura agrava inflamação, fissuras, liquenificação e risco de infecção secundária.</p><p>Em lactentes, pode acometer face e superfícies extensoras; em crianças maiores/adultos, flexuras, pescoço, mãos e pálpebras. O prurido é cardinal e pode afetar sono, rendimento e saúde mental. Não é contagiosa. História de asma/rinite e atopia familiar é frequente, mas não obrigatória.</p><p>Diagnóstico é clínico; avaliar intensidade do prurido, sono, áreas afetadas, frequência de surtos e impacto. Diferenciar escabiose, dermatite de contato, psoríase, dermatite seborreica, infecção fúngica e imunodeficiências em casos atípicos ou refratários.</p>"
+    },
+    {
+      "title": "5. Tratamento da dermatite atópica e prevenção de surtos",
+      "html": "<p>Emoliente espesso e sem fragrância é tratamento basal diário, inclusive fora dos surtos; aplicar várias vezes ao dia e após banho morno curto. Evitar sabonetes agressivos, água muito quente e irritantes conhecidos. Tratamento “proativo” pode usar anti-inflamatório tópico intermitente nas áreas recorrentes após controle do surto.</p><p>Surtos leves/moderados: corticosteroide tópico com potência e veículo adequados ao local e idade. Inibidores de calcineurina tópicos (tacrolimo/pimecrolimo) são úteis em face, pálpebras e dobras, onde se quer evitar atrofia por corticoide. Antibiótico tópico/sistêmico só quando houver infecção bacteriana clinicamente evidente; colonização por <i>Staphylococcus aureus</i> isolada não justifica antibiótico contínuo. Anti-histamínicos não tratam a inflamação basal; sedativos podem ser usados pontualmente para distúrbio do sono após avaliação.</p><p>Doença moderada/grave refratária a tratamento tópico otimizado pode exigir fototerapia, biológicos (dupilumabe, tralokinumabe, lebrikizumabe) ou inibidores JAK orais, escolhidos por especialista. Corticoide sistêmico é desencorajado como estratégia rotineira devido a rebote e toxicidade.</p>"
+    },
+    {
+      "title": "6. Segurança e monitorização do tratamento dermatológico",
+      "html": "<p>Corticosteroides tópicos podem causar atrofia, telangiectasias, estrias e absorção sistêmica se potência/duração/área forem excessivas. Metotrexato exige dose semanal (nunca diária), ácido fólico, hemograma, transaminases, função renal e avaliação de gestação/hepatites; é teratogênico. Ciclosporina exige pressão arterial e creatinina frequentes. Acitretina é altamente teratogênica; evitar gestação por período prolongado após suspensão conforme bula/regulação local, além de monitorar lipídios e fígado.</p><p>Biológicos/JAK exigem rastreio infeccioso e revisão vacinal. Inibidores JAK podem elevar risco de infecções graves, herpes-zóster, trombose e eventos cardiovasculares em grupos de risco; avaliar cuidadosamente idade, tabagismo, história trombótica, neoplasia e doença cardiovascular.</p>"
+    },
+    {
+      "title": "Atualização de evidências — Dermatologia",
+      "html": "<div class='call good'><b>Revisão de fontes — 21/11/2026</b></div><p>A AAD publicou atualização focada em 2025 para dermatite atópica adulta, incluindo evidência sobre tapinarof, roflumilaste, lebrikizumabe e nemolizumabe com terapia tópica concomitante. A disponibilidade, indicação aprovada e acesso no Brasil podem diferir. A AAD informa que nova atualização ampla de dermatite atópica está em desenvolvimento; revalidar antes de adicionar novos agentes.</p>"
+    }
+  ],
+  "drugs": [
+    [
+      "Clobetasol 0,05% tópico",
+      "Corticosteroide tópico superpotente",
+      "Camada fina 1x/dia (algumas formulações 1–2x/dia) em placas espessas localizadas; respeitar bula e área máxima.",
+      "Curso curto, frequentemente 2–4 semanas; reavaliar antes de prolongar.",
+      "Evitar face, dobras e genitais; risco de atrofia, estrias e absorção. Não usar continuamente sem supervisão."
+    ],
+    [
+      "Calcipotriol tópico",
+      "Análogo da vitamina D",
+      "50 microgramas/g, geralmente 1–2x/dia conforme formulação e bula; pode associar a corticoide.",
+      "Manutenção/uso prolongado com revisão periódica; esquemas combinados podem ser 1x/dia por 4 semanas.",
+      "Pode irritar; respeitar dose máxima e áreas de aplicação. Cautela em distúrbios do cálcio."
+    ],
+    [
+      "Metotrexato",
+      "Antimetabólito/imunomodulador (antagonista do folato)",
+      "Início 7,5–15 mg VO ou SC 1x/semana; alvo usual 15–20 mg/semana, podendo ajustar até 25 mg/semana em casos selecionados. Associar ácido fólico (p. ex., 5 mg em dia diferente).",
+      "Longo prazo quando eficaz; reavaliar após 8–12 semanas e manter com monitorização.",
+      "Nunca diário. Contraindicado na gestação e em hepatopatia significativa; monitorar hemograma, TGO/TGP, creatinina, hepatites, álcool e interações."
+    ],
+    [
+      "Ciclosporina",
+      "Inibidor da calcineurina/imunossupressor",
+      "2,5–5 mg/kg/dia VO divididos em 2 doses, com titulação conforme resposta e pressão/creatinina.",
+      "Curto prazo; preferir o menor tempo possível, idealmente não ultrapassar 1 ano de uso contínuo.",
+      "Nefrotoxicidade, hipertensão, dislipidemia e interações CYP3A4. Monitorar PA, creatinina, eletrólitos e interações."
+    ],
+    [
+      "Acitretina",
+      "Retinoide sistêmico",
+      "0,3–0,7 mg/kg/dia VO com refeição; ajustar pela resposta e tolerância.",
+      "Meses a longo prazo conforme resposta; não é curso breve universal.",
+      "Teratogênica; evitar gravidez por período prolongado após suspensão conforme bula local (com frequência 3 anos). Monitorar lipídios e fígado; ressecamento mucocutâneo."
+    ],
+    [
+      "Tacrolimo tópico 0,03%/0,1%",
+      "Inibidor tópico da calcineurina",
+      "Aplicar camada fina 2x/dia nas áreas atópicas, especialmente face/dobras, até controle; após, pode-se usar esquema proativo 2x/semana.",
+      "Até controle do surto; manutenção intermitente em recidivas.",
+      "Ardor transitório; evitar aplicação em infecção ativa. Usar conforme idade/concentração autorizada em bula."
+    ],
+    [
+      "Triancinolona 0,1% tópica",
+      "Corticosteroide tópico de potência média",
+      "Camada fina 1–2x/dia em tronco/membros durante surto, de acordo com local e formulação.",
+      "Em geral 7–14 dias antes de reavaliar; depois interromper ou reduzir potência/frequência.",
+      "Não usar potência média/alta em pálpebras, face, genitais e dobras sem avaliação."
+    ],
+    [
+      "Dupilumabe",
+      "Anticorpo monoclonal anti-IL-4Rα",
+      "Adultos com dermatite atópica: 600 mg SC dose de ataque (duas aplicações de 300 mg), depois 300 mg SC a cada 2 semanas.",
+      "Tratamento de manutenção; avaliar resposta em 16–24 semanas e manter enquanto benefício superar risco.",
+      "Conjuntivite/reações locais; revisar vacinação. Pode ser combinado com tópico. Dose pediátrica depende de idade e peso."
+    ],
+    [
+      "Upadacitinibe",
+      "Inibidor oral de JAK1",
+      "15 mg VO 1x/dia; em casos selecionados e conforme bula, 30 mg/dia após avaliação de resposta/risco.",
+      "Crônico enquanto eficaz, com reavaliações periódicas; usar menor dose eficaz.",
+      "Rastrear TB/hepatites e atualizar vacinas. Risco de infecções graves, zóster, trombose, MACE e neoplasia em grupos predispostos."
+    ]
+  ],
+  "notes": "Dose, potência e duração tópica variam com idade, região anatômica, veículo e extensão. Metotrexato, ciclosporina, retinoides, biológicos e JAK são terapias de prescrição especializada, com rastreio e monitorização obrigatórios.",
+  "references": [
+    {
+      "title": "AAD — Psoriasis clinical guideline",
+      "url": "https://www.aad.org/member/clinical-quality/guidelines/psoriasis"
+    },
+    {
+      "title": "AAD — Atopic dermatitis clinical guideline and 2025 focused update",
+      "url": "https://www.aad.org/member/clinical-quality/guidelines/atopic-dermatitis"
+    },
+    {
+      "title": "AAD — Guidelines in development (monitor future releases)",
+      "url": "https://www.aad.org/member/clinical-quality/guidelines"
+    }
+  ],
+  "case": {
+    "title": "Dermatite atópica em área sensível",
+    "presentation": "Mulher de 26 anos com dermatite atópica recorrente em pálpebras e região cervical, prurido intenso e xerose. Usou corticoide tópico potente continuamente por várias semanas, com pele mais fina.",
+    "question": "Qual estratégia é mais apropriada para controle e prevenção de dano cutâneo?",
+    "options": [
+      "Manter corticoide superpotente continuamente",
+      "Suspender hidratação e usar antisséptico diário",
+      "Reforçar emolientes e considerar inibidor tópico da calcineurina em áreas sensíveis, com orientação clínica",
+      "Iniciar antibiótico sistêmico sem sinais de infecção"
+    ],
+    "answer": 2,
+    "explanation": "A barreira cutânea precisa de cuidado contínuo. Em áreas finas, como pálpebras, evitar corticoide potente prolongado; inibidor de calcineurina pode ser poupador de corticoide conforme avaliação. Investigar infecção apenas quando houver sinais compatíveis."
+  },
+  "flashcards": [
+    {
+      "id": "doencas-eritematodescamativas:f001",
+      "question": "Quais instrumentos ajudam a avaliar gravidade da psoríase?",
+      "answer": "BSA, PGA, DLQI e sintomas/localização. PASI é muito usado em pesquisa e ensaios; áreas especiais podem representar gravidade mesmo com BSA pequena."
+    },
+    {
+      "id": "doencas-eritematodescamativas:f002",
+      "question": "Quais regiões exigem cautela com corticoide tópico potente?",
+      "answer": "Face, pálpebras, dobras e genitais, pelo risco maior de atrofia, estrias e absorção sistêmica."
+    },
+    {
+      "id": "doencas-eritematodescamativas:f003",
+      "question": "Qual é a intervenção basal na dermatite atópica?",
+      "answer": "Emolientes frequentes, rotina de barreira cutânea, banho curto morno e limpadores suaves, inclusive fora das exacerbações."
+    },
+    {
+      "id": "doencas-eritematodescamativas:f004",
+      "question": "Por que inibidores de calcineurina tópicos são úteis na dermatite atópica?",
+      "answer": "São poupadores de corticoide e podem ser usados em áreas sensíveis, como face e dobras, conforme idade, formulação e orientação."
+    },
+    {
+      "id": "doencas-eritematodescamativas:f005",
+      "question": "Qual é a recomendação geral sobre corticoide sistêmico na dermatite atópica?",
+      "answer": "Evitar uso rotineiro; a AAD recomenda contra uso sistêmico contínuo/rotineiro devido a rebote e efeitos adversos. Casos selecionados exigem plano especializado."
+    }
+  ],
+  "questions": [
+    {
+      "id": "doencas-eritematodescamativas:q001",
+      "stem": "Placas bem delimitadas com escamas prateadas nos cotovelos:",
+      "options": [
+        "Dermatite atópica",
+        "Psoríase em placas",
+        "Urticária",
+        "Escabiose"
+      ],
+      "answer": 1,
+      "explanation": "Psoríase em placas causa lesões eritematoescamosas bem delimitadas em superfícies extensoras.",
+      "difficulty": "Fácil",
+      "review": "legacy",
+      "editorial": null
+    },
+    {
+      "id": "doencas-eritematodescamativas:q002",
+      "stem": "Sintoma central da dermatite atópica:",
+      "options": [
+        "Prurido",
+        "Anestesia",
+        "Icterícia",
+        "Dor torácica"
+      ],
+      "answer": 0,
+      "explanation": "Prurido é cardinal e alimenta o ciclo coçar-inflamar.",
+      "difficulty": "Fácil",
+      "review": "legacy",
+      "editorial": null
+    },
+    {
+      "id": "doencas-eritematodescamativas:q003",
+      "stem": "Tratamento inicial comum da psoríase localizada:",
+      "options": [
+        "Corticoide tópico adequado",
+        "Antibiótico contínuo",
+        "Corticoide sistêmico prolongado para todos",
+        "Anticoagulação"
+      ],
+      "answer": 0,
+      "explanation": "Terapias tópicas são centrais na doença leve/localizada; potência e duração dependem da região.",
+      "difficulty": "Médio",
+      "review": "legacy",
+      "editorial": null
+    },
+    {
+      "id": "doencas-eritematodescamativas:q004",
+      "stem": "Medida de base na dermatite atópica:",
+      "options": [
+        "Emoliente regular",
+        "Evitar hidratação",
+        "Antibiótico em todo surto",
+        "Fotoproteção isolada"
+      ],
+      "answer": 0,
+      "explanation": "Emolientes e reparo da barreira cutânea são fundamentais, mesmo fora dos surtos.",
+      "difficulty": "Fácil",
+      "review": "legacy",
+      "editorial": null
+    },
+    {
+      "id": "doencas-eritematodescamativas:q005",
+      "stem": "Comorbidade a pesquisar na psoríase:",
+      "options": [
+        "Artrite psoriásica e risco cardiometabólico",
+        "Apendicite crônica",
+        "Miopia obrigatória",
+        "Parkinson em todos"
+      ],
+      "answer": 0,
+      "explanation": "Psoríase é sistêmica e se associa a artrite psoriásica, obesidade e risco cardiovascular.",
+      "difficulty": "Fácil",
+      "review": "legacy",
+      "editorial": null
+    },
+    {
+      "id": "doencas-eritematodescamativas:q006",
+      "stem": "Paciente com psoríase em placas extensa, DLQI elevado e falha de terapia tópica otimizada. Qual é o próximo princípio terapêutico?",
+      "options": [
+        "Manter indefinidamente apenas emoliente",
+        "Avaliar fototerapia ou tratamento sistêmico conforme gravidade, comorbidades e contraindicações",
+        "Usar antibiótico prolongado",
+        "Prescrever corticoide sistêmico crônico como rotina"
+      ],
+      "answer": 1,
+      "explanation": "A escolha terapêutica considera BSA, PGA, PASI quando apropriado, DLQI, áreas especiais, artrite e comorbidades. Terapia sistêmica deve ser individualizada e monitorizada.",
+      "difficulty": "Difícil",
+      "review": "legacy",
+      "editorial": null
+    },
+    {
+      "id": "doencas-eritematodescamativas:q007",
+      "stem": "Qual região exige especial cautela com corticosteroide tópico de alta potência?",
+      "options": [
+        "Placas espessas em cotovelos, quando por curso curto e monitorizado",
+        "Face, dobras e região genital",
+        "Toda superfície corporal sem restrição",
+        "Somente couro cabeludo"
+      ],
+      "answer": 1,
+      "explanation": "Pele fina e áreas intertriginosas têm maior risco de atrofia, estrias e absorção. Potência, veículo, área e duração precisam ser ajustados.",
+      "difficulty": "Fácil",
+      "review": "legacy",
+      "editorial": null
+    },
+    {
+      "id": "doencas-eritematodescamativas:q008",
+      "stem": "Paciente com dermatite atópica moderada apresenta surtos recorrentes em pálpebras e pescoço. Qual opção poupadora de corticoide pode ser considerada?",
+      "options": [
+        "Clobetasol contínuo em pálpebras",
+        "Inibidor tópico da calcineurina, como tacrolimo, em contexto apropriado",
+        "Antibiótico oral contínuo",
+        "Corticoide sistêmico recorrente sem plano"
+      ],
+      "answer": 1,
+      "explanation": "Inibidores de calcineurina são úteis em áreas sensíveis e estratégias de manutenção, evitando exposição repetida a corticoide potente em pele fina.",
+      "difficulty": "Difícil",
+      "review": "legacy",
+      "editorial": null
+    },
+    {
+      "id": "doencas-eritematodescamativas:q009",
+      "stem": "Qual medida é basal e contínua no cuidado da dermatite atópica, mesmo fora das exacerbações?",
+      "options": [
+        "Suspender emolientes quando a pele melhora",
+        "Hidratação regular com emolientes e cuidado da barreira cutânea",
+        "Antisséptico diário em toda a pele",
+        "Antibiótico profilático"
+      ],
+      "answer": 1,
+      "explanation": "A barreira cutânea é central na fisiopatologia; emolientes regulares, banho breve e limpeza suave ajudam a reduzir xerose e frequência dos surtos.",
+      "difficulty": "Médio",
+      "review": "legacy",
+      "editorial": null
+    },
+    {
+      "id": "doencas-eritematodescamativas:q010",
+      "stem": "Antes de iniciar imunobiológico ou inibidor de JAK para dermatite atópica moderada/grave, qual etapa é fundamental?",
+      "options": [
+        "Iniciar sem revisar infecções ou comorbidades",
+        "Confirmar indicação e realizar avaliação de segurança/rastreios específicos da classe",
+        "Dispensar vacinação e exames em todos os casos",
+        "Associar automaticamente outro imunossupressor"
+      ],
+      "answer": 1,
+      "explanation": "Biológicos e JAK exigem seleção clínica, avaliação de infecções, vacinação, comorbidades, interações e monitorização. A disponibilidade regulatória local deve ser confirmada.",
+      "difficulty": "Médio",
+      "review": "legacy",
+      "editorial": null
+    }
+  ],
+  "provenance": {
+    "origin": "MedStudy Hub 3.3",
+    "reviewStatus": "independent-review-pending",
+    "acervoConsultado": false
+  }
+}

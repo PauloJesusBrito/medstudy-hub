@@ -1,0 +1,370 @@
+{
+  "schemaVersion": 1,
+  "id": "cirrose-e-complicacoes",
+  "legacyIndex": 5,
+  "area": "Clínica Médica",
+  "specialty": "Gastroenterologia",
+  "title": "Cirrose e complicações",
+  "subtitle": "Ascite, peritonite bacteriana espontânea, encefalopatia hepática e síndrome hepatorrenal",
+  "summary": [
+    [
+      "Conceito, etiologia e história natural",
+      "Cirrose é fibrose difusa com nódulos regenerativos e distorção vascular. Causas incluem álcool, MASLD/MASH, hepatites B/C, autoimune, colestáticas, metabólicas e fármacos. Distinguir fase compensada e descompensada."
+    ],
+    [
+      "Avaliação da gravidade",
+      "Avaliar Child-Pugh, MELD-Na/MELD 3.0 conforme ferramenta vigente, sinais de hipertensão portal, função sintética, função renal, sódio, infecção, sarcopenia e descompensações. Ascite, encefalopatia e hemorragia varicosa marcam descompensação."
+    ],
+    [
+      "Ascite: mecanismo e diagnóstico",
+      "Hipertensão portal, vasodilatação esplâncnica e retenção renal de sódio/água. Ascite nova exige paracentese diagnóstica; calcular GASA/SAAG e solicitar contagem celular, albumina/proteína e cultura inoculada à beira-leito."
+    ],
+    [
+      "Ascite: tratamento",
+      "Restrição moderada de sódio, espironolactona com ou sem furosemida, monitorização de peso/creatinina/sódio/potássio. Ascite tensa/refratária pode exigir paracentese de grande volume com albumina; avaliar transplante."
+    ],
+    [
+      "PBE: diagnóstico e manejo",
+      "PBE é infecção do líquido ascítico sem foco intra-abdominal cirúrgico. PMN ≥250 células/mm³ estabelece diagnóstico presuntivo e exige antibiótico empírico rápido após culturas, além de albumina em pacientes elegíveis."
+    ],
+    [
+      "Encefalopatia hepática",
+      "Disfunção neuropsiquiátrica por insuficiência hepática/shunts portossistêmicos. Diagnóstico clínico; buscar precipitantes (infecção, sangramento, constipação, desidratação, distúrbios eletrolíticos, sedativos, IRA). Lactulose é primeira linha; rifaximina é adjuvante/prevenção de recorrência."
+    ],
+    [
+      "Síndrome hepatorrenal-AKI",
+      "Fenótipo de IRA em cirrose avançada com ascite. Critérios ADQI-ICA 2024: cirrose com ascite, aumento de creatinina ≥0,3 mg/dL/48h ou ≥50% em 7 dias e/ou oligúria, ausência de melhora após ressuscitação volêmica adequada quando indicada e ausência de outra causa forte predominante."
+    ],
+    [
+      "Tratamento do HRS-AKI e transplante",
+      "Corrigir precipitantes, suspender nefrotóxicos/diuréticos quando apropriado, avaliar volume e infecções. Terlipressina + albumina é opção de primeira linha em muitos protocolos; norepinefrina em UTI é alternativa. Monitorar isquemia, sobrecarga e insuficiência respiratória. Avaliação para transplante é essencial."
+    ],
+    [
+      "Prevenção e acompanhamento",
+      "Álcool zero, vacinação, nutrição/proteína adequada, rastreamento de carcinoma hepatocelular com ultrassom semestral conforme diretriz, avaliação de varizes/hipertensão portal, prevenção de PBE em elegíveis, revisão de fármacos e encaminhamento oportuno para transplante."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "1. Cirrose: definição, etiologias e história natural",
+      "html": "<p>Cirrose é estágio avançado de fibrose hepática com nódulos regenerativos, distorção da arquitetura e aumento da resistência intra-hepática ao fluxo portal. Causas relevantes: doença hepática associada ao álcool, MASLD/MASH, hepatite B e C, hepatite autoimune, colangite biliar primária, colangite esclerosante, hemocromatose, doença de Wilson, deficiência de alfa-1-antitripsina e fármacos.</p><p>Na fase <b>compensada</b>, pode haver hipertensão portal sem descompensação clínica. <b>Descompensação</b> é marcada por ascite, hemorragia varicosa, encefalopatia hepática e/ou icterícia. A primeira descompensação piora prognóstico e deve motivar avaliação especializada/transplante conforme contexto.</p>"
+    },
+    {
+      "title": "2. Avaliação clínica, laboratorial e prognóstica",
+      "html": "<p>História: álcool, metabólica, hepatites, autoimunidade, medicamentos, prurido, icterícia, edema, ascite, sangramento, confusão, perda muscular. Exame: estigmas de hepatopatia crônica, esplenomegalia, circulação colateral, ascite, edema, sarcopenia, asterixis e sinais de infecção.</p><p>Laboratório inclui hemograma/plaquetas, AST/ALT, FA/GGT, bilirrubinas, albumina, INR, creatinina/eTFG, sódio e etiologia viral/autoimune/metabólica. Ultrassom/Doppler e elastografia ajudam na avaliação. Child-Pugh (bilirrubina, albumina, INR, ascite, encefalopatia) classifica A/B/C. MELD-Na/MELD 3.0 estimam risco e prioridade conforme sistema vigente. Não usar uma escala isolada para todas as decisões.</p>"
+    },
+    {
+      "title": "3. Ascite: fisiopatologia e investigação",
+      "html": "<p>Hipertensão portal aumenta pressão hidrostática esplâncnica; vasodilatação arterial esplâncnica reduz volume arterial efetivo e ativa sistema renina-angiotensina-aldosterona, simpático e ADH, levando à retenção de sódio/água. Hipoalbuminemia pode contribuir, mas não explica isoladamente a ascite.</p><p>Ascite nova, piora clínica ou internação: fazer paracentese diagnóstica. Medir albumina sérica e ascítica para GASA/SAAG: <b>GASA ≥1,1 g/dL</b> sugere hipertensão portal. Solicitar contagem celular/diferencial e cultura inoculada à beira-leito em frascos de hemocultura; proteína total auxilia estratificação. Contagem de PMN ≥250/mm³ trata-se como PBE mesmo com cultura negativa.</p>"
+    },
+    {
+      "title": "4. Ascite: tratamento, diuréticos e paracentese",
+      "html": "<p>Orientar restrição de sódio (em geral cerca de 2 g/dia de sódio; evitar restrição nutricional excessiva), monitorar peso, pressão, creatinina, Na/K e adesão. Em primeiro episódio moderado, espironolactona pode ser iniciada isoladamente; em ascite recorrente/mais importante, associação espironolactona:furosemida em relação 100:40 mg/dia é frequente, titulada em passos mantendo a proporção até 400:160 mg/dia conforme resposta e tolerância. Meta de perda ponderal geralmente ≤0,5 kg/dia sem edema periférico ou ≤1 kg/dia com edema.</p><p>Ascite tensa (grau 3): paracentese de grande volume é primeira linha; repor albumina se &gt;5 L removidos, usualmente 6–8 g por litro retirado, para prevenir disfunção circulatória pós-paracentese. Ascite refratária: revisar dieta/adesão/medicamentos, considerar paracenteses repetidas com albumina, TIPS em selecionados e avaliação de transplante. Evitar AINEs; rever IECA/BRA, aminoglicosídeos e outros nefrotóxicos.</p>"
+    },
+    {
+      "title": "5. Peritonite bacteriana espontânea (PBE)",
+      "html": "<p>PBE é infecção do líquido ascítico sem fonte intra-abdominal tratável cirurgicamente. Pode apresentar febre, dor abdominal, íleo, encefalopatia, hipotensão, piora renal ou ser paucissintomática. Fazer paracentese diagnóstica antes do antibiótico, se isso não atrasar tratamento; inocular o líquido diretamente em frascos de hemocultura.</p><p><b>PMN ≥250 células/mm³</b> define tratamento. Iniciar cefalosporina de terceira geração em infecção comunitária sensível (p. ex., cefotaxima ou ceftriaxona), mas considerar resistência/MDR, infecção nosocomial, uso prévio de quinolona e protocolos locais. Albumina IV 1,5 g/kg no dia 1 e 1 g/kg no dia 3 é recomendada, sobretudo em risco renal/jaundice. Reavaliar clinicamente e considerar nova paracentese em 48 h se resposta inadequada ou suspeita de peritonite secundária.</p><p>Após episódio de PBE, indicar profilaxia secundária com antibiótico conforme PCDT, resistência e disponibilidade local; profilaxia primária é reservada a grupos de alto risco, não para toda ascite.</p>"
+    },
+    {
+      "title": "6. Encefalopatia hepática: reconhecimento e precipitantes",
+      "html": "<p>Encefalopatia hepática (EH) é disfunção cerebral potencialmente reversível associada à insuficiência hepática e/ou shunt portossistêmico. Pode variar de alterações sutis de atenção/sono até desorientação, estupor e coma. West Haven classifica gravidade clínica (graus I–IV). Asterixis é comum, mas não exclusiva.</p><p>É diagnóstico clínico e de exclusão. Amônia sérica isolada não confirma, grada ou monitora adequadamente EH; resultado normal deve levar a reconsiderar diagnósticos alternativos. Pesquisar gatilhos: PBE/infecção, sangramento digestivo, constipação, desidratação/diurético excessivo, hiponatremia/hipocalemia, IRA, sedativos/opioides, álcool, cirurgia/TIPS e baixa adesão. Avaliar glicemia, eletrólitos, função renal, culturas, sangramento e neuroimagem se focalidade/trauma/convulsão.</p>"
+    },
+    {
+      "title": "7. Encefalopatia hepática: tratamento e prevenção de recorrência",
+      "html": "<p>Proteger via aérea em grau III–IV e tratar o precipitante em paralelo. Lactulose é primeira linha: na crise, pode-se usar dose oral/sonda repetida e depois titular para 2–3 (até 2–4) evacuações amolecidas/dia; evitar diarreia profusa. Em quem não consegue ingerir com segurança, considerar via sonda/enema sob equipe hospitalar. Corrigir desidratação e eletrólitos.</p><p>Rifaximina 550 mg VO 12/12 h é adjuvante para prevenção de recorrência junto à lactulose, especialmente após episódios recorrentes; ACG 2026 também recomenda considerar adição precoce em episódio hospitalar selecionado. Não restringir proteína de forma prolongada: manter ingestão proteica adequada (em geral 1,2–1,5 g/kg/dia conforme avaliação nutricional), fracionar refeições e considerar lanche noturno. Reavaliar transplante em EH recorrente/refratária.</p>"
+    },
+    {
+      "title": "8. Síndrome hepatorrenal (HRS-AKI)",
+      "html": "<p>HRS-AKI é fenótipo de IRA em paciente com cirrose avançada e ascite, por vasodilatação esplâncnica intensa e vasoconstrição renal. ADQI–ICA 2024 recomenda: (a) cirrose com ascite; (b) aumento de creatinina ≥0,3 mg/dL em 48 h ou ≥50% do basal em até 7 dias e/ou débito urinário ≤0,5 mL/kg/h por ≥6 h; (c) ausência de melhora em creatinina/diurese em 24 h após ressuscitação volêmica adequada, quando clinicamente indicada; (d) ausência de forte evidência para outra causa primária.</p><p>Não é obrigatório administrar albumina por 48 h a todos apenas para cumprir critério diagnóstico. Avaliar volemia, suspender diuréticos/nefrotóxicos quando apropriado, tratar infecção/hemorragia e diferenciar necrose tubular, hipovolemia, obstrução e glomerulopatia. Albumina e vasoconstritor (terlipressina preferida em muitos cenários) podem reverter HRS-AKI. Monitorar edema pulmonar, hipoxemia/insuficiência respiratória, isquemia periférica/mesentérica e resposta renal. Transplante é tratamento definitivo; diálise é ponte/seleção individualizada.</p>"
+    },
+    {
+      "title": "9. Prevenção, vigilância e erros comuns",
+      "html": "<p>Abstinência alcoólica, manejo etiológico (HBV/HCV, MASLD, autoimune etc.), nutrição e exercício adaptados, vacinação, evitar nefrotóxicos e benzodiazepínicos quando possível, profilaxia de PBE nos elegíveis e avaliação de hipertensão portal/varizes. Rastreamento de hepatocarcinoma com ultrassom a cada 6 meses, com ou sem AFP conforme diretriz/local. Avaliar endoscopia e prevenção de sangramento varicoso de acordo com risco.</p><p>Não diagnosticar EH apenas por amônia, não deixar de fazer paracentese na internação com ascite, não atrasar antibiótico em PBE, não restringir proteína de forma crônica, não manter AINE em ascite e não assumir que aumento de creatinina seja sempre HRS. Sempre procurar infecção, sangramento, hipovolemia, nefrotóxicos e causas estruturais.</p>"
+    }
+  ],
+  "drugs": [
+    [
+      "Espironolactona",
+      "Antagonista do receptor mineralocorticoide / diurético poupador de potássio",
+      "Ascite: frequentemente iniciar 100 mg VO 1x/dia; titular em passos de 100 mg até 400 mg/dia, conforme resposta e tolerância. Em primeiro episódio pode ser monoterapia; em recorrência associar furosemida.",
+      "Manter enquanto ascite ativa e benefício, com reavaliação frequente; reduzir/suspender se complicações ou após controle sustentado.",
+      "Monitorar K, Na, creatinina, PA, peso e ginecomastia. Risco de hipercalemia/IRA; cuidado em disfunção renal e hipotensão."
+    ],
+    [
+      "Furosemida",
+      "Diurético de alça",
+      "Ascite em associação: dose inicial frequente 40 mg VO 1x/dia; titular em passos de 40 mg até 160 mg/dia, usualmente mantendo relação espironolactona:furosemida 100:40.",
+      "Conforme resposta; reduzir ou suspender em hiponatremia, hipocalemia, IRA, encefalopatia por desidratação ou hipotensão.",
+      "Monitorar peso diário, Na/K/Mg, creatinina, PA e sinais de hipovolemia. Meta de perda ≤0,5 kg/dia sem edema periférico ou ≤1 kg/dia com edema."
+    ],
+    [
+      "Albumina humana 20–25% após paracentese",
+      "Expansor coloide / proteína plasmática",
+      "Após retirada >5 L: 6–8 g de albumina por litro de ascite removido (p. ex., 40–50 g para 6 L, conforme produto/protocolo).",
+      "Dose única associada ao procedimento; não é reposição diária sem indicação.",
+      "Monitorar volemia, oxigenação e sinais de sobrecarga. Em paracentese menor pode ser indicada em cenários selecionados de alto risco; seguir diretriz local."
+    ],
+    [
+      "Cefotaxima",
+      "Cefalosporina de 3ª geração",
+      "PBE comunitária: 2 g IV a cada 8 h é esquema clássico; ajustar por função renal, alergias, gravidade, culturas e resistência local.",
+      "Geralmente 5–7 dias, com duração guiada por resposta e microbiologia.",
+      "Iniciar após coleta de culturas sem atraso clínico. Infecção nosocomial/MDR pode exigir cobertura diferente e avaliação infectológica."
+    ],
+    [
+      "Ceftriaxona",
+      "Cefalosporina de 3ª geração",
+      "PBE comunitária: 1–2 g IV a cada 24 h em protocolos selecionados, conforme gravidade e resistência local.",
+      "Geralmente 5–7 dias se resposta adequada e sem foco secundário.",
+      "Escolha deve considerar epidemiologia local/antibiótico recente. Ajustar conduta por cultura e suspeita de peritonite secundária."
+    ],
+    [
+      "Albumina humana na PBE",
+      "Expansor coloide / proteína plasmática",
+      "1,5 g/kg IV no dia 1 e 1 g/kg IV no dia 3, associada a antibiótico em pacientes elegíveis conforme protocolo (benefício maior com creatinina elevada/risco renal ou bilirrubina elevada).",
+      "Duas administrações nos dias indicados; reavaliar volume e função renal.",
+      "Evitar sobrecarga; monitorar oxigenação e volemia. Dose é calculada pelo peso e exige protocolo hospitalar."
+    ],
+    [
+      "Lactulose",
+      "Dissacarídeo não absorvível / agente catártico e modulador da amônia intestinal",
+      "EH manifesta: 25–30 mL VO/sonda repetidos a cada 1–2 h até evacuação/recuperação inicial; depois titular individualmente para 2–3 (até 2–4) fezes amolecidas/dia. Enema em pacientes selecionados sem via oral segura.",
+      "Tratamento agudo até resolução do episódio; após primeiro episódio, manter como profilaxia secundária, reavaliando recorrência/necessidade.",
+      "Diarreia excessiva causa desidratação, hipernatremia, hipocalemia e pode precipitar EH/IRA. Ajustar à resposta, não a uma dose fixa."
+    ],
+    [
+      "Rifaximina 550 mg",
+      "Antibiótico não absorvível de ação intestinal",
+      "550 mg VO a cada 12 h como adjuvante à lactulose, especialmente na prevenção de recorrência; em episódio agudo hospitalar pode ser acrescentada precocemente em pacientes selecionados conforme ACG 2026.",
+      "Manutenção prolongada em pacientes com recorrência, geralmente enquanto houver benefício e indicação.",
+      "Não substitui lactulose nem busca de precipitantes. Custo/disponibilidade e resistência devem ser considerados; revisar necessidade periodicamente."
+    ],
+    [
+      "Terlipressina + albumina",
+      "Análogo de vasopressina / vasoconstritor esplâncnico + expansor plasmático",
+      "HRS-AKI: esquemas IV dependem da formulação e protocolo. Um regime em bolus utilizado em centros especializados inicia frequentemente 1 mg IV a cada 4–6 h, com titulação conforme resposta renal/MAP até doses maiores; albumina 20–40 g/dia é frequentemente ajustada ao estado volêmico. Preferir protocolo institucional e equipe hepatologia/UTI.",
+      "Até reversão da HRS-AKI, toxicidade limitante ou prazo máximo do protocolo; reavaliar diariamente. Transplante é opção definitiva.",
+      "Risco de insuficiência respiratória, sobrecarga, isquemia coronária/periférica/mesentérica e hiponatremia. Não iniciar sem avaliação de volume/oxigenação; interromper albumina se congestão/edema pulmonar. Dose e contraindicações dependem do produto e registro local."
+    ]
+  ],
+  "notes": "Complicações da cirrose podem evoluir rapidamente e exigem ambiente hospitalar. Doses são referências educacionais para adultos e variam por função renal/hepática, peso, infecção comunitária versus hospitalar, resistência local, volemia e disponibilidade. PBE, EH grave e HRS-AKI exigem equipe especializada e avaliação de transplante quando pertinente.",
+  "references": [
+    {
+      "title": "AASLD — Ascites, Spontaneous Bacterial Peritonitis and Hepatorenal Syndrome (2021 Practice Guidance)",
+      "url": "https://www.aasld.org/practice-guidelines/diagnosis-evaluation-and-management-ascites-spontaneous-bacterial-peritonitis"
+    },
+    {
+      "title": "ADQI–ICA 2024 — Acute kidney injury in patients with cirrhosis: joint consensus",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11193657/"
+    },
+    {
+      "title": "ACG 2026 — Clinical Guideline: Hepatic Encephalopathy",
+      "url": "https://doi.org/10.14309/AJG.0000000000003899"
+    },
+    {
+      "title": "EASL 2018 — Decompensated cirrhosis Clinical Practice Guidelines",
+      "url": "https://www.journal-of-hepatology.eu/article/S0168-8278(18)31966-4/fulltext"
+    },
+    {
+      "title": "AASLD — Practice Guidelines and Guidance",
+      "url": "https://www.aasld.org/practice-guidelines"
+    }
+  ],
+  "case": {
+    "title": "Cirrose descompensada, ascite e alteração do estado mental",
+    "presentation": "Mulher de 61 anos com cirrose por álcool, ascite conhecida e uso de diuréticos. Chega com febre (38,2 °C), dor abdominal difusa, sonolência e oligúria. PA 96/60 mmHg, FC 112 bpm. Creatinina aumentou de 0,9 para 1,6 mg/dL em 48 h. Líquido ascítico: PMN 620 células/mm³.",
+    "question": "Qual é a melhor interpretação e prioridade de manejo?",
+    "options": [
+      "Ascite não complicada; aumentar diuréticos e liberar",
+      "PBE provável com disfunção renal e encefalopatia: antibiótico empírico após culturas, albumina conforme critérios, tratar precipitantes e suspender/rever diuréticos",
+      "Diagnóstico de HRS-AKI definitivo sem excluir infecção; iniciar terlipressina isolada",
+      "Restringir proteína e administrar benzodiazepínico"
+    ],
+    "answer": 1,
+    "explanation": "PMN ≥250/mm³ estabelece PBE e o paciente apresenta provável infecção precipitante, alteração mental e IRA. Iniciar cefalosporina de terceira geração se perfil comunitário sensível (ou cobertura ajustada ao risco MDR) sem atraso, albumina em dose indicada (1,5 g/kg dia 1 e 1 g/kg dia 3), culturas e monitorização. Investigar precipitantes da encefalopatia e manejar com lactulose titulada; avaliar volemia, suspender/rever diuréticos e nefrotóxicos. HRS-AKI só é diagnosticada após avaliação de resposta à ressuscitação quando indicada e exclusão de causa alternativa forte; considerar hepatologia/transplante."
+  },
+  "flashcards": [
+    {
+      "id": "cirrose-e-complicacoes:f001",
+      "question": "Qual PMN no líquido ascítico define PBE?",
+      "answer": "≥250 células/mm³; iniciar tratamento mesmo que a cultura seja negativa, após coleta adequada."
+    },
+    {
+      "id": "cirrose-e-complicacoes:f002",
+      "question": "Qual é a relação inicial frequente de espironolactona e furosemida para ascite?",
+      "answer": "100 mg de espironolactona para 40 mg de furosemida ao dia, titulando e monitorando peso, Na, K e creatinina."
+    },
+    {
+      "id": "cirrose-e-complicacoes:f003",
+      "question": "Qual é a meta de lactulose na encefalopatia hepática?",
+      "answer": "Titrar para aproximadamente 2–3 evacuações amolecidas por dia; evitar diarreia excessiva e desidratação."
+    },
+    {
+      "id": "cirrose-e-complicacoes:f004",
+      "question": "Quais são os critérios ADQI–ICA 2024 para HRS-AKI em linhas gerais?",
+      "answer": "Cirrose com ascite, IRA por critérios de creatinina/diurese, ausência de melhora após ressuscitação adequada quando indicada e sem forte explicação alternativa; albumina sistemática por 48h não é pré-requisito obrigatório."
+    },
+    {
+      "id": "cirrose-e-complicacoes:f005",
+      "question": "Qual dose de albumina é clássica para PBE?",
+      "answer": "1,5 g/kg no dia 1 e 1 g/kg no dia 3, associada a antibiótico em pacientes elegíveis; monitorar sobrecarga."
+    }
+  ],
+  "questions": [
+    {
+      "id": "cirrose-e-complicacoes:q001",
+      "stem": "Qual achado do líquido ascítico define PBE na prática?",
+      "options": [
+        "Proteína total >5 g/dL isoladamente",
+        "Contagem de PMN ≥250 células/mm³",
+        "GASA <1,1 g/dL",
+        "Cultura positiva obrigatória para todos os casos"
+      ],
+      "answer": 1,
+      "explanation": "PMN ≥250 células/mm³ é critério diagnóstico que permite iniciar tratamento mesmo se a cultura for negativa (PBE com cultura negativa).",
+      "difficulty": "Fácil",
+      "review": "legacy",
+      "editorial": null
+    },
+    {
+      "id": "cirrose-e-complicacoes:q002",
+      "stem": "Em paciente internado com cirrose e ascite, mesmo sem febre, qual exame é importante?",
+      "options": [
+        "Biópsia hepática obrigatória",
+        "Paracentese diagnóstica",
+        "Colonoscopia imediata",
+        "Teste ergométrico"
+      ],
+      "answer": 1,
+      "explanation": "Internação de paciente com cirrose e ascite requer paracentese diagnóstica para excluir PBE, inclusive sem sinais clássicos de infecção.",
+      "difficulty": "Médio",
+      "review": "legacy",
+      "editorial": null
+    },
+    {
+      "id": "cirrose-e-complicacoes:q003",
+      "stem": "Qual GASA/SAAG favorece hipertensão portal como causa de ascite?",
+      "options": [
+        "<0,5 g/dL",
+        "≥1,1 g/dL",
+        "Sempre zero",
+        "Não pode ser calculado"
+      ],
+      "answer": 1,
+      "explanation": "GASA ≥1,1 g/dL apoia hipertensão portal; interpretar com contexto e demais parâmetros do líquido.",
+      "difficulty": "Fácil",
+      "review": "legacy",
+      "editorial": null
+    },
+    {
+      "id": "cirrose-e-complicacoes:q004",
+      "stem": "Qual combinação diurética é um esquema inicial comum para ascite moderada?",
+      "options": [
+        "Espironolactona 10 mg + furosemida 400 mg",
+        "Espironolactona 100 mg/dia + furosemida 40 mg/dia",
+        "Hidroclorotiazida isolada para todos",
+        "Manitol contínuo"
+      ],
+      "answer": 1,
+      "explanation": "A relação 100:40 ajuda a manter equilíbrio de potássio; titular cuidadosamente, monitorando peso, creatinina, sódio e potássio.",
+      "difficulty": "Fácil",
+      "review": "legacy",
+      "editorial": null
+    },
+    {
+      "id": "cirrose-e-complicacoes:q005",
+      "stem": "Qual é a reposição de albumina na PBE frequentemente recomendada?",
+      "options": [
+        "20 g uma vez na semana",
+        "1,5 g/kg no dia 1 e 1 g/kg no dia 3",
+        "Não usar albumina em nenhum caso",
+        "10 g/dia por 30 dias"
+      ],
+      "answer": 1,
+      "explanation": "Albumina associada a antibiótico reduz risco de disfunção renal/mortalidade, sobretudo em pacientes com risco aumentado; monitorar volemia.",
+      "difficulty": "Fácil",
+      "review": "legacy",
+      "editorial": null
+    },
+    {
+      "id": "cirrose-e-complicacoes:q006",
+      "stem": "Qual é a primeira linha farmacológica para encefalopatia hepática manifesta?",
+      "options": [
+        "Lactulose titulada para 2–3 evacuações amolecidas/dia",
+        "Benzodiazepínico",
+        "Loperamida",
+        "Restrição proteica prolongada"
+      ],
+      "answer": 0,
+      "explanation": "Lactulose reduz carga nitrogenada intestinal e deve ser titulada para evacuações amolecidas; excesso causa diarreia, desidratação e distúrbios eletrolíticos.",
+      "difficulty": "Fácil",
+      "review": "legacy",
+      "editorial": null
+    },
+    {
+      "id": "cirrose-e-complicacoes:q007",
+      "stem": "Quando acrescentar rifaximina na encefalopatia hepática?",
+      "options": [
+        "No lugar de investigar precipitantes",
+        "Como adjuvante, sobretudo na recorrência apesar de lactulose",
+        "Para tratar ascite isolada",
+        "Somente em hepatite aguda"
+      ],
+      "answer": 1,
+      "explanation": "Rifaximina 550 mg 12/12 h é adicionada à lactulose em pacientes com episódios recorrentes; ACG 2026 também considera adjuvante precoce em episódios hospitalares selecionados.",
+      "difficulty": "Fácil",
+      "review": "legacy",
+      "editorial": null
+    },
+    {
+      "id": "cirrose-e-complicacoes:q008",
+      "stem": "Qual mudança importante o consenso ADQI-ICA 2024 trouxe para diagnóstico de HRS-AKI?",
+      "options": [
+        "Exigir biópsia renal em todos",
+        "Não exigir albumina sistemática por 48 h como pré-requisito diagnóstico",
+        "Diagnosticar HRS sem cirrose/ascite",
+        "Usar apenas ureia"
+      ],
+      "answer": 1,
+      "explanation": "A avaliação de volume deve ser individualizada. Não se recomenda administrar albumina por 48 h sistematicamente como condição obrigatória se não houver indicação de expansão volêmica.",
+      "difficulty": "Médio",
+      "review": "legacy",
+      "editorial": null
+    },
+    {
+      "id": "cirrose-e-complicacoes:q009",
+      "stem": "Qual tratamento vasoconstritor é primeira linha em muitos protocolos para HRS-AKI?",
+      "options": [
+        "AINE associado a diurético",
+        "Terlipressina associada à albumina",
+        "IECA em alta dose",
+        "Propranolol isolado"
+      ],
+      "answer": 1,
+      "explanation": "Terlipressina e albumina podem reverter HRS-AKI em pacientes selecionados. Exigem monitorização cuidadosa de oxigenação, volemia, isquemia e resposta renal.",
+      "difficulty": "Médio",
+      "review": "legacy",
+      "editorial": null
+    },
+    {
+      "id": "cirrose-e-complicacoes:q010",
+      "stem": "Qual fármaco deve ser evitado em geral na cirrose com ascite por risco de IRA e retenção de sódio?",
+      "options": [
+        "AINEs",
+        "Lactulose quando indicada",
+        "Albumina em indicação formal",
+        "Espironolactona sob monitorização"
+      ],
+      "answer": 0,
+      "explanation": "AINE pode reduzir perfusão renal, precipitar IRA, hiponatremia e resistência a diuréticos; revisar também nefrotóxicos e drogas que reduzem pressão/perfusão.",
+      "difficulty": "Médio",
+      "review": "legacy",
+      "editorial": null
+    }
+  ],
+  "provenance": {
+    "origin": "MedStudy Hub 3.3",
+    "reviewStatus": "independent-review-pending",
+    "acervoConsultado": false
+  }
+}

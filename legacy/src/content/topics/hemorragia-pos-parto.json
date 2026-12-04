@@ -1,0 +1,223 @@
+{
+  "schemaVersion": 1,
+  "id": "hemorragia-pos-parto",
+  "legacyIndex": 19,
+  "area": "Ginecologia e Obstetrícia",
+  "specialty": "Obstetrícia",
+  "title": "Hemorragia pós-parto",
+  "subtitle": "Prevenção, reconhecimento, quatro Ts e abordagem inicial",
+  "summary": [
+    [
+      "Conceito",
+      "Hemorragia pós-parto é perda sanguínea excessiva após nascimento, potencialmente fatal. O reconhecimento deve integrar perda objetivamente medida e sinais hemodinâmicos, sem aguardar choque estabelecido."
+    ],
+    [
+      "Etiologias",
+      "Quatro Ts: Tone (atonia uterina), Trauma (lacerações/rotura), Tissue (tecido placentário retido) e Thrombin (coagulopatia). Podem coexistir. Atonia é causa frequente."
+    ],
+    [
+      "Prevenção",
+      "Manejo ativo do terceiro período inclui uterotônico profilático conforme protocolo, preferencialmente ocitocina quando disponível e apropriada. Avaliar risco prévio, anemia e prontidão da equipe."
+    ],
+    [
+      "Reconhecimento e resposta",
+      "Acionar equipe, quantificar sangramento, massagear útero quando atonia, administrar uterotônico e ácido tranexâmico quando indicado, obter acesso venoso, fluidos e exames, examinar trato genital e escalar rapidamente. Não aguardar resultados para tratar instabilidade."
+    ],
+    [
+      "Controle da causa",
+      "Reparar trauma, manejar retenção placentária, corrigir coagulopatia e considerar tamponamento, cirurgia ou embolização conforme cenário e recursos. Transfusão guiada por clínica e protocolo de hemorragia maciça."
+    ],
+    [
+      "Seguimento",
+      "Monitorar tônus, sangramento, sinais vitais, diurese e hemoglobina; tratar anemia e oferecer apoio. Registrar eventos e orientar sinais de retorno."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Conceito",
+      "html": "<p>Hemorragia pós-parto é perda sanguínea excessiva após nascimento, potencialmente fatal. O reconhecimento deve integrar perda objetivamente medida e sinais hemodinâmicos, sem aguardar choque estabelecido.</p>"
+    },
+    {
+      "title": "Etiologias",
+      "html": "<p>Quatro Ts: Tone (atonia uterina), Trauma (lacerações/rotura), Tissue (tecido placentário retido) e Thrombin (coagulopatia). Podem coexistir. Atonia é causa frequente.</p>"
+    },
+    {
+      "title": "Prevenção",
+      "html": "<p>Manejo ativo do terceiro período inclui uterotônico profilático conforme protocolo, preferencialmente ocitocina quando disponível e apropriada. Avaliar risco prévio, anemia e prontidão da equipe.</p>"
+    },
+    {
+      "title": "Reconhecimento e resposta",
+      "html": "<p>Acionar equipe, quantificar sangramento, massagear útero quando atonia, administrar uterotônico e ácido tranexâmico quando indicado, obter acesso venoso, fluidos e exames, examinar trato genital e escalar rapidamente. Não aguardar resultados para tratar instabilidade.</p>"
+    },
+    {
+      "title": "Controle da causa",
+      "html": "<p>Reparar trauma, manejar retenção placentária, corrigir coagulopatia e considerar tamponamento, cirurgia ou embolização conforme cenário e recursos. Transfusão guiada por clínica e protocolo de hemorragia maciça.</p>"
+    },
+    {
+      "title": "Seguimento",
+      "html": "<p>Monitorar tônus, sangramento, sinais vitais, diurese e hemoglobina; tratar anemia e oferecer apoio. Registrar eventos e orientar sinais de retorno.</p>"
+    }
+  ],
+  "drugs": [
+    [
+      "Ocitocina",
+      "Uterotônico",
+      "Prevenção: 10 UI IM ou IV lenta conforme protocolo. Tratamento: infusão IV titulada conforme protocolo obstétrico",
+      "Terceiro período e tratamento agudo",
+      "Evitar bolus IV rápido; monitorar hipotensão e balanço hídrico."
+    ],
+    [
+      "Ácido tranexâmico",
+      "Antifibrinolítico",
+      "1 g IV em 10 min, dentro de 3 h do nascimento na HPP; repetir 1 g após 30 min se sangramento persistir ou reiniciar em 24 h",
+      "Até 2 doses conforme critérios",
+      "Não substitui controle da causa; avaliar contraindicações."
+    ]
+  ],
+  "notes": "Material educacional. Esquemas ilustrativos em adultos quando aplicáveis, salvo indicação explícita. Conferir diretriz integral, bula e protocolo local. Revisão clínica independente pendente.",
+  "references": [
+    {
+      "title": "OMS/FIGO/ICM — Hemorragia pós-parto (2025)",
+      "url": "https://www.who.int/publications/i/item/9789240115637/"
+    }
+  ],
+  "case": {
+    "title": "Hemorragia pós-parto — aplicação clínica",
+    "presentation": "Puérpera com sangramento volumoso e útero flácido.",
+    "question": "Qual resposta inicial?",
+    "options": [
+      "Acionar equipe, massagear útero, uterotônico e ressuscitação conforme protocolo",
+      "Aguardar hemoglobina",
+      "Somente observação",
+      "Alta"
+    ],
+    "answer": 0,
+    "explanation": "Suspeita de atonia exige tratamento simultâneo da causa e da hipoperfusão."
+  },
+  "flashcards": [
+    {
+      "id": "hemorragia-pos-parto:f001",
+      "question": "Quatro Ts?",
+      "answer": "Tone, Trauma, Tissue, Thrombin."
+    },
+    {
+      "id": "hemorragia-pos-parto:f002",
+      "question": "Janela de TXA na HPP?",
+      "answer": "Dentro de 3 horas do nascimento."
+    },
+    {
+      "id": "hemorragia-pos-parto:f003",
+      "question": "Esperar choque para tratar?",
+      "answer": "Não."
+    }
+  ],
+  "questions": [
+    {
+      "id": "hemorragia-pos-parto:q001",
+      "stem": "Qual dos quatro Ts corresponde à atonia?",
+      "options": [
+        "Trauma",
+        "Tone",
+        "Tissue",
+        "Thrombin"
+      ],
+      "answer": 1,
+      "explanation": "Alteração do tônus uterino.",
+      "difficulty": "Fácil",
+      "review": "editorial",
+      "editorial": {
+        "level": "Fácil",
+        "stem": "Qual dos quatro Ts corresponde à atonia?",
+        "options": [
+          "Trauma",
+          "Tone",
+          "Tissue",
+          "Thrombin"
+        ],
+        "answer": 1,
+        "why": [
+          "Lesão de tecidos.",
+          "Alteração do tônus uterino.",
+          "Retenção placentária.",
+          "Coagulopatia."
+        ],
+        "key": "Atonia é alteração de tônus.",
+        "ref": "OMS/FIGO/ICM — Hemorragia pós-parto (2025)",
+        "url": "https://www.who.int/publications/i/item/9789240115637/"
+      }
+    },
+    {
+      "id": "hemorragia-pos-parto:q002",
+      "stem": "Qual medicamento é antifibrinolítico empregado precocemente na HPP?",
+      "options": [
+        "Ocitocina",
+        "Ácido tranexâmico",
+        "Metformina",
+        "Furosemida"
+      ],
+      "answer": 1,
+      "explanation": "Reduz fibrinólise; integra resposta precoce.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Qual medicamento é antifibrinolítico empregado precocemente na HPP?",
+        "options": [
+          "Ocitocina",
+          "Ácido tranexâmico",
+          "Metformina",
+          "Furosemida"
+        ],
+        "answer": 1,
+        "why": [
+          "É uterotônico.",
+          "Reduz fibrinólise; integra resposta precoce.",
+          "Não trata HPP.",
+          "Não é agente hemostático."
+        ],
+        "key": "TXA é adjuvante ao controle da causa.",
+        "ref": "OMS/FIGO/ICM — Hemorragia pós-parto (2025)",
+        "url": "https://www.who.int/publications/i/item/9789240115637/"
+      }
+    },
+    {
+      "id": "hemorragia-pos-parto:q003",
+      "stem": "Sangramento intenso com útero firme. O que investigar prontamente?",
+      "options": [
+        "Apenas atonia",
+        "Trauma genital e outras causas",
+        "Somente glicemia",
+        "Alta imediata"
+      ],
+      "answer": 1,
+      "explanation": "Examinar lacerações, tecido e coagulopatia.",
+      "difficulty": "Avançado",
+      "review": "editorial",
+      "editorial": {
+        "level": "Avançado",
+        "stem": "Sangramento intenso com útero firme. O que investigar prontamente?",
+        "options": [
+          "Apenas atonia",
+          "Trauma genital e outras causas",
+          "Somente glicemia",
+          "Alta imediata"
+        ],
+        "answer": 1,
+        "why": [
+          "Útero firme torna atonia menos provável como causa única.",
+          "Examinar lacerações, tecido e coagulopatia.",
+          "Não explica sangramento.",
+          "Hemorragia exige resposta urgente."
+        ],
+        "key": "Quatro Ts guiam diagnóstico.",
+        "ref": "OMS/FIGO/ICM — Hemorragia pós-parto (2025)",
+        "url": "https://www.who.int/publications/i/item/9789240115637/"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "MedStudy Hub 3.3",
+    "reviewStatus": "independent-review-pending",
+    "acervoConsultado": false
+  }
+}

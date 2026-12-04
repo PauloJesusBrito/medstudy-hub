@@ -1,0 +1,230 @@
+{
+  "schemaVersion": 1,
+  "id": "hipertensao-arterial-sistemica",
+  "legacyIndex": 12,
+  "area": "Clínica Médica",
+  "specialty": "Cardiologia",
+  "title": "Hipertensão arterial sistêmica",
+  "subtitle": "Diagnóstico, risco cardiovascular, lesão de órgão-alvo e tratamento",
+  "summary": [
+    [
+      "Conceito e fisiopatologia",
+      "A elevação sustentada da pressão arterial reflete interação entre resistência vascular, débito cardíaco, sistema renina-angiotensina, retenção de sódio e atividade simpática. A hipertensão primária é multifatorial; causas secundárias merecem investigação diante de início precoce, resistência ou pistas clínicas."
+    ],
+    [
+      "Medição e confirmação",
+      "Usar manguito adequado, repouso, braço apoiado e medidas repetidas. A ESC 2024 mantém hipertensão de consultório ≥140/90 mmHg; confirmar preferencialmente com medidas fora do consultório. O NICE utiliza média diurna de MAPA ou MRPA ≥135/85 mmHg após PA de consultório elevada. Não confundir limiares diagnósticos com metas terapêuticas."
+    ],
+    [
+      "Avaliação inicial",
+      "Pesquisar tabagismo, diabetes, doença renal, histórico familiar e medicamentos que elevam PA. Solicitar creatinina/TFGe, potássio, glicemia ou HbA1c, perfil lipídico, relação albumina/creatinina urinária e ECG. Avaliar risco cardiovascular global e sinais de lesão renal, cardíaca, vascular e retiniana."
+    ],
+    [
+      "Tratamento não farmacológico",
+      "Reduzir sódio, incentivar atividade física regular, alimentação com vegetais e frutas, perda de peso quando indicada, moderar álcool e cessar tabagismo. Investigar apneia quando pertinente. Evitar recomendações de potássio indiscriminadas em DRC ou hipercalemia."
+    ],
+    [
+      "Tratamento farmacológico",
+      "IECA/BRA, bloqueadores de canal de cálcio diidropiridínicos e diuréticos tiazídicos ou similares são opções centrais. Combinações em dose baixa são úteis em muitos pacientes. Não combinar IECA e BRA. Individualizar conforme fragilidade, gestação, DRC, insuficiência cardíaca e tolerância."
+    ],
+    [
+      "Seguimento e sinais de alerta",
+      "Reavaliar adesão, PA domiciliar, ortostatismo, eletrólitos e função renal após ajustes. PA muito elevada associada a lesão aguda de órgão-alvo exige avaliação hospitalar. Elevação isolada sem lesão aguda não justifica redução abrupta por via intravenosa."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Conceito e fisiopatologia",
+      "html": "<p>A elevação sustentada da pressão arterial reflete interação entre resistência vascular, débito cardíaco, sistema renina-angiotensina, retenção de sódio e atividade simpática. A hipertensão primária é multifatorial; causas secundárias merecem investigação diante de início precoce, resistência ou pistas clínicas.</p>"
+    },
+    {
+      "title": "Medição e confirmação",
+      "html": "<p>Usar manguito adequado, repouso, braço apoiado e medidas repetidas. A ESC 2024 mantém hipertensão de consultório ≥140/90 mmHg; confirmar preferencialmente com medidas fora do consultório. O NICE utiliza média diurna de MAPA ou MRPA ≥135/85 mmHg após PA de consultório elevada. Não confundir limiares diagnósticos com metas terapêuticas.</p>"
+    },
+    {
+      "title": "Avaliação inicial",
+      "html": "<p>Pesquisar tabagismo, diabetes, doença renal, histórico familiar e medicamentos que elevam PA. Solicitar creatinina/TFGe, potássio, glicemia ou HbA1c, perfil lipídico, relação albumina/creatinina urinária e ECG. Avaliar risco cardiovascular global e sinais de lesão renal, cardíaca, vascular e retiniana.</p>"
+    },
+    {
+      "title": "Tratamento não farmacológico",
+      "html": "<p>Reduzir sódio, incentivar atividade física regular, alimentação com vegetais e frutas, perda de peso quando indicada, moderar álcool e cessar tabagismo. Investigar apneia quando pertinente. Evitar recomendações de potássio indiscriminadas em DRC ou hipercalemia.</p>"
+    },
+    {
+      "title": "Tratamento farmacológico",
+      "html": "<p>IECA/BRA, bloqueadores de canal de cálcio diidropiridínicos e diuréticos tiazídicos ou similares são opções centrais. Combinações em dose baixa são úteis em muitos pacientes. Não combinar IECA e BRA. Individualizar conforme fragilidade, gestação, DRC, insuficiência cardíaca e tolerância.</p>"
+    },
+    {
+      "title": "Seguimento e sinais de alerta",
+      "html": "<p>Reavaliar adesão, PA domiciliar, ortostatismo, eletrólitos e função renal após ajustes. PA muito elevada associada a lesão aguda de órgão-alvo exige avaliação hospitalar. Elevação isolada sem lesão aguda não justifica redução abrupta por via intravenosa.</p>"
+    }
+  ],
+  "drugs": [
+    [
+      "Losartana",
+      "BRA",
+      "50 mg VO 1x/dia; ajustar até 100 mg/dia conforme resposta",
+      "Contínuo",
+      "Monitorar creatinina e potássio; contraindicado na gestação."
+    ],
+    [
+      "Anlodipino",
+      "Bloqueador de canal de cálcio",
+      "5 mg VO 1x/dia; até 10 mg/dia",
+      "Contínuo",
+      "Edema periférico; avaliar hipotensão."
+    ],
+    [
+      "Clortalidona",
+      "Diurético tiazídico-like",
+      "12,5 mg VO pela manhã; titular conforme resposta",
+      "Contínuo",
+      "Monitorar sódio, potássio, função renal e ácido úrico."
+    ]
+  ],
+  "notes": "Material educacional. Esquemas ilustrativos em adultos quando aplicáveis, salvo indicação explícita. Conferir diretriz integral, bula e protocolo local. Revisão clínica independente pendente.",
+  "references": [
+    {
+      "title": "ESC 2024 — Elevated Blood Pressure and Hypertension; NICE NG136",
+      "url": "https://www.nice.org.uk/guidance/ng136/chapter/recommendations"
+    }
+  ],
+  "case": {
+    "title": "Hipertensão arterial sistêmica — aplicação clínica",
+    "presentation": "Homem de 56 anos, PA em consultório 152/96 em duas visitas, sem sintomas.",
+    "question": "Qual próximo passo?",
+    "options": [
+      "Confirmar com MAPA/MRPA e avaliar risco",
+      "Reduzir PA rapidamente por via IV",
+      "Dispensar seguimento",
+      "Diagnosticar AVC"
+    ],
+    "answer": 0,
+    "explanation": "Confirmar elevação persistente e investigar risco antes de individualizar o tratamento."
+  },
+  "flashcards": [
+    {
+      "id": "hipertensao-arterial-sistemica:f001",
+      "question": "Como confirmar hipertensão?",
+      "answer": "Medidas padronizadas repetidas, preferencialmente MAPA/MRPA."
+    },
+    {
+      "id": "hipertensao-arterial-sistemica:f002",
+      "question": "Qual exame identifica albuminúria?",
+      "answer": "Relação albumina/creatinina urinária."
+    },
+    {
+      "id": "hipertensao-arterial-sistemica:f003",
+      "question": "Qual associação evitar?",
+      "answer": "IECA + BRA."
+    }
+  ],
+  "questions": [
+    {
+      "id": "hipertensao-arterial-sistemica:q001",
+      "stem": "Qual método ajuda a identificar hipertensão do avental branco?",
+      "options": [
+        "MAPA",
+        "Troponina",
+        "Espirometria",
+        "Dímero D"
+      ],
+      "answer": 0,
+      "explanation": "Registra a PA fora do consultório.",
+      "difficulty": "Fácil",
+      "review": "editorial",
+      "editorial": {
+        "level": "Fácil",
+        "stem": "Qual método ajuda a identificar hipertensão do avental branco?",
+        "options": [
+          "MAPA",
+          "Troponina",
+          "Espirometria",
+          "Dímero D"
+        ],
+        "answer": 0,
+        "why": [
+          "Registra a PA fora do consultório.",
+          "Avalia lesão miocárdica.",
+          "Avalia função ventilatória.",
+          "Auxilia investigação de tromboembolismo."
+        ],
+        "key": "Confirmar PA fora do consultório.",
+        "ref": "ESC 2024 — Elevated Blood Pressure and Hypertension; NICE NG136",
+        "url": "https://www.nice.org.uk/guidance/ng136/chapter/recommendations"
+      }
+    },
+    {
+      "id": "hipertensao-arterial-sistemica:q002",
+      "stem": "Qual combinação deve ser evitada rotineiramente na hipertensão?",
+      "options": [
+        "BRA + bloqueador de cálcio",
+        "IECA + BRA",
+        "BRA + tiazídico",
+        "Bloqueador de cálcio + tiazídico"
+      ],
+      "answer": 1,
+      "explanation": "Bloqueio duplo aumenta riscos renais e hipercalemia sem benefício rotineiro.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Qual combinação deve ser evitada rotineiramente na hipertensão?",
+        "options": [
+          "BRA + bloqueador de cálcio",
+          "IECA + BRA",
+          "BRA + tiazídico",
+          "Bloqueador de cálcio + tiazídico"
+        ],
+        "answer": 1,
+        "why": [
+          "É combinação possível.",
+          "Bloqueio duplo aumenta riscos renais e hipercalemia sem benefício rotineiro.",
+          "É combinação possível.",
+          "Pode ser indicada conforme perfil."
+        ],
+        "key": "Evitar bloqueio duplo do SRAA.",
+        "ref": "ESC 2024 — Elevated Blood Pressure and Hypertension; NICE NG136",
+        "url": "https://www.nice.org.uk/guidance/ng136/chapter/recommendations"
+      }
+    },
+    {
+      "id": "hipertensao-arterial-sistemica:q003",
+      "stem": "PA 220/120 mmHg e edema pulmonar agudo. Qual interpretação?",
+      "options": [
+        "Avental branco",
+        "Hipertensão sem complicação",
+        "Emergência hipertensiva",
+        "Diagnóstico de hipertensão resistente confirmado"
+      ],
+      "answer": 2,
+      "explanation": "Edema pulmonar associado à hipertensão grave caracteriza emergência.",
+      "difficulty": "Difícil",
+      "review": "editorial",
+      "editorial": {
+        "level": "Difícil",
+        "stem": "PA 220/120 mmHg e edema pulmonar agudo. Qual interpretação?",
+        "options": [
+          "Avental branco",
+          "Hipertensão sem complicação",
+          "Emergência hipertensiva",
+          "Diagnóstico de hipertensão resistente confirmado"
+        ],
+        "answer": 2,
+        "why": [
+          "Há manifestação grave.",
+          "Há lesão aguda de órgão-alvo.",
+          "Edema pulmonar associado à hipertensão grave caracteriza emergência.",
+          "Resistência exige avaliação de esquema e adesão."
+        ],
+        "key": "Lesão aguda define emergência.",
+        "ref": "ESC 2024 — Elevated Blood Pressure and Hypertension; NICE NG136",
+        "url": "https://www.nice.org.uk/guidance/ng136/chapter/recommendations"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "MedStudy Hub 3.3",
+    "reviewStatus": "independent-review-pending",
+    "acervoConsultado": false
+  }
+}

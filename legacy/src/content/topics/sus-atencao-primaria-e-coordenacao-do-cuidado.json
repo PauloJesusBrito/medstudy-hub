@@ -1,0 +1,208 @@
+{
+  "schemaVersion": 1,
+  "id": "sus-atencao-primaria-e-coordenacao-do-cuidado",
+  "legacyIndex": 20,
+  "area": "Medicina Preventiva e APS",
+  "specialty": "Saúde coletiva",
+  "title": "SUS, Atenção Primária e coordenação do cuidado",
+  "subtitle": "Princípios, atributos, rede assistencial e aplicação prática",
+  "summary": [
+    [
+      "Fundamento",
+      "A Constituição de 1988 reconhece a saúde como direito de todos e dever do Estado. As Leis 8.080/1990 e 8.142/1990 estruturam o SUS, sua organização e participação social."
+    ],
+    [
+      "Princípios",
+      "Universalidade é direito de acesso; integralidade integra prevenção, tratamento e reabilitação conforme necessidades; equidade busca reduzir desigualdades mediante atenção proporcional à necessidade."
+    ],
+    [
+      "Organização",
+      "Descentralização, regionalização, hierarquização e participação social organizam o sistema. Redes de atenção devem garantir continuidade e acesso aos pontos adequados."
+    ],
+    [
+      "Atributos da APS",
+      "Primeiro contato, longitudinalidade, integralidade e coordenação são atributos essenciais. Orientação familiar, comunitária e competência cultural complementam a abordagem."
+    ],
+    [
+      "Estratégia Saúde da Família",
+      "Territorialização, adscrição, trabalho multiprofissional, visitas domiciliares, cuidado de condições crônicas e ações coletivas. A equipe identifica riscos do território e constrói planos de cuidado."
+    ],
+    [
+      "Aplicação clínica",
+      "A referência a especialistas não encerra responsabilidade da APS. Compartilhar informações, acompanhar adesão e resultados, reconciliar medicações e garantir retorno. Prevenção deve ser orientada por risco e evidências, evitando rastreamentos sem indicação."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Fundamento",
+      "html": "<p>A Constituição de 1988 reconhece a saúde como direito de todos e dever do Estado. As Leis 8.080/1990 e 8.142/1990 estruturam o SUS, sua organização e participação social.</p>"
+    },
+    {
+      "title": "Princípios",
+      "html": "<p>Universalidade é direito de acesso; integralidade integra prevenção, tratamento e reabilitação conforme necessidades; equidade busca reduzir desigualdades mediante atenção proporcional à necessidade.</p>"
+    },
+    {
+      "title": "Organização",
+      "html": "<p>Descentralização, regionalização, hierarquização e participação social organizam o sistema. Redes de atenção devem garantir continuidade e acesso aos pontos adequados.</p>"
+    },
+    {
+      "title": "Atributos da APS",
+      "html": "<p>Primeiro contato, longitudinalidade, integralidade e coordenação são atributos essenciais. Orientação familiar, comunitária e competência cultural complementam a abordagem.</p>"
+    },
+    {
+      "title": "Estratégia Saúde da Família",
+      "html": "<p>Territorialização, adscrição, trabalho multiprofissional, visitas domiciliares, cuidado de condições crônicas e ações coletivas. A equipe identifica riscos do território e constrói planos de cuidado.</p>"
+    },
+    {
+      "title": "Aplicação clínica",
+      "html": "<p>A referência a especialistas não encerra responsabilidade da APS. Compartilhar informações, acompanhar adesão e resultados, reconciliar medicações e garantir retorno. Prevenção deve ser orientada por risco e evidências, evitando rastreamentos sem indicação.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional. Esquemas ilustrativos em adultos quando aplicáveis, salvo indicação explícita. Conferir diretriz integral, bula e protocolo local. Revisão clínica independente pendente.",
+  "references": [
+    {
+      "title": "Ministério da Saúde — SUS e Atenção Primária",
+      "url": "https://www.gov.br/saude/pt-br/composicao/saps/atencao-primaria"
+    }
+  ],
+  "case": {
+    "title": "SUS, Atenção Primária e coordenação do cuidado — aplicação clínica",
+    "presentation": "Idosa com diabetes, DRC e múltiplas consultas especializadas não compreende o esquema medicamentoso.",
+    "question": "Qual ação da APS?",
+    "options": [
+      "Encerrar acompanhamento",
+      "Reconciliar medicamentos, coordenar rede e pactuar plano",
+      "Repetir todos os exames sem indicação",
+      "Suspender todos os fármacos"
+    ],
+    "answer": 1,
+    "explanation": "A APS deve coordenar cuidados, promover segurança e continuidade."
+  },
+  "flashcards": [
+    {
+      "id": "sus-atencao-primaria-e-coordenacao-do-cuidado:f001",
+      "question": "Universalidade?",
+      "answer": "Direito de acesso de todos."
+    },
+    {
+      "id": "sus-atencao-primaria-e-coordenacao-do-cuidado:f002",
+      "question": "Equidade?",
+      "answer": "Priorizar conforme necessidades para reduzir desigualdades."
+    },
+    {
+      "id": "sus-atencao-primaria-e-coordenacao-do-cuidado:f003",
+      "question": "Longitudinalidade?",
+      "answer": "Acompanhamento e vínculo ao longo do tempo."
+    }
+  ],
+  "questions": [
+    {
+      "id": "sus-atencao-primaria-e-coordenacao-do-cuidado:q001",
+      "stem": "Qual princípio busca adequar recursos às diferentes necessidades?",
+      "options": [
+        "Universalidade",
+        "Equidade",
+        "Hierarquização",
+        "Descentralização"
+      ],
+      "answer": 1,
+      "explanation": "Busca reduzir desigualdades injustas.",
+      "difficulty": "Fácil",
+      "review": "editorial",
+      "editorial": {
+        "level": "Fácil",
+        "stem": "Qual princípio busca adequar recursos às diferentes necessidades?",
+        "options": [
+          "Universalidade",
+          "Equidade",
+          "Hierarquização",
+          "Descentralização"
+        ],
+        "answer": 1,
+        "why": [
+          "Garante acesso a todos.",
+          "Busca reduzir desigualdades injustas.",
+          "Organiza níveis de atenção.",
+          "Distribui responsabilidades de gestão."
+        ],
+        "key": "Equidade não é distribuição idêntica.",
+        "ref": "Ministério da Saúde — SUS e Atenção Primária",
+        "url": "https://www.gov.br/saude/pt-br/composicao/saps/atencao-primaria"
+      }
+    },
+    {
+      "id": "sus-atencao-primaria-e-coordenacao-do-cuidado:q002",
+      "stem": "Acompanhar paciente ao longo dos anos representa principalmente qual atributo?",
+      "options": [
+        "Longitudinalidade",
+        "Atenção episódica",
+        "Isolamento assistencial",
+        "Internação"
+      ],
+      "answer": 0,
+      "explanation": "Vínculo continuado ao longo do tempo.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Acompanhar paciente ao longo dos anos representa principalmente qual atributo?",
+        "options": [
+          "Longitudinalidade",
+          "Atenção episódica",
+          "Isolamento assistencial",
+          "Internação"
+        ],
+        "answer": 0,
+        "why": [
+          "Vínculo continuado ao longo do tempo.",
+          "É o oposto do acompanhamento continuado.",
+          "Não é atributo.",
+          "É modalidade assistencial."
+        ],
+        "key": "Longitudinalidade sustenta vínculo.",
+        "ref": "Ministério da Saúde — SUS e Atenção Primária",
+        "url": "https://www.gov.br/saude/pt-br/composicao/saps/atencao-primaria"
+      }
+    },
+    {
+      "id": "sus-atencao-primaria-e-coordenacao-do-cuidado:q003",
+      "stem": "Paciente encaminhado ao cardiologista continua precisando de acompanhamento pela UBS. Qual atributo?",
+      "options": [
+        "Coordenação do cuidado",
+        "Somente vigilância sanitária",
+        "Terceirização integral",
+        "Encerramento do vínculo"
+      ],
+      "answer": 0,
+      "explanation": "A APS integra informações e mantém seguimento.",
+      "difficulty": "Difícil",
+      "review": "editorial",
+      "editorial": {
+        "level": "Difícil",
+        "stem": "Paciente encaminhado ao cardiologista continua precisando de acompanhamento pela UBS. Qual atributo?",
+        "options": [
+          "Coordenação do cuidado",
+          "Somente vigilância sanitária",
+          "Terceirização integral",
+          "Encerramento do vínculo"
+        ],
+        "answer": 0,
+        "why": [
+          "A APS integra informações e mantém seguimento.",
+          "Não descreve o caso.",
+          "Fragmenta cuidado.",
+          "O encaminhamento não encerra vínculo."
+        ],
+        "key": "Coordenação articula a rede.",
+        "ref": "Ministério da Saúde — SUS e Atenção Primária",
+        "url": "https://www.gov.br/saude/pt-br/composicao/saps/atencao-primaria"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "MedStudy Hub 3.3",
+    "reviewStatus": "independent-review-pending",
+    "acervoConsultado": false
+  }
+}

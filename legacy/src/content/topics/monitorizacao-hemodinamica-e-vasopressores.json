@@ -1,0 +1,230 @@
+{
+  "schemaVersion": 1,
+  "id": "monitorizacao-hemodinamica-e-vasopressores",
+  "legacyIndex": 23,
+  "area": "Medicina Intensiva",
+  "specialty": "Hemodinâmica",
+  "title": "Monitorização hemodinâmica e vasopressores",
+  "subtitle": "Perfusão, avaliação dinâmica, vasoplegia e segurança",
+  "summary": [
+    [
+      "Conceito",
+      "Pressão arterial não equivale diretamente à perfusão tecidual. O débito cardíaco resulta de frequência cardíaca e volume sistólico; resistência vascular e tônus venoso influenciam pressão e retorno venoso."
+    ],
+    [
+      "Avaliação",
+      "Integrar estado mental, enchimento capilar, temperatura periférica, diurese, lactato, pressão arterial e ecocardiografia à beira-leito quando disponível. Nenhum parâmetro isolado comprova perfusão adequada."
+    ],
+    [
+      "Choques",
+      "Hipovolêmico: redução de volume circulante; distributivo: vasodilatação e distribuição inadequada; cardiogênico: falência de bomba; obstrutivo: impedimento mecânico. Podem coexistir."
+    ],
+    [
+      "Responsividade a fluidos",
+      "Elevação passiva das pernas associada à medida confiável de débito/volume sistólico pode indicar resposta a volume. Responsividade não implica necessidade de volume; avaliar risco de congestão e benefício esperado."
+    ],
+    [
+      "Vasopressores e inotrópicos",
+      "Noradrenalina é vasopressor central na vasoplegia séptica. Vasopressina pode ser adjuvante quando necessidade crescente. Inotrópicos são reservados a disfunção cardíaca com hipoperfusão persistente em casos selecionados."
+    ],
+    [
+      "Segurança",
+      "Usar bomba de infusão, concentração padronizada, monitorização frequente e acesso adequado. Início periférico pode evitar atraso em contexto monitorado, com vigilância de extravasamento e conversão conforme necessidade. Desmamar por resposta, não por horário fixo."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Conceito",
+      "html": "<p>Pressão arterial não equivale diretamente à perfusão tecidual. O débito cardíaco resulta de frequência cardíaca e volume sistólico; resistência vascular e tônus venoso influenciam pressão e retorno venoso.</p>"
+    },
+    {
+      "title": "Avaliação",
+      "html": "<p>Integrar estado mental, enchimento capilar, temperatura periférica, diurese, lactato, pressão arterial e ecocardiografia à beira-leito quando disponível. Nenhum parâmetro isolado comprova perfusão adequada.</p>"
+    },
+    {
+      "title": "Choques",
+      "html": "<p>Hipovolêmico: redução de volume circulante; distributivo: vasodilatação e distribuição inadequada; cardiogênico: falência de bomba; obstrutivo: impedimento mecânico. Podem coexistir.</p>"
+    },
+    {
+      "title": "Responsividade a fluidos",
+      "html": "<p>Elevação passiva das pernas associada à medida confiável de débito/volume sistólico pode indicar resposta a volume. Responsividade não implica necessidade de volume; avaliar risco de congestão e benefício esperado.</p>"
+    },
+    {
+      "title": "Vasopressores e inotrópicos",
+      "html": "<p>Noradrenalina é vasopressor central na vasoplegia séptica. Vasopressina pode ser adjuvante quando necessidade crescente. Inotrópicos são reservados a disfunção cardíaca com hipoperfusão persistente em casos selecionados.</p>"
+    },
+    {
+      "title": "Segurança",
+      "html": "<p>Usar bomba de infusão, concentração padronizada, monitorização frequente e acesso adequado. Início periférico pode evitar atraso em contexto monitorado, com vigilância de extravasamento e conversão conforme necessidade. Desmamar por resposta, não por horário fixo.</p>"
+    }
+  ],
+  "drugs": [
+    [
+      "Noradrenalina",
+      "Vasopressor adrenérgico",
+      "Infusão IV titulada; início habitual 0,05–0,1 micrograma/kg/min",
+      "Até estabilidade e desmame",
+      "Monitorar PAM, perfusão, arritmia e extravasamento."
+    ],
+    [
+      "Vasopressina",
+      "Agonista de receptor V1",
+      "Adjuvante no choque séptico: frequentemente 0,03 UI/min IV",
+      "Enquanto houver necessidade, conforme protocolo",
+      "Risco de isquemia; não é bolus de ressuscitação."
+    ],
+    [
+      "Dobutamina",
+      "Inotrópico beta-adrenérgico",
+      "2–5 microgramas/kg/min IV inicialmente, titular conforme resposta",
+      "Conforme hipoperfusão e função cardíaca",
+      "Monitorar arritmias, hipotensão e resposta; seleção especializada."
+    ]
+  ],
+  "notes": "Material educacional. Esquemas ilustrativos em adultos quando aplicáveis, salvo indicação explícita. Conferir diretriz integral, bula e protocolo local. Revisão clínica independente pendente.",
+  "references": [
+    {
+      "title": "Surviving Sepsis Campaign — diretrizes adultas 2026",
+      "url": "https://www.sccm.org/clinical-resources/guidelines/guidelines/surviving-sepsis-campaign-international-guidelines-for-management-of-sepsis-and-septic-shock-2026"
+    }
+  ],
+  "case": {
+    "title": "Monitorização hemodinâmica e vasopressores — aplicação clínica",
+    "presentation": "Paciente em UTI com PAM 68, oligúria, congestão pulmonar e extremidades frias.",
+    "question": "Qual abordagem?",
+    "options": [
+      "Administrar volume sem limite",
+      "Reavaliar perfusão, função cardíaca e responsividade",
+      "Suspender monitorização",
+      "Alta"
+    ],
+    "answer": 1,
+    "explanation": "A pressão isolada não exclui hipoperfusão; é necessário identificar o mecanismo e o risco de sobrecarga."
+  },
+  "flashcards": [
+    {
+      "id": "monitorizacao-hemodinamica-e-vasopressores:f001",
+      "question": "PAM garante perfusão?",
+      "answer": "Não."
+    },
+    {
+      "id": "monitorizacao-hemodinamica-e-vasopressores:f002",
+      "question": "Noradrenalina é qual classe?",
+      "answer": "Vasopressor adrenérgico."
+    },
+    {
+      "id": "monitorizacao-hemodinamica-e-vasopressores:f003",
+      "question": "PLR estima o quê?",
+      "answer": "Responsividade a volume quando medida a mudança de débito."
+    }
+  ],
+  "questions": [
+    {
+      "id": "monitorizacao-hemodinamica-e-vasopressores:q001",
+      "stem": "Qual indicador não deve ser interpretado isoladamente como perfusão adequada?",
+      "options": [
+        "PAM",
+        "Todos os indicadores isolados",
+        "Somente frequência respiratória",
+        "Somente temperatura ambiente"
+      ],
+      "answer": 1,
+      "explanation": "Perfusão exige integração clínica e hemodinâmica.",
+      "difficulty": "Fácil",
+      "review": "editorial",
+      "editorial": {
+        "level": "Fácil",
+        "stem": "Qual indicador não deve ser interpretado isoladamente como perfusão adequada?",
+        "options": [
+          "PAM",
+          "Todos os indicadores isolados",
+          "Somente frequência respiratória",
+          "Somente temperatura ambiente"
+        ],
+        "answer": 1,
+        "why": [
+          "PAM não garante perfusão.",
+          "Perfusão exige integração clínica e hemodinâmica.",
+          "Também não é suficiente.",
+          "Não é indicador adequado."
+        ],
+        "key": "Integrar parâmetros de perfusão.",
+        "ref": "Surviving Sepsis Campaign — diretrizes adultas 2026",
+        "url": "https://www.sccm.org/clinical-resources/guidelines/guidelines/surviving-sepsis-campaign-international-guidelines-for-management-of-sepsis-and-septic-shock-2026"
+      }
+    },
+    {
+      "id": "monitorizacao-hemodinamica-e-vasopressores:q002",
+      "stem": "Teste de elevação passiva das pernas positivo significa?",
+      "options": [
+        "Fluido obrigatório",
+        "Possível responsividade a fluidos, não indicação automática",
+        "Choque cardiogênico excluído",
+        "Necessidade de diálise"
+      ],
+      "answer": 1,
+      "explanation": "A resposta estima aumento de débito com volume.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Teste de elevação passiva das pernas positivo significa?",
+        "options": [
+          "Fluido obrigatório",
+          "Possível responsividade a fluidos, não indicação automática",
+          "Choque cardiogênico excluído",
+          "Necessidade de diálise"
+        ],
+        "answer": 1,
+        "why": [
+          "É necessário avaliar benefício e congestão.",
+          "A resposta estima aumento de débito com volume.",
+          "Não exclui disfunção cardíaca.",
+          "Não estabelece indicação renal."
+        ],
+        "key": "Responsividade não equivale a necessidade.",
+        "ref": "Surviving Sepsis Campaign — diretrizes adultas 2026",
+        "url": "https://www.sccm.org/clinical-resources/guidelines/guidelines/surviving-sepsis-campaign-international-guidelines-for-management-of-sepsis-and-septic-shock-2026"
+      }
+    },
+    {
+      "id": "monitorizacao-hemodinamica-e-vasopressores:q003",
+      "stem": "Paciente com PAM adequada, congestão e hipoperfusão persistente por disfunção cardíaca. Qual estratégia?",
+      "options": [
+        "Bolus repetidos sem avaliação",
+        "Reavaliar mecanismo e considerar inotrópico em caso selecionado",
+        "Aumentar vasopressor indefinidamente",
+        "Ignorar perfusão"
+      ],
+      "answer": 1,
+      "explanation": "O mecanismo pode exigir suporte de bomba.",
+      "difficulty": "Avançado",
+      "review": "editorial",
+      "editorial": {
+        "level": "Avançado",
+        "stem": "Paciente com PAM adequada, congestão e hipoperfusão persistente por disfunção cardíaca. Qual estratégia?",
+        "options": [
+          "Bolus repetidos sem avaliação",
+          "Reavaliar mecanismo e considerar inotrópico em caso selecionado",
+          "Aumentar vasopressor indefinidamente",
+          "Ignorar perfusão"
+        ],
+        "answer": 1,
+        "why": [
+          "Pode agravar congestão.",
+          "O mecanismo pode exigir suporte de bomba.",
+          "PAM adequada não justifica aumento automático.",
+          "Hipoperfusão importa."
+        ],
+        "key": "Tratar mecanismo do choque.",
+        "ref": "Surviving Sepsis Campaign — diretrizes adultas 2026",
+        "url": "https://www.sccm.org/clinical-resources/guidelines/guidelines/surviving-sepsis-campaign-international-guidelines-for-management-of-sepsis-and-septic-shock-2026"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "MedStudy Hub 3.3",
+    "reviewStatus": "independent-review-pending",
+    "acervoConsultado": false
+  }
+}
