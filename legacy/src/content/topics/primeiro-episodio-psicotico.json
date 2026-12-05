@@ -1,0 +1,163 @@
+{
+  "schemaVersion": 1,
+  "id": "primeiro-episodio-psicotico",
+  "legacyIndex": null,
+  "area": "Psiquiatria",
+  "specialty": "Psiquiatria geral",
+  "title": "Primeiro episódio psicótico e esquizofrenia",
+  "subtitle": "Diagnóstico diferencial, segurança e cuidado longitudinal",
+  "summary": [
+    [
+      "Identificar o domínio de sintomas",
+      "Delírios, alucinações e desorganização são manifestações positivas. Retraimento, redução de iniciativa e empobrecimento expressivo podem representar sintomas negativos, mas também ocorrem em depressão, efeitos medicamentosos ou outras condições."
+    ],
+    [
+      "Reconstruir a linha do tempo",
+      "Pergunte sobre início, oscilação, funcionamento anterior, sono, sintomas de humor, medicamentos e uso de substâncias. Informações de pessoas de confiança podem complementar a história quando apropriado e respeitando a confidencialidade."
+    ],
+    [
+      "Investigar causas clínicas e urgência",
+      "Alteração flutuante da atenção, febre, convulsões, déficit focal ou rápida deterioração exigem ampliar a investigação clínica. Avalie risco de autoagressão, risco imediato a terceiros, capacidade de autocuidado e necessidade de proteção, sem presumir risco pela mera presença de psicose."
+    ],
+    [
+      "Não fechar o diagnóstico cedo",
+      "Primeiro episódio psicótico é apresentação clínica, não sinônimo de esquizofrenia. Duração e curso, associação com humor ou substâncias e exclusão de causas clínicas ajudam a distinguir diagnósticos no seguimento."
+    ],
+    [
+      "Tratamento compartilhado e monitorado",
+      "Coordene avaliação precoce por equipe de saúde mental, intervenções psicossociais e decisão compartilhada sobre antipsicóticos. Defina parâmetros basais, como peso, pressão, glicemia ou HbA1c e lipídios, e monitore efeitos adversos de acordo com medicamento e protocolo."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Identificar o domínio de sintomas",
+      "html": "<p>Delírios, alucinações e desorganização são manifestações positivas. Retraimento, redução de iniciativa e empobrecimento expressivo podem representar sintomas negativos, mas também ocorrem em depressão, efeitos medicamentosos ou outras condições.</p>"
+    },
+    {
+      "title": "Reconstruir a linha do tempo",
+      "html": "<p>Pergunte sobre início, oscilação, funcionamento anterior, sono, sintomas de humor, medicamentos e uso de substâncias. Informações de pessoas de confiança podem complementar a história quando apropriado e respeitando a confidencialidade.</p>"
+    },
+    {
+      "title": "Investigar causas clínicas e urgência",
+      "html": "<p>Alteração flutuante da atenção, febre, convulsões, déficit focal ou rápida deterioração exigem ampliar a investigação clínica. Avalie risco de autoagressão, risco imediato a terceiros, capacidade de autocuidado e necessidade de proteção, sem presumir risco pela mera presença de psicose.</p>"
+    },
+    {
+      "title": "Não fechar o diagnóstico cedo",
+      "html": "<p>Primeiro episódio psicótico é apresentação clínica, não sinônimo de esquizofrenia. Duração e curso, associação com humor ou substâncias e exclusão de causas clínicas ajudam a distinguir diagnósticos no seguimento.</p>"
+    },
+    {
+      "title": "Tratamento compartilhado e monitorado",
+      "html": "<p>Coordene avaliação precoce por equipe de saúde mental, intervenções psicossociais e decisão compartilhada sobre antipsicóticos. Defina parâmetros basais, como peso, pressão, glicemia ou HbA1c e lipídios, e monitore efeitos adversos de acordo com medicamento e protocolo.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material de estudo. Revisão independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "NICE CG178 — Psicose e esquizofrenia em adultos",
+      "url": "https://www.nice.org.uk/guidance/cg178/chapter/recommendations"
+    },
+    {
+      "title": "Ministério da Saúde — PCDT de esquizofrenia",
+      "url": "https://www.gov.br/saude/pt-br/assuntos/pcdt/e/esquizofrenia/view"
+    },
+    {
+      "title": "Thales Thaumaturgo — Transtornos Psicóticos (2026)",
+      "url": "https://drive.google.com/file/d/1e37d7sSGhoKQpuX43AIFEDjR8tae3o-4/view"
+    }
+  ],
+  "case": {
+    "title": "A atenção muda ao longo do dia",
+    "presentation": "Pessoa com alucinações novas, febre e períodos de sonolência alterna momentos de atenção preservada com desorientação.",
+    "question": "Qual hipótese muda a prioridade?",
+    "options": [
+      "Transtorno delirante persistente já estabelecido",
+      "Delirium ou outra causa clínica aguda a investigar imediatamente",
+      "Esquizofrenia confirmada por alucinação",
+      "Reação esperada que dispensa exame"
+    ],
+    "answer": 1,
+    "explanation": "Flutuação da atenção e febre apontam para causa clínica aguda. Não presuma um transtorno psiquiátrico primário.",
+    "reference": {
+      "title": "NICE CG178 — Psicose e esquizofrenia em adultos",
+      "url": "https://www.nice.org.uk/guidance/cg178/chapter/recommendations"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "primeiro-episodio-psicotico:f001",
+      "question": "Primeiro episódio psicótico equivale a esquizofrenia?",
+      "answer": "Não. É uma apresentação que exige avaliar curso, duração, risco e causas alternativas antes de firmar diagnóstico."
+    },
+    {
+      "id": "primeiro-episodio-psicotico:f002",
+      "question": "Por que registrar parâmetros metabólicos antes de iniciar antipsicótico?",
+      "answer": "Para orientar a escolha compartilhada e detectar alterações ao longo do tratamento."
+    }
+  ],
+  "questions": [
+    {
+      "id": "primeiro-episodio-psicotico:q001",
+      "stem": "Um universitário de 22 anos apresenta há três semanas convicção de que colegas o vigiam, ouve vozes e deixou de frequentar as aulas. Nunca teve avaliação psiquiátrica. O relato sobre substâncias e sintomas do humor está incompleto, e ele ainda não foi examinado clinicamente.\n\nQual abordagem é a mais apropriada?",
+      "options": [
+        "Avaliar segurança e causas clínicas, obter história temporal e encaminhar para cuidado precoce",
+        "Registrar esquizofrenia definitiva exclusivamente pelo relato de vozes",
+        "Aguardar meses antes de oferecer qualquer cuidado",
+        "Omitir avaliação de riscos porque ainda não há diagnóstico definitivo"
+      ],
+      "answer": 0,
+      "explanation": "A combinação permite reduzir riscos imediatos, esclarecer diagnósticos alternativos e oferecer cuidado sem esperar que a evolução confirme um transtorno específico do espectro.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Um universitário de 22 anos apresenta há três semanas convicção de que colegas o vigiam, ouve vozes e deixou de frequentar as aulas. Nunca teve avaliação psiquiátrica. O relato sobre substâncias e sintomas do humor está incompleto, e ele ainda não foi examinado clinicamente.\n\nQual abordagem é a mais apropriada?",
+        "options": [
+          "Avaliar segurança e causas clínicas, obter história temporal e encaminhar para cuidado precoce",
+          "Registrar esquizofrenia definitiva exclusivamente pelo relato de vozes",
+          "Aguardar meses antes de oferecer qualquer cuidado",
+          "Omitir avaliação de riscos porque ainda não há diagnóstico definitivo"
+        ],
+        "answer": 0,
+        "why": [
+          "A combinação permite reduzir riscos imediatos, esclarecer diagnósticos alternativos e oferecer cuidado sem esperar que a evolução confirme um transtorno específico do espectro.",
+          "Alucinações não são exclusivas de esquizofrenia e uma duração curta sem investigação não permite excluir alterações do humor, substâncias ou causas clínicas.",
+          "A incerteza diagnóstica não justifica atraso de atendimento: deterioração funcional recente e sintomas ativos já requerem avaliação e encaminhamento em tempo oportuno.",
+          "A segurança depende do quadro atual, incluindo autocuidado e possibilidade de autoagressão, não de uma categoria diagnóstica definida no prontuário."
+        ],
+        "key": "Trate o primeiro episódio como uma prioridade de avaliação, não como um diagnóstico pronto.",
+        "ref": "NICE CG178 — Psicose e esquizofrenia em adultos",
+        "url": "https://www.nice.org.uk/guidance/cg178/chapter/recommendations",
+        "checkedOn": "2026-12-05",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese original baseada em leitura dirigida do acervo e em diretrizes verificadas.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-05",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "NICE CG178 — Psicose e esquizofrenia em adultos",
+        "url": "https://www.nice.org.uk/guidance/cg178/chapter/recommendations",
+        "scope": "Avaliação do primeiro episódio, intervenção precoce e avaliação basal antes de antipsicóticos."
+      },
+      {
+        "title": "Ministério da Saúde — PCDT de esquizofrenia",
+        "url": "https://www.gov.br/saude/pt-br/assuntos/pcdt/e/esquizofrenia/view",
+        "scope": "Protocolo aplicável ao SUS para diagnóstico, tratamento e monitoramento."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Thales Thaumaturgo — Transtornos Psicóticos (2026)",
+        "url": "https://drive.google.com/file/d/1e37d7sSGhoKQpuX43AIFEDjR8tae3o-4/view",
+        "scope": "Seções 1–5: sintomas, diagnósticos do espectro psicótico e discussão de tratamento.",
+        "driveFileId": "1e37d7sSGhoKQpuX43AIFEDjR8tae3o-4",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}

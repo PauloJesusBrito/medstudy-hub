@@ -1,0 +1,154 @@
+{
+  "schemaVersion": 1,
+  "id": "diabetes-gestacional",
+  "legacyIndex": null,
+  "area": "Ginecologia e Obstetrícia",
+  "specialty": "Obstetrícia",
+  "title": "Diabetes mellitus gestacional",
+  "subtitle": "Rastreio, diagnóstico e seguimento durante e após a gestação",
+  "summary": [
+    [
+      "Classificar sem misturar",
+      "Hiperglicemia reconhecida na gravidez nem sempre é diabetes gestacional. Valores que já atendem aos critérios de diabetes manifesto exigem classificação e seguimento próprios. Use glicemia plasmática e o fluxo do pré-natal."
+    ],
+    [
+      "Rastreio inicial e momento do teste",
+      "Em estrutura com acesso ao teste, glicemia de jejum abaixo de 92 mg/dL no início não elimina a necessidade de rastrear novamente. O TOTG com 75 g, entre 24 e 28 semanas, detecta alterações relacionadas à resistência insulínica que aumenta com a gestação."
+    ],
+    [
+      "Como interpretar o TOTG",
+      "Nesse protocolo, um valor que atinja o ponto de corte basta: jejum 92 mg/dL, uma hora 180 mg/dL ou duas horas 153 mg/dL. Valores que preenchem critérios de diabetes manifesto, como jejum de pelo menos 126 mg/dL, devem ser avaliados nesse fluxo."
+    ],
+    [
+      "Seguimento individual",
+      "O diagnóstico orienta aconselhamento alimentar, atividade física quando apropriada, monitorização e revisão de metas. Persistência acima dos alvos exige avaliação de tratamento farmacológico e, quando indicada, referência. Alvos de seguimento não são os mesmos limites do diagnóstico."
+    ],
+    [
+      "Após o parto",
+      "A melhora imediata não elimina risco metabólico futuro. Organize reavaliação no puerpério e vigilância posterior, com orientação explícita sobre onde fazer o teste e quem acompanhará o resultado."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Classificar sem misturar",
+      "html": "<p>Hiperglicemia reconhecida na gravidez nem sempre é diabetes gestacional. Valores que já atendem aos critérios de diabetes manifesto exigem classificação e seguimento próprios. Use glicemia plasmática e o fluxo do pré-natal.</p>"
+    },
+    {
+      "title": "Rastreio inicial e momento do teste",
+      "html": "<p>Em estrutura com acesso ao teste, glicemia de jejum abaixo de 92 mg/dL no início não elimina a necessidade de rastrear novamente. O TOTG com 75 g, entre 24 e 28 semanas, detecta alterações relacionadas à resistência insulínica que aumenta com a gestação.</p>"
+    },
+    {
+      "title": "Como interpretar o TOTG",
+      "html": "<p>Nesse protocolo, um valor que atinja o ponto de corte basta: jejum 92 mg/dL, uma hora 180 mg/dL ou duas horas 153 mg/dL. Valores que preenchem critérios de diabetes manifesto, como jejum de pelo menos 126 mg/dL, devem ser avaliados nesse fluxo.</p>"
+    },
+    {
+      "title": "Seguimento individual",
+      "html": "<p>O diagnóstico orienta aconselhamento alimentar, atividade física quando apropriada, monitorização e revisão de metas. Persistência acima dos alvos exige avaliação de tratamento farmacológico e, quando indicada, referência. Alvos de seguimento não são os mesmos limites do diagnóstico.</p>"
+    },
+    {
+      "title": "Após o parto",
+      "html": "<p>A melhora imediata não elimina risco metabólico futuro. Organize reavaliação no puerpério e vigilância posterior, com orientação explícita sobre onde fazer o teste e quem acompanhará o resultado.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material de estudo. Revisão independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "SBD — Rastreamento e diagnóstico da hiperglicemia na gestação (ed. 2026)",
+      "url": "https://diretriz.diabetes.org.br/rastreamento-e-diagnostico-da-hiperglicemia-na-gestacao/"
+    },
+    {
+      "title": "Maria Tereza Guerra — Diabetes mellitus na gestação (2022)",
+      "url": "https://drive.google.com/file/d/1ZSCxpU225eFbP77jN-Shlbk34fkkeMZ2/view"
+    }
+  ],
+  "case": {
+    "title": "Jejum inicial abaixo do ponto de corte",
+    "presentation": "Uma gestante saudável tem glicemia de jejum de 84 mg/dL nas primeiras semanas e pergunta se precisará de novo rastreio.",
+    "question": "Qual é a orientação no fluxo com acesso ao exame?",
+    "options": [
+      "Dispensar qualquer teste adicional",
+      "Programar TOTG 75 g entre 24 e 28 semanas",
+      "Considerar diabetes manifesto",
+      "Substituir por glicemia capilar somente no parto"
+    ],
+    "answer": 1,
+    "explanation": "Jejum inicial abaixo de 92 mg/dL não afasta hiperglicemia mais tarde na gestação; o TOTG na janela indicada completa a avaliação.",
+    "reference": {
+      "title": "SBD — Rastreamento e diagnóstico da hiperglicemia na gestação (ed. 2026)",
+      "url": "https://diretriz.diabetes.org.br/rastreamento-e-diagnostico-da-hiperglicemia-na-gestacao/"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "diabetes-gestacional:f001",
+      "question": "Quantos valores alterados são necessários no TOTG gestacional segundo o protocolo brasileiro citado?",
+      "answer": "Um valor no ponto de corte ou acima, observando à parte os critérios de diabetes manifesto."
+    },
+    {
+      "id": "diabetes-gestacional:f002",
+      "question": "Por que garantir seguimento após o parto?",
+      "answer": "Porque a normalização inicial não elimina a chance de diabetes e outras alterações glicêmicas futuras."
+    }
+  ],
+  "questions": [
+    {
+      "id": "diabetes-gestacional:q001",
+      "stem": "Uma gestante de 27 anos, sem diabetes conhecido e com início regular de pré-natal, retorna com o TOTG de 75 g realizado na 26ª semana. Os resultados foram 86 mg/dL em jejum, 182 mg/dL após uma hora e 145 mg/dL após duas horas.\n\nQual interpretação corresponde à diretriz brasileira citada?",
+      "options": [
+        "Teste normal porque duas medidas ficaram abaixo do ponto de corte",
+        "Diabetes manifesto porque qualquer elevação após sobrecarga caracteriza essa condição",
+        "Diabetes mellitus gestacional pelo valor de uma hora",
+        "Teste inconclusivo até repetir somente a glicemia de jejum"
+      ],
+      "answer": 2,
+      "explanation": "A glicemia de uma hora está acima de 180 mg/dL e já atende ao critério, mesmo com as duas outras glicemias abaixo dos respectivos limites.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Uma gestante de 27 anos, sem diabetes conhecido e com início regular de pré-natal, retorna com o TOTG de 75 g realizado na 26ª semana. Os resultados foram 86 mg/dL em jejum, 182 mg/dL após uma hora e 145 mg/dL após duas horas.\n\nQual interpretação corresponde à diretriz brasileira citada?",
+        "options": [
+          "Teste normal porque duas medidas ficaram abaixo do ponto de corte",
+          "Diabetes manifesto porque qualquer elevação após sobrecarga caracteriza essa condição",
+          "Diabetes mellitus gestacional pelo valor de uma hora",
+          "Teste inconclusivo até repetir somente a glicemia de jejum"
+        ],
+        "answer": 2,
+        "why": [
+          "Um único valor que alcança o limite definido basta para diabetes gestacional, portanto os resultados normais em jejum e duas horas não anulam o achado.",
+          "O valor de uma hora preenche critério gestacional, mas não caracteriza automaticamente diabetes manifesto, que tem critérios próprios e outro enquadramento no pré-natal.",
+          "A glicemia de uma hora está acima de 180 mg/dL e já atende ao critério, mesmo com as duas outras glicemias abaixo dos respectivos limites.",
+          "O TOTG foi realizado na janela adequada e traz um valor diagnóstico, então repetir apenas o jejum não é condição para interpretar o resultado."
+        ],
+        "key": "No TOTG gestacional, um valor alterado pode definir o diagnóstico.",
+        "ref": "SBD — Rastreamento e diagnóstico da hiperglicemia na gestação (ed. 2026)",
+        "url": "https://diretriz.diabetes.org.br/rastreamento-e-diagnostico-da-hiperglicemia-na-gestacao/",
+        "checkedOn": "2026-12-05",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese original baseada em leitura dirigida do acervo e em diretrizes verificadas.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-05",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "SBD — Rastreamento e diagnóstico da hiperglicemia na gestação (ed. 2026)",
+        "url": "https://diretriz.diabetes.org.br/rastreamento-e-diagnostico-da-hiperglicemia-na-gestacao/",
+        "scope": "Fluxo brasileiro, distinção entre DMG e diabetes diagnosticado na gestação e pontos de corte."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Maria Tereza Guerra — Diabetes mellitus na gestação (2022)",
+        "url": "https://drive.google.com/file/d/1ZSCxpU225eFbP77jN-Shlbk34fkkeMZ2/view",
+        "scope": "Blocos de rastreamento, diagnóstico, seguimento e puerpério; critérios confrontados com a edição atual da SBD.",
+        "driveFileId": "1ZSCxpU225eFbP77jN-Shlbk34fkkeMZ2",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}

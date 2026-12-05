@@ -1,0 +1,163 @@
+{
+  "schemaVersion": 1,
+  "id": "pneumonia-na-infancia",
+  "legacyIndex": null,
+  "area": "Pediatria",
+  "specialty": "Pneumologia pediátrica",
+  "title": "Pneumonia adquirida na comunidade na infância",
+  "subtitle": "Gravidade, reavaliação e complicações pleurais",
+  "summary": [
+    [
+      "Reconhecer e delimitar",
+      "Em crianças acima de três meses, febre, tosse, taquipneia para a idade, esforço e alterações focais sugerem pneumonia. Taquipneia deve ser medida em repouso quando possível e interpretada com o exame; não identifica a etiologia sozinha."
+    ],
+    [
+      "Gravidade muda o local de cuidado",
+      "Hipoxemia, esforço respiratório marcado, incapacidade de beber, prostração e perfusão anormal exigem avaliação urgente. Comorbidades, idade e condições de reavaliação modificam o limiar de encaminhamento."
+    ],
+    [
+      "Exames com pergunta definida",
+      "Radiografia não é obrigatória em todo quadro leve ambulatorial. Em doença grave, evolução atípica ou suspeita de complicação pleural, imagem pode mudar manejo; ultrassonografia ajuda a estimar volume e loculações."
+    ],
+    [
+      "Tratamento e reavaliação",
+      "Amoxicilina é opção empírica usual em casos ambulatoriais selecionados com suspeita bacteriana, conforme protocolo, vacinação, alergias e gravidade. Reavalie evolução e adesão; febre prolongada ou piora respiratória exige reexaminar, não apenas trocar o antibiótico."
+    ],
+    [
+      "Derrame parapneumônico",
+      "Derrames pequenos e não complicados frequentemente são tratados sem drenagem. Derrame moderado com desconforto, grande ou purulento pode requerer drenagem e assistência especializada; não espere deterioração se há sinais de gravidade."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Reconhecer e delimitar",
+      "html": "<p>Em crianças acima de três meses, febre, tosse, taquipneia para a idade, esforço e alterações focais sugerem pneumonia. Taquipneia deve ser medida em repouso quando possível e interpretada com o exame; não identifica a etiologia sozinha.</p>"
+    },
+    {
+      "title": "Gravidade muda o local de cuidado",
+      "html": "<p>Hipoxemia, esforço respiratório marcado, incapacidade de beber, prostração e perfusão anormal exigem avaliação urgente. Comorbidades, idade e condições de reavaliação modificam o limiar de encaminhamento.</p>"
+    },
+    {
+      "title": "Exames com pergunta definida",
+      "html": "<p>Radiografia não é obrigatória em todo quadro leve ambulatorial. Em doença grave, evolução atípica ou suspeita de complicação pleural, imagem pode mudar manejo; ultrassonografia ajuda a estimar volume e loculações.</p>"
+    },
+    {
+      "title": "Tratamento e reavaliação",
+      "html": "<p>Amoxicilina é opção empírica usual em casos ambulatoriais selecionados com suspeita bacteriana, conforme protocolo, vacinação, alergias e gravidade. Reavalie evolução e adesão; febre prolongada ou piora respiratória exige reexaminar, não apenas trocar o antibiótico.</p>"
+    },
+    {
+      "title": "Derrame parapneumônico",
+      "html": "<p>Derrames pequenos e não complicados frequentemente são tratados sem drenagem. Derrame moderado com desconforto, grande ou purulento pode requerer drenagem e assistência especializada; não espere deterioração se há sinais de gravidade.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material de estudo. Revisão independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "SBP — Pneumonias adquiridas na comunidade complicadas (2024)",
+      "url": "https://www.sbp.com.br/pneumonias-adquiridas-na-comunidade-complicadas-atualizacao-2024/"
+    },
+    {
+      "title": "IDSA/PIDS — Pneumonia comunitária pediátrica (2026)",
+      "url": "https://www.idsociety.org/practice-guideline/community-acquired-pneumonia-in-infants-and-children/"
+    },
+    {
+      "title": "Andrea Makssoudian — Pneumonias na Infância (2025)",
+      "url": "https://drive.google.com/file/d/1DY027wsLfQWr33DR0SrWQ0YFRAijBAVp/view"
+    }
+  ],
+  "case": {
+    "title": "Piora em casa",
+    "presentation": "Uma criança previamente sem sinais de gravidade retorna com esforço respiratório crescente, dificuldade para beber e saturação reduzida.",
+    "question": "Qual deve ser a prioridade?",
+    "options": [
+      "Manter seguimento eletivo",
+      "Avaliar com urgência oxigenação e necessidade de internação",
+      "Aguardar imagem antes de estabilizar",
+      "Atribuir todos os sintomas à febre"
+    ],
+    "answer": 1,
+    "explanation": "Hipoxemia e incapacidade de manter hidratação sinalizam gravidade. Avaliação e suporte não devem ser atrasados pela investigação.",
+    "reference": {
+      "title": "SBP — Pneumonias adquiridas na comunidade complicadas (2024)",
+      "url": "https://www.sbp.com.br/pneumonias-adquiridas-na-comunidade-complicadas-atualizacao-2024/"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "pneumonia-na-infancia:f001",
+      "question": "Radiografia é obrigatória em toda PAC pediátrica leve ambulatorial?",
+      "answer": "Não; use a imagem quando razão clínica, evolução ou suspeita de complicação justificar."
+    },
+    {
+      "id": "pneumonia-na-infancia:f002",
+      "question": "Quando um derrame muda o manejo invasivo?",
+      "answer": "Derrame grande, purulento ou moderado com desconforto favorece avaliação para drenagem especializada."
+    }
+  ],
+  "questions": [
+    {
+      "id": "pneumonia-na-infancia:q001",
+      "stem": "Uma menina de seis anos está internada por pneumonia. Mantém febre e aumenta o esforço respiratório apesar do tratamento inicial. Na reavaliação apresenta redução importante do murmúrio vesicular à direita e a radiografia sugere coleção pleural moderada, sem detalhar se há loculações.\n\nQual exame ajuda a caracterizar a coleção para orientar o próximo passo?",
+      "options": [
+        "Cultura de orofaringe como teste inicial para confirmar derrame",
+        "Radiografia de seios paranasais",
+        "Dosagem isolada de marcador inflamatório",
+        "Ultrassonografia torácica para medir e caracterizar o derrame"
+      ],
+      "answer": 3,
+      "explanation": "A ultrassonografia estima volume e complexidade à beira do leito, complementa o quadro respiratório e apoia a avaliação para eventual drenagem.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Uma menina de seis anos está internada por pneumonia. Mantém febre e aumenta o esforço respiratório apesar do tratamento inicial. Na reavaliação apresenta redução importante do murmúrio vesicular à direita e a radiografia sugere coleção pleural moderada, sem detalhar se há loculações.\n\nQual exame ajuda a caracterizar a coleção para orientar o próximo passo?",
+        "options": [
+          "Cultura de orofaringe como teste inicial para confirmar derrame",
+          "Radiografia de seios paranasais",
+          "Dosagem isolada de marcador inflamatório",
+          "Ultrassonografia torácica para medir e caracterizar o derrame"
+        ],
+        "answer": 3,
+        "why": [
+          "Cultura de orofaringe não mede o líquido pleural e pode identificar apenas colonização, sem responder se a coleção apresenta septos ou loculações.",
+          "A radiografia de seios paranasais avalia outra região e não esclarece a causa da assimetria pulmonar nem o volume da coleção pleural.",
+          "Marcadores inflamatórios podem complementar o seguimento, mas não caracterizam o espaço pleural nem distinguem diretamente derrame livre de uma coleção loculada.",
+          "A ultrassonografia estima volume e complexidade à beira do leito, complementa o quadro respiratório e apoia a avaliação para eventual drenagem."
+        ],
+        "key": "Na suspeita de complicação, escolha o exame que responde à pergunta pleural.",
+        "ref": "SBP — Pneumonias adquiridas na comunidade complicadas (2024)",
+        "url": "https://www.sbp.com.br/pneumonias-adquiridas-na-comunidade-complicadas-atualizacao-2024/",
+        "checkedOn": "2026-12-05",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese original baseada em leitura dirigida do acervo e em diretrizes verificadas.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-05",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "SBP — Pneumonias adquiridas na comunidade complicadas (2024)",
+        "url": "https://www.sbp.com.br/pneumonias-adquiridas-na-comunidade-complicadas-atualizacao-2024/",
+        "scope": "Reconhecimento de complicações, imagem pleural e manejo pediátrico."
+      },
+      {
+        "title": "IDSA/PIDS — Pneumonia comunitária pediátrica (2026)",
+        "url": "https://www.idsociety.org/practice-guideline/community-acquired-pneumonia-in-infants-and-children/",
+        "scope": "Estratificação de derrames e papel da ultrassonografia e drenagem em crianças acima de três meses."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Andrea Makssoudian — Pneumonias na Infância (2025)",
+        "url": "https://drive.google.com/file/d/1DY027wsLfQWr33DR0SrWQ0YFRAijBAVp/view",
+        "scope": "Classificação, sinais de perigo, tratamento típico e complicações; foco em crianças acima de três meses.",
+        "driveFileId": "1DY027wsLfQWr33DR0SrWQ0YFRAijBAVp",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}
