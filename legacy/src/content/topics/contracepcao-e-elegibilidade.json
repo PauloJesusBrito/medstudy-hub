@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "id": "contracepcao-e-elegibilidade",
+  "legacyIndex": null,
+  "area": "Ginecologia e Obstetrícia",
+  "specialty": "Ginecologia",
+  "title": "Contracepção e elegibilidade clínica",
+  "subtitle": "Escolha compartilhada, segurança e seguimento",
+  "summary": [
+    [
+      "Escolha compartilhada",
+      "Conheça objetivos reprodutivos, padrão de sangramento, preferências, possibilidade de uso regular, acesso e desejo de retorno rápido da fertilidade. Apresente as opções com benefícios, limitações e efeitos esperados."
+    ],
+    [
+      "Interpretar as categorias da OMS",
+      "Categoria 1 indica ausência de restrição para o método. Na 2, benefícios geralmente superam riscos. Na 3, riscos geralmente superam benefícios. A categoria 4 indica risco inaceitável. A classificação vale para a combinação de condição clínica e método."
+    ],
+    [
+      "Fatores que mudam elegibilidade",
+      "Investigue histórico de tromboembolismo, enxaqueca com aura, pressão arterial, tabagismo, puerpério, amamentação e uso de medicamentos. Enxaqueca com aura contraindica métodos combinados com estrogênio. Para outros métodos, consulte a tabela específica e o contexto clínico."
+    ],
+    [
+      "Métodos reversíveis de longa duração",
+      "Compare implantes e dispositivos intrauterinos quanto ao perfil de sangramento, preferência, inserção, remoção e seguimento. Métodos com progestagênio, DIU de cobre e contraceptivos combinados têm critérios próprios, mesmo quando usados com o mesmo objetivo."
+    ],
+    [
+      "Proteção dupla e plano de retorno",
+      "Converse sobre preservativos para prevenção de IST, além da prevenção de gravidez. Explique o que fazer em caso de falha ou esquecimento, opção de contracepção de emergência quando pertinente e sinais que justificam reavaliação."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Escolha compartilhada",
+      "html": "<p>Conheça objetivos reprodutivos, padrão de sangramento, preferências, possibilidade de uso regular, acesso e desejo de retorno rápido da fertilidade. Apresente as opções com benefícios, limitações e efeitos esperados.</p>"
+    },
+    {
+      "title": "Interpretar as categorias da OMS",
+      "html": "<p>Categoria 1 indica ausência de restrição para o método. Na 2, benefícios geralmente superam riscos. Na 3, riscos geralmente superam benefícios. A categoria 4 indica risco inaceitável. A classificação vale para a combinação de condição clínica e método.</p>"
+    },
+    {
+      "title": "Fatores que mudam elegibilidade",
+      "html": "<p>Investigue histórico de tromboembolismo, enxaqueca com aura, pressão arterial, tabagismo, puerpério, amamentação e uso de medicamentos. Enxaqueca com aura contraindica métodos combinados com estrogênio. Para outros métodos, consulte a tabela específica e o contexto clínico.</p>"
+    },
+    {
+      "title": "Métodos reversíveis de longa duração",
+      "html": "<p>Compare implantes e dispositivos intrauterinos quanto ao perfil de sangramento, preferência, inserção, remoção e seguimento. Métodos com progestagênio, DIU de cobre e contraceptivos combinados têm critérios próprios, mesmo quando usados com o mesmo objetivo.</p>"
+    },
+    {
+      "title": "Proteção dupla e plano de retorno",
+      "html": "<p>Converse sobre preservativos para prevenção de IST, além da prevenção de gravidez. Explique o que fazer em caso de falha ou esquecimento, opção de contracepção de emergência quando pertinente e sinais que justificam reavaliação.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional. Revisão clínica independente pendente.",
+  "references": [
+    {
+      "title": "OMS — Critérios médicos de elegibilidade contraceptiva, 6ª edição",
+      "url": "https://www.who.int/publications/i/item/9789240115583/"
+    },
+    {
+      "title": "Monalisa Carvalho — Planejamento familiar, 2023",
+      "url": "https://drive.google.com/file/d/1CiuVuU5i_4l0ALEnpfak5WkdR1ecExY1/view"
+    }
+  ],
+  "case": null,
+  "flashcards": [],
+  "questions": [],
+  "provenance": {
+    "origin": "Expansão editorial por especialidade.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-05",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "OMS — Critérios médicos de elegibilidade contraceptiva, 6ª edição",
+        "url": "https://www.who.int/publications/i/item/9789240115583/",
+        "scope": "Conferência dos critérios, conceitos e abordagem apresentados no capítulo."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "driveFileId": "1CiuVuU5i_4l0ALEnpfak5WkdR1ecExY1",
+        "title": "Monalisa Carvalho — Planejamento familiar, 2023",
+        "url": "https://drive.google.com/file/d/1CiuVuU5i_4l0ALEnpfak5WkdR1ecExY1/view",
+        "scope": "Leitura dirigida da apresentação e do roteiro sobre métodos, elegibilidade e contraindicações. Para classificação clínica foi usada a 6ª edição da OMS.",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "id": "colecistite-e-colangite",
+  "legacyIndex": null,
+  "area": "Cirurgia",
+  "specialty": "Cirurgia geral",
+  "title": "Colecistite e colangite agudas",
+  "subtitle": "Dor biliar, investigação de obstrução e controle de foco",
+  "summary": [
+    [
+      "Separar os quadros biliares",
+      "A cólica biliar costuma ser episódica e pode ocorrer sem inflamação sistêmica. Dor persistente em hipocôndrio direito com sinais inflamatórios sugere colecistite. Colangite combina infecção e obstrução das vias biliares. Febre, icterícia e dor reforçam a hipótese, mas a tríade completa pode faltar."
+    ],
+    [
+      "História, exames e ultrassom",
+      "Avalie duração da dor, sinais vitais, Murphy e presença de icterícia. Testes hepáticos e ultrassom são exames iniciais úteis na suspeita de doença calculosa. Procure cálculos, sinais inflamatórios na vesícula e sinais de dilatação da via biliar, correlacionando a imagem com o quadro."
+    ],
+    [
+      "Quando investigar o colédoco",
+      "Se o ultrassom não mostra cálculo no colédoco, mas há dilatação ductal ou alterações nos testes hepáticos, a NICE recomenda considerar colangiorressonância. Ecoendoscopia pode esclarecer casos selecionados. Uma via biliar sem dilatação não resolve por si só todos os cenários de suspeita."
+    ],
+    [
+      "Colecistite e estratégia cirúrgica",
+      "Em colecistite aguda calculosa, a NICE orienta colecistectomia laparoscópica precoce, em até uma semana do diagnóstico, quando indicada. A decisão depende de estabilidade, risco operatório, evolução e acesso à equipe."
+    ],
+    [
+      "Colangite e controle de foco",
+      "Suspeita de colangite com instabilidade requer abordagem de sepse, antimicrobianos e avaliação urgente da necessidade de descompressão biliar. A drenagem endoscópica costuma ser a primeira opção quando viável. A estabilidade e a disponibilidade local orientam o momento e a extensão do procedimento."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Separar os quadros biliares",
+      "html": "<p>A cólica biliar costuma ser episódica e pode ocorrer sem inflamação sistêmica. Dor persistente em hipocôndrio direito com sinais inflamatórios sugere colecistite. Colangite combina infecção e obstrução das vias biliares. Febre, icterícia e dor reforçam a hipótese, mas a tríade completa pode faltar.</p>"
+    },
+    {
+      "title": "História, exames e ultrassom",
+      "html": "<p>Avalie duração da dor, sinais vitais, Murphy e presença de icterícia. Testes hepáticos e ultrassom são exames iniciais úteis na suspeita de doença calculosa. Procure cálculos, sinais inflamatórios na vesícula e sinais de dilatação da via biliar, correlacionando a imagem com o quadro.</p>"
+    },
+    {
+      "title": "Quando investigar o colédoco",
+      "html": "<p>Se o ultrassom não mostra cálculo no colédoco, mas há dilatação ductal ou alterações nos testes hepáticos, a NICE recomenda considerar colangiorressonância. Ecoendoscopia pode esclarecer casos selecionados. Uma via biliar sem dilatação não resolve por si só todos os cenários de suspeita.</p>"
+    },
+    {
+      "title": "Colecistite e estratégia cirúrgica",
+      "html": "<p>Em colecistite aguda calculosa, a NICE orienta colecistectomia laparoscópica precoce, em até uma semana do diagnóstico, quando indicada. A decisão depende de estabilidade, risco operatório, evolução e acesso à equipe.</p>"
+    },
+    {
+      "title": "Colangite e controle de foco",
+      "html": "<p>Suspeita de colangite com instabilidade requer abordagem de sepse, antimicrobianos e avaliação urgente da necessidade de descompressão biliar. A drenagem endoscópica costuma ser a primeira opção quando viável. A estabilidade e a disponibilidade local orientam o momento e a extensão do procedimento.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional. Revisão clínica independente pendente.",
+  "references": [
+    {
+      "title": "NICE CG188 — Diagnóstico e manejo da litíase biliar",
+      "url": "https://www.nice.org.uk/guidance/cg188/chapter/recommendations"
+    },
+    {
+      "title": "Renatha Paiva — Colecistite e colangite agudas",
+      "url": "https://drive.google.com/file/d/11AfLlq13fuAcXAN6t8LUtqA08SF_52wQ/view"
+    },
+    {
+      "title": "ASGE — Diretriz para manejo da colangite",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34023065/"
+    }
+  ],
+  "case": null,
+  "flashcards": [],
+  "questions": [],
+  "provenance": {
+    "origin": "Expansão editorial por especialidade.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-05",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "NICE CG188 — Diagnóstico e manejo da litíase biliar",
+        "url": "https://www.nice.org.uk/guidance/cg188/chapter/recommendations",
+        "scope": "Conferência dos critérios, conceitos e abordagem apresentados no capítulo."
+      },
+      {
+        "title": "ASGE — Diretriz para manejo da colangite",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/34023065/",
+        "scope": "Indicação e modalidade de descompressão biliar na colangite."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "driveFileId": "11AfLlq13fuAcXAN6t8LUtqA08SF_52wQ",
+        "title": "Renatha Paiva — Colecistite e colangite agudas",
+        "url": "https://drive.google.com/file/d/11AfLlq13fuAcXAN6t8LUtqA08SF_52wQ/view",
+        "scope": "Trecho sobre apresentação clínica, dor persistente e sinal de Murphy na avaliação da colecistite.",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}

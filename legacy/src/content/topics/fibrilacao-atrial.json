@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "id": "fibrilacao-atrial",
+  "legacyIndex": null,
+  "area": "Clínica Médica",
+  "specialty": "Cardiologia",
+  "title": "Fibrilação atrial",
+  "subtitle": "Reconhecimento, estabilidade, prevenção de embolia e seguimento",
+  "summary": [
+    [
+      "Confirmação e avaliação inicial",
+      "Palpitação, intolerância ao esforço e pulso irregular levantam suspeita. Confirme com traçado eletrocardiográfico e sua revisão. Um alerta de relógio ou oxímetro pode motivar a investigação, mas não substitui a confirmação. Observe intervalos RR irregulares e ausência de ondas P organizadas, considerando outros ritmos irregulares."
+    ],
+    [
+      "Estabilidade e duração do episódio",
+      "Hipotensão com hipoperfusão, isquemia em curso ou edema pulmonar atribuíveis à arritmia exigem avaliação imediata para cardioversão sincronizada. Em paciente estável, identifique duração do episódio, anticoagulação prévia, sintomas e precipitantes antes de definir a estratégia."
+    ],
+    [
+      "Prevenção de AVC e risco de sangramento",
+      "No esquema ESC 2024, use o CHA₂DS₂-VA para estimar risco tromboembólico. Considere anticoagulação com um ponto e recomende-a a partir de dois pontos em pacientes elegíveis. Avalie função renal, interações e fatores modificáveis de sangramento. Próteses valvares mecânicas e estenose mitral moderada a grave exigem avaliação específica para a escolha do anticoagulante."
+    ],
+    [
+      "Controle de frequência ou do ritmo",
+      "A escolha integra sintomas, comorbidades, função ventricular, duração e preferência da pessoa. Em FA com suspeita de pré-excitação, a escolha de fármacos muda e exige avaliação especializada. Antes da cardioversão eletiva, verifique duração e proteção tromboembólica conforme protocolo."
+    ],
+    [
+      "Seguimento pelo AF-CARE",
+      "Trate fatores associados e comorbidades, previna tromboembolismo, alivie sintomas e reavalie evolução. O retorno ao ritmo sinusal não encerra por si só a indicação de anticoagulação, que depende do risco individual."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Confirmação e avaliação inicial",
+      "html": "<p>Palpitação, intolerância ao esforço e pulso irregular levantam suspeita. Confirme com traçado eletrocardiográfico e sua revisão. Um alerta de relógio ou oxímetro pode motivar a investigação, mas não substitui a confirmação. Observe intervalos RR irregulares e ausência de ondas P organizadas, considerando outros ritmos irregulares.</p>"
+    },
+    {
+      "title": "Estabilidade e duração do episódio",
+      "html": "<p>Hipotensão com hipoperfusão, isquemia em curso ou edema pulmonar atribuíveis à arritmia exigem avaliação imediata para cardioversão sincronizada. Em paciente estável, identifique duração do episódio, anticoagulação prévia, sintomas e precipitantes antes de definir a estratégia.</p>"
+    },
+    {
+      "title": "Prevenção de AVC e risco de sangramento",
+      "html": "<p>No esquema ESC 2024, use o CHA₂DS₂-VA para estimar risco tromboembólico. Considere anticoagulação com um ponto e recomende-a a partir de dois pontos em pacientes elegíveis. Avalie função renal, interações e fatores modificáveis de sangramento. Próteses valvares mecânicas e estenose mitral moderada a grave exigem avaliação específica para a escolha do anticoagulante.</p>"
+    },
+    {
+      "title": "Controle de frequência ou do ritmo",
+      "html": "<p>A escolha integra sintomas, comorbidades, função ventricular, duração e preferência da pessoa. Em FA com suspeita de pré-excitação, a escolha de fármacos muda e exige avaliação especializada. Antes da cardioversão eletiva, verifique duração e proteção tromboembólica conforme protocolo.</p>"
+    },
+    {
+      "title": "Seguimento pelo AF-CARE",
+      "html": "<p>Trate fatores associados e comorbidades, previna tromboembolismo, alivie sintomas e reavalie evolução. O retorno ao ritmo sinusal não encerra por si só a indicação de anticoagulação, que depende do risco individual.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional. Revisão clínica independente pendente.",
+  "references": [
+    {
+      "title": "ESC 2024 — Abordagem da fibrilação atrial",
+      "url": "https://www.escardio.org/guidelines/clinical-practice-guidelines/all-esc-practice-guidelines/atrial-fibrillation/"
+    },
+    {
+      "title": "Juan Demolinari — Fibrilação e flutter atrial",
+      "url": "https://drive.google.com/file/d/1fCBDyCxHARVxy_nKUnt2v-EF8LtfC2ks/view"
+    }
+  ],
+  "case": null,
+  "flashcards": [],
+  "questions": [],
+  "provenance": {
+    "origin": "Expansão editorial por especialidade.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-05",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "ESC 2024 — Abordagem da fibrilação atrial",
+        "url": "https://www.escardio.org/guidelines/clinical-practice-guidelines/all-esc-practice-guidelines/atrial-fibrillation/",
+        "scope": "Conferência dos critérios, conceitos e abordagem apresentados no capítulo."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "driveFileId": "1fCBDyCxHARVxy_nKUnt2v-EF8LtfC2ks",
+        "title": "Juan Demolinari — Fibrilação e flutter atrial",
+        "url": "https://drive.google.com/file/d/1fCBDyCxHARVxy_nKUnt2v-EF8LtfC2ks/view",
+        "scope": "Trecho inicial sobre irregularidade ventricular, sintomas e risco tromboembólico. A estratificação do capítulo segue a ESC 2024.",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}

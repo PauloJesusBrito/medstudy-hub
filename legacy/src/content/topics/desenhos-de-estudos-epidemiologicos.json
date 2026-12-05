@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "id": "desenhos-de-estudos-epidemiologicos",
+  "legacyIndex": null,
+  "area": "Medicina Preventiva e APS",
+  "specialty": "Saúde coletiva",
+  "title": "Desenhos de estudos epidemiológicos",
+  "subtitle": "Coorte, caso-controle, transversal e interpretação de resultados",
+  "summary": [
+    [
+      "Comece pela pergunta e pela seleção",
+      "Vincule a pergunta à população, à exposição, ao desfecho e à ordem temporal. A forma de selecionar participantes determina quais medidas podem ser estimadas e quais vieses merecem atenção."
+    ],
+    [
+      "Coorte e risco relativo",
+      "A seleção parte da exposição ou de uma população em risco acompanhada ao longo do tempo. Compare incidências ou taxas entre grupos. Doze casos em 100 expostos e seis em 100 não expostos correspondem a riscos de 12% e 6%, com risco relativo de 2."
+    ],
+    [
+      "Caso-controle e odds ratio",
+      "Comece por casos com o desfecho e controles da população de origem. Compare as chances de exposição entre grupos. Em um caso-controle convencional, as proporções de casos e controles definidos pelo pesquisador não estimam diretamente o risco populacional."
+    ],
+    [
+      "Transversal e ensaio randomizado",
+      "Estudos transversais medem exposições e desfechos em uma janela ou momento, frequentemente usando prevalência. A ordem temporal pode ficar incerta. Em ensaio randomizado, a alocação por sorteio reduz desequilíbrios sistemáticos no início, e a interpretação ainda exige avaliar perdas e adesão."
+    ],
+    [
+      "Viés, confundimento e validade",
+      "Seleção desigual, erros de mensuração e confundimento podem distorcer associações. Examine como os grupos foram formados, como exposição e desfecho foram medidos e se o ajuste faz sentido. Apresente a medida de efeito com intervalo de confiança e contexto clínico ou populacional."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Comece pela pergunta e pela seleção",
+      "html": "<p>Vincule a pergunta à população, à exposição, ao desfecho e à ordem temporal. A forma de selecionar participantes determina quais medidas podem ser estimadas e quais vieses merecem atenção.</p>"
+    },
+    {
+      "title": "Coorte e risco relativo",
+      "html": "<p>A seleção parte da exposição ou de uma população em risco acompanhada ao longo do tempo. Compare incidências ou taxas entre grupos. Doze casos em 100 expostos e seis em 100 não expostos correspondem a riscos de 12% e 6%, com risco relativo de 2.</p>"
+    },
+    {
+      "title": "Caso-controle e odds ratio",
+      "html": "<p>Comece por casos com o desfecho e controles da população de origem. Compare as chances de exposição entre grupos. Em um caso-controle convencional, as proporções de casos e controles definidos pelo pesquisador não estimam diretamente o risco populacional.</p>"
+    },
+    {
+      "title": "Transversal e ensaio randomizado",
+      "html": "<p>Estudos transversais medem exposições e desfechos em uma janela ou momento, frequentemente usando prevalência. A ordem temporal pode ficar incerta. Em ensaio randomizado, a alocação por sorteio reduz desequilíbrios sistemáticos no início, e a interpretação ainda exige avaliar perdas e adesão.</p>"
+    },
+    {
+      "title": "Viés, confundimento e validade",
+      "html": "<p>Seleção desigual, erros de mensuração e confundimento podem distorcer associações. Examine como os grupos foram formados, como exposição e desfecho foram medidos e se o ajuste faz sentido. Apresente a medida de efeito com intervalo de confiança e contexto clínico ou populacional.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional. Revisão clínica independente pendente.",
+  "references": [
+    {
+      "title": "CDC — Field Epidemiology Manual, estudos analíticos",
+      "url": "https://www.cdc.gov/field-epi-manual/php/chapters/design-conduct-analyze-field-studies.html"
+    }
+  ],
+  "case": null,
+  "flashcards": [],
+  "questions": [],
+  "provenance": {
+    "origin": "Expansão editorial por especialidade.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-05",
+    "acervoConsultado": false,
+    "externalReview": [
+      {
+        "title": "CDC — Field Epidemiology Manual, estudos analíticos",
+        "url": "https://www.cdc.gov/field-epi-manual/php/chapters/design-conduct-analyze-field-studies.html",
+        "scope": "Conferência dos critérios, conceitos e abordagem apresentados no capítulo."
+      }
+    ]
+  }
+}

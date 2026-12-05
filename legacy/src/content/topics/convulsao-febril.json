@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "id": "convulsao-febril",
+  "legacyIndex": null,
+  "area": "Pediatria",
+  "specialty": "Pediatria geral",
+  "title": "Convulsão febril",
+  "subtitle": "Classificação, avaliação da febre e orientação à família",
+  "summary": [
+    [
+      "Definição e avaliação inicial",
+      "Considere convulsão febril na faixa etária típica, em geral entre seis meses e cinco anos, com febre e sem evidência de infecção do sistema nervoso central ou outra causa aguda. Avalie via aérea, respiração, circulação, duração do evento e recuperação neurológica."
+    ],
+    [
+      "Simples, complexa e sinais de alerta",
+      "Crise simples é generalizada, dura menos de 15 minutos, tem recuperação completa e não recorre no intervalo definido pelo protocolo. Evento focal, prolongado, recorrente ou com recuperação incompleta pede avaliação ampliada. Crise em curso por cinco minutos exige ativar o protocolo de tratamento."
+    ],
+    [
+      "Investigação orientada pela apresentação",
+      "Na crise simples com boa recuperação, a investigação deve se concentrar na causa da febre. EEG e neuroimagem não são rotineiros nesse cenário. Considere investigar infecção do sistema nervoso central na presença de sinais meníngeos, rebaixamento persistente ou contexto clínico preocupante."
+    ],
+    [
+      "Conduta segura durante a crise",
+      "Coloque a criança em superfície segura, proteja a cabeça e acompanhe o tempo. Não contenha os movimentos nem coloque objetos na boca. Procure atendimento de emergência se a crise se prolongar, houver dificuldade respiratória ou a criança não se recuperar como esperado."
+    ],
+    [
+      "Alta e risco de recorrência",
+      "A alta depende da recuperação e da avaliação da causa da febre. Oriente que pode haver recorrência. Antitérmicos podem aliviar desconforto, mas não previnem de forma confiável novas crises febris. Explique os critérios de retorno e como acionar ajuda."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Definição e avaliação inicial",
+      "html": "<p>Considere convulsão febril na faixa etária típica, em geral entre seis meses e cinco anos, com febre e sem evidência de infecção do sistema nervoso central ou outra causa aguda. Avalie via aérea, respiração, circulação, duração do evento e recuperação neurológica.</p>"
+    },
+    {
+      "title": "Simples, complexa e sinais de alerta",
+      "html": "<p>Crise simples é generalizada, dura menos de 15 minutos, tem recuperação completa e não recorre no intervalo definido pelo protocolo. Evento focal, prolongado, recorrente ou com recuperação incompleta pede avaliação ampliada. Crise em curso por cinco minutos exige ativar o protocolo de tratamento.</p>"
+    },
+    {
+      "title": "Investigação orientada pela apresentação",
+      "html": "<p>Na crise simples com boa recuperação, a investigação deve se concentrar na causa da febre. EEG e neuroimagem não são rotineiros nesse cenário. Considere investigar infecção do sistema nervoso central na presença de sinais meníngeos, rebaixamento persistente ou contexto clínico preocupante.</p>"
+    },
+    {
+      "title": "Conduta segura durante a crise",
+      "html": "<p>Coloque a criança em superfície segura, proteja a cabeça e acompanhe o tempo. Não contenha os movimentos nem coloque objetos na boca. Procure atendimento de emergência se a crise se prolongar, houver dificuldade respiratória ou a criança não se recuperar como esperado.</p>"
+    },
+    {
+      "title": "Alta e risco de recorrência",
+      "html": "<p>A alta depende da recuperação e da avaliação da causa da febre. Oriente que pode haver recorrência. Antitérmicos podem aliviar desconforto, mas não previnem de forma confiável novas crises febris. Explique os critérios de retorno e como acionar ajuda.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional. Revisão clínica independente pendente.",
+  "references": [
+    {
+      "title": "Royal Children’s Hospital — Diretriz de convulsão febril",
+      "url": "https://www.rch.org.au/clinicalguide/guideline_index/Febrile_seizure/"
+    },
+    {
+      "title": "Andrea Makssoudian — Convulsão febril",
+      "url": "https://drive.google.com/file/d/1CPUNgglIh01PBvH_0DYbhrLNO4W5OGSF/view"
+    }
+  ],
+  "case": null,
+  "flashcards": [],
+  "questions": [],
+  "provenance": {
+    "origin": "Expansão editorial por especialidade.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-05",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "Royal Children’s Hospital — Diretriz de convulsão febril",
+        "url": "https://www.rch.org.au/clinicalguide/guideline_index/Febrile_seizure/",
+        "scope": "Conferência dos critérios, conceitos e abordagem apresentados no capítulo."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "driveFileId": "1CPUNgglIh01PBvH_0DYbhrLNO4W5OGSF",
+        "title": "Andrea Makssoudian — Convulsão febril",
+        "url": "https://drive.google.com/file/d/1CPUNgglIh01PBvH_0DYbhrLNO4W5OGSF/view",
+        "scope": "Trecho sobre apresentação generalizada, duração, recorrência e recuperação após crise febril.",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}
