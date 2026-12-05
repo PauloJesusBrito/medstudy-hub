@@ -1,0 +1,147 @@
+{
+  "schemaVersion": 1,
+  "id": "saude-do-idoso-funcionalidade-e-quedas",
+  "legacyIndex": null,
+  "area": "Medicina Preventiva e APS",
+  "specialty": "Saúde da Pessoa Idosa",
+  "title": "Saúde da pessoa idosa: funcionalidade, fragilidade e quedas",
+  "subtitle": "Avaliação multidimensional e plano de cuidado na APS",
+  "summary": [
+    [
+      "Diferencie independência de autonomia",
+      "Autonomia é participar das decisões; independência é realizar atividades sem ajuda. Uma pessoa pode precisar de apoio para tomar banho e seguir plenamente capaz de decidir sobre seu cuidado. Pergunte por autocuidado, tarefas instrumentais, mobilidade, visão, audição, cognição, humor e apoio social."
+    ],
+    [
+      "Rastreie vulnerabilidade sem rotular pela idade",
+      "O IVCF-20 ajuda a identificar risco clínico-funcional e organizar próximos passos no SUS, sem substituir avaliação multidimensional. Perda de atividades, alteração da marcha, internações e quedas recentes merecem revisão; sintomas novos não devem ser atribuídos automaticamente à idade."
+    ],
+    [
+      "Queda pede investigação da causa e do risco futuro",
+      "Reconstrua circunstâncias e sintomas anteriores, avalie necessidade de cuidado para lesões, pressão postural quando segura, marcha, calçados, ambiente e medicamentos. Inclua treino de força e equilíbrio quando apropriado, revisão compartilhada de fármacos, segurança doméstica e retorno para avaliar se as medidas funcionaram."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Diferencie independência de autonomia",
+      "html": "<p>Autonomia é participar das decisões; independência é realizar atividades sem ajuda. Uma pessoa pode precisar de apoio para tomar banho e seguir plenamente capaz de decidir sobre seu cuidado. Pergunte por autocuidado, tarefas instrumentais, mobilidade, visão, audição, cognição, humor e apoio social.</p>"
+    },
+    {
+      "title": "Rastreie vulnerabilidade sem rotular pela idade",
+      "html": "<p>O IVCF-20 ajuda a identificar risco clínico-funcional e organizar próximos passos no SUS, sem substituir avaliação multidimensional. Perda de atividades, alteração da marcha, internações e quedas recentes merecem revisão; sintomas novos não devem ser atribuídos automaticamente à idade.</p>"
+    },
+    {
+      "title": "Queda pede investigação da causa e do risco futuro",
+      "html": "<p>Reconstrua circunstâncias e sintomas anteriores, avalie necessidade de cuidado para lesões, pressão postural quando segura, marcha, calçados, ambiente e medicamentos. Inclua treino de força e equilíbrio quando apropriado, revisão compartilhada de fármacos, segurança doméstica e retorno para avaliar se as medidas funcionaram.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "Ministério da Saúde — Saúde da pessoa idosa",
+      "url": "https://www.gov.br/saude/pt-br/assuntos/saude-de-a-z/s/saude-da-pessoa-idosa"
+    },
+    {
+      "title": "Ministério da Saúde — Nota Técnica e Informativa n.º 2/2025, IVCF-20",
+      "url": "https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/estudos-e-notas-informativas/2025/nota-informativa-no-2-2025-copid-dgci-saps-ms/view"
+    },
+    {
+      "title": "Bárbara D’alegria e Giordanne Freitas — Saúde do idoso, resumo de 2022",
+      "url": "https://drive.google.com/file/d/14vh13HDSc5h2Rkd0rh-YG8cvm50L9cwQ/view"
+    }
+  ],
+  "case": {
+    "title": "Queda e sedação",
+    "presentation": "Idosa teve duas quedas após iniciar um hipnótico e relata sonolência diurna.",
+    "question": "Qual abordagem é mais útil na APS?",
+    "options": [
+      "Revisar medicações e investigar fatores clínicos e ambientais de queda",
+      "Atribuir à idade e dar alta",
+      "Orientar repouso indefinido",
+      "Suspender toda medicação de forma abrupta"
+    ],
+    "answer": 0,
+    "explanation": "A associação temporal sugere contribuição do medicamento, mas a avaliação deve reconhecer outros fatores e planejar ajustes seguros.",
+    "reference": {
+      "title": "Ministério da Saúde — Saúde da pessoa idosa",
+      "url": "https://www.gov.br/saude/pt-br/assuntos/saude-de-a-z/s/saude-da-pessoa-idosa"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "saude-do-idoso-funcionalidade-e-quedas:f001",
+      "question": "Precisar de ajuda para banho significa perder autonomia decisória?",
+      "answer": "Não. Dependência funcional e capacidade de decidir são dimensões distintas."
+    },
+    {
+      "id": "saude-do-idoso-funcionalidade-e-quedas:f002",
+      "question": "O IVCF-20 substitui avaliação multidimensional?",
+      "answer": "Não. É instrumento de rastreio e organização do cuidado, não um diagnóstico ou plano completo."
+    }
+  ],
+  "questions": [
+    {
+      "id": "saude-do-idoso-funcionalidade-e-quedas:q001",
+      "stem": "Uma mulher de 79 anos teve duas quedas em três meses, passou a pedir ajuda para organizar os remédios e iniciou um sedativo recentemente. Ela consegue participar das decisões, valoriza continuar saindo de casa e não tem traumatismo agudo no momento do atendimento.\n\nQual plano inicial é mais adequado na APS?",
+      "options": [
+        "Suspender todos os medicamentos sem conferir indicações",
+        "Orientar que permaneça no leito para evitar novas quedas",
+        "Avaliar funcionalidade, risco de quedas, medicamentos e pactuar intervenções",
+        "Considerar as quedas fisiológicas e adiar até surgir lesão"
+      ],
+      "answer": 2,
+      "explanation": "Quedas recorrentes associadas a mudança funcional pedem avaliação multidimensional e medidas pactuadas com a pessoa, incluindo revisão do sedativo.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Uma mulher de 79 anos teve duas quedas em três meses, passou a pedir ajuda para organizar os remédios e iniciou um sedativo recentemente. Ela consegue participar das decisões, valoriza continuar saindo de casa e não tem traumatismo agudo no momento do atendimento.\n\nQual plano inicial é mais adequado na APS?",
+        "options": [
+          "Suspender todos os medicamentos sem conferir indicações",
+          "Orientar que permaneça no leito para evitar novas quedas",
+          "Avaliar funcionalidade, risco de quedas, medicamentos e pactuar intervenções",
+          "Considerar as quedas fisiológicas e adiar até surgir lesão"
+        ],
+        "answer": 2,
+        "why": [
+          "A revisão medicamentosa é necessária, mas suspender tudo sem avaliar indicação, risco de abstinência e prioridades pode causar novos danos.",
+          "O repouso sem indicação favorece perda funcional e não trata causas de queda, além de contrariar o objetivo de manter autonomia.",
+          "Quedas recorrentes associadas a mudança funcional pedem avaliação multidimensional e medidas pactuadas com a pessoa, incluindo revisão do sedativo.",
+          "Recorrência e declínio funcional são achados relevantes, não mudanças fisiológicas a serem ignoradas até que ocorra uma lesão."
+        ],
+        "key": "Use o rastreio para orientar intervenções e reavalie o efeito delas.",
+        "ref": "Ministério da Saúde — Saúde da pessoa idosa",
+        "url": "https://www.gov.br/saude/pt-br/assuntos/saude-de-a-z/s/saude-da-pessoa-idosa",
+        "checkedOn": "2026-12-05",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese própria com leitura textual dirigida do acervo e confronto com referências oficiais. Nenhum enunciado ou imagem do acervo foi importado.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-05",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "Ministério da Saúde — Saúde da pessoa idosa",
+        "url": "https://www.gov.br/saude/pt-br/assuntos/saude-de-a-z/s/saude-da-pessoa-idosa",
+        "scope": "Avaliação multidimensional, funcionalidade e organização do cuidado."
+      },
+      {
+        "title": "Ministério da Saúde — Nota Técnica e Informativa n.º 2/2025, IVCF-20",
+        "url": "https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/estudos-e-notas-informativas/2025/nota-informativa-no-2-2025-copid-dgci-saps-ms/view",
+        "scope": "Estratificação de vulnerabilidade clínico-funcional na APS."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Bárbara D’alegria e Giordanne Freitas — Saúde do idoso, resumo de 2022",
+        "url": "https://drive.google.com/file/d/14vh13HDSc5h2Rkd0rh-YG8cvm50L9cwQ/view",
+        "scope": "Leitura de funcionalidade, autonomia, quedas e polifarmácia; não inclui outros capítulos da pasta. Arquivo no grupo “19 - Saúde do idoso” da coleção “Medicina Preventiva”; não equivale à leitura integral da pasta.",
+        "driveFileId": "14vh13HDSc5h2Rkd0rh-YG8cvm50L9cwQ",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}

@@ -1,0 +1,138 @@
+{
+  "schemaVersion": 1,
+  "id": "cefaleia-sinais-de-alarme",
+  "legacyIndex": null,
+  "area": "Clínica Médica",
+  "specialty": "Neurologia",
+  "title": "Cefaleia no adulto: sinais de alarme",
+  "subtitle": "Quando investigar cefaleia secundária e quando evitar imagem de rotina",
+  "summary": [
+    [
+      "Mudança do padrão importa",
+      "Pergunte quando começou, quanto demorou para atingir intensidade máxima, se é diferente das dores habituais e quais sintomas acompanham. Registre exame neurológico, pressão e temperatura. Enxaqueca prévia não explica automaticamente uma cefaleia nova ou radicalmente diferente."
+    ],
+    [
+      "Pistas de causa secundária",
+      "Início súbito com intensidade máxima em minutos, déficit novo, rebaixamento, febre com rigidez nucal, papiledema, gestação ou puerpério com sintomas preocupantes e imunossupressão modificam a urgência. Uma cefaleia abrupta pode indicar hemorragia subaracnoidea ou outra doença vascular, mesmo sem déficit focal."
+    ],
+    [
+      "Escolha o exame pela hipótese",
+      "A suspeita de causa aguda orienta neuroimagem e investigação complementar conforme o tempo de início e o protocolo. Não peça neuroimagem apenas para tranquilizar quando o padrão é típico e estável de cefaleia primária, o exame está preservado e não há sinais de alarme. Diário pode ajudar a identificar padrão, impacto e frequência de analgésicos."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Mudança do padrão importa",
+      "html": "<p>Pergunte quando começou, quanto demorou para atingir intensidade máxima, se é diferente das dores habituais e quais sintomas acompanham. Registre exame neurológico, pressão e temperatura. Enxaqueca prévia não explica automaticamente uma cefaleia nova ou radicalmente diferente.</p>"
+    },
+    {
+      "title": "Pistas de causa secundária",
+      "html": "<p>Início súbito com intensidade máxima em minutos, déficit novo, rebaixamento, febre com rigidez nucal, papiledema, gestação ou puerpério com sintomas preocupantes e imunossupressão modificam a urgência. Uma cefaleia abrupta pode indicar hemorragia subaracnoidea ou outra doença vascular, mesmo sem déficit focal.</p>"
+    },
+    {
+      "title": "Escolha o exame pela hipótese",
+      "html": "<p>A suspeita de causa aguda orienta neuroimagem e investigação complementar conforme o tempo de início e o protocolo. Não peça neuroimagem apenas para tranquilizar quando o padrão é típico e estável de cefaleia primária, o exame está preservado e não há sinais de alarme. Diário pode ajudar a identificar padrão, impacto e frequência de analgésicos.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "NICE CG150 — Cefaleias em maiores de 12 anos",
+      "url": "https://www.nice.org.uk/guidance/cg150/chapter/Recommendations"
+    },
+    {
+      "title": "Victor Fiorini — Cefaleias, resumo de 2026",
+      "url": "https://drive.google.com/file/d/1BSuCZlv--M3sBPZvd7ecWRkIkI1h-TnG/view"
+    }
+  ],
+  "case": {
+    "title": "Dor em trovoada",
+    "presentation": "Em atividade cotidiana, um adulto desenvolve cefaleia máxima em menos de um minuto. Está alerta e sem déficit focal.",
+    "question": "Qual decisão inicial é mais segura?",
+    "options": [
+      "Investigar imediatamente causa secundária",
+      "Agendar controle em três meses",
+      "Tratar como tensional sem examinar",
+      "Aguardar recorrência para avaliar"
+    ],
+    "answer": 0,
+    "explanation": "O início abrupto é sinal de alarme mesmo com exame focal normal.",
+    "reference": {
+      "title": "NICE CG150 — Cefaleias em maiores de 12 anos",
+      "url": "https://www.nice.org.uk/guidance/cg150/chapter/Recommendations"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "cefaleia-sinais-de-alarme:f001",
+      "question": "Exame neurológico normal exclui hemorragia subaracnoidea?",
+      "answer": "Não. Tempo até o pico, contexto e outros achados continuam determinantes."
+    },
+    {
+      "id": "cefaleia-sinais-de-alarme:f002",
+      "question": "Imagem é rotineira em enxaqueca típica e estável?",
+      "answer": "Não quando a avaliação sustenta cefaleia primária e não detecta sinais de alarme."
+    }
+  ],
+  "questions": [
+    {
+      "id": "cefaleia-sinais-de-alarme:q001",
+      "stem": "Uma mulher de 38 anos com histórico de enxaqueca procura atendimento após uma cefaleia que atingiu intensidade máxima em menos de um minuto, diferente das crises anteriores. Teve vômito, mas nenhum novo déficit focal é encontrado no exame inicial, e ela se encontra plenamente alerta.\n\nQual estratégia é mais apropriada?",
+      "options": [
+        "Realizar avaliação de urgência para cefaleia secundária",
+        "Liberar porque não há déficit no exame inicial",
+        "Tratar como enxaqueca habitual sem avaliar o mecanismo",
+        "Usar um diário por um mês antes de investigar"
+      ],
+      "answer": 0,
+      "explanation": "A cefaleia em trovoada, claramente diferente do padrão habitual, exige investigação imediata para condições como hemorragia subaracnoidea ou outras causas vasculares.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Uma mulher de 38 anos com histórico de enxaqueca procura atendimento após uma cefaleia que atingiu intensidade máxima em menos de um minuto, diferente das crises anteriores. Teve vômito, mas nenhum novo déficit focal é encontrado no exame inicial, e ela se encontra plenamente alerta.\n\nQual estratégia é mais apropriada?",
+        "options": [
+          "Realizar avaliação de urgência para cefaleia secundária",
+          "Liberar porque não há déficit no exame inicial",
+          "Tratar como enxaqueca habitual sem avaliar o mecanismo",
+          "Usar um diário por um mês antes de investigar"
+        ],
+        "answer": 0,
+        "why": [
+          "A cefaleia em trovoada, claramente diferente do padrão habitual, exige investigação imediata para condições como hemorragia subaracnoidea ou outras causas vasculares.",
+          "A avaliação focal normal não neutraliza um início explosivo nem torna segura a alta antes de investigar uma causa grave.",
+          "O antecedente de enxaqueca não explica por si só uma dor de início explosivo com padrão novo e diferente.",
+          "O diário serve para caracterizar cefaleias recorrentes estáveis; não é uma alternativa à avaliação imediata de um sinal de alarme."
+        ],
+        "key": "Em cefaleia nova, o tempo até o pico pode ser mais importante que a intensidade numérica.",
+        "ref": "NICE CG150 — Cefaleias em maiores de 12 anos",
+        "url": "https://www.nice.org.uk/guidance/cg150/chapter/Recommendations",
+        "checkedOn": "2026-12-05",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese própria com leitura textual dirigida do acervo e confronto com referências oficiais. Nenhum enunciado ou imagem do acervo foi importado.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-05",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "NICE CG150 — Cefaleias em maiores de 12 anos",
+        "url": "https://www.nice.org.uk/guidance/cg150/chapter/Recommendations",
+        "scope": "Identificação de sinais de alarme e avaliação de cefaleias primárias."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Victor Fiorini — Cefaleias, resumo de 2026",
+        "url": "https://drive.google.com/file/d/1BSuCZlv--M3sBPZvd7ecWRkIkI1h-TnG/view",
+        "scope": "Leitura de classificação, sinais de alarme e quadros primários; sem importar a tabela do material. Arquivo no grupo “3. Cefaleias” da coleção “Neurologia-Extensivo”; não equivale à leitura integral da pasta.",
+        "driveFileId": "1BSuCZlv--M3sBPZvd7ecWRkIkI1h-TnG",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}

@@ -1,0 +1,147 @@
+{
+  "schemaVersion": 1,
+  "id": "crescimento-infantil",
+  "legacyIndex": null,
+  "area": "Pediatria",
+  "specialty": "Puericultura",
+  "title": "Crescimento infantil: medidas, curvas e sinais de alerta",
+  "subtitle": "Trajetória longitudinal, velocidade de crescimento e ação na APS",
+  "summary": [
+    [
+      "Antes de interpretar, confira as medidas",
+      "Registre idade e técnica; use comprimento deitado nos menores de dois anos e estatura em pé posteriormente. Plote os dados na curva correspondente ao sexo, à idade e ao índice. Confira discrepâncias com nova medida padronizada em vez de interpretar diferenças possivelmente instrumentais como mudança biológica."
+    ],
+    [
+      "O que pesa mais: ponto ou tendência?",
+      "Valor abaixo de −2 escores Z chama atenção, mas a investigação depende de trajetória, idade, estaturas parentais, história perinatal e puberdade. Uma criança ainda acima desse limiar pode ter desaceleração relevante. Compare medidas confiáveis em intervalo apropriado e calcule velocidade com datas verificadas."
+    ],
+    [
+      "Investigue o contexto e combine retorno",
+      "Pergunte por alimentação, sintomas gastrointestinais, doenças crônicas, uso de medicamentos e condições familiares. Avalie peso e estatura juntos, desenvolvimento e exame físico. Desaceleração persistente ou sinais sistêmicos justificam investigação dirigida e eventual encaminhamento; um único ponto sem documentação prévia não autoriza diagnóstico etiológico."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Antes de interpretar, confira as medidas",
+      "html": "<p>Registre idade e técnica; use comprimento deitado nos menores de dois anos e estatura em pé posteriormente. Plote os dados na curva correspondente ao sexo, à idade e ao índice. Confira discrepâncias com nova medida padronizada em vez de interpretar diferenças possivelmente instrumentais como mudança biológica.</p>"
+    },
+    {
+      "title": "O que pesa mais: ponto ou tendência?",
+      "html": "<p>Valor abaixo de −2 escores Z chama atenção, mas a investigação depende de trajetória, idade, estaturas parentais, história perinatal e puberdade. Uma criança ainda acima desse limiar pode ter desaceleração relevante. Compare medidas confiáveis em intervalo apropriado e calcule velocidade com datas verificadas.</p>"
+    },
+    {
+      "title": "Investigue o contexto e combine retorno",
+      "html": "<p>Pergunte por alimentação, sintomas gastrointestinais, doenças crônicas, uso de medicamentos e condições familiares. Avalie peso e estatura juntos, desenvolvimento e exame físico. Desaceleração persistente ou sinais sistêmicos justificam investigação dirigida e eventual encaminhamento; um único ponto sem documentação prévia não autoriza diagnóstico etiológico.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "Ministério da Saúde — Caderneta da Criança",
+      "url": "https://www.gov.br/saude/pt-br/assuntos/saude-de-a-z/s/saude-da-crianca/caderneta"
+    },
+    {
+      "title": "OMS — Estatura por idade de 5 a 19 anos",
+      "url": "https://www.who.int/tools/growth-reference-data-for-5to19-years/indicators/height-for-age"
+    },
+    {
+      "title": "Andrea Makssoudian — Crescimento, resumo de 2023",
+      "url": "https://drive.google.com/file/d/1GBXxb-i5bVCUZmOwPgNa7xwlpLeKXU0m/view"
+    }
+  ],
+  "case": {
+    "title": "Dois registros discordantes",
+    "presentation": "Dois serviços mediram a criança na mesma semana e anotaram estaturas discrepantes, sem alteração clínica.",
+    "question": "Qual o primeiro passo?",
+    "options": [
+      "Repetir com técnica padronizada e checar as datas",
+      "Diagnosticar déficit de GH",
+      "Ignorar o acompanhamento",
+      "Iniciar suplementação sem avaliação"
+    ],
+    "answer": 0,
+    "explanation": "Medidas inconsistentes não permitem calcular velocidade confiável nem definir causa.",
+    "reference": {
+      "title": "Ministério da Saúde — Caderneta da Criança",
+      "url": "https://www.gov.br/saude/pt-br/assuntos/saude-de-a-z/s/saude-da-crianca/caderneta"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "crescimento-infantil:f001",
+      "question": "Por que uma estatura ainda na faixa esperada pode preocupar?",
+      "answer": "Porque desaceleração sustentada da trajetória pode anteceder a queda abaixo de −2 escores Z."
+    },
+    {
+      "id": "crescimento-infantil:f002",
+      "question": "O que conferir antes de calcular velocidade de crescimento?",
+      "answer": "A técnica, a qualidade da medida, a idade, o intervalo e a curva utilizada."
+    }
+  ],
+  "questions": [
+    {
+      "id": "crescimento-infantil:q001",
+      "stem": "Um menino de oito anos tem três medidas confiáveis de estatura registradas ao longo de 18 meses. Ainda está acima de −2 escores Z, mas desceu progressivamente na curva, tem baixa velocidade de crescimento e passou a referir dor abdominal persistente. A técnica de medida foi reconferida.\n\nQual é a melhor interpretação?",
+      "options": [
+        "O valor acima de −2 exclui problema",
+        "A desaceleração requer investigação dirigida, apesar do ponto ainda estar na faixa",
+        "Diagnostique baixa estatura familiar sem avaliar",
+        "Inicie hormônio do crescimento somente pela curva"
+      ],
+      "answer": 1,
+      "explanation": "Velocidade reduzida confirmada com sintomas persistentes justifica revisão clínica e investigação dirigida, sem depender de cruzar um limiar de estatura.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Um menino de oito anos tem três medidas confiáveis de estatura registradas ao longo de 18 meses. Ainda está acima de −2 escores Z, mas desceu progressivamente na curva, tem baixa velocidade de crescimento e passou a referir dor abdominal persistente. A técnica de medida foi reconferida.\n\nQual é a melhor interpretação?",
+        "options": [
+          "O valor acima de −2 exclui problema",
+          "A desaceleração requer investigação dirigida, apesar do ponto ainda estar na faixa",
+          "Diagnostique baixa estatura familiar sem avaliar",
+          "Inicie hormônio do crescimento somente pela curva"
+        ],
+        "answer": 1,
+        "why": [
+          "Um ponto ainda acima de −2 escores Z não exclui desaceleração, que se revela pela comparação longitudinal das medidas confiáveis.",
+          "Velocidade reduzida confirmada com sintomas persistentes justifica revisão clínica e investigação dirigida, sem depender de cruzar um limiar de estatura.",
+          "Baixa estatura familiar não pode ser presumida diante de desaceleração progressiva com sintomas; depende de trajetória e avaliação do contexto familiar.",
+          "A curva não identifica sozinha a etiologia nem constitui indicação de hormônio, que depende da investigação e de critérios específicos."
+        ],
+        "key": "Trajetória e história clínica têm prioridade sobre o ponto isolado no gráfico.",
+        "ref": "Ministério da Saúde — Caderneta da Criança",
+        "url": "https://www.gov.br/saude/pt-br/assuntos/saude-de-a-z/s/saude-da-crianca/caderneta",
+        "checkedOn": "2026-12-05",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese própria com leitura textual dirigida do acervo e confronto com referências oficiais. Nenhum enunciado ou imagem do acervo foi importado.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-05",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "Ministério da Saúde — Caderneta da Criança",
+        "url": "https://www.gov.br/saude/pt-br/assuntos/saude-de-a-z/s/saude-da-crianca/caderneta",
+        "scope": "Acompanhamento longitudinal e identificação de desvios."
+      },
+      {
+        "title": "OMS — Estatura por idade de 5 a 19 anos",
+        "url": "https://www.who.int/tools/growth-reference-data-for-5to19-years/indicators/height-for-age",
+        "scope": "Referência para estatura por sexo e idade."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Andrea Makssoudian — Crescimento, resumo de 2023",
+        "url": "https://drive.google.com/file/d/1GBXxb-i5bVCUZmOwPgNa7xwlpLeKXU0m/view",
+        "scope": "Leitura dirigida de antropometria, curvas, escores e velocidade; não reproduz tabelas ou regras absolutas. Arquivo no grupo “8. Crescimento” da coleção “Pediatria - Extensivo”; não equivale à leitura integral da pasta.",
+        "driveFileId": "1GBXxb-i5bVCUZmOwPgNa7xwlpLeKXU0m",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}

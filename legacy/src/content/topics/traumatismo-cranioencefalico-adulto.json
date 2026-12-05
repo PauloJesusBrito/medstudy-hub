@@ -1,0 +1,138 @@
+{
+  "schemaVersion": 1,
+  "id": "traumatismo-cranioencefalico-adulto",
+  "legacyIndex": null,
+  "area": "Urgência e Emergência",
+  "specialty": "Trauma",
+  "title": "Traumatismo cranioencefálico no adulto",
+  "subtitle": "Estabilização, indicações de TC e reavaliação neurológica",
+  "summary": [
+    [
+      "Estabilização antes do rótulo",
+      "Proteja via aérea e coluna quando indicado, evite hipóxia e hipotensão e avalie Glasgow por componentes e pupilas de forma seriada. Registre o horário e fatores que podem alterar o exame, sem atribuir rebaixamento a álcool ou sedação até considerar lesões graves."
+    ],
+    [
+      "Quando a TC muda a urgência",
+      "Déficit focal, convulsão pós-trauma, sinais de fratura craniana, vômitos repetidos ou Glasgow persistentemente reduzido exigem atenção urgente e podem indicar TC sem contraste conforme critérios locais. Glasgow inicialmente normal não exclui hemorragia. Anticoagulantes e determinados antiagregantes mudam o limiar de investigação, mesmo sem outros critérios."
+    ],
+    [
+      "Alta não termina na imagem",
+      "Uma TC sem lesão não encerra o caso se há piora do exame ou impossibilidade de observação segura. Reavalie cognição, sintomas, outras lesões, medicações e se alguém poderá observar a pessoa após alta. Oriente retorno imediato se houver piora da dor, vômitos repetidos, sonolência anormal, convulsão ou déficit."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Estabilização antes do rótulo",
+      "html": "<p>Proteja via aérea e coluna quando indicado, evite hipóxia e hipotensão e avalie Glasgow por componentes e pupilas de forma seriada. Registre o horário e fatores que podem alterar o exame, sem atribuir rebaixamento a álcool ou sedação até considerar lesões graves.</p>"
+    },
+    {
+      "title": "Quando a TC muda a urgência",
+      "html": "<p>Déficit focal, convulsão pós-trauma, sinais de fratura craniana, vômitos repetidos ou Glasgow persistentemente reduzido exigem atenção urgente e podem indicar TC sem contraste conforme critérios locais. Glasgow inicialmente normal não exclui hemorragia. Anticoagulantes e determinados antiagregantes mudam o limiar de investigação, mesmo sem outros critérios.</p>"
+    },
+    {
+      "title": "Alta não termina na imagem",
+      "html": "<p>Uma TC sem lesão não encerra o caso se há piora do exame ou impossibilidade de observação segura. Reavalie cognição, sintomas, outras lesões, medicações e se alguém poderá observar a pessoa após alta. Oriente retorno imediato se houver piora da dor, vômitos repetidos, sonolência anormal, convulsão ou déficit.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "NICE NG232 — Trauma craniano: avaliação e manejo inicial",
+      "url": "https://www.nice.org.uk/guidance/ng232/chapter/recommendations"
+    },
+    {
+      "title": "Conrado Borges — Traumatismo cranioencefálico, resumo de 2022",
+      "url": "https://drive.google.com/file/d/1gJ3fp_wvm7Vy8JOCHDnT5Ry18cfny17Y/view"
+    }
+  ],
+  "case": {
+    "title": "Piora na observação",
+    "presentation": "Homem com trauma contuso de crânio fica progressivamente sonolento e desenvolve anisocoria nova.",
+    "question": "Qual é a prioridade?",
+    "options": [
+      "Reavaliar ABC e Glasgow e acionar investigação e equipe de urgência",
+      "Aguardar consulta de rotina",
+      "Liberar porque estava lúcido na chegada",
+      "Controlar dor sem reexaminar"
+    ],
+    "answer": 0,
+    "explanation": "Deterioração com alteração pupilar exige estabilização e investigação imediata.",
+    "reference": {
+      "title": "NICE NG232 — Trauma craniano: avaliação e manejo inicial",
+      "url": "https://www.nice.org.uk/guidance/ng232/chapter/recommendations"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "traumatismo-cranioencefalico-adulto:f001",
+      "question": "Qual é o primeiro exame na suspeita de hemorragia intracraniana traumática?",
+      "answer": "Em geral TC de crânio sem contraste após estabilização, de acordo com o fluxo de urgência."
+    },
+    {
+      "id": "traumatismo-cranioencefalico-adulto:f002",
+      "question": "O exame neurológico deve ficar restrito à admissão?",
+      "answer": "Não. Tendência do Glasgow e pupilas pode revelar deterioração antes de outros sinais."
+    }
+  ],
+  "questions": [
+    {
+      "id": "traumatismo-cranioencefalico-adulto:q001",
+      "stem": "Um adulto chega com Glasgow 15 após queda de bicicleta. Durante observação, vomita repetidas vezes e torna-se confuso, com nova fraqueza em um braço. Não havia relato de uso de sedativos, e a pressão e a oxigenação estão adequadas no momento da reavaliação.\n\nQual conduta é mais apropriada?",
+      "options": [
+        "Manter o plano de alta baseado no Glasgow inicial",
+        "Solicitar EEG ambulatorial antes da imagem",
+        "Reavaliar emergencialmente e obter TC de crânio sem contraste",
+        "Atribuir força reduzida a dor até o dia seguinte"
+      ],
+      "answer": 2,
+      "explanation": "Deterioração neurológica e déficit focal após trauma justificam reavaliação urgente e TC de crânio, sem atrasar estabilização ou acionamento da equipe.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Um adulto chega com Glasgow 15 após queda de bicicleta. Durante observação, vomita repetidas vezes e torna-se confuso, com nova fraqueza em um braço. Não havia relato de uso de sedativos, e a pressão e a oxigenação estão adequadas no momento da reavaliação.\n\nQual conduta é mais apropriada?",
+        "options": [
+          "Manter o plano de alta baseado no Glasgow inicial",
+          "Solicitar EEG ambulatorial antes da imagem",
+          "Reavaliar emergencialmente e obter TC de crânio sem contraste",
+          "Atribuir força reduzida a dor até o dia seguinte"
+        ],
+        "answer": 2,
+        "why": [
+          "A normalidade na admissão não se sobrepõe à deterioração posterior, que exige nova avaliação e investigação imediata de lesão intracraniana.",
+          "Um EEG ambulatorial não é o exame inicial para a hipótese principal diante de déficit novo e rebaixamento após trauma.",
+          "Deterioração neurológica e déficit focal após trauma justificam reavaliação urgente e TC de crânio, sem atrasar estabilização ou acionamento da equipe.",
+          "Um déficit focal novo é sinal de alerta; atribuí-lo à dor sem avaliação atrasaria a investigação de possível hemorragia."
+        ],
+        "key": "A evolução neurológica vale mais que a fotografia da admissão.",
+        "ref": "NICE NG232 — Trauma craniano: avaliação e manejo inicial",
+        "url": "https://www.nice.org.uk/guidance/ng232/chapter/recommendations",
+        "checkedOn": "2026-12-05",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese própria com leitura textual dirigida do acervo e confronto com referências oficiais. Nenhum enunciado ou imagem do acervo foi importado.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-05",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "NICE NG232 — Trauma craniano: avaliação e manejo inicial",
+        "url": "https://www.nice.org.uk/guidance/ng232/chapter/recommendations",
+        "scope": "Estabilização, critérios para TC e observação; usar fluxo local."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Conrado Borges — Traumatismo cranioencefálico, resumo de 2022",
+        "url": "https://drive.google.com/file/d/1gJ3fp_wvm7Vy8JOCHDnT5Ry18cfny17Y/view",
+        "scope": "Leitura das seções de gravidade, TC e lesões intracranianas; critérios de imagem conferidos separadamente. Arquivo no grupo “9. Traumatismo Cranioencefálico” da coleção “Neurologia-Extensivo”; não equivale à leitura integral da pasta.",
+        "driveFileId": "1gJ3fp_wvm7Vy8JOCHDnT5Ry18cfny17Y",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}

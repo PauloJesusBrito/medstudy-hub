@@ -1,0 +1,147 @@
+{
+  "schemaVersion": 1,
+  "id": "endometriose",
+  "legacyIndex": null,
+  "area": "Ginecologia e Obstetrícia",
+  "specialty": "Ginecologia",
+  "title": "Endometriose: suspeita, investigação e manejo",
+  "subtitle": "Dor cíclica, imagem inicial e decisão compartilhada",
+  "summary": [
+    [
+      "O padrão menstrual orienta a suspeita",
+      "Dismenorreia que impede atividades, dor pélvica persistente, dispareunia profunda, dor evacuatória cíclica ou infertilidade sustentam suspeita. Exame físico normal não exclui. Investigue causas alternativas, sinais urinários ou intestinais e o impacto funcional; respeite preferências e consentimento no exame."
+    ],
+    [
+      "Ultrassom ajuda, mas não resolve tudo",
+      "Ultrassom transvaginal é útil na avaliação inicial quando apropriado e aceito. Exame normal não exclui doença superficial. Ultrassom especializado ou RM podem mapear doença profunda conforme a hipótese e disponibilidade. Laparoscopia pode ter papel em casos selecionados; não precisa ser pré-requisito universal para investigar, encaminhar ou iniciar manejo."
+    ],
+    [
+      "Separe alívio da dor de objetivos reprodutivos",
+      "Opções incluem analgesia e supressão hormonal quando não se busca gestação e não há contraindicação. Na infertilidade, a estratégia e a indicação de cirurgia mudam; hormônio para suprimir ovulação não é tratamento de fertilidade. Sintomas persistentes, endometrioma ou suspeita de doença profunda justificam considerar encaminhamento."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "O padrão menstrual orienta a suspeita",
+      "html": "<p>Dismenorreia que impede atividades, dor pélvica persistente, dispareunia profunda, dor evacuatória cíclica ou infertilidade sustentam suspeita. Exame físico normal não exclui. Investigue causas alternativas, sinais urinários ou intestinais e o impacto funcional; respeite preferências e consentimento no exame.</p>"
+    },
+    {
+      "title": "Ultrassom ajuda, mas não resolve tudo",
+      "html": "<p>Ultrassom transvaginal é útil na avaliação inicial quando apropriado e aceito. Exame normal não exclui doença superficial. Ultrassom especializado ou RM podem mapear doença profunda conforme a hipótese e disponibilidade. Laparoscopia pode ter papel em casos selecionados; não precisa ser pré-requisito universal para investigar, encaminhar ou iniciar manejo.</p>"
+    },
+    {
+      "title": "Separe alívio da dor de objetivos reprodutivos",
+      "html": "<p>Opções incluem analgesia e supressão hormonal quando não se busca gestação e não há contraindicação. Na infertilidade, a estratégia e a indicação de cirurgia mudam; hormônio para suprimir ovulação não é tratamento de fertilidade. Sintomas persistentes, endometrioma ou suspeita de doença profunda justificam considerar encaminhamento.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "Ministério da Saúde — PCDT da Endometriose",
+      "url": "https://www.gov.br/saude/pt-br/assuntos/pcdt/e/endometriose/view"
+    },
+    {
+      "title": "NICE NG73 — Endometriose: diagnóstico e manejo",
+      "url": "https://www.nice.org.uk/guidance/ng73/chapter/Recommendations"
+    },
+    {
+      "title": "Alexandre Melitto — Endometriose, resumo de 2026",
+      "url": "https://drive.google.com/file/d/1TJqoRhcHL3VnwalIy6Z5lBcOXZtXU1u3/view"
+    }
+  ],
+  "case": {
+    "title": "Ultrassom normal com dor incapacitante",
+    "presentation": "Uma mulher com dismenorreia que limita atividades e dor evacuatória cíclica tem exame de imagem inicial normal.",
+    "question": "Qual é a interpretação?",
+    "options": [
+      "O exame não exclui endometriose",
+      "A doença está excluída",
+      "É obrigatório operar de imediato",
+      "O diagnóstico está confirmado pelo ultrassom"
+    ],
+    "answer": 0,
+    "explanation": "O quadro pode persistir apesar da imagem normal, particularmente na doença superficial; o cuidado é guiado pelos sintomas.",
+    "reference": {
+      "title": "Ministério da Saúde — PCDT da Endometriose",
+      "url": "https://www.gov.br/saude/pt-br/assuntos/pcdt/e/endometriose/view"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "endometriose:f001",
+      "question": "Ultrassom transvaginal normal exclui endometriose?",
+      "answer": "Não. Lesões superficiais podem não ser identificadas na imagem."
+    },
+    {
+      "id": "endometriose:f002",
+      "question": "Supressão hormonal melhora chance de gravidez espontânea enquanto usada?",
+      "answer": "Não. Se a prioridade é concepção, avalie infertilidade e opções individualizadas."
+    }
+  ],
+  "questions": [
+    {
+      "id": "endometriose:q001",
+      "stem": "Uma mulher de 29 anos relata dismenorreia que a faz faltar ao trabalho, dispareunia profunda e dor evacuatória cíclica. O ultrassom transvaginal de rotina não mostrou lesões. Está clinicamente estável, não deseja engravidar agora e não tem sinal de urgência.\n\nQual é a conduta inicial mais coerente?",
+      "options": [
+        "Descartar endometriose com base no ultrassom",
+        "Considerar persistência da suspeita e discutir manejo e encaminhamento conforme impacto",
+        "Suspender toda investigação até surgir infertilidade",
+        "Exigir confirmação cirúrgica antes de oferecer qualquer cuidado"
+      ],
+      "answer": 1,
+      "explanation": "História e impacto fundamentam manejo compartilhado e eventual encaminhamento mesmo com ultrassom normal, considerando preferências e objetivos reprodutivos informados.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Uma mulher de 29 anos relata dismenorreia que a faz faltar ao trabalho, dispareunia profunda e dor evacuatória cíclica. O ultrassom transvaginal de rotina não mostrou lesões. Está clinicamente estável, não deseja engravidar agora e não tem sinal de urgência.\n\nQual é a conduta inicial mais coerente?",
+        "options": [
+          "Descartar endometriose com base no ultrassom",
+          "Considerar persistência da suspeita e discutir manejo e encaminhamento conforme impacto",
+          "Suspender toda investigação até surgir infertilidade",
+          "Exigir confirmação cirúrgica antes de oferecer qualquer cuidado"
+        ],
+        "answer": 1,
+        "why": [
+          "Imagem normal não exclui endometriose, especialmente nas formas superficiais, e não explica por si só a dor com impacto funcional.",
+          "História e impacto fundamentam manejo compartilhado e eventual encaminhamento mesmo com ultrassom normal, considerando preferências e objetivos reprodutivos informados.",
+          "Infertilidade é uma apresentação possível, não requisito para investigação ou atenção aos sintomas incapacitantes já presentes no cotidiano da paciente.",
+          "Confirmação cirúrgica não é exigida universalmente para tratar sintomas e encaminhar; indicação depende de avaliação individual e preferências."
+        ],
+        "key": "Use imagem e sintomas juntos; não transforme exame normal em veto ao cuidado.",
+        "ref": "Ministério da Saúde — PCDT da Endometriose",
+        "url": "https://www.gov.br/saude/pt-br/assuntos/pcdt/e/endometriose/view",
+        "checkedOn": "2026-12-05",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese própria com leitura textual dirigida do acervo e confronto com referências oficiais. Nenhum enunciado ou imagem do acervo foi importado.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-05",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "Ministério da Saúde — PCDT da Endometriose",
+        "url": "https://www.gov.br/saude/pt-br/assuntos/pcdt/e/endometriose/view",
+        "scope": "Diagnóstico e opções terapêuticas no SUS."
+      },
+      {
+        "title": "NICE NG73 — Endometriose: diagnóstico e manejo",
+        "url": "https://www.nice.org.uk/guidance/ng73/chapter/Recommendations",
+        "scope": "Ultrassom, encaminhamento, tratamento e planejamento reprodutivo."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Alexandre Melitto — Endometriose, resumo de 2026",
+        "url": "https://drive.google.com/file/d/1TJqoRhcHL3VnwalIy6Z5lBcOXZtXU1u3/view",
+        "scope": "Seções de manifestações, imagem e tratamento; a decisão de não exigir laparoscopia inicial foi confrontada com a diretriz. Arquivo no grupo “05. Endometriose” da coleção “Ginecologia - Extensivo”; não equivale à leitura integral da pasta.",
+        "driveFileId": "1TJqoRhcHL3VnwalIy6Z5lBcOXZtXU1u3",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}

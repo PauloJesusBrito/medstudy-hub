@@ -1,0 +1,147 @@
+{
+  "schemaVersion": 1,
+  "id": "queimaduras-avaliacao-inicial",
+  "legacyIndex": null,
+  "area": "Urgência e Emergência",
+  "specialty": "Trauma",
+  "title": "Queimaduras: avaliação inicial e encaminhamento",
+  "subtitle": "Profundidade, superfície queimada e lesão inalatória",
+  "summary": [
+    [
+      "Primeiro avalie ameaças à vida",
+      "Interrompa a exposição com segurança e avalie via aérea, respiração e circulação. Incêndio em ambiente fechado, rouquidão progressiva, estridor ou alterações respiratórias aumentam a preocupação com lesão inalatória. O oxímetro convencional pode ser falsamente tranquilizador na exposição a monóxido de carbono."
+    ],
+    [
+      "Área e profundidade são perguntas diferentes",
+      "Eritema superficial sem perda de epiderme não conta na superfície de queimaduras usada para decisões de reposição. Lesões de espessura parcial ou total entram na estimativa. Use método adequado à idade, como Lund-Browder quando disponível, e descreva face, mãos, pés, períneo, articulações e circunferência. Profundidade pode evoluir nas primeiras horas."
+    ],
+    [
+      "Cuidados e destino",
+      "Em queimadura térmica recente, resfrie localmente com água corrente fresca, sem gelo, sem provocar hipotermia e sem atrasar o atendimento. Não remova tecidos aderidos nem aplique produtos caseiros. Cubra e organize analgesia, tétano conforme indicação e avaliação especializada quando houver profundidade importante, área extensa, lesão inalatória ou localização de risco."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Primeiro avalie ameaças à vida",
+      "html": "<p>Interrompa a exposição com segurança e avalie via aérea, respiração e circulação. Incêndio em ambiente fechado, rouquidão progressiva, estridor ou alterações respiratórias aumentam a preocupação com lesão inalatória. O oxímetro convencional pode ser falsamente tranquilizador na exposição a monóxido de carbono.</p>"
+    },
+    {
+      "title": "Área e profundidade são perguntas diferentes",
+      "html": "<p>Eritema superficial sem perda de epiderme não conta na superfície de queimaduras usada para decisões de reposição. Lesões de espessura parcial ou total entram na estimativa. Use método adequado à idade, como Lund-Browder quando disponível, e descreva face, mãos, pés, períneo, articulações e circunferência. Profundidade pode evoluir nas primeiras horas.</p>"
+    },
+    {
+      "title": "Cuidados e destino",
+      "html": "<p>Em queimadura térmica recente, resfrie localmente com água corrente fresca, sem gelo, sem provocar hipotermia e sem atrasar o atendimento. Não remova tecidos aderidos nem aplique produtos caseiros. Cubra e organize analgesia, tétano conforme indicação e avaliação especializada quando houver profundidade importante, área extensa, lesão inalatória ou localização de risco.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "American Burn Association — Critérios de encaminhamento ao centro de queimados",
+      "url": "https://www.ameriburn.org/burn-care-team/resources/guidelines-for-burn-patient-referral"
+    },
+    {
+      "title": "Ministério da Saúde — Queimaduras: primeiros cuidados",
+      "url": "https://bvsms.saude.gov.br/queimaduras/"
+    },
+    {
+      "title": "Antonio Rivas — Queimaduras e trauma elétrico, resumo de 2026",
+      "url": "https://drive.google.com/file/d/1VczV2UtiX5JubmG41vh6VYbdPw7iLGQN/view"
+    }
+  ],
+  "case": {
+    "title": "Sinais respiratórios após incêndio",
+    "presentation": "Pessoa retirada de ambiente fechado tem lesões faciais, voz progressivamente rouca e tosse; a oximetria mostra 98%.",
+    "question": "Qual decisão tem prioridade?",
+    "options": [
+      "Avaliação e suporte emergencial da via aérea",
+      "Esperar queda de saturação para agir",
+      "Calcular superfície antes de avaliar respiração",
+      "Aplicar gelo na face e liberar"
+    ],
+    "answer": 0,
+    "explanation": "Possível lesão inalatória exige atendimento imediato; oximetria não exclui toxicidade por monóxido.",
+    "reference": {
+      "title": "American Burn Association — Critérios de encaminhamento ao centro de queimados",
+      "url": "https://www.ameriburn.org/burn-care-team/resources/guidelines-for-burn-patient-referral"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "queimaduras-avaliacao-inicial:f001",
+      "question": "Eritema superficial isolado entra no cálculo de superfície para reposição?",
+      "answer": "Não. Contam as áreas de espessura parcial ou total."
+    },
+    {
+      "id": "queimaduras-avaliacao-inicial:f002",
+      "question": "O que torna importante uma queimadura pequena na mão?",
+      "answer": "Pode ameaçar a função e demandar avaliação especializada, sobretudo quando profunda ou comprometendo articulações."
+    }
+  ],
+  "questions": [
+    {
+      "id": "queimaduras-avaliacao-inicial:q001",
+      "stem": "Um adulto sai de um incêndio em cômodo fechado com queimaduras aparentemente pequenas na face. Tem rouquidão progressiva e dificuldade para respirar, embora o oxímetro de pulso indique saturação de 98%. A equipe está definindo a prioridade antes de estimar a superfície queimada.\n\nQual prioridade é adequada?",
+      "options": [
+        "Avaliar e proteger a via aérea no atendimento emergencial",
+        "Liberar pela pequena superfície queimada",
+        "Excluir intoxicação por monóxido com a oximetria normal",
+        "Aplicar gelo antes de avaliar o desconforto respiratório"
+      ],
+      "answer": 0,
+      "explanation": "A exposição em ambiente fechado e os sinais respiratórios sugerem lesão inalatória e exigem abordagem urgente da via aérea por equipe treinada.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Um adulto sai de um incêndio em cômodo fechado com queimaduras aparentemente pequenas na face. Tem rouquidão progressiva e dificuldade para respirar, embora o oxímetro de pulso indique saturação de 98%. A equipe está definindo a prioridade antes de estimar a superfície queimada.\n\nQual prioridade é adequada?",
+        "options": [
+          "Avaliar e proteger a via aérea no atendimento emergencial",
+          "Liberar pela pequena superfície queimada",
+          "Excluir intoxicação por monóxido com a oximetria normal",
+          "Aplicar gelo antes de avaliar o desconforto respiratório"
+        ],
+        "answer": 0,
+        "why": [
+          "A exposição em ambiente fechado e os sinais respiratórios sugerem lesão inalatória e exigem abordagem urgente da via aérea por equipe treinada.",
+          "Área cutânea pequena não exclui lesão inalatória ou intoxicação e não é justificativa para alta quando há sintomas respiratórios.",
+          "A oximetria convencional pode não distinguir carboxi-hemoglobina adequadamente, de modo que saturação normal não exclui exposição clinicamente importante ao monóxido.",
+          "Gelo pode agravar a lesão e não aborda o risco imediato de comprometimento progressivo da via aérea nessa situação."
+        ],
+        "key": "Nos primeiros minutos, a ameaça respiratória tem prioridade sobre a estimativa cutânea.",
+        "ref": "American Burn Association — Critérios de encaminhamento ao centro de queimados",
+        "url": "https://www.ameriburn.org/burn-care-team/resources/guidelines-for-burn-patient-referral",
+        "checkedOn": "2026-12-05",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese própria com leitura textual dirigida do acervo e confronto com referências oficiais. Nenhum enunciado ou imagem do acervo foi importado.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-05",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "American Burn Association — Critérios de encaminhamento ao centro de queimados",
+        "url": "https://www.ameriburn.org/burn-care-team/resources/guidelines-for-burn-patient-referral",
+        "scope": "Área, profundidade, lesão inalatória e localização de risco."
+      },
+      {
+        "title": "Ministério da Saúde — Queimaduras: primeiros cuidados",
+        "url": "https://bvsms.saude.gov.br/queimaduras/",
+        "scope": "Medidas iniciais e procura de atendimento."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Antonio Rivas — Queimaduras e trauma elétrico, resumo de 2026",
+        "url": "https://drive.google.com/file/d/1VczV2UtiX5JubmG41vh6VYbdPw7iLGQN/view",
+        "scope": "Leitura de profundidade, avaliação respiratória e cálculo de superfície; sem importar fórmulas de reposição ou trauma elétrico. Arquivo no grupo “7. Queimaduras e Trauma Elétrico” da coleção “Cirurgia - Extensivo”; não equivale à leitura integral da pasta.",
+        "driveFileId": "1VczV2UtiX5JubmG41vh6VYbdPw7iLGQN",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}
