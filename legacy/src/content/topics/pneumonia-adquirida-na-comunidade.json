@@ -677,6 +677,414 @@
         "ref": "NICE NG250 — Pneumonia: diagnosis and management (2025)",
         "url": "https://www.nice.org.uk/guidance/ng250/chapter/recommendations"
       }
+    },
+    {
+      "id": "pneumonia-adquirida-na-comunidade:q016",
+      "stem": "Qual dado separa o CURB65 do CRB65?",
+      "options": [
+        "Ureia sérica",
+        "Saturação periférica",
+        "Frequência respiratória",
+        "Pressão arterial"
+      ],
+      "answer": 0,
+      "explanation": "É a medida laboratorial acrescentada ao CRB65.",
+      "difficulty": "Fácil",
+      "review": "editorial",
+      "editorial": {
+        "level": "Fácil",
+        "stem": "Qual dado separa o CURB65 do CRB65?",
+        "options": [
+          "Ureia sérica",
+          "Saturação periférica",
+          "Frequência respiratória",
+          "Pressão arterial"
+        ],
+        "answer": 0,
+        "why": [
+          "É a medida laboratorial acrescentada ao CRB65.",
+          "É importante para avaliar gravidade, mas fica fora dos dois escores.",
+          "Já faz parte do CRB65.",
+          "É aferida para os dois escores."
+        ],
+        "key": "É a medida laboratorial acrescentada ao CRB65.",
+        "ref": "NICE NG250 — Pneumonia: diagnosis and management (2025)",
+        "url": "https://www.nice.org.uk/guidance/ng250/chapter/recommendations"
+      }
+    },
+    {
+      "id": "pneumonia-adquirida-na-comunidade:q017",
+      "stem": "Qual achado entra como alteração do estado mental no CRB65?",
+      "options": [
+        "Insônia habitual",
+        "Desorientação nova",
+        "Ansiedade com orientação preservada",
+        "Cefaleia sem alteração cognitiva"
+      ],
+      "answer": 1,
+      "explanation": "A mudança aguda é o achado relevante.",
+      "difficulty": "Fácil",
+      "review": "editorial",
+      "editorial": {
+        "level": "Fácil",
+        "stem": "Qual achado entra como alteração do estado mental no CRB65?",
+        "options": [
+          "Insônia habitual",
+          "Desorientação nova",
+          "Ansiedade com orientação preservada",
+          "Cefaleia sem alteração cognitiva"
+        ],
+        "answer": 1,
+        "why": [
+          "O critério avalia confusão e não a duração do sono.",
+          "A mudança aguda é o achado relevante.",
+          "Ansiedade isolada não preenche esse critério.",
+          "Cefaleia isolada fica fora do escore."
+        ],
+        "key": "A mudança aguda é o achado relevante.",
+        "ref": "NICE NG250 — Pneumonia: diagnosis and management (2025)",
+        "url": "https://www.nice.org.uk/guidance/ng250/chapter/recommendations"
+      }
+    },
+    {
+      "id": "pneumonia-adquirida-na-comunidade:q018",
+      "stem": "Qual exame ajuda a confirmar PAC em adulto que chega ao hospital?",
+      "options": [
+        "Eletrocardiograma como teste confirmatório",
+        "Hemograma como confirmação isolada",
+        "Radiografia de tórax",
+        "Espirometria de rotina"
+      ],
+      "answer": 2,
+      "explanation": "A imagem ajuda a localizar uma opacidade compatível e identificar complicações.",
+      "difficulty": "Fácil",
+      "review": "editorial",
+      "editorial": {
+        "level": "Fácil",
+        "stem": "Qual exame ajuda a confirmar PAC em adulto que chega ao hospital?",
+        "options": [
+          "Eletrocardiograma como teste confirmatório",
+          "Hemograma como confirmação isolada",
+          "Radiografia de tórax",
+          "Espirometria de rotina"
+        ],
+        "answer": 2,
+        "why": [
+          "Pode esclarecer sintomas cardíacos e não mostra infiltrado pulmonar.",
+          "Alterações leucocitárias não identificam o foco pulmonar.",
+          "A imagem ajuda a localizar uma opacidade compatível e identificar complicações.",
+          "Examina função ventilatória, sem confirmar infecção do parênquima."
+        ],
+        "key": "A imagem ajuda a localizar uma opacidade compatível e identificar complicações.",
+        "ref": "NICE NG250 — Pneumonia: diagnosis and management (2025)",
+        "url": "https://www.nice.org.uk/guidance/ng250/chapter/recommendations"
+      }
+    },
+    {
+      "id": "pneumonia-adquirida-na-comunidade:q019",
+      "stem": "Adulto de 66 anos, alerta, FR 22/min, PA 128/74 mmHg e ureia 8 mmol/L. Qual é o CURB65?",
+      "options": [
+        "1",
+        "3",
+        "4",
+        "2"
+      ],
+      "answer": 3,
+      "explanation": "Pontuam a idade e a ureia.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Adulto de 66 anos, alerta, FR 22/min, PA 128/74 mmHg e ureia 8 mmol/L. Qual é o CURB65?",
+        "options": [
+          "1",
+          "3",
+          "4",
+          "2"
+        ],
+        "answer": 3,
+        "why": [
+          "Ureia acima de 7 mmol/L também pontua.",
+          "Frequência respiratória e pressão apresentadas não pontuam.",
+          "Além dos sinais vitais apresentados, não há confusão.",
+          "Pontuam a idade e a ureia."
+        ],
+        "key": "Pontuam a idade e a ureia.",
+        "ref": "NICE NG250 — Pneumonia: diagnosis and management (2025)",
+        "url": "https://www.nice.org.uk/guidance/ng250/chapter/recommendations"
+      }
+    },
+    {
+      "id": "pneumonia-adquirida-na-comunidade:q020",
+      "stem": "Adulto estável com PAC de baixa gravidade irá para casa. Que orientação de segurança deve constar do plano?",
+      "options": [
+        "Reavaliação se houver piora ou se a melhora não começar em três dias",
+        "Aguardar o término do curso apesar de piora",
+        "Retornar apenas se a radiografia permanecer alterada",
+        "Procurar atendimento apenas se surgir febre alta"
+      ],
+      "answer": 0,
+      "explanation": "Definir quando buscar ajuda permite reconhecer evolução inesperada.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Adulto estável com PAC de baixa gravidade irá para casa. Que orientação de segurança deve constar do plano?",
+        "options": [
+          "Reavaliação se houver piora ou se a melhora não começar em três dias",
+          "Aguardar o término do curso apesar de piora",
+          "Retornar apenas se a radiografia permanecer alterada",
+          "Procurar atendimento apenas se surgir febre alta"
+        ],
+        "answer": 0,
+        "why": [
+          "Definir quando buscar ajuda permite reconhecer evolução inesperada.",
+          "Deterioração pode exigir avaliação antes do fim do tratamento.",
+          "A evolução clínica orienta o retorno sem depender de nova imagem.",
+          "Hipoxemia, aumento da dispneia ou deterioração geral também importam."
+        ],
+        "key": "Definir quando buscar ajuda permite reconhecer evolução inesperada.",
+        "ref": "NICE NG250 — Pneumonia: diagnosis and management (2025)",
+        "url": "https://www.nice.org.uk/guidance/ng250/chapter/recommendations"
+      }
+    },
+    {
+      "id": "pneumonia-adquirida-na-comunidade:q021",
+      "stem": "Adulto com PAC de baixa gravidade, estável, sem fatores adicionais e com boa ingestão. Qual plano de coleta é compatível com a NICE?",
+      "options": [
+        "Exigir pesquisa de antígeno urinário para toda alta",
+        "Dispensar a investigação microbiológica de rotina",
+        "Exigir hemoculturas em todos",
+        "Exigir cultura de escarro antes de qualquer tratamento"
+      ],
+      "answer": 1,
+      "explanation": "Em baixa gravidade, a coleta deve ser guiada por necessidade clínica adicional.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Adulto com PAC de baixa gravidade, estável, sem fatores adicionais e com boa ingestão. Qual plano de coleta é compatível com a NICE?",
+        "options": [
+          "Exigir pesquisa de antígeno urinário para toda alta",
+          "Dispensar a investigação microbiológica de rotina",
+          "Exigir hemoculturas em todos",
+          "Exigir cultura de escarro antes de qualquer tratamento"
+        ],
+        "answer": 1,
+        "why": [
+          "O teste não é pré-requisito geral para manejo ambulatorial.",
+          "Em baixa gravidade, a coleta deve ser guiada por necessidade clínica adicional.",
+          "O exame é seletivo e pode ser considerado conforme gravidade e suspeita de sepse.",
+          "A coleta de rotina pode atrasar o início da terapia e não se indica nesse cenário."
+        ],
+        "key": "Em baixa gravidade, a coleta deve ser guiada por necessidade clínica adicional.",
+        "ref": "NICE NG250 — Pneumonia: diagnosis and management (2025)",
+        "url": "https://www.nice.org.uk/guidance/ng250/chapter/recommendations"
+      }
+    },
+    {
+      "id": "pneumonia-adquirida-na-comunidade:q022",
+      "stem": "Paciente de 59 anos com PAC tem ureia exatamente 7 mmol/L, FR 30/min, PA 116/72 mmHg e está orientado. Qual o CURB65?",
+      "options": [
+        "2",
+        "3",
+        "1",
+        "0"
+      ],
+      "answer": 2,
+      "explanation": "A FR já pontua em 30, enquanto a ureia precisa ultrapassar 7 mmol/L.",
+      "difficulty": "Difícil",
+      "review": "editorial",
+      "editorial": {
+        "level": "Difícil",
+        "stem": "Paciente de 59 anos com PAC tem ureia exatamente 7 mmol/L, FR 30/min, PA 116/72 mmHg e está orientado. Qual o CURB65?",
+        "options": [
+          "2",
+          "3",
+          "1",
+          "0"
+        ],
+        "answer": 2,
+        "why": [
+          "A ureia no limite de 7 mmol/L não acrescenta ponto.",
+          "Pressão, idade e estado mental não acrescentam pontos.",
+          "A FR já pontua em 30, enquanto a ureia precisa ultrapassar 7 mmol/L.",
+          "O ponto da FR vale a partir de 30/min."
+        ],
+        "key": "A FR já pontua em 30, enquanto a ureia precisa ultrapassar 7 mmol/L.",
+        "ref": "NICE NG250 — Pneumonia: diagnosis and management (2025)",
+        "url": "https://www.nice.org.uk/guidance/ng250/chapter/recommendations"
+      }
+    },
+    {
+      "id": "pneumonia-adquirida-na-comunidade:q023",
+      "stem": "Adulto em recuperação após PAC está assintomático, sem fatores de risco pulmonares conhecidos. Qual rotina de imagem após a alta segue a NICE?",
+      "options": [
+        "Repetir imagem em 48 horas para confirmar cura",
+        "Solicitar tomografia em todos os casos",
+        "Condicionar o fim do seguimento à imagem normal",
+        "Dispensar radiografia de controle rotineira"
+      ],
+      "answer": 3,
+      "explanation": "O exame é considerado seletivamente conforme risco e evolução.",
+      "difficulty": "Difícil",
+      "review": "editorial",
+      "editorial": {
+        "level": "Difícil",
+        "stem": "Adulto em recuperação após PAC está assintomático, sem fatores de risco pulmonares conhecidos. Qual rotina de imagem após a alta segue a NICE?",
+        "options": [
+          "Repetir imagem em 48 horas para confirmar cura",
+          "Solicitar tomografia em todos os casos",
+          "Condicionar o fim do seguimento à imagem normal",
+          "Dispensar radiografia de controle rotineira"
+        ],
+        "answer": 3,
+        "why": [
+          "A resolução radiográfica pode ser mais lenta que a melhora clínica.",
+          "Imagem avançada depende de indicação individual.",
+          "Nesse perfil, o seguimento se orienta pela evolução clínica.",
+          "O exame é considerado seletivamente conforme risco e evolução."
+        ],
+        "key": "O exame é considerado seletivamente conforme risco e evolução.",
+        "ref": "NICE NG250 — Pneumonia: diagnosis and management (2025)",
+        "url": "https://www.nice.org.uk/guidance/ng250/chapter/recommendations"
+      }
+    },
+    {
+      "id": "pneumonia-adquirida-na-comunidade:q024",
+      "stem": "Adulto internado por PAC moderada tem sinais compatíveis com sepse. O que muda na investigação microbiológica?",
+      "options": [
+        "Considerar hemoculturas conforme o protocolo de sepse",
+        "Dispensar hemoculturas por ser de origem comunitária",
+        "Trocar hemoculturas por espirometria",
+        "Adiar a investigação até a radiografia de seguimento"
+      ],
+      "answer": 0,
+      "explanation": "A suspeita sistêmica dá utilidade à coleta dirigida.",
+      "difficulty": "Difícil",
+      "review": "editorial",
+      "editorial": {
+        "level": "Difícil",
+        "stem": "Adulto internado por PAC moderada tem sinais compatíveis com sepse. O que muda na investigação microbiológica?",
+        "options": [
+          "Considerar hemoculturas conforme o protocolo de sepse",
+          "Dispensar hemoculturas por ser de origem comunitária",
+          "Trocar hemoculturas por espirometria",
+          "Adiar a investigação até a radiografia de seguimento"
+        ],
+        "answer": 0,
+        "why": [
+          "A suspeita sistêmica dá utilidade à coleta dirigida.",
+          "A origem comunitária não exclui bacteremia.",
+          "A função pulmonar não identifica microrganismos no sangue.",
+          "A avaliação da sepse é parte da abordagem aguda."
+        ],
+        "key": "A suspeita sistêmica dá utilidade à coleta dirigida.",
+        "ref": "NICE NG250 — Pneumonia: diagnosis and management (2025)",
+        "url": "https://www.nice.org.uk/guidance/ng250/chapter/recommendations"
+      }
+    },
+    {
+      "id": "pneumonia-adquirida-na-comunidade:q025",
+      "stem": "Pessoa de 68 anos com PAC, PA 118/70, FR 25 e sem confusão tem CRB65 1. Na avaliação hospitalar, ureia de 10 mmol/L. O que muda?",
+      "options": [
+        "A ureia dispensa considerar capacidade de ingestão",
+        "O CURB65 é 2 e deve ser lido com o contexto clínico",
+        "Os dois escores ficam obrigatoriamente iguais",
+        "A idade passa a contar dois pontos"
+      ],
+      "answer": 1,
+      "explanation": "O ponto laboratorial se soma à idade e a decisão incorpora estabilidade e suporte.",
+      "difficulty": "Avançado",
+      "review": "editorial",
+      "editorial": {
+        "level": "Avançado",
+        "stem": "Pessoa de 68 anos com PAC, PA 118/70, FR 25 e sem confusão tem CRB65 1. Na avaliação hospitalar, ureia de 10 mmol/L. O que muda?",
+        "options": [
+          "A ureia dispensa considerar capacidade de ingestão",
+          "O CURB65 é 2 e deve ser lido com o contexto clínico",
+          "Os dois escores ficam obrigatoriamente iguais",
+          "A idade passa a contar dois pontos"
+        ],
+        "answer": 1,
+        "why": [
+          "O escore ajuda a estimar risco, enquanto a ingestão afeta a viabilidade do cuidado.",
+          "O ponto laboratorial se soma à idade e a decisão incorpora estabilidade e suporte.",
+          "O CURB65 agrega uma variável laboratorial ausente no CRB65.",
+          "A idade continua contribuindo um ponto."
+        ],
+        "key": "O ponto laboratorial se soma à idade e a decisão incorpora estabilidade e suporte.",
+        "ref": "NICE NG250 — Pneumonia: diagnosis and management (2025)",
+        "url": "https://www.nice.org.uk/guidance/ng250/chapter/recommendations"
+      }
+    },
+    {
+      "id": "pneumonia-adquirida-na-comunidade:q026",
+      "stem": "Após dois dias de tratamento, sai um resultado microbiológico relevante com sensibilidade conhecida. O paciente está melhor. Qual princípio se aplica?",
+      "options": [
+        "Ampliar a cobertura apenas porque houve identificação",
+        "Suspender toda terapia assim que sair a identificação",
+        "Revisar o esquema e usar espectro mais estreito quando apropriado",
+        "Manter todo esquema empírico até a alta por definição"
+      ],
+      "answer": 2,
+      "explanation": "O resultado pode permitir direcionar a cobertura considerando o quadro e a qualidade da amostra.",
+      "difficulty": "Avançado",
+      "review": "editorial",
+      "editorial": {
+        "level": "Avançado",
+        "stem": "Após dois dias de tratamento, sai um resultado microbiológico relevante com sensibilidade conhecida. O paciente está melhor. Qual princípio se aplica?",
+        "options": [
+          "Ampliar a cobertura apenas porque houve identificação",
+          "Suspender toda terapia assim que sair a identificação",
+          "Revisar o esquema e usar espectro mais estreito quando apropriado",
+          "Manter todo esquema empírico até a alta por definição"
+        ],
+        "answer": 2,
+        "why": [
+          "O isolamento de um agente sensível pode favorecer descalonamento.",
+          "A identificação direciona a escolha e não comprova cura.",
+          "O resultado pode permitir direcionar a cobertura considerando o quadro e a qualidade da amostra.",
+          "A revisão do tratamento pode evitar cobertura excessiva."
+        ],
+        "key": "O resultado pode permitir direcionar a cobertura considerando o quadro e a qualidade da amostra.",
+        "ref": "NICE NG250 — Pneumonia: diagnosis and management (2025)",
+        "url": "https://www.nice.org.uk/guidance/ng250/chapter/recommendations"
+      }
+    },
+    {
+      "id": "pneumonia-adquirida-na-comunidade:q027",
+      "stem": "Adulto internado por PAC tem saturação normal em ar ambiente, mas nas últimas 24 horas registrou FC 105/min e FR 25/min. A família pergunta sobre alta imediata. Qual abordagem se alinha à NICE?",
+      "options": [
+        "Usar a saturação normal como critério único de alta",
+        "Considerar a FR irrelevante por ser inferior a 30/min",
+        "Usar a necessidade de antibiótico oral como único critério",
+        "Reavaliar antes de considerar alta rotineira"
+      ],
+      "answer": 3,
+      "explanation": "Dois achados de instabilidade persistem mesmo com saturação normal.",
+      "difficulty": "Avançado",
+      "review": "editorial",
+      "editorial": {
+        "level": "Avançado",
+        "stem": "Adulto internado por PAC tem saturação normal em ar ambiente, mas nas últimas 24 horas registrou FC 105/min e FR 25/min. A família pergunta sobre alta imediata. Qual abordagem se alinha à NICE?",
+        "options": [
+          "Usar a saturação normal como critério único de alta",
+          "Considerar a FR irrelevante por ser inferior a 30/min",
+          "Usar a necessidade de antibiótico oral como único critério",
+          "Reavaliar antes de considerar alta rotineira"
+        ],
+        "answer": 3,
+        "why": [
+          "Estabilidade depende de múltiplos parâmetros.",
+          "O limiar de alta difere do escore inicial.",
+          "A via é apenas um elemento da decisão.",
+          "Dois achados de instabilidade persistem mesmo com saturação normal."
+        ],
+        "key": "Dois achados de instabilidade persistem mesmo com saturação normal.",
+        "ref": "NICE NG250 — Pneumonia: diagnosis and management (2025)",
+        "url": "https://www.nice.org.uk/guidance/ng250/chapter/recommendations"
+      }
     }
   ],
   "provenance": {
