@@ -85,22 +85,23 @@ function QuestionForm({ question, position, count, onAnswer, onAdvance }: {
     <form onSubmit={submit}>
       <fieldset className="answers" disabled={pending || !!grade}>
         <legend className="question-stem">{question.stem}</legend>
-        {question.options.map((option, i) => <label key={option}>
+        {question.options.map((option, i) => <label key={option} data-verdict={grade ? i === grade.answer ? 'correct' : i === choice ? 'incorrect' : undefined : undefined}>
           <input type="radio" name="answer" value={i} checked={choice === i} onChange={() => setChoice(i)} />
-          <span><b>{'ABCD'[i]}.</b> {option}</span>
+          <span><b>{'ABCD'[i]}.</b> {option}{grade && (i === grade.answer || i === choice) && <span className="answer-verdict">{i === grade.answer ? 'Correta' : 'Incorreta'}{i === choice && ' · sua resposta'}</span>}</span>
         </label>)}
       </fieldset>
       {!grade && <button className="button" disabled={choice === null || pending}>{pending ? 'Corrigindo…' : 'Conferir resposta'}</button>}
     </form>
     {error && <p role="alert" className="form-error">{error}</p>}
-    {grade && <div className="feedback" ref={status} tabIndex={-1} aria-live="polite">
-      <h2>{grade.correct ? 'Resposta correta' : `Resposta correta: ${'ABCD'[grade.answer]}`}</h2>
+    {grade && <div className="feedback" data-verdict={grade.correct ? 'correct' : 'incorrect'} ref={status} tabIndex={-1} aria-live="polite">
+      <h2>{grade.correct ? 'Resposta correta' : 'Resposta incorreta'}</h2>
+      {!grade.correct && <p>Gabarito: <strong>{'ABCD'[grade.answer]}</strong></p>}
       {grade.editorial ? <>
         <p><strong>Conceito-chave:</strong> {grade.editorial.key}</p>
         <h3>Análise das alternativas</h3>
         <ol type="A" className="option-review">{grade.editorial.why.map((reason, id) => <li key={id}>
           <strong>{question.options[id]}</strong>
-          <p className="option-verdict">{id === grade.answer ? 'Correta' : 'Incorreta'}{id === choice ? ' · sua resposta' : ''}</p>
+          <p className="option-verdict" data-verdict={id === grade.answer ? 'correct' : 'incorrect'}>{id === grade.answer ? 'Correta' : 'Incorreta'}{id === choice ? ' · sua resposta' : ''}</p>
           <p>{reason}</p>
         </li>)}</ol>
         <p>Fonte: <a href={grade.editorial.url} target="_blank" rel="noopener noreferrer">{grade.editorial.ref}</a>

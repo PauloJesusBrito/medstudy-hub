@@ -276,7 +276,8 @@ test('treino reformulado entrega quatro justificativas após responder', async (
   await expect(page.getByRole('heading', { name: 'Análise das alternativas' })).toHaveCount(0);
   await page.getByRole('radio').first().check();
   await page.getByRole('button', { name: 'Conferir resposta' }).click();
-  await expect(page.getByRole('heading', { name: 'Resposta correta: B' })).toBeVisible();
+  await expect(page.getByRole('heading', { name: 'Resposta incorreta' })).toBeVisible();
+  await expect(page.locator('.feedback')).toContainText('Gabarito: B');
   await expect(page.locator('.option-review li')).toHaveCount(4);
   await expect(page.locator('.option-review li').first()).toContainText('Febre persistente acompanhada de calafrios');
   await expect(page.locator('.option-review li').first()).toContainText('Incorreta · sua resposta');
