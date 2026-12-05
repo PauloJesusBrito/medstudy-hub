@@ -1,0 +1,151 @@
+{
+  "schemaVersion": 1,
+  "id": "desmame-ventilatorio-na-uti",
+  "legacyIndex": null,
+  "area": "Medicina Intensiva",
+  "specialty": "Ventilação mecânica",
+  "title": "Desmame ventilatório e extubação",
+  "subtitle": "Como separar prontidão, teste e proteção da via aérea",
+  "summary": [
+    [
+      "Triagem diária",
+      "Confirme melhora da causa da insuficiência respiratória, oxigenação aceitável, estabilidade circulatória e esforço espontâneo. Investigue sedação, secreções, broncoespasmo, edema e outras barreiras tratáveis."
+    ],
+    [
+      "Teste de respiração espontânea",
+      "O TRE observa a capacidade de sustentar respiração com pouca ou nenhuma assistência, conforme protocolo. A AARC aceita teste com ou sem suporte de pressão e não exige índice de respiração rápida e superficial para triagem."
+    ],
+    [
+      "Observar durante o teste",
+      "Acompanhe esforço, frequência, troca gasosa, estabilidade hemodinâmica e conforto. Evite subir a FiO₂ apenas para mascarar dessaturação durante o TRE."
+    ],
+    [
+      "Extubação é outra decisão",
+      "Após TRE bem-sucedido, avalie tosse, secreções, proteção e permeabilidade da via aérea. Um teste tolerado não garante proteção contra aspiração nem eliminação adequada de secreções."
+    ],
+    [
+      "Depois da extubação",
+      "Planeje monitorização e suporte conforme risco. Nos pacientes de alto risco, medidas preventivas podem ser apropriadas; deterioração exige reavaliação rápida e não deve mascarar necessidade de reintubação."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Triagem diária",
+      "html": "<p>Confirme melhora da causa da insuficiência respiratória, oxigenação aceitável, estabilidade circulatória e esforço espontâneo. Investigue sedação, secreções, broncoespasmo, edema e outras barreiras tratáveis.</p>"
+    },
+    {
+      "title": "Teste de respiração espontânea",
+      "html": "<p>O TRE observa a capacidade de sustentar respiração com pouca ou nenhuma assistência, conforme protocolo. A AARC aceita teste com ou sem suporte de pressão e não exige índice de respiração rápida e superficial para triagem.</p>"
+    },
+    {
+      "title": "Observar durante o teste",
+      "html": "<p>Acompanhe esforço, frequência, troca gasosa, estabilidade hemodinâmica e conforto. Evite subir a FiO₂ apenas para mascarar dessaturação durante o TRE.</p>"
+    },
+    {
+      "title": "Extubação é outra decisão",
+      "html": "<p>Após TRE bem-sucedido, avalie tosse, secreções, proteção e permeabilidade da via aérea. Um teste tolerado não garante proteção contra aspiração nem eliminação adequada de secreções.</p>"
+    },
+    {
+      "title": "Depois da extubação",
+      "html": "<p>Planeje monitorização e suporte conforme risco. Nos pacientes de alto risco, medidas preventivas podem ser apropriadas; deterioração exige reavaliação rápida e não deve mascarar necessidade de reintubação.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional. Consulte a diretriz e o protocolo institucional; revisão clínica independente pendente.",
+  "references": [
+    {
+      "title": "AARC — Teste de respiração espontânea em adultos (2024)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11285503/"
+    },
+    {
+      "title": "ATS/CHEST — Liberação da ventilação mecânica",
+      "url": "https://academic.oup.com/ajrccm/article/195/1/115/8498923"
+    }
+  ],
+  "case": {
+    "title": "Teste interrompido",
+    "presentation": "Na primeira tentativa de TRE, o paciente evolui com taquipneia intensa, diaforese e dessaturação, após vários minutos previamente estável.",
+    "question": "Como conduzir esse teste?",
+    "options": [
+      "Continuar até completar o tempo previsto",
+      "Interromper, restabelecer suporte e avaliar causas reversíveis",
+      "Extubar para reduzir ansiedade",
+      "Subir a FiO₂ até ocultar a dessaturação e registrar sucesso"
+    ],
+    "answer": 1,
+    "explanation": "Os sinais indicam intolerância. Retome suporte apropriado e avalie sobrecarga, fraqueza, broncoespasmo, sedação e outras causas antes de nova tentativa.",
+    "reference": {
+      "title": "AARC — Teste de respiração espontânea em adultos (2024)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11285503/"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "desmame-ventilatorio-na-uti:f001",
+      "question": "O índice de respiração rápida e superficial é obrigatório para iniciar TRE?",
+      "answer": "Não. A triagem clínica pode determinar prontidão sem obrigatoriedade desse índice."
+    },
+    {
+      "id": "desmame-ventilatorio-na-uti:f002",
+      "question": "Passar no TRE é suficiente para extubar?",
+      "answer": "Não. Também é preciso avaliar proteção e permeabilidade da via aérea, tosse e secreções."
+    }
+  ],
+  "questions": [
+    {
+      "id": "desmame-ventilatorio-na-uti:q001",
+      "stem": "Um homem de 68 anos está em recuperação de pneumonia grave. Tolera o teste de respiração espontânea sem dessaturação ou aumento de esforço, mas permanece sonolento, tem tosse pouco efetiva e necessita aspiração frequente de secreção espessa pelo tubo.\n\nQual decisão está mais bem justificada?",
+      "options": [
+        "Extubar apenas por ter concluído o TRE",
+        "Prolongar a sedação para repetir o TRE em repouso",
+        "Avaliar e corrigir barreiras à proteção da via aérea antes de extubar",
+        "Repetir o teste com FiO₂ maior para decidir sobre tosse"
+      ],
+      "answer": 2,
+      "explanation": "A combinação de secreção abundante, sonolência e tosse ineficaz exige avaliação adicional mesmo quando oxigenação e esforço foram suficientes no teste.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Um homem de 68 anos está em recuperação de pneumonia grave. Tolera o teste de respiração espontânea sem dessaturação ou aumento de esforço, mas permanece sonolento, tem tosse pouco efetiva e necessita aspiração frequente de secreção espessa pelo tubo.\n\nQual decisão está mais bem justificada?",
+        "options": [
+          "Extubar apenas por ter concluído o TRE",
+          "Prolongar a sedação para repetir o TRE em repouso",
+          "Avaliar e corrigir barreiras à proteção da via aérea antes de extubar",
+          "Repetir o teste com FiO₂ maior para decidir sobre tosse"
+        ],
+        "answer": 2,
+        "why": [
+          "O TRE avalia autonomia ventilatória, mas a sonolência e a tosse fraca podem comprometer a proteção e a depuração de secreções após extubação.",
+          "Aprofundar sedação sem indicação pode piorar justamente a vigília e a força de tosse necessárias para a avaliação segura de extubação.",
+          "A combinação de secreção abundante, sonolência e tosse ineficaz exige avaliação adicional mesmo quando oxigenação e esforço foram suficientes no teste.",
+          "Aumentar oxigênio pode mudar a saturação observada, mas não esclarece se o paciente protege a via aérea ou consegue eliminar secreções."
+        ],
+        "key": "Diferencie capacidade de respirar de capacidade de manter a via aérea.",
+        "ref": "AARC — Teste de respiração espontânea em adultos (2024)",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11285503/",
+        "checkedOn": "2026-12-05",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese original de diretrizes oficiais; fonte diretamente correspondente não confirmada no Drive.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-05",
+    "acervoConsultado": false,
+    "externalReview": [
+      {
+        "title": "AARC — Teste de respiração espontânea em adultos (2024)",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11285503/",
+        "scope": "Prontidão, métodos de teste e FiO₂."
+      },
+      {
+        "title": "ATS/CHEST — Liberação da ventilação mecânica",
+        "url": "https://academic.oup.com/ajrccm/article/195/1/115/8498923",
+        "scope": "Avaliação e suporte preventivo de pacientes de alto risco."
+      }
+    ],
+    "sourceCoverage": []
+  }
+}

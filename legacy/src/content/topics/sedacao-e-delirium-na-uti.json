@@ -1,0 +1,151 @@
+{
+  "schemaVersion": 1,
+  "id": "sedacao-e-delirium-na-uti",
+  "legacyIndex": null,
+  "area": "Medicina Intensiva",
+  "specialty": "Cuidados intensivos",
+  "title": "Sedação e delirium na UTI",
+  "subtitle": "Meta de sedação, rastreio e prevenção não farmacológica",
+  "summary": [
+    [
+      "Defina a meta",
+      "Avalie dor antes de aumentar o sedativo e registre um alvo individual para a Escala de Agitação e Sedação de Richmond, RASS. Quando não há indicação de sedação profunda, prefira o menor nível necessário."
+    ],
+    [
+      "Escolha e monitore",
+      "Considere ventilação, hemodinâmica, interações e a meta de despertar. A atualização PADIS considera dexmedetomidina em vez de propofol quando sedação leve ou redução de delirium é prioridade; a recomendação é condicional e não se aplica indistintamente."
+    ],
+    [
+      "Rastreie delirium",
+      "Use CAM-ICU ou ICDSC conforme treinamento e nível de vigília. Registre quando sedação profunda impede avaliação em vez de registrar um teste negativo."
+    ],
+    [
+      "Ações sem fármacos",
+      "Reoriente, preserve sono noturno, incentive mobilização apropriada, facilite uso de óculos e aparelhos auditivos e envolva a família. Investigue hipóxia, infecção, abstinência e efeitos medicamentosos."
+    ],
+    [
+      "Não trate só a escala",
+      "Um paciente mais quieto não está necessariamente melhor. Em agitação perigosa, trate causas, proteja o paciente e escolha medidas de curto prazo de acordo com o risco e o protocolo."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Defina a meta",
+      "html": "<p>Avalie dor antes de aumentar o sedativo e registre um alvo individual para a Escala de Agitação e Sedação de Richmond, RASS. Quando não há indicação de sedação profunda, prefira o menor nível necessário.</p>"
+    },
+    {
+      "title": "Escolha e monitore",
+      "html": "<p>Considere ventilação, hemodinâmica, interações e a meta de despertar. A atualização PADIS considera dexmedetomidina em vez de propofol quando sedação leve ou redução de delirium é prioridade; a recomendação é condicional e não se aplica indistintamente.</p>"
+    },
+    {
+      "title": "Rastreie delirium",
+      "html": "<p>Use CAM-ICU ou ICDSC conforme treinamento e nível de vigília. Registre quando sedação profunda impede avaliação em vez de registrar um teste negativo.</p>"
+    },
+    {
+      "title": "Ações sem fármacos",
+      "html": "<p>Reoriente, preserve sono noturno, incentive mobilização apropriada, facilite uso de óculos e aparelhos auditivos e envolva a família. Investigue hipóxia, infecção, abstinência e efeitos medicamentosos.</p>"
+    },
+    {
+      "title": "Não trate só a escala",
+      "html": "<p>Um paciente mais quieto não está necessariamente melhor. Em agitação perigosa, trate causas, proteja o paciente e escolha medidas de curto prazo de acordo com o risco e o protocolo.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional. Consulte a diretriz e o protocolo institucional; revisão clínica independente pendente.",
+  "references": [
+    {
+      "title": "SCCM — Atualização focada do PADIS (2025)",
+      "url": "https://www.sccm.org/clinical-resources/guidelines/guidelines/focused-update-padis-guideline"
+    },
+    {
+      "title": "SCCM — Diretriz PADIS",
+      "url": "https://www.sccm.org/clinical-resources/guidelines/guidelines/guidelines-for-the-prevention-and-management-of-pa"
+    }
+  ],
+  "case": {
+    "title": "Rastreio que não pôde ser feito",
+    "presentation": "Em ventilação mecânica e sob sedação profunda deliberada, o paciente não desperta à voz nem ao estímulo aplicado pela equipe.",
+    "question": "Como documentar o rastreio de delirium?",
+    "options": [
+      "CAM-ICU negativo",
+      "Delirium confirmado",
+      "Não avaliável no nível de vigília atual",
+      "Pontuação normal pela ausência de agitação"
+    ],
+    "answer": 2,
+    "explanation": "Sem vigília suficiente o teste é inaplicável. Reavalie quando a profundidade de sedação permitir com segurança.",
+    "reference": {
+      "title": "SCCM — Atualização focada do PADIS (2025)",
+      "url": "https://www.sccm.org/clinical-resources/guidelines/guidelines/focused-update-padis-guideline"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "sedacao-e-delirium-na-uti:f001",
+      "question": "Qual escala ajuda a definir e documentar o alvo de sedação?",
+      "answer": "RASS, associada à avaliação clínica e de dor."
+    },
+    {
+      "id": "sedacao-e-delirium-na-uti:f002",
+      "question": "O que sustenta a prevenção de delirium na UTI?",
+      "answer": "Medidas combinadas de orientação, sono, mobilidade, correção sensorial e revisão de causas e fármacos."
+    }
+  ],
+  "questions": [
+    {
+      "id": "sedacao-e-delirium-na-uti:q001",
+      "stem": "Uma paciente está no terceiro dia de ventilação. A causa da hipoxemia melhorou, já não há necessidade de bloqueio neuromuscular e a circulação está estável, mas ela permanece sob sedação profunda, sem meta registrada nem avaliação recente de dor.\n\nQual abordagem é a mais apropriada?",
+      "options": [
+        "Manter sedação profunda até o dia da extubação",
+        "Adicionar antipsicótico preventivo a todo paciente ventilado",
+        "Suspender qualquer tratamento de dor para facilitar despertar",
+        "Rever dor e indicação, pactuar alvo mais leve e monitorar tolerância"
+      ],
+      "answer": 3,
+      "explanation": "O alvo individual documentado permite reduzir sedação com segurança, tratando dor e reavaliando sincronia, conforto e estabilidade a cada ajuste.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Uma paciente está no terceiro dia de ventilação. A causa da hipoxemia melhorou, já não há necessidade de bloqueio neuromuscular e a circulação está estável, mas ela permanece sob sedação profunda, sem meta registrada nem avaliação recente de dor.\n\nQual abordagem é a mais apropriada?",
+        "options": [
+          "Manter sedação profunda até o dia da extubação",
+          "Adicionar antipsicótico preventivo a todo paciente ventilado",
+          "Suspender qualquer tratamento de dor para facilitar despertar",
+          "Rever dor e indicação, pactuar alvo mais leve e monitorar tolerância"
+        ],
+        "answer": 3,
+        "why": [
+          "A sedação profunda sem motivo atual atrasa a avaliação de vigília e não deve persistir apenas porque a paciente ainda está ventilada.",
+          "Antipsicóticos não substituem a revisão diária de dor e sedação e não são uma medida universal de prevenção de delirium.",
+          "Interromper analgesia indiscriminadamente pode causar sofrimento e agitação, dificultando a redução segura da sedação e a avaliação da equipe clínica.",
+          "O alvo individual documentado permite reduzir sedação com segurança, tratando dor e reavaliando sincronia, conforto e estabilidade a cada ajuste."
+        ],
+        "key": "Busque a menor sedação compatível com a indicação atual.",
+        "ref": "SCCM — Atualização focada do PADIS (2025)",
+        "url": "https://www.sccm.org/clinical-resources/guidelines/guidelines/focused-update-padis-guideline",
+        "checkedOn": "2026-12-05",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese original de diretrizes oficiais; fonte diretamente correspondente não confirmada no Drive.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-05",
+    "acervoConsultado": false,
+    "externalReview": [
+      {
+        "title": "SCCM — Atualização focada do PADIS (2025)",
+        "url": "https://www.sccm.org/clinical-resources/guidelines/guidelines/focused-update-padis-guideline",
+        "scope": "Metas e seleção de sedativo em contexto apropriado."
+      },
+      {
+        "title": "SCCM — Diretriz PADIS",
+        "url": "https://www.sccm.org/clinical-resources/guidelines/guidelines/guidelines-for-the-prevention-and-management-of-pa",
+        "scope": "Avaliação de dor, sedação, delirium e medidas não farmacológicas."
+      }
+    ],
+    "sourceCoverage": []
+  }
+}

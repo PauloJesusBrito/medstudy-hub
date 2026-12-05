@@ -1,0 +1,154 @@
+{
+  "schemaVersion": 1,
+  "id": "trauma-e-choque-hemorragico",
+  "legacyIndex": null,
+  "area": "Cirurgia",
+  "specialty": "Trauma e emergência cirúrgica",
+  "title": "Trauma e choque hemorrágico",
+  "subtitle": "Reconhecimento, localização e controle da hemorragia",
+  "summary": [
+    [
+      "Reconhecer antes da hipotensão",
+      "Avalie perfusão periférica, pulso, estado mental e tendência dos sinais vitais. Pressão inicialmente preservada e primeira hemoglobina pouco alterada não excluem perda relevante."
+    ],
+    [
+      "Localizar enquanto reanima",
+      "Procure sangramento externo e fontes internas conforme mecanismo, exame e recursos disponíveis. eFAST pode acelerar decisões, mas não exclui hemorragia retroperitoneal ou outras fontes quando negativo."
+    ],
+    [
+      "Controlar a fonte",
+      "Acione precocemente cirurgia, radiologia intervencionista ou transferência conforme estrutura. A resposta transitória à reposição sugere sangramento em curso; a investigação não pode atrasar controle definitivo em paciente instável."
+    ],
+    [
+      "Reanimar sem agravar coagulopatia",
+      "Ative protocolo de hemorragia grave quando indicado e minimize excesso de cristaloide. Monitore temperatura, cálcio ionizado e coagulação. Ácido tranexâmico precoce tem indicação em pacientes selecionados com hemorragia ou risco relevante dentro da janela recomendada."
+    ],
+    [
+      "Objetivos não são universais",
+      "A meta de pressão depende do contexto. A hipotensão permissiva antes de controlar a fonte não se aplica indistintamente, especialmente quando lesão cerebral grave exige preservação da perfusão."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Reconhecer antes da hipotensão",
+      "html": "<p>Avalie perfusão periférica, pulso, estado mental e tendência dos sinais vitais. Pressão inicialmente preservada e primeira hemoglobina pouco alterada não excluem perda relevante.</p>"
+    },
+    {
+      "title": "Localizar enquanto reanima",
+      "html": "<p>Procure sangramento externo e fontes internas conforme mecanismo, exame e recursos disponíveis. eFAST pode acelerar decisões, mas não exclui hemorragia retroperitoneal ou outras fontes quando negativo.</p>"
+    },
+    {
+      "title": "Controlar a fonte",
+      "html": "<p>Acione precocemente cirurgia, radiologia intervencionista ou transferência conforme estrutura. A resposta transitória à reposição sugere sangramento em curso; a investigação não pode atrasar controle definitivo em paciente instável.</p>"
+    },
+    {
+      "title": "Reanimar sem agravar coagulopatia",
+      "html": "<p>Ative protocolo de hemorragia grave quando indicado e minimize excesso de cristaloide. Monitore temperatura, cálcio ionizado e coagulação. Ácido tranexâmico precoce tem indicação em pacientes selecionados com hemorragia ou risco relevante dentro da janela recomendada.</p>"
+    },
+    {
+      "title": "Objetivos não são universais",
+      "html": "<p>A meta de pressão depende do contexto. A hipotensão permissiva antes de controlar a fonte não se aplica indistintamente, especialmente quando lesão cerebral grave exige preservação da perfusão.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional. Consulte a diretriz e o protocolo institucional; revisão clínica independente pendente.",
+  "references": [
+    {
+      "title": "Diretriz europeia — Sangramento maior e coagulopatia após trauma (2023)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9977110/"
+    },
+    {
+      "title": "Antonio Rivas — Trauma: Choque (2026)",
+      "url": "https://drive.google.com/file/d/1GQaSCDICMCuJePSaVf645GGI6L0ymgfE/view"
+    }
+  ],
+  "case": {
+    "title": "Instável e eFAST negativo",
+    "presentation": "Após colisão, um adulto instável tem eFAST sem líquido livre e apresenta dor pélvica com sinais de má perfusão.",
+    "question": "O que significa esse resultado?",
+    "options": [
+      "Hemorragia excluída",
+      "A pelve já foi integralmente avaliada",
+      "O paciente pode esperar somente pela próxima hemoglobina",
+      "Sangramento interno continua plausível, inclusive pélvico ou retroperitoneal"
+    ],
+    "answer": 3,
+    "explanation": "O eFAST não exclui sangramento retroperitoneal; continue reanimação e avaliação orientada pela instabilidade, conforme protocolo de trauma.",
+    "reference": {
+      "title": "Diretriz europeia — Sangramento maior e coagulopatia após trauma (2023)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9977110/"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "trauma-e-choque-hemorragico:f001",
+      "question": "Hemoglobina inicial quase normal exclui sangramento recente?",
+      "answer": "Não. A evolução clínica e as tendências dos exames são mais informativas do que um valor isolado."
+    },
+    {
+      "id": "trauma-e-choque-hemorragico:f002",
+      "question": "Qual é a meta definitiva no choque hemorrágico?",
+      "answer": "Controlar a fonte em paralelo à reanimação hemostática."
+    }
+  ],
+  "questions": [
+    {
+      "id": "trauma-e-choque-hemorragico:q001",
+      "stem": "Um motociclista de 32 anos chega após colisão, pálido e confuso, com extremidades frias e pulso rápido. A pressão melhora inicialmente durante a reanimação, mas volta a cair em seguida. O exame à beira do leito mostra líquido intraperitoneal.\n\nQual prioridade orienta a próxima etapa?",
+      "options": [
+        "Aguardar queda documentada de hemoglobina",
+        "Acionar controle definitivo da fonte e reanimação hemostática em paralelo",
+        "Administrar grandes volumes de cristaloide até pressão normal sustentada",
+        "Solicitar tomografia de rotina antes de envolver a equipe cirúrgica"
+      ],
+      "answer": 1,
+      "explanation": "A resposta transitória e o líquido livre sugerem sangramento em curso; mobilizar controle definitivo e reanimação ao mesmo tempo reduz atrasos evitáveis.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Um motociclista de 32 anos chega após colisão, pálido e confuso, com extremidades frias e pulso rápido. A pressão melhora inicialmente durante a reanimação, mas volta a cair em seguida. O exame à beira do leito mostra líquido intraperitoneal.\n\nQual prioridade orienta a próxima etapa?",
+        "options": [
+          "Aguardar queda documentada de hemoglobina",
+          "Acionar controle definitivo da fonte e reanimação hemostática em paralelo",
+          "Administrar grandes volumes de cristaloide até pressão normal sustentada",
+          "Solicitar tomografia de rotina antes de envolver a equipe cirúrgica"
+        ],
+        "answer": 1,
+        "why": [
+          "A hemoglobina inicial pode não refletir a perda total e não deve adiar tratamento diante de instabilidade e evidência clínica de hemorragia.",
+          "A resposta transitória e o líquido livre sugerem sangramento em curso; mobilizar controle definitivo e reanimação ao mesmo tempo reduz atrasos evitáveis.",
+          "Cristaloide em excesso pode agravar diluição, hipotermia e coagulopatia, sem tratar a fonte que segue produzindo a instabilidade observada no caso.",
+          "A tomografia costuma exigir estabilidade suficiente, e transportar um paciente instável para exame pode adiar uma intervenção de controle já indicada."
+        ],
+        "key": "Instabilidade com provável hemorragia em curso exige agir sobre a fonte.",
+        "ref": "Diretriz europeia — Sangramento maior e coagulopatia após trauma (2023)",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9977110/",
+        "checkedOn": "2026-12-05",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese original após consulta dirigida ao Drive e confronto com fonte externa.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-05",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "Diretriz europeia — Sangramento maior e coagulopatia após trauma (2023)",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9977110/",
+        "scope": "Avaliação inicial, controle de sangramento, reanimação e exceção do trauma cerebral."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Antonio Rivas — Trauma: Choque (2026)",
+        "url": "https://drive.google.com/file/d/1GQaSCDICMCuJePSaVf645GGI6L0ymgfE/view",
+        "scope": "Seções 1–3: perfis de choque, suspeita de hemorragia e reanimação com hemoderivados.",
+        "driveFileId": "1GQaSCDICMCuJePSaVf645GGI6L0ymgfE",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}

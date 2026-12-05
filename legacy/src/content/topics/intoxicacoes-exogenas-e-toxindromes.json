@@ -1,0 +1,172 @@
+{
+  "schemaVersion": 1,
+  "id": "intoxicacoes-exogenas-e-toxindromes",
+  "legacyIndex": null,
+  "area": "Urgência e Emergência",
+  "specialty": "Emergências clínicas",
+  "title": "Intoxicações exógenas e toxíndromes",
+  "subtitle": "Ventilação, reconhecimento sindrômico e CIATox",
+  "summary": [
+    [
+      "Comece pela segurança e suporte",
+      "Evite exposição secundária e avalie ventilação, circulação, nível de consciência e glicemia. A história deve informar o agente provável, a via e a evolução, sem atrasar estabilização."
+    ],
+    [
+      "Padrões ajudam, não encerram o caso",
+      "Observe pupilas, frequência respiratória, temperatura, pele e secreções. Uma toxíndrome é hipótese de trabalho; exposições mistas e outras emergências podem alterar o padrão esperado."
+    ],
+    [
+      "Decisão de descontaminação",
+      "Não induza vômito nem use carvão ativado ou lavagem gástrica de rotina. A indicação depende de agente, tempo, risco de aspiração e orientação toxicológica."
+    ],
+    [
+      "Antídoto não substitui suporte",
+      "Na suspeita de opioide com pulso e depressão ventilatória, o suporte ventilatório vem junto da naloxona quando indicada e disponível. O efeito do tóxico pode exceder o do antídoto, exigindo observação."
+    ],
+    [
+      "Rede e continuidade",
+      "Acione o CIATox para orientação especializada e o serviço de urgência conforme a gravidade. Quando houver suspeita de exposição intencional, organize avaliação de segurança e saúde mental após estabilização."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Comece pela segurança e suporte",
+      "html": "<p>Evite exposição secundária e avalie ventilação, circulação, nível de consciência e glicemia. A história deve informar o agente provável, a via e a evolução, sem atrasar estabilização.</p>"
+    },
+    {
+      "title": "Padrões ajudam, não encerram o caso",
+      "html": "<p>Observe pupilas, frequência respiratória, temperatura, pele e secreções. Uma toxíndrome é hipótese de trabalho; exposições mistas e outras emergências podem alterar o padrão esperado.</p>"
+    },
+    {
+      "title": "Decisão de descontaminação",
+      "html": "<p>Não induza vômito nem use carvão ativado ou lavagem gástrica de rotina. A indicação depende de agente, tempo, risco de aspiração e orientação toxicológica.</p>"
+    },
+    {
+      "title": "Antídoto não substitui suporte",
+      "html": "<p>Na suspeita de opioide com pulso e depressão ventilatória, o suporte ventilatório vem junto da naloxona quando indicada e disponível. O efeito do tóxico pode exceder o do antídoto, exigindo observação.</p>"
+    },
+    {
+      "title": "Rede e continuidade",
+      "html": "<p>Acione o CIATox para orientação especializada e o serviço de urgência conforme a gravidade. Quando houver suspeita de exposição intencional, organize avaliação de segurança e saúde mental após estabilização.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional. Consulte a diretriz e o protocolo institucional; revisão clínica independente pendente.",
+  "references": [
+    {
+      "title": "AHA — Circunstâncias especiais de reanimação (2025)",
+      "url": "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-and-pediatric-special-circumstances-of-resuscitation/"
+    },
+    {
+      "title": "AHA/Red Cross — Diretrizes de primeiros socorros (2024)",
+      "url": "https://cpr.heart.org/en/resuscitation-science/first-aid-guidelines"
+    },
+    {
+      "title": "Ministério da Saúde — CIATox",
+      "url": "https://www.gov.br/saude/pt-br/composicao/svsa/saude-ambiental/vigipeq/ciatox"
+    },
+    {
+      "title": "Thales Thaumaturgo — Intoxicações Exógenas (2026)",
+      "url": "https://drive.google.com/file/d/1oSeatFfcfraOkzsck24bEtuUJIOpSkqd/view"
+    }
+  ],
+  "case": {
+    "title": "Sem indicação de descontaminação doméstica",
+    "presentation": "Após ingestão desconhecida, um adulto sonolento está respirando de forma irregular. Um acompanhante sugere induzir vômito para ganhar tempo.",
+    "question": "Qual é a prioridade?",
+    "options": [
+      "Induzir vômito",
+      "Dar carvão por via oral de rotina",
+      "Cuidar da via aérea e da ventilação, acionando ajuda e orientação toxicológica",
+      "Aguardar identificação exata antes de atender"
+    ],
+    "answer": 2,
+    "explanation": "Sonolência e ventilação irregular exigem suporte imediato; provocar vômito aumenta risco de aspiração e não substitui tratamento.",
+    "reference": {
+      "title": "AHA — Circunstâncias especiais de reanimação (2025)",
+      "url": "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-and-pediatric-special-circumstances-of-resuscitation/"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "intoxicacoes-exogenas-e-toxindromes:f001",
+      "question": "Uma toxíndrome identifica com certeza o agente?",
+      "answer": "Não. É um padrão sindrômico e pode ser alterado por misturas ou diagnósticos não tóxicos."
+    },
+    {
+      "id": "intoxicacoes-exogenas-e-toxindromes:f002",
+      "question": "Por que observar após resposta inicial à naloxona?",
+      "answer": "A depressão ventilatória pode voltar se o efeito do agente durar mais do que o antídoto."
+    }
+  ],
+  "questions": [
+    {
+      "id": "intoxicacoes-exogenas-e-toxindromes:q001",
+      "stem": "Uma pessoa de 29 anos chega à emergência após exposição de natureza inicialmente incerta. Apresenta respiração muito lenta, pupilas puntiformes e rebaixamento da consciência, com pulso presente. A equipe suspeita de intoxicação por opioide enquanto verifica glicemia e diagnósticos alternativos.\n\nQual prioridade está correta?",
+      "options": [
+        "Aguardar confirmação toxicológica para ventilar",
+        "Induzir vômito para reduzir absorção",
+        "Dar naloxona e suspender a observação assim que houver resposta",
+        "Apoiar a ventilação, administrar naloxona quando indicada e monitorar recorrência"
+      ],
+      "answer": 3,
+      "explanation": "Com pulso e depressão ventilatória, o apoio respiratório é imediato e complementa a naloxona, seguido de reavaliação e monitorização conforme o risco.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Uma pessoa de 29 anos chega à emergência após exposição de natureza inicialmente incerta. Apresenta respiração muito lenta, pupilas puntiformes e rebaixamento da consciência, com pulso presente. A equipe suspeita de intoxicação por opioide enquanto verifica glicemia e diagnósticos alternativos.\n\nQual prioridade está correta?",
+        "options": [
+          "Aguardar confirmação toxicológica para ventilar",
+          "Induzir vômito para reduzir absorção",
+          "Dar naloxona e suspender a observação assim que houver resposta",
+          "Apoiar a ventilação, administrar naloxona quando indicada e monitorar recorrência"
+        ],
+        "answer": 3,
+        "why": [
+          "A depressão respiratória é a ameaça imediata; a confirmação laboratorial não deve atrasar o suporte ventilatório nem o manejo dirigido à suspeita clínica.",
+          "Provocar vômito em pessoa com consciência alterada pode causar aspiração e não corrige o mecanismo que está comprometendo a ventilação neste cenário.",
+          "A melhora inicial não exclui recorrência, pois a ação do opioide pode durar mais que a da naloxona, justificando observação clínica apropriada.",
+          "Com pulso e depressão ventilatória, o apoio respiratório é imediato e complementa a naloxona, seguido de reavaliação e monitorização conforme o risco."
+        ],
+        "key": "A prioridade é ventilar; o antídoto complementa, não substitui, o suporte.",
+        "ref": "AHA — Circunstâncias especiais de reanimação (2025)",
+        "url": "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-and-pediatric-special-circumstances-of-resuscitation/",
+        "checkedOn": "2026-12-05",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese original após consulta dirigida ao Drive e confronto com fonte externa.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-05",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "AHA — Circunstâncias especiais de reanimação (2025)",
+        "url": "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-and-pediatric-special-circumstances-of-resuscitation/",
+        "scope": "Ventilação, naloxona e risco de recorrência."
+      },
+      {
+        "title": "AHA/Red Cross — Diretrizes de primeiros socorros (2024)",
+        "url": "https://cpr.heart.org/en/resuscitation-science/first-aid-guidelines",
+        "scope": "Reconhecimento de depressão respiratória por opioide, suporte e naloxona."
+      },
+      {
+        "title": "Ministério da Saúde — CIATox",
+        "url": "https://www.gov.br/saude/pt-br/composicao/svsa/saude-ambiental/vigipeq/ciatox",
+        "scope": "Orientação especializada e rede nacional."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Thales Thaumaturgo — Intoxicações Exógenas (2026)",
+        "url": "https://drive.google.com/file/d/1oSeatFfcfraOkzsck24bEtuUJIOpSkqd/view",
+        "scope": "Conceito, reconhecimento de toxíndromes e discussão de risco da descontaminação. Não reproduz métodos antigos de emese.",
+        "driveFileId": "1oSeatFfcfraOkzsck24bEtuUJIOpSkqd",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}

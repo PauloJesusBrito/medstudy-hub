@@ -1,0 +1,151 @@
+{
+  "schemaVersion": 1,
+  "id": "seguranca-do-paciente-na-aps",
+  "legacyIndex": null,
+  "area": "Medicina Preventiva e APS",
+  "specialty": "Qualidade assistencial",
+  "title": "Segurança do paciente na APS",
+  "subtitle": "Conciliação medicamentosa, incidentes e retorno de resultados",
+  "summary": [
+    [
+      "Reconhecer incidentes",
+      "Um erro interceptado antes de alcançar o paciente é um quase incidente. Quando o evento chega ao paciente, diferencie se houve dano; registre segundo o fluxo institucional."
+    ],
+    [
+      "Conciliação de medicamentos",
+      "Compare o que a pessoa de fato usa com a lista anterior e com a nova prescrição. Verifique nome, dose, frequência, motivo, alergias e quem pode resolver divergências."
+    ],
+    [
+      "Comunicação que fecha o ciclo",
+      "Defina quem receberá um resultado crítico, quem fará contato e como se comprova que houve retorno. Na orientação, peça que a pessoa explique com as próprias palavras o que fará."
+    ],
+    [
+      "Aprender sem culpar",
+      "Analise condições de trabalho, falhas de comunicação, formulários e barreiras. Prefira mudanças de processo verificáveis a lembretes isolados ou exposição de pessoas."
+    ],
+    [
+      "Acompanhar a melhoria",
+      "Meça desfechos próximos da mudança, como discrepâncias resolvidas após alta ou resultados críticos com retorno documentado. Preserve sigilo e inclua paciente e família quando apropriado."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Reconhecer incidentes",
+      "html": "<p>Um erro interceptado antes de alcançar o paciente é um quase incidente. Quando o evento chega ao paciente, diferencie se houve dano; registre segundo o fluxo institucional.</p>"
+    },
+    {
+      "title": "Conciliação de medicamentos",
+      "html": "<p>Compare o que a pessoa de fato usa com a lista anterior e com a nova prescrição. Verifique nome, dose, frequência, motivo, alergias e quem pode resolver divergências.</p>"
+    },
+    {
+      "title": "Comunicação que fecha o ciclo",
+      "html": "<p>Defina quem receberá um resultado crítico, quem fará contato e como se comprova que houve retorno. Na orientação, peça que a pessoa explique com as próprias palavras o que fará.</p>"
+    },
+    {
+      "title": "Aprender sem culpar",
+      "html": "<p>Analise condições de trabalho, falhas de comunicação, formulários e barreiras. Prefira mudanças de processo verificáveis a lembretes isolados ou exposição de pessoas.</p>"
+    },
+    {
+      "title": "Acompanhar a melhoria",
+      "html": "<p>Meça desfechos próximos da mudança, como discrepâncias resolvidas após alta ou resultados críticos com retorno documentado. Preserve sigilo e inclua paciente e família quando apropriado.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional. Consulte a diretriz e o protocolo institucional; revisão clínica independente pendente.",
+  "references": [
+    {
+      "title": "OMS — Atenção primária mais segura: erros de medicação",
+      "url": "https://www.who.int/publications/i/item/9789241511643"
+    },
+    {
+      "title": "Anvisa — Segurança do paciente",
+      "url": "https://www.gov.br/anvisa/pt-br/assuntos/servicosdesaude/seguranca-do-paciente/seguranca-do-paciente"
+    }
+  ],
+  "case": {
+    "title": "A receita não chegou ao paciente",
+    "presentation": "Na revisão da impressão, a técnica identifica duplicidade e a prescrição é corrigida antes de ser entregue.",
+    "question": "Como classificar o ocorrido?",
+    "options": [
+      "Evento adverso com dano",
+      "Quase incidente",
+      "Incidente sem dano que alcançou o paciente",
+      "Não é incidente porque foi corrigido"
+    ],
+    "answer": 1,
+    "explanation": "O erro foi interceptado antes de atingir o paciente e pode revelar uma falha de processo que merece análise.",
+    "reference": {
+      "title": "OMS — Atenção primária mais segura: erros de medicação",
+      "url": "https://www.who.int/publications/i/item/9789241511643"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "seguranca-do-paciente-na-aps:f001",
+      "question": "O que se compara na conciliação?",
+      "answer": "Uso real relatado, lista anterior e nova prescrição, resolvendo discrepâncias com a equipe responsável."
+    },
+    {
+      "id": "seguranca-do-paciente-na-aps:f002",
+      "question": "O que falta quando só se envia mensagem sobre um exame crítico?",
+      "answer": "Confirmar responsável, recebimento e desfecho do contato ou conduta."
+    }
+  ],
+  "questions": [
+    {
+      "id": "seguranca-do-paciente-na-aps:q001",
+      "stem": "Uma paciente idosa retorna à UBS dois dias após alta hospitalar. A lista antiga e a receita de alta trazem medicamentos da mesma classe, com nomes diferentes; ela abriu as duas caixas e não sabe se deve tomar ambos.\n\nQual intervenção reduz melhor o risco imediato e futuro?",
+      "options": [
+        "Conciliar as listas com a equipe, resolver a duplicidade e confirmar o entendimento da paciente",
+        "Mandar seguir ambas as receitas até a próxima consulta",
+        "Corrigir só o cadastro eletrônico sem conversar com a paciente",
+        "Descartar a lista hospitalar e manter a anterior sem verificação"
+      ],
+      "answer": 0,
+      "explanation": "A conciliação identifica o uso real, resolve a discrepância com quem prescreveu e permite confirmar que a paciente compreendeu a lista final.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Uma paciente idosa retorna à UBS dois dias após alta hospitalar. A lista antiga e a receita de alta trazem medicamentos da mesma classe, com nomes diferentes; ela abriu as duas caixas e não sabe se deve tomar ambos.\n\nQual intervenção reduz melhor o risco imediato e futuro?",
+        "options": [
+          "Conciliar as listas com a equipe, resolver a duplicidade e confirmar o entendimento da paciente",
+          "Mandar seguir ambas as receitas até a próxima consulta",
+          "Corrigir só o cadastro eletrônico sem conversar com a paciente",
+          "Descartar a lista hospitalar e manter a anterior sem verificação"
+        ],
+        "answer": 0,
+        "why": [
+          "A conciliação identifica o uso real, resolve a discrepância com quem prescreveu e permite confirmar que a paciente compreendeu a lista final.",
+          "Seguir ambas as listas mantém a exposição potencial à duplicidade e atrasa uma revisão necessária durante a transição do cuidado entre serviços.",
+          "A mudança no sistema não modifica necessariamente o que a paciente toma em casa; a comunicação e a confirmação do entendimento continuam indispensáveis.",
+          "A prescrição de alta pode conter mudanças intencionais importantes; descartar a lista sem confirmar indicações cria risco de omitir tratamento atual."
+        ],
+        "key": "Na transição de cuidado, resolva discrepâncias antes que virem dano.",
+        "ref": "OMS — Atenção primária mais segura: erros de medicação",
+        "url": "https://www.who.int/publications/i/item/9789241511643",
+        "checkedOn": "2026-12-05",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese original de diretrizes oficiais; fonte diretamente correspondente não confirmada no Drive.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-05",
+    "acervoConsultado": false,
+    "externalReview": [
+      {
+        "title": "OMS — Atenção primária mais segura: erros de medicação",
+        "url": "https://www.who.int/publications/i/item/9789241511643",
+        "scope": "Prevenção de erros no uso de medicamentos e nas transições."
+      },
+      {
+        "title": "Anvisa — Segurança do paciente",
+        "url": "https://www.gov.br/anvisa/pt-br/assuntos/servicosdesaude/seguranca-do-paciente/seguranca-do-paciente",
+        "scope": "Conceitos e links para protocolos nacionais."
+      }
+    ],
+    "sourceCoverage": []
+  }
+}

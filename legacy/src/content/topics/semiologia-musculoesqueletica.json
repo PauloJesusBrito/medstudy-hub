@@ -1,0 +1,163 @@
+{
+  "schemaVersion": 1,
+  "id": "semiologia-musculoesqueletica",
+  "legacyIndex": null,
+  "area": "Fundamentos e habilidades médicas",
+  "specialty": "Semiologia",
+  "title": "Semiologia musculoesquelética",
+  "subtitle": "Exame dirigido de quadril, joelho e tornozelo",
+  "summary": [
+    [
+      "Sequência do exame",
+      "Pergunte função, localização, evolução e mecanismo. Observe marcha e alinhamento, inspecione e palpe, compare mobilidade ativa e passiva e registre força e função neurovascular quando indicado."
+    ],
+    [
+      "Quadril",
+      "Dor inguinal reproduzida por rotação sugere origem no quadril, sem fechar etiologia. A queda da pelve do lado suspenso em apoio unipodal sugere déficit do mecanismo abdutor no lado do apoio, mas dor pode interferir."
+    ],
+    [
+      "Joelho",
+      "Procure derrame, limitação de extensão, dor localizada e instabilidade. Lachman avalia translação anterior da tíbia e a qualidade do ponto final; compare com o outro lado e considere limitação por dor ou defesa."
+    ],
+    [
+      "Tornozelo e pé",
+      "Localize dor óssea e avalie capacidade de suportar peso. Regras de Ottawa ajudam a indicar radiografias em trauma agudo aplicável; não substituem exame, avaliação neurovascular ou julgamento em cenários fora dos critérios."
+    ],
+    [
+      "Registre e interprete",
+      "Nomeie lado testado, movimento, sintoma reproduzido e assimetria. Um teste isolado raramente encerra a avaliação; suspeita de fratura, infecção ou comprometimento neurovascular muda prioridade."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Sequência do exame",
+      "html": "<p>Pergunte função, localização, evolução e mecanismo. Observe marcha e alinhamento, inspecione e palpe, compare mobilidade ativa e passiva e registre força e função neurovascular quando indicado.</p>"
+    },
+    {
+      "title": "Quadril",
+      "html": "<p>Dor inguinal reproduzida por rotação sugere origem no quadril, sem fechar etiologia. A queda da pelve do lado suspenso em apoio unipodal sugere déficit do mecanismo abdutor no lado do apoio, mas dor pode interferir.</p>"
+    },
+    {
+      "title": "Joelho",
+      "html": "<p>Procure derrame, limitação de extensão, dor localizada e instabilidade. Lachman avalia translação anterior da tíbia e a qualidade do ponto final; compare com o outro lado e considere limitação por dor ou defesa.</p>"
+    },
+    {
+      "title": "Tornozelo e pé",
+      "html": "<p>Localize dor óssea e avalie capacidade de suportar peso. Regras de Ottawa ajudam a indicar radiografias em trauma agudo aplicável; não substituem exame, avaliação neurovascular ou julgamento em cenários fora dos critérios.</p>"
+    },
+    {
+      "title": "Registre e interprete",
+      "html": "<p>Nomeie lado testado, movimento, sintoma reproduzido e assimetria. Um teste isolado raramente encerra a avaliação; suspeita de fratura, infecção ou comprometimento neurovascular muda prioridade.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional. Consulte a diretriz e o protocolo institucional; revisão clínica independente pendente.",
+  "references": [
+    {
+      "title": "APTA/JOSPT — Diretriz de lesões ligamentares do joelho",
+      "url": "https://doi.org/10.2519/jospt.2017.0303"
+    },
+    {
+      "title": "David Nordon — Conceitos Básicos de Anatomia e Semiologia (2023)",
+      "url": "https://drive.google.com/file/d/16z4B-jvX92jzp4Bx1PB6dIpRue0YvVoG/view"
+    },
+    {
+      "title": "ACR — Critérios de adequação: trauma agudo do tornozelo",
+      "url": "https://acsearch.acr.org/list/GetAppendix?TopicId=94&TopicName=Acute+Trauma+to+the+Ankle"
+    }
+  ],
+  "case": {
+    "title": "Qual lado do quadril?",
+    "presentation": "Ao sustentar peso na perna direita, a pelve cai à esquerda. No outro apoio, a pelve se mantém alinhada.",
+    "question": "Qual interpretação é mais coerente?",
+    "options": [
+      "Déficit do mecanismo abdutor direito",
+      "Ruptura do LCA esquerdo",
+      "Teste normal pela simetria",
+      "Fraqueza obrigatoriamente do lado esquerdo que caiu"
+    ],
+    "answer": 0,
+    "explanation": "No apoio sobre a direita, os abdutores direitos ajudam a manter o lado esquerdo da pelve elevado; considere dor e outras causas de alteração.",
+    "reference": {
+      "title": "APTA/JOSPT — Diretriz de lesões ligamentares do joelho",
+      "url": "https://doi.org/10.2519/jospt.2017.0303"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "semiologia-musculoesqueletica:f001",
+      "question": "O que se observa no Lachman?",
+      "answer": "Translação anterior da tíbia e qualidade do ponto final, comparando os lados."
+    },
+    {
+      "id": "semiologia-musculoesqueletica:f002",
+      "question": "As regras de Ottawa estabelecem diagnóstico de fratura?",
+      "answer": "Não. Ajudam a decidir quando indicar radiografia em trauma agudo quando aplicáveis."
+    }
+  ],
+  "questions": [
+    {
+      "id": "semiologia-musculoesqueletica:q001",
+      "stem": "Um jogador amador de 23 anos girou o joelho com o pé fixo, sentiu um estalo e interrompeu a partida. Evoluiu com derrame em poucas horas. Após avaliação neurovascular normal, a médica procura um teste direcionado ao ligamento cruzado anterior.\n\nQual opção e resultado apoiam essa hipótese?",
+      "options": [
+        "Gaveta posterior com translação posterior aumentada",
+        "Estresse em valgo com abertura medial",
+        "Lachman com translação anterior aumentada e ponto final pouco firme",
+        "Teste de Trendelenburg com queda pélvica"
+      ],
+      "answer": 2,
+      "explanation": "O Lachman avalia a restrição à translação anterior da tíbia; assimetria e ponto final frouxo sustentam suspeita de lesão do cruzado anterior.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Um jogador amador de 23 anos girou o joelho com o pé fixo, sentiu um estalo e interrompeu a partida. Evoluiu com derrame em poucas horas. Após avaliação neurovascular normal, a médica procura um teste direcionado ao ligamento cruzado anterior.\n\nQual opção e resultado apoiam essa hipótese?",
+        "options": [
+          "Gaveta posterior com translação posterior aumentada",
+          "Estresse em valgo com abertura medial",
+          "Lachman com translação anterior aumentada e ponto final pouco firme",
+          "Teste de Trendelenburg com queda pélvica"
+        ],
+        "answer": 2,
+        "why": [
+          "A translação posterior da tíbia na gaveta posterior testa principalmente o ligamento cruzado posterior, não a restrição anterior que a médica pretende avaliar.",
+          "A abertura medial durante estresse em valgo aponta principalmente para lesão do ligamento colateral medial, embora lesões combinadas sejam possíveis no mesmo joelho.",
+          "O Lachman avalia a restrição à translação anterior da tíbia; assimetria e ponto final frouxo sustentam suspeita de lesão do cruzado anterior.",
+          "O Trendelenburg observa controle pélvico em apoio monopodálico e não avalia diretamente a estabilidade anteroposterior da articulação do joelho após torção."
+        ],
+        "key": "Associe a direção da translação à estrutura que deveria limitá-la.",
+        "ref": "APTA/JOSPT — Diretriz de lesões ligamentares do joelho",
+        "url": "https://doi.org/10.2519/jospt.2017.0303",
+        "checkedOn": "2026-12-05",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese original após consulta dirigida ao Drive e confronto com fonte externa.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-05",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "APTA/JOSPT — Diretriz de lesões ligamentares do joelho",
+        "url": "https://doi.org/10.2519/jospt.2017.0303",
+        "scope": "Exame ligamentar e interpretação no contexto da lesão."
+      },
+      {
+        "title": "ACR — Critérios de adequação: trauma agudo do tornozelo",
+        "url": "https://acsearch.acr.org/list/GetAppendix?TopicId=94&TopicName=Acute+Trauma+to+the+Ankle",
+        "scope": "Aplicação das regras de Ottawa para indicação de radiografia."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "David Nordon — Conceitos Básicos de Anatomia e Semiologia (2023)",
+        "url": "https://drive.google.com/file/d/16z4B-jvX92jzp4Bx1PB6dIpRue0YvVoG/view",
+        "scope": "Seções de exame do quadril, do joelho e do tornozelo; foco em localização e interpretação de manobras.",
+        "driveFileId": "16z4B-jvX92jzp4Bx1PB6dIpRue0YvVoG",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}

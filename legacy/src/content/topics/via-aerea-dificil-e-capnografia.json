@@ -1,0 +1,154 @@
+{
+  "schemaVersion": 1,
+  "id": "via-aerea-dificil-e-capnografia",
+  "legacyIndex": null,
+  "area": "Urgência e Emergência",
+  "specialty": "Emergências clínicas",
+  "title": "Via aérea difícil e capnografia",
+  "subtitle": "Oxigenação, estratégia de resgate e confirmação do tubo",
+  "summary": [
+    [
+      "Prepare alternativas",
+      "Antecipe dificuldade de oxigenação, laringoscopia e resgate. Chame ajuda cedo, explicite a transição entre planos e confirme disponibilidade dos dispositivos e da capnografia."
+    ],
+    [
+      "Oxigenação é a prioridade",
+      "Otimize pré-oxigenação e posicionamento. Se uma tentativa falha, interrompa para reoxigenar e mude a estratégia de forma deliberada em vez de repetir a mesma abordagem."
+    ],
+    [
+      "Confirmação do tubo",
+      "Procure uma curva sustentada de CO₂ expirado e monitore-a continuamente. Ausculta e condensação podem enganar; visualização, profundidade e ausculta continuam úteis para avaliar posição e ventilação bilateral."
+    ],
+    [
+      "Ausência de curva sustentada",
+      "Presuma posicionamento incorreto até demonstrar o contrário, verificando circuito e equipamento prontamente. Em geral retire o tubo suspeito e reoxigene; exceções práticas exigem verificação independente imediata e decisão de equipe experiente."
+    ],
+    [
+      "Resgate e registro",
+      "Se a intubação falhar, reoxigene por estratégia de resgate adequada ao contexto. Incapacidade de intubar e oxigenar requer declaração explícita e escalonamento imediato pelo algoritmo institucional; registre a dificuldade para cuidados futuros."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Prepare alternativas",
+      "html": "<p>Antecipe dificuldade de oxigenação, laringoscopia e resgate. Chame ajuda cedo, explicite a transição entre planos e confirme disponibilidade dos dispositivos e da capnografia.</p>"
+    },
+    {
+      "title": "Oxigenação é a prioridade",
+      "html": "<p>Otimize pré-oxigenação e posicionamento. Se uma tentativa falha, interrompa para reoxigenar e mude a estratégia de forma deliberada em vez de repetir a mesma abordagem.</p>"
+    },
+    {
+      "title": "Confirmação do tubo",
+      "html": "<p>Procure uma curva sustentada de CO₂ expirado e monitore-a continuamente. Ausculta e condensação podem enganar; visualização, profundidade e ausculta continuam úteis para avaliar posição e ventilação bilateral.</p>"
+    },
+    {
+      "title": "Ausência de curva sustentada",
+      "html": "<p>Presuma posicionamento incorreto até demonstrar o contrário, verificando circuito e equipamento prontamente. Em geral retire o tubo suspeito e reoxigene; exceções práticas exigem verificação independente imediata e decisão de equipe experiente.</p>"
+    },
+    {
+      "title": "Resgate e registro",
+      "html": "<p>Se a intubação falhar, reoxigene por estratégia de resgate adequada ao contexto. Incapacidade de intubar e oxigenar requer declaração explícita e escalonamento imediato pelo algoritmo institucional; registre a dificuldade para cuidados futuros.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional. Consulte a diretriz e o protocolo institucional; revisão clínica independente pendente.",
+  "references": [
+    {
+      "title": "DAS — Via aérea difícil não antecipada em adultos (2025)",
+      "url": "https://doi.org/10.1016/j.bja.2025.10.006"
+    },
+    {
+      "title": "Antonio Rivas — Trauma: avaliação inicial, vias aéreas e trauma torácico (2026)",
+      "url": "https://drive.google.com/file/d/1zwZqs8Phg2uGpvCts73UWhtc0vBXZ43F/view"
+    }
+  ],
+  "case": {
+    "title": "Perda súbita da curva",
+    "presentation": "O tubo estava confirmado por curva sustentada. Durante a transferência para outra maca, a capnografia some e o ventilador alarma.",
+    "question": "Qual é a primeira leitura desse achado?",
+    "options": [
+      "A intubação inicial garante que o tubo segue no lugar",
+      "É preciso avaliar o paciente e verificar deslocamento, desconexão ou falha do circuito imediatamente",
+      "A oximetria normal exclui interrupção ventilatória",
+      "A capnografia só tem valor na intubação"
+    ],
+    "answer": 1,
+    "explanation": "A mudança abrupta exige avaliação imediata da ventilação, do circuito e da posição do tubo, mesmo antes de a oximetria cair.",
+    "reference": {
+      "title": "DAS — Via aérea difícil não antecipada em adultos (2025)",
+      "url": "https://doi.org/10.1016/j.bja.2025.10.006"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "via-aerea-dificil-e-capnografia:f001",
+      "question": "Que achado objetivo sustenta colocação traqueal?",
+      "answer": "Curva sustentada de CO₂ expirado, interpretada com avaliação clínica e monitorização contínua."
+    },
+    {
+      "id": "via-aerea-dificil-e-capnografia:f002",
+      "question": "O que priorizar entre tentativas malsucedidas?",
+      "answer": "Reoxigenação, ajuda e mudança deliberada de estratégia."
+    }
+  ],
+  "questions": [
+    {
+      "id": "via-aerea-dificil-e-capnografia:q001",
+      "stem": "Um adulto é intubado no pronto atendimento por insuficiência respiratória. Mantém pulso palpável e, após conexão ao circuito, há algum movimento torácico e condensação no tubo, mas o monitor não demonstra curva sustentada de CO₂ ao longo das primeiras ventilações.\n\nQual é a conduta de segurança mais apropriada?",
+      "options": [
+        "Tratar a posição como não confirmada, verificar prontamente e reoxigenar",
+        "Aceitar posicionamento porque houve expansão torácica",
+        "Aguardar a saturação cair antes de investigar",
+        "Fixar o tubo e usar radiografia como primeira confirmação"
+      ],
+      "answer": 0,
+      "explanation": "Sem CO₂ expirado sustentado a posição não deve ser aceita; verificação rápida e reoxigenação previnem ventilação esofágica prolongada com deterioração grave.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Um adulto é intubado no pronto atendimento por insuficiência respiratória. Mantém pulso palpável e, após conexão ao circuito, há algum movimento torácico e condensação no tubo, mas o monitor não demonstra curva sustentada de CO₂ ao longo das primeiras ventilações.\n\nQual é a conduta de segurança mais apropriada?",
+        "options": [
+          "Tratar a posição como não confirmada, verificar prontamente e reoxigenar",
+          "Aceitar posicionamento porque houve expansão torácica",
+          "Aguardar a saturação cair antes de investigar",
+          "Fixar o tubo e usar radiografia como primeira confirmação"
+        ],
+        "answer": 0,
+        "why": [
+          "Sem CO₂ expirado sustentado a posição não deve ser aceita; verificação rápida e reoxigenação previnem ventilação esofágica prolongada com deterioração grave.",
+          "A expansão percebida e a condensação não são evidência confiável de intubação traqueal e podem ocorrer mesmo com o tubo mal posicionado.",
+          "A oximetria pode atrasar em relação à falha ventilatória; aguardar dessaturação desperdiça a janela para corrigir a causa e reoxigenar.",
+          "A radiografia pode ajudar a avaliar profundidade após confirmação, mas não deve atrasar a correção imediata de uma posição traqueal não verificada."
+        ],
+        "key": "Na dúvida sobre o tubo, oxigene e confirme antes de prosseguir.",
+        "ref": "DAS — Via aérea difícil não antecipada em adultos (2025)",
+        "url": "https://doi.org/10.1016/j.bja.2025.10.006",
+        "checkedOn": "2026-12-05",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese original após consulta dirigida ao Drive e confronto com fonte externa.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-05",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "DAS — Via aérea difícil não antecipada em adultos (2025)",
+        "url": "https://doi.org/10.1016/j.bja.2025.10.006",
+        "scope": "Confirmação por curva de CO₂, escalonamento e resgate."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Antonio Rivas — Trauma: avaliação inicial, vias aéreas e trauma torácico (2026)",
+        "url": "https://drive.google.com/file/d/1zwZqs8Phg2uGpvCts73UWhtc0vBXZ43F/view",
+        "scope": "Bloco 3: princípios de avaliação, via aérea definitiva e alternativas no trauma; capnografia e algoritmo de dificuldade conferidos na DAS.",
+        "driveFileId": "1zwZqs8Phg2uGpvCts73UWhtc0vBXZ43F",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}

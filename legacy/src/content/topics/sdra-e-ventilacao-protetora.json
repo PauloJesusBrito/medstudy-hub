@@ -1,0 +1,151 @@
+{
+  "schemaVersion": 1,
+  "id": "sdra-e-ventilacao-protetora",
+  "legacyIndex": null,
+  "area": "Medicina Intensiva",
+  "specialty": "Ventilação mecânica",
+  "title": "SDRA e ventilação protetora",
+  "subtitle": "Peso predito, pressão de platô e critérios de escalonamento",
+  "summary": [
+    [
+      "Reconhecer SDRA",
+      "Suspeite de lesão pulmonar inflamatória aguda diante de hipoxemia nova e opacidades bilaterais após insulto compatível. Edema exclusivamente hidrostático não explica o quadro; lesão inflamatória e disfunção cardíaca podem coexistir."
+    ],
+    [
+      "Escolher volume corrente",
+      "Use peso corporal predito, derivado de altura e sexo na fórmula de referência, e não o peso medido. Em adultos, uma referência inicial é 6 mL/kg de peso predito, ajustando dentro da estratégia de 4–8 mL/kg."
+    ],
+    [
+      "Medir o que importa",
+      "Meça a pressão de platô durante pausa inspiratória em condições apropriadas, como ausência de esforço ativo. A meta protetora usual é mantê-la abaixo de 30 cmH₂O. Pico elevado e platô estável sugerem aumento de resistência, não necessariamente piora de complacência."
+    ],
+    [
+      "PEEP e prona",
+      "Individualize a PEEP e observe repercussão hemodinâmica. A ATS sugere PEEP mais alta sem recrutamento prolongado na SDRA moderada a grave e mantém a indicação de prona prolongada na SDRA grave."
+    ],
+    [
+      "Reavaliar",
+      "Reveja sincronia, gasometria, perfusão e causas reversíveis de piora antes de elevar parâmetros. Pronação e escalonamento dependem de equipe treinada e protocolo local."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Reconhecer SDRA",
+      "html": "<p>Suspeite de lesão pulmonar inflamatória aguda diante de hipoxemia nova e opacidades bilaterais após insulto compatível. Edema exclusivamente hidrostático não explica o quadro; lesão inflamatória e disfunção cardíaca podem coexistir.</p>"
+    },
+    {
+      "title": "Escolher volume corrente",
+      "html": "<p>Use peso corporal predito, derivado de altura e sexo na fórmula de referência, e não o peso medido. Em adultos, uma referência inicial é 6 mL/kg de peso predito, ajustando dentro da estratégia de 4–8 mL/kg.</p>"
+    },
+    {
+      "title": "Medir o que importa",
+      "html": "<p>Meça a pressão de platô durante pausa inspiratória em condições apropriadas, como ausência de esforço ativo. A meta protetora usual é mantê-la abaixo de 30 cmH₂O. Pico elevado e platô estável sugerem aumento de resistência, não necessariamente piora de complacência.</p>"
+    },
+    {
+      "title": "PEEP e prona",
+      "html": "<p>Individualize a PEEP e observe repercussão hemodinâmica. A ATS sugere PEEP mais alta sem recrutamento prolongado na SDRA moderada a grave e mantém a indicação de prona prolongada na SDRA grave.</p>"
+    },
+    {
+      "title": "Reavaliar",
+      "html": "<p>Reveja sincronia, gasometria, perfusão e causas reversíveis de piora antes de elevar parâmetros. Pronação e escalonamento dependem de equipe treinada e protocolo local.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional. Consulte a diretriz e o protocolo institucional; revisão clínica independente pendente.",
+  "references": [
+    {
+      "title": "ATS — Ventilação mecânica na SDRA (2017)",
+      "url": "https://academic.oup.com/ajrccm/article/195/9/1253/8500154"
+    },
+    {
+      "title": "ATS — Atualização no manejo da SDRA (2024)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10870893/"
+    }
+  ],
+  "case": {
+    "title": "Pressões diferentes, hipóteses diferentes",
+    "presentation": "Após mudança de decúbito, um paciente ventilado apresenta elevação súbita da pressão de pico, com platô semelhante ao anterior e secreção visível no tubo.",
+    "question": "Qual hipótese mecânica deve ser investigada primeiro?",
+    "options": [
+      "Aumento de resistência no circuito ou via aérea",
+      "Queda isolada da complacência",
+      "Piora obrigatória da lesão inflamatória",
+      "Hipovolemia como causa direta da pressão de pico"
+    ],
+    "answer": 0,
+    "explanation": "A subida isolada do pico faz procurar secreção, dobra do tubo, broncoespasmo e problemas no circuito, sem dispensar avaliação imediata do paciente.",
+    "reference": {
+      "title": "ATS — Ventilação mecânica na SDRA (2017)",
+      "url": "https://academic.oup.com/ajrccm/article/195/9/1253/8500154"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "sdra-e-ventilacao-protetora:f001",
+      "question": "O volume corrente protetor usa qual peso?",
+      "answer": "Peso corporal predito por altura e sexo, não o peso real."
+    },
+    {
+      "id": "sdra-e-ventilacao-protetora:f002",
+      "question": "Quando considerar prona prolongada?",
+      "answer": "Na SDRA grave, sob protocolo e com equipe treinada."
+    }
+  ],
+  "questions": [
+    {
+      "id": "sdra-e-ventilacao-protetora:q001",
+      "stem": "Uma mulher de 49 anos, com obesidade e pneumonia extensa, é intubada após piora da hipoxemia. A radiografia mostra opacidades bilaterais, a equipe não identifica sobrecarga como explicação isolada e o volume atual foi calculado com o peso medido na admissão.\n\nQual ajuste melhor segue a estratégia ventilatória protetora?",
+      "options": [
+        "Aumentar o volume até normalizar imediatamente a PaCO₂",
+        "Recalcular pelo peso corporal predito e monitorar a pressão de platô",
+        "Regular o volume só pela pressão de pico",
+        "Usar peso medido, reduzindo a PEEP para compensar"
+      ],
+      "answer": 1,
+      "explanation": "O peso predito aproxima o tamanho pulmonar, enquanto a pressão de platô ajuda a acompanhar a carga alveolar nas condições de medida.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Uma mulher de 49 anos, com obesidade e pneumonia extensa, é intubada após piora da hipoxemia. A radiografia mostra opacidades bilaterais, a equipe não identifica sobrecarga como explicação isolada e o volume atual foi calculado com o peso medido na admissão.\n\nQual ajuste melhor segue a estratégia ventilatória protetora?",
+        "options": [
+          "Aumentar o volume até normalizar imediatamente a PaCO₂",
+          "Recalcular pelo peso corporal predito e monitorar a pressão de platô",
+          "Regular o volume só pela pressão de pico",
+          "Usar peso medido, reduzindo a PEEP para compensar"
+        ],
+        "answer": 1,
+        "why": [
+          "Normalizar rapidamente a PaCO₂ não é a meta prioritária quando isso requer volumes que submetem pulmões lesionados a maior distensão.",
+          "O peso predito aproxima o tamanho pulmonar, enquanto a pressão de platô ajuda a acompanhar a carga alveolar nas condições de medida.",
+          "A pressão de pico inclui resistência das vias aéreas e não substitui o platô para avaliar a pressão associada à distensão pulmonar.",
+          "A redução arbitrária da PEEP não corrige o volume excessivo calculado pelo peso real e ainda pode comprometer recrutamento e oxigenação."
+        ],
+        "key": "Ventilar pelo tamanho pulmonar, não pelo peso da balança.",
+        "ref": "ATS — Ventilação mecânica na SDRA (2017)",
+        "url": "https://academic.oup.com/ajrccm/article/195/9/1253/8500154",
+        "checkedOn": "2026-12-05",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese original de diretrizes oficiais; fonte diretamente correspondente não confirmada no Drive.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-05",
+    "acervoConsultado": false,
+    "externalReview": [
+      {
+        "title": "ATS — Ventilação mecânica na SDRA (2017)",
+        "url": "https://academic.oup.com/ajrccm/article/195/9/1253/8500154",
+        "scope": "Volume corrente por peso predito, pressão de platô e prona."
+      },
+      {
+        "title": "ATS — Atualização no manejo da SDRA (2024)",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10870893/",
+        "scope": "PEEP e posicionamento sobre manobras de recrutamento."
+      }
+    ],
+    "sourceCoverage": []
+  }
+}

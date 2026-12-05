@@ -1,0 +1,142 @@
+{
+  "schemaVersion": 1,
+  "id": "comunicacao-de-noticias-dificeis",
+  "legacyIndex": null,
+  "area": "Fundamentos e habilidades médicas",
+  "specialty": "Comunicação clínica",
+  "title": "Comunicação de notícias difíceis",
+  "subtitle": "Privacidade, preferências, acolhimento e próximos passos",
+  "summary": [
+    [
+      "Preparar antes de falar",
+      "Confirme o que se sabe e o que ainda está indefinido. Reserve privacidade e tempo, reduza interrupções e ofereça a presença de alguém escolhido pelo paciente."
+    ],
+    [
+      "Começar pela perspectiva",
+      "Pergunte o que a pessoa entendeu até aqui e quanto prefere saber naquele momento. Se houver barreira de idioma, use intérprete capacitado quando disponível, respeitando autonomia e sigilo."
+    ],
+    [
+      "Entregar por etapas",
+      "Avise que virá uma notícia difícil, use termos cotidianos e ofereça pequenos blocos de informação. Deixe espaço para silêncio e evite prometer um desfecho que ainda não pode ser conhecido."
+    ],
+    [
+      "Acolher a reação",
+      "Nomeie a emoção de forma respeitosa e valide a dificuldade. Faça uma pausa antes de corrigir informação ou entrar em detalhes; retome quando houver espaço para escuta e perguntas."
+    ],
+    [
+      "Combinar próximos passos",
+      "Explique o que será feito, quando e a quem recorrer. Peça que a pessoa diga o que compreendeu e registre preferências e acordos para que a próxima equipe mantenha continuidade."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Preparar antes de falar",
+      "html": "<p>Confirme o que se sabe e o que ainda está indefinido. Reserve privacidade e tempo, reduza interrupções e ofereça a presença de alguém escolhido pelo paciente.</p>"
+    },
+    {
+      "title": "Começar pela perspectiva",
+      "html": "<p>Pergunte o que a pessoa entendeu até aqui e quanto prefere saber naquele momento. Se houver barreira de idioma, use intérprete capacitado quando disponível, respeitando autonomia e sigilo.</p>"
+    },
+    {
+      "title": "Entregar por etapas",
+      "html": "<p>Avise que virá uma notícia difícil, use termos cotidianos e ofereça pequenos blocos de informação. Deixe espaço para silêncio e evite prometer um desfecho que ainda não pode ser conhecido.</p>"
+    },
+    {
+      "title": "Acolher a reação",
+      "html": "<p>Nomeie a emoção de forma respeitosa e valide a dificuldade. Faça uma pausa antes de corrigir informação ou entrar em detalhes; retome quando houver espaço para escuta e perguntas.</p>"
+    },
+    {
+      "title": "Combinar próximos passos",
+      "html": "<p>Explique o que será feito, quando e a quem recorrer. Peça que a pessoa diga o que compreendeu e registre preferências e acordos para que a próxima equipe mantenha continuidade.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional. Consulte a diretriz e o protocolo institucional; revisão clínica independente pendente.",
+  "references": [
+    {
+      "title": "INCA — Comunicação de notícias difíceis",
+      "url": "https://bvsms.saude.gov.br/bvs/publicacoes/inca/comunicacao_noticias_dificeis.pdf"
+    }
+  ],
+  "case": {
+    "title": "O silêncio faz parte",
+    "presentation": "Depois de ouvir um diagnóstico grave, o paciente fica calado e chora.",
+    "question": "Qual intervenção inicial é mais adequada?",
+    "options": [
+      "Preencher o silêncio com números e estágios",
+      "Pausar, oferecer presença e acolher a reação",
+      "Prometer cura para diminuir a ansiedade",
+      "Encerrar antes que ele possa perguntar"
+    ],
+    "answer": 1,
+    "explanation": "A pausa e a validação ajudam a acolher a reação; informações adicionais e planejamento podem vir quando for possível retomá-los.",
+    "reference": {
+      "title": "INCA — Comunicação de notícias difíceis",
+      "url": "https://bvsms.saude.gov.br/bvs/publicacoes/inca/comunicacao_noticias_dificeis.pdf"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "comunicacao-de-noticias-dificeis:f001",
+      "question": "Antes de revelar resultado difícil, o que perguntar?",
+      "answer": "O que a pessoa já entendeu, quanto deseja saber e se quer alguém de sua escolha presente."
+    },
+    {
+      "id": "comunicacao-de-noticias-dificeis:f002",
+      "question": "Como encerrar sem deixar a pessoa desamparada?",
+      "answer": "Combine o próximo passo, prazo e contato, e confirme o entendimento."
+    }
+  ],
+  "questions": [
+    {
+      "id": "comunicacao-de-noticias-dificeis:q001",
+      "stem": "Uma mulher de 58 anos, lúcida e capaz de decidir, retorna para receber o resultado de uma biópsia. Antes da consulta, o filho pede à equipe que omita o diagnóstico por receio de que ela se abale. A paciente não expressou antes como prefere receber informações.\n\nQual é a melhor forma de iniciar?",
+      "options": [
+        "Combinar com o filho que o diagnóstico será ocultado",
+        "Revelar todo o laudo na sala de espera para evitar discussão",
+        "Entregar o laudo sem explicação e pedir ao filho que cuide do assunto",
+        "Conversar em privacidade com a paciente, explorar suas preferências e acolher a preocupação familiar sem assumir a decisão por ela"
+      ],
+      "answer": 3,
+      "explanation": "O ambiente privado permite descobrir quanto a paciente deseja saber, se quer alguém junto e como compartilhar a notícia com clareza e respeito.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Uma mulher de 58 anos, lúcida e capaz de decidir, retorna para receber o resultado de uma biópsia. Antes da consulta, o filho pede à equipe que omita o diagnóstico por receio de que ela se abale. A paciente não expressou antes como prefere receber informações.\n\nQual é a melhor forma de iniciar?",
+        "options": [
+          "Combinar com o filho que o diagnóstico será ocultado",
+          "Revelar todo o laudo na sala de espera para evitar discussão",
+          "Entregar o laudo sem explicação e pedir ao filho que cuide do assunto",
+          "Conversar em privacidade com a paciente, explorar suas preferências e acolher a preocupação familiar sem assumir a decisão por ela"
+        ],
+        "answer": 3,
+        "why": [
+          "A preocupação do familiar merece escuta, mas não substitui a preferência da paciente capaz nem autoriza ocultar automaticamente informações sobre sua própria saúde.",
+          "Revelar o laudo em área pública compromete privacidade e não permite adaptar linguagem, ritmo e presença de acompanhantes à vontade da paciente.",
+          "Entregar o documento sem conversa não garante compreensão e transfere à família uma responsabilidade de comunicação clínica que deve permanecer com a equipe.",
+          "O ambiente privado permite descobrir quanto a paciente deseja saber, se quer alguém junto e como compartilhar a notícia com clareza e respeito."
+        ],
+        "key": "A preocupação da família informa a abordagem, mas a preferência da paciente guia a conversa.",
+        "ref": "INCA — Comunicação de notícias difíceis",
+        "url": "https://bvsms.saude.gov.br/bvs/publicacoes/inca/comunicacao_noticias_dificeis.pdf",
+        "checkedOn": "2026-12-05",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese original de diretrizes oficiais; fonte diretamente correspondente não confirmada no Drive.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-05",
+    "acervoConsultado": false,
+    "externalReview": [
+      {
+        "title": "INCA — Comunicação de notícias difíceis",
+        "url": "https://bvsms.saude.gov.br/bvs/publicacoes/inca/comunicacao_noticias_dificeis.pdf",
+        "scope": "Estratégias para preparação, comunicação e acolhimento em atenção à saúde."
+      }
+    ],
+    "sourceCoverage": []
+  }
+}

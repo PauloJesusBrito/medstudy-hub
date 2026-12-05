@@ -1,0 +1,199 @@
+{
+  "schemaVersion": 1,
+  "id": "sistemas-de-informacao-em-saude",
+  "legacyIndex": null,
+  "area": "Medicina Preventiva e APS",
+  "specialty": "Saúde coletiva",
+  "title": "Sistemas de Informação em Saúde",
+  "subtitle": "Como escolher SIM, SINASC, SINAN e dados da APS",
+  "summary": [
+    [
+      "Da pergunta à fonte",
+      "Escolha pelo evento a contar, não pelo local do atendimento. Defina território, período, unidade de análise e denominador antes de calcular o indicador."
+    ],
+    [
+      "SIM e SINASC",
+      "O SIM recebe dados da Declaração de Óbito; o SINASC recebe dados da Declaração de Nascido Vivo. Mortalidade infantil combina óbitos de menores de um ano e nascidos vivos sob recorte coerente."
+    ],
+    [
+      "SINAN e vigilância",
+      "Acompanha agravos de notificação em fluxos definidos pelo Ministério da Saúde. Notificação não equivale a confirmação; diferencie data de início, notificação, investigação e encerramento ao analisar uma série."
+    ],
+    [
+      "e-SUS APS, SISAB e Siaps",
+      "e-SUS APS é estratégia de registro e informatização. Siaps sucede o SISAB na gestão das informações da APS; consulte a norma e o painel adequados à competência analisada, sem tratar a sigla histórica como erro em prova antiga."
+    ],
+    [
+      "Qualidade e sigilo",
+      "Examine duplicidades, cobertura, campos ignorados, mudanças de definição e atraso de processamento. Use agregados para divulgação e trate dados individuais pelo fluxo autorizado, com acesso mínimo necessário."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Da pergunta à fonte",
+      "html": "<p>Escolha pelo evento a contar, não pelo local do atendimento. Defina território, período, unidade de análise e denominador antes de calcular o indicador.</p>"
+    },
+    {
+      "title": "SIM e SINASC",
+      "html": "<p>O SIM recebe dados da Declaração de Óbito; o SINASC recebe dados da Declaração de Nascido Vivo. Mortalidade infantil combina óbitos de menores de um ano e nascidos vivos sob recorte coerente.</p>"
+    },
+    {
+      "title": "SINAN e vigilância",
+      "html": "<p>Acompanha agravos de notificação em fluxos definidos pelo Ministério da Saúde. Notificação não equivale a confirmação; diferencie data de início, notificação, investigação e encerramento ao analisar uma série.</p>"
+    },
+    {
+      "title": "e-SUS APS, SISAB e Siaps",
+      "html": "<p>e-SUS APS é estratégia de registro e informatização. Siaps sucede o SISAB na gestão das informações da APS; consulte a norma e o painel adequados à competência analisada, sem tratar a sigla histórica como erro em prova antiga.</p>"
+    },
+    {
+      "title": "Qualidade e sigilo",
+      "html": "<p>Examine duplicidades, cobertura, campos ignorados, mudanças de definição e atraso de processamento. Use agregados para divulgação e trate dados individuais pelo fluxo autorizado, com acesso mínimo necessário.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional. Consulte a diretriz e o protocolo institucional; revisão clínica independente pendente.",
+  "references": [
+    {
+      "title": "Ministério da Saúde — SIM",
+      "url": "https://www.gov.br/saude/pt-br/composicao/svsa/sistemas-de-informacao/sim"
+    },
+    {
+      "title": "Ministério da Saúde — SINASC",
+      "url": "https://www.gov.br/saude/pt-br/composicao/svsa/sistemas-de-informacao/sinasc"
+    },
+    {
+      "title": "Ministério da Saúde — SINAN",
+      "url": "https://www.gov.br/saude/pt-br/composicao/svsa/sistemas-de-informacao/sinan/sinan"
+    },
+    {
+      "title": "Ministério da Saúde — Sistemas de Informação e monitoramento",
+      "url": "https://www.gov.br/saude/pt-br/composicao/saes/drac/sistemas"
+    },
+    {
+      "title": "Ministério da Saúde — Siaps",
+      "url": "https://sisabv2.saude.gov.br/"
+    },
+    {
+      "title": "Ministério da Saúde — Portaria GM/MS 10.192/2026",
+      "url": "https://bvsms.saude.gov.br/bvs/saudelegis/gm/2026/prt10192_06_02_2026.html"
+    },
+    {
+      "title": "Bruno Souza — Sistemas de Informação em Saúde (2021)",
+      "url": "https://drive.google.com/file/d/1ym-JDa1IinGZYnYKMGm0msRUQHam4PP8/view"
+    }
+  ],
+  "case": {
+    "title": "Óbito não é internação",
+    "presentation": "A vigilância quer descrever causas básicas dos óbitos do município, inclusive os ocorridos fora do hospital.",
+    "question": "Qual base usar primeiro?",
+    "options": [
+      "SIH/SUS",
+      "SINASC",
+      "SIM",
+      "Cadastro do e-SUS APS"
+    ],
+    "answer": 2,
+    "explanation": "O SIM é a fonte de mortalidade, baseado na Declaração de Óbito, independentemente de internação.",
+    "reference": {
+      "title": "Ministério da Saúde — SIM",
+      "url": "https://www.gov.br/saude/pt-br/composicao/svsa/sistemas-de-informacao/sim"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "sistemas-de-informacao-em-saude:f001",
+      "question": "Quais sistemas compõem a taxa de mortalidade infantil?",
+      "answer": "SIM para óbitos de menores de um ano e SINASC para nascidos vivos."
+    },
+    {
+      "id": "sistemas-de-informacao-em-saude:f002",
+      "question": "Qual relação existe entre Siaps e SISAB?",
+      "answer": "O Siaps sucede o SISAB como repositório nacional de informações da APS; leia séries antigas conforme a competência."
+    }
+  ],
+  "questions": [
+    {
+      "id": "sistemas-de-informacao-em-saude:q001",
+      "stem": "Uma equipe municipal precisa comparar a mortalidade infantil entre dois anos. Parte dos nascimentos e óbitos ocorreu no hospital da cidade vizinha, onde são encaminhadas as gestantes de alto risco. A comparação deve representar a população residente no município.\n\nComo construir o indicador?",
+      "options": [
+        "Internações pediátricas do SIH divididas pela população total",
+        "Óbitos infantis do SIM e nascidos vivos do SINASC, ambos por residência",
+        "Declarações de nascido vivo divididas por óbitos hospitalares por ocorrência",
+        "Notificações do SINAN divididas pelo número de consultas na APS"
+      ],
+      "answer": 1,
+      "explanation": "Cruzar óbitos infantis e nascidos vivos pela mesma residência e período reduz a distorção causada pelos atendimentos realizados em municípios de referência.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Uma equipe municipal precisa comparar a mortalidade infantil entre dois anos. Parte dos nascimentos e óbitos ocorreu no hospital da cidade vizinha, onde são encaminhadas as gestantes de alto risco. A comparação deve representar a população residente no município.\n\nComo construir o indicador?",
+        "options": [
+          "Internações pediátricas do SIH divididas pela população total",
+          "Óbitos infantis do SIM e nascidos vivos do SINASC, ambos por residência",
+          "Declarações de nascido vivo divididas por óbitos hospitalares por ocorrência",
+          "Notificações do SINAN divididas pelo número de consultas na APS"
+        ],
+        "answer": 1,
+        "why": [
+          "Internações incluem eventos sem desfecho fatal e a população total não corresponde ao denominador epidemiológico específico da taxa de mortalidade infantil.",
+          "Cruzar óbitos infantis e nascidos vivos pela mesma residência e período reduz a distorção causada pelos atendimentos realizados em municípios de referência.",
+          "Contar por ocorrência desloca casos para a cidade que concentra atendimentos e inverte numerador e denominador previstos na medida de mortalidade infantil.",
+          "Notificações e consultas medem outros eventos do sistema, sem representar obrigatoriamente os óbitos infantis nem a coorte de nascidos vivos residente."
+        ],
+        "key": "Alinhe evento, denominador, residência e período antes de calcular.",
+        "ref": "Ministério da Saúde — SIM",
+        "url": "https://www.gov.br/saude/pt-br/composicao/svsa/sistemas-de-informacao/sim",
+        "checkedOn": "2026-12-05",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese original após consulta dirigida ao Drive e confronto com fonte externa.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-05",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "Ministério da Saúde — SIM",
+        "url": "https://www.gov.br/saude/pt-br/composicao/svsa/sistemas-de-informacao/sim",
+        "scope": "Declaração de Óbito e fonte oficial de mortalidade."
+      },
+      {
+        "title": "Ministério da Saúde — SINASC",
+        "url": "https://www.gov.br/saude/pt-br/composicao/svsa/sistemas-de-informacao/sinasc",
+        "scope": "Declaração de Nascido Vivo e fonte oficial de nascimentos."
+      },
+      {
+        "title": "Ministério da Saúde — SINAN",
+        "url": "https://www.gov.br/saude/pt-br/composicao/svsa/sistemas-de-informacao/sinan/sinan",
+        "scope": "Notificação e investigação de agravos."
+      },
+      {
+        "title": "Ministério da Saúde — Sistemas de Informação e monitoramento",
+        "url": "https://www.gov.br/saude/pt-br/composicao/saes/drac/sistemas",
+        "scope": "Finalidade administrativa dos sistemas e links oficiais."
+      },
+      {
+        "title": "Ministério da Saúde — Siaps",
+        "url": "https://sisabv2.saude.gov.br/",
+        "scope": "Transição do SISAB e repositório nacional da APS."
+      },
+      {
+        "title": "Ministério da Saúde — Portaria GM/MS 10.192/2026",
+        "url": "https://bvsms.saude.gov.br/bvs/saudelegis/gm/2026/prt10192_06_02_2026.html",
+        "scope": "Registro e envio de procedimentos pelo e-SUS APS ao Siaps."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Bruno Souza — Sistemas de Informação em Saúde (2021)",
+        "url": "https://drive.google.com/file/d/1ym-JDa1IinGZYnYKMGm0msRUQHam4PP8/view",
+        "scope": "Seção 1: SIM, SINAN, SINASC e SISAB; atualização do Siaps consultada no portal e na portaria vigentes.",
+        "driveFileId": "1ym-JDa1IinGZYnYKMGm0msRUQHam4PP8",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}
