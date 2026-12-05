@@ -149,3 +149,5 @@ th { background: var(--light-green); }
 .file-list { padding: 0; list-style: none; overflow-wrap: anywhere; }
 .file-list li { display: grid; gap: .25rem; padding: .8rem 0; border-bottom: 1px solid var(--line); }
 .pagination { display: flex; flex-wrap: wrap; gap: 1rem; margin-block: 1rem; }
+
+.drive-preview { width: 100%; height: min(72vh, 850px); min-height: 320px; border: 1px solid currentColor; }

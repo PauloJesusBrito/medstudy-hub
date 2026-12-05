@@ -9,6 +9,7 @@ export default function LibraryPage() {
   return <>
     <h1>Áreas de Estudo</h1>
     <p className="lede">Escolha uma área e navegue pelas suas especialidades até chegar ao capítulo.</p>
+    <p><Link href="/cientifica/acervo">Consultar materiais de estudo do Drive</Link></p>
     {studyGroups.map(group => <section className="area-section" aria-label={group.title} key={group.title}>
       <h2>{group.title}</h2>
       <ul className="area-grid">

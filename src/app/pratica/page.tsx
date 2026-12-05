@@ -26,6 +26,7 @@ export default async function PracticePage({ searchParams }: { searchParams: Par
   return <>
     <h1>Banco de Questões</h1>
     <p className="lede">Monte seu treino por área, especialidade, capítulo e dificuldade.</p>
+    <p><Link href="/cientifica/acervo?tipo=questoes">Consultar provas e questões do Drive</Link></p>
     <PracticeFilter key={key} initial={selection} chapters={topics.map(({ id, title, area, specialty }) => ({ id, title, area, specialty }))} />
     {scope && <p className="result-count">Treino selecionado · <b>{scope}</b></p>}
     {questions.length > 0
