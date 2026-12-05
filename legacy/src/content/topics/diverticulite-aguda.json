@@ -1,0 +1,138 @@
+{
+  "schemaVersion": 1,
+  "id": "diverticulite-aguda",
+  "legacyIndex": null,
+  "area": "Cirurgia",
+  "specialty": "Cirurgia Geral",
+  "title": "Diverticulite aguda",
+  "subtitle": "Diferenciar doença não complicada de abscesso, perfuração e obstrução",
+  "summary": [
+    [
+      "Diverticulose não é diverticulite",
+      "Divertículos incidentais não explicam automaticamente dor. Diverticulite costuma causar dor persistente no quadrante inferior esquerdo, com febre ou alteração do hábito intestinal, mas a apresentação varia. Considere colite, câncer, causas urinárias, ginecológicas e outras causas de abdome agudo."
+    ],
+    [
+      "Encontre o que torna o quadro complicado",
+      "Sinais peritoneais, sepse, vômitos persistentes ou distensão com obstipação exigem investigação urgente. TC de abdome e pelve com contraste quando apropriado ajuda a reconhecer abscesso, perfuração, fístula ou obstrução. O risco e a estratégia de contraste devem ser avaliados no contexto individual."
+    ],
+    [
+      "Individualize tratamento e reavaliação",
+      "Em casos selecionados, leves, sem complicação e em pessoas sistemicamente bem, a diretriz NICE admite manejo sem antibiótico com orientação e seguimento. Imunossupressão, comorbidade relevante, sinais sistêmicos ou complicação mudam a estratégia. Abscesso pode requerer drenagem e avaliação cirúrgica; peritonite não é caso de simples observação domiciliar. Colonoscopia não é exame inicial na inflamação aguda."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Diverticulose não é diverticulite",
+      "html": "<p>Divertículos incidentais não explicam automaticamente dor. Diverticulite costuma causar dor persistente no quadrante inferior esquerdo, com febre ou alteração do hábito intestinal, mas a apresentação varia. Considere colite, câncer, causas urinárias, ginecológicas e outras causas de abdome agudo.</p>"
+    },
+    {
+      "title": "Encontre o que torna o quadro complicado",
+      "html": "<p>Sinais peritoneais, sepse, vômitos persistentes ou distensão com obstipação exigem investigação urgente. TC de abdome e pelve com contraste quando apropriado ajuda a reconhecer abscesso, perfuração, fístula ou obstrução. O risco e a estratégia de contraste devem ser avaliados no contexto individual.</p>"
+    },
+    {
+      "title": "Individualize tratamento e reavaliação",
+      "html": "<p>Em casos selecionados, leves, sem complicação e em pessoas sistemicamente bem, a diretriz NICE admite manejo sem antibiótico com orientação e seguimento. Imunossupressão, comorbidade relevante, sinais sistêmicos ou complicação mudam a estratégia. Abscesso pode requerer drenagem e avaliação cirúrgica; peritonite não é caso de simples observação domiciliar. Colonoscopia não é exame inicial na inflamação aguda.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "NICE NG147 — Doença diverticular: diagnóstico e manejo",
+      "url": "https://www.nice.org.uk/guidance/ng147/chapter/Recommendations"
+    },
+    {
+      "title": "Isabella Parente — Divertículos colônicos e divertículo de Meckel, resumo de 2022",
+      "url": "https://drive.google.com/file/d/1eHEVTF7ydGFgct4rNXkS_gcAL5DlaaYV/view"
+    }
+  ],
+  "case": {
+    "title": "Coleção na TC",
+    "presentation": "Uma paciente com dor em fossa ilíaca esquerda e febre tem abscesso pericólico na TC.",
+    "question": "Como classificar?",
+    "options": [
+      "Diverticulite complicada",
+      "Diverticulose sem inflamação",
+      "Diverticulite não complicada",
+      "Sangramento diverticular isolado"
+    ],
+    "answer": 0,
+    "explanation": "A presença de abscesso modifica a classificação e requer avaliação hospitalar de antibioticoterapia e controle do foco conforme o contexto.",
+    "reference": {
+      "title": "NICE NG147 — Doença diverticular: diagnóstico e manejo",
+      "url": "https://www.nice.org.uk/guidance/ng147/chapter/Recommendations"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "diverticulite-aguda:f001",
+      "question": "Todo caso leve de diverticulite requer antibiótico?",
+      "answer": "Não em casos selecionados, não complicados e sistemicamente bem; avalie risco, seguimento, protocolo local e possibilidade de piora."
+    },
+    {
+      "id": "diverticulite-aguda:f002",
+      "question": "Na suspeita de complicação, o que a TC acrescenta?",
+      "answer": "Identifica coleção, perfuração, obstrução ou outra causa e ajuda a planejar o manejo."
+    }
+  ],
+  "questions": [
+    {
+      "id": "diverticulite-aguda:q001",
+      "stem": "Um homem de 55 anos tem dor no quadrante inferior esquerdo, febre e desconforto à palpação. A tomografia identifica espessamento sigmoide e uma coleção pericólica de quatro centímetros. Ele está hemodinamicamente estável, sem evidência de hemorragia e sem acompanhamento já estabelecido.\n\nComo interpretar o achado e definir o destino inicial?",
+      "options": [
+        "Diverticulose simples; alta sem plano",
+        "Diverticulite complicada; avaliação hospitalar de antibiótico e controle do foco",
+        "Diverticulite não complicada pela ausência de choque",
+        "Colonoscopia como primeira medida para esvaziar a coleção"
+      ],
+      "answer": 1,
+      "explanation": "O abscesso torna a diverticulite complicada e exige avaliação hospitalar da estratégia, incluindo antibiótico e possibilidade de drenagem conforme acesso e evolução.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Um homem de 55 anos tem dor no quadrante inferior esquerdo, febre e desconforto à palpação. A tomografia identifica espessamento sigmoide e uma coleção pericólica de quatro centímetros. Ele está hemodinamicamente estável, sem evidência de hemorragia e sem acompanhamento já estabelecido.\n\nComo interpretar o achado e definir o destino inicial?",
+        "options": [
+          "Diverticulose simples; alta sem plano",
+          "Diverticulite complicada; avaliação hospitalar de antibiótico e controle do foco",
+          "Diverticulite não complicada pela ausência de choque",
+          "Colonoscopia como primeira medida para esvaziar a coleção"
+        ],
+        "answer": 1,
+        "why": [
+          "A coleção associada a dor e febre indica processo inflamatório complicado, não um achado incidental de divertículos sem inflamação.",
+          "O abscesso torna a diverticulite complicada e exige avaliação hospitalar da estratégia, incluindo antibiótico e possibilidade de drenagem conforme acesso e evolução.",
+          "Choque não é exigido para definir complicação, pois a demonstração de um abscesso pericólico já muda a classificação e o manejo.",
+          "Colonoscopia não é abordagem inicial para drenar um abscesso pericólico durante o episódio agudo e não deve atrasar o tratamento."
+        ],
+        "key": "Abscesso muda a estratégia mesmo no paciente estável.",
+        "ref": "NICE NG147 — Doença diverticular: diagnóstico e manejo",
+        "url": "https://www.nice.org.uk/guidance/ng147/chapter/Recommendations",
+        "checkedOn": "2026-12-05",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese própria com leitura textual dirigida do acervo e confronto com referências oficiais. Nenhum enunciado ou imagem do acervo foi importado.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-05",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "NICE NG147 — Doença diverticular: diagnóstico e manejo",
+        "url": "https://www.nice.org.uk/guidance/ng147/chapter/Recommendations",
+        "scope": "Gravidade, exame de imagem e uso seletivo de antibiótico."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Isabella Parente — Divertículos colônicos e divertículo de Meckel, resumo de 2022",
+        "url": "https://drive.google.com/file/d/1eHEVTF7ydGFgct4rNXkS_gcAL5DlaaYV/view",
+        "scope": "Leitura da definição de diverticulite e da imagem colônica, sem incluir Meckel; manejo conferido separadamente. Arquivo no grupo “12. Divertículos Colônicos e Divertículo de Meckel” da coleção “Gastroenterologia - Extensivo”; não equivale à leitura integral da pasta.",
+        "driveFileId": "1eHEVTF7ydGFgct4rNXkS_gcAL5DlaaYV",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}

@@ -1,0 +1,147 @@
+{
+  "schemaVersion": 1,
+  "id": "demencia-e-avaliacao-cognitiva",
+  "legacyIndex": null,
+  "area": "Clínica Médica",
+  "specialty": "Neurologia",
+  "title": "Demência e avaliação cognitiva inicial",
+  "subtitle": "Trajetória, funcionalidade e diferencial com delirium",
+  "summary": [
+    [
+      "Funcionalidade dá sentido ao resultado",
+      "Pergunte à pessoa e a alguém de confiança sobre a evolução em relação ao próprio desempenho anterior. Dificuldade para gerir dinheiro ou medicamentos, atribuível ao declínio cognitivo, pode revelar perda de independência antes das dificuldades de banho ou alimentação. Testes de rastreio apoiam a avaliação, mas escolaridade, audição e contexto afetam os resultados."
+    ],
+    [
+      "Delirium, depressão e causas modificáveis",
+      "Horas ou dias de desatenção flutuante sugerem delirium e exigem procurar precipitantes, inclusive em quem já tinha demência. Reveja medicamentos, sono, humor e perda sensorial. Selecione exames para condições tratáveis e outras causas conforme história, exame e fluxo local."
+    ],
+    [
+      "Do diagnóstico sindrômico ao cuidado",
+      "Um curso amnéstico progressivo pode sugerir Alzheimer, mas não define a etiologia sozinho. Identifique o que a pessoa consegue fazer, riscos em casa, necessidades do cuidador e rede de apoio. Combine retorno e estratégias de segurança; progressão muito rápida, sinais neurológicos atípicos ou início precoce merecem avaliação dirigida."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Funcionalidade dá sentido ao resultado",
+      "html": "<p>Pergunte à pessoa e a alguém de confiança sobre a evolução em relação ao próprio desempenho anterior. Dificuldade para gerir dinheiro ou medicamentos, atribuível ao declínio cognitivo, pode revelar perda de independência antes das dificuldades de banho ou alimentação. Testes de rastreio apoiam a avaliação, mas escolaridade, audição e contexto afetam os resultados.</p>"
+    },
+    {
+      "title": "Delirium, depressão e causas modificáveis",
+      "html": "<p>Horas ou dias de desatenção flutuante sugerem delirium e exigem procurar precipitantes, inclusive em quem já tinha demência. Reveja medicamentos, sono, humor e perda sensorial. Selecione exames para condições tratáveis e outras causas conforme história, exame e fluxo local.</p>"
+    },
+    {
+      "title": "Do diagnóstico sindrômico ao cuidado",
+      "html": "<p>Um curso amnéstico progressivo pode sugerir Alzheimer, mas não define a etiologia sozinho. Identifique o que a pessoa consegue fazer, riscos em casa, necessidades do cuidador e rede de apoio. Combine retorno e estratégias de segurança; progressão muito rápida, sinais neurológicos atípicos ou início precoce merecem avaliação dirigida.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "Ministério da Saúde — PCDT da Doença de Alzheimer",
+      "url": "https://www.gov.br/conitec/pt-br/midias/protocolos/pcdt-da-doenca-de-alzheimer"
+    },
+    {
+      "title": "NICE NG97 — Demência: avaliação, manejo e apoio",
+      "url": "https://www.nice.org.uk/guidance/ng97/chapter/Recommendations"
+    },
+    {
+      "title": "Victor Fiorini — Demências, resumo de 2026",
+      "url": "https://drive.google.com/file/d/14SOWDQhkunPwjsPO114-ztQLdP2cS4J_/view"
+    }
+  ],
+  "case": {
+    "title": "A piora aconteceu ontem",
+    "presentation": "Uma pessoa com demência estável apresenta desatenção que oscila durante o dia após internação.",
+    "question": "Qual prioridade?",
+    "options": [
+      "Buscar delirium sobreposto e suas causas",
+      "Reclassificar imediatamente Alzheimer como avançado",
+      "Interpretar como senescência",
+      "Iniciar apenas treino de memória"
+    ],
+    "answer": 0,
+    "explanation": "A alteração aguda e flutuante não é explicada por simples progressão da demência.",
+    "reference": {
+      "title": "Ministério da Saúde — PCDT da Doença de Alzheimer",
+      "url": "https://www.gov.br/conitec/pt-br/midias/protocolos/pcdt-da-doenca-de-alzheimer"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "demencia-e-avaliacao-cognitiva:f001",
+      "question": "O que diferencia comprometimento cognitivo leve de síndrome demencial?",
+      "answer": "Na síndrome demencial o declínio interfere na independência; no comprometimento leve ela está essencialmente preservada."
+    },
+    {
+      "id": "demencia-e-avaliacao-cognitiva:f002",
+      "question": "Quais exemplos de atividades instrumentais ajudam na anamnese?",
+      "answer": "Usar transporte, preparar refeições, gerir finanças e organizar medicamentos."
+    }
+  ],
+  "questions": [
+    {
+      "id": "demencia-e-avaliacao-cognitiva:q001",
+      "stem": "Um homem de 72 anos apresenta perda progressiva de memória ao longo de dois anos. A filha relata que passou a pagar as contas e separar os medicamentos porque ele repetidamente esquecia ou cometia erros, embora ainda consiga tomar banho e se vestir sozinho. Não há desatenção flutuante.\n\nQual achado favorece síndrome demencial em vez de comprometimento cognitivo leve?",
+      "options": [
+        "Idade acima de 70 anos",
+        "Banho e vestuário preservados",
+        "Perda de independência nas atividades instrumentais por causa do declínio",
+        "Ausência de oscilação em horas como critério suficiente"
+      ],
+      "answer": 2,
+      "explanation": "O declínio cognitivo já interfere na independência para finanças e medicamentos, sustentando síndrome demencial no contexto da avaliação clínica.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Um homem de 72 anos apresenta perda progressiva de memória ao longo de dois anos. A filha relata que passou a pagar as contas e separar os medicamentos porque ele repetidamente esquecia ou cometia erros, embora ainda consiga tomar banho e se vestir sozinho. Não há desatenção flutuante.\n\nQual achado favorece síndrome demencial em vez de comprometimento cognitivo leve?",
+        "options": [
+          "Idade acima de 70 anos",
+          "Banho e vestuário preservados",
+          "Perda de independência nas atividades instrumentais por causa do declínio",
+          "Ausência de oscilação em horas como critério suficiente"
+        ],
+        "answer": 2,
+        "why": [
+          "A idade aumenta risco, mas não é um critério que separa independentemente comprometimento cognitivo leve de síndrome demencial no indivíduo.",
+          "A preservação de atividades básicas não exclui demência inicial, pois o prejuízo instrumental pode aparecer antes da dependência para autocuidado.",
+          "O declínio cognitivo já interfere na independência para finanças e medicamentos, sustentando síndrome demencial no contexto da avaliação clínica.",
+          "A ausência de flutuação reduz suspeita de delirium, mas não é suficiente para distinguir demência de comprometimento cognitivo leve."
+        ],
+        "key": "Avalie o efeito cognitivo sobre a vida real, não só a pontuação de rastreio.",
+        "ref": "Ministério da Saúde — PCDT da Doença de Alzheimer",
+        "url": "https://www.gov.br/conitec/pt-br/midias/protocolos/pcdt-da-doenca-de-alzheimer",
+        "checkedOn": "2026-12-05",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese própria com leitura textual dirigida do acervo e confronto com referências oficiais. Nenhum enunciado ou imagem do acervo foi importado.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-05",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "Ministério da Saúde — PCDT da Doença de Alzheimer",
+        "url": "https://www.gov.br/conitec/pt-br/midias/protocolos/pcdt-da-doenca-de-alzheimer",
+        "scope": "Avaliação clínica, diagnósticos diferenciais e cuidado."
+      },
+      {
+        "title": "NICE NG97 — Demência: avaliação, manejo e apoio",
+        "url": "https://www.nice.org.uk/guidance/ng97/chapter/Recommendations",
+        "scope": "Avaliação cognitiva, causas reversíveis e orientação ao cuidador."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Victor Fiorini — Demências, resumo de 2026",
+        "url": "https://drive.google.com/file/d/14SOWDQhkunPwjsPO114-ztQLdP2cS4J_/view",
+        "scope": "Seções de síndrome cognitiva, funcionalidade, diferenciais e perfil inicial da doença de Alzheimer. Arquivo no grupo “4. Demências” da coleção “Neurologia-Extensivo”; não equivale à leitura integral da pasta.",
+        "driveFileId": "14SOWDQhkunPwjsPO114-ztQLdP2cS4J_",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}

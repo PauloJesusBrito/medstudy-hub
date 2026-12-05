@@ -1,0 +1,147 @@
+{
+  "schemaVersion": 1,
+  "id": "epilepsia-primeira-crise",
+  "legacyIndex": null,
+  "area": "Clínica Médica",
+  "specialty": "Neurologia",
+  "title": "Primeira crise epiléptica no adulto",
+  "subtitle": "Crise provocada, risco de recorrência e avaliação inicial",
+  "summary": [
+    [
+      "Confirme o evento",
+      "Reconstrua o início, o que foi visto, a recuperação e os antecedentes. Uma testemunha ou vídeo pode esclarecer desvio ocular, automatismos ou movimentos precedidos de sintomas focais. Abalos durante perda de consciência não provam epilepsia: considere síncope e faça ECG na avaliação inicial. Confusão persistente também exige considerar outras causas."
+    ],
+    [
+      "Provocada ou não provocada?",
+      "Hipoglicemia, alteração metabólica importante, abstinência de álcool ou lesão cerebral aguda podem provocar uma crise sintomática aguda. Corrija a causa e não conclua automaticamente que há epilepsia. Uma crise não provocada pode estabelecer epilepsia em circunstâncias específicas de alto risco de recorrência ou quando existe síndrome definida."
+    ],
+    [
+      "Exames e continuidade",
+      "Verifique glicemia e investigue causas guiado pelo contexto. EEG apoia diagnóstico e classificação, mas normalidade não exclui epilepsia. Imagem urgente é orientada por sinais como déficit focal persistente ou suspeita de uma causa aguda; RM pode ser necessária na investigação estrutural. Documente a orientação de segurança e organize avaliação especializada."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Confirme o evento",
+      "html": "<p>Reconstrua o início, o que foi visto, a recuperação e os antecedentes. Uma testemunha ou vídeo pode esclarecer desvio ocular, automatismos ou movimentos precedidos de sintomas focais. Abalos durante perda de consciência não provam epilepsia: considere síncope e faça ECG na avaliação inicial. Confusão persistente também exige considerar outras causas.</p>"
+    },
+    {
+      "title": "Provocada ou não provocada?",
+      "html": "<p>Hipoglicemia, alteração metabólica importante, abstinência de álcool ou lesão cerebral aguda podem provocar uma crise sintomática aguda. Corrija a causa e não conclua automaticamente que há epilepsia. Uma crise não provocada pode estabelecer epilepsia em circunstâncias específicas de alto risco de recorrência ou quando existe síndrome definida.</p>"
+    },
+    {
+      "title": "Exames e continuidade",
+      "html": "<p>Verifique glicemia e investigue causas guiado pelo contexto. EEG apoia diagnóstico e classificação, mas normalidade não exclui epilepsia. Imagem urgente é orientada por sinais como déficit focal persistente ou suspeita de uma causa aguda; RM pode ser necessária na investigação estrutural. Documente a orientação de segurança e organize avaliação especializada.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "NICE NG217 — Diagnóstico e avaliação da epilepsia",
+      "url": "https://www.nice.org.uk/guidance/ng217/chapter/1-Diagnosis-and-assessment-of-epilepsy"
+    },
+    {
+      "title": "Ministério da Saúde — PCDT da Epilepsia",
+      "url": "https://www.gov.br/saude/pt-br/assuntos/pcdt/e/epilepsia/view"
+    },
+    {
+      "title": "Victor Fiorini — Epilepsias, resumo de 2023",
+      "url": "https://drive.google.com/file/d/1ZAi9nkQgbRl8j2CKuUYX-YiNv7sZn1l3/view"
+    }
+  ],
+  "case": {
+    "title": "Crise durante hipoglicemia",
+    "presentation": "Uma mulher em insulinoterapia tem convulsão com glicemia de 34 mg/dL e recupera o estado basal após a correção. A equipe identifica erro de administração.",
+    "question": "Qual classificação melhor descreve o episódio?",
+    "options": [
+      "Crise sintomática aguda",
+      "Epilepsia provada",
+      "Crise de ausência",
+      "Crise não provocada"
+    ],
+    "answer": 0,
+    "explanation": "A associação temporal com hipoglicemia grave sustenta crise sintomática aguda; a causa metabólica deve ser abordada.",
+    "reference": {
+      "title": "NICE NG217 — Diagnóstico e avaliação da epilepsia",
+      "url": "https://www.nice.org.uk/guidance/ng217/chapter/1-Diagnosis-and-assessment-of-epilepsy"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "epilepsia-primeira-crise:f001",
+      "question": "Um EEG normal exclui epilepsia?",
+      "answer": "Não. O EEG complementa a avaliação clínica e pode ser normal entre as crises."
+    },
+    {
+      "id": "epilepsia-primeira-crise:f002",
+      "question": "Toda crise provocada implica tratamento antiepiléptico permanente?",
+      "answer": "Não. A necessidade depende da etiologia, do período de risco e da avaliação individual."
+    }
+  ],
+  "questions": [
+    {
+      "id": "epilepsia-primeira-crise:q001",
+      "stem": "Um homem de 27 anos sem história de epilepsia apresenta pela primeira vez movimentos tônico-clônicos testemunhados e depois confusão transitória. Na avaliação, já recuperou o estado basal, sem déficit focal; glicemia, eletrólitos e ECG não evidenciam desencadeante imediato. Um EEG de rotina realizado na investigação é normal.\n\nComo interpretar esse resultado?",
+      "options": [
+        "Exclui epilepsia e encerra a investigação",
+        "Não exclui epilepsia; mantenha investigação clínica e especializada",
+        "Confirma uma crise sintomática aguda",
+        "Confirma origem psicogênica"
+      ],
+      "answer": 1,
+      "explanation": "História e risco orientam os próximos passos mesmo com EEG normal; o exame tem função de apoio, não de exclusão.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Um homem de 27 anos sem história de epilepsia apresenta pela primeira vez movimentos tônico-clônicos testemunhados e depois confusão transitória. Na avaliação, já recuperou o estado basal, sem déficit focal; glicemia, eletrólitos e ECG não evidenciam desencadeante imediato. Um EEG de rotina realizado na investigação é normal.\n\nComo interpretar esse resultado?",
+        "options": [
+          "Exclui epilepsia e encerra a investigação",
+          "Não exclui epilepsia; mantenha investigação clínica e especializada",
+          "Confirma uma crise sintomática aguda",
+          "Confirma origem psicogênica"
+        ],
+        "answer": 1,
+        "why": [
+          "Um EEG interictal normal não exclui epilepsia e não deve ser usado sozinho para decidir ou encerrar a investigação.",
+          "História e risco orientam os próximos passos mesmo com EEG normal; o exame tem função de apoio, não de exclusão.",
+          "Não foi demonstrado insulto agudo metabólico ou estrutural responsável, e o EEG normal não estabelece uma crise provocada.",
+          "O diagnóstico de evento funcional exige correlação clínica positiva e, conforme o caso, registro do episódio; não decorre de EEG normal."
+        ],
+        "key": "A classificação é clínica, com exames escolhidos para responder a hipóteses.",
+        "ref": "NICE NG217 — Diagnóstico e avaliação da epilepsia",
+        "url": "https://www.nice.org.uk/guidance/ng217/chapter/1-Diagnosis-and-assessment-of-epilepsy",
+        "checkedOn": "2026-12-05",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese própria com leitura textual dirigida do acervo e confronto com referências oficiais. Nenhum enunciado ou imagem do acervo foi importado.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-05",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "NICE NG217 — Diagnóstico e avaliação da epilepsia",
+        "url": "https://www.nice.org.uk/guidance/ng217/chapter/1-Diagnosis-and-assessment-of-epilepsy",
+        "scope": "História, diferenciais, EEG e neuroimagem."
+      },
+      {
+        "title": "Ministério da Saúde — PCDT da Epilepsia",
+        "url": "https://www.gov.br/saude/pt-br/assuntos/pcdt/e/epilepsia/view",
+        "scope": "Classificação e tratamento na rede do SUS."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Victor Fiorini — Epilepsias, resumo de 2023",
+        "url": "https://drive.google.com/file/d/1ZAi9nkQgbRl8j2CKuUYX-YiNv7sZn1l3/view",
+        "scope": "Seções de crise única, crise sintomática aguda e classificação; sem usar exercícios ou ilustrações. Arquivo no grupo “5. Epilepsias” da coleção “Neurologia-Extensivo”; não equivale à leitura integral da pasta.",
+        "driveFileId": "1ZAi9nkQgbRl8j2CKuUYX-YiNv7sZn1l3",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}

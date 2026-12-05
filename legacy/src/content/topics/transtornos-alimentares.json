@@ -1,0 +1,138 @@
+{
+  "schemaVersion": 1,
+  "id": "transtornos-alimentares",
+  "legacyIndex": null,
+  "area": "Psiquiatria",
+  "specialty": "Transtornos Alimentares",
+  "title": "Transtornos alimentares: reconhecimento e risco clínico",
+  "subtitle": "Padrões diagnósticos, sinais de gravidade e cuidado multiprofissional",
+  "summary": [
+    [
+      "Pergunte sem presumir pelo peso",
+      "Anorexia nervosa combina restrição com peso significativamente baixo e medo de ganho ou comportamento persistente que interfere na recuperação. Na bulimia há compulsões com comportamentos compensatórios recorrentes; peso na faixa habitual não exclui gravidade. No transtorno de compulsão alimentar, não há compensação regular. A história é mais útil do que estereótipos sobre peso ou sexo."
+    ],
+    [
+      "Descubra risco médico e psiquiátrico",
+      "Pergunte sobre vômitos, laxantes, exercício excessivo, trajetória ponderal, perda de consciência, ingestão, comorbidades e risco suicida. Avalie sinais vitais, hidratação e, conforme risco, ECG e eletrólitos. Instabilidade hemodinâmica, eletrólitos perigosamente alterados, desidratação importante ou risco suicida exigem resposta urgente."
+    ],
+    [
+      "Planeje cuidado sem usar IMC isolado",
+      "A equipe deve combinar cuidado clínico, nutricional e psicológico, com apoio familiar quando pertinente. Evite decidir acesso a tratamento só pelo IMC. Em desnutrição relevante, a reintrodução nutricional requer equipe experiente para avaliar e monitorar risco de realimentação; não use esquema isolado de rotina."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Pergunte sem presumir pelo peso",
+      "html": "<p>Anorexia nervosa combina restrição com peso significativamente baixo e medo de ganho ou comportamento persistente que interfere na recuperação. Na bulimia há compulsões com comportamentos compensatórios recorrentes; peso na faixa habitual não exclui gravidade. No transtorno de compulsão alimentar, não há compensação regular. A história é mais útil do que estereótipos sobre peso ou sexo.</p>"
+    },
+    {
+      "title": "Descubra risco médico e psiquiátrico",
+      "html": "<p>Pergunte sobre vômitos, laxantes, exercício excessivo, trajetória ponderal, perda de consciência, ingestão, comorbidades e risco suicida. Avalie sinais vitais, hidratação e, conforme risco, ECG e eletrólitos. Instabilidade hemodinâmica, eletrólitos perigosamente alterados, desidratação importante ou risco suicida exigem resposta urgente.</p>"
+    },
+    {
+      "title": "Planeje cuidado sem usar IMC isolado",
+      "html": "<p>A equipe deve combinar cuidado clínico, nutricional e psicológico, com apoio familiar quando pertinente. Evite decidir acesso a tratamento só pelo IMC. Em desnutrição relevante, a reintrodução nutricional requer equipe experiente para avaliar e monitorar risco de realimentação; não use esquema isolado de rotina.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "NICE NG69 — Transtornos alimentares: reconhecimento e tratamento",
+      "url": "https://www.nice.org.uk/guidance/ng69/chapter/recommendations"
+    },
+    {
+      "title": "Thales Thaumaturgo — Transtornos alimentares, resumo de 2021",
+      "url": "https://drive.google.com/file/d/1JkZ53CTxtnHo06XXVqqcZg8MK8_oZLkx/view"
+    }
+  ],
+  "case": {
+    "title": "Compulsões e compensação",
+    "presentation": "Pessoa de peso habitual relata episódios recorrentes de grande ingestão com perda de controle seguidos de vômito autoinduzido e preocupação intensa com peso.",
+    "question": "Qual hipótese é mais compatível?",
+    "options": [
+      "Bulimia nervosa",
+      "Transtorno de compulsão alimentar sem compensação",
+      "Ausência de transtorno pelo peso habitual",
+      "Anorexia nervosa determinada só pelo vômito"
+    ],
+    "answer": 0,
+    "explanation": "A compensação recorrente associada à compulsão e preocupação corporal favorece bulimia; avalie frequência, duração e risco clínico.",
+    "reference": {
+      "title": "NICE NG69 — Transtornos alimentares: reconhecimento e tratamento",
+      "url": "https://www.nice.org.uk/guidance/ng69/chapter/recommendations"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "transtornos-alimentares:f001",
+      "question": "Peso aparentemente habitual exclui transtorno alimentar grave?",
+      "answer": "Não. Trajetória, comportamentos, sinais vitais, eletrólitos e risco mental orientam a gravidade."
+    },
+    {
+      "id": "transtornos-alimentares:f002",
+      "question": "Qual diferença ajuda a separar bulimia e compulsão alimentar?",
+      "answer": "Na bulimia há comportamentos compensatórios recorrentes; no transtorno de compulsão alimentar não há compensação regular."
+    }
+  ],
+  "questions": [
+    {
+      "id": "transtornos-alimentares:q001",
+      "stem": "Uma mulher de 23 anos com episódios recorrentes de compulsão e vômitos, peso na faixa habitual e sem doença cardíaca conhecida apresenta pré-síncope. Seu potássio está em 2,6 mEq/L e o ECG mostra prolongamento do QT. Ela pergunta se precisa de atendimento apesar do peso.\n\nQual é a prioridade imediata?",
+      "options": [
+        "Liberar pelo peso habitual",
+        "Investigar apenas a imagem corporal antes da avaliação física",
+        "Abordagem médica urgente pelo distúrbio eletrolítico e risco arrítmico",
+        "Aguardar nova dosagem em consulta programada"
+      ],
+      "answer": 2,
+      "explanation": "A combinação de pré-síncope, hipocalemia importante e QT prolongado exige avaliação urgente, monitorização e correção conforme o contexto clínico.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Uma mulher de 23 anos com episódios recorrentes de compulsão e vômitos, peso na faixa habitual e sem doença cardíaca conhecida apresenta pré-síncope. Seu potássio está em 2,6 mEq/L e o ECG mostra prolongamento do QT. Ela pergunta se precisa de atendimento apesar do peso.\n\nQual é a prioridade imediata?",
+        "options": [
+          "Liberar pelo peso habitual",
+          "Investigar apenas a imagem corporal antes da avaliação física",
+          "Abordagem médica urgente pelo distúrbio eletrolítico e risco arrítmico",
+          "Aguardar nova dosagem em consulta programada"
+        ],
+        "answer": 2,
+        "why": [
+          "Peso habitual não exclui instabilidade metabólica; hipocalemia importante com sintomas e alteração do ECG aumenta o risco no curto prazo.",
+          "A avaliação psicológica é parte do cuidado, mas não deve postergar a abordagem de hipocalemia sintomática e possível instabilidade elétrica.",
+          "A combinação de pré-síncope, hipocalemia importante e QT prolongado exige avaliação urgente, monitorização e correção conforme o contexto clínico.",
+          "Aguardar consulta programada pode expor a pessoa a arritmia e deterioração; a alteração já exige atenção clínica no atendimento atual."
+        ],
+        "key": "Na triagem, gravidade médica não depende de estar abaixo do peso.",
+        "ref": "NICE NG69 — Transtornos alimentares: reconhecimento e tratamento",
+        "url": "https://www.nice.org.uk/guidance/ng69/chapter/recommendations",
+        "checkedOn": "2026-12-05",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese própria com leitura textual dirigida do acervo e confronto com referências oficiais. Nenhum enunciado ou imagem do acervo foi importado.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-05",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "NICE NG69 — Transtornos alimentares: reconhecimento e tratamento",
+        "url": "https://www.nice.org.uk/guidance/ng69/chapter/recommendations",
+        "scope": "Triagem, avaliação física, risco e estratégias multidisciplinares."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Thales Thaumaturgo — Transtornos alimentares, resumo de 2021",
+        "url": "https://drive.google.com/file/d/1JkZ53CTxtnHo06XXVqqcZg8MK8_oZLkx/view",
+        "scope": "Leitura dirigida às diferenças entre anorexia, bulimia e compulsão alimentar; sem reproduzir exemplos ou recomendações de fármacos do material. Arquivo no grupo “8. Transtornos Alimentares” da coleção “Psiquiatria - Extensivo”; não equivale à leitura integral da pasta.",
+        "driveFileId": "1JkZ53CTxtnHo06XXVqqcZg8MK8_oZLkx",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}

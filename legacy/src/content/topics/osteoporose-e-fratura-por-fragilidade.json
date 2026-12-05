@@ -1,0 +1,138 @@
+{
+  "schemaVersion": 1,
+  "id": "osteoporose-e-fratura-por-fragilidade",
+  "legacyIndex": null,
+  "area": "Clínica Médica",
+  "specialty": "Endocrinologia",
+  "title": "Osteoporose e fratura por fragilidade",
+  "subtitle": "Densitometria, risco e prevenção de novas fraturas",
+  "summary": [
+    [
+      "O evento sentinela é a fratura",
+      "Fratura após queda da própria altura ou trauma equivalente faz pensar em fragilidade, especialmente no quadril ou coluna. Pergunte por fraturas anteriores, quedas, uso de glicocorticoides e causas secundárias. Um resultado densitométrico anterior sem osteoporose não elimina alto risco."
+    ],
+    [
+      "O número não é toda a avaliação",
+      "Em mulheres pós-menopausa e homens a partir de 50 anos, T-score de −2,5 ou menor em sítio válido sustenta diagnóstico densitométrico. Não transporte esse limiar indiscriminadamente para adultos jovens ou crianças. Qualidade do exame, artefatos e localização importam. No risco absoluto, use o modelo apropriado ao país e os limiares do protocolo aplicado."
+    ],
+    [
+      "Previna a próxima fratura",
+      "Combine avaliação de quedas, treino de força e equilíbrio quando seguro, alimentação adequada e correção de carências conforme avaliação. A farmacoterapia depende do risco, contraindicações e função renal; suplementos isolados não substituem tratamento indicado. Para quem fraturou, assegure transição do cuidado entre hospital, APS e equipe especializada."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "O evento sentinela é a fratura",
+      "html": "<p>Fratura após queda da própria altura ou trauma equivalente faz pensar em fragilidade, especialmente no quadril ou coluna. Pergunte por fraturas anteriores, quedas, uso de glicocorticoides e causas secundárias. Um resultado densitométrico anterior sem osteoporose não elimina alto risco.</p>"
+    },
+    {
+      "title": "O número não é toda a avaliação",
+      "html": "<p>Em mulheres pós-menopausa e homens a partir de 50 anos, T-score de −2,5 ou menor em sítio válido sustenta diagnóstico densitométrico. Não transporte esse limiar indiscriminadamente para adultos jovens ou crianças. Qualidade do exame, artefatos e localização importam. No risco absoluto, use o modelo apropriado ao país e os limiares do protocolo aplicado.</p>"
+    },
+    {
+      "title": "Previna a próxima fratura",
+      "html": "<p>Combine avaliação de quedas, treino de força e equilíbrio quando seguro, alimentação adequada e correção de carências conforme avaliação. A farmacoterapia depende do risco, contraindicações e função renal; suplementos isolados não substituem tratamento indicado. Para quem fraturou, assegure transição do cuidado entre hospital, APS e equipe especializada.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "Ministério da Saúde — PCDT da Osteoporose",
+      "url": "https://www.gov.br/saude/pt-br/assuntos/pcdt/o/osteoporose/view"
+    },
+    {
+      "title": "Maria Tereza Guerra — Osteoporose e doença de Paget, resumo de 2023",
+      "url": "https://drive.google.com/file/d/1D30wl7it-zBaPrCSZhp3Lwyc1CbNru1c/view"
+    }
+  ],
+  "case": {
+    "title": "Queda de baixa energia",
+    "presentation": "Uma mulher de 74 anos sofre fratura de quadril após tropeçar e cair da própria altura.",
+    "question": "Qual etapa não deve ser esquecida após tratar a fratura?",
+    "options": [
+      "Avaliar osteoporose e iniciar prevenção secundária",
+      "Aguardar a próxima fratura para investigar",
+      "Usar apenas cálcio para todos",
+      "Descartar fragilidade por haver trauma"
+    ],
+    "answer": 0,
+    "explanation": "O mecanismo de baixa energia em sítio típico é sinal de risco elevado e exige prevenção de recorrência.",
+    "reference": {
+      "title": "Ministério da Saúde — PCDT da Osteoporose",
+      "url": "https://www.gov.br/saude/pt-br/assuntos/pcdt/o/osteoporose/view"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "osteoporose-e-fratura-por-fragilidade:f001",
+      "question": "Quem usa habitualmente T-score no diagnóstico densitométrico?",
+      "answer": "Principalmente mulheres pós-menopausa e homens com 50 anos ou mais; não se aplica indistintamente a jovens."
+    },
+    {
+      "id": "osteoporose-e-fratura-por-fragilidade:f002",
+      "question": "O que deve acompanhar a escolha do medicamento?",
+      "answer": "Avaliação de risco de fratura e quedas, causas secundárias, contraindicações, adesão e seguimento."
+    }
+  ],
+  "questions": [
+    {
+      "id": "osteoporose-e-fratura-por-fragilidade:q001",
+      "stem": "Uma mulher de 76 anos é operada por fratura de quadril depois de cair da própria altura. Dois anos antes, a densitometria mostrava T-score de −2,0 no fêmur. Na alta está clinicamente estável, e a equipe discute o plano após a cirurgia.\n\nQual decisão é mais apropriada?",
+      "options": [
+        "Descartar osteoporose porque o T-score anterior não chegou a −2,5",
+        "Encerrar o cuidado quando a ferida operatória cicatrizar",
+        "Dar apenas cálcio independentemente do risco",
+        "Organizar prevenção secundária de fraturas e avaliação individualizada"
+      ],
+      "answer": 3,
+      "explanation": "Fratura de quadril de baixa energia deve acionar avaliação do risco atual, intervenção sobre quedas e prevenção secundária adequada.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Uma mulher de 76 anos é operada por fratura de quadril depois de cair da própria altura. Dois anos antes, a densitometria mostrava T-score de −2,0 no fêmur. Na alta está clinicamente estável, e a equipe discute o plano após a cirurgia.\n\nQual decisão é mais apropriada?",
+        "options": [
+          "Descartar osteoporose porque o T-score anterior não chegou a −2,5",
+          "Encerrar o cuidado quando a ferida operatória cicatrizar",
+          "Dar apenas cálcio independentemente do risco",
+          "Organizar prevenção secundária de fraturas e avaliação individualizada"
+        ],
+        "answer": 3,
+        "why": [
+          "A densitometria anterior não elimina o risco elevado após fratura por fragilidade, nem deve atrasar uma avaliação clínica completa.",
+          "A reabilitação ortopédica é necessária, mas não evita sozinha uma nova fratura ou outros eventos relacionados a quedas.",
+          "Cálcio isolado não substitui a avaliação de indicação de farmacoterapia nem as medidas sobre exercício, quedas e causas secundárias.",
+          "Fratura de quadril de baixa energia deve acionar avaliação do risco atual, intervenção sobre quedas e prevenção secundária adequada."
+        ],
+        "key": "Fratura por fragilidade tem significado clínico próprio além do T-score.",
+        "ref": "Ministério da Saúde — PCDT da Osteoporose",
+        "url": "https://www.gov.br/saude/pt-br/assuntos/pcdt/o/osteoporose/view",
+        "checkedOn": "2026-12-05",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese própria com leitura textual dirigida do acervo e confronto com referências oficiais. Nenhum enunciado ou imagem do acervo foi importado.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-05",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "Ministério da Saúde — PCDT da Osteoporose",
+        "url": "https://www.gov.br/saude/pt-br/assuntos/pcdt/o/osteoporose/view",
+        "scope": "Diagnóstico, estratificação e opções no SUS."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Maria Tereza Guerra — Osteoporose e doença de Paget, resumo de 2023",
+        "url": "https://drive.google.com/file/d/1D30wl7it-zBaPrCSZhp3Lwyc1CbNru1c/view",
+        "scope": "Leitura das seções sobre fratura por fragilidade, densitometria e risco; não inclui doença de Paget. Arquivo no grupo “18. Metabolismo Ósseo e Mineral - Osteoporose e Doença Óssea de Paget” da coleção “Endocrinologia-extensivo”; não equivale à leitura integral da pasta.",
+        "driveFileId": "1D30wl7it-zBaPrCSZhp3Lwyc1CbNru1c",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}

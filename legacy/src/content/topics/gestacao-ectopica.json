@@ -1,0 +1,147 @@
+{
+  "schemaVersion": 1,
+  "id": "gestacao-ectopica",
+  "legacyIndex": null,
+  "area": "Ginecologia e Obstetrícia",
+  "specialty": "Obstetrícia",
+  "title": "Gestação ectópica e localização indeterminada",
+  "subtitle": "Instabilidade, ultrassom, hCG seriado e retorno seguro",
+  "summary": [
+    [
+      "Instabilidade vem antes da localização",
+      "Dor abdominal ou pélvica, sangramento e teste positivo motivam excluir gestação ectópica. Síncope, choque, dor intensa ou sinais peritoneais exigem abordagem de emergência pela possibilidade de hemorragia. Investigue considerando a estabilidade, sem adiar ressuscitação e acionamento obstétrico para aguardar um hCG seriado."
+    ],
+    [
+      "Localização ainda não estabelecida",
+      "Se não há gestação intrauterina ou ectópica identificável no ultrassom transvaginal, a localização permanece indeterminada. Uma dosagem isolada de hCG não define localização nem permite por si só descartar uma intrauterina viável. Na pessoa estável, use reavaliação, ultrassom e tendência do hCG conforme protocolo; mudança de sintomas supera um resultado laboratorial tranquilizador."
+    ],
+    [
+      "Escolha do manejo e orientações",
+      "Conduta expectante ou tratamento medicamentoso são opções apenas em casos selecionados e com seguimento confiável; tratamento cirúrgico é prioritário se há ruptura ou instabilidade. Explique sinais de retorno urgente, inclusive dor intensa, tontura ou desmaio, e assegure rastreamento até esclarecer o desfecho ou cumprir objetivo do tratamento."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Instabilidade vem antes da localização",
+      "html": "<p>Dor abdominal ou pélvica, sangramento e teste positivo motivam excluir gestação ectópica. Síncope, choque, dor intensa ou sinais peritoneais exigem abordagem de emergência pela possibilidade de hemorragia. Investigue considerando a estabilidade, sem adiar ressuscitação e acionamento obstétrico para aguardar um hCG seriado.</p>"
+    },
+    {
+      "title": "Localização ainda não estabelecida",
+      "html": "<p>Se não há gestação intrauterina ou ectópica identificável no ultrassom transvaginal, a localização permanece indeterminada. Uma dosagem isolada de hCG não define localização nem permite por si só descartar uma intrauterina viável. Na pessoa estável, use reavaliação, ultrassom e tendência do hCG conforme protocolo; mudança de sintomas supera um resultado laboratorial tranquilizador.</p>"
+    },
+    {
+      "title": "Escolha do manejo e orientações",
+      "html": "<p>Conduta expectante ou tratamento medicamentoso são opções apenas em casos selecionados e com seguimento confiável; tratamento cirúrgico é prioritário se há ruptura ou instabilidade. Explique sinais de retorno urgente, inclusive dor intensa, tontura ou desmaio, e assegure rastreamento até esclarecer o desfecho ou cumprir objetivo do tratamento.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "NICE NG126 — Gravidez ectópica: diagnóstico e manejo",
+      "url": "https://www.nice.org.uk/guidance/ng126/chapter/Recommendations"
+    },
+    {
+      "title": "Ministério da Saúde — Manual de Gestação de Alto Risco",
+      "url": "https://bvsms.saude.gov.br/bvs/publicacoes/manual_gestacao_alto_risco.pdf"
+    },
+    {
+      "title": "Marina Ayabe e Natália Carvalho — Sangramento da Primeira Metade, resumo de 2025",
+      "url": "https://drive.google.com/file/d/1Nea5_IAy-0m9DKXsvOzV7nm-fjP9rXMW/view"
+    }
+  ],
+  "case": {
+    "title": "Teste positivo e choque",
+    "presentation": "Mulher com atraso menstrual, sangramento, dor unilateral e desmaio chega pálida, taquicárdica e hipotensa, com teste de gravidez positivo.",
+    "question": "Qual prioridade?",
+    "options": [
+      "Estabilização e equipe obstétrica de urgência",
+      "Esperar hCG em 48 horas",
+      "Alta com ultrassom eletivo",
+      "Iniciar tratamento ambulatorial antes de avaliar"
+    ],
+    "answer": 0,
+    "explanation": "A possibilidade de ruptura com hemorragia exige ressuscitação e avaliação urgente, não seguimento ambulatorial.",
+    "reference": {
+      "title": "NICE NG126 — Gravidez ectópica: diagnóstico e manejo",
+      "url": "https://www.nice.org.uk/guidance/ng126/chapter/Recommendations"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "gestacao-ectopica:f001",
+      "question": "Um hCG isolado confirma a localização da gestação?",
+      "answer": "Não. Avalie sintomas, ultrassom e evolução, sem tratar um valor único como prova de localização."
+    },
+    {
+      "id": "gestacao-ectopica:f002",
+      "question": "Em localização indeterminada e paciente estável, por que orientar retorno de urgência?",
+      "answer": "A ectópica segue possível e a piora clínica pode ocorrer antes da próxima coleta."
+    }
+  ],
+  "questions": [
+    {
+      "id": "gestacao-ectopica:q001",
+      "stem": "Uma mulher de 30 anos com teste de gravidez positivo tem pequena perda vaginal e desconforto leve. Está estável, sem sinais de irritação peritoneal. O ultrassom transvaginal não identifica saco gestacional intrauterino nem massa anexial. Ela pode comparecer a retornos e mora perto do serviço.\n\nComo conduzir a avaliação inicial?",
+      "options": [
+        "Confirmar aborto completo pela ausência de saco",
+        "Tratar toda localização indeterminada com metotrexato",
+        "Concluir que o quadro não tem risco e dar alta sem retorno",
+        "Organizar seguimento programado e explicar sinais de urgência"
+      ],
+      "answer": 3,
+      "explanation": "A combinação de ultrassom, tendência do hCG e evolução dos sintomas orienta o esclarecimento; retorno imediato se houver piora é indispensável.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Uma mulher de 30 anos com teste de gravidez positivo tem pequena perda vaginal e desconforto leve. Está estável, sem sinais de irritação peritoneal. O ultrassom transvaginal não identifica saco gestacional intrauterino nem massa anexial. Ela pode comparecer a retornos e mora perto do serviço.\n\nComo conduzir a avaliação inicial?",
+        "options": [
+          "Confirmar aborto completo pela ausência de saco",
+          "Tratar toda localização indeterminada com metotrexato",
+          "Concluir que o quadro não tem risco e dar alta sem retorno",
+          "Organizar seguimento programado e explicar sinais de urgência"
+        ],
+        "answer": 3,
+        "why": [
+          "Um exame sem localização não confirma aborto completo, pois gestação intrauterina inicial ou ectópica ainda são possibilidades que exigem acompanhamento.",
+          "Localização não identificada, sozinha, não estabelece indicação de metotrexato; a conduta indiscriminada pode interromper uma gestação intrauterina que seria viável.",
+          "Ausência de instabilidade permite seguimento programado, não dispensa orientação e não exclui a possibilidade de complicação antes da próxima avaliação.",
+          "A combinação de ultrassom, tendência do hCG e evolução dos sintomas orienta o esclarecimento; retorno imediato se houver piora é indispensável."
+        ],
+        "key": "Gestação de localização indeterminada é um estado de investigação, não um diagnóstico final.",
+        "ref": "NICE NG126 — Gravidez ectópica: diagnóstico e manejo",
+        "url": "https://www.nice.org.uk/guidance/ng126/chapter/Recommendations",
+        "checkedOn": "2026-12-05",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese própria com leitura textual dirigida do acervo e confronto com referências oficiais. Nenhum enunciado ou imagem do acervo foi importado.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-05",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "NICE NG126 — Gravidez ectópica: diagnóstico e manejo",
+        "url": "https://www.nice.org.uk/guidance/ng126/chapter/Recommendations",
+        "scope": "Ultrassom, gestação de localização indeterminada, prioridade clínica e tratamento."
+      },
+      {
+        "title": "Ministério da Saúde — Manual de Gestação de Alto Risco",
+        "url": "https://bvsms.saude.gov.br/bvs/publicacoes/manual_gestacao_alto_risco.pdf",
+        "scope": "Contexto brasileiro de sangramento no início da gestação."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Marina Ayabe e Natália Carvalho — Sangramento da Primeira Metade, resumo de 2025",
+        "url": "https://drive.google.com/file/d/1Nea5_IAy-0m9DKXsvOzV7nm-fjP9rXMW/view",
+        "scope": "Leitura dirigida à seção de gestação ectópica, quadro clínico, ultrassom e alternativas de manejo; não inclui abortamento. Arquivo no grupo “24. Sangramento da Primeira Metade (1)” da coleção “Obstetrícia - Extensivo 25 (1)”; não equivale à leitura integral da pasta.",
+        "driveFileId": "1Nea5_IAy-0m9DKXsvOzV7nm-fjP9rXMW",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}
