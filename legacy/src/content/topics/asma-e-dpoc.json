@@ -909,6 +909,414 @@
         "ref": "GOLD 2027 — Report and Pocket Guide",
         "url": "https://goldcopd.org/2027-gold-report-and-pocket-guide/"
       }
+    },
+    {
+      "id": "asma-e-dpoc:q026",
+      "stem": "Que informação do diário de sintomas ajuda a suspeitar de asma relacionada ao trabalho?",
+      "options": [
+        "Apenas a intensidade da dispneia",
+        "Apenas o horário das refeições",
+        "Melhora nas folgas e retorno dos sintomas ao voltar ao trabalho",
+        "Sintomas iguais em folgas e no trabalho"
+      ],
+      "answer": 2,
+      "explanation": "A relação temporal orienta a investigação de uma exposição ocupacional.",
+      "difficulty": "Fácil",
+      "review": "editorial",
+      "editorial": {
+        "stem": "Que informação do diário de sintomas ajuda a suspeitar de asma relacionada ao trabalho?",
+        "level": "Fácil",
+        "answer": 2,
+        "options": [
+          "Apenas a intensidade da dispneia",
+          "Apenas o horário das refeições",
+          "Melhora nas folgas e retorno dos sintomas ao voltar ao trabalho",
+          "Sintomas iguais em folgas e no trabalho"
+        ],
+        "why": [
+          "A intensidade não localiza a exposição responsável.",
+          "Esse dado pode apontar outras hipóteses e não documenta associação com o trabalho.",
+          "A relação temporal orienta a investigação de uma exposição ocupacional.",
+          "Esse padrão oferece menos evidência de associação temporal."
+        ],
+        "key": "A relação temporal orienta a investigação de uma exposição ocupacional.",
+        "ref": "GINA 2026 — Summary Guide",
+        "url": "https://ginasthma.org/wp-content/uploads/2026/07/GINA-Summary-Guide-2026-WEB-WMS.pdf"
+      }
+    },
+    {
+      "id": "asma-e-dpoc:q027",
+      "stem": "Qual exposição, além do cigarro, vale investigar na avaliação de DPOC?",
+      "options": [
+        "Uso ocasional de ventilador doméstico",
+        "Consumo de alimentos frios",
+        "Uso de óculos de proteção",
+        "Fumaça de biomassa em ambientes mal ventilados"
+      ],
+      "answer": 3,
+      "explanation": "A exposição crônica a partículas e gases pode contribuir para DPOC.",
+      "difficulty": "Fácil",
+      "review": "editorial",
+      "editorial": {
+        "stem": "Qual exposição, além do cigarro, vale investigar na avaliação de DPOC?",
+        "level": "Fácil",
+        "answer": 3,
+        "options": [
+          "Uso ocasional de ventilador doméstico",
+          "Consumo de alimentos frios",
+          "Uso de óculos de proteção",
+          "Fumaça de biomassa em ambientes mal ventilados"
+        ],
+        "why": [
+          "O uso do aparelho, por si só, não caracteriza exposição nociva comparável.",
+          "Não é um fator estabelecido de obstrução persistente.",
+          "Trata-se de uma medida de proteção, não de uma exposição respiratória.",
+          "A exposição crônica a partículas e gases pode contribuir para DPOC."
+        ],
+        "key": "A exposição crônica a partículas e gases pode contribuir para DPOC.",
+        "ref": "GOLD 2027 — Report and Pocket Guide",
+        "url": "https://goldcopd.org/2027-gold-report-and-pocket-guide/"
+      }
+    },
+    {
+      "id": "asma-e-dpoc:q028",
+      "stem": "Que sintoma noturno ajuda a avaliar o controle atual da asma?",
+      "options": [
+        "Despertar por tosse, chiado ou falta de ar",
+        "Insônia depois de café, sem sintomas respiratórios",
+        "Ronco como único sintoma",
+        "Câimbra noturna sem dispneia"
+      ],
+      "answer": 0,
+      "explanation": "Despertares atribuíveis à asma fazem parte da avaliação do controle.",
+      "difficulty": "Fácil",
+      "review": "editorial",
+      "editorial": {
+        "stem": "Que sintoma noturno ajuda a avaliar o controle atual da asma?",
+        "level": "Fácil",
+        "answer": 0,
+        "options": [
+          "Despertar por tosse, chiado ou falta de ar",
+          "Insônia depois de café, sem sintomas respiratórios",
+          "Ronco como único sintoma",
+          "Câimbra noturna sem dispneia"
+        ],
+        "why": [
+          "Despertares atribuíveis à asma fazem parte da avaliação do controle.",
+          "O contexto indica outra causa provável para a insônia.",
+          "Pode orientar avaliação de apneia do sono, sem demonstrar piora da asma.",
+          "O quadro não mede diretamente o controle respiratório."
+        ],
+        "key": "Despertares atribuíveis à asma fazem parte da avaliação do controle.",
+        "ref": "GINA 2026 — Summary Guide",
+        "url": "https://ginasthma.org/wp-content/uploads/2026/07/GINA-Summary-Guide-2026-WEB-WMS.pdf"
+      }
+    },
+    {
+      "id": "asma-e-dpoc:q029",
+      "stem": "Pessoa com sintomas crônicos e exposição à fumaça tem VEF1/CVF pós-broncodilatador de 0,69 em um único exame. Qual é o próximo passo para confirmar obstrução persistente?",
+      "options": [
+        "Usar a radiografia como substituta do exame funcional",
+        "Repetir a espirometria em outra ocasião",
+        "Repetir apenas a oximetria",
+        "Confirmar DPOC somente pelo tabagismo"
+      ],
+      "answer": 1,
+      "explanation": "Um resultado limítrofe pode variar e deve ser confirmado.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "stem": "Pessoa com sintomas crônicos e exposição à fumaça tem VEF1/CVF pós-broncodilatador de 0,69 em um único exame. Qual é o próximo passo para confirmar obstrução persistente?",
+        "level": "Médio",
+        "answer": 1,
+        "options": [
+          "Usar a radiografia como substituta do exame funcional",
+          "Repetir a espirometria em outra ocasião",
+          "Repetir apenas a oximetria",
+          "Confirmar DPOC somente pelo tabagismo"
+        ],
+        "why": [
+          "A imagem pode ajudar no diferencial e não mede obstrução.",
+          "Um resultado limítrofe pode variar e deve ser confirmado.",
+          "A oximetria mede oxigenação e não a relação espirométrica.",
+          "A exposição aumenta a suspeita, mas não comprova obstrução."
+        ],
+        "key": "Um resultado limítrofe pode variar e deve ser confirmado.",
+        "ref": "GOLD 2027 — Report and Pocket Guide",
+        "url": "https://goldcopd.org/2027-gold-report-and-pocket-guide/"
+      }
+    },
+    {
+      "id": "asma-e-dpoc:q030",
+      "stem": "Paciente com asma atribui tremor e pouco controle ao uso repetido do inalador de alívio. O que é mais informativo na consulta?",
+      "options": [
+        "Trocar o dispositivo sem observar a técnica",
+        "Usar a ausência de sibilos hoje para confirmar bom controle",
+        "Revisar frequência de uso, sintomas, exacerbações e técnica",
+        "Avaliar somente o VEF1 da última consulta"
+      ],
+      "answer": 2,
+      "explanation": "O padrão de uso ajuda a identificar risco, e a técnica influencia a resposta.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "stem": "Paciente com asma atribui tremor e pouco controle ao uso repetido do inalador de alívio. O que é mais informativo na consulta?",
+        "level": "Médio",
+        "answer": 2,
+        "options": [
+          "Trocar o dispositivo sem observar a técnica",
+          "Usar a ausência de sibilos hoje para confirmar bom controle",
+          "Revisar frequência de uso, sintomas, exacerbações e técnica",
+          "Avaliar somente o VEF1 da última consulta"
+        ],
+        "why": [
+          "O erro de técnica pode persistir após a troca.",
+          "A ausculta entre episódios pode ser normal.",
+          "O padrão de uso ajuda a identificar risco, e a técnica influencia a resposta.",
+          "Um valor isolado não explica a trajetória dos sintomas nem o uso de resgate."
+        ],
+        "key": "O padrão de uso ajuda a identificar risco, e a técnica influencia a resposta.",
+        "ref": "GINA 2026 — Summary Guide",
+        "url": "https://ginasthma.org/wp-content/uploads/2026/07/GINA-Summary-Guide-2026-WEB-WMS.pdf"
+      }
+    },
+    {
+      "id": "asma-e-dpoc:q031",
+      "stem": "Pessoa com DPOC melhora depois de internação por exacerbação e ficou muito descondicionada. Qual medida deve entrar no planejamento do seguimento?",
+      "options": [
+        "Manter repouso e suspender toda atividade física indefinidamente",
+        "Solicitar revisão apenas quando houver nova crise",
+        "Estender antibiótico até voltar à capacidade funcional habitual",
+        "Avaliar reabilitação pulmonar após estabilização"
+      ],
+      "answer": 3,
+      "explanation": "Ela ajuda a recuperar capacidade funcional e faz parte do cuidado após exacerbação.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "stem": "Pessoa com DPOC melhora depois de internação por exacerbação e ficou muito descondicionada. Qual medida deve entrar no planejamento do seguimento?",
+        "level": "Médio",
+        "answer": 3,
+        "options": [
+          "Manter repouso e suspender toda atividade física indefinidamente",
+          "Solicitar revisão apenas quando houver nova crise",
+          "Estender antibiótico até voltar à capacidade funcional habitual",
+          "Avaliar reabilitação pulmonar após estabilização"
+        ],
+        "why": [
+          "A inatividade prolongada agrava o descondicionamento.",
+          "A fase após alta oferece oportunidade para ajustar tratamento e prevenção.",
+          "A recuperação funcional não define a duração do antibiótico.",
+          "Ela ajuda a recuperar capacidade funcional e faz parte do cuidado após exacerbação."
+        ],
+        "key": "Ela ajuda a recuperar capacidade funcional e faz parte do cuidado após exacerbação.",
+        "ref": "GOLD 2027 — Report and Pocket Guide",
+        "url": "https://goldcopd.org/2027-gold-report-and-pocket-guide/"
+      }
+    },
+    {
+      "id": "asma-e-dpoc:q032",
+      "stem": "Paciente com tosse variável já iniciou corticoide inalatório e melhorou, mas não há comprovação funcional prévia. Como abordar a confirmação diagnóstica?",
+      "options": [
+        "Revisar os dados e planejar documentação objetiva do fluxo com supervisão",
+        "Considerar a melhora como confirmação definitiva em todo caso",
+        "Suspender por conta própria todo o tratamento para provocar crise",
+        "Confirmar o diagnóstico pela radiografia normal"
+      ],
+      "answer": 0,
+      "explanation": "O tratamento pode reduzir a variabilidade detectável e a confirmação precisa considerar segurança.",
+      "difficulty": "Difícil",
+      "review": "editorial",
+      "editorial": {
+        "stem": "Paciente com tosse variável já iniciou corticoide inalatório e melhorou, mas não há comprovação funcional prévia. Como abordar a confirmação diagnóstica?",
+        "level": "Difícil",
+        "answer": 0,
+        "options": [
+          "Revisar os dados e planejar documentação objetiva do fluxo com supervisão",
+          "Considerar a melhora como confirmação definitiva em todo caso",
+          "Suspender por conta própria todo o tratamento para provocar crise",
+          "Confirmar o diagnóstico pela radiografia normal"
+        ],
+        "why": [
+          "O tratamento pode reduzir a variabilidade detectável e a confirmação precisa considerar segurança.",
+          "A resposta clínica isolada pode ocorrer em outros quadros.",
+          "Qualquer ajuste para investigação exige planejamento e supervisão.",
+          "Imagem normal não demonstra variabilidade."
+        ],
+        "key": "O tratamento pode reduzir a variabilidade detectável e a confirmação precisa considerar segurança.",
+        "ref": "GINA 2026 — Summary Guide",
+        "url": "https://ginasthma.org/wp-content/uploads/2026/07/GINA-Summary-Guide-2026-WEB-WMS.pdf"
+      }
+    },
+    {
+      "id": "asma-e-dpoc:q033",
+      "stem": "Dois pacientes com DPOC têm VEF1 semelhante, mas apenas um teve internação recente por exacerbação. Qual implicação é mais importante?",
+      "options": [
+        "Ignorar o evento após a alta",
+        "Avaliar separadamente limitação espirométrica e história de exacerbação",
+        "Prescrever o mesmo tratamento porque o VEF1 é igual",
+        "Usar a internação para mudar diretamente a graduação do VEF1"
+      ],
+      "answer": 1,
+      "explanation": "VEF1 semelhante não implica o mesmo risco nem a mesma estratégia de seguimento.",
+      "difficulty": "Difícil",
+      "review": "editorial",
+      "editorial": {
+        "stem": "Dois pacientes com DPOC têm VEF1 semelhante, mas apenas um teve internação recente por exacerbação. Qual implicação é mais importante?",
+        "level": "Difícil",
+        "answer": 1,
+        "options": [
+          "Ignorar o evento após a alta",
+          "Avaliar separadamente limitação espirométrica e história de exacerbação",
+          "Prescrever o mesmo tratamento porque o VEF1 é igual",
+          "Usar a internação para mudar diretamente a graduação do VEF1"
+        ],
+        "why": [
+          "A internação anterior informa risco e prioridades de cuidado.",
+          "VEF1 semelhante não implica o mesmo risco nem a mesma estratégia de seguimento.",
+          "Sintomas e exacerbações também orientam decisões.",
+          "O histórico clínico e a graduação espirométrica são dimensões distintas."
+        ],
+        "key": "VEF1 semelhante não implica o mesmo risco nem a mesma estratégia de seguimento.",
+        "ref": "GOLD 2027 — Report and Pocket Guide",
+        "url": "https://goldcopd.org/2027-gold-report-and-pocket-guide/"
+      }
+    },
+    {
+      "id": "asma-e-dpoc:q034",
+      "stem": "Adulto com suspeita de asma relata chiado ao correr. Observa-se ruído inspiratório no pico do esforço e recuperação rápida ao parar. Que hipótese alternativa deve ser considerada?",
+      "options": [
+        "Asma grave definida pelo ruído inspiratório",
+        "Pneumonia recorrente relacionada à corrida",
+        "Obstrução laríngea induzível pelo esforço",
+        "DPOC confirmada pela falta de ar ao exercício"
+      ],
+      "answer": 2,
+      "explanation": "O predomínio inspiratório e a relação temporal com o pico do exercício sugerem investigar a laringe.",
+      "difficulty": "Difícil",
+      "review": "editorial",
+      "editorial": {
+        "stem": "Adulto com suspeita de asma relata chiado ao correr. Observa-se ruído inspiratório no pico do esforço e recuperação rápida ao parar. Que hipótese alternativa deve ser considerada?",
+        "level": "Difícil",
+        "answer": 2,
+        "options": [
+          "Asma grave definida pelo ruído inspiratório",
+          "Pneumonia recorrente relacionada à corrida",
+          "Obstrução laríngea induzível pelo esforço",
+          "DPOC confirmada pela falta de ar ao exercício"
+        ],
+        "why": [
+          "A intensidade do ruído não classifica asma grave.",
+          "A resolução rápida ao interromper o exercício é pouco compatível com infecção.",
+          "O predomínio inspiratório e a relação temporal com o pico do exercício sugerem investigar a laringe.",
+          "Dispneia de esforço não comprova obstrução persistente."
+        ],
+        "key": "O predomínio inspiratório e a relação temporal com o pico do exercício sugerem investigar a laringe.",
+        "ref": "GINA 2026 — Summary Guide",
+        "url": "https://ginasthma.org/wp-content/uploads/2026/07/GINA-Summary-Guide-2026-WEB-WMS.pdf"
+      }
+    },
+    {
+      "id": "asma-e-dpoc:q035",
+      "stem": "Pessoa usa budesonida-formoterol como manutenção e alívio. Outro inalador de manutenção contém salmeterol. Qual cuidado evita aplicar o esquema MART de forma errada?",
+      "options": [
+        "Usar qualquer combinação de corticoide e LABA como alívio",
+        "Usar salmeterol isolado para a crise",
+        "Suspender o corticoide quando houver sintomas agudos",
+        "Verificar princípio ativo e esquema antes de substituir o inalador de alívio"
+      ],
+      "answer": 3,
+      "explanation": "O uso em manutenção e alívio depende de uma combinação apropriada com formoterol.",
+      "difficulty": "Avançado",
+      "review": "editorial",
+      "editorial": {
+        "stem": "Pessoa usa budesonida-formoterol como manutenção e alívio. Outro inalador de manutenção contém salmeterol. Qual cuidado evita aplicar o esquema MART de forma errada?",
+        "level": "Avançado",
+        "answer": 3,
+        "options": [
+          "Usar qualquer combinação de corticoide e LABA como alívio",
+          "Usar salmeterol isolado para a crise",
+          "Suspender o corticoide quando houver sintomas agudos",
+          "Verificar princípio ativo e esquema antes de substituir o inalador de alívio"
+        ],
+        "why": [
+          "A estratégia não é intercambiável entre todas as combinações.",
+          "LABA isolado não é adequado na asma e não substitui o inalador de alívio indicado.",
+          "O esquema prescrito deve manter o componente anti-inflamatório.",
+          "O uso em manutenção e alívio depende de uma combinação apropriada com formoterol."
+        ],
+        "key": "O uso em manutenção e alívio depende de uma combinação apropriada com formoterol.",
+        "ref": "GINA 2026 — Summary Guide",
+        "url": "https://ginasthma.org/wp-content/uploads/2026/07/GINA-Summary-Guide-2026-WEB-WMS.pdf"
+      }
+    },
+    {
+      "id": "asma-e-dpoc:q036",
+      "stem": "Paciente com enfisema e obstrução persistente desenvolveu dispneia desproporcional ao tabagismo e tem história familiar semelhante. O que deve entrar na avaliação?",
+      "options": [
+        "Investigação de deficiência de alfa-1 antitripsina",
+        "Confirmar asma pela história familiar",
+        "Descartar DPOC pela carga tabágica baixa",
+        "Classificar etiologia apenas pela resposta ao broncodilatador"
+      ],
+      "answer": 0,
+      "explanation": "A possibilidade é relevante na DPOC e a história reforça a suspeita.",
+      "difficulty": "Avançado",
+      "review": "editorial",
+      "editorial": {
+        "stem": "Paciente com enfisema e obstrução persistente desenvolveu dispneia desproporcional ao tabagismo e tem história familiar semelhante. O que deve entrar na avaliação?",
+        "level": "Avançado",
+        "answer": 0,
+        "options": [
+          "Investigação de deficiência de alfa-1 antitripsina",
+          "Confirmar asma pela história familiar",
+          "Descartar DPOC pela carga tabágica baixa",
+          "Classificar etiologia apenas pela resposta ao broncodilatador"
+        ],
+        "why": [
+          "A possibilidade é relevante na DPOC e a história reforça a suspeita.",
+          "Predisposição familiar por si só não comprova asma.",
+          "Há causas e exposições além do tabaco.",
+          "O exame funcional não substitui investigação etiológica."
+        ],
+        "key": "A possibilidade é relevante na DPOC e a história reforça a suspeita.",
+        "ref": "GOLD 2027 — Report and Pocket Guide",
+        "url": "https://goldcopd.org/2027-gold-report-and-pocket-guide/"
+      }
+    },
+    {
+      "id": "asma-e-dpoc:q037",
+      "stem": "Paciente com DPOC apresenta hipoxemia documentada durante uma exacerbação. Por que reavaliar oxigenação depois que o quadro se estabiliza?",
+      "options": [
+        "A presença de dispneia dispensa nova avaliação",
+        "A necessidade aguda pode regredir e deve ser distinguida de hipoxemia crônica",
+        "Qualquer hipoxemia aguda estabelece indicação vitalícia",
+        "O VEF1 isolado indica oxigênio domiciliar"
+      ],
+      "answer": 1,
+      "explanation": "A decisão sobre oxigênio de longo prazo depende de avaliação em condição estável.",
+      "difficulty": "Avançado",
+      "review": "editorial",
+      "editorial": {
+        "stem": "Paciente com DPOC apresenta hipoxemia documentada durante uma exacerbação. Por que reavaliar oxigenação depois que o quadro se estabiliza?",
+        "level": "Avançado",
+        "answer": 1,
+        "options": [
+          "A presença de dispneia dispensa nova avaliação",
+          "A necessidade aguda pode regredir e deve ser distinguida de hipoxemia crônica",
+          "Qualquer hipoxemia aguda estabelece indicação vitalícia",
+          "O VEF1 isolado indica oxigênio domiciliar"
+        ],
+        "why": [
+          "Dispneia tem múltiplas causas e não mede oxigenação diretamente.",
+          "A decisão sobre oxigênio de longo prazo depende de avaliação em condição estável.",
+          "O episódio não define o estado basal.",
+          "O VEF1 não substitui a mensuração da oxigenação."
+        ],
+        "key": "A decisão sobre oxigênio de longo prazo depende de avaliação em condição estável.",
+        "ref": "GOLD 2027 — Report and Pocket Guide",
+        "url": "https://goldcopd.org/2027-gold-report-and-pocket-guide/"
+      }
     }
   ],
   "provenance": {
