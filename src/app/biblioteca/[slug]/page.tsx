@@ -1,4 +1,3 @@
-import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { StudyMark } from '@/components/progress';
 import { GuidedCase } from '@/components/cases';
@@ -19,13 +18,13 @@ export default async function Chapter({ params }: Props) {
 
   return <>
     <nav className="breadcrumbs" aria-label="Caminho de estudo">
-      <Link href="/biblioteca">Áreas de Estudo</Link>
-      {area && <><span aria-hidden> / </span><Link href={areaPath(area.id)}>{area.name}</Link>
-        <span aria-hidden> / </span><Link href={specialtyPath(area.id, topic.specialty)}>{topic.specialty}</Link></>}
+      <a href="/biblioteca">Áreas de Estudo</a>
+      {area && <><span aria-hidden> / </span><a href={areaPath(area.id)}>{area.name}</a>
+        <span aria-hidden> / </span><a href={specialtyPath(area.id, topic.specialty)}>{topic.specialty}</a></>}
     </nav>
     <header className="chapter-header">
       <h1>{topic.title}</h1><p className="lede">{topic.subtitle}</p>
-      <div className="actions">{topic.questions.length > 0 && <Link href={`/pratica?tema=${topic.id}`} className="button">Praticar {topic.questions.length} questões</Link>}<StudyMark index={index} /></div>
+      <div className="actions">{topic.questions.length > 0 && <a href={`/pratica?tema=${topic.id}`} className="button">Praticar {topic.questions.length} questões</a>}<StudyMark index={index} /></div>
     </header>
     <div className="reading-layout">
       <aside className="reading-index"><nav aria-label="Nesta leitura">
@@ -57,7 +56,7 @@ export default async function Chapter({ params }: Props) {
           {topic.flashcards.map(card => <details key={card.id} className="disclosure"><summary>{card.question}</summary><p>{card.answer}</p></details>)}</section>}
         <section className="reading-section" id="referencias"><h2>Referências</h2>
           <ul className="reference-list">{topic.references.map(ref => <li key={ref.title + ref.url}><a href={ref.url} target="_blank" rel="noopener noreferrer">{ref.title}</a></li>)}</ul>
-          <Link href={`/cientifica?tema=${topic.id}`}>Consultar revisão científica</Link>
+          <a href={`/cientifica?tema=${topic.id}`}>Consultar revisão científica</a>
         </section>
       </article>
     </div>

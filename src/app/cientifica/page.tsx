@@ -1,4 +1,3 @@
-import Link from 'next/link';
 import { topics } from '@/lib/content';
 import { notFound } from 'next/navigation';
 import { normalize, studyAreas } from '@/lib/areas';
@@ -42,8 +41,8 @@ export default async function Science({ searchParams }: { searchParams: Promise<
   return <>
     <p className="eyebrow">Fontes e revisão editorial</p><h1>Central científica</h1>
     <p className="lede">Consulte as referências, os trechos do acervo avaliados e o estado editorial dos capítulos.</p>
-    <Link className="button secondary" href="/cientifica/acervo">Consultar acervo do Drive</Link>
-    {tema && <Link className="back-link" href="/cientifica">← Ver todos os capítulos</Link>}
+    <a className="button secondary" href="/cientifica/acervo">Consultar acervo do Drive</a>
+    {tema && <a className="back-link" href="/cientifica">← Ver todos os capítulos</a>}
     {!tema && <>
       <section className="area-section" aria-labelledby="editorial-title">
         <h2 id="editorial-title">Acompanhamento editorial</h2>
@@ -61,10 +60,10 @@ export default async function Science({ searchParams }: { searchParams: Promise<
               <tbody>{studyAreas.map(entry => {
                 const counts = MSHCore.editorialCounts(topics.filter(topic => topic.area === entry.name));
                 return <tr key={entry.id}>
-                  <th scope="row"><Link href={`/cientifica?area=${entry.id}#capitulos-editoriais`}>{entry.name}</Link></th>
+                  <th scope="row"><a href={`/cientifica?area=${entry.id}#capitulos-editoriais`}>{entry.name}</a></th>
                   <td>{counts.total}</td>
                   <td>{counts.consulted}</td>
-                  <td>{counts.withoutConsultation > 0 ? <Link href={`/cientifica?area=${entry.id}&consulta=nao#capitulos-editoriais`} aria-label={`${counts.withoutConsultation} capítulos sem registro em ${entry.name}`}>{counts.withoutConsultation}</Link> : 0}</td>
+                  <td>{counts.withoutConsultation > 0 ? <a href={`/cientifica?area=${entry.id}&consulta=nao#capitulos-editoriais`} aria-label={`${counts.withoutConsultation} capítulos sem registro em ${entry.name}`}>{counts.withoutConsultation}</a> : 0}</td>
                   <td>{counts.pending}</td>
                   <td>{counts.reviewed}</td>
                 </tr>;
@@ -79,7 +78,7 @@ export default async function Science({ searchParams }: { searchParams: Promise<
         <label>Consulta ao Drive<select name="consulta" defaultValue={consulta ?? ''}><option value="">Todos</option><option value="sim">Registrada</option><option value="nao">Sem registro</option></select></label>
         <label>Estado editorial<select name="revisao" defaultValue={revisao ?? ''}><option value="">Todos</option>{[...statuses].map(([key, label]) => <option value={key} key={key}>{label}</option>)}</select></label>
         <button className="button secondary" type="submit">Filtrar</button>
-        {(busca || area || consulta || revisao) && <Link href="/cientifica">Limpar filtros</Link>}
+        {(busca || area || consulta || revisao) && <a href="/cientifica">Limpar filtros</a>}
       </form>
     </>}
     <div className="science-list" id="capitulos-editoriais">
@@ -98,7 +97,7 @@ export default async function Science({ searchParams }: { searchParams: Promise<
           {coverage.length > 0 && <SourceList title="Trechos consultados do acervo" items={coverage} />}
           {reviewed.length > 0 && <SourceList title="Fontes de confronto editorial" items={reviewed} />}
           <SourceList title="Referências do capítulo" items={topic.references} />
-          <Link href={`/biblioteca/${topic.id}`}>Abrir capítulo →</Link>
+          <a href={`/biblioteca/${topic.id}`}>Abrir capítulo →</a>
         </details>;
       })}
     </div>

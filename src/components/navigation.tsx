@@ -1,6 +1,5 @@
 'use client';
 
-import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 
 const items = [
@@ -15,7 +14,7 @@ export function Navigation() {
   return <nav className="main-nav" aria-label="Navegação principal">
     {items.map(([href, label]) => {
       const active = path === href || (href !== '/' && path.startsWith(href + '/'));
-      return <Link key={href} href={href} aria-current={active ? 'page' : undefined}>{label}</Link>;
+      return <a key={href} href={href} aria-current={active ? 'page' : undefined}>{label}</a>;
     })}
   </nav>;
 }

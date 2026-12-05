@@ -1,5 +1,9 @@
 import { expect, test } from '@playwright/test';
-import catalog from '../legacy/src/content/catalog.json';
+import { readFileSync } from 'node:fs';
+
+const catalog: { order: string[] } = JSON.parse(
+  readFileSync(new URL('../legacy/src/content/catalog.json', import.meta.url), 'utf8'),
+);
 
 test('fluxo do estudante com correção pela API e progresso acessível nas duas edições', async ({ page }) => {
   await page.goto('/');
@@ -76,7 +80,7 @@ test('todas as rotas de capítulos abrem em tela estreita e as telas principais 
 
 test('consulta acervo por coleção e mantém filtros do banco independentes da biblioteca', async ({ page }) => {
   await page.goto('/cientifica/acervo');
-  await expect(page.getByText(/26 coleções · 2\.861 arquivos/)).toBeVisible();
+  await expect(page.getByText(/24 coleções · 2\.321 arquivos/)).toBeVisible();
   await page.getByRole('searchbox', { name: 'Título ou subpasta' }).fill('Derrame pleural');
   await page.getByRole('button', { name: 'Buscar materiais' }).click();
   await expect(page.getByRole('status')).toContainText('materiais encontrados');

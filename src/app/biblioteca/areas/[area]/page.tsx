@@ -1,4 +1,3 @@
-import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { specialtiesForArea, topicsForSelection } from '@/lib/content';
 import { specialtyId, specialtyPath, studyAreas } from '@/lib/areas';
@@ -13,7 +12,7 @@ export default async function AreaPage({ params }: Props) {
   if (!area) notFound();
   const specialties = specialtiesForArea(id);
   return <>
-    <Link href="/biblioteca" className="back-link">Todas as áreas de estudo</Link>
+    <a href="/biblioteca" className="back-link">Todas as áreas de estudo</a>
     <h1>{area.name}</h1>
     <p className="lede">{area.description}</p>
     <section className="area-section">
@@ -22,7 +21,7 @@ export default async function AreaPage({ params }: Props) {
         {specialties.map(name => {
           const count = topicsForSelection({ area: id, specialty: specialtyId(name) }).length;
           return <li className="area-card" key={name}>
-            <h3><Link href={specialtyPath(id, name)}>{name}</Link></h3>
+            <h3><a href={specialtyPath(id, name)}>{name}</a></h3>
             <small>{count ? `${count} ${count === 1 ? 'capítulo publicado' : 'capítulos publicados'}` : 'Materiais de referência catalogados'}</small>
           </li>;
         })}

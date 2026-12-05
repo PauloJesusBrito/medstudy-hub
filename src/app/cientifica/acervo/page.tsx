@@ -1,4 +1,3 @@
-import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { collections, inventoryCounts, inventoryDate, materialPreview, practiceCollections, studyCollections } from '@/lib/acervo';
 import { topics } from '@/lib/content';
@@ -36,7 +35,7 @@ export default async function InventoryPage({ searchParams }: { searchParams: Pa
       return id ? [[id, topic.title] as const] : [];
     }) : []));
   return <>
-    <Link href={collection ? (practice ? '/cientifica/acervo?tipo=questoes' : '/cientifica/acervo') : (practice ? '/pratica' : '/biblioteca')} className="back-link">{collection ? 'Todas as coleções' : (practice ? 'Banco de Questões' : 'Áreas de Estudo')}</Link>
+    <a href={collection ? (practice ? '/cientifica/acervo?tipo=questoes' : '/cientifica/acervo') : (practice ? '/pratica' : '/biblioteca')} className="back-link">{collection ? 'Todas as coleções' : (practice ? 'Banco de Questões' : 'Áreas de Estudo')}</a>
     <h1>{collection?.title ?? (practice ? 'Provas e questões do Drive' : 'Acervo de referência')}</h1>
     <p className="lede">{collection
       ? `${collection.files.length} materiais catalogados · ${area ? `${area.name} / ${collection.specialty}` : collection.specialty}`
@@ -53,13 +52,13 @@ export default async function InventoryPage({ searchParams }: { searchParams: Pa
     </form>
     {!showFiles && <ul className="area-grid">
       {available.map(group => <li className="area-card" key={group.id}>
-        <h2><Link href={`/cientifica/acervo?colecao=${group.id}`}>{group.title}</Link></h2>
+        <h2><a href={`/cientifica/acervo?colecao=${group.id}`}>{group.title}</a></h2>
         <small>{group.files.length} materiais · {group.specialty}</small>
       </li>)}
     </ul>}
     {selected && preview && <section id="material" className="area-section" aria-label="Prévia do material">
       <h2>{selected.title}</h2>
-      <p><a href={selected.url} target="_blank" rel="noopener noreferrer">Abrir no Drive</a> · <Link href={linkFor(page)}>Fechar prévia</Link></p>
+      <p><a href={selected.url} target="_blank" rel="noopener noreferrer">Abrir no Drive</a> · <a href={linkFor(page)}>Fechar prévia</a></p>
       <iframe className="drive-preview" src={preview} title={selected.title} allowFullScreen />
     </section>}
     {showFiles && <>
@@ -68,15 +67,15 @@ export default async function InventoryPage({ searchParams }: { searchParams: Pa
       {!!rows.length && <ul className="file-list">
         {rows.slice((page - 1) * perPage, page * perPage).map((file, index) => <li key={file.id + index}>
           <a href={file.url} target="_blank" rel="noopener noreferrer">{file.title}</a>
-          {materialPreview(file) && <Link prefetch={false} href={linkFor(page, file.id) + '#material'}>Prévia no Hub</Link>}
+          {materialPreview(file) && <a href={linkFor(page, file.id) + '#material'}>Prévia no Hub</a>}
           <small>{[collection ? '' : file.collection, ...file.path].filter(Boolean).join(' / ')}</small>
           {consultedSources.has(file.id) && <span className="muted">Consulta registrada em {consultedSources.get(file.id)}</span>}
         </li>)}
       </ul>}
       {pages > 1 && <nav className="pagination" aria-label="Páginas do acervo">
-        {page > 1 && <Link href={linkFor(page - 1)}>Página anterior</Link>}
+        {page > 1 && <a href={linkFor(page - 1)}>Página anterior</a>}
         <span>Página {page} de {pages}</span>
-        {page < pages && <Link href={linkFor(page + 1)}>Próxima página</Link>}
+        {page < pages && <a href={linkFor(page + 1)}>Próxima página</a>}
       </nav>}
     </>}
     {!!(collection ? collection.issues.length : inventoryCounts.issues) && <p className="muted">Há subpastas cuja listagem ficou parcial.</p>}

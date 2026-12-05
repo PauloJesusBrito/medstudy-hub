@@ -1,4 +1,3 @@
-import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { ChapterCards } from '@/components/library';
 import { libraryCards, specialtiesForArea } from '@/lib/content';
@@ -21,7 +20,7 @@ export default async function SpecialtyPage({ params }: Props) {
   const sources = collections.filter(group => group.area === id && group.specialty === name);
   return <>
     <nav className="breadcrumbs" aria-label="Caminho de estudo">
-      <Link href="/biblioteca">Áreas de Estudo</Link><span aria-hidden> / </span><Link href={areaPath(id)}>{area.name}</Link>
+      <a href="/biblioteca">Áreas de Estudo</a><span aria-hidden> / </span><a href={areaPath(id)}>{area.name}</a>
     </nav>
     <h1>{name}</h1>
     <section className="area-section">
@@ -31,7 +30,7 @@ export default async function SpecialtyPage({ params }: Props) {
     {!!sources.length && <section className="area-section">
       <h2>Acervo de referência</h2>
       <ul className="reference-list">{sources.map(source => <li key={source.id}>
-        <Link href={`/cientifica/acervo?colecao=${source.id}`}>{source.title}</Link> · {source.files.length} materiais catalogados
+        <a href={`/cientifica/acervo?colecao=${source.id}`}>{source.title}</a> · {source.files.length} materiais catalogados
       </li>)}</ul>
     </section>}
   </>;

@@ -1,4 +1,3 @@
-import Link from 'next/link';
 import { BackupControl, ProgressSummary } from '@/components/progress';
 import { topics, topicById } from '@/lib/content';
 
@@ -12,15 +11,15 @@ export default function Dashboard() {
         <p className="eyebrow">Biblioteca médica digital</p>
         <h1>O seu caderno de medicina.</h1>
         <p className="lede">Estude por especialidade, pratique com questões comentadas e confira as fontes de cada capítulo.</p>
-        <div className="actions"><Link className="button" href="/biblioteca">Explorar áreas de estudo</Link>
-          <Link className="button secondary" href="/pratica">Abrir banco de questões</Link></div>
+        <div className="actions"><a className="button" href="/biblioteca">Explorar áreas de estudo</a>
+          <a className="button secondary" href="/pratica">Abrir banco de questões</a></div>
       </div>
       <aside className="featured">
         <p className="eyebrow">{featured.specialty} · Capítulo em destaque</p>
         <h2>{featured.title}</h2>
         <p>Interpretação do líquido pleural, investigação etiológica e raciocínio clínico.</p>
         <div className="featured-stats"><span><strong>{featured.questions.length}</strong> questões</span><span><strong>{1 + (featured.additionalCases?.length ?? 0)}</strong> casos</span></div>
-        <Link href={`/biblioteca/${featured.id}`}>Abrir capítulo <span aria-hidden="true">→</span></Link>
+        <a href={`/biblioteca/${featured.id}`}>Abrir capítulo <span aria-hidden="true">→</span></a>
       </aside>
     </section>
     <dl className="catalog-summary"><div><dt>Capítulos</dt><dd>{topics.length}</dd></div><div><dt>Questões</dt><dd>{questions}</dd></div><div><dt>Casos clínicos</dt><dd>{cases}</dd></div></dl>

@@ -1,6 +1,5 @@
 'use client';
 
-import Link from 'next/link';
 import { useState } from 'react';
 import type { LibraryCard } from '@/lib/content';
 import { normalize } from '@/lib/areas';
@@ -11,7 +10,7 @@ export function ChapterCards({ chapters }: { chapters: LibraryCard[] }) {
   return <ul className="chapter-grid">{chapters.map(chapter =>
     <li key={chapter.id} className="chapter-card">
       <p className="eyebrow">{chapter.area} · {chapter.specialty}</p>
-      <h2><Link href={`/biblioteca/${chapter.id}`}>{chapter.title}</Link></h2>
+      <h2><a href={`/biblioteca/${chapter.id}`}>{chapter.title}</a></h2>
       <p>{chapter.subtitle}</p>
       <div className="chapter-meta">
         <span>{chapter.sections} seções</span>
