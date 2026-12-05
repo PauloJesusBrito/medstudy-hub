@@ -94,3 +94,34 @@ test('consulta acervo por coleção e mantém filtros do banco independentes da 
   await page.getByRole('button', { name: 'Aplicar filtros' }).click();
   await expect(page.getByRole('status')).toHaveText('50 questões disponíveis');
 });
+
+test('lote de teoria mostra os quatro casos e mantém a revisão clínica pendente', async ({ page }) => {
+  const cases = [
+    ['sepse-e-choque-septico', 'Antibiótico na sepse sem choque'],
+    ['fraturas-e-avaliacao-inicial-do-trauma-de-extremidades', 'Radiografia normal após queda'],
+    ['transtorno-depressivo-maior', 'Sinais de bipolaridade antes de prescrever'],
+    ['ecg-na-dor-toracica-e-sindrome-coronariana-aguda', 'Primeiro ECG sem sinais conclusivos'],
+  ];
+  for (const [slug, title] of cases) {
+    await page.goto(`/biblioteca/${slug}`);
+    const vignette = page.locator('#casos article').filter({ hasText: title });
+    await expect(vignette).toBeVisible();
+    await expect(vignette.getByRole('radio')).toHaveCount(4);
+    await page.getByRole('link', { name: 'Consultar revisão científica' }).click();
+    await expect(page.getByText(/Revisão clínica independente pendente/).first()).toBeVisible();
+  }
+});
+
+test('o arquivo portátil abre e exibe a teoria nova sem conexão', async ({ page, context }) => {
+  await context.route(/^https?:\/\//, route => route.abort());
+  await page.goto(new URL('../src/generated/portable.html', import.meta.url).href);
+  await page.getByRole('button', { name: 'Explorar áreas de estudo' }).click();
+  await page.locator('article').filter({ has: page.getByRole('heading', { name: 'Urgência e Emergência', exact: true }) })
+    .getByRole('button', { name: 'Ver especialidades' }).click();
+  await page.locator('article').filter({ has: page.getByRole('heading', { name: 'Emergências infecciosas', exact: true }) })
+    .getByRole('button', { name: 'Ver capítulos e materiais' }).click();
+  await page.locator('article').filter({ has: page.getByRole('heading', { name: 'Sepse e choque séptico', exact: true }) })
+    .getByRole('button', { name: 'Estudar teoria' }).click();
+  await expect(page.getByText(/SSC 2026: em choque séptico possível/)).toBeVisible();
+  await expect(page.getByText('Antibiótico na sepse sem choque', { exact: true })).toBeVisible();
+});

@@ -35,27 +35,31 @@
   "sections": [
     {
       "title": "Definição",
-      "html": "<p>Sepse é disfunção orgânica potencialmente fatal decorrente de resposta desregulada à infecção. Aumento agudo de SOFA ≥2 contextualiza a disfunção. Choque séptico é subgrupo com necessidade de vasopressor para PAM ≥65 mmHg e lactato &gt;2 mmol/L apesar de ressuscitação volêmica adequada.</p>"
+      "html": "<p>Sepse é a disfunção orgânica aguda potencialmente fatal associada à resposta desregulada do hospedeiro a uma infecção. No Sepsis-3, uma elevação aguda de pelo menos 2 pontos no SOFA operacionaliza a disfunção orgânica em adultos. Não se deve aguardar completar o escore para avaliar e tratar um quadro suspeito.</p><p>No choque séptico, após reposição adequada e na ausência de hipovolemia, há necessidade de vasopressor para manter PAM ≥65 mmHg e lactato &gt;2 mmol/L. Distinguir o critério operacional do choque da meta de pressão que se individualiza durante o manejo.</p>"
     },
     {
       "title": "Reconhecimento",
-      "html": "<p>Pesquisar infecção provável, hipotensão, alteração mental, oligúria, taquipneia, hipoxemia e hipoperfusão. Lactato ajuda na avaliação, mas não é diagnóstico isolado. qSOFA não deve ser único método de triagem.</p>"
+      "html": "<p>Vasodilatação, maior permeabilidade capilar e disfunção microcirculatória ajudam a explicar como infecção pode evoluir para hipoperfusão; a pressão pode não cair no início. Procurar confusão nova, oligúria, taquipneia, hipoxemia, alteração da perfusão periférica e hipotensão; comparar com o basal. Idade avançada, imunossupressão e dispositivos invasivos aumentam a suspeita clínica.</p><p>Lactato ajuda a avaliar gravidade e evolução, mas nem toda elevação significa hipovolemia e um resultado normal não exclui sepse. Não usar qSOFA isoladamente para afastar o diagnóstico ou como única ferramenta de triagem.</p>"
     },
     {
       "title": "Investigação e antibiótico",
-      "html": "<p>Coletar culturas antes de antimicrobianos se isso não atrasar terapia. Em choque ou alta probabilidade, antibiótico imediato, idealmente na primeira hora. Na possível sepse sem choque, investigação rápida e tratamento em até 3 h se suspeita persistir. Escolher espectro pelo foco, resistência, exposições e alergias.</p>"
+      "html": "<p>Colher hemoculturas precocemente, de preferência antes do antimicrobiano, sem atrasar a terapia urgente; solicitar exames e culturas dirigidos ao foco. A cobertura empírica depende do foco, gravidade, alergias, função orgânica, exposição prévia e microbiologia local.</p><p>SSC 2026: em choque séptico possível, provável ou confirmado e em sepse provável ou confirmada mesmo sem choque, iniciar imediatamente, idealmente na primeira hora do reconhecimento. Em sepse apenas possível sem choque, fazer investigação rápida e, se persistir a suspeita de infecção, iniciar em até 3 horas da suspeita inicial. Quando infecção é improvável e não há choque, pode-se adiar mantendo vigilância e reavaliação.</p>"
     },
     {
       "title": "Ressuscitação",
-      "html": "<p>Cristaloides, preferencialmente balanceados quando apropriado, com reavaliação frequente de perfusão e responsividade. Volume inicial frequentemente orientado por peso em hipoperfusão, porém evitar bolus repetidos sem benefício, sobretudo em congestão. Monitorar perfusão periférica, PAM, diurese e lactato.</p>"
+      "html": "<p>Em adultos com hipoperfusão induzida pela sepse ou choque séptico, a SSC 2026 sugere pelo menos 30 mL/kg de cristaloide IV nas primeiras 3 horas. É uma recomendação condicional nesse subgrupo, não um volume automático para qualquer infecção. Individualizar a administração e reavaliar frequentemente perfusão, resposta e sinais de sobrecarga.</p><p>Preferir cristaloide balanceado quando apropriado. Se disponível, usar parâmetros dinâmicos, como a mudança do volume sistólico com elevação passiva de pernas, em vez de depender só de medidas estáticas. Acompanhar pressão, enchimento capilar, diurese, estado mental e evolução do lactato no contexto clínico.</p>"
     },
     {
       "title": "Vasopressores e foco",
-      "html": "<p>Noradrenalina é primeira escolha habitual. Adicionar outros agentes conforme resposta. Obter controle de foco assim que clinicamente viável: drenagem, cirurgia ou retirada de dispositivo infectado. Ajustar antimicrobianos após dados microbiológicos.</p>"
+      "html": "<p>Noradrenalina é a opção inicial habitual. A referência inicial geral é PAM de 65 mmHg; em pessoas com 65 anos ou mais, a SSC 2026 sugere inicialmente 60–65 mmHg em vez de faixas mais altas, com baixa certeza. Reavaliar perfusão e individualizar; persistência de hipotensão e hipoperfusão exige monitorização e suporte crítico.</p><p>Buscar precocemente um foco que exija drenagem, desobstrução, retirada de dispositivo ou cirurgia. Quando o controle do foco é necessário, a SSC 2026 sugere fazê-lo cedo, idealmente em até 6 horas do diagnóstico, conforme estabilidade e capacidade da rede.</p>"
     },
     {
       "title": "Seguimento",
-      "html": "<p>Reavaliar necessidade de antibióticos diariamente, usar duração proporcional ao foco e controle, evitar escalada indiscriminada. Avaliar delirium, mobilização, nutrição e sequelas pós-sepse.</p>"
+      "html": "<p>R</p><p>e</p><p>v</p><p>i</p><p>s</p><p>a</p><p>r</p><p> </p><p>d</p><p>i</p><p>a</p><p>r</p><p>i</p><p>a</p><p>m</p><p>e</p><p>n</p><p>t</p><p>e</p><p> </p><p>c</p><p>u</p><p>l</p><p>t</p><p>u</p><p>r</p><p>a</p><p>s</p><p>,</p><p> </p><p>a</p><p>d</p><p>e</p><p>q</p><p>u</p><p>a</p><p>ç</p><p>ã</p><p>o</p><p> </p><p>d</p><p>e</p><p> </p><p>e</p><p>s</p><p>p</p><p>e</p><p>c</p><p>t</p><p>r</p><p>o</p><p>,</p><p> </p><p>d</p><p>u</p><p>r</p><p>a</p><p>ç</p><p>ã</p><p>o</p><p> </p><p>e</p><p> </p><p>r</p><p>e</p><p>s</p><p>p</p><p>o</p><p>s</p><p>t</p><p>a</p><p>.</p><p> </p><p>R</p><p>e</p><p>v</p><p>e</p><p>r</p><p> </p><p>o</p><p> </p><p>d</p><p>i</p><p>a</p><p>g</p><p>n</p><p>ó</p><p>s</p><p>t</p><p>i</p><p>c</p><p>o</p><p> </p><p>s</p><p>e</p><p> </p><p>a</p><p> </p><p>e</p><p>v</p><p>o</p><p>l</p><p>u</p><p>ç</p><p>ã</p><p>o</p><p> </p><p>n</p><p>ã</p><p>o</p><p> </p><p>f</p><p>o</p><p>r</p><p> </p><p>c</p><p>o</p><p>m</p><p>p</p><p>a</p><p>t</p><p>í</p><p>v</p><p>e</p><p>l</p><p>.</p><p> </p><p>N</p><p>a</p><p> </p><p>a</p><p>l</p><p>t</p><p>a</p><p>,</p><p> </p><p>d</p><p>o</p><p>c</p><p>u</p><p>m</p><p>e</p><p>n</p><p>t</p><p>a</p><p>r</p><p> </p><p>d</p><p>i</p><p>s</p><p>f</p><p>u</p><p>n</p><p>ç</p><p>õ</p><p>e</p><p>s</p><p> </p><p>r</p><p>e</p><p>s</p><p>i</p><p>d</p><p>u</p><p>a</p><p>i</p><p>s</p><p>,</p><p> </p><p>i</p><p>m</p><p>p</p><p>a</p><p>c</p><p>t</p><p>o</p><p> </p><p>f</p><p>u</p><p>n</p><p>c</p><p>i</p><p>o</p><p>n</p><p>a</p><p>l</p><p> </p><p>e</p><p> </p><p>c</p><p>o</p><p>g</p><p>n</p><p>i</p><p>t</p><p>i</p><p>v</p><p>o</p><p>,</p><p> </p><p>s</p><p>i</p><p>n</p><p>a</p><p>i</p><p>s</p><p> </p><p>d</p><p>e</p><p> </p><p>a</p><p>l</p><p>e</p><p>r</p><p>t</p><p>a</p><p> </p><p>e</p><p> </p><p>c</p><p>o</p><p>n</p><p>t</p><p>i</p><p>n</p><p>u</p><p>i</p><p>d</p><p>a</p><p>d</p><p>e</p><p> </p><p>d</p><p>o</p><p> </p><p>c</p><p>u</p><p>i</p><p>d</p><p>a</p><p>d</p><p>o</p><p>.</p>"
+    },
+    {
+      "title": "Armadilha: lactato e pressão após o primeiro atendimento",
+      "html": "<p>Lactato persistente pode refletir mecanismos além de baixo fluxo. Antes de repetir volume, confirmar se há sinais de hipoperfusão e se o paciente tende a responder; reavaliar também disfunção cardíaca, sangramento, obstrução e foco não controlado, conforme o quadro.</p>"
     }
   ],
   "drugs": [
@@ -76,6 +80,10 @@
   ],
   "notes": "Material educacional. Esquemas ilustrativos em adultos quando aplicáveis, salvo indicação explícita. Conferir diretriz integral, bula e protocolo local. Revisão clínica independente pendente.",
   "references": [
+    {
+      "title": "Sepsis-3 — Singer et al., JAMA 2016",
+      "url": "https://doi.org/10.1001/jama.2016.0287"
+    },
     {
       "title": "Surviving Sepsis Campaign — diretrizes adultas 2026",
       "url": "https://www.sccm.org/clinical-resources/guidelines/guidelines/surviving-sepsis-campaign-international-guidelines-for-management-of-sepsis-and-septic-shock-2026"
@@ -216,8 +224,49 @@
     }
   ],
   "provenance": {
-    "origin": "MedStudy Hub 3.3",
+    "origin": "MedStudy Hub 3.3, com ampliação editorial no lote 1. A seção terapêutica passou a diferenciar probabilidade de infecção, choque e recomendações condicionais; revisão clínica independente pendente.",
     "reviewStatus": "independent-review-pending",
-    "acervoConsultado": false
-  }
+    "acervoConsultado": true,
+    "reviewDate": "2026-12-05",
+    "externalReview": [
+      {
+        "title": "Sepsis-3 — Singer et al., JAMA 2016",
+        "url": "https://doi.org/10.1001/jama.2016.0287",
+        "scope": "Definições operacionais de sepse e choque séptico em adultos."
+      },
+      {
+        "title": "Surviving Sepsis Campaign — diretrizes adultas 2026",
+        "url": "https://www.sccm.org/clinical-resources/guidelines/guidelines/surviving-sepsis-campaign-international-guidelines-for-management-of-sepsis-and-septic-shock-2026",
+        "scope": "Reconhecimento, antimicrobianos por probabilidade, volume, pressão arterial, controle de foco e recuperação."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Bruno Buzo — Sepse, resumo estratégico (2025)",
+        "url": "https://drive.google.com/file/d/1MfUD-0CDCPl8MESymErUg7m7eF56kKrw/view",
+        "scope": "Capítulos 1–4 e 7: definições, triagem e manejo inicial; as janelas e metas deste lote seguem a SSC 2026.",
+        "driveFileId": "1MfUD-0CDCPl8MESymErUg7m7eF56kKrw",
+        "status": "textual-partial"
+      }
+    ]
+  },
+  "additionalCases": [
+    {
+      "title": "Antibiótico na sepse sem choque",
+      "presentation": "Adulto com febre, disúria, confusão nova e lesão renal aguda. A equipe considera pielonefrite com sepse provável; a pressão está preservada.",
+      "question": "Qual é o raciocínio sobre o antimicrobiano?",
+      "options": [
+        "Aguardar a confirmação microbiológica",
+        "Administrar imediatamente, idealmente na primeira hora",
+        "Esperar três horas em toda sepse sem choque",
+        "Aguardar completar todo o SOFA"
+      ],
+      "answer": 1,
+      "explanation": "A probabilidade clínica é alta e já há disfunção orgânica. Pela SSC 2026, a janela de investigação de até três horas é para sepse apenas possível, sem choque, não para a forma provável.",
+      "reference": {
+        "title": "Surviving Sepsis Campaign — diretrizes adultas 2026",
+        "url": "https://www.sccm.org/clinical-resources/guidelines/guidelines/surviving-sepsis-campaign-international-guidelines-for-management-of-sepsis-and-septic-shock-2026"
+      }
+    }
+  ]
 }

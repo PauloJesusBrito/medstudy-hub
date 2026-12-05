@@ -1,14 +1,20 @@
 # MedStudy Hub Web
 
-Versão **5.0.0-alpha.1**. Primeira etapa da evolução do MedStudy Hub 4.4 para uma aplicação web independente, em Next.js, React, TypeScript e Tailwind CSS. Os 27 capítulos são carregados do acervo modular da 4.4 no build.
+Versão **5.0.0-alpha.1**. Primeira etapa da evolução do MedStudy Hub 4.4 para uma aplicação web independente, em Next.js, React, TypeScript e Tailwind CSS. A edição reúne 46 capítulos e 391 questões. O acervo modular da 4.4 é carregado no build.
 
-## Abrir no Windows
+## Abrir a edição offline
+
+No GitHub, abra **Actions → Validação web** e selecione uma execução aprovada. Baixe o artefato **MedStudy_Hub_Offline**, extraia os dois arquivos ZIP em sequência e abra `MedStudy_Hub.html` no navegador. Não precisa de Node.js. Os links para materiais originais do Drive continuam exigindo conexão e permissão.
+
+Resumo da [versão de referência](docs/versao-referencia.md) e do [lote 1 de teoria](docs/lote-teoria-01.md).
+
+## Executar o projeto no Windows
 
 1. Extraia o ZIP.
 2. Com Node.js 22.12+ ou 24 LTS instalado, execute `Abrir_MedStudy.cmd`.
 3. Após instalar as dependências e compilar, o iniciador abre o navegador em [http://127.0.0.1:3000](http://127.0.0.1:3000). Mantenha a janela do servidor aberta enquanto estudar.
 
-A primeira execução requer conexão para baixar as dependências fixadas no lockfile. Para escolher outra porta, execute `set PORT=3001` em um terminal do Windows antes de usar `npm start` e abra o endereço correspondente.
+A primeira execução requer conexão para baixar as dependências fixadas no lockfile. O iniciador padrão abre a porta 3000.
 
 ## Executar e desenvolver
 
@@ -20,7 +26,7 @@ npm run build
 npm start
 ```
 
-Abra [http://127.0.0.1:3000](http://127.0.0.1:3000). Para desenvolver com atualização de código, use `npm run dev`. A compilação produz também a distribuição do servidor Next.js em `.next/standalone`. O comando `npm start` prepara os recursos estáticos e inicia essa distribuição. Use `MEDSTUDY_HOST` para configurar a interface de rede.
+Abra [http://127.0.0.1:3000](http://127.0.0.1:3000). Para desenvolver com atualização de código, use `npm run dev`. O build com Vinext gera os recursos estáticos em `dist/client` e o Worker em `dist/server`. O comando `npm start` usa o Wrangler para abrir a edição web local em `127.0.0.1:3000`.
 
 ## Fluxos disponíveis
 
@@ -30,7 +36,7 @@ Abra [http://127.0.0.1:3000](http://127.0.0.1:3000). Para desenvolver com atuali
 | `/biblioteca` | Pesquisa por capítulo ou especialidade e filtro por grande área |
 | `/biblioteca/[slug]` | Capítulo compartilhável por URL, teoria, tratamentos, casos, flashcards de leitura e referências |
 | `/pratica` | Treino comentado com filtros de capítulo e dificuldade e correção pelo servidor |
-| `/cientifica` | Estado editorial, referências e trechos do acervo consultados nos 27 capítulos |
+| `/cientifica` | Estado editorial, referências e trechos do acervo consultados por capítulo |
 | `/caderno.html` | Caderno 4.4 completo, com simulados, caderno de erros, notas e repetição espaçada |
 | `/api/saude` | Resposta de saúde do processo web |
 
@@ -47,7 +53,7 @@ npx playwright install chromium
 npm run test:e2e
 ```
 
-O workflow em `.github/workflows/ci.yml` executa esses passos a cada push ou pull request no futuro repositório. Consulte o [plano de evolução](docs/evolucao.md) para escopo atual, critérios e próximas etapas.
+O workflow em `.github/workflows/ci.yml` executa esses passos a cada push ou pull request no repositório. Consulte o [plano de evolução](docs/evolucao.md) para escopo atual, critérios e próximas etapas.
 
 Uso educacional. A revisão clínica independente permanece pendente.
 
