@@ -1,0 +1,155 @@
+{
+  "schemaVersion": 1,
+  "id": "sindromes-aorticas-agudas",
+  "legacyIndex": null,
+  "area": "Clínica Médica",
+  "specialty": "Cardiologia",
+  "title": "Síndromes aórticas agudas",
+  "subtitle": "Suspeita na dor abrupta, imagem imediata e decisões por Stanford",
+  "summary": [
+    [
+      "Três lesões, uma emergência",
+      "Dissecção, hematoma intramural e úlcera aórtica penetrante são apresentações diferentes de doença aguda da parede aórtica. Na dissecção Stanford A há acometimento da aorta ascendente, independentemente do ponto de entrada; na B a ascendente é poupada. Lesões isoladas do arco exigem descrição anatômica detalhada."
+    ],
+    [
+      "Quando desconfiar",
+      "Dor abrupta, intensa desde o início, em tórax, dorso ou abdome, ganha peso quando associada a diferença de pulsos, déficit neurológico, sopro novo de insuficiência aórtica, hipotensão ou antecedente aórtico. ECG e radiografia normais não excluem, e isquemia no ECG pode coexistir se houver comprometimento coronariano. Dímero D não exclui isoladamente, em particular se a suspeita é alta."
+    ],
+    [
+      "Escolha da imagem",
+      "Angiotomografia com protocolo de aorta é usualmente a primeira escolha quando é possível transportar o paciente. Em instabilidade que inviabiliza transporte, ecocardiograma transesofágico à beira-leito pode ser alternativa conforme disponibilidade e segurança. A imagem define segmentos afetados, extensão e sinais de má perfusão ou ruptura; acione a equipe apropriada enquanto investiga."
+    ],
+    [
+      "Controle inicial e destino",
+      "Quando hipertenso e sem contraindicações, a redução do estresse na parede começa com analgesia e bloqueio beta intravenoso monitorizado, com vasodilatador apenas se a pressão persistir elevada após controle da frequência. Preserve a perfusão; não aplique metas de redução a um paciente em choque. Dissecção tipo A requer avaliação cirúrgica emergencial. Tipo B não complicada costuma iniciar manejo clínico intensivo; ruptura, má perfusão, extensão progressiva e dor ou hipertensão refratárias podem exigir intervenção, geralmente endovascular se factível."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Três lesões, uma emergência",
+      "html": "<p>Dissecção, hematoma intramural e úlcera aórtica penetrante são apresentações diferentes de doença aguda da parede aórtica. Na dissecção Stanford A há acometimento da aorta ascendente, independentemente do ponto de entrada; na B a ascendente é poupada. Lesões isoladas do arco exigem descrição anatômica detalhada.</p>"
+    },
+    {
+      "title": "Quando desconfiar",
+      "html": "<p>Dor abrupta, intensa desde o início, em tórax, dorso ou abdome, ganha peso quando associada a diferença de pulsos, déficit neurológico, sopro novo de insuficiência aórtica, hipotensão ou antecedente aórtico. ECG e radiografia normais não excluem, e isquemia no ECG pode coexistir se houver comprometimento coronariano. Dímero D não exclui isoladamente, em particular se a suspeita é alta.</p>"
+    },
+    {
+      "title": "Escolha da imagem",
+      "html": "<p>Angiotomografia com protocolo de aorta é usualmente a primeira escolha quando é possível transportar o paciente. Em instabilidade que inviabiliza transporte, ecocardiograma transesofágico à beira-leito pode ser alternativa conforme disponibilidade e segurança. A imagem define segmentos afetados, extensão e sinais de má perfusão ou ruptura; acione a equipe apropriada enquanto investiga.</p>"
+    },
+    {
+      "title": "Controle inicial e destino",
+      "html": "<p>Quando hipertenso e sem contraindicações, a redução do estresse na parede começa com analgesia e bloqueio beta intravenoso monitorizado, com vasodilatador apenas se a pressão persistir elevada após controle da frequência. Preserve a perfusão; não aplique metas de redução a um paciente em choque. Dissecção tipo A requer avaliação cirúrgica emergencial. Tipo B não complicada costuma iniciar manejo clínico intensivo; ruptura, má perfusão, extensão progressiva e dor ou hipertensão refratárias podem exigir intervenção, geralmente endovascular se factível.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material de estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "ESC — Diretriz de doenças arteriais periféricas e aórticas (2024)",
+      "url": "https://academic.oup.com/eurheartj/article/45/36/3538/7738955"
+    },
+    {
+      "title": "ACC/AHA — Diretriz de doença aórtica (2022)",
+      "url": "https://doi.org/10.1161/CIR.0000000000001106"
+    },
+    {
+      "title": "Paulo Dalto — Síndromes aórticas agudas, resumo de 2021",
+      "url": "https://drive.google.com/file/d/1_cHLwwcJT3scj_WFAh9WkwZRoOGO93rY/view"
+    }
+  ],
+  "case": {
+    "title": "Dor com sinais de má perfusão",
+    "presentation": "Paciente apresenta dor torácica e interescapular abrupta, redução do pulso de um braço e fraqueza súbita na perna. Está estável o suficiente para transporte monitorizado.",
+    "question": "Qual exame responde à hipótese urgente?",
+    "options": [
+      "Radiografia isolada para excluir dissecção",
+      "Angiotomografia com protocolo de aorta",
+      "Holter de 24 horas",
+      "Teste de esforço"
+    ],
+    "answer": 1,
+    "explanation": "A combinação sustenta suspeita alta. A angiotomografia permite confirmar, localizar e avaliar extensão e órgãos em risco.",
+    "reference": {
+      "title": "ESC — Diretriz de doenças arteriais periféricas e aórticas (2024)",
+      "url": "https://academic.oup.com/eurheartj/article/45/36/3538/7738955"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "sindromes-aorticas-agudas:f001",
+      "question": "O que torna uma dissecção Stanford A?",
+      "answer": "Qualquer acometimento da aorta ascendente, independentemente de onde a lesão começou."
+    },
+    {
+      "id": "sindromes-aorticas-agudas:f002",
+      "question": "Por que o vasodilatador não vem primeiro no hipertenso sem contraindicação a betabloqueio?",
+      "answer": "Pode induzir taquicardia reflexa; o controle da frequência e do impulso vem antes quando viável."
+    }
+  ],
+  "questions": [
+    {
+      "id": "sindromes-aorticas-agudas:q001",
+      "stem": "A angiotomografia de um homem de 58 anos com dor dorsal súbita mostra dissecção iniciada após a subclávia esquerda, sem acometimento da aorta ascendente. Durante a monitorização, ele desenvolve dor abdominal progressiva e a imagem demonstra redução importante do fluxo na artéria mesentérica superior.\n\nQual é a interpretação mais adequada?",
+      "options": [
+        "Tipo A por envolver um ramo visceral",
+        "Tipo B não complicada; alta com tratamento oral",
+        "Tipo B complicada por má perfusão; avaliação imediata para intervenção",
+        "Úlcera aórtica isolada, pois o flap não pode acometer ramos"
+      ],
+      "answer": 2,
+      "explanation": "Má perfusão visceral na dissecção tipo B exige avaliação imediata para intervenção apropriada, frequentemente endovascular se a anatomia permitir.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "A angiotomografia de um homem de 58 anos com dor dorsal súbita mostra dissecção iniciada após a subclávia esquerda, sem acometimento da aorta ascendente. Durante a monitorização, ele desenvolve dor abdominal progressiva e a imagem demonstra redução importante do fluxo na artéria mesentérica superior.\n\nQual é a interpretação mais adequada?",
+        "options": [
+          "Tipo A por envolver um ramo visceral",
+          "Tipo B não complicada; alta com tratamento oral",
+          "Tipo B complicada por má perfusão; avaliação imediata para intervenção",
+          "Úlcera aórtica isolada, pois o flap não pode acometer ramos"
+        ],
+        "answer": 2,
+        "why": [
+          "A classificação como Stanford A exige acometimento da aorta ascendente, independentemente da presença ou ausência de complicações viscerais.",
+          "A má perfusão visceral em um paciente com dor abdominal progressiva é complicação e exclui uma estratégia de alta simples.",
+          "Má perfusão visceral na dissecção tipo B exige avaliação imediata para intervenção apropriada, frequentemente endovascular se a anatomia permitir.",
+          "O quadro é compatível com dissecção complicada: a membrana de dissecção pode comprometer a origem de ramos como a mesentérica."
+        ],
+        "key": "Em Stanford B, perfusão dos órgãos muda a estratégia mesmo sem envolvimento da ascendente.",
+        "ref": "ESC — Diretriz de doenças arteriais periféricas e aórticas (2024)",
+        "url": "https://academic.oup.com/eurheartj/article/45/36/3538/7738955",
+        "checkedOn": "2026-12-05",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese original baseada em leitura dirigida do acervo e em diretrizes oficiais.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-05",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "ESC — Diretriz de doenças arteriais periféricas e aórticas (2024)",
+        "url": "https://academic.oup.com/eurheartj/article/45/36/3538/7738955",
+        "scope": "Suspeita, imagem, manejo anti-impulso e indicações de intervenção."
+      },
+      {
+        "title": "ACC/AHA — Diretriz de doença aórtica (2022)",
+        "url": "https://doi.org/10.1161/CIR.0000000000001106",
+        "scope": "Imagem inicial, perfusão, manejo inicial e tratamento por tipo."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Paulo Dalto — Síndromes aórticas agudas, resumo de 2021",
+        "url": "https://drive.google.com/file/d/1_cHLwwcJT3scj_WFAh9WkwZRoOGO93rY/view",
+        "scope": "Leitura dirigida das pp. 4–13: classificação, apresentação, imagem, proteção hemodinâmica e complicações; sem reproduzir imagens, algoritmos ou perguntas. Aplicabilidade e manejo confrontados com ESC 2024 e ACC/AHA 2022.",
+        "driveFileId": "1_cHLwwcJT3scj_WFAh9WkwZRoOGO93rY",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}

@@ -1,3 +1,4 @@
+import reviewBaseline from '@/lib/review-baseline.json';
 import { topics } from '@/lib/content';
 import { notFound } from 'next/navigation';
 import { normalize, studyAreas } from '@/lib/areas';
@@ -46,6 +47,7 @@ export default async function Science({ searchParams }: { searchParams: Promise<
     {!tema && <>
       <section className="area-section" aria-labelledby="editorial-title">
         <h2 id="editorial-title">Acompanhamento editorial</h2>
+        <p><strong>Revisão clínica informada pelo responsável em {date(reviewBaseline.date)}:</strong> edição de {reviewBaseline.chapterCount} capítulos (<code>{reviewBaseline.commit.slice(0, 12)}</code>). Esse relato não comprova revisão independente de cada capítulo e não abrange conteúdos ou alterações posteriores.</p>
         <dl className="catalog-summary">
           <div><dt>Capítulos publicados</dt><dd>{totals.total}</dd></div>
           <div><dt>Com consulta ao Drive registrada</dt><dd>{totals.consulted}</dd></div>

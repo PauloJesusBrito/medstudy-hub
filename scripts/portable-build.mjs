@@ -16,6 +16,7 @@ if (!files.every(file => /^https:\/\/(?:drive|docs)\.google\.com\//.test(file.ur
 }
 const safe = value => JSON.stringify(value).replace(/</g, '\\u003c');
 const report = JSON.parse(await read('../legacy/dist/content-report.json'));
+report.ownerReportedReview = JSON.parse(await read('../src/lib/review-baseline.json'));
 const dashboardCss = (await read('../src/app/globals.css')).split(':root {')[1].split('.filters, .chapter-filter')[0];
 const utilityStyles = {
   'mx-auto w-full': 'margin-inline:auto;width:100%',

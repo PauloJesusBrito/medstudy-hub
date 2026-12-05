@@ -21,3 +21,11 @@ As provas ficam no acervo de prática com acesso pelo Drive. Para treino interat
 | Primeiro episódio psicótico | Psiquiatria | primeiro-episodio-psicotico |
 
 Em 05/12/2026, Paulo informou que a revisão clínica da versão anterior havia sido realizada e estava de acordo. Essa confirmação não é estendida aos cinco capítulos novos. A revisão desses capítulos está registrada separadamente.
+
+## Cardiologia: segundo lote
+
+| Grupo do acervo | Síntese publicada | Sobreposição e limite |
+|---|---|---|
+| [Bruno Ferraz — Bradiarritmias, resumo de 2023](https://drive.google.com/file/d/1S4rvw4y8l_2eOGB5hWY9eVen9vivjeJF/view) | `bradiarritmias-e-bloqueios-av` | Leitura dirigida das pp. 4–14: causas, ECG, instabilidade e estimulação; não foram utilizadas as questões nem as imagens. O manejo agudo segue AHA 2025; a indicação definitiva segue a diretriz brasileira, sem reproduzir prazos fixos do resumo após IAM. ACLS, fibrilação atrial e SCA são complementares; não houve alteração de condutas ou gabaritos desses capítulos. Não comprova cobertura integral da pasta. |
+| [Juan Demolinari — Síncope, resumo de 2023](https://drive.google.com/file/d/1b3Q1W0YHIrZ6RcztIv50LnOo-HQIIl4L/view) | `sincope` | Leitura dirigida das pp. 4–11: definição, diferenciais, estratificação e seleção de exames. Destino ajustado à avaliação individual, sem regra automática de internação para todo risco intermediário. Avaliação da perda transitória de consciência e destino assistencial são o escopo novo. Não comprova cobertura integral da pasta. |
+| [Paulo Dalto — Síndromes aórticas agudas, resumo de 2021](https://drive.google.com/file/d/1_cHLwwcJT3scj_WFAh9WkwZRoOGO93rY/view) | `sindromes-aorticas-agudas` | Leitura dirigida das pp. 4–13: classificação, apresentação, imagem, proteção hemodinâmica e complicações; sem reproduzir imagens, algoritmos ou perguntas. Aplicabilidade e manejo confrontados com ESC 2024 e ACC/AHA 2022. Complementa dor torácica/SCA com avaliação e destino específicos de aorta. Não comprova cobertura integral da pasta. |
