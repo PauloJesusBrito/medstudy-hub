@@ -153,3 +153,14 @@ button,.action,.toolnav button,.favorite{min-height:40px}
 .case-box legend{font-weight:700;padding:0}
 
 .question-stem { white-space: pre-line; }
+
+.options label[data-verdict],.question3 label[data-verdict],.review-verdict{border-inline-start:3px solid;padding:8px 12px}
+.options label[data-verdict="correct"],.question3 label[data-verdict="correct"]{background:var(--green);color:#216044;border-color:#216044}
+.options label[data-verdict="incorrect"],.question3 label[data-verdict="incorrect"]{background:var(--red);color:#8d252b;border-color:#8d252b}
+label[data-verdict] input{accent-color:currentColor}
+.answer-verdict{display:block;font-size:.9rem;font-weight:700}
+.review-verdict{margin-block:8px}
+.review-verdict[data-verdict="correct"]{border-color:#216044}
+.review-verdict[data-verdict="correct"] b,.call.good> b{color:#216044}
+.review-verdict[data-verdict="incorrect"]{border-color:#8d252b}
+.review-verdict[data-verdict="incorrect"] b,.call.danger> b{color:#8d252b}

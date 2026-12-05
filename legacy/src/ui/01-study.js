@@ -55,8 +55,17 @@ function renderCase(i){
  if(!cases.length)return '<p>Não há caso clínico cadastrado neste módulo.</p>';
  return cases.map((c,j)=>{
   const id='caseanswer_'+i+'_'+j;
-  return `<div class="case-box"><h4>${esc(c.title)}</h4><p>${esc(c.presentation)}</p><fieldset><legend>${esc(c.question)}</legend><div class="options">${c.options.map((o,k)=>`<label><input type="radio" name="${id}" value="${k}"> <b>${'ABCD'[k]})</b> ${esc(o)}</label>`).join('')}</div></fieldset><button class="action primary" onclick="gradeCase(${i},${j})">Analisar decisão</button><div class="feedback" id="${id}_fb" role="status"></div></div>`;
+  return `<div class="case-box"><h4>${esc(c.title)}</h4><p>${esc(c.presentation)}</p><fieldset><legend>${esc(c.question)}</legend><div class="options">${c.options.map((o,k)=>`<label><input type="radio" name="${id}" value="${k}" onchange="clearCaseVerdict(this,'${id}')"> <b>${'ABCD'[k]})</b> ${esc(o)}</label>`).join('')}</div></fieldset><button class="action primary" onclick="gradeCase(${i},${j})">Analisar decisão</button><div class="feedback" id="${id}_fb" role="status"></div></div>`;
  }).join('');
+}
+function clearCaseVerdict(input,id){
+ input.closest('fieldset').querySelectorAll('label[data-verdict]').forEach(label=>{
+  delete label.dataset.verdict;
+  label.querySelector('.answer-verdict')?.remove();
+ });
+ const feedback=document.getElementById(id+'_fb');
+ feedback.className='feedback';
+ feedback.textContent='';
 }
 function gradeCase(i,j){
  const c=casesForTopic(i)[j],id='caseanswer_'+i+'_'+j;
@@ -68,9 +77,10 @@ function gradeCase(i,j){
   feedback.textContent='Selecione uma alternativa.';
   return;
  }
+ markAnswerOptions(selected.closest('fieldset'),{choice:Number(selected.value),answer:c.answer});
  const correct=Number(selected.value)===c.answer;
  feedback.style.background=correct?'var(--green)':'var(--red)';
- feedback.innerHTML=`<b>${correct?'Decisão adequada.':'Reveja o raciocínio. Resposta: '+ 'ABCD'[c.answer]+'.'}</b><p>${esc(c.explanation)}</p>${c.reference?`<p class="small"><a href="${esc(c.reference.url)}" target="_blank" rel="noopener noreferrer">${esc(c.reference.title)}</a></p>`:''}`;
+ feedback.innerHTML=`<b>${correct?'Decisão adequada.':'Decisão incorreta · Gabarito: '+ 'ABCD'[c.answer]+'.'}</b><p>${esc(c.explanation)}</p>${c.reference?`<p class="small"><a href="${esc(c.reference.url)}" target="_blank" rel="noopener noreferrer">${esc(c.reference.title)}</a></p>`:''}`;
 }
 function showCases(moduleIndex=null){
  current=-1;

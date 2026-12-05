@@ -11,6 +11,10 @@
   --light-green: #e8eee5;
   --amber: #a87741;
   --line: #d9ddd2;
+  --answer-green: #216044;
+  --answer-red: #8d252b;
+  --answer-green-bg: #e8f4ec;
+  --answer-red-bg: #fcebec;
   color: var(--ink);
   background: var(--paper);
 }
@@ -113,13 +117,22 @@ th { background: var(--light-green); }
 .question-stem { white-space: pre-line; }
 .answers legend { font-size: 1.1rem; font-weight: 650; padding: 0; }
 .answers label { @apply flex items-baseline; margin-top: .45rem; gap: .65rem; padding: .55rem .7rem; border: 1px solid var(--line); border-radius: .35rem; cursor: pointer; }
-.answers label:has(input:checked) { background: var(--light-green); border-color: #97ab9e; }
+.answers label:has(input:checked):not([data-verdict]) { background: #edf1f6; border-color: #8594a6; }
+.answers label[data-verdict="correct"], .feedback[data-verdict="correct"] { background: var(--answer-green-bg); border-color: var(--answer-green); color: var(--answer-green); }
+.answers label[data-verdict="incorrect"], .feedback[data-verdict="incorrect"] { background: var(--answer-red-bg); border-color: var(--answer-red); color: var(--answer-red); }
+.answers label[data-verdict="correct"] input { accent-color: var(--answer-green); }
+.answers label[data-verdict="incorrect"] input { accent-color: var(--answer-red); }
+.answer-verdict { display: block; font-size: .9rem; font-weight: 700; }
+.feedback[data-verdict] { border-inline-start: 4px solid; }
+.feedback[data-verdict] > :is(p, ol, h3) { color: var(--ink); }
 .feedback { margin-top: 1rem; padding: 1rem; background: var(--light-green); border-radius: .4rem; overflow-wrap: anywhere; }
 .feedback p, .feedback h2, .feedback h3 { margin-bottom: .5rem; }
 .feedback ol { list-style: upper-alpha; padding-left: 1.4rem; margin-block: .5rem .9rem; }
 .feedback li { margin-bottom: .35rem; }
 .feedback .option-review li { margin-bottom: .85rem; }
 .option-verdict { font-size: .9rem; font-weight: 650; }
+.option-verdict[data-verdict="correct"] { color: var(--answer-green); }
+.option-verdict[data-verdict="incorrect"] { color: var(--answer-red); }
 .form-error { color: #842a22; margin-top: .6rem; font-weight: 650; }
 .science-list { margin-top: 1.5rem; }
 .site-footer { border-top: 1px solid var(--line); }
