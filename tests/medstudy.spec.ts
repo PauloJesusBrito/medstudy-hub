@@ -125,3 +125,37 @@ test('o arquivo portátil abre e exibe a teoria nova sem conexão', async ({ pag
   await expect(page.getByText(/SSC 2026: em choque séptico possível/)).toBeVisible();
   await expect(page.getByText('Antibiótico na sepse sem choque', { exact: true })).toBeVisible();
 });
+
+test('lote 2: capítulos, fontes e casos guiados aparecem no navegador', async ({ page }) => {
+  const topics = [
+    ['avaliacao-do-transtorno-bipolar', 'Quatro dias de ativação na história', 0, 'NICE CG185'],
+    ['monitorizacao-hemodinamica-e-vasopressores', 'PAM corrigida, perfusão ainda inadequada', 2, 'ESICM 2025'],
+    ['parada-cardiorrespiratoria-e-acls-adulto', 'AESP durante a avaliação do ritmo', 1, 'AHA 2025'],
+    ['avc-isquemico-agudo', 'TC inicial normal com afasia incapacitante', 1, 'AHA/ASA 2026'],
+  ] as const;
+  await page.setViewportSize({ width: 390, height: 810 });
+  for (const [slug, title, answer, source] of topics) {
+    expect((await page.goto(`/biblioteca/${slug}`))?.status()).toBe(200);
+    const example = page.locator('#casos article').filter({ hasText: title });
+    await expect(example.getByRole('radio')).toHaveCount(4);
+    await example.getByRole('radio').nth(answer).check();
+    await example.getByRole('button', { name: 'Analisar decisão' }).click();
+    await expect(example.getByRole('status')).toContainText('Decisão adequada');
+    await page.getByRole('link', { name: 'Consultar revisão científica' }).click();
+    await expect(page.getByRole('heading', { name: 'Fontes de confronto editorial' })).toBeVisible();
+    await expect(page.getByRole('link', { name: new RegExp(source) }).first()).toBeVisible();
+  }
+});
+
+test('lote 2: a edição portátil mostra os novos casos sem acesso à rede', async ({ page, context }) => {
+  await context.route(/^https?:\/\//, route => route.abort());
+  await page.goto(new URL('../src/generated/portable.html', import.meta.url).href);
+  await page.getByRole('button', { name: 'Explorar áreas de estudo' }).click();
+  await page.locator('article').filter({ has: page.getByRole('heading', { name: 'Psiquiatria', exact: true }) })
+    .getByRole('button', { name: 'Ver especialidades' }).click();
+  await page.locator('article').filter({ has: page.getByRole('heading', { name: 'Psiquiatria geral', exact: true }) })
+    .getByRole('button', { name: 'Ver capítulos e materiais' }).click();
+  await page.locator('article').filter({ has: page.getByRole('heading', { name: 'Avaliação do transtorno bipolar', exact: true }) })
+    .getByRole('button', { name: 'Estudar teoria' }).click();
+  await expect(page.getByText('Quatro dias de ativação na história', { exact: true })).toBeVisible();
+});

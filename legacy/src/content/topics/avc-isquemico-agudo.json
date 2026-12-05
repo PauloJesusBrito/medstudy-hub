@@ -26,28 +26,55 @@
   ],
   "sections": [
     {
-      "title": "Reconhecimento e linha do tempo",
-      "html": "<p>Déficit focal súbito como assimetria facial, fraqueza unilateral, alteração de fala ou perda visual deve ativar o fluxo de AVC. Registre última vez em que a pessoa estava sem o déficit e horário em que os sintomas foram percebidos.</p>"
+      "title": "Reconhecimento e último momento sem déficit",
+      "html": "<p>Déficit neurológico focal súbito, como fraqueza unilateral, afasia, alteração visual ou ataxia com outros sinais focais, ativa o fluxo de AVC. Separe o último momento conhecido sem déficit da hora em que alguém notou os sintomas. No AVC ao despertar, o horário de acordar não é presumido como início.</p>"
     },
     {
-      "title": "Avaliação simultânea",
-      "html": "<p>Aborde estabilidade, glicemia e exame neurológico estruturado. Hipoglicemia pode simular AVC, mas normalizar a glicemia não encerra a avaliação se o déficit persistir. Verifique uso de anticoagulantes, função basal e contraindicações relevantes.</p>"
+      "title": "Avaliação em paralelo",
+      "html": "<p>Em paralelo à estabilidade clínica, verifique glicemia, aplique uma avaliação neurológica estruturada com NIHSS e registre função prévia e uso de anticoagulantes. Déficit persistente após corrigir hipoglicemia ainda precisa de investigação. NIHSS baixo não exclui AVC incapacitante, em especial na circulação posterior ou com déficit de linguagem relevante.</p>"
     },
     {
       "title": "Neuroimagem e oclusão arterial",
-      "html": "<p>A TC sem contraste ajuda a excluir hemorragia. Em suspeita de oclusão de grande vaso, a imagem vascular orienta avaliação para trombectomia. Organize a sequência conforme o protocolo para evitar atrasos na reperfusão elegível.</p>"
+      "html": "<p>TC sem contraste avalia hemorragia e sinais de isquemia; pode estar normal no início do AVC isquêmico. Angio-TC ou outra imagem vascular ajuda a detectar oclusão de grande vaso e orientar transferência. A investigação vascular deve ocorrer em paralelo, sem atrasar a trombólise de quem já é elegível. Imagem avançada pode selecionar pacientes específicos com início desconhecido ou em janela estendida.</p>"
     },
     {
-      "title": "Depois da decisão de reperfusão",
-      "html": "<p>A janela e a imagem devem ser interpretadas pela equipe de AVC. Planeje monitorização neurológica, avaliação da deglutição antes de ingestão oral e investigação etiológica para prevenção secundária.</p>"
+      "title": "Reperfusão: diretriz internacional e SUS",
+      "html": "<p>Na janela padrão de até 4,5 horas, a AHA/ASA 2026 considera alteplase ou tenecteplase em adultos elegíveis com déficit incapacitante; a equipe deve verificar contraindicações, pressão arterial e protocolos do serviço. O PCDT brasileiro consultado descreve alteplase; o uso de tenecteplase no protocolo internacional não implica oferta automática no SUS. Déficit menor não incapacitante demanda estratégia distinta, definida pela equipe.</p>"
+    },
+    {
+      "title": "Trombectomia e coordenação da rede",
+      "html": "<p>Em oclusão de grande vaso, acione cedo a equipe ou centro habilitado. A janela estendida de até 24 horas se aplica a pacientes selecionados, não a todo AVC. Território vascular, gravidade, imagem, tempo e condição basal orientam elegibilidade. Não aguarde a resposta à trombólise para decidir encaminhamento quando há indicação potencial de trombectomia.</p>"
+    },
+    {
+      "title": "Primeiras 24 horas e continuidade",
+      "html": "<p>Monitorar exame neurológico e pressão conforme a modalidade de reperfusão. Após trombólise IV, em geral aguardar 24 horas e imagem de controle antes de iniciar antitrombóticos. Fazer triagem de deglutição antes de ingestão oral. Organizar investigação etiológica, prevenção secundária dirigida e reabilitação; não transformar o esquema de prevenção de um subtipo em regra universal.</p>"
     }
   ],
-  "drugs": [],
+  "drugs": [
+    [
+      "Alteplase",
+      "Trombolítico, ativador do plasminogênio",
+      "0,9 mg/kg IV (máx. 90 mg); 10% em bolus e o restante em 60 min",
+      "Dose única em paciente elegível, sob protocolo de AVC",
+      "Excluir hemorragia, verificar contraindicações e monitorar; PCDT brasileiro."
+    ],
+    [
+      "Tenecteplase",
+      "Trombolítico, ativador do plasminogênio modificado",
+      "0,25 mg/kg IV (máx. 25 mg), em bolus único na indicação de AVC",
+      "Dose única em paciente elegível, sob protocolo de AVC",
+      "AHA/ASA 2026. Confirmar disponibilidade, protocolo local e que a dose é para AVC, não para infarto."
+    ]
+  ],
   "notes": "Material educacional. Revisão clínica independente pendente.",
   "references": [
     {
-      "title": "AHA/ASA — Diretriz de AVC isquêmico agudo, 2026",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/41582814/"
+      "title": "AHA/ASA 2026 — AVC isquêmico agudo",
+      "url": "https://www.ahajournals.org/doi/10.1161/STR.0000000000000513"
+    },
+    {
+      "title": "Ministério da Saúde — PCDT de AVC isquêmico agudo",
+      "url": "https://www.gov.br/saude/pt-br/assuntos/pcdt/a/acidente-vascular-cerebral-isquemico-agudo/view"
     },
     {
       "title": "Victor Fiorini — Acidentes vasculares cerebrais",
@@ -58,25 +85,49 @@
   "flashcards": [],
   "questions": [],
   "provenance": {
-    "origin": "Expansão teórica por especialidade.",
+    "origin": "Ampliação teórica do MedStudy Hub, lote 2. Separa recomendação internacional de disponibilidade e protocolo no SUS.",
     "reviewStatus": "independent-review-pending",
     "reviewDate": "2026-12-05",
     "acervoConsultado": true,
     "externalReview": [
       {
-        "title": "AHA/ASA — Diretriz de AVC isquêmico agudo, 2026",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/41582814/",
-        "scope": "Conferência da abordagem e dos conceitos apresentados no capítulo."
+        "title": "AHA/ASA 2026 — AVC isquêmico agudo",
+        "url": "https://www.ahajournals.org/doi/10.1161/STR.0000000000000513",
+        "scope": "Imagem, trombólise, seleção para trombectomia e primeiros cuidados hospitalares."
+      },
+      {
+        "title": "Ministério da Saúde — PCDT de AVC isquêmico agudo",
+        "url": "https://www.gov.br/saude/pt-br/assuntos/pcdt/a/acidente-vascular-cerebral-isquemico-agudo/view",
+        "scope": "Fluxo do SUS, elegibilidade de reperfusão, alteplase e monitorização clínica."
       }
     ],
     "sourceCoverage": [
       {
-        "driveFileId": "151QVVaEeL19MzMugJTWAgerR4BzcY5hF",
-        "title": "Victor Fiorini — Acidentes vasculares cerebrais",
+        "title": "Victor Fiorini — Acidentes vasculares cerebrais (2023)",
         "url": "https://drive.google.com/file/d/151QVVaEeL19MzMugJTWAgerR4BzcY5hF/view",
-        "scope": "Trecho sobre tomografia sem contraste na avaliação inicial e exclusão de hemorragia.",
+        "scope": "Seções 2.7–2.8: TC inicial, exclusão de hemorragia e reperfusão; confrontadas com AHA/ASA 2026 e PCDT do SUS.",
+        "driveFileId": "151QVVaEeL19MzMugJTWAgerR4BzcY5hF",
         "status": "textual-partial"
       }
     ]
-  }
+  },
+  "additionalCases": [
+    {
+      "title": "TC inicial normal com afasia incapacitante",
+      "presentation": "Adulto previamente independente chega duas horas após início testemunhado de afasia e fraqueza em braço direito. Glicemia normal. A TC inicial não mostra sangramento.",
+      "question": "Qual é o próximo raciocínio?",
+      "options": [
+        "A TC normal exclui isquemia",
+        "Acionar o fluxo de reperfusão, avaliar trombólise e investigar oclusão de grande vaso sem atrasar tratamento elegível",
+        "Esperar a área isquêmica aparecer em nova TC no dia seguinte",
+        "Considerar a afasia não incapacitante se o NIHSS for baixo"
+      ],
+      "answer": 1,
+      "explanation": "TC normal nas primeiras horas não exclui AVC isquêmico. A afasia pode ser incapacitante. A equipe avalia critérios de trombólise e imagem vascular em paralelo para orientar trombectomia quando pertinente.",
+      "reference": {
+        "title": "AHA/ASA 2026 — AVC isquêmico agudo",
+        "url": "https://www.ahajournals.org/doi/10.1161/STR.0000000000000513"
+      }
+    }
+  ]
 }

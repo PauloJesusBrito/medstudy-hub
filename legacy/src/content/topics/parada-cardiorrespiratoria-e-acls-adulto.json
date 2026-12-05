@@ -35,27 +35,27 @@
   "sections": [
     {
       "title": "Reconhecimento",
-      "html": "<p>Paciente irresponsivo, sem respiração normal e sem pulso definitivamente identificado em até 10 segundos por profissional: iniciar RCP e acionar equipe. Gasping não é respiração normal.</p>"
+      "html": "<p>No adulto inconsciente sem respiração normal e sem pulso identificado com segurança em até 10 segundos pelo profissional, iniciar RCP e pedir ajuda e desfibrilador. Respiração agônica não é ventilação eficaz. Atribuir responsabilidades para compressão, ventilação, monitor, acesso, tempo e busca da causa.</p>"
     },
     {
-      "title": "Compressões",
-      "html": "<p>Comprimir tórax a 100–120/min, profundidade de cerca de 5–6 cm em adultos, permitir retorno completo, minimizar interrupções e evitar ventilação excessiva. Alternar compressor periodicamente.</p>"
+      "title": "Compressões, ventilação e pausas",
+      "html": "<p>Manter 100–120 compressões/min, profundidade aproximada de 5–6 cm no adulto, retorno completo do tórax e pausas breves. Trocar compressor a cada ciclo de cerca de dois minutos ou antes se houver fadiga. Sem via aérea avançada, usar 30:2; com via aérea avançada, manter compressões contínuas e ventilar cerca de uma vez a cada seis segundos, evitando hiperventilação.</p>"
     },
     {
-      "title": "Ritmos",
-      "html": "<p>Fibrilação ventricular e taquicardia ventricular sem pulso são chocáveis. Assistolia e atividade elétrica sem pulso não são chocáveis. Reavaliar ritmo em ciclos de aproximadamente 2 minutos.</p>"
+      "title": "Separar os dois algoritmos",
+      "html": "<p>FV e TV sem pulso pedem desfibrilação assim que disponível, seguida de retomada imediata das compressões. Em AESP e assistolia não se desfibrila; priorize RCP, adrenalina precoce e investigação da causa. Confirme traçado e conexões na suspeita de assistolia, sem prolongar pausas. Atividade elétrica organizada só significa retorno circulatório se houver circulação efetiva.</p>"
     },
     {
       "title": "Desfibrilação e fármacos",
-      "html": "<p>Desfibrilar ritmos chocáveis assim que possível. Adrenalina é usada em ritmos não chocáveis precocemente e após tentativas iniciais de choque em ritmos chocáveis. Amiodarona ou lidocaína podem ser consideradas na FV/TVSP refratária.</p>"
+      "html": "<p>No algoritmo AHA 2025 para FV/TV sem pulso persistente, a adrenalina entra no ciclo após o segundo choque e a amiodarona ou lidocaína pode entrar após o terceiro. Ritmo não chocável: adrenalina assim que possível, sem atrasar a RCP. A via IV é preferida; considerar IO se não for possível obter IV em tempo oportuno. Energia de desfibrilação depende do aparelho e do protocolo.</p>"
     },
     {
-      "title": "Causas reversíveis",
-      "html": "<p>Investigar hipóxia, hipovolemia, acidose, distúrbios de potássio, hipotermia, pneumotórax hipertensivo, tamponamento, toxinas e tromboses. Não interromper compressões desnecessariamente para ultrassom.</p>"
+      "title": "Causas reversíveis e capnografia",
+      "html": "<p>Investigar hipóxia, hipovolemia, acidose, distúrbios do potássio, hipotermia, pneumotórax hipertensivo, tamponamento, toxinas e tromboses. Capnografia com forma de onda auxilia na confirmação e acompanhamento de tubo traqueal; aumento abrupto do ETCO₂ sugere retorno circulatório e deve ser interpretado no contexto. Não decidir interrupção da RCP com um número isolado.</p>"
     },
     {
-      "title": "Pós-retorno da circulação",
-      "html": "<p>Estabilizar oxigenação, ventilação e perfusão, obter ECG, avaliar causa coronariana, temperatura, convulsões e prognóstico multimodal. Evitar prognóstico neurológico prematuro e seguir protocolo especializado.</p>"
+      "title": "Cuidados pós-retorno da circulação",
+      "html": "<p>Reavaliar oxigenação, ventilação e perfusão, obter ECG e atuar sobre a causa. Quando a medida de saturação for confiável, a AHA 2025 orienta titular oxigênio para SpO₂ de 90–98% e evitar hipotensão, com PAM pelo menos 65 mmHg no adulto. Em paciente que não responde a comandos, avaliar controle protocolado de temperatura e convulsões. Prognóstico deve ser multimodal, após remover fatores de confusão.</p>"
     }
   ],
   "drugs": [
@@ -77,8 +77,12 @@
   "notes": "Material educacional. Esquemas ilustrativos em adultos quando aplicáveis, salvo indicação explícita. Conferir diretriz integral, bula e protocolo local. Revisão clínica independente pendente.",
   "references": [
     {
-      "title": "AHA 2025 — Adult Advanced Life Support",
+      "title": "AHA 2025 — suporte avançado de vida adulto",
       "url": "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-advanced-life-support"
+    },
+    {
+      "title": "AHA 2025 — cuidados após parada cardiorrespiratória",
+      "url": "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/post-cardiac-arrest-care"
     }
   ],
   "case": {
@@ -216,8 +220,49 @@
     }
   ],
   "provenance": {
-    "origin": "MedStudy Hub 3.3",
+    "origin": "Ampliação teórica do MedStudy Hub, lote 2. Inclui os dois ramos do ACLS adulto e metas de cuidados pós-parada, com referência à AHA 2025.",
     "reviewStatus": "independent-review-pending",
-    "acervoConsultado": false
-  }
+    "acervoConsultado": true,
+    "reviewDate": "2026-12-05",
+    "externalReview": [
+      {
+        "title": "AHA 2025 — suporte avançado de vida adulto",
+        "url": "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-advanced-life-support",
+        "scope": "Ritmos, sequência de desfibrilação, adrenalina, via de administração e capnografia."
+      },
+      {
+        "title": "AHA 2025 — cuidados após parada cardiorrespiratória",
+        "url": "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/post-cardiac-arrest-care",
+        "scope": "Oxigenação, ventilação, pressão e prognóstico após retorno da circulação."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Juan Demolinari — Parada cardiorrespiratória, resumo (2026)",
+        "url": "https://drive.google.com/file/d/1PUcfPiW9RLnF_AEgRgUk4ndH4h9Ods3A/view",
+        "scope": "Suporte básico e avançado de vida e cuidados pós-ressuscitação (pp. 4–15); o algoritmo AHA foi usado para as condutas.",
+        "driveFileId": "1PUcfPiW9RLnF_AEgRgUk4ndH4h9Ods3A",
+        "status": "textual-partial"
+      }
+    ]
+  },
+  "additionalCases": [
+    {
+      "title": "AESP durante a avaliação do ritmo",
+      "presentation": "Em ciclo de RCP, o monitor mostra ritmo organizado, mas o paciente continua sem pulso identificável. A equipe não encontrou indicação de choque.",
+      "question": "Qual é a próxima prioridade?",
+      "options": [
+        "Desfibrilar pela presença de complexos",
+        "Retomar RCP, administrar adrenalina assim que possível e buscar causas reversíveis",
+        "Aguardar o próximo ciclo antes de iniciar compressões",
+        "Administrar amiodarona de rotina"
+      ],
+      "answer": 1,
+      "explanation": "Atividade elétrica organizada sem circulação efetiva é AESP. Não há indicação de choque; RCP com poucas pausas, adrenalina precoce e identificação de causas tratáveis são prioridades.",
+      "reference": {
+        "title": "AHA 2025 — suporte avançado de vida adulto",
+        "url": "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-advanced-life-support"
+      }
+    }
+  ]
 }

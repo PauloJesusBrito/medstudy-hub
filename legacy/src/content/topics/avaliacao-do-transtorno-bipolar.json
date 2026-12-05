@@ -27,34 +27,54 @@
   "sections": [
     {
       "title": "Reconstruir a trajetória",
-      "html": "<p>Investigue períodos de humor elevado ou irritável com aumento de energia, redução da necessidade de sono, aceleração, impulsividade e mudança observável no funcionamento. Duração, prejuízo e presença de psicose ajudam a distinguir episódios.</p>"
+      "html": "<p>A avaliação é longitudinal: estabeleça o funcionamento habitual e depois identifique episódios em que humor e energia mudaram juntos. Solicite, com consentimento, o relato de alguém que presenciou o episódio. Menor necessidade de sono sem cansaço é diferente da insônia acompanhada de fadiga. Investigue aceleração, fala pressionada, desinibição, gastos ou decisões incomuns e repercussão.</p>"
+    },
+    {
+      "title": "Mania, hipomania e tipos I e II",
+      "html": "<p>Mania costuma durar pelo menos uma semana, ou qualquer duração se a hospitalização for necessária; pode incluir prejuízo marcante ou psicose. Hipomania dura pelo menos quatro dias, com mudança observável, mas sem prejuízo marcante, internação ou psicose atribuíveis ao episódio. Psicose durante a elevação do humor aponta para mania, não hipomania. Um episódio maníaco sustenta tipo I; tipo II exige hipomania e episódio depressivo maior, sem história de mania. Não usar duração isoladamente.</p>"
     },
     {
       "title": "Depressão com história de ativação",
-      "html": "<p>Em apresentação depressiva, pergunte por episódios prévios de desinibição ou hiperatividade, repercussão e relação com substâncias e medicamentos. Relato longitudinal e história familiar complementam a avaliação.</p>"
+      "html": "<p>Episódios depressivos podem predominar na história. Pergunte por períodos anteriores de hiperatividade, redução da necessidade de sono, sintomas mistos e reações a medicamentos. História familiar pode aumentar a suspeita, mas não confirma o diagnóstico. Na suspeita de bipolaridade, evite antidepressivo isolado até esclarecer fase e diagnóstico com a equipe.</p>"
     },
     {
       "title": "Diferenciais e segurança",
-      "html": "<p>Considere uso de substâncias, condições clínicas, efeitos de medicamentos e transtornos com sintomas sobrepostos. Suspeita de mania, depressão grave ou risco para si ou terceiros exige avaliação especializada urgente.</p>"
+      "html": "<p>Substâncias, corticoides, disfunção tireoidiana e outras doenças podem mimetizar ativação. Compare início, duração e retorno ao funcionamento basal; examinar flutuação da consciência se houver hipótese orgânica. Mania, psicose, incapacidade de autocuidado e risco imediato exigem avaliação urgente, proteção e coordenação com a rede.</p>"
     },
     {
-      "title": "Continuidade",
-      "html": "<p>Registre padrão de recaídas, sinais precoces e necessidades de suporte. A escolha terapêutica depende da fase, do risco, do perfil clínico e de avaliação especializada. Articule seguimento e plano de crise com a pessoa e a rede de apoio.</p>"
+      "title": "Tratamento conforme a fase",
+      "html": "<p>Mania aguda pode exigir antipsicótico e suporte em ambiente protegido; depressão bipolar segue um plano distinto da depressão unipolar. O NICE lista opções específicas conforme o tratamento em uso, como quetiapina em monoterapia em situações elegíveis. Cautela com valproato em quem pode engravidar: revisar risco reprodutivo e regras locais com especialista. Psicoeducação, rotina de sono e plano de crise complementam a farmacoterapia.</p>"
+    },
+    {
+      "title": "Manutenção e monitorização do lítio",
+      "html": "<p>O lítio é opção de manutenção em pessoas elegíveis. Verifique função renal e tireoidiana, cálcio, peso e risco cardiovascular antes de iniciar; acompanhe litemia após início e ajustes e periodicamente depois da estabilização. Reforce hidratação, atenção a vômitos e diarreia, e revisão de interações, inclusive anti-inflamatórios e diuréticos. Tremor grosseiro, ataxia ou confusão em pessoa que usa lítio exigem avaliação urgente.</p>"
     }
   ],
-  "drugs": [],
+  "drugs": [
+    [
+      "Lítio",
+      "Estabilizador de humor",
+      "VO, dose individualizada por litemia, tolerância e função renal",
+      "Manutenção individualizada com reavaliações",
+      "Monitorar função renal, tireoide, cálcio, interações e sinais de toxicidade."
+    ]
+  ],
   "notes": "Material educacional. Revisão clínica independente pendente.",
   "references": [
     {
       "title": "NICE CG185 — Transtorno bipolar",
       "url": "https://www.nice.org.uk/guidance/cg185/chapter/recommendations"
+    },
+    {
+      "title": "Ministério da Saúde — PCDT do transtorno afetivo bipolar tipo I",
+      "url": "https://www.gov.br/saude/pt-br/assuntos/pcdt/t/transtorno-afetivo-bipolar-do-tipo-i/view"
     }
   ],
   "case": null,
   "flashcards": [],
   "questions": [],
   "provenance": {
-    "origin": "Expansão teórica por especialidade.",
+    "origin": "Ampliação teórica do MedStudy Hub, lote 2. Fontes oficiais consultadas. Não foi localizado material específico sobre bipolaridade no índice do Drive.",
     "reviewStatus": "independent-review-pending",
     "reviewDate": "2026-12-05",
     "acervoConsultado": false,
@@ -62,8 +82,33 @@
       {
         "title": "NICE CG185 — Transtorno bipolar",
         "url": "https://www.nice.org.uk/guidance/cg185/chapter/recommendations",
-        "scope": "Conferência da abordagem e dos conceitos apresentados no capítulo."
+        "scope": "Reconhecimento em adultos, mania, depressão bipolar, manutenção e monitorização de lítio."
+      },
+      {
+        "title": "Ministério da Saúde — PCDT do transtorno afetivo bipolar tipo I",
+        "url": "https://www.gov.br/saude/pt-br/assuntos/pcdt/t/transtorno-afetivo-bipolar-do-tipo-i/view",
+        "scope": "Critérios clínicos, tratamentos e seguimento no SUS."
       }
-    ]
-  }
+    ],
+    "sourceCoverage": []
+  },
+  "additionalCases": [
+    {
+      "title": "Quatro dias de ativação na história",
+      "presentation": "Pessoa em acompanhamento por episódio depressivo maior relata cinco dias de energia fora do habitual, sono de três horas sem fadiga e fala acelerada. A família percebeu a mudança. Não houve psicose, internação nem prejuízo marcado, e não há evidência de substâncias durante o episódio.",
+      "question": "Qual hipótese deve ser investigada antes de presumir depressão unipolar?",
+      "options": [
+        "Transtorno bipolar tipo II",
+        "Episódio maníaco com psicose",
+        "Delirium como diagnóstico suficiente",
+        "O número de horas de sono confirma tipo I"
+      ],
+      "answer": 0,
+      "explanation": "A duração e a mudança observável, sem gravidade característica de mania, são compatíveis com hipomania. Com depressão maior e sem mania prévia, o tipo II deve ser avaliado, confirmando critérios e exclusões.",
+      "reference": {
+        "title": "NICE CG185 — Transtorno bipolar",
+        "url": "https://www.nice.org.uk/guidance/cg185/chapter/recommendations"
+      }
+    }
+  ]
 }
