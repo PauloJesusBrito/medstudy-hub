@@ -151,3 +151,5 @@ button,.action,.toolnav button,.favorite{min-height:40px}
 .case-box+.case-box{margin-top:16px}
 .case-box fieldset{border:0;padding:0;margin:0;min-width:0}
 .case-box legend{font-weight:700;padding:0}
+
+.question-stem { white-space: pre-line; }

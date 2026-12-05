@@ -2,7 +2,7 @@
 namespace MSHCore {
   export type Difficulty = 'Fácil' | 'Médio' | 'Difícil' | 'Avançado';
   export interface Reference { title: string; url: string }
-  export interface Editorial { level: Difficulty; stem: string; options: string[]; answer: number; why: string[]; key: string; ref: string; url: string; checkedOn?: string }
+  export interface Editorial { level: Difficulty; stem: string; options: string[]; answer: number; why: string[]; key: string; ref: string; url: string; checkedOn?: string; format?: 'clinical-vignette' }
   export interface Question { id: string; stem: string; options: string[]; answer: number; explanation: string; difficulty: Difficulty; review: 'legacy' | 'editorial'; editorial: Editorial | null }
   export interface ClinicalCase {
     title: string;

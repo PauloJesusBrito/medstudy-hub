@@ -119,104 +119,110 @@
   "questions": [
     {
       "id": "fraturas-e-avaliacao-inicial-do-trauma-de-extremidades:q001",
-      "stem": "O que deve ser documentado antes e após imobilização?",
+      "stem": "Uma mulher de 47 anos cai sobre a mão estendida, com deformidade do punho e radiografia compatível com fratura deslocada do rádio distal. Antes da redução, refere formigamento no polegar e no indicador, a mão está quente e o pulso radial é palpável. A equipe fará redução e imobilização provisória.\n\nQual avaliação deve ser registrada nos dois momentos para detectar mudança relacionada à intervenção?",
       "options": [
-        "Somente peso",
-        "Exame neurovascular distal",
-        "Somente temperatura ambiente",
-        "Somente altura"
+        "Somente a presença de pulso radial",
+        "Perfusão, pulsos, sensibilidade e função motora distal",
+        "Alinhamento em radiografia apenas depois da redução",
+        "Somente intensidade da dor após analgesia"
       ],
       "answer": 1,
-      "explanation": "Identifica comprometimento e alterações após intervenção.",
+      "explanation": "Registrar perfusão e função neurológica antes e depois distingue alterações preexistentes de deterioração após redução ou tala. O registro orienta reavaliação e escalonamento se surgir déficit.",
       "difficulty": "Fácil",
       "review": "editorial",
       "editorial": {
         "level": "Fácil",
-        "stem": "O que deve ser documentado antes e após imobilização?",
+        "stem": "Uma mulher de 47 anos cai sobre a mão estendida, com deformidade do punho e radiografia compatível com fratura deslocada do rádio distal. Antes da redução, refere formigamento no polegar e no indicador, a mão está quente e o pulso radial é palpável. A equipe fará redução e imobilização provisória.\n\nQual avaliação deve ser registrada nos dois momentos para detectar mudança relacionada à intervenção?",
         "options": [
-          "Somente peso",
-          "Exame neurovascular distal",
-          "Somente temperatura ambiente",
-          "Somente altura"
+          "Somente a presença de pulso radial",
+          "Perfusão, pulsos, sensibilidade e função motora distal",
+          "Alinhamento em radiografia apenas depois da redução",
+          "Somente intensidade da dor após analgesia"
         ],
         "answer": 1,
         "why": [
-          "Não avalia complicação local.",
-          "Identifica comprometimento e alterações após intervenção.",
-          "Não avalia perfusão.",
-          "Não é exame prioritário."
+          "Pulso radial é parte do exame, mas não detecta déficit isolado de um nervo. As parestesias em território mediano já tornam a documentação sensitiva e motora particularmente importante.",
+          "Registrar perfusão e função neurológica antes e depois distingue alterações preexistentes de deterioração após redução ou tala. O registro orienta reavaliação e escalonamento se surgir déficit.",
+          "A radiografia verifica alinhamento e complementa a avaliação, mas não mede perfusão, sensibilidade ou força. Um alinhamento aceitável não exclui compressão nervosa ou comprometimento vascular.",
+          "O escore de dor auxilia na analgesia e vigilância, mas não substitui exame neurovascular. Uma dor menor após analgesia não comprova função nervosa ou perfusão preservada."
         ],
-        "key": "Documentar função neurovascular.",
-        "ref": "NICE NG38 — Fractures (non-complex)",
-        "url": "https://www.nice.org.uk/guidance/ng38/chapter/recommendations"
+        "key": "O exame distal deve ser comparável antes e depois da intervenção, e não se limita ao pulso.",
+        "ref": "NICE NG37: avaliação e manejo de fraturas complexas",
+        "url": "https://www.nice.org.uk/guidance/ng37/chapter/recommendations",
+        "format": "clinical-vignette",
+        "checkedOn": "2026-12-05"
       }
     },
     {
       "id": "fraturas-e-avaliacao-inicial-do-trauma-de-extremidades:q002",
-      "stem": "Dor desproporcional e dor ao estiramento passivo após fratura sugerem?",
+      "stem": "Seis horas após imobilização provisória de uma fratura de tíbia, um homem de 25 anos relata dor crescente apesar da analgesia. O compartimento anterior parece tenso, há dor intensa à mobilização passiva dos dedos e começa parestesia no pé. Os pulsos distais ainda são palpáveis.\n\nQual diagnóstico deve ser presumido e avaliado com urgência?",
       "options": [
-        "Síndrome compartimental",
-        "Hipotireoidismo",
-        "Rinite",
-        "Catarata"
+        "Síndrome compartimental aguda",
+        "Isquemia arterial aguda por oclusão completa",
+        "Trombose venosa profunda como hipótese principal",
+        "Neuropraxia isolada, sem urgência"
       ],
       "answer": 0,
-      "explanation": "São sinais precoces preocupantes.",
+      "explanation": "Dor desproporcional, dor ao estiramento e compartimento tenso após fratura são sinais de alarme. Pulsos palpáveis não afastam aumento perigoso da pressão no compartimento.",
       "difficulty": "Médio",
       "review": "editorial",
       "editorial": {
         "level": "Médio",
-        "stem": "Dor desproporcional e dor ao estiramento passivo após fratura sugerem?",
+        "stem": "Seis horas após imobilização provisória de uma fratura de tíbia, um homem de 25 anos relata dor crescente apesar da analgesia. O compartimento anterior parece tenso, há dor intensa à mobilização passiva dos dedos e começa parestesia no pé. Os pulsos distais ainda são palpáveis.\n\nQual diagnóstico deve ser presumido e avaliado com urgência?",
         "options": [
-          "Síndrome compartimental",
-          "Hipotireoidismo",
-          "Rinite",
-          "Catarata"
+          "Síndrome compartimental aguda",
+          "Isquemia arterial aguda por oclusão completa",
+          "Trombose venosa profunda como hipótese principal",
+          "Neuropraxia isolada, sem urgência"
         ],
         "answer": 0,
         "why": [
-          "São sinais precoces preocupantes.",
-          "Não explica quadro focal agudo.",
-          "Não é diferencial.",
-          "Não é diferencial."
+          "Dor desproporcional, dor ao estiramento e compartimento tenso após fratura são sinais de alarme. Pulsos palpáveis não afastam aumento perigoso da pressão no compartimento.",
+          "Lesão arterial deve ser considerada no trauma, mas o padrão de estiramento doloroso e tensão focal favorece síndrome compartimental. A oclusão completa explica menos o conjunto com pulsos mantidos.",
+          "TVP pode causar dor e edema, porém não explica tão bem a combinação precoce de compartimento tenso, dor ao estiramento e parestesia após fratura. Não deve atrasar avaliação ortopédica.",
+          "Neuropraxia pode justificar parestesia, mas não explica a dor progressiva desproporcional associada à tensão e ao estiramento. Presumir lesão isolada seria perigoso sem avaliar o compartimento."
         ],
-        "key": "Síndrome compartimental é emergência.",
-        "ref": "NICE NG38 — Fractures (non-complex)",
-        "url": "https://www.nice.org.uk/guidance/ng38/chapter/recommendations"
+        "key": "Não espere a ausência de pulso para suspeitar de síndrome compartimental.",
+        "ref": "BOASt 2025: síndrome compartimental de extremidades",
+        "url": "https://www.boa.ac.uk/resource/boast-10-pdf.html",
+        "format": "clinical-vignette",
+        "checkedOn": "2026-12-05"
       }
     },
     {
       "id": "fraturas-e-avaliacao-inicial-do-trauma-de-extremidades:q003",
-      "stem": "Fratura com ferida comunicante deve ser tratada como?",
+      "stem": "Um homem de 31 anos chega após acidente com fratura diafisária de tíbia e pequena ferida adjacente que comunica com o foco da fratura. Não há osso visível. O membro está perfundido, e a avaliação primária não identificou outras ameaças imediatas à vida. A equipe aguarda a avaliação ortopédica.\n\nComo a lesão deve ser classificada e manejada de início?",
       "options": [
-        "Contusão simples",
-        "Fratura exposta com avaliação urgente",
-        "Fratura fechada sempre",
-        "Lesão sem risco de infecção"
+        "Fratura fechada com laceração superficial, pois o osso não está visível",
+        "Fratura exposta, com cobertura, antibiótico IV precoce e avaliação cirúrgica urgente",
+        "Ferida penetrante a ser suturada no pronto atendimento antes de avaliar a fratura",
+        "Fratura exposta, mas com antibiótico adiado até o desbridamento"
       ],
       "answer": 1,
-      "explanation": "Exige antibiótico precoce e avaliação cirúrgica.",
+      "explanation": "Comunicação entre foco e exterior define exposição. Mesmo uma ferida pequena pede proteção apropriada, antibiótico precoce, revisão da profilaxia antitetânica e avaliação cirúrgica urgente conforme protocolo.",
       "difficulty": "Difícil",
       "review": "editorial",
       "editorial": {
         "level": "Difícil",
-        "stem": "Fratura com ferida comunicante deve ser tratada como?",
+        "stem": "Um homem de 31 anos chega após acidente com fratura diafisária de tíbia e pequena ferida adjacente que comunica com o foco da fratura. Não há osso visível. O membro está perfundido, e a avaliação primária não identificou outras ameaças imediatas à vida. A equipe aguarda a avaliação ortopédica.\n\nComo a lesão deve ser classificada e manejada de início?",
         "options": [
-          "Contusão simples",
-          "Fratura exposta com avaliação urgente",
-          "Fratura fechada sempre",
-          "Lesão sem risco de infecção"
+          "Fratura fechada com laceração superficial, pois o osso não está visível",
+          "Fratura exposta, com cobertura, antibiótico IV precoce e avaliação cirúrgica urgente",
+          "Ferida penetrante a ser suturada no pronto atendimento antes de avaliar a fratura",
+          "Fratura exposta, mas com antibiótico adiado até o desbridamento"
         ],
         "answer": 1,
         "why": [
-          "Há risco de contaminação.",
-          "Exige antibiótico precoce e avaliação cirúrgica.",
-          "A comunicação define exposição.",
-          "Há risco de infecção."
+          "Visualizar osso não é requisito. A comunicação já confirmada torna o foco exposto e exige uma resposta diferente do manejo de uma fratura fechada.",
+          "Comunicação entre foco e exterior define exposição. Mesmo uma ferida pequena pede proteção apropriada, antibiótico precoce, revisão da profilaxia antitetânica e avaliação cirúrgica urgente conforme protocolo.",
+          "Suturar sem planejamento não trata contaminação, tecido desvitalizado nem a lesão óssea. A prioridade é tratar como fratura exposta e organizar a abordagem especializada.",
+          "A limpeza cirúrgica é importante, mas não é condição para iniciar antibiótico. Adiá-lo até o procedimento perde a oportunidade de tratamento precoce recomendada para fraturas expostas."
         ],
-        "key": "Fratura exposta requer protocolo específico.",
-        "ref": "NICE NG38 — Fractures (non-complex)",
-        "url": "https://www.nice.org.uk/guidance/ng38/chapter/recommendations"
+        "key": "Fratura exposta é definida por comunicação, não pelo tamanho da ferida nem por exposição visível de osso.",
+        "ref": "NICE NG37: avaliação e manejo de fraturas complexas",
+        "url": "https://www.nice.org.uk/guidance/ng37/chapter/recommendations",
+        "format": "clinical-vignette",
+        "checkedOn": "2026-12-05"
       }
     }
   ],

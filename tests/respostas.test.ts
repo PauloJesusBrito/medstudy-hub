@@ -55,3 +55,22 @@ describe('Compatibilidade do progresso', () => {
     expect(exported.state.cmA_notes_v1['derrame-pleural']).toBe('Rever os critérios');
   });
 });
+
+describe('Padrão de casos reformulados', () => {
+  it('marcador novo permite filtrar, sem revelar correção antes da resposta', () => {
+    const questions = practiceQuestions();
+    expect(questions).toHaveLength(391);
+    const cases = questions.filter(question => question.format === 'clinical-vignette');
+    expect(cases.length).toBeGreaterThanOrEqual(15);
+    expect(new Set(cases.map(question => question.topic)).size).toBeGreaterThanOrEqual(5);
+    for (const question of cases) {
+      expect(question.stem).toContain('\n\n');
+      expect(question).not.toHaveProperty('answer');
+      expect(question).not.toHaveProperty('editorial');
+      const grade = gradeAnswer(question.id, 0)!;
+      expect(grade.editorial?.why).toHaveLength(4);
+      expect(new Set(grade.editorial!.why).size).toBe(4);
+      expect(grade.editorial?.checkedOn).toMatch(/^\d{4}-\d{2}-\d{2}$/);
+    }
+  });
+});

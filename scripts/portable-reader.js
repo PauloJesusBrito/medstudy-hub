@@ -210,6 +210,7 @@ function openPortableRoute(){
     const index=idx(params.get('tema'));
     if(index>=0){bankForTopic32(index);return;}
     bank();
+    if (params.get('formato')==='casos') { document.getElementById('bReview').value='vignette'; bankCount(); }
     const area=offlineGroups.flatMap(group=>group.areas).find(item=>item.id===params.get('area'));
     if(area){document.getElementById('bArea').value=area.name;bankSpecs();}
     const specialty=document.getElementById('bSpec');

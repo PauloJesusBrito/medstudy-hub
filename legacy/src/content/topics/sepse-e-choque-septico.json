@@ -122,104 +122,110 @@
   "questions": [
     {
       "id": "sepse-e-choque-septico:q001",
-      "stem": "Qual elemento diferencia sepse de infecção não complicada?",
+      "stem": "Uma mulher de 66 anos, previamente independente, procura a emergência por febre e disúria há dois dias. Durante a observação, passa a responder de forma confusa e apresenta queda da diurese. A creatinina subiu de 0,8 para 2,1 mg/dL; a pressão está preservada e as culturas ainda não ficaram prontas.\n\nQual achado muda a classificação clínica de infecção localizada para provável sepse?",
       "options": [
-        "Febre isolada",
-        "Disfunção orgânica associada à infecção",
-        "Cultura positiva obrigatória",
-        "Leucocitose isolada"
+        "Febre persistente acompanhada de calafrios",
+        "Disfunção orgânica nova no contexto de infecção provável",
+        "Confirmação de bacteremia por hemocultura",
+        "Elevação de marcadores inflamatórios sem lesão de órgão"
       ],
       "answer": 1,
-      "explanation": "É componente central da definição.",
+      "explanation": "A alteração neurológica e a lesão renal são novas e coexistem com infecção urinária provável. Isso sustenta a suspeita de sepse mesmo com pressão normal e sem confirmação microbiológica.",
       "difficulty": "Fácil",
       "review": "editorial",
       "editorial": {
         "level": "Fácil",
-        "stem": "Qual elemento diferencia sepse de infecção não complicada?",
+        "stem": "Uma mulher de 66 anos, previamente independente, procura a emergência por febre e disúria há dois dias. Durante a observação, passa a responder de forma confusa e apresenta queda da diurese. A creatinina subiu de 0,8 para 2,1 mg/dL; a pressão está preservada e as culturas ainda não ficaram prontas.\n\nQual achado muda a classificação clínica de infecção localizada para provável sepse?",
         "options": [
-          "Febre isolada",
-          "Disfunção orgânica associada à infecção",
-          "Cultura positiva obrigatória",
-          "Leucocitose isolada"
+          "Febre persistente acompanhada de calafrios",
+          "Disfunção orgânica nova no contexto de infecção provável",
+          "Confirmação de bacteremia por hemocultura",
+          "Elevação de marcadores inflamatórios sem lesão de órgão"
         ],
         "answer": 1,
         "why": [
-          "Febre não implica disfunção.",
-          "É componente central da definição.",
-          "Sepse pode ter culturas negativas.",
-          "É inespecífica."
+          "Febre e calafrios podem aparecer em infecção sem disfunção de órgão. A mudança do estado mental e a piora renal são os achados que mudam a classificação deste quadro.",
+          "A alteração neurológica e a lesão renal são novas e coexistem com infecção urinária provável. Isso sustenta a suspeita de sepse mesmo com pressão normal e sem confirmação microbiológica.",
+          "Hemocultura positiva pode apoiar o diagnóstico do foco, mas não é necessária nem suficiente para definir sepse. A investigação microbiológica ainda está pendente neste caso.",
+          "Marcadores inflamatórios aumentados sinalizam resposta inflamatória, mas não demonstram disfunção orgânica. Neste caso, é a mudança clínica e renal que importa."
         ],
-        "key": "Sepse exige disfunção orgânica.",
-        "ref": "Surviving Sepsis Campaign — diretrizes adultas 2026",
-        "url": "https://www.sccm.org/clinical-resources/guidelines/guidelines/surviving-sepsis-campaign-international-guidelines-for-management-of-sepsis-and-septic-shock-2026"
+        "key": "Sepse exige disfunção orgânica associada à infecção; hipotensão e cultura positiva não são pré-requisitos.",
+        "ref": "Sepsis-3: definições de sepse e choque séptico",
+        "url": "https://doi.org/10.1001/jama.2016.0287",
+        "format": "clinical-vignette",
+        "checkedOn": "2026-12-05"
       }
     },
     {
       "id": "sepse-e-choque-septico:q002",
-      "stem": "Qual vasopressor é primeira escolha usual no choque séptico?",
+      "stem": "Um homem de 58 anos com pneumonia extensa recebe antimicrobiano e ressuscitação inicial com cristaloide. Após reavaliação da volemia, mantém PAM de 52 mmHg, enchimento capilar lento e lactato de 4 mmol/L. Está em ritmo sinusal, sem taquiarritmia, e a avaliação à beira-leito não evidencia disfunção importante de bomba.\n\nQual agente vasoativo deve ser iniciado primeiro neste cenário?",
       "options": [
-        "Noradrenalina",
-        "Furosemida",
-        "Metoprolol",
-        "Nitroglicerina"
+        "Noradrenalina em infusão titulada",
+        "Dobutamina isolada em infusão titulada",
+        "Vasopressina isolada como primeira linha",
+        "Dopamina em infusão como primeira linha"
       ],
       "answer": 0,
-      "explanation": "Vasopressor de primeira linha habitual.",
+      "explanation": "A noradrenalina é a primeira escolha habitual na vasoplegia séptica. O quadro tem hipotensão persistente após reposição inicial, e a dose deve ser titulada com monitorização de pressão e perfusão.",
       "difficulty": "Médio",
       "review": "editorial",
       "editorial": {
         "level": "Médio",
-        "stem": "Qual vasopressor é primeira escolha usual no choque séptico?",
+        "stem": "Um homem de 58 anos com pneumonia extensa recebe antimicrobiano e ressuscitação inicial com cristaloide. Após reavaliação da volemia, mantém PAM de 52 mmHg, enchimento capilar lento e lactato de 4 mmol/L. Está em ritmo sinusal, sem taquiarritmia, e a avaliação à beira-leito não evidencia disfunção importante de bomba.\n\nQual agente vasoativo deve ser iniciado primeiro neste cenário?",
         "options": [
-          "Noradrenalina",
-          "Furosemida",
-          "Metoprolol",
-          "Nitroglicerina"
+          "Noradrenalina em infusão titulada",
+          "Dobutamina isolada em infusão titulada",
+          "Vasopressina isolada como primeira linha",
+          "Dopamina em infusão como primeira linha"
         ],
         "answer": 0,
         "why": [
-          "Vasopressor de primeira linha habitual.",
-          "Não corrige vasoplegia.",
-          "Pode reduzir resposta hemodinâmica.",
-          "Vasodilata."
+          "A noradrenalina é a primeira escolha habitual na vasoplegia séptica. O quadro tem hipotensão persistente após reposição inicial, e a dose deve ser titulada com monitorização de pressão e perfusão.",
+          "A dobutamina pode ser considerada quando há disfunção cardíaca e hipoperfusão persistente apesar de pressão e volume adequados. Não é o primeiro vasopressor para a hipotensão vasoplégica descrita.",
+          "A vasopressina costuma complementar a noradrenalina quando se necessita de mais suporte pressórico. Neste caso, ainda não houve uso de noradrenalina, e não há justificativa para substituí-la de início.",
+          "A dopamina tem maior risco de arritmias e não é preferida quando há noradrenalina disponível. O ritmo sinusal do paciente não torna a dopamina a primeira escolha."
         ],
-        "key": "Noradrenalina é primeira linha.",
-        "ref": "Surviving Sepsis Campaign — diretrizes adultas 2026",
-        "url": "https://www.sccm.org/clinical-resources/guidelines/guidelines/surviving-sepsis-campaign-international-guidelines-for-management-of-sepsis-and-septic-shock-2026"
+        "key": "A pergunta é sobre o primeiro vasopressor, não sobre como tratar choque refratário ou baixo débito.",
+        "ref": "Surviving Sepsis Campaign 2026: diretrizes para adultos",
+        "url": "https://www.sccm.org/clinical-resources/guidelines/guidelines/surviving-sepsis-campaign-international-guidelines-for-management-of-sepsis-and-septic-shock-2026",
+        "format": "clinical-vignette",
+        "checkedOn": "2026-12-05"
       }
     },
     {
       "id": "sepse-e-choque-septico:q003",
-      "stem": "Choque séptico com abscesso intra-abdominal drenável. Além da ressuscitação e antibiótico, qual medida é decisiva?",
+      "stem": "No quarto dia após uma cirurgia abdominal, uma pessoa de 63 anos desenvolve choque séptico. Já recebeu antibiótico, cristaloide e noradrenalina. A tomografia mostra coleção de 7 cm, sem sinais de peritonite difusa. Radiologia intervencionista e cirurgia avaliam que a coleção é acessível à drenagem e a equipe pode iniciar o procedimento nas próximas horas.\n\nQual medida deve ser priorizada além do suporte e antimicrobiano?",
       "options": [
-        "Manter antibiótico sem reavaliar",
-        "Evitar culturas sempre",
-        "Controle precoce do foco",
-        "Aguardar resolução espontânea"
+        "Ampliar empiricamente o espectro e reavaliar a coleção no dia seguinte",
+        "Adiar o procedimento até a retirada completa do vasopressor",
+        "Organizar controle precoce do foco pela via apropriada",
+        "Aguardar o resultado final da cultura antes de decidir sobre a drenagem"
       ],
       "answer": 2,
-      "explanation": "Drenagem ou cirurgia controla o foco.",
+      "explanation": "A coleção acessível é um foco anatômico tratável. A equipe deve organizar a drenagem precocemente, com suporte em paralelo, e utilizar os achados do procedimento para orientar o tratamento.",
       "difficulty": "Avançado",
       "review": "editorial",
       "editorial": {
         "level": "Avançado",
-        "stem": "Choque séptico com abscesso intra-abdominal drenável. Além da ressuscitação e antibiótico, qual medida é decisiva?",
+        "stem": "No quarto dia após uma cirurgia abdominal, uma pessoa de 63 anos desenvolve choque séptico. Já recebeu antibiótico, cristaloide e noradrenalina. A tomografia mostra coleção de 7 cm, sem sinais de peritonite difusa. Radiologia intervencionista e cirurgia avaliam que a coleção é acessível à drenagem e a equipe pode iniciar o procedimento nas próximas horas.\n\nQual medida deve ser priorizada além do suporte e antimicrobiano?",
         "options": [
-          "Manter antibiótico sem reavaliar",
-          "Evitar culturas sempre",
-          "Controle precoce do foco",
-          "Aguardar resolução espontânea"
+          "Ampliar empiricamente o espectro e reavaliar a coleção no dia seguinte",
+          "Adiar o procedimento até a retirada completa do vasopressor",
+          "Organizar controle precoce do foco pela via apropriada",
+          "Aguardar o resultado final da cultura antes de decidir sobre a drenagem"
         ],
         "answer": 2,
         "why": [
-          "Antibiótico isolado pode falhar.",
-          "Culturas auxiliam ajuste.",
-          "Drenagem ou cirurgia controla o foco.",
-          "A demora pode agravar disfunção."
+          "Ampliar espectro pode ser necessário em situações específicas, mas não elimina uma coleção drenável. Adiar a avaliação por um dia mantém a fonte infecciosa ativa no choque.",
+          "Estabilização e controle do foco devem ser coordenados. Exigir suspensão completa do vasopressor antes de intervir pode perpetuar a instabilidade que o próprio foco mantém.",
+          "A coleção acessível é um foco anatômico tratável. A equipe deve organizar a drenagem precocemente, com suporte em paralelo, e utilizar os achados do procedimento para orientar o tratamento.",
+          "Culturas ajudam a direcionar antibióticos e podem ser obtidas no controle do foco. Não é necessário esperar o laudo definitivo quando já existe uma coleção drenável associada a choque."
         ],
-        "key": "Controle de foco é parte do tratamento.",
-        "ref": "Surviving Sepsis Campaign — diretrizes adultas 2026",
-        "url": "https://www.sccm.org/clinical-resources/guidelines/guidelines/surviving-sepsis-campaign-international-guidelines-for-management-of-sepsis-and-septic-shock-2026"
+        "key": "Choque séptico com foco drenável exige planejar controle do foco em paralelo à ressuscitação.",
+        "ref": "Surviving Sepsis Campaign 2026: diretrizes para adultos",
+        "url": "https://www.sccm.org/clinical-resources/guidelines/guidelines/surviving-sepsis-campaign-international-guidelines-for-management-of-sepsis-and-septic-shock-2026",
+        "format": "clinical-vignette",
+        "checkedOn": "2026-12-05"
       }
     }
   ],

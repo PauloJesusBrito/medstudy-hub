@@ -6,7 +6,7 @@ import type { StudySelection } from '@/lib/content';
 
 type ChapterOption = { id: string; title: string; area: string; specialty: string };
 
-export function PracticeFilter({ chapters, initial }: { chapters: ChapterOption[]; initial: StudySelection }) {
+export function PracticeFilter({ chapters, initial, initialFormat }: { chapters: ChapterOption[]; initial: StudySelection; initialFormat?: string }) {
   const [area, setArea] = useState(initial.area ?? '');
   const [specialty, setSpecialty] = useState(initial.specialty ?? '');
   const [chapter, setChapter] = useState(initial.chapter ?? '');
@@ -30,6 +30,10 @@ export function PracticeFilter({ chapters, initial }: { chapters: ChapterOption[
     <label>Capítulo<select name="tema" aria-label="Capítulo" value={chapter} onChange={event => setChapter(event.target.value)}>
       <option value="">Todos os capítulos</option>
       {matching.map(item => <option key={item.id} value={item.id}>{item.title}</option>)}
+    </select></label>
+    <label>Formato<select name="formato" defaultValue={initialFormat ?? ''}>
+      <option value="">Todos os formatos</option>
+      <option value="casos">Casos reformulados</option>
     </select></label>
     <button type="submit" className="button secondary">Aplicar filtros</button>
   </form>;

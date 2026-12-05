@@ -143,104 +143,110 @@
   "questions": [
     {
       "id": "bronquiolite-viral-aguda:q001",
-      "stem": "Qual tratamento é central na bronquiolite típica?",
+      "stem": "Um lactente de 5 meses, nascido a termo e previamente saudável, está no terceiro dia de coriza e tosse com primeiro episódio de sibilância. Apresenta retrações leves e ruídos difusos, sem febre alta, apneia ou achados focais. A saturação está estável em 96% em ar ambiente, ele aceita a maior parte das mamadas e a diurese está preservada.\n\nQual estratégia de manejo é mais adequada?",
       "options": [
-        "Suporte clínico",
-        "Antibiótico para todos",
-        "Corticoide sistêmico para todos",
-        "Salbutamol obrigatório"
+        "Oferecer suporte, acompanhar hidratação e orientar sinais de piora",
+        "Prescrever salbutamol de horário por ser o primeiro episódio de sibilância",
+        "Iniciar antibiótico pela presença de estertores difusos",
+        "Iniciar corticoide sistêmico para reduzir a duração do quadro"
       ],
       "answer": 0,
-      "explanation": "Hidratação e oxigênio quando necessários são pilares.",
+      "explanation": "A apresentação sugere bronquiolite típica sem hipoxemia ou desidratação. A conduta se baseia em suporte, observação da ingestão e do esforço respiratório e orientação de retorno se piorar.",
       "difficulty": "Fácil",
       "review": "editorial",
       "editorial": {
         "level": "Fácil",
-        "stem": "Qual tratamento é central na bronquiolite típica?",
+        "stem": "Um lactente de 5 meses, nascido a termo e previamente saudável, está no terceiro dia de coriza e tosse com primeiro episódio de sibilância. Apresenta retrações leves e ruídos difusos, sem febre alta, apneia ou achados focais. A saturação está estável em 96% em ar ambiente, ele aceita a maior parte das mamadas e a diurese está preservada.\n\nQual estratégia de manejo é mais adequada?",
         "options": [
-          "Suporte clínico",
-          "Antibiótico para todos",
-          "Corticoide sistêmico para todos",
-          "Salbutamol obrigatório"
+          "Oferecer suporte, acompanhar hidratação e orientar sinais de piora",
+          "Prescrever salbutamol de horário por ser o primeiro episódio de sibilância",
+          "Iniciar antibiótico pela presença de estertores difusos",
+          "Iniciar corticoide sistêmico para reduzir a duração do quadro"
         ],
         "answer": 0,
         "why": [
-          "Hidratação e oxigênio quando necessários são pilares.",
-          "Etiologia geralmente viral.",
-          "Não há benefício rotineiro.",
-          "Não é recomendado de rotina."
+          "A apresentação sugere bronquiolite típica sem hipoxemia ou desidratação. A conduta se baseia em suporte, observação da ingestão e do esforço respiratório e orientação de retorno se piorar.",
+          "Na bronquiolite típica, sibilância não implica broncoespasmo responsivo ao salbutamol. Diretrizes não recomendam broncodilatador de rotina mesmo no primeiro episódio com sibilos difusos.",
+          "Estertores difusos podem fazer parte do acometimento viral de pequenas vias aéreas. Sem sinais focais, febre alta ou outra evidência de infecção bacteriana, não sustentam antibiótico rotineiro.",
+          "Corticoide sistêmico não é tratamento rotineiro da bronquiolite. O caso não descreve outra indicação, como crise de asma estabelecida, que altere essa recomendação."
         ],
-        "key": "Bronquiolite é predominantemente tratamento de suporte.",
-        "ref": "NICE NG9 — Bronchiolitis in children",
-        "url": "https://www.nice.org.uk/guidance/ng9/chapter/recommendations"
+        "key": "Na bronquiolite típica, escolha suporte pela gravidade, não tratamento automático dos sibilos.",
+        "ref": "NICE NG9: bronquiolite em crianças",
+        "url": "https://www.nice.org.uk/guidance/ng9/chapter/recommendations",
+        "format": "clinical-vignette",
+        "checkedOn": "2026-12-05"
       }
     },
     {
       "id": "bronquiolite-viral-aguda:q002",
-      "stem": "É indicada radiografia de tórax rotineira em bronquiolite típica?",
+      "stem": "Um lactente de 8 meses é avaliado após quatro dias de coriza e tosse. Está ativo e hidratado, com saturação de 95% em ar ambiente, discreta tiragem e crepitações finas difusas, sem assimetria ao exame. A equipe considera bronquiolite e discute se deve pedir radiografia antes de orientar observação e retorno.\n\nQual decisão sobre imagem é mais adequada?",
       "options": [
-        "Sim, sempre",
-        "Não, reservar para situações selecionadas",
-        "Somente para indicar antibiótico em todos",
-        "Sim, a cada dia"
+        "Solicitar radiografia para confirmar qualquer bronquiolite antes da alta",
+        "Não solicitar de rotina, reservando imagem para cenários selecionados",
+        "Solicitar radiografia para decidir antibiótico mesmo sem suspeita bacteriana",
+        "Solicitar radiografia para graduar a necessidade de oxigênio neste momento"
       ],
       "answer": 1,
-      "explanation": "Achados podem mimetizar pneumonia e induzir antibiótico desnecessário.",
+      "explanation": "Bronquiolite típica não pede radiografia rotineira. Alterações radiológicas podem simular pneumonia e favorecer antibiótico desnecessário. Imagem é reservada para indicação clínica específica, como dúvida diagnóstica ou cuidado intensivo proposto.",
       "difficulty": "Médio",
       "review": "editorial",
       "editorial": {
         "level": "Médio",
-        "stem": "É indicada radiografia de tórax rotineira em bronquiolite típica?",
+        "stem": "Um lactente de 8 meses é avaliado após quatro dias de coriza e tosse. Está ativo e hidratado, com saturação de 95% em ar ambiente, discreta tiragem e crepitações finas difusas, sem assimetria ao exame. A equipe considera bronquiolite e discute se deve pedir radiografia antes de orientar observação e retorno.\n\nQual decisão sobre imagem é mais adequada?",
         "options": [
-          "Sim, sempre",
-          "Não, reservar para situações selecionadas",
-          "Somente para indicar antibiótico em todos",
-          "Sim, a cada dia"
+          "Solicitar radiografia para confirmar qualquer bronquiolite antes da alta",
+          "Não solicitar de rotina, reservando imagem para cenários selecionados",
+          "Solicitar radiografia para decidir antibiótico mesmo sem suspeita bacteriana",
+          "Solicitar radiografia para graduar a necessidade de oxigênio neste momento"
         ],
         "answer": 1,
         "why": [
-          "Não melhora manejo típico.",
-          "Achados podem mimetizar pneumonia e induzir antibiótico desnecessário.",
-          "Não é estratégia adequada.",
-          "Não há indicação."
+          "Na apresentação típica, o diagnóstico é clínico. Exigir radiografia como confirmação rotineira não melhora o manejo do lactente estável e pode criar achados de interpretação inespecífica.",
+          "Bronquiolite típica não pede radiografia rotineira. Alterações radiológicas podem simular pneumonia e favorecer antibiótico desnecessário. Imagem é reservada para indicação clínica específica, como dúvida diagnóstica ou cuidado intensivo proposto.",
+          "Não se deve usar um achado inespecífico em radiografia para decidir antibiótico sem suspeita clínica de infecção bacteriana. O padrão difuso e o estado geral preservado favorecem bronquiolite.",
+          "A decisão de dar oxigênio se apoia na saturação confirmada, idade, comorbidades e quadro clínico, não no aspecto radiológico. A saturação está preservada no cenário apresentado."
         ],
-        "key": "Evitar exames desnecessários.",
-        "ref": "NICE NG9 — Bronchiolitis in children",
-        "url": "https://www.nice.org.uk/guidance/ng9/chapter/recommendations"
+        "key": "Na bronquiolite típica, a radiografia pode confundir mais do que ajudar quando não há indicação clínica.",
+        "ref": "NICE NG9: bronquiolite em crianças",
+        "url": "https://www.nice.org.uk/guidance/ng9/chapter/recommendations",
+        "format": "clinical-vignette",
+        "checkedOn": "2026-12-05"
       }
     },
     {
       "id": "bronquiolite-viral-aguda:q003",
-      "stem": "Lactente com bronquiolite, apneias e exaustão. Qual prioridade?",
+      "stem": "Um lactente de 5 semanas com quadro compatível com bronquiolite vinha com esforço respiratório, mas nas últimas horas passou a apresentar pausas respiratórias repetidas e sonolência. Durante a avaliação, a tiragem diminui junto com a força respiratória. A saturação permanece em 89% com oxigênio inicial, e ele não consegue completar mamadas.\n\nQual é a melhor conduta imediata?",
       "options": [
-        "Alta",
-        "Antitussígeno",
-        "Avaliação emergencial e suporte respiratório",
-        "Aguardar PCR viral"
+        "Manter oxigênio em baixo fluxo e observar sem escalonar",
+        "Priorizar hidratação por sonda antes da avaliação respiratória",
+        "Acionar suporte de emergência e avaliar necessidade de ventilação assistida",
+        "Realizar teste de broncodilatador antes de solicitar suporte intensivo"
       ],
       "answer": 2,
-      "explanation": "Há risco de falência respiratória.",
+      "explanation": "Apneias e diminuição do esforço apesar de hipoxemia são sinais de insuficiência respiratória iminente. Acionar ajuda e preparar avaliação para ventilação assistida tem prioridade sobre exames ou alimentação.",
       "difficulty": "Difícil",
       "review": "editorial",
       "editorial": {
         "level": "Difícil",
-        "stem": "Lactente com bronquiolite, apneias e exaustão. Qual prioridade?",
+        "stem": "Um lactente de 5 semanas com quadro compatível com bronquiolite vinha com esforço respiratório, mas nas últimas horas passou a apresentar pausas respiratórias repetidas e sonolência. Durante a avaliação, a tiragem diminui junto com a força respiratória. A saturação permanece em 89% com oxigênio inicial, e ele não consegue completar mamadas.\n\nQual é a melhor conduta imediata?",
         "options": [
-          "Alta",
-          "Antitussígeno",
-          "Avaliação emergencial e suporte respiratório",
-          "Aguardar PCR viral"
+          "Manter oxigênio em baixo fluxo e observar sem escalonar",
+          "Priorizar hidratação por sonda antes da avaliação respiratória",
+          "Acionar suporte de emergência e avaliar necessidade de ventilação assistida",
+          "Realizar teste de broncodilatador antes de solicitar suporte intensivo"
         ],
         "answer": 2,
         "why": [
-          "Apneia é sinal grave.",
-          "Não corrige insuficiência respiratória.",
-          "Há risco de falência respiratória.",
-          "Não atrasar suporte."
+          "Apneias recorrentes, exaustão e hipoxemia apesar do suporte inicial indicam deterioração. Redução da tiragem pode representar fadiga, e observação sem escalonamento é insuficiente.",
+          "Hidratação deve ser cuidada, mas não precede a estabilização de uma via aérea ou ventilação ameaçada. A incapacidade de mamar, neste contexto, reforça a gravidade.",
+          "Apneias e diminuição do esforço apesar de hipoxemia são sinais de insuficiência respiratória iminente. Acionar ajuda e preparar avaliação para ventilação assistida tem prioridade sobre exames ou alimentação.",
+          "Broncodilatador não resolve apneias ou fadiga na bronquiolite típica e não deve atrasar suporte de emergência. A necessidade de escalonamento já é clara pelo exame."
         ],
-        "key": "Reconhecer insuficiência respiratória iminente.",
-        "ref": "NICE NG9 — Bronchiolitis in children",
-        "url": "https://www.nice.org.uk/guidance/ng9/chapter/recommendations"
+        "key": "Esforço respiratório que diminui com sonolência e hipoxemia pode ser exaustão, não melhora.",
+        "ref": "NICE NG9: bronquiolite em crianças",
+        "url": "https://www.nice.org.uk/guidance/ng9/chapter/recommendations",
+        "format": "clinical-vignette",
+        "checkedOn": "2026-12-05"
       }
     }
   ],

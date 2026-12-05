@@ -263,3 +263,37 @@ test('o catálogo offline lista o acervo inteiro, inclusive as provas', async ({
   await page.getByRole('button', { name: 'Todo o acervo (2.861)' }).click();
   await expect(page.getByText(/26 coleções · 2\.861 arquivos/)).toBeVisible();
 });
+
+test('treino reformulado entrega quatro justificativas após responder', async ({ page }) => {
+  await page.setViewportSize({ width: 390, height: 810 });
+  await page.goto('/pratica');
+  await page.getByRole('link', { name: /Treinar os \d+ casos reformulados/ }).click();
+  await expect(page.getByLabel('Formato')).toHaveValue('casos');
+  await page.goto('/pratica?tema=sepse-e-choque-septico&formato=casos');
+  await expect(page.getByRole('status')).toHaveText('3 questões disponíveis');
+  await page.getByRole('button', { name: 'Iniciar treino' }).click();
+  await expect(page.getByText(/Uma mulher de 66 anos/)).toBeVisible();
+  await expect(page.getByRole('heading', { name: 'Análise das alternativas' })).toHaveCount(0);
+  await page.getByRole('radio').first().check();
+  await page.getByRole('button', { name: 'Conferir resposta' }).click();
+  await expect(page.getByRole('heading', { name: 'Resposta correta: B' })).toBeVisible();
+  await expect(page.locator('.option-review li')).toHaveCount(4);
+  await expect(page.locator('.option-review li').first()).toContainText('Febre persistente acompanhada de calafrios');
+  await expect(page.locator('.option-review li').first()).toContainText('Incorreta · sua resposta');
+  await expect(page.locator('.option-review li').nth(1)).toContainText('alteração neurológica');
+  await expect(page.getByRole('link', { name: /Sepsis-3/ })).toBeVisible();
+  expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth + 1)).toBe(true);
+});
+
+test('versão offline filtra casos reformulados e corrige cada alternativa', async ({ page, context }) => {
+  await context.route(/^https?:\/\//, route => route.abort());
+  await page.goto(new URL('../src/generated/portable.html', import.meta.url).href);
+  await page.getByRole('link', { name: 'Banco de Questões', exact: true }).click();
+  await page.getByLabel('Revisão científica').selectOption('vignette');
+  await expect(page.locator('#bCount')).toContainText('15 questões');
+  await page.getByRole('button', { name: 'Iniciar sessão' }).click();
+  await page.getByRole('radio').first().check();
+  await page.getByRole('button', { name: 'Corrigir', exact: true }).click();
+  await expect(page.getByRole('heading', { name: 'Análise científica das alternativas' })).toBeVisible();
+  await expect(page.locator('#result3 p').filter({ hasText: /./ })).toHaveCount(7);
+});
