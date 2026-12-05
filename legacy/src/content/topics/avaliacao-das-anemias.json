@@ -54,15 +54,24 @@
   "flashcards": [],
   "questions": [],
   "provenance": {
-    "origin": "Expansão teórica por especialidade.",
+    "origin": "Expansão teórica por especialidade. Consulta parcial ao acervo registrada na conferência de 05/12/2026.",
     "reviewStatus": "independent-review-pending",
     "reviewDate": "2026-12-05",
-    "acervoConsultado": false,
+    "acervoConsultado": true,
     "externalReview": [
       {
         "title": "AGA — Investigação gastrointestinal da anemia ferropriva",
         "url": "https://gastro.org/clinical-guidance/gastrointestinal-evaluation-of-iron-deficiency-anemia/",
         "scope": "Conferência da abordagem e dos conceitos apresentados no capítulo."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "driveFileId": "13AVqfvVxIudL0l--q3gC0oqMHGpUb58K",
+        "title": "Hugo Brisolla — Introdução ao estudo das anemias (2023)",
+        "url": "https://drive.google.com/file/d/13AVqfvVxIudL0l--q3gC0oqMHGpUb58K/view?usp=drivesdk",
+        "scope": "Classificação e interpretação da resposta reticulocitária (trechos das seções 2 e seguintes).",
+        "status": "textual-partial"
       }
     ]
   }

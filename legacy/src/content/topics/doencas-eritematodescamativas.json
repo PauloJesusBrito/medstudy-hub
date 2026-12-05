@@ -347,11 +347,26 @@
     }
   ],
   "provenance": {
-    "origin": "MedStudy Hub 3.3 Lote 6: ampliação e conferência editorial das seções indicadas. Sem trecho dermatológico específico do Drive confirmado.",
+    "origin": "MedStudy Hub 3.3 Lote 6: ampliação e conferência editorial das seções indicadas. Consulta parcial ao acervo registrada na conferência de 05/12/2026.",
     "reviewStatus": "independent-review-pending",
-    "acervoConsultado": false,
+    "acervoConsultado": true,
     "reviewDate": "2026-12-05",
-    "sourceCoverage": [],
+    "sourceCoverage": [
+      {
+        "driveFileId": "1KYFTcymnTraKdnNDUh08Qfdafec2hnxB",
+        "title": "Bruno Souza — Dermatoses eczematosas (2026)",
+        "url": "https://drive.google.com/file/d/1KYFTcymnTraKdnNDUh08Qfdafec2hnxB/view?usp=drivesdk",
+        "scope": "Seções de apresentação clínica da dermatite atópica e diagnóstico diferencial.",
+        "status": "textual-partial"
+      },
+      {
+        "driveFileId": "1vWFvEpfKdWeR3kxJ6kB6s341AaJcLVHr",
+        "title": "Bruno Souza — Dermatoses papuloescamosas (2026)",
+        "url": "https://drive.google.com/file/d/1vWFvEpfKdWeR3kxJ6kB6s341AaJcLVHr/view?usp=drivesdk",
+        "scope": "Trechos do fenótipo e distribuição das placas de psoríase e do diferencial com outras dermatoses.",
+        "status": "textual-partial"
+      }
+    ],
     "externalReview": [
       {
         "title": "AAD — diretriz de psoríase",

@@ -357,11 +357,19 @@
     }
   ],
   "provenance": {
-    "origin": "MedStudy Hub 3.3 Lote 5: ampliação e conferência editorial das seções indicadas. Conduta clínica referenciada; nenhum PDF do Drive específico foi confirmado.",
+    "origin": "MedStudy Hub 3.3 Lote 5: ampliação e conferência editorial das seções indicadas. Conduta clínica referenciada. Consulta parcial ao acervo registrada na conferência de 05/12/2026.",
     "reviewStatus": "independent-review-pending",
-    "acervoConsultado": false,
+    "acervoConsultado": true,
     "reviewDate": "2026-12-05",
-    "sourceCoverage": [],
+    "sourceCoverage": [
+      {
+        "driveFileId": "1mP8A2S7xVcDXlXaFWcJvJSd2CS1Ca6L4",
+        "title": "Clarissa Cerqueira — HIV (2025)",
+        "url": "https://drive.google.com/file/d/1mP8A2S7xVcDXlXaFWcJvJSd2CS1Ca6L4/view?usp=drivesdk",
+        "scope": "Seção 6.3 de neurocriptococose e contexto de doença avançada; condutas e momento da TARV remetem às diretrizes oficiais.",
+        "status": "textual-partial"
+      }
+    ],
     "externalReview": [
       {
         "title": "Ministério da Saúde — PCDT HIV, Módulo 2",

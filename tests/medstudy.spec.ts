@@ -81,7 +81,7 @@ test('todas as rotas de capítulos abrem em tela estreita e as telas principais 
 
 test('consulta acervo por coleção e mantém filtros do banco independentes da biblioteca', async ({ page }) => {
   await page.goto('/cientifica/acervo');
-  await expect(page.getByText(/24 coleções · 2\.321 arquivos/)).toBeVisible();
+  await expect(page.getByText(/26 coleções · 2\.861 arquivos/)).toBeVisible();
   await page.getByRole('searchbox', { name: 'Título ou subpasta' }).fill('Derrame pleural');
   await page.getByRole('button', { name: 'Buscar materiais' }).click();
   await expect(page.getByRole('status')).toContainText('materiais encontrados');
@@ -233,4 +233,33 @@ test('o pacote portátil final abre o novo caso de cirrose sem conexão', async 
   await page.locator('article').filter({ has: page.getByRole('heading', { name: /^Cirrose/ }) })
     .getByRole('button', { name: 'Estudar teoria' }).click();
   await expect(page.getByText('Confusão e ascite sem febre', { exact: true })).toBeVisible();
+});
+
+test('todo o acervo inclui as provas e permite filtrar e paginar por tipo', async ({ page }) => {
+  await page.goto('/cientifica/acervo');
+  await expect(page.getByRole('link', { name: 'Todo o acervo (2.861)' })).toHaveAttribute('aria-current', 'page');
+  await expect(page.getByRole('heading', { name: 'Banco de questões estratégiamed COMPLETO' })).toBeVisible();
+  await page.getByRole('link', { name: 'Listar arquivos' }).click();
+  await expect(page.getByRole('status')).toHaveText('2861 materiais encontrados');
+  await page.getByRole('link', { name: 'Próxima página' }).click();
+  await expect(page.getByText('Página 2 de 72')).toBeVisible();
+  await page.getByRole('link', { name: 'Materiais de estudo (2.321)' }).click();
+  await expect(page.getByText(/24 coleções · 2\.321 arquivos/)).toBeVisible();
+  await expect(page.getByRole('heading', { name: 'Banco de questões estratégiamed COMPLETO' })).toHaveCount(0);
+  await page.getByRole('link', { name: 'Provas e questões (540)' }).click();
+  await expect(page.getByRole('heading', { name: 'Provas e questões do Drive' })).toBeVisible();
+  await expect(page.getByRole('heading', { name: 'Banco de questões estratégiamed COMPLETO' })).toBeVisible();
+});
+
+test('o catálogo offline lista o acervo inteiro, inclusive as provas', async ({ page, context }) => {
+  await context.route(/^https?:\/\//, route => route.abort());
+  await page.goto(new URL('../src/generated/portable.html', import.meta.url).href);
+  await page.getByRole('link', { name: 'Central científica', exact: true }).click();
+  await page.getByRole('button', { name: 'Consultar acervo do Drive' }).click();
+  await expect(page.getByRole('button', { name: 'Todo o acervo (2.861)' })).toHaveAttribute('aria-pressed', 'true');
+  await expect(page.getByRole('heading', { name: 'Banco de questões estratégiamed COMPLETO' })).toBeVisible();
+  await page.getByRole('button', { name: 'Provas e questões (540)' }).click();
+  await expect(page.getByRole('heading', { name: 'Provas e questões do Drive' })).toBeVisible();
+  await page.getByRole('button', { name: 'Todo o acervo (2.861)' }).click();
+  await expect(page.getByText(/26 coleções · 2\.861 arquivos/)).toBeVisible();
 });

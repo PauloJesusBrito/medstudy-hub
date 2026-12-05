@@ -139,19 +139,25 @@ showPage=function(page){
   if (page==='dashboard') showPortableDashboard();
   else offlineDashboard(page);
 };
-function showOfflineCatalog(index=-1, practice=false){
+function showOfflineCatalog(index=-1, requestedScope=null, queryText=''){
   const params=new URLSearchParams(location.search);
   const directCatalog=location.pathname.startsWith('/cientifica/acervo');
-  if (index < 0 && directCatalog) index=offlineCatalog.findIndex(group=>group.id===params.get('colecao'));
-  practice=practice || (directCatalog && params.get('tipo')==='questoes') || offlineCatalog[index]?.specialty==='Questões e provas';
-  const available=offlineCatalog.filter(group=>(group.specialty==='Questões e provas')===practice);
-  setPortableView(practice?'bank':'science');
+  if (index < 0 && directCatalog && requestedScope===null) index=offlineCatalog.findIndex(group=>group.id===params.get('colecao'));
+  let scope=requestedScope===true?'questoes':(requestedScope ?? (directCatalog ? params.get('tipo') : '')) || '';
+  if(scope!=='estudo' && scope!=='questoes') scope='';
+  const isPractice=group=>group.specialty==='Questões e provas';
+  const picked=offlineCatalog[index];
+  if (picked && scope && isPractice(picked)!==(scope==='questoes')) scope='';
+  const available=offlineCatalog.filter(group=>!scope||isPractice(group)===(scope==='questoes'));
+  setPortableView(scope==='questoes'?'bank':'science');
   current=-1;
-  const count=available.reduce((sum,group)=>sum+group.files.length,0);
-  content.innerHTML='<h2>'+(practice?'Provas e questões do Drive':'Acervo de referência')+'</h2><p class="subtitle">'+available.length+' coleções · '+count.toLocaleString('pt-BR')+' arquivos catalogados. A prévia usa o arquivo original do Drive e depende de conexão e das permissões da sua conta.</p><form id="offlineCatalogForm" class="toolbox"><label for="offlineCollection">Coleção</label><select class="field" id="offlineCollection"><option value="">Todas as coleções</option>'+available.map(group=>'<option value="'+offlineCatalog.indexOf(group)+'">'+esc(group.title)+'</option>').join('')+'</select><label for="offlineTerm">Título ou subpasta</label><input id="offlineTerm" class="field" type="search"><button class="action primary">Buscar materiais</button></form><div id="offlineMaterialPreview"></div><div id="offlineCatalogResults"></div>';
+  const count=groups=>groups.reduce((sum,group)=>sum+group.files.length,0);
+  const sets=[['','Todo o acervo',offlineCatalog],['estudo','Materiais de estudo',offlineCatalog.filter(group=>!isPractice(group))],['questoes','Provas e questões',offlineCatalog.filter(isPractice)]];
+  content.innerHTML='<h2>'+(picked?esc(picked.title):scope==='questoes'?'Provas e questões do Drive':'Acervo de referência')+'</h2><p class="subtitle">'+available.length+' coleções · '+count(available).toLocaleString('pt-BR')+' arquivos catalogados; conferido em '+offlineAudit.date.split('-').reverse().join('/')+'. Os originais ficam no Drive; abrir ou pré-visualizar requer internet e permissão.</p><nav class="action-row" aria-label="Tipo de material">'+sets.map(([key,title,groups])=>'<button type="button" class="action" data-scope="'+key+'" aria-pressed="'+(scope===key)+'">'+title+' ('+count(groups).toLocaleString('pt-BR')+')</button>').join('')+'</nav><form id="offlineCatalogForm" class="toolbox"><label for="offlineCollection">Coleção</label><select class="field" id="offlineCollection"><option value="">Todas as coleções</option>'+available.map(group=>'<option value="'+offlineCatalog.indexOf(group)+'">'+esc(group.title)+'</option>').join('')+'</select><label for="offlineTerm">Título ou subpasta</label><input id="offlineTerm" class="field" type="search"><button class="action primary">Buscar materiais</button></form><div id="offlineMaterialPreview"></div><div id="offlineCatalogResults"></div>';
   const results=document.getElementById('offlineCatalogResults');
   const collection=document.getElementById('offlineCollection');
   const query=document.getElementById('offlineTerm');
+  content.querySelectorAll('[data-scope]').forEach(button=>button.addEventListener('click',()=>showOfflineCatalog(-1,button.dataset.scope,query.value)));
   let matched=[];
   function renderPage(page){
     const length=40,pages=Math.max(1,Math.ceil(matched.length/length));
@@ -178,7 +184,7 @@ function showOfflineCatalog(index=-1, practice=false){
   results.innerHTML=offlineCollectionTiles(available);
   results.querySelectorAll('[data-collection]').forEach(button=>button.addEventListener('click',()=>{collection.value=button.dataset.collection;document.getElementById('offlineCatalogForm').requestSubmit()}));
   if(index>=0)collection.value=String(index);
-  if(directCatalog && params.get('busca'))query.value=params.get('busca');
+  query.value=queryText || (directCatalog ? params.get('busca') : '') || '';
   if(index>=0||query.value)document.getElementById('offlineCatalogForm').requestSubmit();
   if(directCatalog && params.get('material')){
     const target=matched.findIndex(({file})=>file.id===params.get('material'));

@@ -65,4 +65,4 @@ Esta edição reutiliza as rotas e componentes do projeto web com Vinext no runt
 
 A biblioteca abre pelas cinco grandes áreas e cinco áreas complementares. Cada área organiza seus capítulos por especialidade. Links de capítulos e IDs anteriores do progresso continuam válidos. O Banco de Questões tem filtros independentes de área, especialidade e capítulo.
 
-A Central científica permite navegar pelas 26 coleções do Drive e buscar os 2.861 arquivos catalogados. O inventário contém metadados e links de origem. A incorporação clínica acontece por capítulo, com trecho, data e status registrados. A atualização piloto foi feita em Hipertensão Arterial Sistêmica.
+A Central científica permite navegar pelas 26 coleções do Drive e buscar os 2.861 arquivos catalogados. O inventário contém metadados e links de origem. A incorporação clínica acontece por capítulo, com trecho, data e status registrados. Consulte a [conferência do acervo](docs/auditoria-acervo-2026-12-05.md) para escopo e validação.

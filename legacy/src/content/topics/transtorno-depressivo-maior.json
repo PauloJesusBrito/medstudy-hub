@@ -224,9 +224,9 @@
     }
   ],
   "provenance": {
-    "origin": "MedStudy Hub 3.3, com ampliação editorial no lote 1. Fontes oficiais consultadas; não foi localizado material de depressão no índice disponível do Drive. Revisão clínica independente pendente.",
+    "origin": "MedStudy Hub 3.3, com ampliação editorial no lote 1. Fontes oficiais consultadas. Revisão clínica independente pendente. Consulta parcial ao acervo registrada na conferência de 05/12/2026.",
     "reviewStatus": "independent-review-pending",
-    "acervoConsultado": false,
+    "acervoConsultado": true,
     "reviewDate": "2026-12-05",
     "externalReview": [
       {
@@ -240,7 +240,15 @@
         "scope": "Manejo inicial e coordenação pela atenção primária, conforme gravidade."
       }
     ],
-    "sourceCoverage": []
+    "sourceCoverage": [
+      {
+        "driveFileId": "1R5RNCuJ0UsY18dW3P-foCFeT_ecXtPIx",
+        "title": "Thales Thaumaturgo — Transtornos do humor",
+        "url": "https://drive.google.com/file/d/1R5RNCuJ0UsY18dW3P-foCFeT_ecXtPIx/view?usp=drivesdk",
+        "scope": "Trechos de episódio depressivo, tempo de sintomas e diferença entre as classificações discutidas.",
+        "status": "textual-partial"
+      }
+    ]
   },
   "additionalCases": [
     {

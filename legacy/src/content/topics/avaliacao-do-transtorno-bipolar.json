@@ -74,10 +74,10 @@
   "flashcards": [],
   "questions": [],
   "provenance": {
-    "origin": "Ampliação teórica do MedStudy Hub, lote 2. Fontes oficiais consultadas. Não foi localizado material específico sobre bipolaridade no índice do Drive.",
+    "origin": "Ampliação teórica do MedStudy Hub, lote 2. Fontes oficiais consultadas. Consulta parcial ao acervo registrada na conferência de 05/12/2026.",
     "reviewStatus": "independent-review-pending",
     "reviewDate": "2026-12-05",
-    "acervoConsultado": false,
+    "acervoConsultado": true,
     "externalReview": [
       {
         "title": "NICE CG185 — Transtorno bipolar",
@@ -90,7 +90,15 @@
         "scope": "Critérios clínicos, tratamentos e seguimento no SUS."
       }
     ],
-    "sourceCoverage": []
+    "sourceCoverage": [
+      {
+        "driveFileId": "1R5RNCuJ0UsY18dW3P-foCFeT_ecXtPIx",
+        "title": "Thales Thaumaturgo — Transtornos do humor",
+        "url": "https://drive.google.com/file/d/1R5RNCuJ0UsY18dW3P-foCFeT_ecXtPIx/view?usp=drivesdk",
+        "scope": "Trechos de mania, hipomania e apresentação mista; a conduta segue as fontes oficiais do capítulo.",
+        "status": "textual-partial"
+      }
+    ]
   },
   "additionalCases": [
     {

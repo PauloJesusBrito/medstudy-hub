@@ -56,3 +56,13 @@ it('acompanha consulta ao acervo e revisão independente como dimensões distint
   expect(MSHCore.editorialCounts(records)).toEqual({ total: 3, consulted: 1, withoutConsultation: 2, pending: 1, reviewed: 1 });
   expect(MSHCore.editorialCounts([])).toEqual({ total: 0, consulted: 0, withoutConsultation: 0, pending: 0, reviewed: 0 });
 });
+
+it('a conferência do Drive cobre exatamente o inventário publicado', async () => {
+  const { createHash } = await import('node:crypto');
+  const { inventoryAudit, studyCollections, practiceCollections } = await import('@/lib/acervo');
+  const key = collections.flatMap(group => group.files.map(file => `${group.id}/${file.id}`)).sort().join('\n');
+  expect(createHash('sha256').update(key).digest('hex')).toBe(inventoryAudit.manifestSha256);
+  expect(inventoryAudit).toMatchObject({ complete: true, collections: 26, folders: 768, files: 2861, missing: 0, obsolete: 0, inaccessible: 0 });
+  expect(studyCollections.flatMap(group => group.files)).toHaveLength(2321);
+  expect(practiceCollections.flatMap(group => group.files)).toHaveLength(540);
+});

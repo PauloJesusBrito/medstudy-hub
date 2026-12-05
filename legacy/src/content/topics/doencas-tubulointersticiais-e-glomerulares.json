@@ -337,11 +337,19 @@
     }
   ],
   "provenance": {
-    "origin": "MedStudy Hub 3.3 Lote 4: ampliação e conferência editorial das seções indicadas. Sem trecho específico do Drive confirmado para estas condutas.",
+    "origin": "MedStudy Hub 3.3 Lote 4: ampliação e conferência editorial das seções indicadas. Consulta parcial ao acervo registrada na conferência de 05/12/2026.",
     "reviewStatus": "independent-review-pending",
-    "acervoConsultado": false,
+    "acervoConsultado": true,
     "reviewDate": "2026-12-05",
-    "sourceCoverage": [],
+    "sourceCoverage": [
+      {
+        "driveFileId": "1SEOefJMCm53l3NU27x1uIWlehI05Y3Vy",
+        "title": "Fernanda Badiani — Nefrite intersticial, slides",
+        "url": "https://drive.google.com/file/d/1SEOefJMCm53l3NU27x1uIWlehI05Y3Vy/view?usp=drivesdk",
+        "scope": "Causas, exposição a medicamentos e apresentação tubulointersticial. A consulta não abrangeu as videoaulas glomerulares; esse subtema mantém suas diretrizes KDIGO.",
+        "status": "textual-partial"
+      }
+    ],
     "externalReview": [
       {
         "title": "KDIGO — doenças glomerulares",

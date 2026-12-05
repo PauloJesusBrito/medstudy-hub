@@ -54,15 +54,24 @@
   "flashcards": [],
   "questions": [],
   "provenance": {
-    "origin": "Expansão teórica por especialidade.",
+    "origin": "Expansão teórica por especialidade. Consulta parcial ao acervo registrada na conferência de 05/12/2026.",
     "reviewStatus": "independent-review-pending",
     "reviewDate": "2026-12-05",
-    "acervoConsultado": false,
+    "acervoConsultado": true,
     "externalReview": [
       {
         "title": "NCBI Bookshelf — Physiology, Cardiovascular",
         "url": "https://www.ncbi.nlm.nih.gov/books/NBK493197/",
         "scope": "Conferência da abordagem e dos conceitos apresentados no capítulo."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "driveFileId": "1aWyTvL6KXYq2Bl7EQsw-XMx0OtimQYlH",
+        "title": "Paulo Dalto — Semiologia cardíaca (2021)",
+        "url": "https://drive.google.com/file/d/1aWyTvL6KXYq2Bl7EQsw-XMx0OtimQYlH/view?usp=drivesdk",
+        "scope": "Seções de relação entre o ciclo cardíaco, o fechamento valvar e as bulhas.",
+        "status": "textual-partial"
       }
     ]
   }
