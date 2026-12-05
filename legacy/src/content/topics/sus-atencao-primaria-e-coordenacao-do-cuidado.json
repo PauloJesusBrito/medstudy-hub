@@ -149,36 +149,38 @@
     },
     {
       "id": "sus-atencao-primaria-e-coordenacao-do-cuidado:q002",
-      "stem": "Acompanhar paciente ao longo dos anos representa principalmente qual atributo?",
+      "stem": "Um homem de 48 anos consulta na mesma UBS desde antes de receber o diagnóstico de hipertensão. Nos últimos cinco anos, a equipe acompanhou mudanças no trabalho, revisou o tratamento e planejou retornos conforme suas necessidades. Mesmo entre queixas agudas, ele tem uma equipe de referência que o conhece e segue acompanhando sua saúde.\n\nQual atributo da atenção primária é demonstrado de forma mais direta?",
       "options": [
-        "Longitudinalidade",
-        "Atenção episódica",
-        "Isolamento assistencial",
-        "Internação"
+        "Longitudinalidade do cuidado.",
+        "Atenção episódica motivada por queixa imediata.",
+        "Isolamento da atenção primária em relação à rede.",
+        "Internação como modalidade assistencial predominante."
       ],
       "answer": 0,
-      "explanation": "Vínculo continuado ao longo do tempo.",
+      "explanation": "A relação clínica sustentada com a mesma equipe ao longo de anos, em situações agudas e crônicas, caracteriza longitudinalidade.",
       "difficulty": "Médio",
       "review": "editorial",
       "editorial": {
         "level": "Médio",
-        "stem": "Acompanhar paciente ao longo dos anos representa principalmente qual atributo?",
+        "stem": "Um homem de 48 anos consulta na mesma UBS desde antes de receber o diagnóstico de hipertensão. Nos últimos cinco anos, a equipe acompanhou mudanças no trabalho, revisou o tratamento e planejou retornos conforme suas necessidades. Mesmo entre queixas agudas, ele tem uma equipe de referência que o conhece e segue acompanhando sua saúde.\n\nQual atributo da atenção primária é demonstrado de forma mais direta?",
         "options": [
-          "Longitudinalidade",
-          "Atenção episódica",
-          "Isolamento assistencial",
-          "Internação"
+          "Longitudinalidade do cuidado.",
+          "Atenção episódica motivada por queixa imediata.",
+          "Isolamento da atenção primária em relação à rede.",
+          "Internação como modalidade assistencial predominante."
         ],
         "answer": 0,
         "why": [
-          "Vínculo continuado ao longo do tempo.",
-          "É o oposto do acompanhamento continuado.",
-          "Isolamento assistencial rompe vínculos e comunicação; não descreve a relação contínua de uma equipe com a pessoa ao longo dos anos.",
-          "Internação é uma modalidade de assistência episódica; acompanhar necessidades de saúde ao longo do tempo é longitudinalidade."
+          "A relação clínica sustentada com a mesma equipe ao longo de anos, em situações agudas e crônicas, caracteriza longitudinalidade.",
+          "Atenção episódica descreve contatos isolados sem seguimento regular, diferente do vínculo contínuo e dos retornos planejados neste caso ao longo dos anos.",
+          "Uma equipe de referência pode e deve articular outros pontos da rede; o caso descreve continuidade, não separação entre serviços.",
+          "O seguimento ocorre na UBS e se estende ao longo do tempo. Internação é modalidade de cuidado, não o atributo demonstrado."
         ],
-        "key": "Longitudinalidade sustenta vínculo.",
-        "ref": "Ministério da Saúde — SUS e Atenção Primária",
-        "url": "https://www.gov.br/saude/pt-br/composicao/saps/atencao-primaria"
+        "key": "Longitudinalidade é a relação de cuidado sustentada ao longo do tempo, para além de um episódio ou diagnóstico.",
+        "ref": "Ministério da Saúde — Política Nacional de Atenção Básica",
+        "url": "https://bvsms.saude.gov.br/bvs/saudelegis/gm/2017/prt2436_22_09_2017.html",
+        "format": "clinical-vignette",
+        "checkedOn": "2026-12-05"
       }
     },
     {

@@ -1,0 +1,171 @@
+{
+  "schemaVersion": 1,
+  "id": "hemorragia-digestiva-alta-na-emergencia",
+  "legacyIndex": null,
+  "area": "Urgência e Emergência",
+  "specialty": "Emergências clínicas",
+  "title": "Hemorragia digestiva alta não varicosa",
+  "subtitle": "Reconhecimento, estabilização, estratificação e endoscopia após reanimação",
+  "summary": [
+    [
+      "Reconheça o sangramento e a gravidade",
+      "Hematêmese e melena sugerem hemorragia digestiva alta; hematochezia com instabilidade também pode ocorrer em sangramento alto intenso. Priorize via aérea e perfusão. O valor inicial da hemoglobina pode estar relativamente preservado quando a perda é muito recente e não exclui sangramento relevante."
+    ],
+    [
+      "Reanime antes da endoscopia",
+      "Avalie consciência, pressão e perfusão; obtenha acessos venosos, hemograma e exames direcionados, tipagem e provas de compatibilidade conforme risco. Considere proteção da via aérea quando o paciente não consegue protegê-la. Em pessoas hospitalizadas, uma estratégia restritiva com limiar de hemoglobina de 7 g/dL é usual, mas não use esse número isoladamente em choque, perda ativa maciça ou isquemia cardiovascular."
+    ],
+    [
+      "Estratifique após estabilizar",
+      "Glasgow-Blatchford de 0 ou 1 pode ajudar a identificar pacientes de muito baixo risco, após avaliação clínica e garantia de seguimento. Sangramento em curso ou instabilidade impedem usar o escore como atalho para alta. Na maioria dos pacientes internados, planeje endoscopia em até 24 horas após avaliação e ressuscitação, individualizando situações graves."
+    ],
+    [
+      "Não confunda os fluxos",
+      "Uso de AINE e história ulcerosa favorecem causas não varicosas; cirrose e hipertensão portal mudam a conduta inicial e exigem protocolo próprio. Na endoscopia, sangramento ativo e vaso visível não sangrante em úlcera costumam indicar hemostasia. Adrenalina injetada no foco não é tratamento endoscópico isolado quando há indicação de hemostasia."
+    ],
+    [
+      "Pós-hemostasia previne recorrência",
+      "Após hemostasia de úlcera de alto risco, use inibidor da bomba de prótons em dose alta pelo período inicial indicado, seguido do esquema oral apropriado. Investigue Helicobacter pylori e promova tratamento e confirmação de erradicação quando indicado. Revise necessidade de AINE e antitrombóticos. Recorrência exige reavaliação urgente."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Reconheça o sangramento e a gravidade",
+      "html": "<p>Hematêmese e melena sugerem hemorragia digestiva alta; hematochezia com instabilidade também pode ocorrer em sangramento alto intenso. Priorize via aérea e perfusão. O valor inicial da hemoglobina pode estar relativamente preservado quando a perda é muito recente e não exclui sangramento relevante.</p>"
+    },
+    {
+      "title": "Reanime antes da endoscopia",
+      "html": "<p>Avalie consciência, pressão e perfusão; obtenha acessos venosos, hemograma e exames direcionados, tipagem e provas de compatibilidade conforme risco. Considere proteção da via aérea quando o paciente não consegue protegê-la. Em pessoas hospitalizadas, uma estratégia restritiva com limiar de hemoglobina de 7 g/dL é usual, mas não use esse número isoladamente em choque, perda ativa maciça ou isquemia cardiovascular.</p>"
+    },
+    {
+      "title": "Estratifique após estabilizar",
+      "html": "<p>Glasgow-Blatchford de 0 ou 1 pode ajudar a identificar pacientes de muito baixo risco, após avaliação clínica e garantia de seguimento. Sangramento em curso ou instabilidade impedem usar o escore como atalho para alta. Na maioria dos pacientes internados, planeje endoscopia em até 24 horas após avaliação e ressuscitação, individualizando situações graves.</p>"
+    },
+    {
+      "title": "Não confunda os fluxos",
+      "html": "<p>Uso de AINE e história ulcerosa favorecem causas não varicosas; cirrose e hipertensão portal mudam a conduta inicial e exigem protocolo próprio. Na endoscopia, sangramento ativo e vaso visível não sangrante em úlcera costumam indicar hemostasia. Adrenalina injetada no foco não é tratamento endoscópico isolado quando há indicação de hemostasia.</p>"
+    },
+    {
+      "title": "Pós-hemostasia previne recorrência",
+      "html": "<p>Após hemostasia de úlcera de alto risco, use inibidor da bomba de prótons em dose alta pelo período inicial indicado, seguido do esquema oral apropriado. Investigue Helicobacter pylori e promova tratamento e confirmação de erradicação quando indicado. Revise necessidade de AINE e antitrombóticos. Recorrência exige reavaliação urgente.</p>"
+    }
+  ],
+  "drugs": [
+    [
+      "Inibidor da bomba de prótons",
+      "Supressor de ácido",
+      "Dose alta em regime contínuo ou intermitente conforme protocolo após hemostasia de úlcera de alto risco",
+      "Primeiras 72 horas; depois, esquema oral conforme a situação",
+      "Não substitui ressuscitação ou hemostasia endoscópica quando indicada."
+    ]
+  ],
+  "notes": "Material educacional. Consulte a diretriz e o protocolo institucional; revisão clínica independente pendente.",
+  "references": [
+    {
+      "title": "ACG — Diretriz para hemorragia digestiva alta e sangramento por úlcera",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33929377/"
+    },
+    {
+      "title": "ESGE — Diretrizes de endoscopia; atualização de sangramento por úlcera (2026)",
+      "url": "https://www.esge.com/publications/guidelines"
+    },
+    {
+      "title": "Élio Castro — Hemorragia digestiva alta não varicosa, resumo (2026)",
+      "url": "https://drive.google.com/file/d/1cngQEoyW_2M0h0VZLFIPRzJwd4pjAWzC/view"
+    }
+  ],
+  "case": {
+    "title": "Instabilidade com hemoglobina inicial preservada",
+    "presentation": "Paciente chega com hematêmese e confusão, pressão de 82/50 mmHg e hemoglobina inicial de 11 g/dL.",
+    "question": "Qual prioridade?",
+    "options": [
+      "Liberar pela hemoglobina",
+      "Aguardar novo exame para iniciar suporte",
+      "Avaliar via aérea e ressuscitar imediatamente, acionando o fluxo de hemorragia",
+      "Dar tratamento oral e reavaliar no dia seguinte"
+    ],
+    "answer": 2,
+    "explanation": "A prioridade é suporte imediato. Hemoglobina inicial não exclui hemorragia grave e não justifica atraso na ressuscitação.",
+    "reference": {
+      "title": "ACG — Diretriz para hemorragia digestiva alta e sangramento por úlcera",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33929377/"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "hemorragia-digestiva-alta-na-emergencia:f001",
+      "question": "Hemoglobina inicialmente normal exclui perda importante?",
+      "answer": "Não. Pode não refletir ainda a magnitude da perda aguda; examine perfusão e evolução."
+    },
+    {
+      "id": "hemorragia-digestiva-alta-na-emergencia:f002",
+      "question": "Quem pode ser considerado de muito baixo risco pelo Glasgow-Blatchford?",
+      "answer": "Escore 0–1 em pessoa estável, sem outros fatores que obriguem internação e com seguimento viável."
+    }
+  ],
+  "questions": [
+    {
+      "id": "hemorragia-digestiva-alta-na-emergencia:q001",
+      "stem": "Após melena e tontura em casa, um homem de 64 anos é internado. Tem uso recente de anti-inflamatório, sem sinais de hepatopatia conhecida. Após avaliação inicial e reposição monitorada, mantém boa perfusão, sem hematêmese ativa. A equipe de endoscopia está disponível e o caso não preenche critérios de muito baixo risco.\n\nQual é a estratégia recomendada para a endoscopia?",
+      "options": [
+        "Dar alta após melhora e solicitar exame sem prazo.",
+        "Planejar endoscopia em até 24 horas após avaliação e ressuscitação, permanecendo sob vigilância.",
+        "Aguardar 72 horas de inibidor de bomba para realizar o exame.",
+        "Substituir a endoscopia rotineiramente por radiografia simples."
+      ],
+      "answer": 1,
+      "explanation": "Endoscopia em até 24 horas após avaliação e ressuscitação é a estratégia usual em internados e pode permitir diagnóstico e tratamento no mesmo ato.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Após melena e tontura em casa, um homem de 64 anos é internado. Tem uso recente de anti-inflamatório, sem sinais de hepatopatia conhecida. Após avaliação inicial e reposição monitorada, mantém boa perfusão, sem hematêmese ativa. A equipe de endoscopia está disponível e o caso não preenche critérios de muito baixo risco.\n\nQual é a estratégia recomendada para a endoscopia?",
+        "options": [
+          "Dar alta após melhora e solicitar exame sem prazo.",
+          "Planejar endoscopia em até 24 horas após avaliação e ressuscitação, permanecendo sob vigilância.",
+          "Aguardar 72 horas de inibidor de bomba para realizar o exame.",
+          "Substituir a endoscopia rotineiramente por radiografia simples."
+        ],
+        "answer": 1,
+        "why": [
+          "A estabilização não elimina risco de nova hemorragia nem identifica a fonte; neste caso não há evidência de risco suficientemente baixo para liberar.",
+          "Endoscopia em até 24 horas após avaliação e ressuscitação é a estratégia usual em internados e pode permitir diagnóstico e tratamento no mesmo ato.",
+          "IBP pode compor o manejo apropriado, mas não se deve exigir 72 horas de uso antes de investigar e tratar a fonte.",
+          "Radiografia não localiza rotineiramente uma lesão mucosa sangrante nem permite hemostasia; não substitui a endoscopia na situação clínica descrita."
+        ],
+        "key": "Estabilizar primeiro não significa adiar a investigação: planeje endoscopia precoce na pessoa internada e estável.",
+        "ref": "ACG — Diretriz para hemorragia digestiva alta e sangramento por úlcera",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/33929377/",
+        "checkedOn": "2026-12-05",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese original após consulta dirigida ao Drive e confronto com fonte externa.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-05",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "ACG — Diretriz para hemorragia digestiva alta e sangramento por úlcera",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/33929377/",
+        "scope": "Estratificação, transfusão, endoscopia e terapia pós-hemostasia."
+      },
+      {
+        "title": "ESGE — Diretrizes de endoscopia; atualização de sangramento por úlcera (2026)",
+        "url": "https://www.esge.com/publications/guidelines",
+        "scope": "Endoscopia para diagnóstico e hemostasia em sangramento ulceroso."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Élio Castro — Hemorragia digestiva alta não varicosa, resumo (2026)",
+        "url": "https://drive.google.com/file/d/1cngQEoyW_2M0h0VZLFIPRzJwd4pjAWzC/view",
+        "scope": "Seções 1 e 2: etiologias, estratificação e manejo inicial; detalhes conferidos nas diretrizes.",
+        "driveFileId": "1cngQEoyW_2M0h0VZLFIPRzJwd4pjAWzC",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}

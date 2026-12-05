@@ -1,0 +1,163 @@
+{
+  "schemaVersion": 1,
+  "id": "reanimacao-neonatal-sala-de-parto",
+  "legacyIndex": null,
+  "area": "Pediatria",
+  "specialty": "Neonatologia",
+  "title": "Reanimação neonatal em sala de parto",
+  "subtitle": "Passos iniciais, ventilação efetiva e critérios para avançar em recém-nascidos ≥34 semanas",
+  "summary": [
+    [
+      "Prepare equipe e material",
+      "Antes do parto, conheça a idade gestacional e os riscos, combine funções e teste fonte de calor, ventilação, monitorização e recursos para escalonamento. Este capítulo segue o fluxo brasileiro para recém-nascido com 34 semanas ou mais. Prematuros abaixo dessa faixa têm um algoritmo próprio."
+    ],
+    [
+      "Aqueça e avalie a vitalidade",
+      "Determine respiração, choro e tônus; na criança que precisa de reanimação, realize os passos iniciais sob calor, posicione a via aérea, seque e estimule conforme protocolo. Não aspire rotineiramente; considere desobstrução quando secreções comprometem a ventilação. Líquido meconial não é motivo para atrasar ventilação indicada em favor de aspiração de rotina."
+    ],
+    [
+      "Ventile no primeiro minuto",
+      "Apneia, respiração irregular ou frequência cardíaca abaixo de 100 bpm após os passos iniciais exigem ventilação com pressão positiva (VPP) no primeiro minuto. Use a técnica e a concentração inicial de oxigênio do algoritmo aplicável; avalie movimento torácico e, sobretudo, elevação da frequência cardíaca."
+    ],
+    [
+      "Corrija a ventilação antes de escalar",
+      "Sem expansão torácica ou melhora da frequência, procure vazamento entre máscara e face, posição da via aérea, obstrução e necessidade de ajustar pressão ou instalar via aérea alternativa. Tempo de ventilação com máscara vazando não equivale a tempo de ventilação efetiva. Reavalie antes de decidir por compressões."
+    ],
+    [
+      "Quando avançar e como acompanhar",
+      "Se, apesar de ventilação efetiva pelo tempo recomendado no algoritmo, a frequência permanecer abaixo de 60 bpm, acione compressões coordenadas com ventilação e equipe avançada. Após resposta, monitore temperatura, respiração e glicemia conforme indicação e documente as intervenções. Não substitua o algoritmo institucional e o treinamento prático."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Prepare equipe e material",
+      "html": "<p>Antes do parto, conheça a idade gestacional e os riscos, combine funções e teste fonte de calor, ventilação, monitorização e recursos para escalonamento. Este capítulo segue o fluxo brasileiro para recém-nascido com 34 semanas ou mais. Prematuros abaixo dessa faixa têm um algoritmo próprio.</p>"
+    },
+    {
+      "title": "Aqueça e avalie a vitalidade",
+      "html": "<p>Determine respiração, choro e tônus; na criança que precisa de reanimação, realize os passos iniciais sob calor, posicione a via aérea, seque e estimule conforme protocolo. Não aspire rotineiramente; considere desobstrução quando secreções comprometem a ventilação. Líquido meconial não é motivo para atrasar ventilação indicada em favor de aspiração de rotina.</p>"
+    },
+    {
+      "title": "Ventile no primeiro minuto",
+      "html": "<p>Apneia, respiração irregular ou frequência cardíaca abaixo de 100 bpm após os passos iniciais exigem ventilação com pressão positiva (VPP) no primeiro minuto. Use a técnica e a concentração inicial de oxigênio do algoritmo aplicável; avalie movimento torácico e, sobretudo, elevação da frequência cardíaca.</p>"
+    },
+    {
+      "title": "Corrija a ventilação antes de escalar",
+      "html": "<p>Sem expansão torácica ou melhora da frequência, procure vazamento entre máscara e face, posição da via aérea, obstrução e necessidade de ajustar pressão ou instalar via aérea alternativa. Tempo de ventilação com máscara vazando não equivale a tempo de ventilação efetiva. Reavalie antes de decidir por compressões.</p>"
+    },
+    {
+      "title": "Quando avançar e como acompanhar",
+      "html": "<p>Se, apesar de ventilação efetiva pelo tempo recomendado no algoritmo, a frequência permanecer abaixo de 60 bpm, acione compressões coordenadas com ventilação e equipe avançada. Após resposta, monitore temperatura, respiração e glicemia conforme indicação e documente as intervenções. Não substitua o algoritmo institucional e o treinamento prático.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional. Consulte a diretriz e o protocolo institucional; revisão clínica independente pendente.",
+  "references": [
+    {
+      "title": "SBP 2026 — Reanimação do recém-nascido ≥34 semanas em sala de parto",
+      "url": "https://www.sbp.com.br/wp-content/uploads/2026/06/PRN-SBP-Diretrizes-2026-Reanimacao-RN-igual-maior-34-semanas-12junho2026.pdf"
+    },
+    {
+      "title": "AHA/AAP 2025 — Reanimação neonatal",
+      "url": "https://doi.org/10.1542/peds.2025-074352"
+    },
+    {
+      "title": "Estratégia MED — Curso Prático 2023, estação de reanimação neonatal",
+      "url": "https://drive.google.com/file/d/1BJ90AWS8qXHdXO6gGDcUfcTr6L-DHw41/view"
+    }
+  ],
+  "case": {
+    "title": "Vedação inadequada",
+    "presentation": "Após início da ventilação com máscara, não há movimento torácico e a frequência está em 78 bpm.",
+    "question": "Qual ação imediata é mais apropriada?",
+    "options": [
+      "Interromper todo suporte",
+      "Corrigir a ventilação e reavaliar sua eficácia",
+      "Começar compressões só porque não houve expansão",
+      "Aguardar o Apgar de cinco minutos"
+    ],
+    "answer": 1,
+    "explanation": "A prioridade é tornar a ventilação efetiva. O tórax não expandir indica que o tempo com máscara não correspondeu a ventilação pulmonar adequada.",
+    "reference": {
+      "title": "SBP 2026 — Reanimação do recém-nascido ≥34 semanas em sala de parto",
+      "url": "https://www.sbp.com.br/wp-content/uploads/2026/06/PRN-SBP-Diretrizes-2026-Reanimacao-RN-igual-maior-34-semanas-12junho2026.pdf"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "reanimacao-neonatal-sala-de-parto:f001",
+      "question": "Quando iniciar VPP no recém-nascido após os passos iniciais?",
+      "answer": "Apneia, respiração irregular ou frequência cardíaca abaixo de 100 bpm: iniciar rapidamente, no primeiro minuto."
+    },
+    {
+      "id": "reanimacao-neonatal-sala-de-parto:f002",
+      "question": "O que conferir antes de interpretar ausência de resposta à VPP?",
+      "answer": "Se houve expansão torácica e ventilação efetiva; corrigir máscara, posição, obstrução ou via aérea quando necessário."
+    }
+  ],
+  "questions": [
+    {
+      "id": "reanimacao-neonatal-sala-de-parto:q001",
+      "stem": "Um recém-nascido de 37 semanas não estabelece respiração regular depois dos passos iniciais. Após uma tentativa com máscara, o tórax não se moveu e a frequência cardíaca medida é 65 bpm. A equipe percebe fuga de ar importante e tem material de via aérea alternativa à disposição.\n\nO que deve ser feito a seguir?",
+      "options": [
+        "Iniciar compressões imediatamente, sem tentar melhorar a ventilação.",
+        "Corrigir a vedação e a ventilação, recorrer à via aérea alternativa se necessário e reavaliar a frequência.",
+        "Suspender ventilação e observar até a frequência cruzar espontaneamente 100 bpm.",
+        "Administrar medicação de ressuscitação antes de assegurar expansão torácica."
+      ],
+      "answer": 1,
+      "explanation": "Ausência de expansão e fuga indicam ventilação ineficaz. Corrigir a técnica e reavaliar a resposta cardíaca orientam os próximos passos com segurança.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Um recém-nascido de 37 semanas não estabelece respiração regular depois dos passos iniciais. Após uma tentativa com máscara, o tórax não se moveu e a frequência cardíaca medida é 65 bpm. A equipe percebe fuga de ar importante e tem material de via aérea alternativa à disposição.\n\nO que deve ser feito a seguir?",
+        "options": [
+          "Iniciar compressões imediatamente, sem tentar melhorar a ventilação.",
+          "Corrigir a vedação e a ventilação, recorrer à via aérea alternativa se necessário e reavaliar a frequência.",
+          "Suspender ventilação e observar até a frequência cruzar espontaneamente 100 bpm.",
+          "Administrar medicação de ressuscitação antes de assegurar expansão torácica."
+        ],
+        "answer": 1,
+        "why": [
+          "A frequência ainda não é inferior a 60 bpm e a tentativa não ventilou os pulmões; compressões não corrigem essa falha primária.",
+          "Ausência de expansão e fuga indicam ventilação ineficaz. Corrigir a técnica e reavaliar a resposta cardíaca orientam os próximos passos com segurança.",
+          "A respiração permanece insuficiente e a bradicardia persiste; aguardar sem suporte aumenta o risco de deterioração em um quadro ainda não resolvido.",
+          "Medicação não substitui ventilação pulmonar efetiva. Seu papel é posterior no algoritmo, se a bradicardia grave persistir após as medidas apropriadas."
+        ],
+        "key": "Reavalie a qualidade da ventilação antes de interpretar a bradicardia persistente como indicação de escalonamento.",
+        "ref": "SBP 2026 — Reanimação do recém-nascido ≥34 semanas em sala de parto",
+        "url": "https://www.sbp.com.br/wp-content/uploads/2026/06/PRN-SBP-Diretrizes-2026-Reanimacao-RN-igual-maior-34-semanas-12junho2026.pdf",
+        "checkedOn": "2026-12-05",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese original após consulta dirigida ao Drive e confronto com fonte externa.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-05",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "SBP 2026 — Reanimação do recém-nascido ≥34 semanas em sala de parto",
+        "url": "https://www.sbp.com.br/wp-content/uploads/2026/06/PRN-SBP-Diretrizes-2026-Reanimacao-RN-igual-maior-34-semanas-12junho2026.pdf",
+        "scope": "Passos iniciais, indicação e qualidade da ventilação, escalonamento e compressões."
+      },
+      {
+        "title": "AHA/AAP 2025 — Reanimação neonatal",
+        "url": "https://doi.org/10.1542/peds.2025-074352",
+        "scope": "Prioridade à ventilação efetiva e critérios para compressões."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Estratégia MED — Curso Prático 2023, estação de reanimação neonatal",
+        "url": "https://drive.google.com/file/d/1BJ90AWS8qXHdXO6gGDcUfcTr6L-DHw41/view",
+        "scope": "Checklist de preparo, respiração, frequência cardíaca e reavaliação pós-VPP. Conteúdo técnico atualizado pela SBP 2026, sem copiar a estação ou manter aspiração rotineira.",
+        "driveFileId": "1BJ90AWS8qXHdXO6gGDcUfcTr6L-DHw41",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}
