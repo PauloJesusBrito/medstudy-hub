@@ -75,13 +75,100 @@ bank=function(preset){
   return result;
 };
 
+const portableTools = [
+  ['simulados','Simulados','Faça uma sessão com a correção só no final.'],
+  ['flashcards','Flashcards','Revise com repetição espaçada.'],
+  ['erros','Caderno de erros','Repratique questões que você errou.'],
+  ['favoritos','Favoritos','Volte aos capítulos e questões que salvou.'],
+  ['notas','Anotações','Releia as notas dos seus capítulos.'],
+  ['desempenho','Desempenho','Veja seus acertos por tema e especialidade.'],
+];
+function savedPortableRun() {
+  const run=safeGet('msh_study_run',null);
+  return run && run.choices.length<run.ids.length ? run : null;
+}
+function savePortableRun(){
+  if(mode3!=='study'||!session3.length)return;
+  const ids=session3.map(x=>topicRecords[x.i].questions[x.j].id);
+  const choices=Object.values(choices3).map(({choice,correct})=>({choice,correct}));
+  save('msh_study_run',{source:'caderno',ids,choices});
+}
+const homeBegin=begin3;
+begin3=function(){homeBegin();savePortableRun();};
+const homeAnswer=answer3;
+answer3=function(){homeAnswer();savePortableRun();};
+const homeEnd=end3;
+end3=function(){
+  if(mode3==='study'&&safeGet('msh_study_run',null)?.source==='caderno')save('msh_study_run',null);
+  homeEnd();
+};
+function resumePortableRun(){
+  const run=savedPortableRun();
+  if(!run){bank();return;}
+  const lookup=new Map(pool3().map(x=>[topicRecords[x.i].questions[x.j].id,x]));
+  const items=run.ids.map(id=>lookup.get(id));
+  if(items.some(x=>!x)){bank();return;}
+  session3=items;mode3='study';pos3=run.choices.length;
+  choices3=Object.fromEntries(run.choices.map((a,i)=>[i,a]));
+  setPortableView('bank');question3();
+}
+function showRecentCorrection(key){
+  const item=/^\d+_\d+$/.test(key||'') ? pool3().find(x=>x.key===key) : null;
+  const answer=item && [...attempts3].reverse().find(a=>a.key===key&&a.mode!=='exam');
+  if(!answer){bank();return;}
+  current=-1;setPortableView('bank');
+  content.innerHTML='<button class="action" onclick="showPage(\'dashboard\')">Voltar ao painel</button><h2>Última correção</h2><p>'+esc(topics[item.i][0])+'</p><p class="question-stem">'+esc(item.q[0])+'</p>'+feedback3(item,answer);
+  goTop3();
+}
+function showSavedChapters(kind){
+  current=-1;setPortableView('');
+  const notes=kind==='notas';
+  const entries=topicRecords.flatMap((t,i)=>((notes ? noteState[i]?.trim() : favoriteState[i]) ? [{t,i}] : []));
+  content.innerHTML='<button class="action" onclick="showPage(\'dashboard\')">Voltar ao painel</button><h2>'+(notes?'Anotações':'Favoritos')+'</h2>'+
+    (!notes?'<p><button class="action" onclick="bank();document.getElementById(\'bStatus\').value=\'Favoritas\';bankCount()">Questões favoritas</button></p>':'')+
+    (entries.length?entries.map(({t,i})=>'<article class="toolbox"><h3>'+esc(t.title)+'</h3>'+
+      (notes?'<p style="white-space:pre-wrap">'+esc(noteState[i])+'</p>':'')+
+      '<button class="action" data-chapter="'+i+'">'+(notes?'Editar anotação':'Abrir capítulo')+'</button></article>').join(''):
+      '<p>'+(notes?'As anotações que você fizer nos capítulos aparecem aqui.':'Os capítulos que você marcar como favoritos aparecem aqui.')+'</p>');
+  content.querySelectorAll('[data-chapter]').forEach(button=>button.addEventListener('click',()=>{
+    const i=Number(button.dataset.chapter);openStudy32(i);if(notes)document.getElementById('note'+i)?.focus();
+  }));
+  goTop3();
+}
+function openDashboardTool(key, params=new URLSearchParams()){
+  switch(key){
+    case 'simulados':startExam();break;
+    case 'flashcards':showCards();break;
+    case 'erros':bank('erros');break;
+    case 'favoritos':case 'notas':showSavedChapters(key);break;
+    case 'desempenho':stats3();break;
+    case 'casos':showCases();break;
+    case 'acervo':showOfflineCatalog();break;
+    case 'temas':showTopicManager();break;
+    case 'retomar':resumePortableRun();break;
+    case 'correcao':showRecentCorrection(params.get('questao'));break;
+    default:return false;
+  }
+  return true;
+}
 function showPortableDashboard() {
   current=-1;
   setPortableView('dashboard');
-  const featured=topicRecords.findIndex(topic=>topic.id==='derrame-pleural');
+  const fallback=topicRecords.findIndex(topic=>topic.id==='derrame-pleural');
+  const last=safeGet('msh_last_chapter',null);
+  const hasLast=Number.isInteger(last) && !!topicRecords[last];
+  const index=hasLast?last:fallback, featured=topicRecords[index];
   const studied=Object.values(readState).filter(Boolean).length;
   const answered=Object.values(quizState);
   const score=answered.length ? Math.round(100*answered.filter(answer=>answer.correct).length/answered.length)+'%' : '—';
+  const recent=MSHCore.recentPractice(attempts3), run=savedPortableRun();
+  const topicIds=run ? [...new Set(run.ids.map(id=>id.split(':')[0]))] : [];
+  const recentTitle=run ? (topicIds.length===1 ? topicRecords.find(t=>t.id===topicIds[0])?.title : 'Treino com vários temas')
+    : recent ? topicRecords[recent.topic]?.title : null;
+  const runHits=run?.choices.filter(a=>a.correct).length??0;
+  const recentMeta=run ? run.choices.length+' de '+run.ids.length+' respondidas · '+runHits+' '+(runHits===1?'acerto':'acertos')
+    : recentTitle && recent ? recent.total+' '+(recent.total===1?'questão respondida':'questões respondidas')+' · '+recent.correct+' '+(recent.correct===1?'acerto':'acertos')+' neste tema'
+    : 'O seu treino mais recente vai aparecer aqui depois da primeira resposta.';
   content.innerHTML=`<div class="portable-dashboard">
     <section class="home-intro">
       <div>
@@ -94,12 +181,26 @@ function showPortableDashboard() {
         </div>
       </div>
       <aside class="featured">
-        <p class="eyebrow">Pneumologia · Capítulo em destaque</p>
-        <h2>Derrame pleural</h2>
-        <p>Interpretação do líquido pleural, investigação etiológica e raciocínio clínico.</p>
-        <div class="featured-stats"><span><strong>${topics[featured][3].length}</strong> questões</span><span><strong>${1+(topicRecords[featured].additionalCases?.length??0)}</strong> casos</span></div>
-        <a href="#derrame-pleural" onclick="openStudy32(${featured});return false">Abrir capítulo <span aria-hidden="true">→</span></a>
+        <p class="eyebrow">${hasLast?'Continuar leitura':'Capítulo em destaque'} · ${esc(featured.specialty)}</p>
+        <h2>${esc(featured.title)}</h2>
+        <p>${hasLast?'Volte ao último capítulo aberto.':'Interpretação do líquido pleural, investigação etiológica e raciocínio clínico.'}</p>
+        <div class="featured-stats"><span><strong>${featured.questions.length}</strong> questões</span><span><strong>${Number(!!featured.case)+(featured.additionalCases?.length??0)}</strong> casos</span></div>
+        <a href="#capitulo" onclick="openStudy32(${index});return false">${hasLast?'Retomar capítulo':'Abrir capítulo'}</a>
       </aside>
+    </section>
+    <section class="home-recent section" aria-labelledby="portable-recent-title">
+      <div class="home-recent-copy"><p class="eyebrow">Prática</p><h2 id="portable-recent-title">Últimos exercícios</h2>${recentTitle?`<h3>${esc(recentTitle)}</h3>`:''}<p>${esc(recentMeta)}</p></div>
+      <div class="home-recent-actions">${run?'<button class="button" onclick="resumePortableRun()">Continuar treino</button>':recentTitle?'<button class="button" data-recent-correction>Ver última correção</button>':'<button class="button" onclick="bank()">Começar um treino</button>'}
+      <button class="button secondary" onclick="bank('erros')">Revisar erros</button></div>
+    </section>
+    <section class="section">
+      <div class="section-heading"><h2>Ferramentas de estudo</h2></div>
+      <ul class="home-tools">${portableTools.map(([key,label,info])=>`<li><button type="button" data-home-tool="${key}"><strong>${label}</strong><span>${info}</span></button></li>`).join('')}</ul>
+      <details class="more-study"><summary>Mais ferramentas</summary><div class="actions">
+        <button class="button secondary" data-home-tool="casos">Casos clínicos</button>
+        <button class="button secondary" data-home-tool="acervo">Acervo do Drive</button>
+        <button class="button secondary" data-home-tool="temas">Novo tema</button>
+      </div></details>
     </section>
     <dl class="catalog-summary">
       <div><dt>Capítulos</dt><dd>${portableReport.chapters}</dd></div>
@@ -119,19 +220,12 @@ function showPortableDashboard() {
       <p>Transfira seu progresso da edição anterior ou entre navegadores.</p>
       <div class="actions">
         <button class="button secondary" onclick="exportBackup()">Exportar backup</button>
-        <label class="button secondary file-label">Selecionar backup<input type="file" accept=".json,application/json" onchange="importBackup(this.files[0])"/></label>
-      </div>
-    </section>
-    <section class="section">
-      <h2>Ferramentas de estudo</h2>
-      <div class="actions">
-        <button class="button secondary" onclick="stats3()">Desempenho</button>
-        <button class="button secondary" onclick="showCases()">Casos clínicos</button>
-        <button class="button secondary" onclick="showCards()">Flashcards</button>
-        <button class="button secondary" onclick="showTopicManager()">Novo tema</button>
+        <label class="button secondary file-label">Selecionar backup<input type="file" accept=".json,application/json" onchange="if(this.files[0]&&confirm('Substituir o progresso salvo neste navegador pelo backup selecionado?'))importBackup(this.files[0]);this.value=''"/></label>
       </div>
     </section>
   </div>`;
+  content.querySelectorAll('[data-home-tool]').forEach(button=>button.addEventListener('click',()=>openDashboardTool(button.dataset.homeTool)));
+  content.querySelector('[data-recent-correction]')?.addEventListener('click',()=>showRecentCorrection(recent.latest.key));
 }
 
 const offlineDashboard=showPage;
@@ -206,6 +300,7 @@ function openPortableRoute(){
   const params=new URLSearchParams(location.search);
   const slug=value=>normalized32(value).replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
   const idx=id=>topicRecords.findIndex(topic=>topic.id===id);
+  if(openDashboardTool(params.get('painel'),params))return;
   if(parts[0]==='pratica'||parts[0]==='questoes'){
     const index=idx(params.get('tema'));
     if(index>=0){bankForTopic32(index);return;}

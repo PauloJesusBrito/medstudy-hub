@@ -1,7 +1,7 @@
 import { readFile, writeFile } from 'node:fs/promises';
 
 const read = path => readFile(new URL(path, import.meta.url), 'utf8');
-const input = await read('../public/caderno.html');
+const input = await read('../legacy/dist/MedStudy_Hub_4_4_0.html');
 const { studyGroups, normalize } = await import('../src/lib/areas.ts');
 const { placements } = await import('../src/lib/acervo-placements.ts');
 const { collections: originalCollections } = JSON.parse(await read('../legacy/src/content/drive-inventory.json'));
@@ -58,8 +58,8 @@ main.portable-main > .content { margin:0; padding:0; border:0; background:none; 
 .portable-dashboard .featured h2 { margin-top:.65rem; color:inherit; }
 .portable-dashboard .section-heading h2 { margin:0; }
 .portable-dashboard .button { font-family:inherit; }
-.portable-dashboard .section { padding:0; border:0; background:none; box-shadow:none; }
-.portable-dashboard .catalog-summary,.portable-dashboard .progress-summary { padding:0; }
+.portable-dashboard .section:not(.home-recent) { padding:0; border:0; background:none; box-shadow:none; }
+.portable-dashboard .catalog-summary,.portable-dashboard .progress-summary,.portable-dashboard .home-tools { padding:0; }
 .portable-dashboard .catalog-summary dd { margin-left:0; }
 .portable-dashboard .featured .eyebrow { margin-bottom:.6rem; }
 #offlineStartup { padding:.7rem 1rem; }
@@ -75,3 +75,4 @@ const output = input.replace('<title>MedStudy Hub 4.4.0 | Biblioteca médica</ti
   .replace('<main>','<main class="frame portable-main page">')
   .replace('Biblioteca / Teoria','Áreas de Estudo').replace('</body>',script+'</body>');
 await writeFile(new URL('../src/generated/portable.html',import.meta.url),output);
+await writeFile(new URL('../public/caderno.html',import.meta.url),output);

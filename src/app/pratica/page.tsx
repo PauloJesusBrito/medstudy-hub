@@ -5,10 +5,10 @@ import { practiceQuestions, topicById, topics, topicsForSelection } from '@/lib/
 import { specialtyId, studyAreas } from '@/lib/areas';
 
 export const metadata = { title: 'Banco de Questões' };
-type Params = Promise<{ tema?: string | string[]; area?: string | string[]; especialidade?: string | string[]; formato?: string | string[] }>;
+type Params = Promise<{ tema?: string | string[]; area?: string | string[]; especialidade?: string | string[]; formato?: string | string[]; retomar?: string | string[] }>;
 
 export default async function PracticePage({ searchParams }: { searchParams: Params }) {
-  const { tema, area, especialidade, formato } = await searchParams;
+  const { tema, area, especialidade, formato, retomar } = await searchParams;
   if (Array.isArray(tema) || Array.isArray(area) || Array.isArray(especialidade) || Array.isArray(formato)) notFound();
   const selected = tema ? topicById.get(tema) : undefined;
   if (tema && !selected) notFound();
@@ -21,7 +21,7 @@ export default async function PracticePage({ searchParams }: { searchParams: Par
   };
   if (formato && formato !== 'casos') notFound();
   const key = [selection.area, selection.specialty, selection.chapter, formato].join('/');
-  const questions = practiceQuestions(selection).filter(question => !formato || question.format === 'clinical-vignette');
+  const questions = practiceQuestions(retomar === '1' ? {} : selection).filter(question => !formato || question.format === 'clinical-vignette');
   const revised = practiceQuestions().filter(question => question.format === 'clinical-vignette').length;
   const scope = selected?.title ?? (selection.area ? studyAreas.find(entry => entry.id === selection.area)?.name : undefined);
   return <>
@@ -32,7 +32,7 @@ export default async function PracticePage({ searchParams }: { searchParams: Par
     <PracticeFilter key={key} initial={selection} initialFormat={formato} chapters={topics.filter(topic => topic.questions.length > 0).map(({ id, title, area, specialty }) => ({ id, title, area, specialty }))} />
     {scope && <p className="result-count">Treino selecionado · <b>{scope}</b></p>}
     {questions.length > 0
-      ? <Practice key={key} questions={questions} />
+      ? <Practice key={key} questions={questions} resume={retomar === '1'} />
       : <p role="status">Nenhuma questão disponível para esta combinação de filtros.</p>}
     {selected && topicsForSelection(selection).length > 0 && <a className="back-link" href={`/biblioteca/${selected.id}`}>Voltar à teoria</a>}
   </>;

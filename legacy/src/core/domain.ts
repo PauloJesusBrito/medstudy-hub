@@ -33,7 +33,21 @@ namespace MSHCore {
     records.forEach((t,i)=>t.questions.forEach((q,j)=>{if(q.editorial) editorial31[`${i}_${j}`]=q.editorial}));
     return { topicRecords: records, topics: records.map(t=>[t.title,t.subtitle,t.summary,t.questions.map(q=>[q.stem,q.options[q.answer],q.options,q.explanation])]), chapters: records.map(t=>({sections:t.sections.map(s=>[s.title,s.html]),drugs:t.drugs,notes:t.notes})), refs: records.map(t=>t.references.map(r=>[r.title,r.url])), caseLibrary: records.map(t=>t.case), flashcardDecks: records.map(t=>t.flashcards.map(f=>[f.question,f.answer])), evidenceUpdates:bundle.evidenceUpdates,areaCatalog:bundle.areas,editorial31,levelsByIndex:records.map(t=>t.questions.map(q=>q.difficulty)),metadataByIndex:records.map(t=>({area:t.area,spec:t.specialty}))};
   }
-  const properties: Record<string, string> = {'cmA_quiz_v2':'quizState','cmA_read_v2':'readState','cmA_fav_v1':'favoriteState','cmA_notes_v1':'noteState','cmA_card_progress_v1':'cardProgress','cmA_exam_history_v1':'examHistory','cmA_topic_requests_v1':'topicRequests','msh_attempts_3':'attempts3','msh_flags_3':'flags3','msh_last_chapter':'lastChapter'};
+  export interface StudyRun { source: 'web' | 'caderno'; ids: string[]; choices: { choice: number; correct: boolean }[] }
+  export interface StudyAttempt { key: string; choice: number; correct: boolean; date?: string; mode?: string }
+  export function recentPractice(attempts: StudyAttempt[]) {
+    const history = attempts.filter(a => a.mode !== 'exam');
+    const latest = history.reduce<StudyAttempt | undefined>((current, a) =>
+      current && (current.date ?? '') > (a.date ?? '') ? current : a, undefined);
+    if (!latest) return null;
+    const [topic] = latest.key.split('_').map(Number);
+    if (!Number.isInteger(topic)) return null;
+    const lastChoices = new Map<string, boolean>();
+    history.filter(a => a.key.startsWith(topic+'_')).sort((a,b)=>(a.date??'').localeCompare(b.date??''))
+      .forEach(a=>lastChoices.set(a.key,a.correct));
+    return { topic, latest, total: lastChoices.size, correct: [...lastChoices.values()].filter(Boolean).length };
+  }
+  const properties: Record<string, string> = {'cmA_quiz_v2':'quizState','cmA_read_v2':'readState','cmA_fav_v1':'favoriteState','cmA_notes_v1':'noteState','cmA_card_progress_v1':'cardProgress','cmA_exam_history_v1':'examHistory','cmA_topic_requests_v1':'topicRequests','msh_attempts_3':'attempts3','msh_flags_3':'flags3','msh_last_chapter':'lastChapter','msh_study_run':'studyRun'};
   const kinds: Record<string,string> = {'cmA_quiz_v2':'question','msh_flags_3':'question','cmA_read_v2':'topic','cmA_fav_v1':'topic','cmA_notes_v1':'topic','cmA_card_progress_v1':'card','msh_attempts_3':'attempts','msh_last_chapter':'last'};
   const oldOrder=[1,2,3,6,7,8,9,10,11];
   type Dict=Record<string,any>;
@@ -69,6 +83,10 @@ namespace MSHCore {
       const response=(a:any)=>object(a)&&Number.isInteger(a.choice)&&a.choice>=0&&a.choice<4&&typeof a.correct==='boolean';
       const date=(d:any)=>typeof d==='string'&&!Number.isNaN(Date.parse(d));
       const finite=(n:any)=>typeof n==='number'&&Number.isFinite(n)&&n>=0;
+      if(key==='msh_study_run')return v===null || (object(v) && ['web','caderno'].includes(v.source) &&
+        Array.isArray(v.ids) && v.ids.length>0 && v.ids.length<=1000 && new Set(v.ids).size===v.ids.length &&
+        v.ids.every((id:any)=>typeof id==='string'&&stableMaps.question.has(id)) &&
+        Array.isArray(v.choices) && v.choices.length<=v.ids.length && v.choices.every(response));
       if(key==='msh_attempts_3')return Array.isArray(v)&&v.every(a=>response(a)&&typeof a.key==='string'&&date(a.date)&&(a.seconds===null||finite(a.seconds))&&typeof a.mode==='string');
       if(key==='cmA_exam_history_v1')return Array.isArray(v)&&v.every(a=>object(a)&&date(a.date)&&finite(a.score)&&finite(a.total)&&a.score<=a.total);
       if(key==='cmA_topic_requests_v1')return Array.isArray(v)&&v.every(a=>object(a)&&typeof a.title==='string'&&typeof a.scope==='string'&&date(a.date));
