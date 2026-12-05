@@ -1,0 +1,154 @@
+{
+  "schemaVersion": 1,
+  "id": "abdome-agudo-obstrutivo",
+  "legacyIndex": null,
+  "area": "Cirurgia",
+  "specialty": "Cirurgia geral",
+  "title": "Abdome agudo obstrutivo",
+  "subtitle": "Obstrução mecânica, sinais de isquemia e decisão cirúrgica",
+  "summary": [
+    [
+      "Padrão e mecanismo",
+      "Cólica, vômitos, distensão e redução de fezes e gases sugerem obstrução. Eliminação de fezes nas fases iniciais ou em obstrução parcial não a exclui. Procure cirurgia prévia, hérnias e história de neoplasia."
+    ],
+    [
+      "Mecânica ou funcional?",
+      "A obstrução mecânica tende a mostrar ponto de transição. Íleo funcional pode acompanhar pós-operatório, alterações metabólicas ou medicamentos. Não presuma aderências só porque já houve cirurgia; sempre examine orifícios herniários."
+    ],
+    [
+      "Imagem e sinais de perigo",
+      "Quando viável sem atrasar tratamento, tomografia ajuda a localizar o ponto de transição, determinar a causa e procurar alça fechada, hipoperfusão e líquido livre. Dor contínua, irritação peritoneal e instabilidade exigem avaliação cirúrgica urgente."
+    ],
+    [
+      "Suporte enquanto investiga",
+      "Jejum, reposição e correção de eletrólitos são guiados pelo estado clínico; descompressão por sonda é avaliada conforme vômitos e distensão. Monitorize diurese e perfusão e procure deterioração durante a reavaliação."
+    ],
+    [
+      "Quando observar, quando operar",
+      "Na obstrução adesiva sem peritonite, suspeita de estrangulamento ou isquemia, pode caber manejo não operatório monitorado no hospital. Alça fechada preocupante, sinais de sofrimento ou piora clínica exigem escalonamento e não justificam aguardar um prazo fixo."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Padrão e mecanismo",
+      "html": "<p>Cólica, vômitos, distensão e redução de fezes e gases sugerem obstrução. Eliminação de fezes nas fases iniciais ou em obstrução parcial não a exclui. Procure cirurgia prévia, hérnias e história de neoplasia.</p>"
+    },
+    {
+      "title": "Mecânica ou funcional?",
+      "html": "<p>A obstrução mecânica tende a mostrar ponto de transição. Íleo funcional pode acompanhar pós-operatório, alterações metabólicas ou medicamentos. Não presuma aderências só porque já houve cirurgia; sempre examine orifícios herniários.</p>"
+    },
+    {
+      "title": "Imagem e sinais de perigo",
+      "html": "<p>Quando viável sem atrasar tratamento, tomografia ajuda a localizar o ponto de transição, determinar a causa e procurar alça fechada, hipoperfusão e líquido livre. Dor contínua, irritação peritoneal e instabilidade exigem avaliação cirúrgica urgente.</p>"
+    },
+    {
+      "title": "Suporte enquanto investiga",
+      "html": "<p>Jejum, reposição e correção de eletrólitos são guiados pelo estado clínico; descompressão por sonda é avaliada conforme vômitos e distensão. Monitorize diurese e perfusão e procure deterioração durante a reavaliação.</p>"
+    },
+    {
+      "title": "Quando observar, quando operar",
+      "html": "<p>Na obstrução adesiva sem peritonite, suspeita de estrangulamento ou isquemia, pode caber manejo não operatório monitorado no hospital. Alça fechada preocupante, sinais de sofrimento ou piora clínica exigem escalonamento e não justificam aguardar um prazo fixo.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material de estudo. Revisão independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "WSES — Diretriz de Bolonha para obstrução adesiva de delgado",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6006983/"
+    },
+    {
+      "title": "Renatha Paiva — Abdome Agudo Obstrutivo (2025)",
+      "url": "https://drive.google.com/file/d/1wMlGDsk0Hxd5RLlnTr-JYL28-5fOngfY/view"
+    }
+  ],
+  "case": {
+    "title": "Aderência provável, sem alerta imediato",
+    "presentation": "Pessoa com cirurgia abdominal antiga tem obstrução de delgado, está estável e a tomografia não mostra sinais de sofrimento intestinal.",
+    "question": "Qual conduta pode ser considerada com a equipe cirúrgica?",
+    "options": [
+      "Teste conservador hospitalar com suporte e exames seriados",
+      "Alta sem reavaliação",
+      "Laxante para toda obstrução mecânica",
+      "Adiar avaliação mesmo se surgir irritação peritoneal"
+    ],
+    "answer": 0,
+    "explanation": "Na ausência de sinais de complicação, a observação hospitalar monitorada é opção em casos selecionados; mudança clínica exige reavaliação imediata.",
+    "reference": {
+      "title": "WSES — Diretriz de Bolonha para obstrução adesiva de delgado",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6006983/"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "abdome-agudo-obstrutivo:f001",
+      "question": "Cirurgia abdominal prévia comprova aderência como causa?",
+      "answer": "Não. Examinar hérnias e procurar causas alternativas continua necessário."
+    },
+    {
+      "id": "abdome-agudo-obstrutivo:f002",
+      "question": "Quais achados encurtam o tempo para avaliação cirúrgica?",
+      "answer": "Peritonite, instabilidade ou sinais de alça fechada, isquemia ou estrangulamento."
+    }
+  ],
+  "questions": [
+    {
+      "id": "abdome-agudo-obstrutivo:q001",
+      "stem": "Um homem de 64 anos com laparotomia prévia procura emergência por distensão, vômitos e dor que deixou de ser em cólicas e se tornou contínua. Apresenta defesa involuntária e a tomografia mostra alça fechada com redução do realce da parede intestinal.\n\nQual conduta é a mais apropriada?",
+      "options": [
+        "Observar por prazo fixo por presumir obstrução por bridas",
+        "Oferecer dieta para testar trânsito intestinal",
+        "Acionar avaliação cirúrgica urgente e manter reanimação em paralelo",
+        "Aguardar dosagem seriada de lactato antes de acionar cirurgia"
+      ],
+      "answer": 2,
+      "explanation": "A defesa, o realce reduzido e a alça fechada indicam risco de estrangulamento, justificando avaliação cirúrgica urgente em paralelo ao suporte clínico.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Um homem de 64 anos com laparotomia prévia procura emergência por distensão, vômitos e dor que deixou de ser em cólicas e se tornou contínua. Apresenta defesa involuntária e a tomografia mostra alça fechada com redução do realce da parede intestinal.\n\nQual conduta é a mais apropriada?",
+        "options": [
+          "Observar por prazo fixo por presumir obstrução por bridas",
+          "Oferecer dieta para testar trânsito intestinal",
+          "Acionar avaliação cirúrgica urgente e manter reanimação em paralelo",
+          "Aguardar dosagem seriada de lactato antes de acionar cirurgia"
+        ],
+        "answer": 2,
+        "why": [
+          "Cirurgia prévia aumenta a chance de aderência, mas os achados de alça fechada e redução de realce impedem tratar este caso como não complicado.",
+          "A oferta de dieta não testa segurança da alça com suspeita de isquemia e pode piorar vômitos e elevar o risco de aspiração.",
+          "A defesa, o realce reduzido e a alça fechada indicam risco de estrangulamento, justificando avaliação cirúrgica urgente em paralelo ao suporte clínico.",
+          "Lactato pode ajudar na avaliação, mas não exclui isquemia precoce e não deve adiar intervenção quando clínica e imagem já mostram sinais preocupantes."
+        ],
+        "key": "Suspeita de sofrimento intestinal muda a indicação de espera.",
+        "ref": "WSES — Diretriz de Bolonha para obstrução adesiva de delgado",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6006983/",
+        "checkedOn": "2026-12-05",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese original baseada em leitura dirigida do acervo e em diretrizes verificadas.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-05",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "WSES — Diretriz de Bolonha para obstrução adesiva de delgado",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6006983/",
+        "scope": "Papel da tomografia, sinais de urgência e critérios para tentativa conservadora hospitalar."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Renatha Paiva — Abdome Agudo Obstrutivo (2025)",
+        "url": "https://drive.google.com/file/d/1wMlGDsk0Hxd5RLlnTr-JYL28-5fOngfY/view",
+        "scope": "Seções 1.1–1.5: apresentação, exames, escolha do tratamento e aderências; foco em delgado no adulto.",
+        "driveFileId": "1wMlGDsk0Hxd5RLlnTr-JYL28-5fOngfY",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}

@@ -1,0 +1,163 @@
+{
+  "schemaVersion": 1,
+  "id": "pancreatite-aguda",
+  "legacyIndex": null,
+  "area": "Clínica Médica",
+  "specialty": "Gastroenterologia",
+  "title": "Pancreatite aguda",
+  "subtitle": "Diagnóstico, estratificação, suporte e abordagem da causa biliar",
+  "summary": [
+    [
+      "O que fecha o diagnóstico?",
+      "São necessários dois de três elementos: dor compatível, lipase ou amilase acima de três vezes o limite superior, ou imagem característica. Se os dois primeiros já estão presentes e a evolução é esperada, tomografia inicial não é necessária só para confirmação."
+    ],
+    [
+      "Buscar causa logo no começo",
+      "Investigue cálculos biliares, álcool, triglicerídeos e medicamentos conforme a história. Ultrassonografia abdominal auxilia na pesquisa de cálculos; icterícia, colestase e febre levantam hipóteses adicionais como obstrução e colangite."
+    ],
+    [
+      "Gravidade pela evolução",
+      "Falência orgânica persistente por mais de 48 horas indica pancreatite grave. Hipoxemia, oligúria e instabilidade requerem avaliação imediata, sem esperar atingir esse marco temporal para agir."
+    ],
+    [
+      "Suporte e vigilância",
+      "Planeje hidratação intravenosa inicial moderada com reavaliações, especialmente quando há insuficiência cardíaca ou renal. Em casos leves, favoreça alimentação oral precoce conforme tolerância; se a via oral não for suficiente, considere nutrição enteral."
+    ],
+    [
+      "Quando intervir",
+      "Não use antibiótico profilático para necrose estéril. Colangite associada muda a urgência da abordagem endoscópica; na pancreatite biliar leve, planeje colecistectomia na mesma internação quando apropriado."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "O que fecha o diagnóstico?",
+      "html": "<p>São necessários dois de três elementos: dor compatível, lipase ou amilase acima de três vezes o limite superior, ou imagem característica. Se os dois primeiros já estão presentes e a evolução é esperada, tomografia inicial não é necessária só para confirmação.</p>"
+    },
+    {
+      "title": "Buscar causa logo no começo",
+      "html": "<p>Investigue cálculos biliares, álcool, triglicerídeos e medicamentos conforme a história. Ultrassonografia abdominal auxilia na pesquisa de cálculos; icterícia, colestase e febre levantam hipóteses adicionais como obstrução e colangite.</p>"
+    },
+    {
+      "title": "Gravidade pela evolução",
+      "html": "<p>Falência orgânica persistente por mais de 48 horas indica pancreatite grave. Hipoxemia, oligúria e instabilidade requerem avaliação imediata, sem esperar atingir esse marco temporal para agir.</p>"
+    },
+    {
+      "title": "Suporte e vigilância",
+      "html": "<p>Planeje hidratação intravenosa inicial moderada com reavaliações, especialmente quando há insuficiência cardíaca ou renal. Em casos leves, favoreça alimentação oral precoce conforme tolerância; se a via oral não for suficiente, considere nutrição enteral.</p>"
+    },
+    {
+      "title": "Quando intervir",
+      "html": "<p>Não use antibiótico profilático para necrose estéril. Colangite associada muda a urgência da abordagem endoscópica; na pancreatite biliar leve, planeje colecistectomia na mesma internação quando apropriado.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material de estudo. Revisão independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "ACG — Diretriz de pancreatite aguda (2024)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13221274/"
+    },
+    {
+      "title": "IAP — Diretrizes revisadas de pancreatite aguda (2025)",
+      "url": "https://doi.org/10.1016/j.pan.2025.04.020"
+    },
+    {
+      "title": "Isabella Parente e Tomás Coelho — Pancreatite aguda e crônica (2023)",
+      "url": "https://drive.google.com/file/d/1YLRM7rKaWqTSobp7RCO4AxMyLXIv2r_i/view"
+    }
+  ],
+  "case": {
+    "title": "Cenário biliar com febre",
+    "presentation": "Uma paciente com pancreatite biliar evolui com febre, icterícia e sinais compatíveis com infecção da via biliar.",
+    "question": "O que modifica a prioridade de atendimento?",
+    "options": [
+      "A suspeita de colangite",
+      "A intensidade isolada da lipase",
+      "A necessidade rotineira de biópsia",
+      "A ausência de necrose em imagem"
+    ],
+    "answer": 0,
+    "explanation": "Colangite requer tratamento e avaliação imediata para drenagem biliar conforme o fluxo de urgência; não se trata de fazer CPRE de rotina em todo quadro biliar.",
+    "reference": {
+      "title": "ACG — Diretriz de pancreatite aguda (2024)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13221274/"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "pancreatite-aguda:f001",
+      "question": "Quando a tomografia deixa de ser necessária para confirmar pancreatite aguda?",
+      "answer": "Quando dor típica e enzimas acima de três vezes o limite superior somam os dois critérios e não existe dúvida clínica relevante."
+    },
+    {
+      "id": "pancreatite-aguda:f002",
+      "question": "Antibióticos devem ser usados para toda necrose pancreática?",
+      "answer": "Não. Não se indica profilaxia de necrose estéril; situações infecciosas requerem avaliação dirigida."
+    }
+  ],
+  "questions": [
+    {
+      "id": "pancreatite-aguda:q001",
+      "stem": "Um homem de 43 anos apresenta dor epigástrica intensa irradiada para o dorso, iniciada após refeição, com náuseas e vômitos. A lipase está cinco vezes acima do limite superior. Após analgesia e avaliação inicial, mantém pressão e oxigenação adequadas, sem febre ou icterícia.\n\nQual estratégia inicial é mais apropriada?",
+      "options": [
+        "Fazer tomografia contrastada obrigatoriamente para confirmar o diagnóstico",
+        "Iniciar suporte e investigar a etiologia biliar por ultrassonografia, sem tomografia apenas para confirmar",
+        "Começar antibiótico profilático para prevenir necrose infectada",
+        "Indicar CPRE urgente apenas pela elevação da lipase"
+      ],
+      "answer": 1,
+      "explanation": "O diagnóstico já pode ser feito pelos achados apresentados; o suporte com reavaliação e a investigação biliar orientam as próximas decisões.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Um homem de 43 anos apresenta dor epigástrica intensa irradiada para o dorso, iniciada após refeição, com náuseas e vômitos. A lipase está cinco vezes acima do limite superior. Após analgesia e avaliação inicial, mantém pressão e oxigenação adequadas, sem febre ou icterícia.\n\nQual estratégia inicial é mais apropriada?",
+        "options": [
+          "Fazer tomografia contrastada obrigatoriamente para confirmar o diagnóstico",
+          "Iniciar suporte e investigar a etiologia biliar por ultrassonografia, sem tomografia apenas para confirmar",
+          "Começar antibiótico profilático para prevenir necrose infectada",
+          "Indicar CPRE urgente apenas pela elevação da lipase"
+        ],
+        "answer": 1,
+        "why": [
+          "Dor típica e lipase significativamente elevada já atendem aos critérios diagnósticos; a tomografia é reservada, por exemplo, para dúvida ou evolução desfavorável.",
+          "O diagnóstico já pode ser feito pelos achados apresentados; o suporte com reavaliação e a investigação biliar orientam as próximas decisões.",
+          "Na ausência de infecção reconhecida, o antibiótico profilático não é indicado e não substitui a avaliação evolutiva de sinais de complicação.",
+          "A concentração de lipase não demonstra colangite nem obstrução biliar persistente e, isoladamente, não estabelece a indicação de uma intervenção endoscópica urgente."
+        ],
+        "key": "Primeiro confirme por critérios, estabilize e procure a causa; o exame invasivo depende do cenário.",
+        "ref": "ACG — Diretriz de pancreatite aguda (2024)",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13221274/",
+        "checkedOn": "2026-12-05",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese original baseada em leitura dirigida do acervo e em diretrizes verificadas.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-05",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "ACG — Diretriz de pancreatite aguda (2024)",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13221274/",
+        "scope": "Diagnóstico, hidratação reavaliada, alimentação, antibióticos e etiologia biliar."
+      },
+      {
+        "title": "IAP — Diretrizes revisadas de pancreatite aguda (2025)",
+        "url": "https://doi.org/10.1016/j.pan.2025.04.020",
+        "scope": "Avaliação do risco e manejo contemporâneo da pancreatite aguda."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Isabella Parente e Tomás Coelho — Pancreatite aguda e crônica (2023)",
+        "url": "https://drive.google.com/file/d/1YLRM7rKaWqTSobp7RCO4AxMyLXIv2r_i/view",
+        "scope": "Seção 1: diagnóstico, etiologia, gravidade e manejo da pancreatite aguda; não cobre toda a parte crônica.",
+        "driveFileId": "1YLRM7rKaWqTSobp7RCO4AxMyLXIv2r_i",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}
