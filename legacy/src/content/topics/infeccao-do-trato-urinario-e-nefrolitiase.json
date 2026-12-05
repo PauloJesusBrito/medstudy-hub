@@ -246,37 +246,38 @@
     },
     {
       "id": "infeccao-do-trato-urinario-e-nefrolitiase:q002",
-      "stem": "Bacteriúria assintomática deve ser tratada classicamente em:",
+      "stem": "Quatro mulheres procuram a atenção primária com urocultura positiva para Escherichia coli em contagem significativa. Todas negam disúria, urgência, febre ou dor lombar. Nenhuma fará procedimento urológico com lesão de mucosa. A médica discute evitar antibiótico desnecessário e identificar quem ainda assim tem indicação de tratamento por apresentar maior risco de complicações.\n\nEm qual situação a bacteriúria assintomática deve ser tratada?",
       "options": [
-        "Todo idoso",
-        "Todo diabético",
-        "Gestação",
-        "Todo portador de cateter"
+        "Mulher de 74 anos, independente, sem sonda e sem sintomas urinários.",
+        "Mulher de 55 anos com diabetes tipo 2 bem controlado, sem sintomas urinários.",
+        "Gestante de 16 semanas, com amostra de qualidade e crescimento significativo.",
+        "Mulher com sonda vesical de longa permanência, clinicamente estável."
       ],
       "answer": 2,
-      "explanation": "Principais exceções são gestação e antes de procedimento urológico endoscópico com trauma de mucosa.",
+      "explanation": "A gestação é exceção: tratar a bacteriúria significativa de acordo com cultura e segurança gestacional ajuda a reduzir o risco de pielonefrite.",
       "difficulty": "Fácil",
       "review": "editorial",
       "editorial": {
-        "stem": "Bacteriúria assintomática deve ser tratada classicamente em:",
+        "stem": "Quatro mulheres procuram a atenção primária com urocultura positiva para Escherichia coli em contagem significativa. Todas negam disúria, urgência, febre ou dor lombar. Nenhuma fará procedimento urológico com lesão de mucosa. A médica discute evitar antibiótico desnecessário e identificar quem ainda assim tem indicação de tratamento por apresentar maior risco de complicações.\n\nEm qual situação a bacteriúria assintomática deve ser tratada?",
         "options": [
-          "Todo idoso",
-          "Todo diabético",
-          "Gestação",
-          "Todo portador de cateter"
+          "Mulher de 74 anos, independente, sem sonda e sem sintomas urinários.",
+          "Mulher de 55 anos com diabetes tipo 2 bem controlado, sem sintomas urinários.",
+          "Gestante de 16 semanas, com amostra de qualidade e crescimento significativo.",
+          "Mulher com sonda vesical de longa permanência, clinicamente estável."
         ],
         "answer": 2,
         "level": "Fácil",
         "why": [
-          "Idade ou cultura positiva isolada não justificam tratar toda pessoa idosa sem sintomas urinários ou sistêmicos.",
-          "Diabetes isoladamente não indica tratar bacteriúria assintomática de rotina.",
-          "Na gestação, rastreio e tratamento segundo protocolo reduzem risco de pielonefrite; também há indicações específicas fora dela.",
-          "Colonização em quem usa cateter é frequente e não deve ser tratada indiscriminadamente em assintomáticos."
+          "Em idosa sem sintomas, tratar colonização não demonstrou benefício rotineiro e pode expor a efeitos adversos e seleção de resistência antimicrobiana.",
+          "Diabetes, por si só, não indica erradicar bacteriúria assintomática em mulher não gestante e sem intervenção urológica relevante prevista.",
+          "A gestação é exceção: tratar a bacteriúria significativa de acordo com cultura e segurança gestacional ajuda a reduzir o risco de pielonefrite.",
+          "Bacteriúria é frequente com sonda crônica e, na ausência de sintomas ou de outra indicação específica, não se trata colonização rotineiramente."
         ],
-        "key": "Principais exceções são gestação e antes de procedimento urológico endoscópico com trauma de mucosa.",
+        "key": "Gestação é indicação clássica de tratamento da bacteriúria assintomática. Não estenda essa regra a toda pessoa com cultura positiva.",
         "ref": "EAU 2026 — infecções urológicas",
         "url": "https://uroweb.org/guidelines/urological-infections/chapter/the-guideline",
-        "checkedOn": "2026-12-05"
+        "checkedOn": "2026-12-05",
+        "format": "clinical-vignette"
       }
     },
     {
@@ -456,72 +457,74 @@
     },
     {
       "id": "infeccao-do-trato-urinario-e-nefrolitiase:q008",
-      "stem": "Paciente apresenta cálculo ureteral obstrutivo, febre, hipotensão e piúria. Qual é a conduta prioritária?",
+      "stem": "Uma mulher de 45 anos chega a um pronto atendimento com dor em flanco esquerdo há 18 horas, febre e calafrios. Após as medidas iniciais, mantém PA de 86/54 mmHg, FC de 124 bpm e lactato de 3,8 mmol/L. A urina mostra piúria, e a tomografia identifica cálculo ureteral proximal de 8 mm com hidronefrose a montante. A equipe tem acesso a urologia de urgência.\n\nAlém do suporte hemodinâmico, qual estratégia deve ser priorizada?",
       "options": [
-        "Tansulosina isolada e observação domiciliar",
-        "Antibiótico urgente e descompressão do trato urinário, não apenas analgesia",
-        "Aguardar eliminação espontânea por um mês",
-        "Aumentar ingestão hídrica e dar alta"
+        "Iniciar antibiótico e adiar drenagem até que a febre tenha cessado por 24 horas.",
+        "Iniciar antibiótico prontamente e providenciar descompressão urgente com cateter ureteral ou nefrostomia.",
+        "Realizar ureteroscopia com fragmentação definitiva do cálculo no mesmo ato como rotina, antes de controlar a sepse.",
+        "Aguardar identificação do microrganismo em cultura para iniciar antibiótico e acionar a drenagem."
       ],
       "answer": 1,
-      "explanation": "Obstrução infectada é emergência urológica. Exige antibiótico sistêmico, culturas e drenagem urgente (cateter duplo J ou nefrostomia) conforme equipe.",
+      "explanation": "A paciente tem infecção sistêmica com obstrução. O tratamento exige antibiótico imediato e drenagem urgente pela via mais apropriada, além de suporte e culturas quando oportunas.",
       "difficulty": "Médio",
       "review": "editorial",
       "editorial": {
-        "stem": "Paciente apresenta cálculo ureteral obstrutivo, febre, hipotensão e piúria. Qual é a conduta prioritária?",
+        "stem": "Uma mulher de 45 anos chega a um pronto atendimento com dor em flanco esquerdo há 18 horas, febre e calafrios. Após as medidas iniciais, mantém PA de 86/54 mmHg, FC de 124 bpm e lactato de 3,8 mmol/L. A urina mostra piúria, e a tomografia identifica cálculo ureteral proximal de 8 mm com hidronefrose a montante. A equipe tem acesso a urologia de urgência.\n\nAlém do suporte hemodinâmico, qual estratégia deve ser priorizada?",
         "options": [
-          "Tansulosina isolada e observação domiciliar",
-          "Antibiótico urgente e descompressão do trato urinário, não apenas analgesia",
-          "Aguardar eliminação espontânea por um mês",
-          "Aumentar ingestão hídrica e dar alta"
+          "Iniciar antibiótico e adiar drenagem até que a febre tenha cessado por 24 horas.",
+          "Iniciar antibiótico prontamente e providenciar descompressão urgente com cateter ureteral ou nefrostomia.",
+          "Realizar ureteroscopia com fragmentação definitiva do cálculo no mesmo ato como rotina, antes de controlar a sepse.",
+          "Aguardar identificação do microrganismo em cultura para iniciar antibiótico e acionar a drenagem."
         ],
         "answer": 1,
         "level": "Médio",
         "why": [
-          "Tansulosina não controla sepse nem substitui a drenagem de obstrução infectada; observação domiciliar é inadequada.",
-          "Antibiótico imediato e descompressão urgente são medidas de controle do foco; o tratamento definitivo do cálculo costuma aguardar estabilização.",
-          "Aguardar um mês mantém o foco obstruído e permite deterioração hemodinâmica.",
-          "Aumentar líquidos por via oral e dar alta não trata sepse nem resolve a obstrução."
+          "Antibiótico isolado não controla adequadamente um sistema coletor infectado e obstruído; atrasar a drenagem permite a persistência do foco séptico.",
+          "A paciente tem infecção sistêmica com obstrução. O tratamento exige antibiótico imediato e drenagem urgente pela via mais apropriada, além de suporte e culturas quando oportunas.",
+          "Fragmentação definitiva costuma ser adiada até a resolução da sepse. A prioridade urgente é descomprimir o trato urinário, não remover toda a carga litiásica.",
+          "Coletar culturas é desejável, mas esperar o resultado atrasaria antibiótico e controle de foco em paciente com sinais de comprometimento circulatório."
         ],
-        "key": "Obstrução infectada é emergência urológica. Exige antibiótico sistêmico, culturas e drenagem urgente (cateter duplo J ou nefrostomia) conforme equipe.",
+        "key": "Infecção com trato urinário obstruído é uma emergência de controle de foco. Drene primeiro e planeje o tratamento definitivo após estabilização.",
         "ref": "EAU 2026 — urolitíase",
         "url": "https://uroweb.org/guidelines/urolithiasis/chapter/guidelines",
-        "checkedOn": "2026-12-05"
+        "checkedOn": "2026-12-05",
+        "format": "clinical-vignette"
       }
     },
     {
       "id": "infeccao-do-trato-urinario-e-nefrolitiase:q009",
-      "stem": "Qual é o cenário em que a tansulosina pode ser considerada para terapia expulsiva?",
+      "stem": "Quatro adultos são avaliados por litíase no pronto atendimento. Em cada cenário, o tamanho e a localização do cálculo foram confirmados por imagem. A equipe precisa decidir se uma tentativa ambulatorial de eliminação, com analgesia e retorno programado, é segura e se há um perfil em que um alfabloqueador possa facilitar a passagem.\n\nQual cenário é o melhor candidato a considerar tansulosina como terapia expulsiva?",
       "options": [
-        "Qualquer cálculo renal, independentemente do tamanho",
-        "Cálculo ureteral distal selecionado, especialmente >5 mm, sem infecção ou obstrução complicada",
-        "Cálculo obstrutivo febril com sepse",
-        "Anúria por obstrução bilateral sem drenagem"
+        "Cálculo de 6 mm em cálice renal, descoberto incidentalmente, sem sintomas.",
+        "Cálculo distal de 6 mm, com dor controlada, função renal preservada, sem febre ou suspeita de infecção e com seguimento disponível.",
+        "Cálculo distal de 6 mm com febre, piúria e hidronefrose, mesmo após melhora da dor.",
+        "Cálculos ureterais bilaterais com anúria, sem drenagem, mas sem febre."
       ],
       "answer": 1,
-      "explanation": "Alfa-bloqueador pode aumentar a chance de expulsão em cálculos distais selecionados. A decisão considera tamanho, localização, contraindicações e acompanhamento.",
+      "explanation": "Cálculo distal acima de 5 mm com dor controlada e sem complicações é um cenário em que a tansulosina pode ser considerada, com orientação e seguimento.",
       "difficulty": "Fácil",
       "review": "editorial",
       "editorial": {
-        "stem": "Qual é o cenário em que a tansulosina pode ser considerada para terapia expulsiva?",
+        "stem": "Quatro adultos são avaliados por litíase no pronto atendimento. Em cada cenário, o tamanho e a localização do cálculo foram confirmados por imagem. A equipe precisa decidir se uma tentativa ambulatorial de eliminação, com analgesia e retorno programado, é segura e se há um perfil em que um alfabloqueador possa facilitar a passagem.\n\nQual cenário é o melhor candidato a considerar tansulosina como terapia expulsiva?",
         "options": [
-          "Qualquer cálculo renal, independentemente do tamanho",
-          "Cálculo ureteral distal selecionado, especialmente >5 mm, sem infecção ou obstrução complicada",
-          "Cálculo obstrutivo febril com sepse",
-          "Anúria por obstrução bilateral sem drenagem"
+          "Cálculo de 6 mm em cálice renal, descoberto incidentalmente, sem sintomas.",
+          "Cálculo distal de 6 mm, com dor controlada, função renal preservada, sem febre ou suspeita de infecção e com seguimento disponível.",
+          "Cálculo distal de 6 mm com febre, piúria e hidronefrose, mesmo após melhora da dor.",
+          "Cálculos ureterais bilaterais com anúria, sem drenagem, mas sem febre."
         ],
         "answer": 1,
         "level": "Fácil",
         "why": [
-          "O benefício de alfabloqueador não é uniforme para cálculos dentro do rim ou para todo tamanho e localização.",
-          "Cálculos ureterais distais selecionados, especialmente acima de 5 mm, podem se beneficiar, desde que observação seja segura.",
-          "Obstrução infectada com sepse exige drenagem urgente, não terapia expulsiva isolada.",
-          "Anúria por obstrução bilateral é urgência de descompressão, não indicação de aguardar expulsão."
+          "Um cálculo ainda no cálice, identificado incidentalmente, não é o cenário em que se demonstra benefício habitual de alfabloqueador como terapia expulsiva ureteral.",
+          "Cálculo distal acima de 5 mm com dor controlada e sem complicações é um cenário em que a tansulosina pode ser considerada, com orientação e seguimento.",
+          "A melhora da dor não exclui infecção em sistema obstruído. Febre, piúria e hidronefrose exigem avaliação e drenagem urgente, não observação isolada.",
+          "A ausência de febre não torna segura a observação quando há anúria por provável obstrução bilateral; o quadro requer descompressão urgente."
         ],
-        "key": "Alfa-bloqueador pode aumentar a chance de expulsão em cálculos distais selecionados. A decisão considera tamanho, localização, contraindicações e acompanhamento.",
+        "key": "Terapia expulsiva é opção seletiva para cálculo ureteral distal sem complicações, não substitui drenagem de urgência.",
         "ref": "EAU 2026 — urolitíase",
         "url": "https://uroweb.org/guidelines/urolithiasis/chapter/guidelines",
-        "checkedOn": "2026-12-05"
+        "checkedOn": "2026-12-05",
+        "format": "clinical-vignette"
       }
     },
     {

@@ -198,37 +198,38 @@
   "questions": [
     {
       "id": "diabetes-mellitus:q001",
-      "stem": "Pessoa assintomática tem glicemia de jejum 132 mg/dL. Conduta?",
+      "stem": "Um homem de 49 anos retorna à UBS após exames solicitados por obesidade e história familiar de diabetes. Glicemia de jejum de laboratório, colhida após dez horas sem ingestão calórica, foi de 132 mg/dL. É o primeiro resultado alterado. Ele nega poliúria, polidipsia e perda ponderal e não apresenta doença aguda. Não há HbA1c ou segundo resultado diagnóstico disponível.\n\nComo confirmar ou afastar o diagnóstico nesse momento?",
       "options": [
-        "Diagnosticar definitivamente com um único resultado",
-        "Repetir/confirmar com segundo teste alterado",
-        "Solicitar apenas insulina sérica",
-        "Classificar como pré-diabetes"
+        "Registrar diabetes definitivo com base nessa única glicemia de jejum.",
+        "Solicitar nova glicemia de jejum ou outro teste validado e confirmar se houver um segundo resultado na faixa diagnóstica.",
+        "Pedir insulina e peptídeo C como exames confirmatórios de rotina.",
+        "Classificar diretamente como pré-diabetes e postergar nova avaliação por um ano."
       ],
       "answer": 1,
-      "explanation": "Sem hiperglicemia inequívoca, um resultado na faixa diagnóstica deve ser confirmado.",
+      "explanation": "Uma segunda medida diagnóstica alterada confirma o achado. Pode-se repetir a glicemia de jejum ou usar outro teste validado conforme disponibilidade e contexto.",
       "difficulty": "Médio",
       "review": "editorial",
       "editorial": {
-        "stem": "Pessoa assintomática tem glicemia de jejum 132 mg/dL. Conduta?",
+        "stem": "Um homem de 49 anos retorna à UBS após exames solicitados por obesidade e história familiar de diabetes. Glicemia de jejum de laboratório, colhida após dez horas sem ingestão calórica, foi de 132 mg/dL. É o primeiro resultado alterado. Ele nega poliúria, polidipsia e perda ponderal e não apresenta doença aguda. Não há HbA1c ou segundo resultado diagnóstico disponível.\n\nComo confirmar ou afastar o diagnóstico nesse momento?",
         "options": [
-          "Diagnosticar definitivamente com um único resultado",
-          "Repetir/confirmar com segundo teste alterado",
-          "Solicitar apenas insulina sérica",
-          "Classificar como pré-diabetes"
+          "Registrar diabetes definitivo com base nessa única glicemia de jejum.",
+          "Solicitar nova glicemia de jejum ou outro teste validado e confirmar se houver um segundo resultado na faixa diagnóstica.",
+          "Pedir insulina e peptídeo C como exames confirmatórios de rotina.",
+          "Classificar diretamente como pré-diabetes e postergar nova avaliação por um ano."
         ],
         "answer": 1,
         "level": "Médio",
         "why": [
-          "Em pessoa assintomática, um resultado no intervalo diagnóstico não basta para confirmação definitiva por si só.",
-          "Glicemia de jejum de 132 mg/dL ultrapassa 126 mg/dL; é necessário outro teste diagnóstico alterado para confirmar no cenário descrito.",
-          "Insulina sérica não é critério diagnóstico estabelecido para diabetes mellitus.",
-          "Se confirmado, esse valor pertence à faixa de diabetes, não à faixa de pré-diabetes."
+          "O valor já está em faixa diagnóstica, mas, sem sintomas inequívocos, uma única glicemia alterada pode refletir variabilidade e precisa de confirmação.",
+          "Uma segunda medida diagnóstica alterada confirma o achado. Pode-se repetir a glicemia de jejum ou usar outro teste validado conforme disponibilidade e contexto.",
+          "Insulina e peptídeo C não são testes de confirmação de hiperglicemia crônica; o peptídeo C pode auxiliar em dúvidas de classificação.",
+          "O resultado de 132 mg/dL excede o limite da faixa de pré-diabetes em jejum. Adiar um ano não esclarece a alteração já detectada."
         ],
-        "key": "Sem hiperglicemia inequívoca, um resultado na faixa diagnóstica deve ser confirmado.",
+        "key": "Glicemia de jejum ≥126 mg/dL em pessoa assintomática precisa de confirmação quando é o único teste alterado.",
         "ref": "SBD — Diagnóstico de diabetes mellitus",
         "url": "https://diretriz.diabetes.org.br/diagnostico-de-diabetes-mellitus/",
-        "checkedOn": "2026-12-05"
+        "checkedOn": "2026-12-05",
+        "format": "clinical-vignette"
       }
     },
     {
@@ -408,37 +409,38 @@
     },
     {
       "id": "diabetes-mellitus:q007",
-      "stem": "Paciente com DM2 e TFGe de 28 mL/min/1,73 m² usa metformina. Qual conduta é correta?",
+      "stem": "Uma mulher de 66 anos com diabetes tipo 2 e doença renal crônica usa metformina 850 mg duas vezes ao dia. Nas duas últimas consultas, separadas por três meses, a TFGe foi de 29 e 28 mL/min/1,73 m². Ela está clinicamente estável, sem infecção recente ou desidratação, e a HbA1c é de 7,4%. Na UBS, a equipe revisa a segurança do esquema em uso.\n\nQual ajuste é indicado em relação à metformina?",
       "options": [
-        "Aumentar a dose para melhorar a HbA1c",
-        "Manter sem reavaliação",
-        "Suspender metformina, pois TFGe abaixo de 30 mL/min/1,73 m² é contraindicação",
-        "Associar outro comprimido e manter a mesma dose"
+        "Manter a dose porque não houve queda abrupta da função renal.",
+        "Reduzir para 500 mg/dia e manter enquanto a TFGe permanecer abaixo de 30.",
+        "Suspender a metformina e reavaliar o esquema conforme o perfil glicêmico e renal.",
+        "Manter a metformina e suspender apenas se surgirem sintomas de acidose."
       ],
       "answer": 2,
-      "explanation": "A metformina é contraindicada quando TFGe <30 mL/min/1,73 m². É necessário rever o esquema e selecionar alternativas considerando função renal, risco cardiovascular e indicação aprovada.",
+      "explanation": "A depuração da metformina é renal. Em TFGe menor que 30, a exposição acumulada e o risco de acidose lática tornam apropriada a suspensão.",
       "difficulty": "Médio",
       "review": "editorial",
       "editorial": {
-        "stem": "Paciente com DM2 e TFGe de 28 mL/min/1,73 m² usa metformina. Qual conduta é correta?",
+        "stem": "Uma mulher de 66 anos com diabetes tipo 2 e doença renal crônica usa metformina 850 mg duas vezes ao dia. Nas duas últimas consultas, separadas por três meses, a TFGe foi de 29 e 28 mL/min/1,73 m². Ela está clinicamente estável, sem infecção recente ou desidratação, e a HbA1c é de 7,4%. Na UBS, a equipe revisa a segurança do esquema em uso.\n\nQual ajuste é indicado em relação à metformina?",
         "options": [
-          "Aumentar a dose para melhorar a HbA1c",
-          "Manter sem reavaliação",
-          "Suspender metformina, pois TFGe abaixo de 30 mL/min/1,73 m² é contraindicação",
-          "Associar outro comprimido e manter a mesma dose"
+          "Manter a dose porque não houve queda abrupta da função renal.",
+          "Reduzir para 500 mg/dia e manter enquanto a TFGe permanecer abaixo de 30.",
+          "Suspender a metformina e reavaliar o esquema conforme o perfil glicêmico e renal.",
+          "Manter a metformina e suspender apenas se surgirem sintomas de acidose."
         ],
         "answer": 2,
         "level": "Médio",
         "why": [
-          "Aumentar a dose eleva a exposição quando a depuração renal está comprometida e não resolve a contraindicação.",
-          "Manter sem revisão ignora a redução da TFGe e o risco de acúmulo e acidose lática.",
-          "TFGe de 28 está abaixo de 30 mL/min/1,73 m²; a metformina deve ser suspensa e o esquema revisto.",
-          "Adicionar outro fármaco não corrige o risco renal associado à continuação da metformina."
+          "O risco depende também da filtração atual, não apenas da velocidade da queda; a TFGe persistente abaixo de 30 contraindica manter a dose.",
+          "Redução de dose pode ser apropriada em faixas de TFGe mais altas, mas não elimina a contraindicação quando a TFGe está abaixo de 30.",
+          "A depuração da metformina é renal. Em TFGe menor que 30, a exposição acumulada e o risco de acidose lática tornam apropriada a suspensão.",
+          "Esperar sinais de toxicidade não é conduta segura diante de uma contraindicação já documentada, ainda que a pessoa esteja assintomática."
         ],
-        "key": "A metformina é contraindicada quando TFGe <30 mL/min/1,73 m². É necessário rever o esquema e selecionar alternativas considerando função renal, risco cardiovascular e indicação aprovada.",
+        "key": "Em TFGe abaixo de 30 mL/min/1,73 m², o ajuste é suspender, não simplesmente reduzir a metformina.",
         "ref": "SBD — Manejo do diabetes mellitus tipo 2",
         "url": "https://diretriz.diabetes.org.br/manejo-do-diabetes-mellitus-tipo-2/",
-        "checkedOn": "2026-12-05"
+        "checkedOn": "2026-12-05",
+        "format": "clinical-vignette"
       }
     },
     {
@@ -478,37 +480,38 @@
     },
     {
       "id": "diabetes-mellitus:q009",
-      "stem": "Pessoa com diabetes em uso de empagliflozina apresenta náuseas, dor abdominal, taquipneia e cetonemia, com glicemia de 184 mg/dL. Qual hipótese deve ser priorizada?",
+      "stem": "Um homem de 58 anos com diabetes tipo 2, em uso de empagliflozina, chega ao pronto atendimento com dor abdominal, náuseas e respiração profunda. Há dois dias ingere pouco devido a uma gastroenterite. A glicemia é 184 mg/dL, o pH venoso é 7,24, o bicarbonato é 13 mEq/L e o beta-hidroxibutirato é 4,8 mmol/L. Não relata consumo recente de álcool.\n\nQual diagnóstico explica melhor o conjunto de achados?",
       "options": [
-        "Hipoglicemia grave",
-        "Cetoacidose diabética euglicêmica associada ao iSGLT2",
-        "Efeito gastrointestinal benigno sem necessidade de avaliação",
-        "Estado hiperosmolar típico"
+        "Cetose de jejum isolada, sem descompensação diabética.",
+        "Cetoacidose diabética euglicêmica associada ao inibidor de SGLT2.",
+        "Estado hiperglicêmico hiperosmolar sem cetoacidose.",
+        "Acidose por perda gastrointestinal de bicarbonato como explicação única."
       ],
       "answer": 1,
-      "explanation": "A CAD associada a iSGLT2 pode ocorrer sem hiperglicemia acentuada. Suspender o fármaco e conduzir como emergência com avaliação de acidose, cetonas, volume e eletrólitos.",
+      "explanation": "História de diabetes, cetonemia acima de 3 mmol/L e acidose sustentam cetoacidose mesmo com glicemia abaixo de 200 mg/dL; iSGLT2 e baixa ingestão são pistas.",
       "difficulty": "Difícil",
       "review": "editorial",
       "editorial": {
-        "stem": "Pessoa com diabetes em uso de empagliflozina apresenta náuseas, dor abdominal, taquipneia e cetonemia, com glicemia de 184 mg/dL. Qual hipótese deve ser priorizada?",
+        "stem": "Um homem de 58 anos com diabetes tipo 2, em uso de empagliflozina, chega ao pronto atendimento com dor abdominal, náuseas e respiração profunda. Há dois dias ingere pouco devido a uma gastroenterite. A glicemia é 184 mg/dL, o pH venoso é 7,24, o bicarbonato é 13 mEq/L e o beta-hidroxibutirato é 4,8 mmol/L. Não relata consumo recente de álcool.\n\nQual diagnóstico explica melhor o conjunto de achados?",
         "options": [
-          "Hipoglicemia grave",
-          "Cetoacidose diabética euglicêmica associada ao iSGLT2",
-          "Efeito gastrointestinal benigno sem necessidade de avaliação",
-          "Estado hiperosmolar típico"
+          "Cetose de jejum isolada, sem descompensação diabética.",
+          "Cetoacidose diabética euglicêmica associada ao inibidor de SGLT2.",
+          "Estado hiperglicêmico hiperosmolar sem cetoacidose.",
+          "Acidose por perda gastrointestinal de bicarbonato como explicação única."
         ],
         "answer": 1,
         "level": "Difícil",
         "why": [
-          "Glicemia de 184 mg/dL não documenta hipoglicemia e não explica a cetonemia por essa hipótese.",
-          "Os sintomas e a cetonemia sob iSGLT2 levantam cetoacidose euglicêmica; é preciso pesquisar acidose sem aguardar hiperglicemia acentuada.",
-          "Taquipneia e cetonemia são sinais que exigem avaliação e não devem ser atribuídos a intolerância gastrointestinal benigna.",
-          "O estado hiperosmolar típico exige glicemia e osmolalidade muito mais altas, sem cetose relevante isolada."
+          "A baixa ingestão pode precipitar cetonemia, mas cetonemia acentuada e acidemia no diabetes sob iSGLT2 favorecem descompensação diabética, não jejum isolado.",
+          "História de diabetes, cetonemia acima de 3 mmol/L e acidose sustentam cetoacidose mesmo com glicemia abaixo de 200 mg/dL; iSGLT2 e baixa ingestão são pistas.",
+          "O estado hiperosmolar costuma cursar com hiperglicemia muito mais intensa e hiperosmolalidade, sem a cetose e a acidose pronunciadas descritas neste caso.",
+          "Diarreia pode causar perda de bicarbonato, mas esse mecanismo isolado não explica a elevação importante de beta-hidroxibutirato no contexto apresentado."
         ],
-        "key": "A CAD associada a iSGLT2 pode ocorrer sem hiperglicemia acentuada. Suspender o fármaco e conduzir como emergência com avaliação de acidose, cetonas, volume e eletrólitos.",
+        "key": "Em quem usa iSGLT2, glicemia pouco elevada não exclui cetoacidose se houver cetonemia e acidose.",
         "ref": "ADA e sociedades parceiras — Consenso sobre crises hiperglicêmicas em adultos (2024)",
         "url": "https://doi.org/10.2337/dci24-0032",
-        "checkedOn": "2026-12-05"
+        "checkedOn": "2026-12-05",
+        "format": "clinical-vignette"
       }
     },
     {
