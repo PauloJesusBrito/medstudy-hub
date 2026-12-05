@@ -19,6 +19,7 @@ function offlinePreviewUrl(file) {
 }
 
 function offlineAreaPath(area, specialty) {
+  setPortableView('library');
   const allAreas = offlineGroups.flatMap(group => group.areas);
   const row = allAreas.find(entry => entry.name === area);
   const chaptersHere = listTopics32(area, specialty);
@@ -52,17 +53,91 @@ function offlineAreaPath(area, specialty) {
 library=function(area='',specialty=''){offlineAreaPath(area,specialty)};
 const offlineChapter=show;
 show=function(i){
+  setPortableView('library');
   offlineChapter(i);
   if(!topicRecords[i])return;
   const quiz=document.getElementById('quiz'+i);
   if(quiz)quiz.hidden=true;
   content.querySelector('.chapter-toc a[href="#quiz'+i+'"]')?.remove();
 };
+function setPortableView(view) {
+  document.querySelectorAll('.main-nav [data-view]').forEach(link=>{
+    if (link.dataset.view === view) link.setAttribute('aria-current','page');
+    else link.removeAttribute('aria-current');
+  });
+}
+
+const offlineBank=bank;
+bank=function(preset){
+  setPortableView('bank');
+  const result=offlineBank(preset);
+  content.querySelector('h2')?.insertAdjacentHTML('afterend',`<p><button class="action" onclick="showOfflineCatalog(-1,true)">Consultar provas do Drive</button> <button class="action" onclick="bank('erros')">Meus erros</button></p>`);
+  return result;
+};
+
+function showPortableDashboard() {
+  current=-1;
+  setPortableView('dashboard');
+  const featured=topicRecords.findIndex(topic=>topic.id==='derrame-pleural');
+  const studied=Object.values(readState).filter(Boolean).length;
+  const answered=Object.values(quizState);
+  const score=answered.length ? Math.round(100*answered.filter(answer=>answer.correct).length/answered.length)+'%' : '—';
+  content.innerHTML=`<div class="portable-dashboard">
+    <section class="home-intro">
+      <div>
+        <p class="eyebrow">Biblioteca médica digital</p>
+        <h1>O seu caderno de medicina.</h1>
+        <p class="lede">Estude por especialidade, pratique com questões comentadas e confira as fontes de cada capítulo.</p>
+        <div class="actions">
+          <button class="button" onclick="library()">Explorar áreas de estudo</button>
+          <button class="button secondary" onclick="bank()">Abrir banco de questões</button>
+        </div>
+      </div>
+      <aside class="featured">
+        <p class="eyebrow">Pneumologia · Capítulo em destaque</p>
+        <h2>Derrame pleural</h2>
+        <p>Interpretação do líquido pleural, investigação etiológica e raciocínio clínico.</p>
+        <div class="featured-stats"><span><strong>${topics[featured][3].length}</strong> questões</span><span><strong>${1+(topicRecords[featured].additionalCases?.length??0)}</strong> casos</span></div>
+        <a href="#derrame-pleural" onclick="openStudy32(${featured});return false">Abrir capítulo <span aria-hidden="true">→</span></a>
+      </aside>
+    </section>
+    <dl class="catalog-summary">
+      <div><dt>Capítulos</dt><dd>${portableReport.chapters}</dd></div>
+      <div><dt>Questões</dt><dd>${portableReport.questions}</dd></div>
+      <div><dt>Casos clínicos</dt><dd>${portableReport.cases}</dd></div>
+    </dl>
+    <section class="section">
+      <div class="section-heading"><h2>Seu progresso</h2><span>${storage4.failed()?'Armazenamento indisponível':'Salvo neste navegador'}</span></div>
+      <div class="progress-summary">
+        <div><strong>${studied}/${portableReport.chapters}</strong><span>capítulos estudados</span></div>
+        <div><strong>${answered.length}</strong><span>questões respondidas</span></div>
+        <div><strong>${score}</strong><span>acertos na última resposta</span></div>
+      </div>
+    </section>
+    <section class="backup-panel">
+      <h2>Backup do progresso</h2>
+      <p>Transfira seu progresso da edição anterior ou entre navegadores.</p>
+      <div class="actions">
+        <button class="button secondary" onclick="exportBackup()">Exportar backup</button>
+        <label class="button secondary file-label">Selecionar backup<input type="file" accept=".json,application/json" onchange="importBackup(this.files[0])"/></label>
+      </div>
+    </section>
+    <section class="section">
+      <h2>Ferramentas de estudo</h2>
+      <div class="actions">
+        <button class="button secondary" onclick="stats3()">Desempenho</button>
+        <button class="button secondary" onclick="showCases()">Casos clínicos</button>
+        <button class="button secondary" onclick="showCards()">Flashcards</button>
+        <button class="button secondary" onclick="showTopicManager()">Novo tema</button>
+      </div>
+    </section>
+  </div>`;
+}
+
 const offlineDashboard=showPage;
 showPage=function(page){
-  offlineDashboard(page);
-  const label=content.querySelector('.kicker');
-  if(label)label.textContent='MedStudy Hub · edição offline';
+  if (page==='dashboard') showPortableDashboard();
+  else offlineDashboard(page);
 };
 function showOfflineCatalog(index=-1, practice=false){
   const params=new URLSearchParams(location.search);
@@ -70,6 +145,7 @@ function showOfflineCatalog(index=-1, practice=false){
   if (index < 0 && directCatalog) index=offlineCatalog.findIndex(group=>group.id===params.get('colecao'));
   practice=practice || (directCatalog && params.get('tipo')==='questoes') || offlineCatalog[index]?.specialty==='Questões e provas';
   const available=offlineCatalog.filter(group=>(group.specialty==='Questões e provas')===practice);
+  setPortableView(practice?'bank':'science');
   current=-1;
   const count=available.reduce((sum,group)=>sum+group.files.length,0);
   content.innerHTML='<h2>'+(practice?'Provas e questões do Drive':'Acervo de referência')+'</h2><p class="subtitle">'+available.length+' coleções · '+count.toLocaleString('pt-BR')+' arquivos catalogados. A prévia usa o arquivo original do Drive e depende de conexão e das permissões da sua conta.</p><form id="offlineCatalogForm" class="toolbox"><label for="offlineCollection">Coleção</label><select class="field" id="offlineCollection"><option value="">Todas as coleções</option>'+available.map(group=>'<option value="'+offlineCatalog.indexOf(group)+'">'+esc(group.title)+'</option>').join('')+'</select><label for="offlineTerm">Título ou subpasta</label><input id="offlineTerm" class="field" type="search"><button class="action primary">Buscar materiais</button></form><div id="offlineMaterialPreview"></div><div id="offlineCatalogResults"></div>';
@@ -115,6 +191,7 @@ function showOfflineCatalog(index=-1, practice=false){
 }
 const offlineScience=showScienceRegistry;
 showScienceRegistry=function(selectedIndex=null){
+  setPortableView('science');
   offlineScience(selectedIndex);
   content.querySelector('h2')?.insertAdjacentHTML('afterend','<p><button class="action" onclick="showOfflineCatalog()">Consultar acervo do Drive</button></p>');
 };
@@ -150,7 +227,8 @@ function openPortableRoute(){
     const index=idx(parts[1]);
     if(index>=0){openStudy32(index);return;}
   }
-  library();
+  if(parts[0]==='biblioteca'){library();return;}
+  showPage('dashboard');
 }
 openPortableRoute();
 document.getElementById('offlineStartup')?.remove();
