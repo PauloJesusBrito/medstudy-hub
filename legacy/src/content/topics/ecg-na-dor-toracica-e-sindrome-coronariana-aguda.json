@@ -126,104 +126,110 @@
   "questions": [
     {
       "id": "ecg-na-dor-toracica-e-sindrome-coronariana-aguda:q001",
-      "stem": "ECG inicial normal exclui SCA?",
+      "stem": "Um homem de 53 anos, tabagista e com diabetes, chega com aperto retroesternal desencadeado ao subir escadas, associado a sudorese. A dor persiste dez minutos após a triagem. O primeiro ECG não mostra alterações isquêmicas e a primeira troponina de alta sensibilidade, colhida pouco depois do início da dor, não está elevada.\n\nQual é o próximo passo mais apropriado na avaliação da síndrome coronariana aguda?",
       "options": [
-        "Sim",
-        "Não",
-        "Sim, se paciente jovem",
-        "Sim, se sem febre"
+        "Encerrar a investigação por causa do ECG inicial sem alterações",
+        "Reavaliar clinicamente e obter ECG e troponinas seriados conforme o protocolo",
+        "Solicitar teste de esforço enquanto persiste a dor",
+        "Classificar como dor musculoesquelética pela primeira troponina negativa"
       ],
       "answer": 1,
-      "explanation": "Repetir ECG e troponina conforme probabilidade.",
+      "explanation": "A probabilidade clínica segue relevante e a coleta foi precoce. Repetir ECG quando indicado e seguir a via validada de troponina de alta sensibilidade reduz o risco de perder isquemia dinâmica.",
       "difficulty": "Fácil",
       "review": "editorial",
       "editorial": {
         "level": "Fácil",
-        "stem": "ECG inicial normal exclui SCA?",
+        "stem": "Um homem de 53 anos, tabagista e com diabetes, chega com aperto retroesternal desencadeado ao subir escadas, associado a sudorese. A dor persiste dez minutos após a triagem. O primeiro ECG não mostra alterações isquêmicas e a primeira troponina de alta sensibilidade, colhida pouco depois do início da dor, não está elevada.\n\nQual é o próximo passo mais apropriado na avaliação da síndrome coronariana aguda?",
         "options": [
-          "Sim",
-          "Não",
-          "Sim, se paciente jovem",
-          "Sim, se sem febre"
+          "Encerrar a investigação por causa do ECG inicial sem alterações",
+          "Reavaliar clinicamente e obter ECG e troponinas seriados conforme o protocolo",
+          "Solicitar teste de esforço enquanto persiste a dor",
+          "Classificar como dor musculoesquelética pela primeira troponina negativa"
         ],
         "answer": 1,
         "why": [
-          "Pode haver SCA sem alterações iniciais.",
-          "Repetir ECG e troponina conforme probabilidade.",
-          "Idade não exclui.",
-          "Febre não define SCA."
+          "Um traçado inicial sem alterações pode ocorrer em síndrome coronariana aguda. Sintomas típicos e persistentes exigem reavaliação e exames seriados, não encerramento da investigação.",
+          "A probabilidade clínica segue relevante e a coleta foi precoce. Repetir ECG quando indicado e seguir a via validada de troponina de alta sensibilidade reduz o risco de perder isquemia dinâmica.",
+          "Teste de esforço não é o primeiro passo enquanto há dor em curso e possibilidade de síndrome coronariana aguda. Primeiro, é preciso esclarecer a suspeita aguda e a estabilidade.",
+          "Uma troponina precoce negativa não identifica a origem da dor nem permite chamá-la de musculoesquelética. O enunciado ainda traz esforço, sudorese e fatores de risco que favorecem a investigação cardíaca."
         ],
-        "key": "ECG normal não exclui SCA.",
-        "ref": "ACC/AHA 2025 — Acute Coronary Syndromes",
-        "url": "https://professional.heart.org/en/science-news/2025-guideline-for-the-management-of-patients-with"
+        "key": "Um ECG inicial normal e uma troponina precoce negativa não encerram a avaliação de dor sugestiva.",
+        "ref": "AHA/ACC 2021: avaliação da dor torácica",
+        "url": "https://doi.org/10.1161/CIR.0000000000001029",
+        "format": "clinical-vignette",
+        "checkedOn": "2026-12-05"
       }
     },
     {
       "id": "ecg-na-dor-toracica-e-sindrome-coronariana-aguda:q002",
-      "stem": "Troponina elevada isoladamente indica necessariamente infarto tipo 1?",
+      "stem": "Uma mulher de 70 anos está internada por sepse de foco pulmonar. A troponina de alta sensibilidade sobe de 24 para 86 ng/L e depois cai; o percentil 99 do ensaio é 14 ng/L. Não houve sintomas isquêmicos, mudanças isquêmicas no ECG nem alteração segmentar nova no ecocardiograma.\n\nComo interpretar o biomarcador com os dados apresentados?",
       "options": [
-        "Sim",
-        "Não, é necessária interpretação clínica e de isquemia",
-        "Somente se mulher",
-        "Sempre indica TEP"
+        "Infarto tipo 1 confirmado pela variação da troponina",
+        "Lesão miocárdica aguda, sem evidência suficiente de infarto",
+        "Infarto tipo 2 confirmado pela presença de sepse",
+        "Elevação crônica estável, sem característica de lesão aguda"
       ],
       "answer": 1,
-      "explanation": "Definição de infarto exige evidência de isquemia.",
+      "explanation": "A elevação com mudança temporal caracteriza lesão miocárdica aguda. Sem evidência clínica, eletrocardiográfica ou por imagem de isquemia, os dados não sustentam diagnóstico de infarto.",
       "difficulty": "Médio",
       "review": "editorial",
       "editorial": {
         "level": "Médio",
-        "stem": "Troponina elevada isoladamente indica necessariamente infarto tipo 1?",
+        "stem": "Uma mulher de 70 anos está internada por sepse de foco pulmonar. A troponina de alta sensibilidade sobe de 24 para 86 ng/L e depois cai; o percentil 99 do ensaio é 14 ng/L. Não houve sintomas isquêmicos, mudanças isquêmicas no ECG nem alteração segmentar nova no ecocardiograma.\n\nComo interpretar o biomarcador com os dados apresentados?",
         "options": [
-          "Sim",
-          "Não, é necessária interpretação clínica e de isquemia",
-          "Somente se mulher",
-          "Sempre indica TEP"
+          "Infarto tipo 1 confirmado pela variação da troponina",
+          "Lesão miocárdica aguda, sem evidência suficiente de infarto",
+          "Infarto tipo 2 confirmado pela presença de sepse",
+          "Elevação crônica estável, sem característica de lesão aguda"
         ],
         "answer": 1,
         "why": [
-          "Há outras causas de lesão miocárdica.",
-          "Definição de infarto exige evidência de isquemia.",
-          "Sexo não determina etiologia.",
-          "TEP é apenas um diferencial."
+          "Variação da troponina identifica lesão aguda quando há valor acima do percentil 99. Não prova evento aterotrombótico nem substitui a demonstração de isquemia.",
+          "A elevação com mudança temporal caracteriza lesão miocárdica aguda. Sem evidência clínica, eletrocardiográfica ou por imagem de isquemia, os dados não sustentam diagnóstico de infarto.",
+          "Sepse pode causar desequilíbrio entre oferta e demanda, mas infarto tipo 2 ainda exige evidência de isquemia. A doença sistêmica, isoladamente, não satisfaz esse critério.",
+          "Elevação crônica costuma ter pouca variação seriada. A ascensão e a queda claras neste cenário favorecem lesão aguda e não uma elevação crônica estável."
         ],
-        "key": "Distinguir lesão de infarto.",
-        "ref": "ACC/AHA 2025 — Acute Coronary Syndromes",
-        "url": "https://professional.heart.org/en/science-news/2025-guideline-for-the-management-of-patients-with"
+        "key": "Infarto requer lesão miocárdica aguda mais evidência de isquemia; troponina dinâmica não basta.",
+        "ref": "Quarta definição universal de infarto do miocárdio",
+        "url": "https://doi.org/10.1093/eurheartj/ehy462",
+        "format": "clinical-vignette",
+        "checkedOn": "2026-12-05"
       }
     },
     {
       "id": "ecg-na-dor-toracica-e-sindrome-coronariana-aguda:q003",
-      "stem": "Dor típica e ECG compatível com STEMI. Qual conduta?",
+      "stem": "Um homem de 61 anos tem dor torácica opressiva com náuseas há 50 minutos. O ECG mostra supradesnivelamento diagnóstico de ST nas derivações inferiores, com alterações recíprocas. A dor persiste, a pressão está estável e a equipe tem acesso a uma rede organizada de reperfusão. O resultado da primeira troponina ainda não saiu.\n\nQual conduta não deve ser adiada?",
       "options": [
-        "Aguardar troponina para acionar reperfusão",
-        "Acionar estratégia de reperfusão urgente",
-        "Alta se dor melhorar",
-        "Somente RX"
+        "Aguardar troponina positiva para comunicar o caso",
+        "Acionar imediatamente a estratégia de reperfusão da rede",
+        "Manter observação até a dor ceder e repetir ECG somente depois",
+        "Solicitar teste funcional antes de discutir cateterismo"
       ],
       "answer": 1,
-      "explanation": "O contexto e ECG justificam reperfusão urgente.",
+      "explanation": "Os sintomas e o padrão do ECG sustentam infarto com supradesnivelamento. Ativar a rede prontamente permite escolher a modalidade de reperfusão apropriada ao tempo, ao serviço e às contraindicações.",
       "difficulty": "Difícil",
       "review": "editorial",
       "editorial": {
         "level": "Difícil",
-        "stem": "Dor típica e ECG compatível com STEMI. Qual conduta?",
+        "stem": "Um homem de 61 anos tem dor torácica opressiva com náuseas há 50 minutos. O ECG mostra supradesnivelamento diagnóstico de ST nas derivações inferiores, com alterações recíprocas. A dor persiste, a pressão está estável e a equipe tem acesso a uma rede organizada de reperfusão. O resultado da primeira troponina ainda não saiu.\n\nQual conduta não deve ser adiada?",
         "options": [
-          "Aguardar troponina para acionar reperfusão",
-          "Acionar estratégia de reperfusão urgente",
-          "Alta se dor melhorar",
-          "Somente RX"
+          "Aguardar troponina positiva para comunicar o caso",
+          "Acionar imediatamente a estratégia de reperfusão da rede",
+          "Manter observação até a dor ceder e repetir ECG somente depois",
+          "Solicitar teste funcional antes de discutir cateterismo"
         ],
         "answer": 1,
         "why": [
-          "A espera pode atrasar tratamento.",
-          "O contexto e ECG justificam reperfusão urgente.",
-          "Melhora não exclui oclusão.",
-          "Não resolve a emergência."
+          "A primeira troponina pode estar negativa no início. Em quadro clínico e eletrocardiográfico diagnóstico, esperar confirmação laboratorial pode atrasar reperfusão sem resolver incerteza relevante.",
+          "Os sintomas e o padrão do ECG sustentam infarto com supradesnivelamento. Ativar a rede prontamente permite escolher a modalidade de reperfusão apropriada ao tempo, ao serviço e às contraindicações.",
+          "Melhora espontânea de dor não elimina a necessidade de resposta urgente. Neste caso, há sintomas persistentes e alterações diagnósticas, não uma apresentação de baixo risco para simples observação.",
+          "Um exame funcional não acrescenta a informação necessária antes de reperfundir neste contexto. O ECG já fornece evidência suficiente para acionar a estratégia sem esperar provocação de isquemia."
         ],
-        "key": "Tempo é miocárdio.",
-        "ref": "ACC/AHA 2025 — Acute Coronary Syndromes",
-        "url": "https://professional.heart.org/en/science-news/2025-guideline-for-the-management-of-patients-with"
+        "key": "Em infarto com supra inequívoco, ativar reperfusão sem aguardar troponina.",
+        "ref": "ACC/AHA 2025: síndromes coronarianas agudas",
+        "url": "https://doi.org/10.1161/CIR.0000000000001309",
+        "format": "clinical-vignette",
+        "checkedOn": "2026-12-05"
       }
     }
   ],

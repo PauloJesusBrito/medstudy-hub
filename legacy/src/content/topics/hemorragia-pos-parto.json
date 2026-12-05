@@ -118,104 +118,110 @@
   "questions": [
     {
       "id": "hemorragia-pos-parto:q001",
-      "stem": "Qual dos quatro Ts corresponde à atonia?",
+      "stem": "Vinte e cinco minutos após parto vaginal gemelar, a equipe mede 650 mL de sangramento, com perda contínua. A placenta e as membranas parecem completas. O útero está aumentado e muito flácido à palpação, e o sangramento diminui temporariamente quando a equipe inicia massagem uterina, enquanto realiza as medidas de estabilização.\n\nQual mecanismo dos quatro Ts é mais provável neste momento?",
       "options": [
-        "Trauma",
-        "Tone",
-        "Tissue",
-        "Thrombin"
+        "Trauma do trato genital como causa predominante",
+        "Tônus inadequado por atonia uterina",
+        "Tecido placentário retido como primeira hipótese",
+        "Trombina, por coagulopatia predominante"
       ],
       "answer": 1,
-      "explanation": "Alteração do tônus uterino.",
+      "explanation": "A sobredistensão por gestação gemelar, a flacidez uterina e a redução transitória da perda com massagem favorecem atonia. Isso orienta medidas imediatas sem excluir causas simultâneas.",
       "difficulty": "Fácil",
       "review": "editorial",
       "editorial": {
         "level": "Fácil",
-        "stem": "Qual dos quatro Ts corresponde à atonia?",
+        "stem": "Vinte e cinco minutos após parto vaginal gemelar, a equipe mede 650 mL de sangramento, com perda contínua. A placenta e as membranas parecem completas. O útero está aumentado e muito flácido à palpação, e o sangramento diminui temporariamente quando a equipe inicia massagem uterina, enquanto realiza as medidas de estabilização.\n\nQual mecanismo dos quatro Ts é mais provável neste momento?",
         "options": [
-          "Trauma",
-          "Tone",
-          "Tissue",
-          "Thrombin"
+          "Trauma do trato genital como causa predominante",
+          "Tônus inadequado por atonia uterina",
+          "Tecido placentário retido como primeira hipótese",
+          "Trombina, por coagulopatia predominante"
         ],
         "answer": 1,
         "why": [
-          "Lesão de tecidos.",
-          "Alteração do tônus uterino.",
-          "Retenção placentária.",
-          "Coagulopatia."
+          "Lacerações podem coexistir e precisam ser inspecionadas durante a resposta. No entanto, o útero flácido que responde à massagem favorece disfunção de tônus como mecanismo predominante.",
+          "A sobredistensão por gestação gemelar, a flacidez uterina e a redução transitória da perda com massagem favorecem atonia. Isso orienta medidas imediatas sem excluir causas simultâneas.",
+          "Retenção placentária pode impedir contração eficaz, mas placenta aparentemente completa e resposta à massagem favorecem atonia neste cenário. Persistência do sangramento exige reavaliar tecido também.",
+          "Coagulopatia é possível em sangramento grave, particularmente se houver sangramento difuso. O enunciado não oferece esses sinais e descreve achados locais de falha de contração uterina."
         ],
-        "key": "Atonia é alteração de tônus.",
-        "ref": "OMS/FIGO/ICM — Hemorragia pós-parto (2025)",
-        "url": "https://www.who.int/publications/i/item/9789240115637/"
+        "key": "Os quatro Ts orientam a busca da causa; mais de um mecanismo pode coexistir.",
+        "ref": "OMS/FIGO/ICM 2025: recomendações para hemorragia pós-parto",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK619233/",
+        "format": "clinical-vignette",
+        "checkedOn": "2026-12-05"
       }
     },
     {
       "id": "hemorragia-pos-parto:q002",
-      "stem": "Qual medicamento é antifibrinolítico empregado precocemente na HPP?",
+      "stem": "Quarenta minutos após o nascimento, uma puérpera apresenta hemorragia confirmada. Enquanto a equipe faz reposição, administra oxitocina e investiga a origem da perda, ela solicita o adjuvante que atua sobre a fibrinólise. Ainda não se completaram três horas do nascimento e não foi identificada contraindicação ao antifibrinolítico.\n\nQual fármaco deve ser considerado precocemente com esse objetivo?",
       "options": [
-        "Ocitocina",
-        "Ácido tranexâmico",
-        "Metformina",
-        "Furosemida"
+        "Ocitocina intravenosa",
+        "Ácido tranexâmico intravenoso",
+        "Misoprostol por via apropriada",
+        "Metilergometrina por via apropriada"
       ],
       "answer": 1,
-      "explanation": "Reduz fibrinólise; integra resposta precoce.",
+      "explanation": "O ácido tranexâmico reduz a fibrinólise. Na hemorragia pós-parto, é adjuvante à resposta padrão quando administrado precocemente, dentro de três horas do nascimento, sem substituir o controle da causa.",
       "difficulty": "Médio",
       "review": "editorial",
       "editorial": {
         "level": "Médio",
-        "stem": "Qual medicamento é antifibrinolítico empregado precocemente na HPP?",
+        "stem": "Quarenta minutos após o nascimento, uma puérpera apresenta hemorragia confirmada. Enquanto a equipe faz reposição, administra oxitocina e investiga a origem da perda, ela solicita o adjuvante que atua sobre a fibrinólise. Ainda não se completaram três horas do nascimento e não foi identificada contraindicação ao antifibrinolítico.\n\nQual fármaco deve ser considerado precocemente com esse objetivo?",
         "options": [
-          "Ocitocina",
-          "Ácido tranexâmico",
-          "Metformina",
-          "Furosemida"
+          "Ocitocina intravenosa",
+          "Ácido tranexâmico intravenoso",
+          "Misoprostol por via apropriada",
+          "Metilergometrina por via apropriada"
         ],
         "answer": 1,
         "why": [
-          "É uterotônico.",
-          "Reduz fibrinólise; integra resposta precoce.",
-          "Não trata HPP.",
-          "Não é agente hemostático."
+          "A ocitocina promove contração uterina e integra a resposta, mas não inibe a fibrinólise. Sua administração não substitui o adjuvante solicitado na pergunta.",
+          "O ácido tranexâmico reduz a fibrinólise. Na hemorragia pós-parto, é adjuvante à resposta padrão quando administrado precocemente, dentro de três horas do nascimento, sem substituir o controle da causa.",
+          "O misoprostol é um uterotônico que pode ser útil em cenários definidos pelo protocolo. Seu efeito sobre a contração não é o mecanismo antifibrinolítico solicitado.",
+          "A metilergometrina também é uterotônico e tem contraindicações que devem ser consideradas. Ela não estabiliza o coágulo por inibição da fibrinólise e não ocupa o papel do tranexâmico."
         ],
-        "key": "TXA é adjuvante ao controle da causa.",
-        "ref": "OMS/FIGO/ICM — Hemorragia pós-parto (2025)",
-        "url": "https://www.who.int/publications/i/item/9789240115637/"
+        "key": "Tranexâmico é adjuvante hemostático. Uterotônicos e controle da origem do sangramento continuam necessários.",
+        "ref": "OMS/FIGO/ICM 2025: recomendações para hemorragia pós-parto",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK619233/",
+        "format": "clinical-vignette",
+        "checkedOn": "2026-12-05"
       }
     },
     {
       "id": "hemorragia-pos-parto:q003",
-      "stem": "Sangramento intenso com útero firme. O que investigar prontamente?",
+      "stem": "Após parto vaginal instrumentado, uma paciente mantém sangramento vermelho vivo apesar de contração uterina adequada e de o fundo uterino estar firme após as medidas iniciais. A placenta está aparentemente íntegra. A equipe mantém acesso venoso, monitorização e tratamento da hemorragia, mas ainda não identificou a origem da perda.\n\nQual ação ajuda mais a localizar e tratar a causa provável?",
       "options": [
-        "Apenas atonia",
-        "Trauma genital e outras causas",
-        "Somente glicemia",
-        "Alta imediata"
+        "Intensificar uterotônicos como única estratégia, sem nova inspeção",
+        "Examinar prontamente o trato genital e tratar uma eventual laceração",
+        "Fazer exploração uterina como primeira medida unicamente pela perda contínua",
+        "Adiar exame de fonte até o resultado do coagulograma"
       ],
       "answer": 1,
-      "explanation": "Examinar lacerações, tecido e coagulopatia.",
+      "explanation": "Útero firme com hemorragia persistente e parto instrumentado torna trauma genital uma hipótese importante. A inspeção dirigida permite identificar laceração e encaminhar reparo sem interromper a estabilização.",
       "difficulty": "Avançado",
       "review": "editorial",
       "editorial": {
         "level": "Avançado",
-        "stem": "Sangramento intenso com útero firme. O que investigar prontamente?",
+        "stem": "Após parto vaginal instrumentado, uma paciente mantém sangramento vermelho vivo apesar de contração uterina adequada e de o fundo uterino estar firme após as medidas iniciais. A placenta está aparentemente íntegra. A equipe mantém acesso venoso, monitorização e tratamento da hemorragia, mas ainda não identificou a origem da perda.\n\nQual ação ajuda mais a localizar e tratar a causa provável?",
         "options": [
-          "Apenas atonia",
-          "Trauma genital e outras causas",
-          "Somente glicemia",
-          "Alta imediata"
+          "Intensificar uterotônicos como única estratégia, sem nova inspeção",
+          "Examinar prontamente o trato genital e tratar uma eventual laceração",
+          "Fazer exploração uterina como primeira medida unicamente pela perda contínua",
+          "Adiar exame de fonte até o resultado do coagulograma"
         ],
         "answer": 1,
         "why": [
-          "Útero firme torna atonia menos provável como causa única.",
-          "Examinar lacerações, tecido e coagulopatia.",
-          "Não explica sangramento.",
-          "Hemorragia exige resposta urgente."
+          "Uterotônicos são importantes quando o problema é tônus. Repeti-los como única estratégia diante de útero firme pode atrasar a identificação de trauma associado ao parto instrumentado.",
+          "Útero firme com hemorragia persistente e parto instrumentado torna trauma genital uma hipótese importante. A inspeção dirigida permite identificar laceração e encaminhar reparo sem interromper a estabilização.",
+          "Retenção continua no diferencial se houver sinais compatíveis, mas a placenta parece íntegra. A perda contínua, por si só, não torna a exploração a primeira medida diagnóstica mais dirigida neste caso.",
+          "Coagulograma pode orientar correção hemostática, mas não localiza laceração. Encaminhar a investigação anatômica em paralelo reduz atraso no tratamento da fonte."
         ],
-        "key": "Quatro Ts guiam diagnóstico.",
-        "ref": "OMS/FIGO/ICM — Hemorragia pós-parto (2025)",
-        "url": "https://www.who.int/publications/i/item/9789240115637/"
+        "key": "Sangramento persistente com útero firme pede investigação ativa de causas diferentes da atonia.",
+        "ref": "OMS/FIGO/ICM 2025: recomendações para hemorragia pós-parto",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK619233/",
+        "format": "clinical-vignette",
+        "checkedOn": "2026-12-05"
       }
     }
   ],

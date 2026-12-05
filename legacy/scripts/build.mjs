@@ -26,7 +26,28 @@ for(const [index,t] of topics.entries()){
   assert(Array.isArray(t.drugs)&&t.drugs.every(d=>Array.isArray(d)&&d.length===5&&d.every(x=>typeof x==='string')),`Tabela farmacológica inválida: ${t.id}`);
   assert(Array.isArray(t.references)&&t.references.length&&t.references.every(r=>text(r.title)&&url(r.url)),`Referências inválidas: ${t.id}`);
   assert(Array.isArray(t.questions),`Lista de questões inválida: ${t.id}`);
-  for(const q of t.questions){unique(q.id);assert(q.id.startsWith(t.id+':q')&&text(q.stem)&&q.options?.length===4&&q.options.every(text)&&new Set(q.options).size===4&&Number.isInteger(q.answer)&&q.answer>=0&&q.answer<4&&text(q.explanation)&&difficulty.includes(q.difficulty),`Questão inválida: ${q.id}`);assert(['legacy','editorial'].includes(q.review),`Status inválido: ${q.id}`);if(q.review==='editorial'){const e=q.editorial;assert(e&&e.answer===q.answer&&JSON.stringify(e.options)===JSON.stringify(q.options)&&e.why?.length===4&&e.why.every(text)&&text(e.key)&&text(e.ref)&&url(e.url),`Justificativa incompleta: ${q.id}`)}else assert(!q.editorial,`Status editorial inconsistente: ${q.id}`)}
+  for (const q of t.questions) {
+    unique(q.id);
+    assert(q.id.startsWith(t.id+':q') && text(q.stem) && q.options?.length === 4 && q.options.every(text) &&
+      new Set(q.options).size === 4 && Number.isInteger(q.answer) && q.answer >= 0 && q.answer < 4 &&
+      text(q.explanation) && difficulty.includes(q.difficulty), `Questão inválida: ${q.id}`);
+    assert(['legacy','editorial'].includes(q.review), `Status inválido: ${q.id}`);
+    if (q.review === 'editorial') {
+      const e = q.editorial;
+      assert(e && e.answer === q.answer && JSON.stringify(e.options) === JSON.stringify(q.options) &&
+        e.why?.length === 4 && e.why.every(text) && text(e.key) && text(e.ref) && url(e.url), `Justificativa incompleta: ${q.id}`);
+      assert(e.format === undefined || e.format === 'clinical-vignette', `Formato editorial inválido: ${q.id}`);
+      if (e.format === 'clinical-vignette') {
+        const paragraphs = q.stem.trim().split(/\n\s*\n/u);
+        const words = value => value.trim().split(/\s+/u).length;
+        assert(paragraphs.length >= 2 && words(paragraphs[0]) >= 30 && paragraphs.at(-1).endsWith('?') &&
+          e.stem === q.stem && e.level === q.difficulty && q.explanation === e.why[q.answer] &&
+          new Set(e.why.map(reason => reason.trim().toLowerCase())).size === 4 &&
+          e.why.every(reason => words(reason) >= 17) && /^\d{4}-\d{2}-\d{2}$/.test(e.checkedOn ?? ''),
+          `Vinheta ou justificativas abaixo do padrão editorial: ${q.id}`);
+      }
+    } else assert(!q.editorial, `Status editorial inconsistente: ${q.id}`);
+  }
   assert(Array.isArray(t.flashcards),`Flashcards inválidos: ${t.id}`);for(const f of t.flashcards){unique(f.id);assert(f.id.startsWith(t.id+':f')&&text(f.question)&&text(f.answer),`Flashcard inválido: ${f.id}`)}
   assert(t.case === null || validCase(t.case), `Caso clínico inválido: ${t.id}`);
   assert(t.additionalCases === undefined || (Array.isArray(t.additionalCases) && t.additionalCases.every(validCase)),

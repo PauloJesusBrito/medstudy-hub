@@ -110,6 +110,7 @@ th { background: var(--light-green); }
 .practice-panel { margin-top: 1.3rem; max-width: 52rem; padding: clamp(.95rem, 3vw, 1.7rem); }
 .single-filter { max-width: 20rem; }
 .answers { min-width: 0; margin: .8rem 0 1rem; }
+.question-stem { white-space: pre-line; }
 .answers legend { font-size: 1.1rem; font-weight: 650; padding: 0; }
 .answers label { @apply flex items-baseline; margin-top: .45rem; gap: .65rem; padding: .55rem .7rem; border: 1px solid var(--line); border-radius: .35rem; cursor: pointer; }
 .answers label:has(input:checked) { background: var(--light-green); border-color: #97ab9e; }
@@ -117,6 +118,8 @@ th { background: var(--light-green); }
 .feedback p, .feedback h2, .feedback h3 { margin-bottom: .5rem; }
 .feedback ol { list-style: upper-alpha; padding-left: 1.4rem; margin-block: .5rem .9rem; }
 .feedback li { margin-bottom: .35rem; }
+.feedback .option-review li { margin-bottom: .85rem; }
+.option-verdict { font-size: .9rem; font-weight: 650; }
 .form-error { color: #842a22; margin-top: .6rem; font-weight: 650; }
 .science-list { margin-top: 1.5rem; }
 .site-footer { border-top: 1px solid var(--line); }

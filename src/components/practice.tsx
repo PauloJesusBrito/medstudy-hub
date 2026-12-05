@@ -81,10 +81,10 @@ function QuestionForm({ question, position, count, onAnswer, onAdvance }: {
 
   return <section className="practice-panel">
     <p className="eyebrow">{question.topic} · {question.difficulty}</p>
-    <p className="result-count">Questão {position + 1} de {count}</p>
+    <p className="result-count">Questão {position + 1} de {count}{question.format === 'clinical-vignette' && ' · Caso reformulado'}</p>
     <form onSubmit={submit}>
       <fieldset className="answers" disabled={pending || !!grade}>
-        <legend>{question.stem}</legend>
+        <legend className="question-stem">{question.stem}</legend>
         {question.options.map((option, i) => <label key={option}>
           <input type="radio" name="answer" value={i} checked={choice === i} onChange={() => setChoice(i)} />
           <span><b>{'ABCD'[i]}.</b> {option}</span>
@@ -95,12 +95,20 @@ function QuestionForm({ question, position, count, onAnswer, onAdvance }: {
     {error && <p role="alert" className="form-error">{error}</p>}
     {grade && <div className="feedback" ref={status} tabIndex={-1} aria-live="polite">
       <h2>{grade.correct ? 'Resposta correta' : `Resposta correta: ${'ABCD'[grade.answer]}`}</h2>
-      <p>{grade.explanation}</p>
-      {grade.editorial && <>
+      {grade.editorial ? <>
+        <p><strong>Conceito-chave:</strong> {grade.editorial.key}</p>
         <h3>Análise das alternativas</h3>
-        <ol type="A">{grade.editorial.why.map((reason, id) => <li key={id}>
-          <strong>{id === grade.answer ? 'Correta' : 'Incorreta'}</strong> · {reason}</li>)}</ol>
-        <p><a href={grade.editorial.url} target="_blank" rel="noopener noreferrer">{grade.editorial.ref}</a></p>
+        <ol type="A" className="option-review">{grade.editorial.why.map((reason, id) => <li key={id}>
+          <strong>{question.options[id]}</strong>
+          <p className="option-verdict">{id === grade.answer ? 'Correta' : 'Incorreta'}{id === choice ? ' · sua resposta' : ''}</p>
+          <p>{reason}</p>
+        </li>)}</ol>
+        <p>Fonte: <a href={grade.editorial.url} target="_blank" rel="noopener noreferrer">{grade.editorial.ref}</a>
+          {grade.editorial.checkedOn && ` · conferida em ${grade.editorial.checkedOn.split('-').reverse().join('/')}`}</p>
+      </> : <>
+        <h3>Comentário original</h3>
+        <p>{grade.explanation}</p>
+        <p className="muted">Esta questão ainda não tem análise individual de todas as alternativas.</p>
       </>}
       <button type="button" className="button" onClick={onAdvance}>{position + 1 === count ? 'Ver resultado' : 'Próxima questão'}</button>
     </div>}

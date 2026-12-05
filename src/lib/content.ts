@@ -6,6 +6,7 @@ import type { MSHCore } from '@/generated/study-core';
 export type Topic = MSHCore.Topic;
 export type PracticeQuestion = Pick<MSHCore.Question, 'id' | 'stem' | 'options' | 'difficulty'> & {
   topic: string;
+  format?: NonNullable<MSHCore.Question['editorial']>['format'];
 };
 
 export const topics: readonly Topic[] = data as Topic[];
@@ -37,8 +38,9 @@ export function specialtiesForArea(area: string) {
 export function practiceQuestions(selected?: string | StudySelection): PracticeQuestion[] {
   const selection = typeof selected === 'string' ? { chapter: selected } : selected ?? {};
   const available = topicsForSelection(selection);
-  return available.flatMap(topic => topic.questions.map(({ id, stem, options, difficulty }) => ({
+  return available.flatMap(topic => topic.questions.map(({ id, stem, options, difficulty, editorial }) => ({
     id, stem, options, difficulty, topic: topic.title,
+    ...(editorial?.format ? { format: editorial.format } : {}),
   })));
 }
 
@@ -54,6 +56,7 @@ export function gradeAnswer(id: string, choice: number) {
       key: question.editorial.key,
       ref: question.editorial.ref,
       url: question.editorial.url,
+      checkedOn: question.editorial.checkedOn,
     } : null,
   };
 }
