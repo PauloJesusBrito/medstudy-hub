@@ -1,0 +1,163 @@
+{
+  "schemaVersion": 1,
+  "id": "trabalho-de-parto-e-partograma",
+  "legacyIndex": null,
+  "area": "Ginecologia e Obstetrícia",
+  "specialty": "Obstetrícia",
+  "title": "Trabalho de parto e partograma",
+  "subtitle": "Monitorização, assistência respeitosa e reavaliação antes de intervir na progressão",
+  "summary": [
+    [
+      "Admissão e segurança",
+      "Confirme idade gestacional, paridade, apresentação, perda de líquido, sangramento, padrão de contrações e história obstétrica. Avalie sinais vitais e vitalidade fetal. Sangramento importante, alteração fetal persistente ou sinais de instabilidade mudam a prioridade e exigem assistência imediata, independentemente da dilatação."
+    ],
+    [
+      "Partograma: o que registrar",
+      "Registre hora, dilatação, descida e posição fetal quando avaliadas, dinâmica uterina, membranas, líquido amniótico e frequência cardíaca fetal. Inclua dados maternos, intervenções e medidas de apoio. Um alerta no gráfico pede revisão clínica e plano documentado, não ordem automática de intervenção."
+    ],
+    [
+      "Não misture definições",
+      "O Labour Care Guide da OMS inicia o registro da fase ativa aos 5 cm. Outros protocolos usam definições e critérios distintos; identifique qual a questão adota. A regra isolada de dilatar 1 cm a cada hora não é indicação contemporânea para acelerar o parto ou indicar cesariana em paciente com evolução e bem-estar preservados."
+    ],
+    [
+      "Progressão lenta: raciocínio antes da ocitocina",
+      "Confira a curva, a qualidade das contrações, a apresentação e posição, a descida e a possibilidade de obstrução. Avalie membranas, condições maternas e fetais e preferências da gestante. Não faça amniotomia ou infusão de ocitocina apenas para satisfazer uma linha do gráfico; se indicada, exige protocolo, vigilância de contrações e avaliação fetal."
+    ],
+    [
+      "Cuidado respeitoso também é conduta",
+      "Explique achados e condutas, ofereça acompanhante conforme a escolha da gestante, manejo da dor, mobilidade e posição conforme segurança e preferência, e reúna a equipe quando a evolução exigir mudança do plano. No segundo período, analise paridade, descida, rotação, esforços e condições materno-fetais em vez de usar um relógio isolado."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Admissão e segurança",
+      "html": "<p>Confirme idade gestacional, paridade, apresentação, perda de líquido, sangramento, padrão de contrações e história obstétrica. Avalie sinais vitais e vitalidade fetal. Sangramento importante, alteração fetal persistente ou sinais de instabilidade mudam a prioridade e exigem assistência imediata, independentemente da dilatação.</p>"
+    },
+    {
+      "title": "Partograma: o que registrar",
+      "html": "<p>Registre hora, dilatação, descida e posição fetal quando avaliadas, dinâmica uterina, membranas, líquido amniótico e frequência cardíaca fetal. Inclua dados maternos, intervenções e medidas de apoio. Um alerta no gráfico pede revisão clínica e plano documentado, não ordem automática de intervenção.</p>"
+    },
+    {
+      "title": "Não misture definições",
+      "html": "<p>O Labour Care Guide da OMS inicia o registro da fase ativa aos 5 cm. Outros protocolos usam definições e critérios distintos; identifique qual a questão adota. A regra isolada de dilatar 1 cm a cada hora não é indicação contemporânea para acelerar o parto ou indicar cesariana em paciente com evolução e bem-estar preservados.</p>"
+    },
+    {
+      "title": "Progressão lenta: raciocínio antes da ocitocina",
+      "html": "<p>Confira a curva, a qualidade das contrações, a apresentação e posição, a descida e a possibilidade de obstrução. Avalie membranas, condições maternas e fetais e preferências da gestante. Não faça amniotomia ou infusão de ocitocina apenas para satisfazer uma linha do gráfico; se indicada, exige protocolo, vigilância de contrações e avaliação fetal.</p>"
+    },
+    {
+      "title": "Cuidado respeitoso também é conduta",
+      "html": "<p>Explique achados e condutas, ofereça acompanhante conforme a escolha da gestante, manejo da dor, mobilidade e posição conforme segurança e preferência, e reúna a equipe quando a evolução exigir mudança do plano. No segundo período, analise paridade, descida, rotação, esforços e condições materno-fetais em vez de usar um relógio isolado.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material de estudo. Aplique a diretriz e o protocolo institucional à situação clínica; revisão clínica independente ainda pendente.",
+  "references": [
+    {
+      "title": "OMS — Labour Care Guide: manual do usuário",
+      "url": "https://www.who.int/publications/i/item/9789240017566"
+    },
+    {
+      "title": "Ministério da Saúde — Diretriz Nacional de Assistência ao Parto Normal",
+      "url": "https://www.gov.br/saude/pt-br/assuntos/pcdt/a/assistencia-ao-parto-normal-diretriz-nacional/view"
+    },
+    {
+      "title": "Natália Carvalho — Partograma e Distocia, resumo (2025)",
+      "url": "https://drive.google.com/file/d/1KkYIfPqjWxvpWRuWEjf1ETiJa7dwwPGC/view"
+    }
+  ],
+  "case": {
+    "title": "Alerta fetal com pouca dilatação",
+    "presentation": "Gestante a termo com 4 cm apresenta alteração persistente da frequência cardíaca fetal apesar das primeiras medidas.",
+    "question": "A avaliação obstétrica deve aguardar 5 cm?",
+    "options": [
+      "Sim, porque o guia começa aos 5 cm",
+      "Não, a condição fetal exige avaliação imediata independentemente do estágio",
+      "Sim, até completar uma hora de observação",
+      "Depende apenas de a bolsa estar íntegra"
+    ],
+    "answer": 1,
+    "explanation": "O limiar que inicia o registro da fase ativa não condiciona a resposta a uma alteração fetal persistente.",
+    "reference": {
+      "title": "OMS — Labour Care Guide: manual do usuário",
+      "url": "https://www.who.int/publications/i/item/9789240017566"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "trabalho-de-parto-e-partograma:f001",
+      "question": "Na OMS, a partir de qual dilatação se inicia o registro da fase ativa?",
+      "answer": "5 cm no Labour Care Guide. Isso não substitui avaliar o bem-estar antes desse ponto."
+    },
+    {
+      "id": "trabalho-de-parto-e-partograma:f002",
+      "question": "O que fazer ao ultrapassar um limite temporal no gráfico?",
+      "answer": "Reavaliar a gestante, o feto e os fatores da progressão; documentar e discutir conduta, sem intervenção automática."
+    }
+  ],
+  "questions": [
+    {
+      "id": "trabalho-de-parto-e-partograma:q001",
+      "stem": "Uma primigesta a termo está na maternidade, em cuidado de baixo risco. A dilatação mudou de 5 para 6 cm em duas horas, houve descida da apresentação e a ausculta fetal permanece normal. A gestante está afebril e deseja continuar com mobilidade e apoio do acompanhante.\n\nComo interpretar a evolução à luz do Labour Care Guide da OMS?",
+      "options": [
+        "Diagnosticar parada da fase ativa porque a dilatação não atingiu 1 cm por hora.",
+        "Iniciar ocitocina imediatamente porque a progressão foi abaixo de 1 cm por hora.",
+        "Manter suporte e monitorização, integrando dilatação, descida e bem-estar, sem intervir pela taxa isolada.",
+        "Indicar cesariana apenas pelo intervalo entre os dois exames."
+      ],
+      "answer": 2,
+      "explanation": "Com progressão e bem-estar preservados, o ritmo isolado não justifica intervenção. A assistência deve continuar com monitorização e reavaliações documentadas.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Uma primigesta a termo está na maternidade, em cuidado de baixo risco. A dilatação mudou de 5 para 6 cm em duas horas, houve descida da apresentação e a ausculta fetal permanece normal. A gestante está afebril e deseja continuar com mobilidade e apoio do acompanhante.\n\nComo interpretar a evolução à luz do Labour Care Guide da OMS?",
+        "options": [
+          "Diagnosticar parada da fase ativa porque a dilatação não atingiu 1 cm por hora.",
+          "Iniciar ocitocina imediatamente porque a progressão foi abaixo de 1 cm por hora.",
+          "Manter suporte e monitorização, integrando dilatação, descida e bem-estar, sem intervir pela taxa isolada.",
+          "Indicar cesariana apenas pelo intervalo entre os dois exames."
+        ],
+        "answer": 2,
+        "why": [
+          "Houve evolução da dilatação e da descida; além disso, a taxa de 1 cm por hora isoladamente não diagnostica parada.",
+          "A decisão de estimular contrações exige avaliação da dinâmica, apresentação e bem-estar; um único intervalo lento não justifica ocitocina automática.",
+          "Com progressão e bem-estar preservados, o ritmo isolado não justifica intervenção. A assistência deve continuar com monitorização e reavaliações documentadas.",
+          "Cesariana pode ser necessária diante de indicações clínicas, mas não se apoia somente em uma comparação de dois exames com progressão."
+        ],
+        "key": "Uma velocidade isolada de dilatação é um dado de avaliação, não uma prescrição de intervenção.",
+        "ref": "OMS — Labour Care Guide: manual do usuário",
+        "url": "https://www.who.int/publications/i/item/9789240017566",
+        "checkedOn": "2026-12-05",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese original guiada por leitura de material do acervo da área, conferida com fontes externas.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-05",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "OMS — Labour Care Guide: manual do usuário",
+        "url": "https://www.who.int/publications/i/item/9789240017566",
+        "scope": "Parte inicial do período ativo, avaliações seriadas e limites da regra de 1 cm/h."
+      },
+      {
+        "title": "Ministério da Saúde — Diretriz Nacional de Assistência ao Parto Normal",
+        "url": "https://www.gov.br/saude/pt-br/assuntos/pcdt/a/assistencia-ao-parto-normal-diretriz-nacional/view",
+        "scope": "Assistência respeitosa, monitorização, intervenções e discussão de conduta."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Natália Carvalho — Partograma e Distocia, resumo (2025)",
+        "url": "https://drive.google.com/file/d/1KkYIfPqjWxvpWRuWEjf1ETiJa7dwwPGC/view",
+        "scope": "Seções 1–2: dados do partograma, apresentação fetal e causas de progressão lenta. Marcos temporais confrontados com o guia contemporâneo da OMS.",
+        "driveFileId": "1KkYIfPqjWxvpWRuWEjf1ETiJa7dwwPGC",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}

@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { POST } from '@/app/api/respostas/route';
-import { gradeAnswer, identity, practiceQuestions } from '@/lib/content';
+import { gradeAnswer, identity, practiceQuestions, topics } from '@/lib/content';
 import { MSHCore } from '@/generated/study-core';
 
 const id = 'derrame-pleural:q023';
@@ -59,7 +59,7 @@ describe('Compatibilidade do progresso', () => {
 describe('Padrão de casos reformulados', () => {
   it('marcador novo permite filtrar, sem revelar correção antes da resposta', () => {
     const questions = practiceQuestions();
-    expect(questions).toHaveLength(391);
+    expect(questions).toHaveLength(topics.reduce((total, topic) => total + topic.questions.length, 0));
     const cases = questions.filter(question => question.format === 'clinical-vignette');
     expect(cases.length).toBeGreaterThanOrEqual(15);
     expect(new Set(cases.map(question => question.topic)).size).toBeGreaterThanOrEqual(5);

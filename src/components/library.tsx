@@ -5,12 +5,13 @@ import type { LibraryCard } from '@/lib/content';
 import { normalize } from '@/lib/areas';
 import { useStudySnapshot } from '@/components/progress';
 
-export function ChapterCards({ chapters }: { chapters: LibraryCard[] }) {
+export function ChapterCards({ chapters, headingLevel = 2 }: { chapters: LibraryCard[]; headingLevel?: 2 | 3 }) {
   const snapshot = useStudySnapshot();
+  const Heading = headingLevel === 3 ? 'h3' : 'h2';
   return <ul className="chapter-grid">{chapters.map(chapter =>
     <li key={chapter.id} className="chapter-card">
       <p className="eyebrow">{chapter.area} · {chapter.specialty}</p>
-      <h2><a href={`/biblioteca/${chapter.id}`}>{chapter.title}</a></h2>
+      <Heading><a href={`/biblioteca/${chapter.id}`}>{chapter.title}</a></Heading>
       <p>{chapter.subtitle}</p>
       <div className="chapter-meta">
         <span>{chapter.sections} seções</span>

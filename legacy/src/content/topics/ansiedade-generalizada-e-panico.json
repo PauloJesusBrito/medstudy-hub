@@ -1,0 +1,162 @@
+{
+  "schemaVersion": 1,
+  "id": "ansiedade-generalizada-e-panico",
+  "legacyIndex": null,
+  "area": "Psiquiatria",
+  "specialty": "Psiquiatria geral",
+  "title": "Ansiedade generalizada e transtorno de pânico",
+  "subtitle": "Diferenciar padrões de apresentação e escolher tratamento por gravidade e preferência",
+  "summary": [
+    [
+      "Avalie antes de rotular",
+      "Caracterize início, curso, intensidade, evitação e impacto funcional. Pergunte sobre cafeína, estimulantes, álcool, abstinência e medicamentos. Dor torácica nova, síncope ou dispneia importante exigem considerar causas clínicas antes de atribuir ansiedade. Investigue depressão, bipolaridade, uso de substâncias e risco de autoagressão."
+    ],
+    [
+      "Ansiedade generalizada",
+      "O padrão é preocupação excessiva, difícil de controlar, sobre vários domínios, na maioria dos dias. Para critérios usuais de prova, a duração do quadro é de pelo menos seis meses, associada a manifestações como tensão, inquietação, fadiga, dificuldade de concentração ou alterações do sono e a prejuízo relevante."
+    ],
+    [
+      "Ataque versus transtorno de pânico",
+      "Ataque é um pico abrupto de medo ou desconforto com sintomas físicos e cognitivos. Um ataque isolado não estabelece transtorno. No transtorno, há ataques inesperados recorrentes e preocupação persistente com novas crises ou mudança comportamental por ao menos um mês. Evitação de situações por medo de não escapar ou receber ajuda aponta para agorafobia e deve ser avaliada separadamente."
+    ],
+    [
+      "Tratamento inicial negociado",
+      "No TAG, combine educação, acompanhamento e intervenções de baixa intensidade quando adequadas. Se há prejuízo importante ou resposta insuficiente, discuta TCC, relaxamento aplicado ou medicação segundo preferência e quadro clínico. Se a escolha for farmacológica, um ISRS é uma opção inicial. No pânico, TCC e antidepressivo podem ser indicados conforme gravidade, acesso e preferência."
+    ],
+    [
+      "Acompanhamento e segurança",
+      "Combine revisão de tolerabilidade, ativação inicial, resposta e funcionalidade. Em adultos jovens em antidepressivo, acompanhe precocemente ideação suicida. Não transforme benzodiazepínico em manutenção: no TAG seu papel é excepcional e breve em crise; para transtorno de pânico, o NICE recomenda não usá-lo como tratamento. Não interrompa antidepressivo abruptamente depois de uso regular."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Avalie antes de rotular",
+      "html": "<p>Caracterize início, curso, intensidade, evitação e impacto funcional. Pergunte sobre cafeína, estimulantes, álcool, abstinência e medicamentos. Dor torácica nova, síncope ou dispneia importante exigem considerar causas clínicas antes de atribuir ansiedade. Investigue depressão, bipolaridade, uso de substâncias e risco de autoagressão.</p>"
+    },
+    {
+      "title": "Ansiedade generalizada",
+      "html": "<p>O padrão é preocupação excessiva, difícil de controlar, sobre vários domínios, na maioria dos dias. Para critérios usuais de prova, a duração do quadro é de pelo menos seis meses, associada a manifestações como tensão, inquietação, fadiga, dificuldade de concentração ou alterações do sono e a prejuízo relevante.</p>"
+    },
+    {
+      "title": "Ataque versus transtorno de pânico",
+      "html": "<p>Ataque é um pico abrupto de medo ou desconforto com sintomas físicos e cognitivos. Um ataque isolado não estabelece transtorno. No transtorno, há ataques inesperados recorrentes e preocupação persistente com novas crises ou mudança comportamental por ao menos um mês. Evitação de situações por medo de não escapar ou receber ajuda aponta para agorafobia e deve ser avaliada separadamente.</p>"
+    },
+    {
+      "title": "Tratamento inicial negociado",
+      "html": "<p>No TAG, combine educação, acompanhamento e intervenções de baixa intensidade quando adequadas. Se há prejuízo importante ou resposta insuficiente, discuta TCC, relaxamento aplicado ou medicação segundo preferência e quadro clínico. Se a escolha for farmacológica, um ISRS é uma opção inicial. No pânico, TCC e antidepressivo podem ser indicados conforme gravidade, acesso e preferência.</p>"
+    },
+    {
+      "title": "Acompanhamento e segurança",
+      "html": "<p>Combine revisão de tolerabilidade, ativação inicial, resposta e funcionalidade. Em adultos jovens em antidepressivo, acompanhe precocemente ideação suicida. Não transforme benzodiazepínico em manutenção: no TAG seu papel é excepcional e breve em crise; para transtorno de pânico, o NICE recomenda não usá-lo como tratamento. Não interrompa antidepressivo abruptamente depois de uso regular.</p>"
+    }
+  ],
+  "drugs": [
+    [
+      "ISRS",
+      "Antidepressivo serotoninérgico",
+      "Via oral; escolha e titulação dependem de diagnóstico, registro local e tolerância",
+      "Se efetivo no TAG, o NICE orienta continuidade por pelo menos 1 ano",
+      "Não tem efeito imediato. Rever interações, ativação inicial e risco de retirada abrupta."
+    ]
+  ],
+  "notes": "Material de estudo. Aplique a diretriz e o protocolo institucional à situação clínica; revisão clínica independente ainda pendente.",
+  "references": [
+    {
+      "title": "NICE CG113 — Ansiedade generalizada e transtorno de pânico em adultos",
+      "url": "https://www.nice.org.uk/guidance/cg113/chapter/Recommendations"
+    },
+    {
+      "title": "Thales Thaumaturgo — Transtorno de Ansiedade, resumo (2023)",
+      "url": "https://drive.google.com/file/d/1-CdLbu4YQ7iHFm4Aw4knzz8luh0hUq8A/view"
+    }
+  ],
+  "case": {
+    "title": "Preocupação difusa na atenção primária",
+    "presentation": "Pessoa de 34 anos relata preocupação difícil de controlar com trabalho, finanças e família há oito meses, além de tensão e insônia, sem crises abruptas.",
+    "question": "Qual padrão é mais provável?",
+    "options": [
+      "Ansiedade generalizada",
+      "Transtorno de pânico",
+      "Fobia específica",
+      "Hipomania"
+    ],
+    "answer": 0,
+    "explanation": "A preocupação é persistente e atravessa vários domínios. Não predomina o padrão de crises inesperadas do pânico nem a exposição a um único estímulo.",
+    "reference": {
+      "title": "NICE CG113 — Ansiedade generalizada e transtorno de pânico em adultos",
+      "url": "https://www.nice.org.uk/guidance/cg113/chapter/Recommendations"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "ansiedade-generalizada-e-panico:f001",
+      "question": "Um ataque isolado é suficiente para diagnosticar transtorno de pânico?",
+      "answer": "Não. Procure recorrência inesperada e preocupação ou mudança comportamental persistente."
+    },
+    {
+      "id": "ansiedade-generalizada-e-panico:f002",
+      "question": "O que perguntar antes de atribuir palpitações à ansiedade?",
+      "answer": "Início, gatilhos, substâncias, síncope, dor torácica e outras pistas para causas clínicas."
+    }
+  ],
+  "questions": [
+    {
+      "id": "ansiedade-generalizada-e-panico:q001",
+      "stem": "Uma mulher de 30 anos relata crises inesperadas de palpitação, falta de ar e medo de morrer, com pico em minutos. A avaliação clínica inicial não mostra uma causa orgânica e ela nega uso de estimulantes. Há seis semanas, evita sair desacompanhada por medo de novas crises. Ela prefere psicoterapia quando possível.\n\nQual proposta terapêutica inicial é mais alinhada à diretriz para o transtorno provável?",
+      "options": [
+        "Benzodiazepínico diário como tratamento de manutenção de primeira linha.",
+        "Terapia cognitivo-comportamental voltada ao pânico, discutindo antidepressivo se indicado pelo contexto e preferência.",
+        "Sedativo anti-histamínico sempre que sair de casa, sem intervenção estruturada.",
+        "Apenas evitar situações temidas até que os ataques se extingam."
+      ],
+      "answer": 1,
+      "explanation": "TCC específica trata a interpretação das sensações e a evitação; antidepressivo apropriado é opção conforme avaliação, acesso e preferências da paciente.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Uma mulher de 30 anos relata crises inesperadas de palpitação, falta de ar e medo de morrer, com pico em minutos. A avaliação clínica inicial não mostra uma causa orgânica e ela nega uso de estimulantes. Há seis semanas, evita sair desacompanhada por medo de novas crises. Ela prefere psicoterapia quando possível.\n\nQual proposta terapêutica inicial é mais alinhada à diretriz para o transtorno provável?",
+        "options": [
+          "Benzodiazepínico diário como tratamento de manutenção de primeira linha.",
+          "Terapia cognitivo-comportamental voltada ao pânico, discutindo antidepressivo se indicado pelo contexto e preferência.",
+          "Sedativo anti-histamínico sempre que sair de casa, sem intervenção estruturada.",
+          "Apenas evitar situações temidas até que os ataques se extingam."
+        ],
+        "answer": 1,
+        "why": [
+          "Benzodiazepínico regular pode causar dependência e não é a estratégia indicada para o tratamento sustentado do transtorno de pânico.",
+          "TCC específica trata a interpretação das sensações e a evitação; antidepressivo apropriado é opção conforme avaliação, acesso e preferências da paciente.",
+          "Sedação episódica não trabalha o medo antecipatório, não é tratamento recomendado para o transtorno de pânico e pode prejudicar a funcionalidade.",
+          "Evitação prolongada mantém medo e limita atividades. É preferível cuidado estruturado, que pode incluir exposição gradual orientada dentro da terapia."
+        ],
+        "key": "Crises recorrentes com preocupação ou evitação sustentada merecem tratamento; respeite a preferência por psicoterapia.",
+        "ref": "NICE CG113 — Ansiedade generalizada e transtorno de pânico em adultos",
+        "url": "https://www.nice.org.uk/guidance/cg113/chapter/Recommendations",
+        "checkedOn": "2026-12-05",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese original guiada por leitura de material do acervo da área, conferida com fontes externas.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-05",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "NICE CG113 — Ansiedade generalizada e transtorno de pânico em adultos",
+        "url": "https://www.nice.org.uk/guidance/cg113/chapter/Recommendations",
+        "scope": "Avaliação clínica, tratamento em etapas, psicoterapia, antidepressivos e limites a benzodiazepínicos."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Thales Thaumaturgo — Transtorno de Ansiedade, resumo (2023)",
+        "url": "https://drive.google.com/file/d/1-CdLbu4YQ7iHFm4Aw4knzz8luh0hUq8A/view",
+        "scope": "Seções 1.1–1.3: preocupação persistente, ataques de pânico, agorafobia e alternativas terapêuticas; seleção e sequência dos tratamentos atualizadas pelo NICE.",
+        "driveFileId": "1-CdLbu4YQ7iHFm4Aw4knzz8luh0hUq8A",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}

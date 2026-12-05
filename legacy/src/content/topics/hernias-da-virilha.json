@@ -1,0 +1,163 @@
+{
+  "schemaVersion": 1,
+  "id": "hernias-da-virilha",
+  "legacyIndex": null,
+  "area": "Cirurgia",
+  "specialty": "Cirurgia geral",
+  "title": "Hérnias inguinais e femorais",
+  "subtitle": "Diagnóstico à beira do leito, risco de estrangulamento e decisão entre observar e reparar",
+  "summary": [
+    [
+      "Anatomia que muda a suspeita",
+      "As hérnias inguinais se projetam acima do ligamento inguinal. A indireta passa lateralmente aos vasos epigástricos inferiores pelo anel profundo; a direta é medial. A hérnia femoral passa abaixo do ligamento inguinal e deve ser lembrada em mulheres e em pacientes com pequeno abaulamento doloroso. A separação direta versus indireta pelo exame clínico não é confiável em todos os casos."
+    ],
+    [
+      "Exame físico primeiro",
+      "Pergunte quando surgiu, evolução da dor, redução espontânea e sintomas obstrutivos. Em pacientes estáveis, examine de pé e deitados, com tosse ou Valsalva se apropriado. Ultrassom dinâmico pode ajudar quando o achado é duvidoso; tomografia ou ressonância têm papel conforme contexto. Uma imagem não deve adiar avaliação cirúrgica se há forte suspeita de complicação urgente."
+    ],
+    [
+      "Irredutível não é sinônimo de isquêmica",
+      "Diferencie uma hérnia cronicamente irredutível de um abaulamento antes redutível que ficou irredutível de forma aguda. Dor persistente intensa, sinais de obstrução, alteração local da pele ou peritonismo elevam a preocupação com estrangulamento. A ausência de um único sinal não exclui isquemia. Suspeita de estrangulamento requer avaliação cirúrgica urgente, sem tentar redução forçada."
+    ],
+    [
+      "Observação ou reparo",
+      "Observação é uma opção em homens selecionados com hérnia inguinal assintomática ou pouco sintomática, após discutir risco, retorno e chance de cirurgia futura. Não generalize para suspeita de hérnia femoral ou para mulher não gestante sem avaliação especializada. Em casos eletivos, anatomia, sintomas, histórico de reparo, experiência da equipe e preferência orientam a técnica."
+    ],
+    [
+      "Como orientar retorno",
+      "Explique que dor súbita, aumento persistente e irreversível do abaulamento, náuseas, vômitos ou distensão requerem reavaliação imediata. Na avaliação pós-operatória, investigue dor crônica, recidiva e limitações; não assuma que toda dor na virilha é recidiva."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Anatomia que muda a suspeita",
+      "html": "<p>As hérnias inguinais se projetam acima do ligamento inguinal. A indireta passa lateralmente aos vasos epigástricos inferiores pelo anel profundo; a direta é medial. A hérnia femoral passa abaixo do ligamento inguinal e deve ser lembrada em mulheres e em pacientes com pequeno abaulamento doloroso. A separação direta versus indireta pelo exame clínico não é confiável em todos os casos.</p>"
+    },
+    {
+      "title": "Exame físico primeiro",
+      "html": "<p>Pergunte quando surgiu, evolução da dor, redução espontânea e sintomas obstrutivos. Em pacientes estáveis, examine de pé e deitados, com tosse ou Valsalva se apropriado. Ultrassom dinâmico pode ajudar quando o achado é duvidoso; tomografia ou ressonância têm papel conforme contexto. Uma imagem não deve adiar avaliação cirúrgica se há forte suspeita de complicação urgente.</p>"
+    },
+    {
+      "title": "Irredutível não é sinônimo de isquêmica",
+      "html": "<p>Diferencie uma hérnia cronicamente irredutível de um abaulamento antes redutível que ficou irredutível de forma aguda. Dor persistente intensa, sinais de obstrução, alteração local da pele ou peritonismo elevam a preocupação com estrangulamento. A ausência de um único sinal não exclui isquemia. Suspeita de estrangulamento requer avaliação cirúrgica urgente, sem tentar redução forçada.</p>"
+    },
+    {
+      "title": "Observação ou reparo",
+      "html": "<p>Observação é uma opção em homens selecionados com hérnia inguinal assintomática ou pouco sintomática, após discutir risco, retorno e chance de cirurgia futura. Não generalize para suspeita de hérnia femoral ou para mulher não gestante sem avaliação especializada. Em casos eletivos, anatomia, sintomas, histórico de reparo, experiência da equipe e preferência orientam a técnica.</p>"
+    },
+    {
+      "title": "Como orientar retorno",
+      "html": "<p>Explique que dor súbita, aumento persistente e irreversível do abaulamento, náuseas, vômitos ou distensão requerem reavaliação imediata. Na avaliação pós-operatória, investigue dor crônica, recidiva e limitações; não assuma que toda dor na virilha é recidiva.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material de estudo. Aplique a diretriz e o protocolo institucional à situação clínica; revisão clínica independente ainda pendente.",
+  "references": [
+    {
+      "title": "HerniaSurge — Atualização internacional para hérnias da virilha (2023)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10588975/"
+    },
+    {
+      "title": "HerniaSurge — Diretriz internacional (2018)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5809582/"
+    },
+    {
+      "title": "Tomás Coelho — Hérnias da Parede Abdominal, resumo (2025)",
+      "url": "https://drive.google.com/file/d/1B5-xboyV4HeujU8WQuouZ2w6bLoBSmqV/view"
+    }
+  ],
+  "case": {
+    "title": "Abaulamento eletivo",
+    "presentation": "Homem de 56 anos tem hérnia inguinal redutível, praticamente assintomática e sem limitação. Quer entender as opções antes de escolher cirurgia.",
+    "question": "Qual orientação inicial cabe?",
+    "options": [
+      "Discutir observação com sinais de alerta versus reparo eletivo",
+      "Impor cirurgia no mesmo dia",
+      "Encaminhar para antibiótico de rotina",
+      "Dispensar acompanhamento e sinais de retorno"
+    ],
+    "answer": 0,
+    "explanation": "Observação pode ser escolhida nesse perfil após decisão compartilhada, com plano de reavaliação e orientação sobre sinais de urgência.",
+    "reference": {
+      "title": "HerniaSurge — Atualização internacional para hérnias da virilha (2023)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10588975/"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "hernias-da-virilha:f001",
+      "question": "Indireta e direta: qual o referencial anatômico?",
+      "answer": "Vasos epigástricos inferiores: indireta lateral e direta medial."
+    },
+    {
+      "id": "hernias-da-virilha:f002",
+      "question": "Em quem observação de rotina não se aplica automaticamente?",
+      "answer": "Suspeita de hérnia femoral, mulher não gestante sem avaliação especializada, quadro sintomático importante ou suspeita de complicação."
+    }
+  ],
+  "questions": [
+    {
+      "id": "hernias-da-virilha:q001",
+      "stem": "Uma mulher de 72 anos chega ao pronto atendimento com dor crescente na virilha direita há dez horas, vômitos e distensão. Ela já notava um pequeno abaulamento, antes redutível. Agora há massa dolorosa abaixo do ligamento inguinal que não reduz e tem eritema na pele sobreposta.\n\nQual é a conduta prioritária?",
+      "options": [
+        "Agendar ultrassom eletivo após analgesia e orientar retorno em uma semana.",
+        "Tentar repetidas reduções forçadas no serviço, sem acionar a cirurgia.",
+        "Pedir imagem ambulatorial para distinguir hérnia direta de indireta antes de decidir.",
+        "Acionar avaliação cirúrgica urgente, pois há suspeita de complicação em hérnia femoral."
+      ],
+      "answer": 3,
+      "explanation": "A apresentação sugere hérnia femoral agudamente irredutível com suspeita de isquemia. A avaliação cirúrgica é urgente e não deve aguardar exame eletivo.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Uma mulher de 72 anos chega ao pronto atendimento com dor crescente na virilha direita há dez horas, vômitos e distensão. Ela já notava um pequeno abaulamento, antes redutível. Agora há massa dolorosa abaixo do ligamento inguinal que não reduz e tem eritema na pele sobreposta.\n\nQual é a conduta prioritária?",
+        "options": [
+          "Agendar ultrassom eletivo após analgesia e orientar retorno em uma semana.",
+          "Tentar repetidas reduções forçadas no serviço, sem acionar a cirurgia.",
+          "Pedir imagem ambulatorial para distinguir hérnia direta de indireta antes de decidir.",
+          "Acionar avaliação cirúrgica urgente, pois há suspeita de complicação em hérnia femoral."
+        ],
+        "answer": 3,
+        "why": [
+          "Irredutibilidade nova, dor e vômitos sugerem complicação aguda. A espera ambulatorial pode atrasar tratamento de obstrução ou isquemia intestinal relevantes.",
+          "Dor progressiva, alteração da pele e sintomas obstrutivos levantam suspeita de estrangulamento, situação em que redução manual forçada não é indicada.",
+          "A localização abaixo do ligamento favorece hérnia femoral; distinguir subtipos inguinais não é prioridade diante de possível sofrimento do conteúdo herniado.",
+          "A apresentação sugere hérnia femoral agudamente irredutível com suspeita de isquemia. A avaliação cirúrgica é urgente e não deve aguardar exame eletivo."
+        ],
+        "key": "Massa dolorosa irredutível e sinais de obstrução pedem avaliação cirúrgica imediata, sobretudo em suspeita femoral.",
+        "ref": "HerniaSurge — Atualização internacional para hérnias da virilha (2023)",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10588975/",
+        "checkedOn": "2026-12-05",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese original guiada por leitura de material do acervo da área, conferida com fontes externas.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-05",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "HerniaSurge — Atualização internacional para hérnias da virilha (2023)",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10588975/",
+        "scope": "Terminologia em urgência, avaliação de irredutibilidade aguda, timing e reparo."
+      },
+      {
+        "title": "HerniaSurge — Diretriz internacional (2018)",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5809582/",
+        "scope": "Diagnóstico, observação seletiva e abordagem da hérnia em mulheres."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Tomás Coelho — Hérnias da Parede Abdominal, resumo (2025)",
+        "url": "https://drive.google.com/file/d/1B5-xboyV4HeujU8WQuouZ2w6bLoBSmqV/view",
+        "scope": "Seções 2.2, 2.4 e 2.6: relações anatômicas, exame físico e tratamento. Capítulo direcionado às hérnias inguinais e femorais.",
+        "driveFileId": "1B5-xboyV4HeujU8WQuouZ2w6bLoBSmqV",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}

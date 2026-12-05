@@ -1,0 +1,178 @@
+{
+  "schemaVersion": 1,
+  "id": "diarreia-aguda-na-crianca",
+  "legacyIndex": null,
+  "area": "Pediatria",
+  "specialty": "Pediatria geral",
+  "title": "Diarreia aguda na criança",
+  "subtitle": "Reconhecer desidratação e aplicar planos A, B e C com reavaliação clínica",
+  "summary": [
+    [
+      "Comece pela gravidade",
+      "Determine duração, número de perdas, vômitos, febre, sangue nas fezes, última micção e líquidos ingeridos. Avalie estado mental, sede, olhos, prega cutânea e perfusão em conjunto. Compare o peso se houver uma medição basal confiável. Em recém-nascidos, desnutrição grave ou comorbidades, não extrapole automaticamente o fluxo habitual."
+    ],
+    [
+      "Plano A: sem desidratação",
+      "Mantenha alimentação e aleitamento, oriente reposição após as perdas e ensine o preparo correto do soro de reidratação oral (SRO). Oriente retorno por piora, vômitos repetidos, sede intensa, recusa de líquidos, sangue nas fezes ou redução de diurese. Refrigere ou descarte a solução conforme a embalagem."
+    ],
+    [
+      "Plano B: reposição no serviço",
+      "Se há desidratação, mas a criança consegue beber e não há sinais de gravidade, ofereça SRO em pequenas quantidades frequentes no serviço. Um vômito isolado pede ajuste na oferta e reavaliação, não abandono automático da via oral. Reclassifique durante e ao final: melhorou, migre para A; piorou ou não consegue hidratar, reavalie a via e o nível de cuidado."
+    ],
+    [
+      "Plano C: desidratação grave",
+      "Letargia, incapacidade de beber e sinais de hipoperfusão exigem atendimento urgente. Use reposição venosa isotônica conforme protocolo da idade e do contexto; monitore perfusão, consciência e diurese. Transite para SRO assim que for seguro e mantenha vigilância até recuperação sustentada."
+    ],
+    [
+      "Exames, dieta e antimicrobianos",
+      "Não se pede coprocultura em toda diarreia aquosa simples. Sangue, gravidade, surto, imunossupressão ou persistência mudam a investigação. Não prescreva antibiótico de rotina; considere indicações específicas do protocolo, como disenteria com comprometimento sistêmico. Não suspenda o aleitamento. O protocolo brasileiro inclui zinco em crianças conforme idade."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Comece pela gravidade",
+      "html": "<p>Determine duração, número de perdas, vômitos, febre, sangue nas fezes, última micção e líquidos ingeridos. Avalie estado mental, sede, olhos, prega cutânea e perfusão em conjunto. Compare o peso se houver uma medição basal confiável. Em recém-nascidos, desnutrição grave ou comorbidades, não extrapole automaticamente o fluxo habitual.</p>"
+    },
+    {
+      "title": "Plano A: sem desidratação",
+      "html": "<p>Mantenha alimentação e aleitamento, oriente reposição após as perdas e ensine o preparo correto do soro de reidratação oral (SRO). Oriente retorno por piora, vômitos repetidos, sede intensa, recusa de líquidos, sangue nas fezes ou redução de diurese. Refrigere ou descarte a solução conforme a embalagem.</p>"
+    },
+    {
+      "title": "Plano B: reposição no serviço",
+      "html": "<p>Se há desidratação, mas a criança consegue beber e não há sinais de gravidade, ofereça SRO em pequenas quantidades frequentes no serviço. Um vômito isolado pede ajuste na oferta e reavaliação, não abandono automático da via oral. Reclassifique durante e ao final: melhorou, migre para A; piorou ou não consegue hidratar, reavalie a via e o nível de cuidado.</p>"
+    },
+    {
+      "title": "Plano C: desidratação grave",
+      "html": "<p>Letargia, incapacidade de beber e sinais de hipoperfusão exigem atendimento urgente. Use reposição venosa isotônica conforme protocolo da idade e do contexto; monitore perfusão, consciência e diurese. Transite para SRO assim que for seguro e mantenha vigilância até recuperação sustentada.</p>"
+    },
+    {
+      "title": "Exames, dieta e antimicrobianos",
+      "html": "<p>Não se pede coprocultura em toda diarreia aquosa simples. Sangue, gravidade, surto, imunossupressão ou persistência mudam a investigação. Não prescreva antibiótico de rotina; considere indicações específicas do protocolo, como disenteria com comprometimento sistêmico. Não suspenda o aleitamento. O protocolo brasileiro inclui zinco em crianças conforme idade.</p>"
+    }
+  ],
+  "drugs": [
+    [
+      "SRO",
+      "Solução de sais de reidratação oral",
+      "Oral, em ofertas pequenas e repetidas, ajustadas às perdas",
+      "Até restauração e manutenção da hidratação",
+      "Diluir conforme embalagem; no plano B, monitorar no serviço."
+    ],
+    [
+      "Zinco",
+      "Suplemento mineral",
+      "Conforme protocolo brasileiro: 10 mg/dia até 6 meses; 20 mg/dia acima de 6 meses até 5 anos",
+      "10 a 14 dias",
+      "Adjuvante, não substitui o SRO. Conferir faixa etária e apresentação conforme protocolo."
+    ]
+  ],
+  "notes": "Material de estudo. Aplique a diretriz e o protocolo institucional à situação clínica; revisão clínica independente ainda pendente.",
+  "references": [
+    {
+      "title": "Ministério da Saúde — Manejo clínico das doenças diarreicas agudas",
+      "url": "https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/d/dda/"
+    },
+    {
+      "title": "Ministério da Saúde — Cartaz de avaliação e manejo",
+      "url": "https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/svsa/doencas-diarreicas-agudas/manejo-do-paciente-com-diarreia-avaliacao-do-estado-do-paciente"
+    },
+    {
+      "title": "Helena Schetinger e Isabella Parente — Diarreia, resumo (2025)",
+      "url": "https://drive.google.com/file/d/1m5Rm1t8hI22jP6KcWjynmSWiunstCqQg/view"
+    }
+  ],
+  "case": {
+    "title": "Retorno após orientação domiciliar",
+    "presentation": "Criança de 3 anos retorna da UBS com diarreia e prostração, bebe mal e está com extremidades frias.",
+    "question": "Qual é a prioridade?",
+    "options": [
+      "Reforçar apenas dieta domiciliar",
+      "Esperar coprocultura",
+      "Reclassificar como grave e iniciar manejo urgente da desidratação",
+      "Oferecer apenas zinco"
+    ],
+    "answer": 2,
+    "explanation": "Incapacidade de beber e hipoperfusão exigem reclassificação e atendimento urgente; a reposição não deve esperar exames.",
+    "reference": {
+      "title": "Ministério da Saúde — Manejo clínico das doenças diarreicas agudas",
+      "url": "https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/d/dda/"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "diarreia-aguda-na-crianca:f001",
+      "question": "Criança desidratada, mas que bebe bem: onde reidratar?",
+      "answer": "No serviço, com SRO e reavaliações seriadas (plano B)."
+    },
+    {
+      "id": "diarreia-aguda-na-crianca:f002",
+      "question": "Qual é o principal tratamento da diarreia aquosa aguda?",
+      "answer": "Prevenir ou corrigir desidratação, mantendo aleitamento e plano ajustado à gravidade."
+    }
+  ],
+  "questions": [
+    {
+      "id": "diarreia-aguda-na-crianca:q001",
+      "stem": "Uma criança de 20 meses chega à UBS com sete evacuações aquosas desde ontem. Está irritada, tem olhos fundos e bebe avidamente quando recebe soro. O tempo de enchimento capilar é normal, não há letargia e consegue ingerir pequenas porções sem vomitar.\n\nQual plano inicial é mais adequado?",
+      "options": [
+        "Plano A, com seguimento apenas em casa, porque a perfusão está preservada.",
+        "Plano B, com solução de reidratação oral no serviço e reclassificação seriada.",
+        "Plano C, com acesso venoso pela presença isolada de olhos fundos.",
+        "Antibiótico empírico e alta após a primeira dose, sem reidratação supervisionada."
+      ],
+      "answer": 1,
+      "explanation": "Ela apresenta sinais de desidratação sem critérios de gravidade e consegue beber, favorecendo reposição supervisionada por via oral no serviço.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Uma criança de 20 meses chega à UBS com sete evacuações aquosas desde ontem. Está irritada, tem olhos fundos e bebe avidamente quando recebe soro. O tempo de enchimento capilar é normal, não há letargia e consegue ingerir pequenas porções sem vomitar.\n\nQual plano inicial é mais adequado?",
+        "options": [
+          "Plano A, com seguimento apenas em casa, porque a perfusão está preservada.",
+          "Plano B, com solução de reidratação oral no serviço e reclassificação seriada.",
+          "Plano C, com acesso venoso pela presença isolada de olhos fundos.",
+          "Antibiótico empírico e alta após a primeira dose, sem reidratação supervisionada."
+        ],
+        "answer": 1,
+        "why": [
+          "Perfusão preservada não exclui desidratação, e a combinação de olhos fundos, irritabilidade e sede torna inadequada a alta direta.",
+          "Ela apresenta sinais de desidratação sem critérios de gravidade e consegue beber, favorecendo reposição supervisionada por via oral no serviço.",
+          "Olhos fundos isoladamente não indicam expansão endovenosa; o plano depende também da capacidade de ingerir, da perfusão e da evolução.",
+          "Diarreia aquosa sem elementos de infecção invasiva não indica antibiótico de rotina, e antimicrobiano não corrige as perdas de líquidos."
+        ],
+        "key": "Quem tem desidratação, mas bebe e não tem sinais de gravidade, começa no plano B.",
+        "ref": "Ministério da Saúde — Manejo clínico das doenças diarreicas agudas",
+        "url": "https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/d/dda/",
+        "checkedOn": "2026-12-05",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese original guiada por leitura de material do acervo da área, conferida com fontes externas.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-05",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "Ministério da Saúde — Manejo clínico das doenças diarreicas agudas",
+        "url": "https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/d/dda/",
+        "scope": "Planos A, B e C, alimentação, sinais de retorno, zinco e indicação restrita de antimicrobianos."
+      },
+      {
+        "title": "Ministério da Saúde — Cartaz de avaliação e manejo",
+        "url": "https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/svsa/doencas-diarreicas-agudas/manejo-do-paciente-com-diarreia-avaliacao-do-estado-do-paciente",
+        "scope": "Classificação de hidratação e esquemas venosos por idade."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Helena Schetinger e Isabella Parente — Diarreia, resumo (2025)",
+        "url": "https://drive.google.com/file/d/1m5Rm1t8hI22jP6KcWjynmSWiunstCqQg/view",
+        "scope": "Seções 2.1 e 3: quadro agudo, sinais de desidratação, reposição oral e endovenosa. Doses e orientação operacional conferidas no protocolo nacional.",
+        "driveFileId": "1m5Rm1t8hI22jP6KcWjynmSWiunstCqQg",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}

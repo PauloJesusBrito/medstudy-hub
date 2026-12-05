@@ -48,6 +48,13 @@ function offlineAreaPath(area, specialty) {
       content.querySelectorAll('[data-collection]').forEach(button=>button.addEventListener('click',()=>showOfflineCatalog(Number(button.dataset.collection))));
     }
   }
+  if(row&&!specialty&&chaptersHere.length){
+    const areaMaterials=offlineCatalog.filter(group=>group.area===row.id).reduce((sum,group)=>sum+group.files.length,0);
+    content.querySelector('h2')?.insertAdjacentHTML('afterend', '<p class="subtitle">'+chaptersHere.length+' capítulos publicados'+(areaMaterials?' · '+areaMaterials.toLocaleString('pt-BR')+' materiais de referência no Drive':'')+'</p><p><a href="#capitulos-da-area">Ir direto aos capítulos</a></p>');
+    content.insertAdjacentHTML('beforeend','<section class="section" id="capitulos-da-area"><h3>Capítulos da área</h3>'+
+      chaptersHere.map(({t,i})=>'<article class="library-row"><div><h4>'+esc(t[0])+'</h4><p class="small">'+esc(t[1])+'</p></div><button class="action primary" data-area-chapter="'+i+'">Estudar teoria</button></article>').join('')+'</section>');
+    content.querySelectorAll('[data-area-chapter]').forEach(button=>button.addEventListener('click',()=>openStudy32(Number(button.dataset.areaChapter))));
+  }
   renderNav(); goTop3();
 }
 library=function(area='',specialty=''){offlineAreaPath(area,specialty)};
@@ -56,6 +63,11 @@ show=function(i){
   setPortableView('library');
   offlineChapter(i);
   if(!topicRecords[i])return;
+  const base=topicRecords[i].provenance?.sourceCoverage;
+  const sources=Array.isArray(base) ? base.filter(item=>item&&typeof item.title==='string'&&typeof item.scope==='string'&&/^https:\/\/drive\.google\.com\/file\/d\/[\w-]+\/view(?:[?#].*)?$/.test(item.url)) : [];
+  if(sources.length){
+    document.getElementById('refs'+i)?.insertAdjacentHTML('beforebegin','<section class="section" id="base-do-drive"><h3>Base consultada no Drive</h3><p>O capítulo é uma síntese original. O material de origem abre separadamente e exige sua permissão.</p><ul class="sources">'+sources.map(item=>'<li><a href="'+esc(item.url)+'" target="_blank" rel="noopener noreferrer">'+esc(item.title)+'</a><p>'+esc(item.scope)+'</p></li>').join('')+'</ul></section>');
+  }
   const quiz=document.getElementById('quiz'+i);
   if(quiz)quiz.hidden=true;
   content.querySelector('.chapter-toc a[href="#quiz'+i+'"]')?.remove();
