@@ -38,28 +38,3 @@ jobs:
           name: MedStudy_Hub_Offline
           path: dist/offline/MedStudy_Hub_Offline.zip
           if-no-files-found: error
-
-  reference-tag:
-    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
-    needs: verify
-    runs-on: ubuntu-latest
-    timeout-minutes: 5
-    permissions:
-      contents: write
-    steps:
-      - uses: actions/checkout@v4
-        with:
-          fetch-depth: 0
-      - name: Registrar o marco original
-        shell: bash
-        run: |
-          set -euo pipefail
-          tag=v5.0.0-alpha.1
-          baseline=6194cdf08ccd9fd8641c58f0464081f0af7603fb
-          git merge-base --is-ancestor "$baseline" HEAD
-          if git show-ref --verify --quiet "refs/tags/$tag"; then
-            test "$(git rev-list -n 1 "$tag")" = "$baseline"
-          else
-            git tag "$tag" "$baseline"
-            git push origin "refs/tags/$tag"
-          fi
