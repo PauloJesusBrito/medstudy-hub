@@ -159,36 +159,38 @@
     },
     {
       "id": "monitorizacao-hemodinamica-e-vasopressores:q002",
-      "stem": "Teste de elevação passiva das pernas positivo significa?",
+      "stem": "Um homem de 62 anos, tratado para choque séptico na UTI, permanece com sinais de hipoperfusão após a reposição inicial. A equipe mede de forma contínua o volume sistólico e realiza elevação passiva das pernas. O volume sobe de 61 para 69 mL e retorna ao basal depois da manobra. Há sinais de congestão ao ultrassom pulmonar.\n\nQual é a melhor interpretação desse teste?",
       "options": [
-        "Fluido obrigatório",
-        "Possível responsividade a fluidos, não indicação automática",
-        "Choque cardiogênico excluído",
-        "Necessidade de diálise"
+        "É obrigatório fazer um bolus porque houve aumento do volume sistólico.",
+        "Há provável responsividade a fluidos, mas a indicação depende de perfusão e tolerância à reposição.",
+        "O resultado descarta componente cardiogênico do choque.",
+        "O aumento do volume sistólico estabelece indicação de diálise."
       ],
       "answer": 1,
-      "explanation": "A resposta estima aumento de débito com volume.",
+      "explanation": "O aumento transitório com a manobra sugere responsividade. Congestão e necessidade clínica devem entrar na decisão antes de expor o paciente a volume real.",
       "difficulty": "Médio",
       "review": "editorial",
       "editorial": {
         "level": "Médio",
-        "stem": "Teste de elevação passiva das pernas positivo significa?",
+        "stem": "Um homem de 62 anos, tratado para choque séptico na UTI, permanece com sinais de hipoperfusão após a reposição inicial. A equipe mede de forma contínua o volume sistólico e realiza elevação passiva das pernas. O volume sobe de 61 para 69 mL e retorna ao basal depois da manobra. Há sinais de congestão ao ultrassom pulmonar.\n\nQual é a melhor interpretação desse teste?",
         "options": [
-          "Fluido obrigatório",
-          "Possível responsividade a fluidos, não indicação automática",
-          "Choque cardiogênico excluído",
-          "Necessidade de diálise"
+          "É obrigatório fazer um bolus porque houve aumento do volume sistólico.",
+          "Há provável responsividade a fluidos, mas a indicação depende de perfusão e tolerância à reposição.",
+          "O resultado descarta componente cardiogênico do choque.",
+          "O aumento do volume sistólico estabelece indicação de diálise."
         ],
         "answer": 1,
         "why": [
-          "É necessário avaliar benefício e congestão.",
-          "A resposta estima aumento de débito com volume.",
-          "Não exclui disfunção cardíaca.",
-          "Não estabelece indicação renal."
+          "Responsividade indica capacidade de elevar fluxo com pré-carga; não informa, por si só, se administrar líquido é seguro ou necessário.",
+          "O aumento transitório com a manobra sugere responsividade. Congestão e necessidade clínica devem entrar na decisão antes de expor o paciente a volume real.",
+          "O teste avalia resposta à pré-carga, não define a causa do choque, e não exclui disfunção cardíaca ou etiologia mista.",
+          "A manobra não mede indicação renal de diálise. Essa decisão depende de volume, eletrólitos, complicações e evolução clínica."
         ],
-        "key": "Responsividade não equivale a necessidade.",
-        "ref": "Surviving Sepsis Campaign — diretrizes adultas 2026",
-        "url": "https://www.sccm.org/clinical-resources/guidelines/guidelines/surviving-sepsis-campaign-international-guidelines-for-management-of-sepsis-and-septic-shock-2026"
+        "key": "Ser responsivo a fluidos não significa precisar de mais fluidos. Avalie também congestão e perfusão.",
+        "ref": "ESICM 2025 — Choque e monitorização hemodinâmica",
+        "url": "https://doi.org/10.1007/s00134-025-08137-z",
+        "format": "clinical-vignette",
+        "checkedOn": "2026-12-05"
       }
     },
     {

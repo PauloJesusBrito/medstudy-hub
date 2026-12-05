@@ -1,0 +1,154 @@
+{
+  "schemaVersion": 1,
+  "id": "testes-diagnosticos-na-aps",
+  "legacyIndex": null,
+  "area": "Medicina Preventiva e APS",
+  "specialty": "Saúde coletiva",
+  "title": "Testes diagnósticos na APS",
+  "subtitle": "Tabela 2×2, valores preditivos, prevalência e efeito do contexto",
+  "summary": [
+    [
+      "Comece com a pergunta clínica",
+      "Antes do exame, defina quem será testado e o que o resultado vai mudar. Estime probabilidade pré-teste com prevalência no grupo e achados individuais. O mesmo exame pode ter utilidade diferente no rastreamento de assintomáticos e na investigação de pessoas sintomáticas."
+    ],
+    [
+      "Monte uma tabela 2×2",
+      "Cruze o resultado do exame com a classificação pelo padrão de referência. Verdadeiro positivo e falso negativo estão no grupo com doença; verdadeiro negativo e falso positivo estão no grupo sem doença. Sensibilidade é VP ÷ (VP + FN); especificidade é VN ÷ (VN + FP)."
+    ],
+    [
+      "Valores preditivos mudam com a população",
+      "Valor preditivo positivo é VP ÷ (VP + FP), entre resultados positivos. Valor preditivo negativo é VN ÷ (VN + FN), entre resultados negativos. Se sensibilidade e especificidade permanecerem constantes, reduzir a prevalência tende a reduzir o VPP e elevar o VPN. Na prática, o espectro clínico também pode alterar desempenho."
+    ],
+    [
+      "Do pré ao pós-teste",
+      "Razão de verossimilhança positiva = sensibilidade ÷ (1 − especificidade); negativa = (1 − sensibilidade) ÷ especificidade. Multiplique as chances pré-teste pela razão apropriada, depois reconverta para probabilidade. Se o resultado não muda a conduta ou se confirmação não está disponível, reavalie o papel do exame."
+    ],
+    [
+      "Avalie o padrão de referência e o processo",
+      "Um teste não se torna padrão-ouro porque é mais novo. Considere padrão de referência inadequado, verificação desigual, população diferente e incerteza estatística. Rastrear não é apenas testar: precisa de confirmação diagnóstica, encaminhamento e tratamento acessíveis a quem tiver resultado alterado."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Comece com a pergunta clínica",
+      "html": "<p>Antes do exame, defina quem será testado e o que o resultado vai mudar. Estime probabilidade pré-teste com prevalência no grupo e achados individuais. O mesmo exame pode ter utilidade diferente no rastreamento de assintomáticos e na investigação de pessoas sintomáticas.</p>"
+    },
+    {
+      "title": "Monte uma tabela 2×2",
+      "html": "<p>Cruze o resultado do exame com a classificação pelo padrão de referência. Verdadeiro positivo e falso negativo estão no grupo com doença; verdadeiro negativo e falso positivo estão no grupo sem doença. Sensibilidade é VP ÷ (VP + FN); especificidade é VN ÷ (VN + FP).</p>"
+    },
+    {
+      "title": "Valores preditivos mudam com a população",
+      "html": "<p>Valor preditivo positivo é VP ÷ (VP + FP), entre resultados positivos. Valor preditivo negativo é VN ÷ (VN + FN), entre resultados negativos. Se sensibilidade e especificidade permanecerem constantes, reduzir a prevalência tende a reduzir o VPP e elevar o VPN. Na prática, o espectro clínico também pode alterar desempenho.</p>"
+    },
+    {
+      "title": "Do pré ao pós-teste",
+      "html": "<p>Razão de verossimilhança positiva = sensibilidade ÷ (1 − especificidade); negativa = (1 − sensibilidade) ÷ especificidade. Multiplique as chances pré-teste pela razão apropriada, depois reconverta para probabilidade. Se o resultado não muda a conduta ou se confirmação não está disponível, reavalie o papel do exame.</p>"
+    },
+    {
+      "title": "Avalie o padrão de referência e o processo",
+      "html": "<p>Um teste não se torna padrão-ouro porque é mais novo. Considere padrão de referência inadequado, verificação desigual, população diferente e incerteza estatística. Rastrear não é apenas testar: precisa de confirmação diagnóstica, encaminhamento e tratamento acessíveis a quem tiver resultado alterado.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional. Consulte a diretriz e o protocolo institucional; revisão clínica independente pendente.",
+  "references": [
+    {
+      "title": "FDA — Statistical Guidance on Reporting Results from Studies Evaluating Diagnostic Tests",
+      "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/statistical-guidance-reporting-results-studies-evaluating-diagnostic-tests-guidance-industry-and-fda"
+    },
+    {
+      "title": "Bárbara D’Alegria — Testes Diagnósticos, resumo (2021)",
+      "url": "https://drive.google.com/file/d/1A3CAFk4b9PZu886T2EmdRjm7mBTio0Yv/view"
+    }
+  ],
+  "case": {
+    "title": "Duas unidades, mesmo teste",
+    "presentation": "Duas UBS usam teste com sensibilidade e especificidade semelhantes. A unidade A investiga pessoas sintomáticas, com prevalência maior. A unidade B testa uma população de risco baixo.",
+    "question": "Em qual cenário tende a haver menor VPP?",
+    "options": [
+      "Unidade A",
+      "Unidade B",
+      "Igual por definição",
+      "A prevalência só altera a especificidade"
+    ],
+    "answer": 1,
+    "explanation": "Com desempenho comparável, testar uma população de menor prevalência diminui a proporção de verdadeiros positivos entre os resultados positivos.",
+    "reference": {
+      "title": "FDA — Statistical Guidance on Reporting Results from Studies Evaluating Diagnostic Tests",
+      "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/statistical-guidance-reporting-results-studies-evaluating-diagnostic-tests-guidance-industry-and-fda"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "testes-diagnosticos-na-aps:f001",
+      "question": "Entre todos os testes positivos, qual medida informa a fração realmente doente?",
+      "answer": "Valor preditivo positivo; não confundir com sensibilidade, cujo denominador são os doentes."
+    },
+    {
+      "id": "testes-diagnosticos-na-aps:f002",
+      "question": "O que tende a acontecer com o VPP quando se testa população de menor prevalência com o mesmo desempenho?",
+      "answer": "O VPP cai, pois falsos positivos passam a representar maior fração dos testes positivos."
+    }
+  ],
+  "questions": [
+    {
+      "id": "testes-diagnosticos-na-aps:q001",
+      "stem": "Uma equipe revisa a introdução de um teste em 1.000 pessoas assintomáticas. O padrão de referência confirma doença em 100. O novo teste é positivo em 90 pessoas com doença e em 90 pessoas sem doença; todos receberam o padrão de referência. Uma residente quer comunicar a chance de doença dada a positividade nesse grupo.\n\nQual é o valor preditivo positivo nessa amostra?",
+      "options": [
+        "90%, porque 90 dos 100 doentes foram detectados.",
+        "90%, porque 810 dos 900 não doentes tiveram teste negativo.",
+        "10%, porque essa é a prevalência antes da aplicação do teste.",
+        "50%, porque 90 dos 180 testes positivos eram verdadeiros positivos."
+      ],
+      "answer": 3,
+      "explanation": "Há 90 verdadeiros positivos e 90 falsos positivos. O denominador para VPP é 180, resultando em 90 dividido por 180, ou 50%.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Uma equipe revisa a introdução de um teste em 1.000 pessoas assintomáticas. O padrão de referência confirma doença em 100. O novo teste é positivo em 90 pessoas com doença e em 90 pessoas sem doença; todos receberam o padrão de referência. Uma residente quer comunicar a chance de doença dada a positividade nesse grupo.\n\nQual é o valor preditivo positivo nessa amostra?",
+        "options": [
+          "90%, porque 90 dos 100 doentes foram detectados.",
+          "90%, porque 810 dos 900 não doentes tiveram teste negativo.",
+          "10%, porque essa é a prevalência antes da aplicação do teste.",
+          "50%, porque 90 dos 180 testes positivos eram verdadeiros positivos."
+        ],
+        "answer": 3,
+        "why": [
+          "Noventa entre cem doentes mede sensibilidade, ou seja, frequência de positividade na presença de doença, e não a probabilidade de doença após positividade.",
+          "O cálculo feito entre pessoas sem doença mede especificidade. Ele não responde qual fração dos testes positivos corresponde a doença verdadeira.",
+          "A prevalência é a probabilidade pré-teste neste grupo. Após resultado positivo, a fração de doentes deve ser calculada entre os positivos.",
+          "Há 90 verdadeiros positivos e 90 falsos positivos. O denominador para VPP é 180, resultando em 90 dividido por 180, ou 50%."
+        ],
+        "key": "Para responder quanto vale um teste positivo, use todos os testes positivos no denominador.",
+        "ref": "FDA — Statistical Guidance on Reporting Results from Studies Evaluating Diagnostic Tests",
+        "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/statistical-guidance-reporting-results-studies-evaluating-diagnostic-tests-guidance-industry-and-fda",
+        "checkedOn": "2026-12-05",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese original após consulta dirigida ao Drive e confronto com fonte externa.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-05",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "FDA — Statistical Guidance on Reporting Results from Studies Evaluating Diagnostic Tests",
+        "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/statistical-guidance-reporting-results-studies-evaluating-diagnostic-tests-guidance-industry-and-fda",
+        "scope": "Sensibilidade, especificidade, população estudada e padrão de referência."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Bárbara D’Alegria — Testes Diagnósticos, resumo (2021)",
+        "url": "https://drive.google.com/file/d/1A3CAFk4b9PZu886T2EmdRjm7mBTio0Yv/view",
+        "scope": "Seções 2 a 4: sensibilidade, especificidade, valores preditivos e probabilidade pré-teste.",
+        "driveFileId": "1A3CAFk4b9PZu886T2EmdRjm7mBTio0Yv",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}
