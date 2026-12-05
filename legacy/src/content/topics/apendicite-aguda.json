@@ -178,9 +178,9 @@
         "answer": 0,
         "why": [
           "Reflete evolução da dor visceral para parietal.",
-          "Sugere causa respiratória.",
-          "Não é manifestação típica.",
-          "Não é manifestação típica."
+          "Hemoptise é sangramento de origem respiratória e não explica a migração típica da dor abdominal na apendicite.",
+          "Poliúria indica aumento do volume urinário e remete a causas metabólicas ou renais, não à irritação peritoneal focal da apendicite.",
+          "Diplopia é um sintoma ocular ou neurológico, sem relação com a progressão de dor visceral para dor em fossa ilíaca direita."
         ],
         "key": "Apresentações atípicas existem.",
         "ref": "WSES Jerusalem Guidelines — edição 2025",
@@ -211,7 +211,7 @@
         ],
         "answer": 1,
         "why": [
-          "Não é prioritário.",
+          "TSH mede função tireoidiana e não identifica uma gestação ectópica no diagnóstico diferencial urgente.",
           "Permite considerar gestação ectópica e adaptar imagem.",
           "Não esclarece dor em FID.",
           "Não tem indicação inicial."
@@ -246,7 +246,7 @@
         "answer": 2,
         "why": [
           "Não há indicação rotineira.",
-          "Não há indicação.",
+          "Após controle adequado do foco em apendicite não complicada, antibiótico vitalício não agrega benefício e aumenta eventos adversos e resistência.",
           "Profilaxia perioperatória é suficiente em geral.",
           "Não é indicado de rotina."
         ],

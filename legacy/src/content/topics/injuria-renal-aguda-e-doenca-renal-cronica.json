@@ -236,8 +236,28 @@
       "answer": 0,
       "explanation": "Critérios incluem aumento ≥0,3 mg/dL em 48h, ≥1,5 vez basal em 7 dias ou oligúria.",
       "difficulty": "Médio",
-      "review": "legacy",
-      "editorial": null
+      "review": "editorial",
+      "editorial": {
+        "stem": "Critério clássico de IRA:",
+        "options": [
+          "Creatinina +0,3 mg/dL em 48 horas",
+          "Creatinina sempre >5 mg/dL",
+          "TFGe <90 por um dia",
+          "Proteinúria isolada"
+        ],
+        "answer": 0,
+        "level": "Médio",
+        "why": [
+          "Elevação de creatinina ≥0,3 mg/dL em 48 horas é um critério de IRA; aumento relativo ou diurese reduzida também podem defini-la.",
+          "A definição depende da variação aguda ou diurese, não de atingir um valor absoluto alto.",
+          "TFGe estimada é pouco confiável quando a creatinina muda rapidamente; um número abaixo de 90 isolado não define IRA.",
+          "Proteinúria pode sinalizar dano renal, mas isoladamente não estabelece alteração aguda da função."
+        ],
+        "key": "Critérios incluem aumento ≥0,3 mg/dL em 48h, ≥1,5 vez basal em 7 dias ou oligúria.",
+        "ref": "KDIGO — Clinical Practice Guideline for Acute Kidney Injury (2012)",
+        "url": "https://kdigo.org/wp-content/uploads/2016/10/KDIGO-2012-AKI-Guideline-English.pdf",
+        "checkedOn": "2026-12-05"
+      }
     },
     {
       "id": "injuria-renal-aguda-e-doenca-renal-cronica:q002",
@@ -251,8 +271,28 @@
       "answer": 1,
       "explanation": "Perdas e hipovolemia reduzem perfusão renal.",
       "difficulty": "Fácil",
-      "review": "legacy",
-      "editorial": null
+      "review": "editorial",
+      "editorial": {
+        "stem": "Diarreia intensa, hipotensão e mucosas secas com IRA sugerem:",
+        "options": [
+          "Pós-renal",
+          "IRA pré-renal",
+          "Glomerulonefrite obrigatória",
+          "Doença policística"
+        ],
+        "answer": 1,
+        "level": "Fácil",
+        "why": [
+          "IRA pós-renal decorre de obstrução urinária; história e exame descritos apontam para perda de volume.",
+          "Perda gastrointestinal com hipotensão e mucosas secas sugere hipoperfusão renal; persistência pode evoluir para lesão tubular.",
+          "O caso não descreve sedimento ativo ou outros achados que imponham glomerulonefrite.",
+          "Doença policística é condição estrutural crônica e não é a melhor explicação para início após perda de volume."
+        ],
+        "key": "Perdas e hipovolemia reduzem perfusão renal.",
+        "ref": "KDIGO — Clinical Practice Guideline for Acute Kidney Injury (2012)",
+        "url": "https://kdigo.org/wp-content/uploads/2016/10/KDIGO-2012-AKI-Guideline-English.pdf",
+        "checkedOn": "2026-12-05"
+      }
     },
     {
       "id": "injuria-renal-aguda-e-doenca-renal-cronica:q003",
@@ -266,8 +306,28 @@
       "answer": 0,
       "explanation": "DRC exige anormalidade por ≥3 meses.",
       "difficulty": "Fácil",
-      "review": "legacy",
-      "editorial": null
+      "review": "editorial",
+      "editorial": {
+        "stem": "Definição temporal de DRC:",
+        "options": [
+          "Alteração renal por pelo menos 3 meses",
+          "Creatinina alta por 24h",
+          "Oligúria por 2h",
+          "Hematúria isolada"
+        ],
+        "answer": 0,
+        "level": "Fácil",
+        "why": [
+          "DRC requer alteração de estrutura ou função renal por pelo menos três meses e com implicações para a saúde.",
+          "Creatinina elevada por um dia não distingue injúria aguda de alteração crônica.",
+          "Oligúria breve não demonstra persistência da alteração necessária para DRC.",
+          "Hematúria isolada não estabelece cronicidade nem necessariamente origem renal; deve ser investigada conforme contexto."
+        ],
+        "key": "DRC exige anormalidade por ≥3 meses.",
+        "ref": "KDIGO 2024 — CKD Evaluation and Management (published guideline)",
+        "url": "https://kdigo.org/guidelines/ckd-evaluation-and-management/",
+        "checkedOn": "2026-12-05"
+      }
     },
     {
       "id": "injuria-renal-aguda-e-doenca-renal-cronica:q004",
@@ -281,8 +341,28 @@
       "answer": 0,
       "explanation": "Hipercalemia refratária pode causar arritmia fatal.",
       "difficulty": "Médio",
-      "review": "legacy",
-      "editorial": null
+      "review": "editorial",
+      "editorial": {
+        "stem": "Indicação clássica de diálise se refratária:",
+        "options": [
+          "Hipercalemia grave",
+          "Creatinina 1,3 isolada",
+          "Proteinúria leve",
+          "Hipertensão controlada"
+        ],
+        "answer": 0,
+        "level": "Médio",
+        "why": [
+          "Hipercalemia grave refratária a medidas clínicas ameaça o ritmo cardíaco e pode exigir terapia renal substitutiva urgente.",
+          "Creatinina de 1,3 mg/dL isoladamente não indica diálise; a decisão depende do contexto e das complicações.",
+          "Proteinúria leve é marcador a investigar, e não uma indicação aguda de diálise.",
+          "Pressão controlada não identifica complicação renal refratária que justifique iniciar diálise."
+        ],
+        "key": "Hipercalemia refratária pode causar arritmia fatal.",
+        "ref": "KDIGO — Clinical Practice Guideline for Acute Kidney Injury (2012)",
+        "url": "https://kdigo.org/wp-content/uploads/2016/10/KDIGO-2012-AKI-Guideline-English.pdf",
+        "checkedOn": "2026-12-05"
+      }
     },
     {
       "id": "injuria-renal-aguda-e-doenca-renal-cronica:q005",
@@ -296,8 +376,28 @@
       "answer": 1,
       "explanation": "Classificação CGA: causa, categoria de TFG e albuminúria.",
       "difficulty": "Fácil",
-      "review": "legacy",
-      "editorial": null
+      "review": "editorial",
+      "editorial": {
+        "stem": "Classificação prognóstica KDIGO da DRC usa:",
+        "options": [
+          "Apenas ureia",
+          "Causa, TFG e albuminúria",
+          "Somente pressão arterial",
+          "Apenas idade"
+        ],
+        "answer": 1,
+        "level": "Fácil",
+        "why": [
+          "Ureia é influenciada por hidratação, dieta e catabolismo e não substitui os componentes de classificação KDIGO.",
+          "A classificação CGA integra causa, categoria de filtração glomerular e categoria de albuminúria para estratificar prognóstico.",
+          "Pressão arterial modifica risco, mas isoladamente não informa estágio de perda de filtração nem de albuminúria.",
+          "Idade contextualiza risco, porém não substitui causa, TFGe ou albuminúria."
+        ],
+        "key": "Classificação CGA: causa, categoria de TFG e albuminúria.",
+        "ref": "KDIGO 2024 — CKD Evaluation and Management (published guideline)",
+        "url": "https://kdigo.org/guidelines/ckd-evaluation-and-management/",
+        "checkedOn": "2026-12-05"
+      }
     },
     {
       "id": "injuria-renal-aguda-e-doenca-renal-cronica:q006",
@@ -311,8 +411,28 @@
       "answer": 1,
       "explanation": "A elevação de creatinina ≥0,3 mg/dL em 48 horas preenche critério KDIGO clássico de IRA, mesmo quando o valor absoluto não parece muito elevado.",
       "difficulty": "Médio",
-      "review": "legacy",
-      "editorial": null
+      "review": "editorial",
+      "editorial": {
+        "stem": "Paciente com diarreia intensa e hipotensão apresenta creatinina que aumentou 0,4 mg/dL em 48 horas. Como interpretar?",
+        "options": [
+          "Não caracteriza IRA porque creatinina está abaixo de 2 mg/dL",
+          "Preenche critério de injúria renal aguda",
+          "Define doença renal crônica por si só",
+          "Só tem IRA se houver anúria"
+        ],
+        "answer": 1,
+        "level": "Médio",
+        "why": [
+          "IRA pode ocorrer abaixo de 2 mg/dL; importa o aumento relativo ou absoluto no intervalo definido.",
+          "A elevação de 0,4 mg/dL em 48 horas ultrapassa o limiar diagnóstico de 0,3 mg/dL, mesmo sem outros critérios.",
+          "Uma mudança em 48 horas demonstra componente agudo, não persistência de dano por três meses.",
+          "IRA pode ser não oligúrica; anúria não é necessária quando o critério de creatinina foi atendido."
+        ],
+        "key": "A elevação de creatinina ≥0,3 mg/dL em 48 horas preenche critério KDIGO clássico de IRA, mesmo quando o valor absoluto não parece muito elevado.",
+        "ref": "KDIGO — Clinical Practice Guideline for Acute Kidney Injury (2012)",
+        "url": "https://kdigo.org/wp-content/uploads/2016/10/KDIGO-2012-AKI-Guideline-English.pdf",
+        "checkedOn": "2026-12-05"
+      }
     },
     {
       "id": "injuria-renal-aguda-e-doenca-renal-cronica:q007",
@@ -326,8 +446,28 @@
       "answer": 1,
       "explanation": "Hipercalemia com alterações eletrocardiográficas é emergência: cálcio IV estabiliza membrana, enquanto insulina/glicose e beta-agonista deslocam K; medidas definitivas removem potássio e tratam a causa.",
       "difficulty": "Médio",
-      "review": "legacy",
-      "editorial": null
+      "review": "editorial",
+      "editorial": {
+        "stem": "Paciente com IRA apresenta potássio de 7,0 mEq/L e ondas T apiculadas no ECG. Qual é a prioridade imediata?",
+        "options": [
+          "Aguardar nova dosagem em 24 horas",
+          "Estabilizar membrana miocárdica com cálcio IV e iniciar medidas de deslocamento/remoção de potássio",
+          "Administrar apenas resina por via oral",
+          "Orientar dieta pobre em potássio e dar alta"
+        ],
+        "answer": 1,
+        "level": "Médio",
+        "why": [
+          "Alterações eletrocardiográficas com potássio de 7,0 indicam risco imediato de arritmia, incompatível com espera de 24 horas.",
+          "O cálcio IV protege o miocárdio sem reduzir o potássio; medidas de redistribuição e remoção e monitorização devem ser iniciadas prontamente.",
+          "Resina oral isolada não protege o miocárdio imediatamente e não é suficiente no quadro de emergência.",
+          "Dieta atua no controle de longo prazo e alta é insegura diante de hipercalemia com alteração elétrica."
+        ],
+        "key": "Hipercalemia com alterações eletrocardiográficas é emergência: cálcio IV estabiliza membrana, enquanto insulina/glicose e beta-agonista deslocam K; medidas definitivas removem potássio e tratam a causa.",
+        "ref": "UK Kidney Association — Management of Hyperkalaemia in Adults",
+        "url": "https://guidelines.ukkidney.org/hyperkalaemia/",
+        "checkedOn": "2026-12-05"
+      }
     },
     {
       "id": "injuria-renal-aguda-e-doenca-renal-cronica:q008",
@@ -341,8 +481,28 @@
       "answer": 1,
       "explanation": "Bloqueio do sistema renina-angiotensina é indicado em perfis com albuminúria e hipertensão; não combinar IECA+BRA rotineiramente e monitorar creatinina e potássio após início/ajuste.",
       "difficulty": "Difícil",
-      "review": "legacy",
-      "editorial": null
+      "review": "editorial",
+      "editorial": {
+        "stem": "Paciente com DRC apresenta albuminúria persistente e hipertensão. Qual classe farmacológica é frequentemente nefroprotetora, conforme contexto?",
+        "options": [
+          "AINE de uso contínuo",
+          "IECA ou BRA, com monitorização de creatinina e potássio",
+          "Combinação de IECA e BRA de rotina",
+          "Corticoide em todos os pacientes"
+        ],
+        "answer": 1,
+        "level": "Difícil",
+        "why": [
+          "AINE contínuo pode reduzir perfusão renal e agravar IRA, hipertensão e retenção de volume.",
+          "IECA ou BRA pode reduzir albuminúria e progressão conforme a indicação; monitore creatinina, potássio e pressão após iniciar ou titular.",
+          "Duplo bloqueio de rotina eleva risco de hipercalemia e IRA sem benefício que justifique essa estratégia.",
+          "Corticoide trata etiologias selecionadas, não toda DRC albuminúrica com hipertensão."
+        ],
+        "key": "Bloqueio do sistema renina-angiotensina é indicado em perfis com albuminúria e hipertensão; não combinar IECA+BRA rotineiramente e monitorar creatinina e potássio após início/ajuste.",
+        "ref": "KDIGO 2024 — CKD Evaluation and Management (published guideline)",
+        "url": "https://kdigo.org/guidelines/ckd-evaluation-and-management/",
+        "checkedOn": "2026-12-05"
+      }
     },
     {
       "id": "injuria-renal-aguda-e-doenca-renal-cronica:q009",
@@ -356,8 +516,28 @@
       "answer": 2,
       "explanation": "A decisão é clínica e guiada por complicações refratárias, não por um valor isolado de creatinina ou ureia. O mnemônico AEIOU pode ajudar a organizar a avaliação.",
       "difficulty": "Médio",
-      "review": "legacy",
-      "editorial": null
+      "review": "editorial",
+      "editorial": {
+        "stem": "Qual conjunto de achados configura indicação clássica para considerar terapia renal substitutiva urgente?",
+        "options": [
+          "Creatinina elevada isoladamente",
+          "TFGe abaixo de 60 em uma única coleta",
+          "Hipercalemia refratária, acidose grave refratária, edema pulmonar refratário ou complicações urêmicas",
+          "Oligúria de uma hora sem outros dados"
+        ],
+        "answer": 2,
+        "level": "Médio",
+        "why": [
+          "Creatinina isolada não capta urgência nem grau de refratariedade; a tendência e as complicações orientam decisão.",
+          "Alterações eletrolíticas, acidose ou sobrecarga refratárias e complicações urêmicas são indicações reconhecidas para avaliação urgente de diálise.",
+          "TFGe abaixo de 60 em coleta única não equivale a insuficiência renal dialítica e nem confirma cronicidade.",
+          "Uma hora de oligúria sem outros dados requer avaliação, não indica diálise automaticamente."
+        ],
+        "key": "A decisão é clínica e guiada por complicações refratárias, não por um valor isolado de creatinina ou ureia. O mnemônico AEIOU pode ajudar a organizar a avaliação.",
+        "ref": "NICE NG148 — Lesão renal aguda",
+        "url": "https://www.nice.org.uk/guidance/ng148/chapter/recommendations",
+        "checkedOn": "2026-12-05"
+      }
     },
     {
       "id": "injuria-renal-aguda-e-doenca-renal-cronica:q010",
@@ -371,8 +551,28 @@
       "answer": 1,
       "explanation": "A cronicidade de pelo menos três meses diferencia DRC de alterações agudas. Classificar causa, categoria de TFG e albuminúria auxilia prognóstico e manejo.",
       "difficulty": "Fácil",
-      "review": "legacy",
-      "editorial": null
+      "review": "editorial",
+      "editorial": {
+        "stem": "Para classificar DRC, qual elemento temporal é necessário?",
+        "options": [
+          "Uma creatinina discretamente elevada em um dia",
+          "Anormalidade de estrutura ou função renal presente por pelo menos 3 meses",
+          "Qualquer episódio isolado de hematúria",
+          "TFGe menor que 90 por 24 horas"
+        ],
+        "answer": 1,
+        "level": "Fácil",
+        "why": [
+          "Um resultado de creatinina elevado não demonstra persistência e pode refletir alteração aguda ou transitória.",
+          "DRC exige alterações estruturais ou funcionais com implicações para a saúde persistentes por pelo menos três meses.",
+          "Um episódio isolado pode ter causas transitórias, inclusive extrarrenais, e não demonstra cronicidade.",
+          "TFGe inferior a 90, especialmente sem outros marcadores de dano, não diagnostica DRC em 24 horas."
+        ],
+        "key": "A cronicidade de pelo menos três meses diferencia DRC de alterações agudas. Classificar causa, categoria de TFG e albuminúria auxilia prognóstico e manejo.",
+        "ref": "KDIGO 2024 — CKD Evaluation and Management (published guideline)",
+        "url": "https://kdigo.org/guidelines/ckd-evaluation-and-management/",
+        "checkedOn": "2026-12-05"
+      }
     },
     {
       "id": "injuria-renal-aguda-e-doenca-renal-cronica:q011",

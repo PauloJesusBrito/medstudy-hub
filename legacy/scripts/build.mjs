@@ -31,22 +31,22 @@ for(const [index,t] of topics.entries()){
     assert(q.id.startsWith(t.id+':q') && text(q.stem) && q.options?.length === 4 && q.options.every(text) &&
       new Set(q.options).size === 4 && Number.isInteger(q.answer) && q.answer >= 0 && q.answer < 4 &&
       text(q.explanation) && difficulty.includes(q.difficulty), `Questão inválida: ${q.id}`);
-    assert(['legacy','editorial'].includes(q.review), `Status inválido: ${q.id}`);
-    if (q.review === 'editorial') {
+    assert(q.review === 'editorial', `Questão sem justificativas por alternativa: ${q.id}`);
+    {
       const e = q.editorial;
       assert(e && e.answer === q.answer && JSON.stringify(e.options) === JSON.stringify(q.options) &&
-        e.why?.length === 4 && e.why.every(text) && text(e.key) && text(e.ref) && url(e.url), `Justificativa incompleta: ${q.id}`);
+        e.why?.length === 4 && e.why.every(reason => text(reason) && reason.trim().split(/\s+/u).length >= 4) &&
+        new Set(e.why.map(reason => reason.trim().toLowerCase())).size === 4 && text(e.key) && text(e.ref) && url(e.url), `Justificativa incompleta: ${q.id}`);
       assert(e.format === undefined || e.format === 'clinical-vignette', `Formato editorial inválido: ${q.id}`);
       if (e.format === 'clinical-vignette') {
         const paragraphs = q.stem.trim().split(/\n\s*\n/u);
         const words = value => value.trim().split(/\s+/u).length;
         assert(paragraphs.length >= 2 && words(paragraphs[0]) >= 30 && paragraphs.at(-1).endsWith('?') &&
           e.stem === q.stem && e.level === q.difficulty && q.explanation === e.why[q.answer] &&
-          new Set(e.why.map(reason => reason.trim().toLowerCase())).size === 4 &&
           e.why.every(reason => words(reason) >= 17) && /^\d{4}-\d{2}-\d{2}$/.test(e.checkedOn ?? ''),
           `Vinheta ou justificativas abaixo do padrão editorial: ${q.id}`);
       }
-    } else assert(!q.editorial, `Status editorial inconsistente: ${q.id}`);
+    }
   }
   assert(Array.isArray(t.flashcards),`Flashcards inválidos: ${t.id}`);for(const f of t.flashcards){unique(f.id);assert(f.id.startsWith(t.id+':f')&&text(f.question)&&text(f.answer),`Flashcard inválido: ${f.id}`)}
   assert(t.case === null || validCase(t.case), `Caso clínico inválido: ${t.id}`);

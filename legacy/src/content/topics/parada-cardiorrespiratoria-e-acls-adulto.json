@@ -140,10 +140,10 @@
         ],
         "answer": 2,
         "why": [
-          "Não é chocável.",
-          "Não é chocável.",
-          "Desfibrilação é indicada.",
-          "Não há PCR."
+          "Na assistolia não há atividade elétrica ventricular efetiva a desfibrilar; confirmar o traçado, iniciar RCP e seguir o algoritmo não chocável.",
+          "Na atividade elétrica sem pulso, há atividade organizada sem débito detectável; a conduta é RCP e busca de causas reversíveis, não choque.",
+          "Fibrilação ventricular é atividade elétrica caótica sem débito efetivo; desfibrilação precoce, junto à RCP, pode permitir retomada de ritmo organizado.",
+          "Ritmo sinusal com pulso não corresponde a parada cardiorrespiratória e não justifica desfibrilação."
         ],
         "key": "FV/TVSP são chocáveis.",
         "ref": "AHA 2025 — Adult Advanced Life Support",
@@ -174,10 +174,10 @@
         ],
         "answer": 1,
         "why": [
-          "Insuficiente.",
-          "Faixa recomendada.",
+          "Sessenta compressões por minuto estão abaixo do intervalo recomendado no adulto, reduzindo o número de compressões efetivas durante a RCP.",
+          "Entre 100 e 120 por minuto é a faixa recomendada, mantendo profundidade adequada, retorno completo do tórax e interrupções mínimas.",
           "Prejudica qualidade e retorno.",
-          "Insuficiente."
+          "Trinta por minuto é uma frequência muito abaixo do necessário; trinta é o número de compressões por ciclo no protocolo 30:2, não a frequência por minuto."
         ],
         "key": "RCP de alta qualidade.",
         "ref": "AHA 2025 — Adult Advanced Life Support",
@@ -211,7 +211,7 @@
           "Assistolia não é chocável.",
           "Priorizar RCP, adrenalina e causas reversíveis.",
           "Amiodarona não é rotina nesse ritmo.",
-          "Não atrasar RCP."
+          "Aguardar ECG de 12 derivações atrasa RCP e tratamento do ritmo não chocável; a monitorização inicial permite conduzir o algoritmo."
         ],
         "key": "Ritmo define algoritmo.",
         "ref": "AHA 2025 — Adult Advanced Life Support",

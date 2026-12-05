@@ -196,7 +196,7 @@
         ],
         "answer": 1,
         "why": [
-          "Não define gravidade.",
+          "Cor do escarro isolada não mede oxigenação nem estabilidade hemodinâmica e não identifica, por si só, risco imediato.",
           "Indica comprometimento de troca gasosa.",
           "Isoladamente não indica gravidade.",
           "Não indica disfunção orgânica."
@@ -232,7 +232,7 @@
         "why": [
           "É primeira opção para baixa gravidade.",
           "Não é cobertura universal.",
-          "Antifúngico sem indicação.",
+          "Fluconazol é antifúngico e não cobre bactérias respiratórias que motivam antibiótico empírico em pneumonia comunitária de baixa gravidade.",
           "Antiviral sem indicação nesse cenário."
         ],
         "key": "Escolher espectro proporcional.",
@@ -265,7 +265,7 @@
         "answer": 2,
         "why": [
           "Duração não resolve necessariamente falha.",
-          "Piora exige investigação.",
+          "Piora após 72 horas pede reavaliação de gravidade, diagnóstico, adesão, resistência ou complicações como derrame, não suspensão da investigação.",
           "Pode haver empiema, resistência ou diagnóstico alternativo.",
           "Corticoide não é universal."
         ],
@@ -366,7 +366,7 @@
         ],
         "answer": 3,
         "why": [
-          "Avalia febre.",
+          "Temperatura axilar sinaliza febre, mas não informa a saturação de oxigênio arterial nem substitui a oximetria.",
           "Avalia a condição hemodinâmica.",
           "Pode compor o CURB65.",
           "A oximetria ajuda a reconhecer hipoxemia e deve ser interpretada no contexto."

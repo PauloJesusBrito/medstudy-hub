@@ -197,8 +197,28 @@
       "answer": 1,
       "explanation": "Síndrome nefrítica é inflamatória e apresenta hematúria glomerular, cilindros, hipertensão e queda de TFG.",
       "difficulty": "Médio",
-      "review": "legacy",
-      "editorial": null
+      "review": "editorial",
+      "editorial": {
+        "stem": "Hematúria dismórfica, cilindros hemáticos, edema e hipertensão indicam:",
+        "options": [
+          "Síndrome nefrótica",
+          "Síndrome nefrítica",
+          "Cistite simples",
+          "Diabetes insípido"
+        ],
+        "answer": 1,
+        "level": "Médio",
+        "why": [
+          "Síndrome nefrótica é dominada por proteinúria intensa e hipoalbuminemia; não explica melhor o sedimento hemático inflamatório descrito.",
+          "Hemácias dismórficas e cilindros hemáticos indicam sangramento glomerular; hipertensão e edema completam o padrão nefrítico.",
+          "Cistite pode causar hematúria, mas não costuma produzir dismorfismo glomerular nem cilindros hemáticos.",
+          "Diabetes insípido causa poliúria de urina diluída, não sedimento glomerular ativo."
+        ],
+        "key": "Síndrome nefrítica é inflamatória e apresenta hematúria glomerular, cilindros, hipertensão e queda de TFG.",
+        "ref": "KDIGO — doenças glomerulares",
+        "url": "https://kdigo.org/guidelines/gd/",
+        "checkedOn": "2026-12-05"
+      }
     },
     {
       "id": "doencas-tubulointersticiais-e-glomerulares:q002",
@@ -212,8 +232,28 @@
       "answer": 1,
       "explanation": "Tríade central da síndrome nefrótica é proteinúria intensa, hipoalbuminemia e edema.",
       "difficulty": "Fácil",
-      "review": "legacy",
-      "editorial": null
+      "review": "editorial",
+      "editorial": {
+        "stem": "Proteinúria maciça, hipoalbuminemia e edema definem:",
+        "options": [
+          "Hematúria isolada",
+          "Síndrome nefrótica",
+          "Piúria e disúria",
+          "Hipercalcemia"
+        ],
+        "answer": 1,
+        "level": "Fácil",
+        "why": [
+          "Hematúria isolada descreve sangue na urina sem os achados associados, não proteinúria maciça com edema.",
+          "Perda glomerular intensa de proteínas causa hipoalbuminemia e favorece edema, compondo síndrome nefrótica.",
+          "Piúria e disúria sugerem inflamação ou infecção urinária, não o padrão de perda proteica importante.",
+          "Hipercalcemia é alteração eletrolítica que não define esse quadro de proteinúria e edema."
+        ],
+        "key": "Tríade central da síndrome nefrótica é proteinúria intensa, hipoalbuminemia e edema.",
+        "ref": "KDIGO — doenças glomerulares",
+        "url": "https://kdigo.org/guidelines/gd/",
+        "checkedOn": "2026-12-05"
+      }
     },
     {
       "id": "doencas-tubulointersticiais-e-glomerulares:q003",
@@ -227,8 +267,28 @@
       "answer": 0,
       "explanation": "Pode indicar anti-MBG ou vasculite ANCA com hemorragia alveolar e glomerulonefrite.",
       "difficulty": "Fácil",
-      "review": "legacy",
-      "editorial": null
+      "review": "editorial",
+      "editorial": {
+        "stem": "Hemoptise, anemia, creatinina crescente e hematúria sugerem:",
+        "options": [
+          "Síndrome pulmão-rim",
+          "Cistite",
+          "Nefrolitíase simples",
+          "Diabetes"
+        ],
+        "answer": 0,
+        "level": "Fácil",
+        "why": [
+          "Hemoptise e anemia sugerem hemorragia alveolar, e a deterioração renal com hematúria sugere glomerulonefrite; a combinação exige investigação urgente.",
+          "Cistite é restrita ao trato urinário inferior e não explica hemoptise nem lesão renal glomerular rapidamente crescente.",
+          "Cálculo pode causar hematúria, mas não explica o componente pulmonar nem o quadro combinado típico.",
+          "Diabetes pode causar doença renal crônica, mas não justifica isoladamente hemoptise com deterioração renal aguda e hematúria."
+        ],
+        "key": "Pode indicar anti-MBG ou vasculite ANCA com hemorragia alveolar e glomerulonefrite.",
+        "ref": "KDIGO 2024 — vasculites ANCA",
+        "url": "https://kdigo.org/guidelines/antineutrophilic-cytoplasmic-antibody-anca-associated-vasculitis-aav/",
+        "checkedOn": "2026-12-05"
+      }
     },
     {
       "id": "doencas-tubulointersticiais-e-glomerulares:q004",
@@ -242,8 +302,28 @@
       "answer": 0,
       "explanation": "Cilindros hemáticos e hemácias dismórficas indicam sangramento glomerular.",
       "difficulty": "Fácil",
-      "review": "legacy",
-      "editorial": null
+      "review": "editorial",
+      "editorial": {
+        "stem": "Achado que favorece origem glomerular da hematúria:",
+        "options": [
+          "Cilindros hemáticos",
+          "Cristais isolados",
+          "Bactérias isoladas",
+          "Glicosúria"
+        ],
+        "answer": 0,
+        "level": "Fácil",
+        "why": [
+          "Cilindros com hemácias se formam nos túbulos a partir de sangue de origem renal e são forte indício de glomerulonefrite no contexto.",
+          "Cristais indicam condições físico-químicas da urina e podem acompanhar litíase; não localizam sangramento no glomérulo.",
+          "Bacteriúria aponta para infecção ou colonização, não para origem glomerular do sangue.",
+          "Glicosúria pode resultar de hiperglicemia ou disfunção tubular proximal e não é marcador de hematúria glomerular."
+        ],
+        "key": "Cilindros hemáticos e hemácias dismórficas indicam sangramento glomerular.",
+        "ref": "KDIGO — doenças glomerulares",
+        "url": "https://kdigo.org/guidelines/gd/",
+        "checkedOn": "2026-12-05"
+      }
     },
     {
       "id": "doencas-tubulointersticiais-e-glomerulares:q005",
@@ -257,8 +337,28 @@
       "answer": 1,
       "explanation": "Retirada do agente causal é central; avaliação especializada/biópsia pode ser necessária.",
       "difficulty": "Fácil",
-      "review": "legacy",
-      "editorial": null
+      "review": "editorial",
+      "editorial": {
+        "stem": "Suspeita de nefrite intersticial medicamentosa:",
+        "options": [
+          "Manter o fármaco suspeito",
+          "Suspender/rever agente e avaliar função renal",
+          "Antibiótico sempre",
+          "Ignorar creatinina"
+        ],
+        "answer": 1,
+        "level": "Fácil",
+        "why": [
+          "Manter o medicamento prolonga possível exposição causadora e pode agravar a disfunção renal.",
+          "Retirar ou substituir o agente suspeito e acompanhar função renal e outras causas é a primeira medida quando factível.",
+          "Antibiótico só se houver indicação infecciosa; alguns antibióticos são justamente possíveis desencadeantes de nefrite intersticial.",
+          "A tendência da creatinina auxilia a avaliar gravidade, recuperação e necessidade de investigação adicional."
+        ],
+        "key": "Retirada do agente causal é central; avaliação especializada/biópsia pode ser necessária.",
+        "ref": "American Society of Nephrology — Manejo da nefrite intersticial aguda medicamentosa",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8808494/",
+        "checkedOn": "2026-12-05"
+      }
     },
     {
       "id": "doencas-tubulointersticiais-e-glomerulares:q006",
@@ -272,8 +372,28 @@
       "answer": 1,
       "explanation": "Proteinúria em faixa nefrótica, hipoalbuminemia e edema compõem a síndrome nefrótica. Investigar causa e complicações como trombose e infecção.",
       "difficulty": "Médio",
-      "review": "legacy",
-      "editorial": null
+      "review": "editorial",
+      "editorial": {
+        "stem": "Paciente com edema, proteinúria de 5 g/dia e albumina sérica de 2,1 g/dL apresenta qual síndrome?",
+        "options": [
+          "Síndrome nefrítica",
+          "Síndrome nefrótica",
+          "Cistite",
+          "Diabetes insípido"
+        ],
+        "answer": 1,
+        "level": "Médio",
+        "why": [
+          "O achado dominante é proteinúria em faixa nefrótica com hipoalbuminemia, não hematúria glomerular inflamatória descrita para padrão nefrítico.",
+          "Em adulto, 5 g/dia de proteinúria com albumina de 2,1 g/dL e edema compõem síndrome nefrótica.",
+          "Cistite pode causar disúria e urgência, não perdas proteicas dessa magnitude e edema por hipoalbuminemia.",
+          "Diabetes insípido altera concentração urinária, produzindo poliúria, não perda glomerular de proteínas."
+        ],
+        "key": "Proteinúria em faixa nefrótica, hipoalbuminemia e edema compõem a síndrome nefrótica. Investigar causa e complicações como trombose e infecção.",
+        "ref": "KDIGO — doenças glomerulares",
+        "url": "https://kdigo.org/guidelines/gd/",
+        "checkedOn": "2026-12-05"
+      }
     },
     {
       "id": "doencas-tubulointersticiais-e-glomerulares:q007",
@@ -287,8 +407,28 @@
       "answer": 1,
       "explanation": "Hematúria glomerular com cilindros, hipertensão e perda de função é padrão nefrítico e exige investigação etiológica, incluindo complemento e sorologias conforme hipótese.",
       "difficulty": "Difícil",
-      "review": "legacy",
-      "editorial": null
+      "review": "editorial",
+      "editorial": {
+        "stem": "Paciente apresenta hematúria dismórfica, cilindros hemáticos, hipertensão e queda da TFGe. Qual padrão sindrômico é mais provável?",
+        "options": [
+          "Síndrome nefrótica isolada",
+          "Síndrome nefrítica",
+          "Cólica ureteral simples",
+          "Síndrome de Fanconi"
+        ],
+        "answer": 1,
+        "level": "Difícil",
+        "why": [
+          "A síndrome nefrótica isolada exige destaque para perda proteica importante; o sedimento inflamatório e a queda da TFGe dominam aqui.",
+          "Dismorfismo, cilindros hemáticos, hipertensão e queda de filtração são compatíveis com síndrome nefrítica por inflamação glomerular.",
+          "Cólica ureteral pode causar hematúria, mas não costuma gerar cilindros hemáticos nem dismorfismo glomerular.",
+          "Fanconi causa perdas tubulares proximais, como fosfatúria e glicosúria, não esse sedimento hemático."
+        ],
+        "key": "Hematúria glomerular com cilindros, hipertensão e perda de função é padrão nefrítico e exige investigação etiológica, incluindo complemento e sorologias conforme hipótese.",
+        "ref": "KDIGO — doenças glomerulares",
+        "url": "https://kdigo.org/guidelines/gd/",
+        "checkedOn": "2026-12-05"
+      }
     },
     {
       "id": "doencas-tubulointersticiais-e-glomerulares:q008",
@@ -302,8 +442,28 @@
       "answer": 1,
       "explanation": "A biópsia renal classifica a nefrite lúpica e informa atividade/cronicidade, fundamentais para escolher imunossupressão. A decisão considera contraindicações e contexto clínico.",
       "difficulty": "Difícil",
-      "review": "legacy",
-      "editorial": null
+      "review": "editorial",
+      "editorial": {
+        "stem": "Paciente com suspeita de nefrite lúpica apresenta proteinúria e hematúria. Qual exame geralmente define classe histológica e orienta terapia?",
+        "options": [
+          "Radiografia simples",
+          "Biópsia renal, quando indicada e segura",
+          "Urocultura isolada",
+          "Dosagem de TSH"
+        ],
+        "answer": 1,
+        "level": "Difícil",
+        "why": [
+          "Radiografia não determina qual padrão histológico de lesão renal está presente no lúpus.",
+          "Biópsia renal, se indicada e segura, distingue classes e quantifica atividade e cronicidade, orientando o tratamento.",
+          "Urocultura ajuda a excluir infecção coexistente, mas não classifica depósitos e lesões glomerulares.",
+          "TSH avalia função tireoidiana, não fornece informação histológica renal."
+        ],
+        "key": "A biópsia renal classifica a nefrite lúpica e informa atividade/cronicidade, fundamentais para escolher imunossupressão. A decisão considera contraindicações e contexto clínico.",
+        "ref": "KDIGO 2024 — Lupus Nephritis",
+        "url": "https://kdigo.org/wp-content/uploads/2024/01/KDIGO-2024-Lupus-Nephritis-Guideline.pdf",
+        "checkedOn": "2026-12-05"
+      }
     },
     {
       "id": "doencas-tubulointersticiais-e-glomerulares:q009",
@@ -317,8 +477,28 @@
       "answer": 1,
       "explanation": "Hemorragia alveolar associada a glomerulonefrite rapidamente progressiva é uma emergência. Requer investigação rápida, muitas vezes biópsia e tratamento hospitalar especializado.",
       "difficulty": "Difícil",
-      "review": "legacy",
-      "editorial": null
+      "review": "editorial",
+      "editorial": {
+        "stem": "Paciente com hemoptise, anemia, creatinina rapidamente crescente e cilindros hemáticos. Qual síndrome deve ser tratada como emergência?",
+        "options": [
+          "Síndrome metabólica",
+          "Síndrome pulmão-rim por vasculite ANCA ou doença anti-MBG, entre outras causas",
+          "Cistite recorrente",
+          "Nefrolitíase não complicada"
+        ],
+        "answer": 1,
+        "level": "Difícil",
+        "why": [
+          "Síndrome metabólica reúne fatores de risco cardiometabólicos, não explica hemorragia alveolar com glomerulonefrite rapidamente progressiva.",
+          "Sangramento pulmonar suspeito e sedimento glomerular com deterioração rápida sugerem síndrome pulmão-rim; ANCA e anti-MBG são hipóteses, não diagnóstico presumido.",
+          "Cistite não explica cilindros hemáticos ou o comprometimento pulmonar simultâneo.",
+          "Cálculo isolado pode causar hematúria, mas não explica hemorragia alveolar e padrão glomerular."
+        ],
+        "key": "Hemorragia alveolar associada a glomerulonefrite rapidamente progressiva é uma emergência. Requer investigação rápida, muitas vezes biópsia e tratamento hospitalar especializado.",
+        "ref": "KDIGO 2024 — vasculites ANCA",
+        "url": "https://kdigo.org/guidelines/antineutrophilic-cytoplasmic-antibody-anca-associated-vasculitis-aav/",
+        "checkedOn": "2026-12-05"
+      }
     },
     {
       "id": "doencas-tubulointersticiais-e-glomerulares:q010",
@@ -332,8 +512,28 @@
       "answer": 1,
       "explanation": "A retirada precoce do agente suspeito é central. Corticoide pode ser considerado em casos selecionados após avaliação nefrológica e exclusão de infecção ou outras causas.",
       "difficulty": "Médio",
-      "review": "legacy",
-      "editorial": null
+      "review": "editorial",
+      "editorial": {
+        "stem": "Em suspeita de nefrite intersticial aguda medicamentosa, qual é a primeira medida frequentemente indicada?",
+        "options": [
+          "Manter o agente até a creatinina normalizar",
+          "Suspender o possível fármaco causador e avaliar a necessidade de investigação/tratamento adicional",
+          "Iniciar antibiótico em todos os casos",
+          "Indicar diálise automaticamente"
+        ],
+        "answer": 1,
+        "level": "Médio",
+        "why": [
+          "Continuar exposição ao provável agente pode prolongar inflamação e reduzir a chance de recuperação renal.",
+          "Suspender ou substituir o agente quando factível e avaliar evolução, causas alternativas e necessidade de nefrologia ou biópsia é a medida inicial.",
+          "Não há indicação universal de antimicrobiano; exposição a certos antibióticos pode ser a própria causa.",
+          "Diálise depende de complicações ou indicações específicas, não do rótulo de nefrite intersticial."
+        ],
+        "key": "A retirada precoce do agente suspeito é central. Corticoide pode ser considerado em casos selecionados após avaliação nefrológica e exclusão de infecção ou outras causas.",
+        "ref": "American Society of Nephrology — Manejo da nefrite intersticial aguda medicamentosa",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8808494/",
+        "checkedOn": "2026-12-05"
+      }
     }
   ],
   "provenance": {

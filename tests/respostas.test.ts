@@ -74,3 +74,15 @@ describe('Padrão de casos reformulados', () => {
     }
   });
 });
+
+it('entrega quatro justificativas distintas para cada questão do banco', () => {
+  const questions = practiceQuestions();
+  expect(questions.length).toBeGreaterThanOrEqual(391);
+  for (const question of questions) {
+    const result = gradeAnswer(question.id, 0);
+    const reasons = result?.editorial?.why ?? [];
+    expect(reasons, question.id).toHaveLength(question.options.length);
+    expect(new Set(reasons.map(reason => reason.trim().toLowerCase())).size, question.id).toBe(4);
+    for (const reason of reasons) expect(reason.trim().split(/\s+/).length, question.id).toBeGreaterThanOrEqual(4);
+  }
+});

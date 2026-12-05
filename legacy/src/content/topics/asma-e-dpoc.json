@@ -259,8 +259,28 @@
       "answer": 1,
       "explanation": "A variabilidade do fluxo expiratório pode ser demonstrada por resposta broncodilatadora significativa. Resultado negativo isolado não exclui asma; repetir durante sintomas ou usar outros testes quando necessário.",
       "difficulty": "Médio",
-      "review": "legacy",
-      "editorial": null
+      "review": "editorial",
+      "editorial": {
+        "stem": "Adulto com episódios variáveis de sibilância e VEF1/CVF baixo-normal. Qual achado apoia objetivamente asma?",
+        "options": [
+          "VEF1/CVF pós-BD persistentemente <0,70",
+          "Aumento do VEF1 ≥12% e ≥200 mL após broncodilatador",
+          "Radiografia normal isoladamente",
+          "Eosinofilia obrigatória em todos"
+        ],
+        "answer": 1,
+        "level": "Médio",
+        "why": [
+          "A relação pós-broncodilatador persistentemente reduzida sugere obstrução fixa, mas por si só não demonstra a variabilidade característica da asma.",
+          "Em adulto com sintomas variáveis, elevação do VEF1 de pelo menos 12% e 200 mL documenta reversibilidade e apoia asma.",
+          "Radiografia normal pode ocorrer na asma e em outras condições; ela não mede variação do fluxo expiratório.",
+          "Eosinofilia pode indicar inflamação do tipo 2, mas pode faltar na asma e estar presente em outras doenças."
+        ],
+        "key": "A variabilidade do fluxo expiratório pode ser demonstrada por resposta broncodilatadora significativa. Resultado negativo isolado não exclui asma; repetir durante sintomas ou usar outros testes quando necessário.",
+        "ref": "GINA 2026 — Global Strategy for Asthma Management and Prevention",
+        "url": "https://ginasthma.org/2026-gina-strategy-report/",
+        "checkedOn": "2026-12-05"
+      }
     },
     {
       "id": "asma-e-dpoc:q002",
@@ -274,8 +294,28 @@
       "answer": 2,
       "explanation": "GOLD exige obstrução persistente pós-broncodilatador. Deve-se considerar qualidade técnica, contexto clínico e repetir se o resultado estiver próximo do limiar.",
       "difficulty": "Médio",
-      "review": "legacy",
-      "editorial": null
+      "review": "editorial",
+      "editorial": {
+        "stem": "Qual é o critério espirométrico GOLD para confirmar DPOC?",
+        "options": [
+          "VEF1/CVF pré-broncodilatador <0,80",
+          "VEF1 <80% isoladamente",
+          "VEF1/CVF pós-broncodilatador <0,70",
+          "CVF <80% isoladamente"
+        ],
+        "answer": 2,
+        "level": "Médio",
+        "why": [
+          "O valor antes do broncodilatador não confirma obstrução persistente, e 0,80 não é o ponto de corte do GOLD.",
+          "Um VEF1 baixo isolado não diferencia padrão obstrutivo, restrição ou esforço insuficiente.",
+          "A relação VEF1/CVF abaixo de 0,70 após broncodilatador documenta obstrução persistente no contexto clínico apropriado.",
+          "Uma CVF reduzida não é critério de obstrução e pode exigir investigação de restrição."
+        ],
+        "key": "GOLD exige obstrução persistente pós-broncodilatador. Deve-se considerar qualidade técnica, contexto clínico e repetir se o resultado estiver próximo do limiar.",
+        "ref": "GOLD 2027 — Report and Pocket Guide",
+        "url": "https://goldcopd.org/2027-gold-report-and-pocket-guide/",
+        "checkedOn": "2026-12-05"
+      }
     },
     {
       "id": "asma-e-dpoc:q003",
@@ -289,8 +329,28 @@
       "answer": 2,
       "explanation": "GINA recomenda tratamento com CI para reduzir risco de exacerbações e desaconselha SABA isolado.",
       "difficulty": "Médio",
-      "review": "legacy",
-      "editorial": null
+      "review": "editorial",
+      "editorial": {
+        "stem": "Qual conduta farmacológica não é recomendada para asma em adultos?",
+        "options": [
+          "Tratamento contendo corticoide inalatório",
+          "CI-formoterol como alívio quando disponível e apropriado",
+          "SABA isolado como único tratamento",
+          "Revisar técnica e adesão"
+        ],
+        "answer": 2,
+        "level": "Médio",
+        "why": [
+          "O corticoide inalatório trata inflamação das vias aéreas e reduz exacerbações; é componente recomendado do tratamento.",
+          "A combinação apropriada com formoterol fornece alívio rápido e uma dose concomitante de anti-inflamatório.",
+          "SABA isolado alivia a broncoconstrição, mas não trata a inflamação e está associado a maior risco de exacerbação grave.",
+          "Revisar a administração e a regularidade de uso ajuda a distinguir falha terapêutica de uso inadequado."
+        ],
+        "key": "GINA recomenda tratamento com CI para reduzir risco de exacerbações e desaconselha SABA isolado.",
+        "ref": "GINA 2026 — Global Strategy for Asthma Management and Prevention",
+        "url": "https://ginasthma.org/2026-gina-strategy-report/",
+        "checkedOn": "2026-12-05"
+      }
     },
     {
       "id": "asma-e-dpoc:q004",
@@ -304,8 +364,28 @@
       "answer": 2,
       "explanation": "A estratégia Track 1 reduz exacerbações graves e simplifica o regime, desde que a formulação e a dose sejam adequadas e disponíveis.",
       "difficulty": "Fácil",
-      "review": "legacy",
-      "editorial": null
+      "review": "editorial",
+      "editorial": {
+        "stem": "Qual é a estratégia preferida pela GINA 2026 para muitos adultos/adolescentes?",
+        "options": [
+          "SABA isolado em todos",
+          "Antibiótico contínuo",
+          "Track 1 com CI-formoterol como alívio e, nas etapas superiores, MART",
+          "Corticoide oral diário como primeira linha"
+        ],
+        "answer": 2,
+        "level": "Fácil",
+        "why": [
+          "SABA isolado não oferece proteção anti-inflamatória nem é a estratégia preferida pela GINA.",
+          "Antibiótico contínuo não trata a inflamação asmática habitual; macrolídeo só é considerado em cenários selecionados.",
+          "A via preferida usa CI-formoterol para alívio e, nos degraus apropriados, a mesma combinação para manutenção e resgate (MART).",
+          "Corticoide oral diário traz toxicidade cumulativa e fica reservado, quando necessário, para doença grave sob avaliação especializada."
+        ],
+        "key": "A estratégia Track 1 reduz exacerbações graves e simplifica o regime, desde que a formulação e a dose sejam adequadas e disponíveis.",
+        "ref": "GINA 2026 — Global Strategy for Asthma Management and Prevention",
+        "url": "https://ginasthma.org/2026-gina-strategy-report/",
+        "checkedOn": "2026-12-05"
+      }
     },
     {
       "id": "asma-e-dpoc:q005",
@@ -319,8 +399,28 @@
       "answer": 1,
       "explanation": "A associação LABA+LAMA melhora broncodilatação e sintomas em pacientes selecionados; a indicação de CI depende de exacerbações, eosinófilos e asma concomitante.",
       "difficulty": "Médio",
-      "review": "legacy",
-      "editorial": null
+      "review": "editorial",
+      "editorial": {
+        "stem": "DPOC estável, dispneia persistente apesar de broncodilatador único. Qual classe/combinação costuma ser considerada?",
+        "options": [
+          "Corticoide oral contínuo",
+          "LABA + LAMA",
+          "Antibiótico diário para todos",
+          "CI isolado como monoterapia universal"
+        ],
+        "answer": 1,
+        "level": "Médio",
+        "why": [
+          "Corticoide sistêmico crônico não é escalonamento de rotina na DPOC estável, dado o balanço desfavorável de efeitos adversos.",
+          "LABA e LAMA atuam por mecanismos complementares e a dupla broncodilatação é uma opção para dispneia persistente após revisar técnica e causas concorrentes.",
+          "Antibiótico contínuo não é usado para aliviar dispneia estável; prevenção com macrolídeo tem indicações seletivas.",
+          "O corticoide inalatório não é monoterapia da DPOC; seu uso combinado depende do perfil de exacerbações e outros fatores."
+        ],
+        "key": "A associação LABA+LAMA melhora broncodilatação e sintomas em pacientes selecionados; a indicação de CI depende de exacerbações, eosinófilos e asma concomitante.",
+        "ref": "GOLD 2027 — Report and Pocket Guide",
+        "url": "https://goldcopd.org/2027-gold-report-and-pocket-guide/",
+        "checkedOn": "2026-12-05"
+      }
     },
     {
       "id": "asma-e-dpoc:q006",
@@ -334,8 +434,28 @@
       "answer": 1,
       "explanation": "GOLD 2027 recomenda curso de 5 dias com 40 mg/dia de prednisona-equivalente; cursos mais longos aumentam exposição sem benefício rotineiro.",
       "difficulty": "Fácil",
-      "review": "legacy",
-      "editorial": null
+      "review": "editorial",
+      "editorial": {
+        "stem": "Na exacerbação de DPOC, qual dose/duração sistêmica recomendada pelo GOLD 2027?",
+        "options": [
+          "Prednisona 5 mg/dia por 30 dias",
+          "Prednisona-equivalente 40 mg/dia por 5 dias",
+          "Dexametasona em dose única para todos",
+          "Corticoide sistêmico é sempre contraindicado"
+        ],
+        "answer": 1,
+        "level": "Fácil",
+        "why": [
+          "Não é o curso recomendado: a dose é menor e a exposição é desnecessariamente prolongada para uma exacerbação habitual.",
+          "Quando indicado, o esquema curto de 40 mg de prednisona-equivalente por dia durante cinco dias melhora a recuperação e limita exposição cumulativa.",
+          "Uma dose única de dexametasona não corresponde ao esquema de referência para todos os pacientes.",
+          "Corticoides sistêmicos têm indicação em exacerbações apropriadas; seus riscos exigem seleção, não contraindicação universal."
+        ],
+        "key": "GOLD 2027 recomenda curso de 5 dias com 40 mg/dia de prednisona-equivalente; cursos mais longos aumentam exposição sem benefício rotineiro.",
+        "ref": "GOLD 2027 — Report and Pocket Guide",
+        "url": "https://goldcopd.org/2027-gold-report-and-pocket-guide/",
+        "checkedOn": "2026-12-05"
+      }
     },
     {
       "id": "asma-e-dpoc:q007",
@@ -349,8 +469,28 @@
       "answer": 2,
       "explanation": "A indicação deve considerar purulência, microbiologia prévia, gravidade e necessidade ventilatória; a duração usual GOLD é 5 dias, com escolha guiada por resistência e protocolo local.",
       "difficulty": "Fácil",
-      "review": "legacy",
-      "editorial": null
+      "review": "editorial",
+      "editorial": {
+        "stem": "Na exacerbação de DPOC, quando antibiótico é mais justificável?",
+        "options": [
+          "Toda tosse seca",
+          "Eosinofilia isolada",
+          "Escarro purulento, cultura prévia positiva ou necessidade de ventilação",
+          "Dispneia crônica estável"
+        ],
+        "answer": 2,
+        "level": "Fácil",
+        "why": [
+          "Tosse seca isolada não aponta para infecção bacteriana e não justifica antibiótico rotineiro.",
+          "Eosinofilia não é marcador de infecção bacteriana; ela pode informar decisões sobre corticoides em certos cenários.",
+          "Purulência, cultura bacteriana prévia positiva ou necessidade de ventilação identificam situações de maior indicação, consideradas junto do quadro clínico.",
+          "Dispneia crônica sem piora não caracteriza exacerbação infecciosa e pede revisão do tratamento de base."
+        ],
+        "key": "A indicação deve considerar purulência, microbiologia prévia, gravidade e necessidade ventilatória; a duração usual GOLD é 5 dias, com escolha guiada por resistência e protocolo local.",
+        "ref": "GOLD 2027 — Report and Pocket Guide",
+        "url": "https://goldcopd.org/2027-gold-report-and-pocket-guide/",
+        "checkedOn": "2026-12-05"
+      }
     },
     {
       "id": "asma-e-dpoc:q008",
@@ -364,8 +504,28 @@
       "answer": 1,
       "explanation": "Acidose respiratória hipercápnica em exacerbação é indicação frequente de VNI quando não há contraindicação e há monitorização adequada.",
       "difficulty": "Difícil",
-      "review": "legacy",
-      "editorial": null
+      "review": "editorial",
+      "editorial": {
+        "stem": "Paciente com DPOC exacerbada, pH 7,29 e PaCO2 68 mmHg, consciente e sem contraindicação. Qual suporte ventilatório considerar?",
+        "options": [
+          "Oxigênio em alto fluxo sem monitorização",
+          "Ventilação não invasiva",
+          "Intubação obrigatória em todos",
+          "Alta com broncodilatador"
+        ],
+        "answer": 1,
+        "level": "Difícil",
+        "why": [
+          "Oxigênio titulado trata hipoxemia, mas alto fluxo sem vigilância não corrige a hipoventilação e pode agravar hipercapnia.",
+          "A acidose hipercápnica em paciente consciente e sem impedimentos favorece VNI, com reavaliação próxima da resposta.",
+          "Intubação é reservada para falha ou contraindicação da VNI e situações como incapacidade de proteger a via aérea ou deterioração.",
+          "Os dados mostram insuficiência respiratória aguda; broncodilatador ambulatorial não substitui suporte e monitorização."
+        ],
+        "key": "Acidose respiratória hipercápnica em exacerbação é indicação frequente de VNI quando não há contraindicação e há monitorização adequada.",
+        "ref": "GOLD 2027 — Report and Pocket Guide",
+        "url": "https://goldcopd.org/2027-gold-report-and-pocket-guide/",
+        "checkedOn": "2026-12-05"
+      }
     },
     {
       "id": "asma-e-dpoc:q009",
@@ -379,8 +539,28 @@
       "answer": 2,
       "explanation": "Oxigênio deve ser titulado e reavaliado por gasometria quando indicado; hiperóxia pode agravar retenção de CO2 em pacientes suscetíveis.",
       "difficulty": "Médio",
-      "review": "legacy",
-      "editorial": null
+      "review": "editorial",
+      "editorial": {
+        "stem": "Qual alvo de SpO2 é geralmente usado inicialmente em exacerbação de DPOC com risco de hipercapnia?",
+        "options": [
+          "100%",
+          "96–100% para todos",
+          "88–92%",
+          "80–84%"
+        ],
+        "answer": 2,
+        "level": "Médio",
+        "why": [
+          "Buscar saturação de 100% em paciente suscetível pode agravar retenção de CO₂, sem benefício demonstrado nesse alvo inicial.",
+          "Uma faixa alta indiscriminada não leva em conta o risco de hipercapnia; gasometria ajuda a ajustar a meta.",
+          "Oxigênio controlado visando 88–92% inicialmente equilibra hipoxemia e risco de piora de hipercapnia, com reavaliação clínica e gasométrica.",
+          "Essa faixa deixa hipoxemia relevante sem correção adequada e não é o alvo habitual."
+        ],
+        "key": "Oxigênio deve ser titulado e reavaliado por gasometria quando indicado; hiperóxia pode agravar retenção de CO2 em pacientes suscetíveis.",
+        "ref": "GOLD 2027 — Report and Pocket Guide",
+        "url": "https://goldcopd.org/2027-gold-report-and-pocket-guide/",
+        "checkedOn": "2026-12-05"
+      }
     },
     {
       "id": "asma-e-dpoc:q010",
@@ -394,8 +574,28 @@
       "answer": 1,
       "explanation": "A revisão sistemática desses fatores evita escalonamento desnecessário e identifica causas corrigíveis de mau controle.",
       "difficulty": "Médio",
-      "review": "legacy",
-      "editorial": null
+      "review": "editorial",
+      "editorial": {
+        "stem": "Antes de aumentar a etapa do tratamento da asma não controlada, o que revisar?",
+        "options": [
+          "Apenas radiografia",
+          "Diagnóstico, técnica inalatória, adesão, fatores de risco e comorbidades",
+          "Iniciar antibiótico prolongado",
+          "Suspender corticoide inalatório"
+        ],
+        "answer": 1,
+        "level": "Médio",
+        "why": [
+          "Radiografia pode ajudar em diagnósticos alternativos selecionados, mas não avalia adesão nem técnica do inalador.",
+          "Antes de subir a etapa, confirme diagnóstico, uso correto e adesão e procure exposições e comorbidades que imitam descontrole.",
+          "Antibiótico prolongado não corrige erros de administração nem é escalonamento rotineiro da asma.",
+          "Retirar corticoide inalatório diante de sintomas descontrolados pode aumentar exacerbações; primeiro investigue o motivo do descontrole."
+        ],
+        "key": "A revisão sistemática desses fatores evita escalonamento desnecessário e identifica causas corrigíveis de mau controle.",
+        "ref": "GINA 2026 — Global Strategy for Asthma Management and Prevention",
+        "url": "https://ginasthma.org/2026-gina-strategy-report/",
+        "checkedOn": "2026-12-05"
+      }
     },
     {
       "id": "asma-e-dpoc:q011",

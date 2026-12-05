@@ -200,8 +200,28 @@
       "answer": 1,
       "explanation": "Dor posicional/pleurítica, atrito e alterações difusas de ST/PR são clássicos de pericardite.",
       "difficulty": "Fácil",
-      "review": "legacy",
-      "editorial": null
+      "review": "editorial",
+      "editorial": {
+        "stem": "Dor pleurítica posicional, atrito e ST difuso sugerem:",
+        "options": [
+          "Infarto territorial típico",
+          "Pericardite aguda",
+          "Estenose mitral",
+          "Pneumotórax hipertensivo"
+        ],
+        "answer": 1,
+        "level": "Fácil",
+        "why": [
+          "Infarto territorial costuma seguir uma distribuição coronariana; o padrão difuso com dor posicional e atrito favorece inflamação pericárdica.",
+          "Dor pleurítica posicional, atrito pericárdico e alteração difusa do ST formam um conjunto típico de pericardite aguda.",
+          "Estenose mitral causa sopro diastólico e dispneia, não esse conjunto de dor e alteração eletrocardiográfica.",
+          "Pneumotórax hipertensivo sugere comprometimento respiratório agudo com sinais unilaterais; não explica atrito pericárdico e ST difuso."
+        ],
+        "key": "Dor posicional/pleurítica, atrito e alterações difusas de ST/PR são clássicos de pericardite.",
+        "ref": "ESC 2025 — miocardite e pericardite",
+        "url": "https://doi.org/10.1093/eurheartj/ehaf192",
+        "checkedOn": "2026-12-05"
+      }
     },
     {
       "id": "doencas-do-pericardio-miocardites-e-endocardites:q002",
@@ -215,8 +235,28 @@
       "answer": 1,
       "explanation": "Tamponamento com instabilidade é emergência e exige drenagem.",
       "difficulty": "Fácil",
-      "review": "legacy",
-      "editorial": null
+      "review": "editorial",
+      "editorial": {
+        "stem": "Derrame, hipotensão e colapso de câmaras direitas: prioridade?",
+        "options": [
+          "Alta com anti-inflamatório",
+          "Drenagem urgente se tamponamento instável",
+          "Diurético em alta dose",
+          "Teste ergométrico"
+        ],
+        "answer": 1,
+        "level": "Fácil",
+        "why": [
+          "Hipotensão e colapso cavitário sugerem comprometimento do enchimento; não é seguro tratar ambulatorialmente com anti-inflamatório.",
+          "Tamponamento instável é choque obstrutivo; a drenagem urgente alivia compressão e restaura enchimento, pela via adequada à causa.",
+          "Diurético reduz a pré-carga e pode agravar a instabilidade antes de resolver a compressão.",
+          "Teste de esforço é inadequado em instabilidade hemodinâmica e não trata o derrame sob pressão."
+        ],
+        "key": "Tamponamento com instabilidade é emergência e exige drenagem.",
+        "ref": "ESC 2025 — miocardite e pericardite",
+        "url": "https://doi.org/10.1093/eurheartj/ehaf192",
+        "checkedOn": "2026-12-05"
+      }
     },
     {
       "id": "doencas-do-pericardio-miocardites-e-endocardites:q003",
@@ -230,8 +270,28 @@
       "answer": 0,
       "explanation": "Ressonância caracteriza edema e lesão miocárdica, integrada ao quadro clínico.",
       "difficulty": "Médio",
-      "review": "legacy",
-      "editorial": null
+      "review": "editorial",
+      "editorial": {
+        "stem": "Exame útil para caracterizar miocardite:",
+        "options": [
+          "Ressonância magnética cardíaca",
+          "Radiografia de mãos",
+          "Colonoscopia",
+          "Espirometria"
+        ],
+        "answer": 0,
+        "level": "Médio",
+        "why": [
+          "Ressonância cardíaca caracteriza edema, lesão e fibrose em padrões não isquêmicos, apoiando o diagnóstico clínico de miocardite.",
+          "Radiografia das mãos não mostra sinais de inflamação nem estrutura do miocárdio.",
+          "Colonoscopia não investiga as causas de lesão miocárdica focal ou difusa.",
+          "Espirometria investiga disfunção ventilatória, mas não caracteriza edema e lesão do miocárdio."
+        ],
+        "key": "Ressonância caracteriza edema e lesão miocárdica, integrada ao quadro clínico.",
+        "ref": "ESC 2025 — miocardite e pericardite",
+        "url": "https://doi.org/10.1093/eurheartj/ehaf192",
+        "checkedOn": "2026-12-05"
+      }
     },
     {
       "id": "doencas-do-pericardio-miocardites-e-endocardites:q004",
@@ -245,8 +305,28 @@
       "answer": 0,
       "explanation": "Hemoculturas prévias ajudam a identificar o agente e orientar terapia.",
       "difficulty": "Médio",
-      "review": "legacy",
-      "editorial": null
+      "review": "editorial",
+      "editorial": {
+        "stem": "Endocardite suspeita em paciente estável: antes do antibiótico, fazer:",
+        "options": [
+          "Coletar hemoculturas",
+          "Corticoide",
+          "Teste ergométrico",
+          "Anticoagulação"
+        ],
+        "answer": 0,
+        "level": "Médio",
+        "why": [
+          "Culturas periféricas colhidas antes do antimicrobiano aumentam a chance de identificar o agente e direcionar o tratamento.",
+          "Corticoide empírico não identifica o agente nem integra a conduta inicial habitual de suspeita de endocardite.",
+          "Teste ergométrico não esclarece bacteremia ou vegetações e não deve preceder a investigação microbiológica.",
+          "Anticoagulação não substitui culturas, nem se inicia apenas por suspeita de endocardite."
+        ],
+        "key": "Hemoculturas prévias ajudam a identificar o agente e orientar terapia.",
+        "ref": "ESC 2023 — endocardite infecciosa",
+        "url": "https://doi.org/10.1093/eurheartj/ehad193",
+        "checkedOn": "2026-12-05"
+      }
     },
     {
       "id": "doencas-do-pericardio-miocardites-e-endocardites:q005",
@@ -260,8 +340,28 @@
       "answer": 1,
       "explanation": "Insuficiência cardíaca por destruição/disfunção valvar requer avaliação cirúrgica urgente.",
       "difficulty": "Médio",
-      "review": "legacy",
-      "editorial": null
+      "review": "editorial",
+      "editorial": {
+        "stem": "Indicação clássica de cirurgia na endocardite:",
+        "options": [
+          "Febre isolada por 12 horas",
+          "Insuficiência cardíaca por disfunção valvar",
+          "PCR discretamente elevada",
+          "Sopro antigo sem mudança"
+        ],
+        "answer": 1,
+        "level": "Médio",
+        "why": [
+          "Febre recente isolada não demonstra insuficiência valvar, infecção não controlada ou risco embólico que indiquem cirurgia.",
+          "Destruição valvar com insuficiência cardíaca é uma das principais indicações de avaliação cirúrgica precoce na endocardite.",
+          "Pequena elevação de PCR é inespecífica e não comprova complicação estrutural ou falha terapêutica.",
+          "Sopro preexistente sem mudança não documenta disfunção valvar aguda por endocardite."
+        ],
+        "key": "Insuficiência cardíaca por destruição/disfunção valvar requer avaliação cirúrgica urgente.",
+        "ref": "ESC 2023 — endocardite infecciosa",
+        "url": "https://doi.org/10.1093/eurheartj/ehad193",
+        "checkedOn": "2026-12-05"
+      }
     },
     {
       "id": "doencas-do-pericardio-miocardites-e-endocardites:q006",
@@ -275,8 +375,28 @@
       "answer": 1,
       "explanation": "Dor típica, atrito e alterações eletrocardiográficas difusas são critérios compatíveis com pericardite. Avaliar derrame, troponina, sinais de tamponamento e fatores de mau prognóstico.",
       "difficulty": "Difícil",
-      "review": "legacy",
-      "editorial": null
+      "review": "editorial",
+      "editorial": {
+        "stem": "Paciente com dor torácica pleurítica que melhora ao sentar-se inclinado para frente, atrito pericárdico e elevação difusa do ST. Qual diagnóstico é mais provável?",
+        "options": [
+          "Infarto com supra territorial típico",
+          "Pericardite aguda",
+          "Dissecção aórtica confirmada",
+          "Angina estável"
+        ],
+        "answer": 1,
+        "level": "Difícil",
+        "why": [
+          "No infarto com supra, alterações geralmente correspondem a um território arterial; o conjunto de atrito e dor posicional desloca a suspeita.",
+          "Melhora ao inclinar-se, atrito e supra difuso são achados convergentes de inflamação pericárdica.",
+          "Dissecção pode causar dor aguda, mas não é confirmada por esses achados; requer investigação própria se suspeitada.",
+          "Angina estável relaciona-se ao esforço e não costuma causar dor pleurítica, atrito ou supra difuso."
+        ],
+        "key": "Dor típica, atrito e alterações eletrocardiográficas difusas são critérios compatíveis com pericardite. Avaliar derrame, troponina, sinais de tamponamento e fatores de mau prognóstico.",
+        "ref": "ESC 2025 — miocardite e pericardite",
+        "url": "https://doi.org/10.1093/eurheartj/ehaf192",
+        "checkedOn": "2026-12-05"
+      }
     },
     {
       "id": "doencas-do-pericardio-miocardites-e-endocardites:q007",
@@ -290,8 +410,28 @@
       "answer": 1,
       "explanation": "AINE/AAS associado à colchicina reduz sintomas e recorrência; gastroproteção, contraindicações e seguimento com sintomas e PCR devem ser considerados.",
       "difficulty": "Médio",
-      "review": "legacy",
-      "editorial": null
+      "review": "editorial",
+      "editorial": {
+        "stem": "Em primeiro episódio de pericardite aguda idiopática não complicada, qual combinação costuma ser primeira linha?",
+        "options": [
+          "Antibiótico de amplo espectro isolado",
+          "AAS ou AINE em dose anti-inflamatória associado à colchicina",
+          "Corticoide em alta dose para todos",
+          "Anticoagulação plena de rotina"
+        ],
+        "answer": 1,
+        "level": "Médio",
+        "why": [
+          "Antibiótico isolado não trata pericardite idiopática habitual; terapia antimicrobiana se reserva a etiologia infecciosa apropriada.",
+          "AAS ou AINE reduz inflamação e dor; a colchicina associada reduz recorrências, observadas as contraindicações.",
+          "Corticoide não é primeira escolha universal e pode aumentar recorrência; reserva-se a fatores e etiologias específicos.",
+          "Anticoagulação não trata inflamação pericárdica, não é de rotina e depende de outra indicação ponderada individualmente."
+        ],
+        "key": "AINE/AAS associado à colchicina reduz sintomas e recorrência; gastroproteção, contraindicações e seguimento com sintomas e PCR devem ser considerados.",
+        "ref": "ESC 2025 — miocardite e pericardite",
+        "url": "https://doi.org/10.1093/eurheartj/ehaf192",
+        "checkedOn": "2026-12-05"
+      }
     },
     {
       "id": "doencas-do-pericardio-miocardites-e-endocardites:q008",
@@ -305,8 +445,28 @@
       "answer": 1,
       "explanation": "Hemoculturas antes da antibioticoterapia aumentam a chance de identificar o agente e direcionar tratamento. Em instabilidade, a coleta deve ser rápida e não atrasar suporte e antimicrobianos necessários.",
       "difficulty": "Difícil",
-      "review": "legacy",
-      "editorial": null
+      "review": "editorial",
+      "editorial": {
+        "stem": "Paciente com suspeita de endocardite infecciosa está hemodinamicamente estável. Qual é a conduta microbiológica antes do antibiótico, quando não houver urgência que impeça?",
+        "options": [
+          "Coletar apenas uma hemocultura após antibiótico",
+          "Coletar múltiplos conjuntos de hemoculturas periféricas antes do início do antimicrobiano",
+          "Aguardar ecocardiograma para decidir se coleta cultura",
+          "Solicitar somente urocultura"
+        ],
+        "answer": 1,
+        "level": "Difícil",
+        "why": [
+          "Uma única cultura após o antibiótico diminui rendimento e dificulta separar contaminação de bacteremia verdadeira.",
+          "Múltiplos conjuntos periféricos antes do antimicrobiano aumentam rendimento e permitem identificar o microrganismo e ajustar o esquema.",
+          "Ecocardiograma e culturas são complementares; não se deve postergar coleta microbiológica enquanto se espera a imagem.",
+          "Urocultura não documenta bacteremia endovascular e só complementa a investigação se houver indicação própria."
+        ],
+        "key": "Hemoculturas antes da antibioticoterapia aumentam a chance de identificar o agente e direcionar tratamento. Em instabilidade, a coleta deve ser rápida e não atrasar suporte e antimicrobianos necessários.",
+        "ref": "ESC 2023 — endocardite infecciosa",
+        "url": "https://doi.org/10.1093/eurheartj/ehad193",
+        "checkedOn": "2026-12-05"
+      }
     },
     {
       "id": "doencas-do-pericardio-miocardites-e-endocardites:q009",
@@ -320,8 +480,28 @@
       "answer": 1,
       "explanation": "Disfunção ventricular e arritmias significativas são sinais de gravidade e exigem monitorização, suporte de insuficiência cardíaca e investigação etiológica.",
       "difficulty": "Difícil",
-      "review": "legacy",
-      "editorial": null
+      "review": "editorial",
+      "editorial": {
+        "stem": "Paciente com miocardite aguda apresenta disfunção ventricular e arritmia ventricular sustentada. Qual é o ambiente de tratamento apropriado?",
+        "options": [
+          "Alta com retorno em 30 dias",
+          "Internação com monitorização e avaliação cardiológica especializada",
+          "Exercício intenso para reabilitação imediata",
+          "AINE em monoterapia para todo caso"
+        ],
+        "answer": 1,
+        "level": "Difícil",
+        "why": [
+          "Disfunção ventricular com arritmia sustentada indica risco de deterioração aguda e não permite seguimento ambulatorial isolado.",
+          "Monitorização hospitalar e equipe especializada permitem tratar arritmia, acompanhar função ventricular e avaliar necessidade de suporte.",
+          "Exercício intenso na fase inflamatória aumenta risco arrítmico; retorno à atividade deve ser orientado após reavaliação.",
+          "AINE não controla arritmia nem disfunção ventricular e não é terapia universal de miocardite."
+        ],
+        "key": "Disfunção ventricular e arritmias significativas são sinais de gravidade e exigem monitorização, suporte de insuficiência cardíaca e investigação etiológica.",
+        "ref": "ESC 2025 — miocardite e pericardite",
+        "url": "https://doi.org/10.1093/eurheartj/ehaf192",
+        "checkedOn": "2026-12-05"
+      }
     },
     {
       "id": "doencas-do-pericardio-miocardites-e-endocardites:q010",
@@ -335,8 +515,28 @@
       "answer": 1,
       "explanation": "Insuficiência cardíaca causada por lesão valvar é uma das principais indicações de cirurgia na endocardite. Abscesso, infecção não controlada e prevenção de embolia também podem indicar intervenção.",
       "difficulty": "Médio",
-      "review": "legacy",
-      "editorial": null
+      "review": "editorial",
+      "editorial": {
+        "stem": "Qual complicação da endocardite infecciosa constitui indicação de avaliação cirúrgica urgente?",
+        "options": [
+          "Febre isolada de poucas horas",
+          "Insuficiência cardíaca por disfunção ou destruição valvar",
+          "Leucocitose discreta isolada",
+          "Sopro antigo sem mudança"
+        ],
+        "answer": 1,
+        "level": "Médio",
+        "why": [
+          "Febre por poucas horas não identifica uma complicação valvar e, isoladamente, não define indicação operatória.",
+          "Insuficiência cardíaca por dano valvar é complicação com repercussão hemodinâmica; a urgência cirúrgica depende da gravidade e da estabilidade.",
+          "Leucocitose discreta é inespecífica e não demonstra destruição valvar ou falha de controle do foco.",
+          "Um sopro antigo não documenta descompensação ou lesão valvar nova por endocardite."
+        ],
+        "key": "Insuficiência cardíaca causada por lesão valvar é uma das principais indicações de cirurgia na endocardite. Abscesso, infecção não controlada e prevenção de embolia também podem indicar intervenção.",
+        "ref": "ESC 2023 — endocardite infecciosa",
+        "url": "https://doi.org/10.1093/eurheartj/ehad193",
+        "checkedOn": "2026-12-05"
+      }
     }
   ],
   "provenance": {

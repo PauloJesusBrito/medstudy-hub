@@ -208,8 +208,28 @@
       "answer": 1,
       "explanation": "Sem hiperglicemia inequívoca, um resultado na faixa diagnóstica deve ser confirmado.",
       "difficulty": "Médio",
-      "review": "legacy",
-      "editorial": null
+      "review": "editorial",
+      "editorial": {
+        "stem": "Pessoa assintomática tem glicemia de jejum 132 mg/dL. Conduta?",
+        "options": [
+          "Diagnosticar definitivamente com um único resultado",
+          "Repetir/confirmar com segundo teste alterado",
+          "Solicitar apenas insulina sérica",
+          "Classificar como pré-diabetes"
+        ],
+        "answer": 1,
+        "level": "Médio",
+        "why": [
+          "Em pessoa assintomática, um resultado no intervalo diagnóstico não basta para confirmação definitiva por si só.",
+          "Glicemia de jejum de 132 mg/dL ultrapassa 126 mg/dL; é necessário outro teste diagnóstico alterado para confirmar no cenário descrito.",
+          "Insulina sérica não é critério diagnóstico estabelecido para diabetes mellitus.",
+          "Se confirmado, esse valor pertence à faixa de diabetes, não à faixa de pré-diabetes."
+        ],
+        "key": "Sem hiperglicemia inequívoca, um resultado na faixa diagnóstica deve ser confirmado.",
+        "ref": "SBD — Diagnóstico de diabetes mellitus",
+        "url": "https://diretriz.diabetes.org.br/diagnostico-de-diabetes-mellitus/",
+        "checkedOn": "2026-12-05"
+      }
     },
     {
       "id": "diabetes-mellitus:q002",
@@ -223,8 +243,28 @@
       "answer": 1,
       "explanation": "DM1 resulta geralmente de destruição autoimune das células beta e deficiência absoluta de insulina.",
       "difficulty": "Fácil",
-      "review": "legacy",
-      "editorial": null
+      "review": "editorial",
+      "editorial": {
+        "stem": "Qual mecanismo caracteriza DM1?",
+        "options": [
+          "Resistência insulínica isolada",
+          "Destruição autoimune das células beta",
+          "Excesso de cortisol em todos os casos",
+          "Hiperglicemia apenas na gestação"
+        ],
+        "answer": 1,
+        "level": "Fácil",
+        "why": [
+          "Resistência à insulina predomina no DM2 e não é o mecanismo central do DM1 autoimune.",
+          "O sistema imune destrói células beta pancreáticas, causando deficiência de insulina progressiva e frequentemente absoluta.",
+          "Excesso de cortisol pode causar hiperglicemia secundária, mas não explica o mecanismo autoimune do DM1.",
+          "Hiperglicemia reconhecida na gestação tem classificação própria e não define DM1."
+        ],
+        "key": "DM1 resulta geralmente de destruição autoimune das células beta e deficiência absoluta de insulina.",
+        "ref": "ADA — Standards of Care in Diabetes 2026",
+        "url": "https://professional.diabetes.org/standards-of-care",
+        "checkedOn": "2026-12-05"
+      }
     },
     {
       "id": "diabetes-mellitus:q003",
@@ -238,8 +278,28 @@
       "answer": 1,
       "explanation": "iSGLT2 reduz hospitalização por insuficiência cardíaca e oferece proteção renal em pacientes elegíveis.",
       "difficulty": "Fácil",
-      "review": "legacy",
-      "editorial": null
+      "review": "editorial",
+      "editorial": {
+        "stem": "DM2 com insuficiência cardíaca: classe com benefício cardiorrenal?",
+        "options": [
+          "Sulfonilureia obrigatória",
+          "Inibidor de SGLT2",
+          "Acarbose em todos",
+          "Insulina regular isolada"
+        ],
+        "answer": 1,
+        "level": "Fácil",
+        "why": [
+          "Sulfonilureia reduz glicemia por aumentar liberação de insulina; não é obrigatória nem oferece o benefício específico demonstrado na insuficiência cardíaca.",
+          "iSGLT2 selecionados reduzem eventos de insuficiência cardíaca e melhoram desfechos renais em populações apropriadas.",
+          "Acarbose atua sobre carboidratos no intestino e não é tratamento universal nem estratégia de proteção cardiorrenal na insuficiência cardíaca.",
+          "Insulina pode ser necessária para controle glicêmico, mas não substitui a classe com benefício específico nesse contexto."
+        ],
+        "key": "iSGLT2 reduz hospitalização por insuficiência cardíaca e oferece proteção renal em pacientes elegíveis.",
+        "ref": "SBD — Manejo do diabetes mellitus tipo 2",
+        "url": "https://diretriz.diabetes.org.br/manejo-do-diabetes-mellitus-tipo-2/",
+        "checkedOn": "2026-12-05"
+      }
     },
     {
       "id": "diabetes-mellitus:q004",
@@ -253,8 +313,28 @@
       "answer": 1,
       "explanation": "CAD é caracterizada por cetose e acidose metabólica no contexto de diabetes/hiperglicemia.",
       "difficulty": "Médio",
-      "review": "legacy",
-      "editorial": null
+      "review": "editorial",
+      "editorial": {
+        "stem": "Cetose e acidose metabólica indicam:",
+        "options": [
+          "Estado hiperosmolar típico",
+          "Cetoacidose diabética",
+          "Retinopatia",
+          "Nefropatia"
+        ],
+        "answer": 1,
+        "level": "Médio",
+        "why": [
+          "O fenótipo hiperosmolar típico tem hiperosmolalidade marcada sem cetose e acidose significativas; sobreposição pode ocorrer.",
+          "Em contexto diabético, cetose com acidose metabólica é a assinatura da cetoacidose, mesmo sem hiperglicemia extrema em determinadas situações.",
+          "Retinopatia é complicação ocular crônica e não explica cetose ou acidose aguda.",
+          "Nefropatia pode causar acidose por disfunção renal, mas isoladamente não explica cetonemia de origem diabética."
+        ],
+        "key": "CAD é caracterizada por cetose e acidose metabólica no contexto de diabetes/hiperglicemia.",
+        "ref": "ADA e sociedades parceiras — Consenso sobre crises hiperglicêmicas em adultos (2024)",
+        "url": "https://doi.org/10.2337/dci24-0032",
+        "checkedOn": "2026-12-05"
+      }
     },
     {
       "id": "diabetes-mellitus:q005",
@@ -268,8 +348,28 @@
       "answer": 1,
       "explanation": "As três complicações microvasculares clássicas são retinopatia, nefropatia e neuropatia.",
       "difficulty": "Fácil",
-      "review": "legacy",
-      "editorial": null
+      "review": "editorial",
+      "editorial": {
+        "stem": "Complicações microvasculares clássicas:",
+        "options": [
+          "Infarto, AVC e doença arterial periférica",
+          "Retinopatia, nefropatia e neuropatia",
+          "Pneumonia e pancreatite",
+          "Hipertensão e obesidade"
+        ],
+        "answer": 1,
+        "level": "Fácil",
+        "why": [
+          "Infarto, AVC e doença arterial periférica são desfechos macrovasculares, não as complicações microvasculares clássicas.",
+          "Retina, glomérulos e nervos periféricos são alvos clássicos de lesão crônica associada à hiperglicemia.",
+          "Pneumonia e pancreatite podem coexistir com diabetes, mas não definem sua tríade microvascular.",
+          "Hipertensão e obesidade são condições associadas e modificadores de risco, não lesões microvasculares típicas."
+        ],
+        "key": "As três complicações microvasculares clássicas são retinopatia, nefropatia e neuropatia.",
+        "ref": "ADA — Standards of Care in Diabetes 2026",
+        "url": "https://professional.diabetes.org/standards-of-care",
+        "checkedOn": "2026-12-05"
+      }
     },
     {
       "id": "diabetes-mellitus:q006",
@@ -283,8 +383,28 @@
       "answer": 1,
       "explanation": "Na ausência de sintomas clássicos ou crise hiperglicêmica, um resultado isolado deve ser confirmado. Pode-se repetir o mesmo teste ou utilizar outro teste diagnóstico.",
       "difficulty": "Médio",
-      "review": "legacy",
-      "editorial": null
+      "review": "editorial",
+      "editorial": {
+        "stem": "Homem de 47 anos, assintomático, apresenta HbA1c de 6,8% em exame isolado. Qual é a conduta diagnóstica mais adequada?",
+        "options": [
+          "Diagnosticar imediatamente sem confirmação em qualquer cenário",
+          "Confirmar a alteração com um segundo resultado diagnóstico, salvo hiperglicemia inequívoca",
+          "Solicitar peptídeo C para todos os pacientes",
+          "Repetir somente após 12 meses"
+        ],
+        "answer": 1,
+        "level": "Médio",
+        "why": [
+          "A ausência de sintomas ou hiperglicemia inequívoca nesse cenário impede concluir o diagnóstico com uma única dosagem.",
+          "HbA1c de 6,8% está acima do limiar de 6,5%; confirme com outro resultado diagnóstico, observando fatores que distorcem HbA1c.",
+          "Peptídeo C ajuda em dúvida sobre produção de insulina ou classificação, mas não confirma rotineiramente diabetes nesse cenário.",
+          "A confirmação deve ser oportuna, e não postergada automaticamente por um ano."
+        ],
+        "key": "Na ausência de sintomas clássicos ou crise hiperglicêmica, um resultado isolado deve ser confirmado. Pode-se repetir o mesmo teste ou utilizar outro teste diagnóstico.",
+        "ref": "SBD — Diagnóstico de diabetes mellitus",
+        "url": "https://diretriz.diabetes.org.br/diagnostico-de-diabetes-mellitus/",
+        "checkedOn": "2026-12-05"
+      }
     },
     {
       "id": "diabetes-mellitus:q007",
@@ -298,8 +418,28 @@
       "answer": 2,
       "explanation": "A metformina é contraindicada quando TFGe <30 mL/min/1,73 m². É necessário rever o esquema e selecionar alternativas considerando função renal, risco cardiovascular e indicação aprovada.",
       "difficulty": "Médio",
-      "review": "legacy",
-      "editorial": null
+      "review": "editorial",
+      "editorial": {
+        "stem": "Paciente com DM2 e TFGe de 28 mL/min/1,73 m² usa metformina. Qual conduta é correta?",
+        "options": [
+          "Aumentar a dose para melhorar a HbA1c",
+          "Manter sem reavaliação",
+          "Suspender metformina, pois TFGe abaixo de 30 mL/min/1,73 m² é contraindicação",
+          "Associar outro comprimido e manter a mesma dose"
+        ],
+        "answer": 2,
+        "level": "Médio",
+        "why": [
+          "Aumentar a dose eleva a exposição quando a depuração renal está comprometida e não resolve a contraindicação.",
+          "Manter sem revisão ignora a redução da TFGe e o risco de acúmulo e acidose lática.",
+          "TFGe de 28 está abaixo de 30 mL/min/1,73 m²; a metformina deve ser suspensa e o esquema revisto.",
+          "Adicionar outro fármaco não corrige o risco renal associado à continuação da metformina."
+        ],
+        "key": "A metformina é contraindicada quando TFGe <30 mL/min/1,73 m². É necessário rever o esquema e selecionar alternativas considerando função renal, risco cardiovascular e indicação aprovada.",
+        "ref": "SBD — Manejo do diabetes mellitus tipo 2",
+        "url": "https://diretriz.diabetes.org.br/manejo-do-diabetes-mellitus-tipo-2/",
+        "checkedOn": "2026-12-05"
+      }
     },
     {
       "id": "diabetes-mellitus:q008",
@@ -313,8 +453,28 @@
       "answer": 1,
       "explanation": "Em pacientes elegíveis com insuficiência cardíaca ou DRC, iSGLT2 com benefício demonstrado são escolhidos também por proteção cardiorrenal, não apenas pela redução da glicose.",
       "difficulty": "Médio",
-      "review": "legacy",
-      "editorial": null
+      "review": "editorial",
+      "editorial": {
+        "stem": "Paciente com DM2, insuficiência cardíaca e HbA1c 6,9% já usa metformina. Qual princípio orienta a escolha de um iSGLT2?",
+        "options": [
+          "Só deve ser iniciado se HbA1c for maior que 10%",
+          "O benefício cardiorrenal pode justificar seu uso independentemente de a HbA1c já estar próxima da meta",
+          "É contraindicado em toda insuficiência cardíaca",
+          "Deve substituir toda a terapia de base"
+        ],
+        "answer": 1,
+        "level": "Médio",
+        "why": [
+          "A decisão em insuficiência cardíaca não depende de HbA1c acima de um limiar arbitrário.",
+          "O benefício em desfechos cardíacos e renais pode justificar o uso ainda com controle glicêmico próximo da meta, se clinicamente elegível.",
+          "Insuficiência cardíaca é indicação potencial para iSGLT2 adequados, não contraindicação universal da classe.",
+          "iSGLT2 complementa a terapia indicada; não substitui automaticamente as demais medidas de base."
+        ],
+        "key": "Em pacientes elegíveis com insuficiência cardíaca ou DRC, iSGLT2 com benefício demonstrado são escolhidos também por proteção cardiorrenal, não apenas pela redução da glicose.",
+        "ref": "SBD — Manejo do diabetes mellitus tipo 2",
+        "url": "https://diretriz.diabetes.org.br/manejo-do-diabetes-mellitus-tipo-2/",
+        "checkedOn": "2026-12-05"
+      }
     },
     {
       "id": "diabetes-mellitus:q009",
@@ -328,8 +488,28 @@
       "answer": 1,
       "explanation": "A CAD associada a iSGLT2 pode ocorrer sem hiperglicemia acentuada. Suspender o fármaco e conduzir como emergência com avaliação de acidose, cetonas, volume e eletrólitos.",
       "difficulty": "Difícil",
-      "review": "legacy",
-      "editorial": null
+      "review": "editorial",
+      "editorial": {
+        "stem": "Pessoa com diabetes em uso de empagliflozina apresenta náuseas, dor abdominal, taquipneia e cetonemia, com glicemia de 184 mg/dL. Qual hipótese deve ser priorizada?",
+        "options": [
+          "Hipoglicemia grave",
+          "Cetoacidose diabética euglicêmica associada ao iSGLT2",
+          "Efeito gastrointestinal benigno sem necessidade de avaliação",
+          "Estado hiperosmolar típico"
+        ],
+        "answer": 1,
+        "level": "Difícil",
+        "why": [
+          "Glicemia de 184 mg/dL não documenta hipoglicemia e não explica a cetonemia por essa hipótese.",
+          "Os sintomas e a cetonemia sob iSGLT2 levantam cetoacidose euglicêmica; é preciso pesquisar acidose sem aguardar hiperglicemia acentuada.",
+          "Taquipneia e cetonemia são sinais que exigem avaliação e não devem ser atribuídos a intolerância gastrointestinal benigna.",
+          "O estado hiperosmolar típico exige glicemia e osmolalidade muito mais altas, sem cetose relevante isolada."
+        ],
+        "key": "A CAD associada a iSGLT2 pode ocorrer sem hiperglicemia acentuada. Suspender o fármaco e conduzir como emergência com avaliação de acidose, cetonas, volume e eletrólitos.",
+        "ref": "ADA e sociedades parceiras — Consenso sobre crises hiperglicêmicas em adultos (2024)",
+        "url": "https://doi.org/10.2337/dci24-0032",
+        "checkedOn": "2026-12-05"
+      }
     },
     {
       "id": "diabetes-mellitus:q010",
@@ -343,8 +523,28 @@
       "answer": 1,
       "explanation": "A glicemia de jejum na meta com hipoglicemias noturnas sugere que elevar basal pode piorar o risco. Avaliar glicemia pós-prandial, CGM, alimentação, técnica e considerar ajuste prandial ou outra estratégia.",
       "difficulty": "Difícil",
-      "review": "legacy",
-      "editorial": null
+      "review": "editorial",
+      "editorial": {
+        "stem": "Paciente em uso de insulina basal apresenta glicemia de jejum na meta, mas HbA1c permanece elevada e há hipoglicemias noturnas. Qual é a melhor abordagem inicial?",
+        "options": [
+          "Aumentar imediatamente a dose basal",
+          "Investigar padrão glicêmico e sobrebasalização antes de simplesmente elevar a insulina basal",
+          "Suspender toda insulina",
+          "Adicionar sulfonilureia sem revisar o esquema"
+        ],
+        "answer": 1,
+        "level": "Difícil",
+        "why": [
+          "Subir a insulina basal quando o jejum já está na meta pode agravar hipoglicemia sem tratar picos após as refeições.",
+          "O contraste entre jejum normal, hipoglicemias noturnas e HbA1c elevada indica revisar a basal e investigar o perfil pós-prandial.",
+          "Suspender toda insulina sem conhecer indicação e perfil glicêmico pode causar descompensação.",
+          "Sulfonilureia pode aumentar hipoglicemia e não corrige o padrão sem primeiro revisar o regime."
+        ],
+        "key": "A glicemia de jejum na meta com hipoglicemias noturnas sugere que elevar basal pode piorar o risco. Avaliar glicemia pós-prandial, CGM, alimentação, técnica e considerar ajuste prandial ou outra estratégia.",
+        "ref": "ADA — Standards of Care in Diabetes 2026",
+        "url": "https://professional.diabetes.org/standards-of-care",
+        "checkedOn": "2026-12-05"
+      }
     },
     {
       "id": "diabetes-mellitus:q011",

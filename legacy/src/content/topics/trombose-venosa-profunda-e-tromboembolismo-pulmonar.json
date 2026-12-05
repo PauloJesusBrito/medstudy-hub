@@ -149,9 +149,9 @@
         "answer": 0,
         "why": [
           "Imobilização reduz fluxo venoso.",
-          "Não integra a tríade.",
-          "Não integra a tríade.",
-          "Não integra a tríade."
+          "Hipoglicemia é alteração metabólica e não explica o mecanismo pelo qual a imobilização reduz o retorno venoso.",
+          "Hipercalcemia não é um dos três mecanismos da tríade e não descreve o efeito imediato da menor ação da bomba muscular.",
+          "Broncoespasmo é estreitamento das vias aéreas; não corresponde a estase, lesão endotelial ou hipercoagulabilidade."
         ],
         "key": "Estase favorece trombose.",
         "ref": "NICE NG158 — Venous thromboembolic diseases",
@@ -182,7 +182,7 @@
         ],
         "answer": 1,
         "why": [
-          "É inespecífico.",
+          "Dímero D se eleva também com infecção, câncer, idade e outras condições; isoladamente não confirma trombose.",
           "Eleva-se em diversas situações e deve integrar estratégia diagnóstica.",
           "Febre não torna o teste específico.",
           "Idade aumenta falsos positivos."
