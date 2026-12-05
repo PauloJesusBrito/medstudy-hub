@@ -26,6 +26,13 @@ export function useStudy() {
   };
   return {
     open,
+    markVisited(index: number) {
+      const repo = open();
+      if (repo.get('msh_last_chapter', null) !== index) transact(next => next.set('msh_last_chapter', index));
+    },
+    saveRun(run: MSHCore.StudyRun) {
+      transact(repo => repo.set('msh_study_run', run));
+    },
     toggle(index: number, value: boolean) {
       transact(repo => repo.set('cmA_read_v2', { ...repo.get('cmA_read_v2', {}), [index]: value }));
     },
@@ -45,14 +52,21 @@ export function useStudySnapshot() {
     read: Record<string, boolean>;
     answers: Record<string, { correct: boolean }>;
     available: boolean;
+    lastChapter: number | null;
+    run: MSHCore.StudyRun | null;
+    recent: ReturnType<typeof MSHCore.recentPractice>;
   } | null>(null);
   useEffect(() => {
     function refresh() {
       try {
         const repo = repository(records);
-        setSnapshot({ read: repo.get('cmA_read_v2', {}), answers: repo.get('cmA_quiz_v2', {}), available: !repo.failed() });
+        setSnapshot({
+          read: repo.get('cmA_read_v2', {}), answers: repo.get('cmA_quiz_v2', {}), available: !repo.failed(),
+          lastChapter: repo.get('msh_last_chapter', null), run: repo.get('msh_study_run', null),
+          recent: MSHCore.recentPractice(repo.get('msh_attempts_3', [])),
+        });
       } catch {
-        setSnapshot({ read: {}, answers: {}, available: false });
+        setSnapshot({ read: {}, answers: {}, available: false, lastChapter: null, run: null, recent: null });
       }
     }
     refresh();
@@ -72,6 +86,10 @@ export function StudyMark({ index }: { index: number }) {
   const snapshot = useStudySnapshot();
   const study = useStudy();
   const [error, setError] = useState('');
+  const { markVisited } = study;
+  useEffect(() => {
+    try { markVisited(index); } catch { /* A blocked local store must not prevent reading. */ }
+  }, [index, markVisited]);
   return <>
     <label className="study-mark">
       <input type="checkbox" checked={!!snapshot?.read[index]} disabled={!snapshot?.available} onChange={event => {

@@ -1,19 +1,37 @@
 'use client';
 
-import { useRef, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
+import type { MSHCore } from '@/generated/study-core';
 import type { Grade, PracticeQuestion } from '@/lib/content';
 import { useStudy } from '@/components/progress';
 
 const levels = ['Fácil', 'Médio', 'Difícil', 'Avançado'];
 
-export function Practice({ questions }: { questions: PracticeQuestion[] }) {
+export function Practice({ questions, resume = false }: { questions: PracticeQuestion[]; resume?: boolean }) {
   const [level, setLevel] = useState('');
   const [session, setSession] = useState<PracticeQuestion[]>([]);
   const [position, setPosition] = useState(0);
-  const [hits, setHits] = useState(0);
+  const [choices, setChoices] = useState<MSHCore.StudyRun['choices']>([]);
+  const restored = useRef(false);
+  const hits = choices.filter(answer => answer.correct).length;
   const question = session[position];
   const study = useStudy();
   const filtered = questions.filter(question => !level || question.difficulty === level);
+
+  useEffect(() => {
+    if (!resume || restored.current) return;
+    restored.current = true;
+    try {
+      const run: MSHCore.StudyRun | null = study.open().get('msh_study_run', null);
+      if (!run || run.source !== 'web' || run.choices.length >= run.ids.length) return;
+      const byId = new Map(questions.map(q => [q.id, q]));
+      const restoredQuestions = run.ids.map(id => byId.get(id));
+      if (restoredQuestions.some(q => !q)) return;
+      setSession(restoredQuestions.filter((q): q is PracticeQuestion => !!q));
+      setChoices(run.choices);
+      setPosition(run.choices.length);
+    } catch { /* An unavailable store leaves the normal start screen available. */ }
+  }, [questions, resume, study]);
 
   if (!session.length) return <section className="practice-panel">
     <label className="single-filter">Dificuldade<select value={level} onChange={event => setLevel(event.target.value)}><option value="">Todas</option>
@@ -22,7 +40,8 @@ export function Practice({ questions }: { questions: PracticeQuestion[] }) {
     <button type="button" className="button" disabled={!filtered.length} onClick={() => {
       setSession(filtered);
       setPosition(0);
-      setHits(0);
+      setChoices([]);
+      try { study.saveRun({ source: 'web', ids: filtered.map(q => q.id), choices: [] }); } catch { /* The current tab can still study. */ }
     }}>Iniciar treino</button>
   </section>;
 
@@ -32,8 +51,10 @@ export function Practice({ questions }: { questions: PracticeQuestion[] }) {
 
   return <QuestionForm key={question.id} question={question} position={position} count={session.length}
     onAnswer={(choice, correct, seconds) => {
-      if (correct) setHits(value => value + 1);
+      const next = [...choices, { choice, correct }];
+      setChoices(next);
       study.record(question.id, choice, correct, seconds);
+      study.saveRun({ source: 'web', ids: session.map(q => q.id), choices: next });
     }}
     onAdvance={() => setPosition(value => value + 1)} />;
 }

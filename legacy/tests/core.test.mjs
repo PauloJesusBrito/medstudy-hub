@@ -21,3 +21,23 @@ test('painel separa tentativas de questões distintas e calcula acerto inicial e
 test('prioridade de revisão exige amostra mínima',()=>{const answers={};for(let i=0;i<5;i++)answers['0_'+i]={choice:0,correct:false};const a=core.learningAnalytics(topics,answers,[]);assert.equal(a.priority.name,'Clínica Médica / Pneumologia');assert.equal(a.priority.answered,5);assert.equal(a.priority.accuracy,0)});
 
 test('reordenar questões dentro do capítulo preserva a resposta por ID',()=>{const t=topics[0],m=memory(),s=core.createStorage(m,topics);s.set('cmA_quiz_v2',{'0_0':sample});const changed=[{...t,questions:[...t.questions].reverse()},...topics.slice(1)];const b=core.createStorage(m,changed);assert.deepEqual(plain(b.get('cmA_quiz_v2',{})),{['0_'+(t.questions.length-1)]:sample})});
+
+test('sessão salva acompanha IDs estáveis e sai no backup sem revelar gabaritos novos',()=>{
+  const m=memory(),repo=core.createStorage(m,topics),q=topics.flatMap(t=>t.questions).slice(0,2);
+  const run={source:'web',ids:q.map(x=>x.id),choices:[{choice:1,correct:false}]};
+  repo.set('msh_study_run',run);
+  assert.deepEqual(plain(core.createStorage(m,[...topics].reverse()).get('msh_study_run',null)),run);
+  assert.deepEqual(plain(repo.exportBackup().state.msh_study_run),run);
+  assert.throws(()=>repo.importBackup({version:4,format:'medstudy-stable-ids',state:{msh_study_run:{...run,ids:['unknown']}}}),/Estado inválido/);
+});
+
+test('atividade recente não exibe correção de simulado em andamento',()=>{
+  const entries=[
+    {key:'0_0',date:'2026-12-05',choice:0,correct:false,mode:'study'},
+    {key:'0_0',date:'2026-12-06',choice:1,correct:true,mode:'study'},
+    {key:'0_1',date:'2026-12-07',choice:1,correct:false,mode:'study'},
+    {key:'1_0',date:'2026-12-08',choice:1,correct:true,mode:'exam'},
+  ];
+  const info=core.recentPractice(entries);
+  assert.equal(info.topic,0);assert.equal(info.latest.key,'0_1');assert.equal(info.total,2);assert.equal(info.correct,1);
+});
