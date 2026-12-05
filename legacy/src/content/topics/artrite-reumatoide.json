@@ -1,0 +1,82 @@
+{
+  "schemaVersion": 1,
+  "id": "artrite-reumatoide",
+  "legacyIndex": null,
+  "area": "Clínica Médica",
+  "specialty": "Reumatologia",
+  "title": "Artrite reumatoide",
+  "subtitle": "Reconhecimento de sinovite, encaminhamento e seguimento",
+  "summary": [
+    [
+      "Reconhecer artrite inflamatória",
+      "Procure aumento de volume articular compatível com sinovite, rigidez matinal e perda de função. Pequenas articulações das mãos e dos pés são frequentes. Defina início, duração, simetria e manifestações extra-articulares."
+    ],
+    [
+      "Encaminhamento e investigação",
+      "Sinovite persistente sem causa definida merece avaliação especializada. Priorize encaminhamento quando pequenas articulações ou múltiplas articulações estão afetadas. Marcadores inflamatórios normais e fator reumatoide ou anti-CCP negativos não excluem doença nem devem atrasar o encaminhamento."
+    ],
+    [
+      "Diferenciais e segurança",
+      "Monoartrite aguda quente com suspeita de infecção requer avaliação urgente. Diferencie artrite por cristais, artrite psoriásica e condições virais, considerando pele, unhas, febre e distribuição articular."
+    ],
+    [
+      "Controle de atividade e função",
+      "O tratamento modificador de doença deve ser articulado com reumatologia. Defina alvos de atividade, acompanhe função, dor e toxicidade e revise vacinação, saúde óssea e risco cardiovascular conforme o cenário."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Reconhecer artrite inflamatória",
+      "html": "<p>Procure aumento de volume articular compatível com sinovite, rigidez matinal e perda de função. Pequenas articulações das mãos e dos pés são frequentes. Defina início, duração, simetria e manifestações extra-articulares.</p>"
+    },
+    {
+      "title": "Encaminhamento e investigação",
+      "html": "<p>Sinovite persistente sem causa definida merece avaliação especializada. Priorize encaminhamento quando pequenas articulações ou múltiplas articulações estão afetadas. Marcadores inflamatórios normais e fator reumatoide ou anti-CCP negativos não excluem doença nem devem atrasar o encaminhamento.</p>"
+    },
+    {
+      "title": "Diferenciais e segurança",
+      "html": "<p>Monoartrite aguda quente com suspeita de infecção requer avaliação urgente. Diferencie artrite por cristais, artrite psoriásica e condições virais, considerando pele, unhas, febre e distribuição articular.</p>"
+    },
+    {
+      "title": "Controle de atividade e função",
+      "html": "<p>O tratamento modificador de doença deve ser articulado com reumatologia. Defina alvos de atividade, acompanhe função, dor e toxicidade e revise vacinação, saúde óssea e risco cardiovascular conforme o cenário.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional. Revisão clínica independente pendente.",
+  "references": [
+    {
+      "title": "NICE NG100 — Artrite reumatoide",
+      "url": "https://www.nice.org.uk/guidance/ng100/chapter/recommendations"
+    },
+    {
+      "title": "Taysa Moreira — Artrite reumatoide, 2024",
+      "url": "https://drive.google.com/file/d/1A6HzxvrwGFq-FGpLeRlohxmtMI_jdq40/view"
+    }
+  ],
+  "case": null,
+  "flashcards": [],
+  "questions": [],
+  "provenance": {
+    "origin": "Expansão teórica por especialidade.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-05",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "NICE NG100 — Artrite reumatoide",
+        "url": "https://www.nice.org.uk/guidance/ng100/chapter/recommendations",
+        "scope": "Conferência da abordagem e dos conceitos apresentados no capítulo."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "driveFileId": "1A6HzxvrwGFq-FGpLeRlohxmtMI_jdq40",
+        "title": "Taysa Moreira — Artrite reumatoide, 2024",
+        "url": "https://drive.google.com/file/d/1A6HzxvrwGFq-FGpLeRlohxmtMI_jdq40/view",
+        "scope": "Discussão de sinovite, distribuição nas pequenas articulações e manifestações clínicas.",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}

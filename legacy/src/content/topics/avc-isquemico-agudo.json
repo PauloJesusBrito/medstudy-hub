@@ -1,0 +1,82 @@
+{
+  "schemaVersion": 1,
+  "id": "avc-isquemico-agudo",
+  "legacyIndex": null,
+  "area": "Clínica Médica",
+  "specialty": "Neurologia",
+  "title": "AVC isquêmico agudo",
+  "subtitle": "Triagem, neuroimagem e avaliação de reperfusão",
+  "summary": [
+    [
+      "Reconhecimento e linha do tempo",
+      "Déficit focal súbito como assimetria facial, fraqueza unilateral, alteração de fala ou perda visual deve ativar o fluxo de AVC. Registre última vez em que a pessoa estava sem o déficit e horário em que os sintomas foram percebidos."
+    ],
+    [
+      "Avaliação simultânea",
+      "Aborde estabilidade, glicemia e exame neurológico estruturado. Hipoglicemia pode simular AVC, mas normalizar a glicemia não encerra a avaliação se o déficit persistir. Verifique uso de anticoagulantes, função basal e contraindicações relevantes."
+    ],
+    [
+      "Neuroimagem e oclusão arterial",
+      "A TC sem contraste ajuda a excluir hemorragia. Em suspeita de oclusão de grande vaso, a imagem vascular orienta avaliação para trombectomia. Organize a sequência conforme o protocolo para evitar atrasos na reperfusão elegível."
+    ],
+    [
+      "Depois da decisão de reperfusão",
+      "A janela e a imagem devem ser interpretadas pela equipe de AVC. Planeje monitorização neurológica, avaliação da deglutição antes de ingestão oral e investigação etiológica para prevenção secundária."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Reconhecimento e linha do tempo",
+      "html": "<p>Déficit focal súbito como assimetria facial, fraqueza unilateral, alteração de fala ou perda visual deve ativar o fluxo de AVC. Registre última vez em que a pessoa estava sem o déficit e horário em que os sintomas foram percebidos.</p>"
+    },
+    {
+      "title": "Avaliação simultânea",
+      "html": "<p>Aborde estabilidade, glicemia e exame neurológico estruturado. Hipoglicemia pode simular AVC, mas normalizar a glicemia não encerra a avaliação se o déficit persistir. Verifique uso de anticoagulantes, função basal e contraindicações relevantes.</p>"
+    },
+    {
+      "title": "Neuroimagem e oclusão arterial",
+      "html": "<p>A TC sem contraste ajuda a excluir hemorragia. Em suspeita de oclusão de grande vaso, a imagem vascular orienta avaliação para trombectomia. Organize a sequência conforme o protocolo para evitar atrasos na reperfusão elegível.</p>"
+    },
+    {
+      "title": "Depois da decisão de reperfusão",
+      "html": "<p>A janela e a imagem devem ser interpretadas pela equipe de AVC. Planeje monitorização neurológica, avaliação da deglutição antes de ingestão oral e investigação etiológica para prevenção secundária.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional. Revisão clínica independente pendente.",
+  "references": [
+    {
+      "title": "AHA/ASA — Diretriz de AVC isquêmico agudo, 2026",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41582814/"
+    },
+    {
+      "title": "Victor Fiorini — Acidentes vasculares cerebrais",
+      "url": "https://drive.google.com/file/d/151QVVaEeL19MzMugJTWAgerR4BzcY5hF/view"
+    }
+  ],
+  "case": null,
+  "flashcards": [],
+  "questions": [],
+  "provenance": {
+    "origin": "Expansão teórica por especialidade.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-05",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "AHA/ASA — Diretriz de AVC isquêmico agudo, 2026",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41582814/",
+        "scope": "Conferência da abordagem e dos conceitos apresentados no capítulo."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "driveFileId": "151QVVaEeL19MzMugJTWAgerR4BzcY5hF",
+        "title": "Victor Fiorini — Acidentes vasculares cerebrais",
+        "url": "https://drive.google.com/file/d/151QVVaEeL19MzMugJTWAgerR4BzcY5hF/view",
+        "scope": "Trecho sobre tomografia sem contraste na avaliação inicial e exclusão de hemorragia.",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}

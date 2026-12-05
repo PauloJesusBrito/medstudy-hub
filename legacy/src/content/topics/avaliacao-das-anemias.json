@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "id": "avaliacao-das-anemias",
+  "legacyIndex": null,
+  "area": "Clínica Médica",
+  "specialty": "Hematologia",
+  "title": "Avaliação das anemias",
+  "subtitle": "Hemograma, reticulócitos e investigação da deficiência de ferro",
+  "summary": [
+    [
+      "Começar pela apresentação",
+      "Compare hemogramas anteriores e avalie estabilidade, sintomas, sangramentos, dieta, medicamentos e doenças crônicas. Sangramento ativo ou instabilidade exigem avaliação imediata."
+    ],
+    [
+      "Volume corpuscular e resposta medular",
+      "O VCM direciona o diferencial para padrões microcítico, normocítico ou macrocítico. Reticulócitos ajudam a avaliar a resposta medular. Uma resposta aumentada pode ocorrer em perda sanguínea ou hemólise, enquanto contagem inadequadamente baixa sugere produção insuficiente."
+    ],
+    [
+      "Deficiência de ferro e inflamação",
+      "Ferritina baixa favorece deficiência de ferro. Inflamação e doença renal podem elevar ferritina, então avalie saturação de transferrina e contexto. A AGA propõe 45 ng/mL como ponto de corte em pessoas com anemia no contexto de investigação de deficiência de ferro."
+    ],
+    [
+      "Investigar a causa",
+      "Avalie perdas menstruais e gastrointestinais, baixa ingestão e má absorção. Em homens e pessoas pós-menopausa com anemia ferropriva sem explicação, a AGA recomenda investigação endoscópica bidirecional. Individualize conforme perfil, sinais de alarme e avaliação especializada."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Começar pela apresentação",
+      "html": "<p>Compare hemogramas anteriores e avalie estabilidade, sintomas, sangramentos, dieta, medicamentos e doenças crônicas. Sangramento ativo ou instabilidade exigem avaliação imediata.</p>"
+    },
+    {
+      "title": "Volume corpuscular e resposta medular",
+      "html": "<p>O VCM direciona o diferencial para padrões microcítico, normocítico ou macrocítico. Reticulócitos ajudam a avaliar a resposta medular. Uma resposta aumentada pode ocorrer em perda sanguínea ou hemólise, enquanto contagem inadequadamente baixa sugere produção insuficiente.</p>"
+    },
+    {
+      "title": "Deficiência de ferro e inflamação",
+      "html": "<p>Ferritina baixa favorece deficiência de ferro. Inflamação e doença renal podem elevar ferritina, então avalie saturação de transferrina e contexto. A AGA propõe 45 ng/mL como ponto de corte em pessoas com anemia no contexto de investigação de deficiência de ferro.</p>"
+    },
+    {
+      "title": "Investigar a causa",
+      "html": "<p>Avalie perdas menstruais e gastrointestinais, baixa ingestão e má absorção. Em homens e pessoas pós-menopausa com anemia ferropriva sem explicação, a AGA recomenda investigação endoscópica bidirecional. Individualize conforme perfil, sinais de alarme e avaliação especializada.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional. Revisão clínica independente pendente.",
+  "references": [
+    {
+      "title": "AGA — Investigação gastrointestinal da anemia ferropriva",
+      "url": "https://gastro.org/clinical-guidance/gastrointestinal-evaluation-of-iron-deficiency-anemia/"
+    }
+  ],
+  "case": null,
+  "flashcards": [],
+  "questions": [],
+  "provenance": {
+    "origin": "Expansão teórica por especialidade.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-05",
+    "acervoConsultado": false,
+    "externalReview": [
+      {
+        "title": "AGA — Investigação gastrointestinal da anemia ferropriva",
+        "url": "https://gastro.org/clinical-guidance/gastrointestinal-evaluation-of-iron-deficiency-anemia/",
+        "scope": "Conferência da abordagem e dos conceitos apresentados no capítulo."
+      }
+    ]
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "id": "fisiologia-cardiovascular",
+  "legacyIndex": null,
+  "area": "Fundamentos e habilidades médicas",
+  "specialty": "Ciclo básico",
+  "title": "Fisiologia cardiovascular",
+  "subtitle": "Débito cardíaco, pré-carga, pós-carga e perfusão",
+  "summary": [
+    [
+      "Débito cardíaco",
+      "O débito é o produto da frequência cardíaca pelo volume sistólico. Uma frequência de 75 batimentos por minuto e volume sistólico de 70 mL produzem aproximadamente 5,25 L/min. A elevação da frequência pode reduzir o enchimento se a diástole encurtar demais."
+    ],
+    [
+      "Determinantes do volume sistólico",
+      "Pré-carga representa as condições de enchimento antes da contração. Pós-carga representa a carga contra a qual ocorre a ejeção. Contratilidade descreve a capacidade intrínseca de gerar força para uma mesma condição de carga."
+    ],
+    [
+      "Relação de Frank–Starling",
+      "Dentro de limites fisiológicos, maior enchimento pode aumentar a força de contração e o volume ejetado. A resposta depende da função ventricular e não implica benefício ilimitado com mais volume."
+    ],
+    [
+      "Pressão e perfusão",
+      "Pressão arterial e fluxo são relacionados, mas não equivalentes. A resistência vascular, o débito cardíaco e a distribuição do fluxo contribuem para a perfusão dos órgãos. Por isso, sinais de perfusão devem ser interpretados junto com a pressão."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Débito cardíaco",
+      "html": "<p>O débito é o produto da frequência cardíaca pelo volume sistólico. Uma frequência de 75 batimentos por minuto e volume sistólico de 70 mL produzem aproximadamente 5,25 L/min. A elevação da frequência pode reduzir o enchimento se a diástole encurtar demais.</p>"
+    },
+    {
+      "title": "Determinantes do volume sistólico",
+      "html": "<p>Pré-carga representa as condições de enchimento antes da contração. Pós-carga representa a carga contra a qual ocorre a ejeção. Contratilidade descreve a capacidade intrínseca de gerar força para uma mesma condição de carga.</p>"
+    },
+    {
+      "title": "Relação de Frank–Starling",
+      "html": "<p>Dentro de limites fisiológicos, maior enchimento pode aumentar a força de contração e o volume ejetado. A resposta depende da função ventricular e não implica benefício ilimitado com mais volume.</p>"
+    },
+    {
+      "title": "Pressão e perfusão",
+      "html": "<p>Pressão arterial e fluxo são relacionados, mas não equivalentes. A resistência vascular, o débito cardíaco e a distribuição do fluxo contribuem para a perfusão dos órgãos. Por isso, sinais de perfusão devem ser interpretados junto com a pressão.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional. Revisão clínica independente pendente.",
+  "references": [
+    {
+      "title": "NCBI Bookshelf — Physiology, Cardiovascular",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK493197/"
+    }
+  ],
+  "case": null,
+  "flashcards": [],
+  "questions": [],
+  "provenance": {
+    "origin": "Expansão teórica por especialidade.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-05",
+    "acervoConsultado": false,
+    "externalReview": [
+      {
+        "title": "NCBI Bookshelf — Physiology, Cardiovascular",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK493197/",
+        "scope": "Conferência da abordagem e dos conceitos apresentados no capítulo."
+      }
+    ]
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "schemaVersion": 1,
+  "id": "triagem-cardiaca-neonatal",
+  "legacyIndex": null,
+  "area": "Fundamentos e habilidades médicas",
+  "specialty": "Habilidades práticas",
+  "title": "Triagem cardíaca neonatal",
+  "subtitle": "Oximetria, execução do teste e limites do rastreio",
+  "summary": [
+    [
+      "Objetivo do teste",
+      "A oximetria neonatal busca identificar hipoxemia compatível com cardiopatia congênita crítica antes da alta. Ela complementa a avaliação pré-natal e o exame do recém-nascido."
+    ],
+    [
+      "Medida pré e pós-ductal",
+      "Use sensor neonatal adequado e obtenha medidas confiáveis na mão direita e em um dos pés. Documente local, horário e qualidade do sinal. Faça a triagem no momento definido pelo protocolo local, considerando alta precoce e condições clínicas."
+    ],
+    [
+      "Resultado alterado",
+      "Resultado alterado exige avaliação clínica de hipoxemia. Cardiopatias, doenças pulmonares e infecções podem estar associadas. A decisão de repetir a medida ou avançar de imediato segue o algoritmo institucional e a estabilidade do recém-nascido."
+    ],
+    [
+      "Resultado normal e sinais de alerta",
+      "Triagem normal não exclui todas as cardiopatias. Cianose, dificuldade de mamada, taquipneia, pulsos femorais reduzidos ou má perfusão exigem avaliação clínica mesmo após um resultado normal."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Objetivo do teste",
+      "html": "<p>A oximetria neonatal busca identificar hipoxemia compatível com cardiopatia congênita crítica antes da alta. Ela complementa a avaliação pré-natal e o exame do recém-nascido.</p>"
+    },
+    {
+      "title": "Medida pré e pós-ductal",
+      "html": "<p>Use sensor neonatal adequado e obtenha medidas confiáveis na mão direita e em um dos pés. Documente local, horário e qualidade do sinal. Faça a triagem no momento definido pelo protocolo local, considerando alta precoce e condições clínicas.</p>"
+    },
+    {
+      "title": "Resultado alterado",
+      "html": "<p>Resultado alterado exige avaliação clínica de hipoxemia. Cardiopatias, doenças pulmonares e infecções podem estar associadas. A decisão de repetir a medida ou avançar de imediato segue o algoritmo institucional e a estabilidade do recém-nascido.</p>"
+    },
+    {
+      "title": "Resultado normal e sinais de alerta",
+      "html": "<p>Triagem normal não exclui todas as cardiopatias. Cianose, dificuldade de mamada, taquipneia, pulsos femorais reduzidos ou má perfusão exigem avaliação clínica mesmo após um resultado normal.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional. Revisão clínica independente pendente.",
+  "references": [
+    {
+      "title": "CDC — Triagem de cardiopatias congênitas críticas",
+      "url": "https://www.cdc.gov/heart-defects/hcp/screening/"
+    },
+    {
+      "title": "Curso Prático — Teste do coraçãozinho",
+      "url": "https://drive.google.com/file/d/1O_fgg2mBT3aOSYFg12-tjjIDyU5WTQKJ/view"
+    }
+  ],
+  "case": null,
+  "flashcards": [],
+  "questions": [],
+  "provenance": {
+    "origin": "Expansão teórica por especialidade.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-05",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "CDC — Triagem de cardiopatias congênitas críticas",
+        "url": "https://www.cdc.gov/heart-defects/hcp/screening/",
+        "scope": "Conferência da abordagem e dos conceitos apresentados no capítulo."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "driveFileId": "1O_fgg2mBT3aOSYFg12-tjjIDyU5WTQKJ",
+        "title": "Curso Prático — Teste do coraçãozinho",
+        "url": "https://drive.google.com/file/d/1O_fgg2mBT3aOSYFg12-tjjIDyU5WTQKJ/view",
+        "scope": "Estações com locais de medida no membro superior direito e no pé. Os encaminhamentos dependem do algoritmo vigente.",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}

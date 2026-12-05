@@ -1,0 +1,82 @@
+{
+  "schemaVersion": 1,
+  "id": "olho-vermelho",
+  "legacyIndex": null,
+  "area": "Cirurgia",
+  "specialty": "Oftalmologia",
+  "title": "Olho vermelho",
+  "subtitle": "Avaliação inicial e sinais de ameaça visual",
+  "summary": [
+    [
+      "História e exame inicial",
+      "Registre início, lateralidade, dor, fotofobia, visão, secreção, trauma e uso de lentes de contato. Documente a acuidade visual de cada olho quando possível e examine pupilas e superfície ocular conforme o cenário."
+    ],
+    [
+      "Sinais de alerta",
+      "Dor relevante, fotofobia, redução de acuidade, opacidade corneana, trauma ou olho vermelho doloroso em usuário de lente de contato exigem avaliação oftalmológica urgente. Considere ceratite, uveíte ou glaucoma agudo no diferencial."
+    ],
+    [
+      "Exposição química",
+      "A exposição química exige irrigação imediata e avaliação de urgência. A obtenção de uma história completa não deve atrasar a irrigação. Suspeita de lesão aberta do globo requer proteção sem pressão e encaminhamento imediato."
+    ],
+    [
+      "Quadros superficiais",
+      "Prurido bilateral favorece alergia. Secreção e desconforto superficial com visão preservada podem ocorrer em conjuntivite. Fotofobia forte ou perda visual tornam essa explicação isolada inadequada. Evite iniciar colírio corticoide sem avaliação especializada."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "História e exame inicial",
+      "html": "<p>Registre início, lateralidade, dor, fotofobia, visão, secreção, trauma e uso de lentes de contato. Documente a acuidade visual de cada olho quando possível e examine pupilas e superfície ocular conforme o cenário.</p>"
+    },
+    {
+      "title": "Sinais de alerta",
+      "html": "<p>Dor relevante, fotofobia, redução de acuidade, opacidade corneana, trauma ou olho vermelho doloroso em usuário de lente de contato exigem avaliação oftalmológica urgente. Considere ceratite, uveíte ou glaucoma agudo no diferencial.</p>"
+    },
+    {
+      "title": "Exposição química",
+      "html": "<p>A exposição química exige irrigação imediata e avaliação de urgência. A obtenção de uma história completa não deve atrasar a irrigação. Suspeita de lesão aberta do globo requer proteção sem pressão e encaminhamento imediato.</p>"
+    },
+    {
+      "title": "Quadros superficiais",
+      "html": "<p>Prurido bilateral favorece alergia. Secreção e desconforto superficial com visão preservada podem ocorrer em conjuntivite. Fotofobia forte ou perda visual tornam essa explicação isolada inadequada. Evite iniciar colírio corticoide sem avaliação especializada.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional. Revisão clínica independente pendente.",
+  "references": [
+    {
+      "title": "AAO — Triagem de urgências oftalmológicas",
+      "url": "https://www.aao.org/Assets/370d9154-bf1f-4b32-95a6-b0026d219980/636918928655500000/telephone-screening-guideline-003-pdf"
+    },
+    {
+      "title": "Evelyn Ciuffo — Síndrome do olho vermelho, 2023",
+      "url": "https://drive.google.com/file/d/1_CwCeDzAF_NkI6JKUXHfvkSqZjzcTC0c/view"
+    }
+  ],
+  "case": null,
+  "flashcards": [],
+  "questions": [],
+  "provenance": {
+    "origin": "Expansão teórica por especialidade.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-05",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "AAO — Triagem de urgências oftalmológicas",
+        "url": "https://www.aao.org/Assets/370d9154-bf1f-4b32-95a6-b0026d219980/636918928655500000/telephone-screening-guideline-003-pdf",
+        "scope": "Conferência da abordagem e dos conceitos apresentados no capítulo."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "driveFileId": "1_CwCeDzAF_NkI6JKUXHfvkSqZjzcTC0c",
+        "title": "Evelyn Ciuffo — Síndrome do olho vermelho, 2023",
+        "url": "https://drive.google.com/file/d/1_CwCeDzAF_NkI6JKUXHfvkSqZjzcTC0c/view",
+        "scope": "Trechos sobre dor, fotofobia, redução da acuidade visual e sinais de urgência.",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}

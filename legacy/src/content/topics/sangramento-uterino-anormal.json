@@ -1,0 +1,82 @@
+{
+  "schemaVersion": 1,
+  "id": "sangramento-uterino-anormal",
+  "legacyIndex": null,
+  "area": "Ginecologia e Obstetrícia",
+  "specialty": "Ginecologia",
+  "title": "Sangramento uterino anormal",
+  "subtitle": "Triagem, classificação PALM–COEIN e investigação dirigida",
+  "summary": [
+    [
+      "Triagem e exclusão de gestação",
+      "Caracterize volume, regularidade e duração. Instabilidade ou sinais de sangramento significativo exigem avaliação imediata. Quando a gestação for possível, teste e considere suas causas específicas antes de aplicar a classificação para pessoas não gestantes."
+    ],
+    [
+      "PALM–COEIN",
+      "PALM reúne causas estruturais: pólipo, adenomiose, leiomioma e malignidade ou hiperplasia. COEIN agrupa coagulopatia, disfunção ovulatória, causa endometrial, iatrogenia e condições ainda não classificadas. Mais de uma causa pode coexistir."
+    ],
+    [
+      "Hemograma e escolha do exame",
+      "Avalie anemia e investigue coagulopatia quando a história sustentar a hipótese. Na suspeita de lesão intracavitária ou patologia endometrial, história e exame orientam a escolha entre histeroscopia e ultrassom."
+    ],
+    [
+      "Critérios para escalonar",
+      "Sangramento intermenstrual persistente, fatores de risco endometrial e sangramento pós-menopausa exigem investigação dirigida. O manejo considera etiologia, intensidade, repercussão e objetivos reprodutivos."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Triagem e exclusão de gestação",
+      "html": "<p>Caracterize volume, regularidade e duração. Instabilidade ou sinais de sangramento significativo exigem avaliação imediata. Quando a gestação for possível, teste e considere suas causas específicas antes de aplicar a classificação para pessoas não gestantes.</p>"
+    },
+    {
+      "title": "PALM–COEIN",
+      "html": "<p>PALM reúne causas estruturais: pólipo, adenomiose, leiomioma e malignidade ou hiperplasia. COEIN agrupa coagulopatia, disfunção ovulatória, causa endometrial, iatrogenia e condições ainda não classificadas. Mais de uma causa pode coexistir.</p>"
+    },
+    {
+      "title": "Hemograma e escolha do exame",
+      "html": "<p>Avalie anemia e investigue coagulopatia quando a história sustentar a hipótese. Na suspeita de lesão intracavitária ou patologia endometrial, história e exame orientam a escolha entre histeroscopia e ultrassom.</p>"
+    },
+    {
+      "title": "Critérios para escalonar",
+      "html": "<p>Sangramento intermenstrual persistente, fatores de risco endometrial e sangramento pós-menopausa exigem investigação dirigida. O manejo considera etiologia, intensidade, repercussão e objetivos reprodutivos.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional. Revisão clínica independente pendente.",
+  "references": [
+    {
+      "title": "NICE NG88 — Sangramento menstrual intenso",
+      "url": "https://www.nice.org.uk/guidance/ng88/chapter/recommendations"
+    },
+    {
+      "title": "Alexandre Melitto — Sangramento uterino anormal, 2023",
+      "url": "https://drive.google.com/file/d/1ndn9Ur-eGOTxgvOCJMIv5pxnNez1vJU1/view"
+    }
+  ],
+  "case": null,
+  "flashcards": [],
+  "questions": [],
+  "provenance": {
+    "origin": "Expansão teórica por especialidade.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-05",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "NICE NG88 — Sangramento menstrual intenso",
+        "url": "https://www.nice.org.uk/guidance/ng88/chapter/recommendations",
+        "scope": "Conferência da abordagem e dos conceitos apresentados no capítulo."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "driveFileId": "1ndn9Ur-eGOTxgvOCJMIv5pxnNez1vJU1",
+        "title": "Alexandre Melitto — Sangramento uterino anormal, 2023",
+        "url": "https://drive.google.com/file/d/1ndn9Ur-eGOTxgvOCJMIv5pxnNez1vJU1/view",
+        "scope": "Trecho sobre padrão de sangramento, pólipos e diferenciais do sangramento irregular.",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}

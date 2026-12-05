@@ -1,0 +1,82 @@
+{
+  "schemaVersion": 1,
+  "id": "otite-media-aguda",
+  "legacyIndex": null,
+  "area": "Cirurgia",
+  "specialty": "Otorrinolaringologia",
+  "title": "Otite média aguda",
+  "subtitle": "Otoscopia, controle de sintomas e segurança no seguimento",
+  "summary": [
+    [
+      "Confirmar o sítio da inflamação",
+      "Correlacione otalgia de início agudo, sintomas e otoscopia. Abaulamento da membrana timpânica favorece otite média aguda. Eritema isolado não basta. Material no conduto e dor à mobilização do trago sugerem avaliar otite externa."
+    ],
+    [
+      "Proporcionalidade do tratamento",
+      "Muitos casos pediátricos melhoram com analgesia e observação orientada. A necessidade de antibiótico imediato depende de gravidade, idade, apresentação e risco de complicações. Crianças com otorreia ou menores de dois anos com quadro bilateral podem ter maior benefício."
+    ],
+    [
+      "Sinais de complicação",
+      "Edema e dor retroauricular com protrusão do pavilhão sugerem mastoidite. Comprometimento sistêmico, meningismo ou paralisia facial exigem avaliação urgente."
+    ],
+    [
+      "Reavaliação",
+      "Oriente retorno diante de piora, manutenção dos sintomas além da evolução esperada ou dificuldade de seguimento. Depois da fase aguda, perda auditiva persistente pede avaliação da orelha média e do impacto funcional."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Confirmar o sítio da inflamação",
+      "html": "<p>Correlacione otalgia de início agudo, sintomas e otoscopia. Abaulamento da membrana timpânica favorece otite média aguda. Eritema isolado não basta. Material no conduto e dor à mobilização do trago sugerem avaliar otite externa.</p>"
+    },
+    {
+      "title": "Proporcionalidade do tratamento",
+      "html": "<p>Muitos casos pediátricos melhoram com analgesia e observação orientada. A necessidade de antibiótico imediato depende de gravidade, idade, apresentação e risco de complicações. Crianças com otorreia ou menores de dois anos com quadro bilateral podem ter maior benefício.</p>"
+    },
+    {
+      "title": "Sinais de complicação",
+      "html": "<p>Edema e dor retroauricular com protrusão do pavilhão sugerem mastoidite. Comprometimento sistêmico, meningismo ou paralisia facial exigem avaliação urgente.</p>"
+    },
+    {
+      "title": "Reavaliação",
+      "html": "<p>Oriente retorno diante de piora, manutenção dos sintomas além da evolução esperada ou dificuldade de seguimento. Depois da fase aguda, perda auditiva persistente pede avaliação da orelha média e do impacto funcional.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional. Revisão clínica independente pendente.",
+  "references": [
+    {
+      "title": "NICE NG91 — Otite média aguda",
+      "url": "https://www.nice.org.uk/guidance/ng91/chapter/recommendations"
+    },
+    {
+      "title": "Estratégia MED — Infecção de vias aéreas superiores, parte II",
+      "url": "https://drive.google.com/file/d/1PGvR5-13UM0cndLkyPXhD_4B1vaErzt5/view"
+    }
+  ],
+  "case": null,
+  "flashcards": [],
+  "questions": [],
+  "provenance": {
+    "origin": "Expansão teórica por especialidade.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-05",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "NICE NG91 — Otite média aguda",
+        "url": "https://www.nice.org.uk/guidance/ng91/chapter/recommendations",
+        "scope": "Conferência da abordagem e dos conceitos apresentados no capítulo."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "driveFileId": "1PGvR5-13UM0cndLkyPXhD_4B1vaErzt5",
+        "title": "Estratégia MED — Infecção de vias aéreas superiores, parte II",
+        "url": "https://drive.google.com/file/d/1PGvR5-13UM0cndLkyPXhD_4B1vaErzt5/view",
+        "scope": "Leitura dirigida de material de revisão sobre otite externa, como diagnóstico diferencial. O manejo da otite média foi conferido na NICE NG91.",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}

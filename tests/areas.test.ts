@@ -37,3 +37,11 @@ it('entrega o lote de Cardiologia com prática autoral nas quatro dificuldades',
     expect(chapter.provenance.reviewStatus).toBe('independent-review-pending');
   }
 });
+
+it('oferece pelo menos um capítulo teórico em toda especialidade do acervo de estudo', () => {
+  for (const collection of collections) {
+    if (collection.area === null) continue;
+    const chapters = topicsForSelection({ area: collection.area, specialty: specialtyId(collection.specialty) });
+    expect(chapters.some(chapter => chapter.sections.length > 0), collection.title).toBe(true);
+  }
+});

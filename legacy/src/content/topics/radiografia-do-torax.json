@@ -1,0 +1,82 @@
+{
+  "schemaVersion": 1,
+  "id": "radiografia-do-torax",
+  "legacyIndex": null,
+  "area": "Fundamentos e habilidades médicas",
+  "specialty": "Radiologia",
+  "title": "Radiografia de tórax",
+  "subtitle": "Qualidade técnica, leitura sistemática e indicação",
+  "summary": [
+    [
+      "Indicação e contexto",
+      "Formule a pergunta clínica antes do exame. Sintomas, sinais vitais, achados do exame físico e risco definem quando a radiografia pode contribuir. A escolha de TC ou outra modalidade depende da hipótese e do cenário."
+    ],
+    [
+      "Qualidade técnica",
+      "Confira identidade, data, projeção e posição. Rotação, inspiração insuficiente e projeção anteroposterior podem modificar a aparência pulmonar e da silhueta cardíaca. Use exames prévios comparáveis quando disponíveis."
+    ],
+    [
+      "Leitura sistemática",
+      "Examine vias aéreas, mediastino, contornos cardíacos, campos pulmonares, pleuras, diafragma, estruturas ósseas e dispositivos. Descreva a localização e o padrão das alterações antes de atribuir uma etiologia."
+    ],
+    [
+      "Limites do exame",
+      "Uma radiografia sem alterações não exclui todas as doenças torácicas. Se a imagem não explica sinais relevantes, reavalie a pergunta clínica e considere exame complementar quando indicado."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Indicação e contexto",
+      "html": "<p>Formule a pergunta clínica antes do exame. Sintomas, sinais vitais, achados do exame físico e risco definem quando a radiografia pode contribuir. A escolha de TC ou outra modalidade depende da hipótese e do cenário.</p>"
+    },
+    {
+      "title": "Qualidade técnica",
+      "html": "<p>Confira identidade, data, projeção e posição. Rotação, inspiração insuficiente e projeção anteroposterior podem modificar a aparência pulmonar e da silhueta cardíaca. Use exames prévios comparáveis quando disponíveis.</p>"
+    },
+    {
+      "title": "Leitura sistemática",
+      "html": "<p>Examine vias aéreas, mediastino, contornos cardíacos, campos pulmonares, pleuras, diafragma, estruturas ósseas e dispositivos. Descreva a localização e o padrão das alterações antes de atribuir uma etiologia.</p>"
+    },
+    {
+      "title": "Limites do exame",
+      "html": "<p>Uma radiografia sem alterações não exclui todas as doenças torácicas. Se a imagem não explica sinais relevantes, reavalie a pergunta clínica e considere exame complementar quando indicado.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional. Revisão clínica independente pendente.",
+  "references": [
+    {
+      "title": "ACR — Doença respiratória aguda em imunocompetentes",
+      "url": "https://acsearch.acr.org/docs/69446/narrative/"
+    },
+    {
+      "title": "Joshua Viana — Atlas de radiologia",
+      "url": "https://drive.google.com/file/d/1d0DPGiplPTw74d4yz_nHM4SmskWfqsUz/view"
+    }
+  ],
+  "case": null,
+  "flashcards": [],
+  "questions": [],
+  "provenance": {
+    "origin": "Expansão teórica por especialidade.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-05",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "ACR — Doença respiratória aguda em imunocompetentes",
+        "url": "https://acsearch.acr.org/docs/69446/narrative/",
+        "scope": "Conferência da abordagem e dos conceitos apresentados no capítulo."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "driveFileId": "1d0DPGiplPTw74d4yz_nHM4SmskWfqsUz",
+        "title": "Joshua Viana — Atlas de radiologia",
+        "url": "https://drive.google.com/file/d/1d0DPGiplPTw74d4yz_nHM4SmskWfqsUz/view",
+        "scope": "Consulta ao índice da seção 8, radiografia de tórax, com referências aos padrões de anatomia e alterações pleuropulmonares.",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}

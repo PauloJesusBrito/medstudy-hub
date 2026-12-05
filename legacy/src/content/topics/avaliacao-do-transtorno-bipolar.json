@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "id": "avaliacao-do-transtorno-bipolar",
+  "legacyIndex": null,
+  "area": "Psiquiatria",
+  "specialty": "Psiquiatria geral",
+  "title": "Avaliação do transtorno bipolar",
+  "subtitle": "Episódios de humor, diagnóstico diferencial e urgência",
+  "summary": [
+    [
+      "Reconstruir a trajetória",
+      "Investigue períodos de humor elevado ou irritável com aumento de energia, redução da necessidade de sono, aceleração, impulsividade e mudança observável no funcionamento. Duração, prejuízo e presença de psicose ajudam a distinguir episódios."
+    ],
+    [
+      "Depressão com história de ativação",
+      "Em apresentação depressiva, pergunte por episódios prévios de desinibição ou hiperatividade, repercussão e relação com substâncias e medicamentos. Relato longitudinal e história familiar complementam a avaliação."
+    ],
+    [
+      "Diferenciais e segurança",
+      "Considere uso de substâncias, condições clínicas, efeitos de medicamentos e transtornos com sintomas sobrepostos. Suspeita de mania, depressão grave ou risco para si ou terceiros exige avaliação especializada urgente."
+    ],
+    [
+      "Continuidade",
+      "Registre padrão de recaídas, sinais precoces e necessidades de suporte. A escolha terapêutica depende da fase, do risco, do perfil clínico e de avaliação especializada. Articule seguimento e plano de crise com a pessoa e a rede de apoio."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Reconstruir a trajetória",
+      "html": "<p>Investigue períodos de humor elevado ou irritável com aumento de energia, redução da necessidade de sono, aceleração, impulsividade e mudança observável no funcionamento. Duração, prejuízo e presença de psicose ajudam a distinguir episódios.</p>"
+    },
+    {
+      "title": "Depressão com história de ativação",
+      "html": "<p>Em apresentação depressiva, pergunte por episódios prévios de desinibição ou hiperatividade, repercussão e relação com substâncias e medicamentos. Relato longitudinal e história familiar complementam a avaliação.</p>"
+    },
+    {
+      "title": "Diferenciais e segurança",
+      "html": "<p>Considere uso de substâncias, condições clínicas, efeitos de medicamentos e transtornos com sintomas sobrepostos. Suspeita de mania, depressão grave ou risco para si ou terceiros exige avaliação especializada urgente.</p>"
+    },
+    {
+      "title": "Continuidade",
+      "html": "<p>Registre padrão de recaídas, sinais precoces e necessidades de suporte. A escolha terapêutica depende da fase, do risco, do perfil clínico e de avaliação especializada. Articule seguimento e plano de crise com a pessoa e a rede de apoio.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional. Revisão clínica independente pendente.",
+  "references": [
+    {
+      "title": "NICE CG185 — Transtorno bipolar",
+      "url": "https://www.nice.org.uk/guidance/cg185/chapter/recommendations"
+    }
+  ],
+  "case": null,
+  "flashcards": [],
+  "questions": [],
+  "provenance": {
+    "origin": "Expansão teórica por especialidade.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-05",
+    "acervoConsultado": false,
+    "externalReview": [
+      {
+        "title": "NICE CG185 — Transtorno bipolar",
+        "url": "https://www.nice.org.uk/guidance/cg185/chapter/recommendations",
+        "scope": "Conferência da abordagem e dos conceitos apresentados no capítulo."
+      }
+    ]
+  }
+}
