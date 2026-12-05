@@ -214,7 +214,19 @@ function openPortableRoute(){
   if(parts[0]==='cientifica'){
     if(parts[1]==='acervo'){showOfflineCatalog();return;}
     const index=idx(params.get('tema'));
-    showScienceRegistry(index<0?null:index);return;
+    showScienceRegistry(index<0?null:index);
+    if (index < 0) {
+      const area=offlineGroups.flatMap(group=>group.areas).find(entry=>entry.id===params.get('area'));
+      const review=params.get('revisao');
+      const consultation=params.get('consulta');
+      document.getElementById('scienceArea').value=area?.name??'';
+      const reviewField=document.getElementById('scienceStatus');
+      if ([...reviewField.options].some(option=>option.value===review)) reviewField.value=review;
+      document.getElementById('scienceCoverage').value=consultation==='sim'?'yes':consultation==='nao'?'no':'';
+      document.getElementById('scienceQuery').value=params.get('busca')??'';
+      renderScienceRegistry();
+    }
+    return;
   }
   if(parts[0]==='biblioteca'&&parts[1]==='areas'){
     const area=offlineGroups.flatMap(group=>group.areas).find(item=>item.id===parts[2]);

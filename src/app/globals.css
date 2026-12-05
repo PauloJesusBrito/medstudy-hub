@@ -151,3 +151,7 @@ th { background: var(--light-green); }
 .pagination { display: flex; flex-wrap: wrap; gap: 1rem; margin-block: 1rem; }
 
 .drive-preview { width: 100%; height: min(72vh, 850px); min-height: 320px; border: 1px solid currentColor; }
+
+.editorial-explainer { margin-block: .65rem; }
+.editorial-area th[scope="row"] { background: var(--surface); }
+.editorial-area td { text-align: center; }

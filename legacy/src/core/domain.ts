@@ -15,6 +15,17 @@ namespace MSHCore {
   }
   export interface Topic { schemaVersion: 1; id: string; legacyIndex: number | null; area: string; specialty: string; title: string; subtitle: string; summary: string[][] | null; sections: { title: string; html: string }[]; drugs: string[][]; notes: string; references: Reference[]; case: ClinicalCase | null; additionalCases?: ClinicalCase[]; flashcards: {id:string;question:string;answer:string}[]; questions: Question[]; provenance: Record<string, unknown> }
   export interface Bundle { topics: Topic[]; areas: string[][]; evidenceUpdates: string[][] }
+  export function editorialCounts(records: readonly Pick<Topic, 'provenance'>[]) {
+    let consulted = 0;
+    let pending = 0;
+    let reviewed = 0;
+    for (const { provenance } of records) {
+      if (provenance.acervoConsultado === true) consulted++;
+      if (provenance.reviewStatus === 'independent-review-pending') pending++;
+      if (provenance.reviewStatus === 'independently-reviewed') reviewed++;
+    }
+    return { total: records.length, consulted, withoutConsultation: records.length - consulted, pending, reviewed };
+  }
   export const difficulties: Difficulty[] = ['Fácil','Médio','Difícil','Avançado'];
   export function toLegacy(bundle: Bundle) {
     const records=bundle.topics;

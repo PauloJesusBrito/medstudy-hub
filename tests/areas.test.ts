@@ -45,3 +45,14 @@ it('oferece pelo menos um capítulo teórico em toda especialidade do acervo de 
     expect(chapters.some(chapter => chapter.sections.length > 0), collection.title).toBe(true);
   }
 });
+
+it('acompanha consulta ao acervo e revisão independente como dimensões distintas', async () => {
+  const { MSHCore } = await import('@/generated/study-core');
+  const records = [
+    { provenance: { acervoConsultado: true, reviewStatus: 'independent-review-pending' } },
+    { provenance: { reviewStatus: 'independently-reviewed' } },
+    { provenance: { acervoConsultado: false } },
+  ];
+  expect(MSHCore.editorialCounts(records)).toEqual({ total: 3, consulted: 1, withoutConsultation: 2, pending: 1, reviewed: 1 });
+  expect(MSHCore.editorialCounts([])).toEqual({ total: 0, consulted: 0, withoutConsultation: 0, pending: 0, reviewed: 0 });
+});

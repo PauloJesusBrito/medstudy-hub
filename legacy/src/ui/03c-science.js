@@ -13,17 +13,27 @@ function showScienceRegistry(selectedIndex=null){
  current=-1;
  const statuses=[...new Set(topicRecords.map(t=>t.provenance.reviewStatus))].sort();
  const areas=[...new Set(topicRecords.map(t=>t.area))].sort((a,b)=>a.localeCompare(b,'pt-BR'));
- const pending=topicRecords.filter(t=>t.provenance.reviewStatus==='independent-review-pending').length;
- const consulted=topicRecords.filter(t=>t.provenance.acervoConsultado===true).length;
+ const totals=MSHCore.editorialCounts(topicRecords);
  const selected=topicRecords[selectedIndex];
  content.innerHTML=`
   <h2>Central científica</h2>
   <p class="subtitle">Consulte a origem do conteúdo, as fontes e as pendências de revisão de cada capítulo.</p>
   <div class="module-summary">
    <div class="metric"><b>${topicRecords.length}</b><span>capítulos publicados</span></div>
-   <div class="metric"><b>${pending}</b><span>com revisão clínica independente pendente</span></div>
-   <div class="metric"><b>${consulted}</b><span>com consulta ao acervo registrada</span></div>
+   <div class="metric"><b>${totals.pending}</b><span>com revisão clínica independente pendente</span></div>
+   <div class="metric"><b>${totals.consulted}</b><span>com consulta ao acervo registrada</span></div>
   </div>
+  <p class="small">A consulta registrada pode cobrir trechos específicos. A revisão clínica independente tem um status próprio.</p>
+  <details class="toolbox">
+   <summary>Ver acompanhamento por área</summary>
+   <div class="scroller" style="overflow-x:auto" tabindex="0" role="region" aria-label="Acompanhamento editorial por área">
+    <table><thead><tr><th scope="col">Área</th><th scope="col">Capítulos</th><th scope="col">Drive registrado</th><th scope="col">Sem registro</th><th scope="col">Revisão pendente</th><th scope="col">Revisão registrada</th></tr></thead>
+    <tbody>${areas.map((area,index)=>{
+     const counts=MSHCore.editorialCounts(topicRecords.filter(topic=>topic.area===area));
+     return `<tr><th scope="row"><button class="action" data-editorial-area="${index}">${esc(area)}</button></th><td>${counts.total}</td><td>${counts.consulted}</td><td>${counts.withoutConsultation ? `<button class="action" data-editorial-area="${index}" data-editorial-missing aria-label="${counts.withoutConsultation} capítulos sem registro em ${esc(area)}">${counts.withoutConsultation}</button>` : 0}</td><td>${counts.pending}</td><td>${counts.reviewed}</td></tr>`;
+    }).join('')}</tbody></table>
+   </div>
+  </details>
   <div class="action-row"><button class="action" onclick="showEvidence()">Buscar novas evidências</button></div>
   <div class="filters3">
    <label>Capítulo ou especialidade<input type="search" id="scienceQuery" class="field" value="${esc(selected?.title??'')}" oninput="renderScienceRegistry()"></label>
@@ -32,6 +42,14 @@ function showScienceRegistry(selectedIndex=null){
    <label>Consulta ao acervo<select id="scienceCoverage" class="field" onchange="renderScienceRegistry()"><option value="">Todos</option><option value="yes">Consulta registrada</option><option value="no">Sem registro de consulta</option></select></label>
   </div>
   <p id="scienceCount" class="small" role="status"></p><div id="scienceResults"></div>`;
+ content.querySelectorAll('[data-editorial-area]').forEach(button=>button.addEventListener('click',()=>{
+  document.getElementById('scienceQuery').value='';
+  document.getElementById('scienceArea').value=areas[Number(button.dataset.editorialArea)];
+  document.getElementById('scienceStatus').value='';
+  document.getElementById('scienceCoverage').value=button.hasAttribute('data-editorial-missing')?'no':'';
+  renderScienceRegistry();
+  document.getElementById('scienceCount').scrollIntoView({block:'start'});
+ }));
  renderScienceRegistry(selectedIndex);
  renderNav();goTop3();
 }

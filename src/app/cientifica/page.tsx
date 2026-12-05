@@ -1,6 +1,8 @@
 import Link from 'next/link';
 import { topics } from '@/lib/content';
 import { notFound } from 'next/navigation';
+import { normalize, studyAreas } from '@/lib/areas';
+import { MSHCore } from '@/generated/study-core';
 
 export const metadata = { title: 'Central científica' };
 
@@ -15,21 +17,74 @@ function date(value: unknown) {
   return typeof value === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(value) ? value.split('-').reverse().join('/') : null;
 }
 
-export default async function Science({ searchParams }: { searchParams: Promise<{ tema?: string | string[] }> }) {
-  const { tema } = await searchParams;
-  const records = tema ? topics.filter(topic => topic.id === tema) : topics;
-  if (!records.length) notFound();
-  const statuses = new Map([
-    ['independent-review-pending', 'Revisão clínica independente pendente'],
-    ['independently-reviewed', 'Revisão clínica independente registrada'],
-    ['draft', 'Rascunho'],
-  ]);
+const statuses = new Map([
+  ['independent-review-pending', 'Revisão clínica independente pendente'],
+  ['independently-reviewed', 'Revisão clínica independente registrada'],
+  ['draft', 'Rascunho'],
+]);
+
+type Query = Partial<Record<'tema' | 'area' | 'consulta' | 'revisao' | 'busca', string | string[]>>;
+
+export default async function Science({ searchParams }: { searchParams: Promise<Query> }) {
+  const { tema, area, consulta, revisao, busca } = await searchParams;
+  if (Array.isArray(tema) || Array.isArray(area) || Array.isArray(consulta) || Array.isArray(revisao) || Array.isArray(busca)) notFound();
+  const areaName = studyAreas.find(entry => entry.id === area)?.name;
+  if ((tema && !topics.some(topic => topic.id === tema)) || (area && !areaName)) notFound();
+
+  const query = normalize(busca?.trim() ?? '');
+  const records = topics.filter(topic =>
+    (!tema || topic.id === tema) &&
+    (!areaName || topic.area === areaName) &&
+    (!revisao || topic.provenance.reviewStatus === revisao) &&
+    (!consulta || (topic.provenance.acervoConsultado === true ? 'sim' : 'nao') === consulta) &&
+    normalize([topic.title, topic.specialty].join(' ')).includes(query));
+  const totals = MSHCore.editorialCounts(topics);
   return <>
     <p className="eyebrow">Fontes e revisão editorial</p><h1>Central científica</h1>
     <p className="lede">Consulte as referências, os trechos do acervo avaliados e o estado editorial dos capítulos.</p>
     <Link className="button secondary" href="/cientifica/acervo">Consultar acervo do Drive</Link>
     {tema && <Link className="back-link" href="/cientifica">← Ver todos os capítulos</Link>}
-    <div className="science-list">
+    {!tema && <>
+      <section className="area-section" aria-labelledby="editorial-title">
+        <h2 id="editorial-title">Acompanhamento editorial</h2>
+        <dl className="catalog-summary">
+          <div><dt>Capítulos publicados</dt><dd>{totals.total}</dd></div>
+          <div><dt>Com consulta ao Drive registrada</dt><dd>{totals.consulted}</dd></div>
+          <div><dt>Revisão clínica independente pendente</dt><dd>{totals.pending}</dd></div>
+        </dl>
+        <p className="editorial-explainer muted">A consulta registrada pode cobrir trechos específicos. A revisão clínica independente tem um status próprio.</p>
+        <details className="disclosure editorial-area">
+          <summary>Ver acompanhamento por área</summary>
+          <div className="table-scroll" role="region" tabIndex={0} aria-label="Acompanhamento editorial por área">
+            <table>
+              <thead><tr><th scope="col">Área</th><th scope="col">Capítulos</th><th scope="col">Drive registrado</th><th scope="col">Sem registro</th><th scope="col">Revisão pendente</th><th scope="col">Revisão registrada</th></tr></thead>
+              <tbody>{studyAreas.map(entry => {
+                const counts = MSHCore.editorialCounts(topics.filter(topic => topic.area === entry.name));
+                return <tr key={entry.id}>
+                  <th scope="row"><Link href={`/cientifica?area=${entry.id}#capitulos-editoriais`}>{entry.name}</Link></th>
+                  <td>{counts.total}</td>
+                  <td>{counts.consulted}</td>
+                  <td>{counts.withoutConsultation > 0 ? <Link href={`/cientifica?area=${entry.id}&consulta=nao#capitulos-editoriais`} aria-label={`${counts.withoutConsultation} capítulos sem registro em ${entry.name}`}>{counts.withoutConsultation}</Link> : 0}</td>
+                  <td>{counts.pending}</td>
+                  <td>{counts.reviewed}</td>
+                </tr>;
+              })}</tbody>
+            </table>
+          </div>
+        </details>
+      </section>
+      <form action="/cientifica" className="bank-filters" aria-label="Filtrar capítulos na Central científica">
+        <label>Capítulo ou especialidade<input type="search" name="busca" defaultValue={busca ?? ''} /></label>
+        <label>Área<select name="area" defaultValue={area ?? ''}><option value="">Todas</option>{studyAreas.map(entry => <option value={entry.id} key={entry.id}>{entry.name}</option>)}</select></label>
+        <label>Consulta ao Drive<select name="consulta" defaultValue={consulta ?? ''}><option value="">Todos</option><option value="sim">Registrada</option><option value="nao">Sem registro</option></select></label>
+        <label>Estado editorial<select name="revisao" defaultValue={revisao ?? ''}><option value="">Todos</option>{[...statuses].map(([key, label]) => <option value={key} key={key}>{label}</option>)}</select></label>
+        <button className="button secondary" type="submit">Filtrar</button>
+        {(busca || area || consulta || revisao) && <Link href="/cientifica">Limpar filtros</Link>}
+      </form>
+    </>}
+    <div className="science-list" id="capitulos-editoriais">
+      {!tema && <p className="result-count" role="status">{records.length} de {topics.length} capítulos</p>}
+      {records.length === 0 && <p>Nenhum capítulo encontrado para os filtros selecionados.</p>}
       {records.map(topic => {
         const provenance = topic.provenance;
         const coverage = sources(provenance.sourceCoverage);
