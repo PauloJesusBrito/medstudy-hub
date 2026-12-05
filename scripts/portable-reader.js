@@ -305,6 +305,12 @@ const offlineScience=showScienceRegistry;
 showScienceRegistry=function(selectedIndex=null){
   setPortableView('science');
   offlineScience(selectedIndex);
+  const review=portableReport.ownerReportedReview;
+  if (selectedIndex===null && review) {
+    const entry=document.createElement('p');
+    entry.textContent='Revisão clínica informada pelo responsável em '+review.date.split('-').reverse().join('/')+': edição de '+review.chapterCount+' capítulos ('+review.commit.slice(0,12)+'). O relato não comprova revisão independente por capítulo nem abrange alterações posteriores.';
+    content.querySelector('h2')?.after(entry);
+  }
   content.querySelector('h2')?.insertAdjacentHTML('afterend','<p><button class="action" onclick="showOfflineCatalog()">Consultar acervo do Drive</button></p>');
 };
 function openPortableRoute(){

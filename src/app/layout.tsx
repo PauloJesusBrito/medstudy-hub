@@ -22,7 +22,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
     <ProgressProvider records={identity}><main id="principal" className="frame page">{children}</main></ProgressProvider>
     <footer className="site-footer"><div className="frame footer-inner">
       <span>MedStudy Hub</span>
-      <p>Material educacional. Revisão clínica independente pendente.</p>
+      <p>Material educacional. Consulte o histórico de revisão na Central científica.</p>
     </div></footer>
   </body></html>;
 }

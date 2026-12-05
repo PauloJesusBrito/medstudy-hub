@@ -1,0 +1,155 @@
+{
+  "schemaVersion": 1,
+  "id": "sincope",
+  "legacyIndex": null,
+  "area": "Clínica Médica",
+  "specialty": "Cardiologia",
+  "title": "Síncope: avaliação inicial e estratificação de risco",
+  "subtitle": "Diferenciais, ECG, ortostatismo e decisão de destino",
+  "summary": [
+    [
+      "Primeiro confirme que foi síncope",
+      "É perda transitória de consciência por hipoperfusão cerebral global, de início rápido, curta e com recuperação espontânea. Pergunte a quem testemunhou sobre posição, desencadeante, cor, duração e recuperação. Abalos breves podem ocorrer na síncope; confusão prolongada após o evento favorece crise epiléptica. Persistência de alteração mental não deve ser atribuída automaticamente a uma síncope simples."
+    ],
+    [
+      "História, exame e ECG",
+      "Procure sintomas cardíacos, sangramento, medicamentos, desidratação e história familiar de morte súbita. Examine o sistema cardiovascular, registre ECG de 12 derivações e avalie a pressão em decúbito e em pé quando seguro. Na forma clássica de hipotensão ortostática, procure queda sustentada de ao menos 20 mmHg na sistólica ou 10 mmHg na diastólica em até três minutos, interpretando a medida junto dos sintomas."
+    ],
+    [
+      "Leia o contexto e não apenas a queda",
+      "Permanecer em pé, calor, dor e pródromos autonômicos sugerem mecanismo reflexo. Quadro após levantar pode sugerir hipotensão ortostática. Evento durante exercício ou em decúbito, palpitações imediatamente antes, cardiopatia estrutural, hipotensão persistente e ECG preocupante pedem avaliação urgente para causas graves."
+    ],
+    [
+      "Destino e exames dirigidos",
+      "Alto risco requer avaliação rápida, geralmente com monitorização; observação e internação não são equivalentes e dependem de estabilidade, suspeita, trauma e capacidade de investigação. Ecocardiograma é útil se houver suspeita estrutural; monitorização ambulatorial seleciona-se pela frequência dos episódios. Não solicite EEG ou neuroimagem de rotina sem suspeita neurológica, sinais focais ou traumatismo que os justifique."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Primeiro confirme que foi síncope",
+      "html": "<p>É perda transitória de consciência por hipoperfusão cerebral global, de início rápido, curta e com recuperação espontânea. Pergunte a quem testemunhou sobre posição, desencadeante, cor, duração e recuperação. Abalos breves podem ocorrer na síncope; confusão prolongada após o evento favorece crise epiléptica. Persistência de alteração mental não deve ser atribuída automaticamente a uma síncope simples.</p>"
+    },
+    {
+      "title": "História, exame e ECG",
+      "html": "<p>Procure sintomas cardíacos, sangramento, medicamentos, desidratação e história familiar de morte súbita. Examine o sistema cardiovascular, registre ECG de 12 derivações e avalie a pressão em decúbito e em pé quando seguro. Na forma clássica de hipotensão ortostática, procure queda sustentada de ao menos 20 mmHg na sistólica ou 10 mmHg na diastólica em até três minutos, interpretando a medida junto dos sintomas.</p>"
+    },
+    {
+      "title": "Leia o contexto e não apenas a queda",
+      "html": "<p>Permanecer em pé, calor, dor e pródromos autonômicos sugerem mecanismo reflexo. Quadro após levantar pode sugerir hipotensão ortostática. Evento durante exercício ou em decúbito, palpitações imediatamente antes, cardiopatia estrutural, hipotensão persistente e ECG preocupante pedem avaliação urgente para causas graves.</p>"
+    },
+    {
+      "title": "Destino e exames dirigidos",
+      "html": "<p>Alto risco requer avaliação rápida, geralmente com monitorização; observação e internação não são equivalentes e dependem de estabilidade, suspeita, trauma e capacidade de investigação. Ecocardiograma é útil se houver suspeita estrutural; monitorização ambulatorial seleciona-se pela frequência dos episódios. Não solicite EEG ou neuroimagem de rotina sem suspeita neurológica, sinais focais ou traumatismo que os justifique.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material de estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "ESC — Diretriz de diagnóstico e manejo da síncope (2018)",
+      "url": "https://academic.oup.com/eurheartj/article/39/21/1883/4939241"
+    },
+    {
+      "title": "ACC/AHA/HRS — Diretriz de avaliação e manejo da síncope (2017)",
+      "url": "https://www.jacc.org/doi/10.1016/j.jacc.2017.03.003"
+    },
+    {
+      "title": "Juan Demolinari — Síncope, resumo de 2023",
+      "url": "https://drive.google.com/file/d/1b3Q1W0YHIrZ6RcztIv50LnOo-HQIIl4L/view"
+    }
+  ],
+  "case": {
+    "title": "Mal-estar em fila",
+    "presentation": "Uma jovem fica em pé no calor e nota náusea, sudorese e visão escurecida. Recupera-se logo após deitar, sem confusão. Não tem cardiopatia conhecida e o ECG está normal.",
+    "question": "Qual hipótese explica melhor o quadro?",
+    "options": [
+      "Síncope vasovagal",
+      "Epilepsia focal obrigatória",
+      "Arritmia grave comprovada",
+      "Hipotensão ortostática confirmada sem medir a PA"
+    ],
+    "answer": 0,
+    "explanation": "O gatilho, os pródromos e a recuperação rápida favorecem mecanismo reflexo. O contexto não substitui a avaliação clínica, mas não confirma as demais opções.",
+    "reference": {
+      "title": "ESC — Diretriz de diagnóstico e manejo da síncope (2018)",
+      "url": "https://academic.oup.com/eurheartj/article/39/21/1883/4939241"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "sincope:f001",
+      "question": "Qual é o tripé inicial?",
+      "answer": "História com testemunhas quando possível, exame físico com avaliação ortostática quando segura e ECG de 12 derivações."
+    },
+    {
+      "id": "sincope:f002",
+      "question": "Quais sinais afastam um perfil benigno?",
+      "answer": "Perda de consciência durante esforço ou em decúbito, cardiopatia, palpitações antes do evento, ECG preocupante ou instabilidade."
+    }
+  ],
+  "questions": [
+    {
+      "id": "sincope:q001",
+      "stem": "Um homem de 63 anos com infarto prévio perde a consciência durante uma caminhada em subida. O acompanhante não observou pródromos. Na emergência, o paciente já está alerta e normotenso, mas o ECG demonstra bloqueio bifascicular não descrito no exame anterior.\n\nQual é o destino inicial mais adequado?",
+      "options": [
+        "Alta imediata porque a pressão se normalizou",
+        "Testar inclinação antes de qualquer avaliação cardíaca",
+        "Avaliação urgente monitorizada para causas arrítmicas ou estruturais",
+        "EEG de rotina como exame inicial exclusivo"
+      ],
+      "answer": 2,
+      "explanation": "Síncope ao esforço, cardiopatia prévia e alteração de condução sustentam avaliação cardíaca urgente sob monitorização para causas arrítmicas ou estruturais.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Um homem de 63 anos com infarto prévio perde a consciência durante uma caminhada em subida. O acompanhante não observou pródromos. Na emergência, o paciente já está alerta e normotenso, mas o ECG demonstra bloqueio bifascicular não descrito no exame anterior.\n\nQual é o destino inicial mais adequado?",
+        "options": [
+          "Alta imediata porque a pressão se normalizou",
+          "Testar inclinação antes de qualquer avaliação cardíaca",
+          "Avaliação urgente monitorizada para causas arrítmicas ou estruturais",
+          "EEG de rotina como exame inicial exclusivo"
+        ],
+        "answer": 2,
+        "why": [
+          "A recuperação da consciência e a pressão normal na chegada não neutralizam os marcadores de alto risco presentes no episódio.",
+          "O teste de inclinação não é prioridade diante de perda de consciência ao esforço com cardiopatia e distúrbio de condução.",
+          "Síncope ao esforço, cardiopatia prévia e alteração de condução sustentam avaliação cardíaca urgente sob monitorização para causas arrítmicas ou estruturais.",
+          "Sem elementos sugestivos de crise, EEG isolado não aborda o risco arrítmico nem investiga uma causa cardíaca estrutural."
+        ],
+        "key": "O contexto e o ECG definem risco mesmo depois de o paciente recuperar a consciência.",
+        "ref": "ESC — Diretriz de diagnóstico e manejo da síncope (2018)",
+        "url": "https://academic.oup.com/eurheartj/article/39/21/1883/4939241",
+        "checkedOn": "2026-12-05",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese original baseada em leitura dirigida do acervo e em diretrizes oficiais.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-05",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "ESC — Diretriz de diagnóstico e manejo da síncope (2018)",
+        "url": "https://academic.oup.com/eurheartj/article/39/21/1883/4939241",
+        "scope": "Avaliação inicial, alto risco, testes dirigidos e destino."
+      },
+      {
+        "title": "ACC/AHA/HRS — Diretriz de avaliação e manejo da síncope (2017)",
+        "url": "https://www.jacc.org/doi/10.1016/j.jacc.2017.03.003",
+        "scope": "História, exame, ECG e indicação seletiva de exames."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Juan Demolinari — Síncope, resumo de 2023",
+        "url": "https://drive.google.com/file/d/1b3Q1W0YHIrZ6RcztIv50LnOo-HQIIl4L/view",
+        "scope": "Leitura dirigida das pp. 4–11: definição, diferenciais, estratificação e seleção de exames. Destino ajustado à avaliação individual, sem regra automática de internação para todo risco intermediário.",
+        "driveFileId": "1b3Q1W0YHIrZ6RcztIv50LnOo-HQIIl4L",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}
