@@ -215,10 +215,10 @@
         ],
         "answer": 1,
         "why": [
-          "Pode agravar congestão.",
+          "Bolus indiscriminados elevam pressões de enchimento e podem agravar edema; congestão instalada pede avaliação de responsividade antes de fluidos.",
           "O mecanismo pode exigir suporte de bomba.",
           "PAM adequada não justifica aumento automático.",
-          "Hipoperfusão importa."
+          "Uma pressão arterial média adequada não garante fluxo suficiente aos tecidos; persistência de hipoperfusão exige reavaliação da função cardíaca e da estratégia."
         ],
         "key": "Tratar mecanismo do choque.",
         "ref": "Surviving Sepsis Campaign — diretrizes adultas 2026",

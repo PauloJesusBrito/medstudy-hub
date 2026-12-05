@@ -315,7 +315,7 @@
           "Líquido atenua transmissão de vibrações e gera macicez.",
           "Hipersonoridade sugere ar; frêmito não aumenta tipicamente.",
           "Sugere obstrução de vias aéreas.",
-          "Sugere obstrução alta."
+          "Estridor inspiratório sugere estreitamento da via aérea superior; não é produzido pelo líquido que reduz a transmissão sonora na base pulmonar."
         ],
         "key": "Relacionar exame físico à ocupação pleural.",
         "ref": "Estratégia Med — Derrame Pleural, resumo 2026 (trechos consultados)",
@@ -380,10 +380,10 @@
         ],
         "answer": 2,
         "why": [
-          "Não localiza líquido.",
-          "Mede função pulmonar.",
+          "ECG registra atividade elétrica cardíaca e não localiza líquido nem estruturas adjacentes às quais o procedimento pode causar lesão.",
+          "Espirometria quantifica fluxos e volumes ventilatórios, mas não mostra um bolsão de líquido ou um trajeto seguro para a agulha.",
           "Localiza janela e reduz risco de punção.",
-          "Não orienta procedimento."
+          "Teste ergométrico avalia resposta ao esforço, não a anatomia torácica necessária para selecionar o local de punção."
         ],
         "key": "Segurança por imagem.",
         "ref": "BTS guideline for pleural disease (2023)",
@@ -857,7 +857,7 @@
         "answer": 0,
         "why": [
           "Fase intensiva seguida de manutenção é o padrão usual.",
-          "Monoterapia favorece resistência.",
+          "Rifampicina isolada por uma semana não erradica tuberculose ativa e favorece resistência; o esquema usual requer associação de fármacos em fases.",
           "Duração e fármacos variam conforme forma e resistência; não é universal.",
           "Melhora clínica não substitui completar o tratamento."
         ],
@@ -1026,7 +1026,7 @@
         ],
         "answer": 3,
         "why": [
-          "Hipersonoridade sugere ar.",
+          "Hipersonoridade favorece excesso de ar, como no pneumotórax; líquido pleural tende a gerar macicez à percussão.",
           "Estridor aponta via aérea superior.",
           "Não é típico de líquido.",
           "Líquido reduz ressonância à percussão."

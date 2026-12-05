@@ -145,9 +145,9 @@
         "answer": 0,
         "why": [
           "Perda de interesse ou prazer é sintoma central.",
-          "Não é critério nuclear.",
-          "Não é critério nuclear.",
-          "Não é critério nuclear."
+          "Hemoptise é sangramento respiratório e pode exigir avaliação própria; não é manifestação nuclear que fundamenta diagnóstico de depressão.",
+          "Poliúria sugere problema metabólico ou urinário a investigar, não um sintoma nuclear de episódio depressivo.",
+          "Icterícia orienta investigação hepatobiliar ou hematológica; não é critério nuclear de transtorno depressivo maior."
         ],
         "key": "Anedonia pode ser central.",
         "ref": "NICE NG222 — Depression in adults",
@@ -178,7 +178,7 @@
         ],
         "answer": 1,
         "why": [
-          "Não orienta diagnóstico.",
+          "Grupo sanguíneo não ajuda a identificar bipolaridade; investigar mania ou hipomania é importante antes de iniciar antidepressivo.",
           "Sugere bipolaridade e muda tratamento.",
           "Não é o foco desse diferencial.",
           "Não diferencia transtornos do humor."

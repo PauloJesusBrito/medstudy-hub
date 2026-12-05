@@ -183,8 +183,28 @@
       "answer": 0,
       "explanation": "Tumores selares podem comprimir quiasma e causar hemianopsia bitemporal.",
       "difficulty": "Fácil",
-      "review": "legacy",
-      "editorial": null
+      "review": "editorial",
+      "editorial": {
+        "stem": "Macroadenoma hipofisário com defeito de campo visual: mecanismo?",
+        "options": [
+          "Compressão do quiasma óptico",
+          "Obstrução ureteral",
+          "Hipertensão portal",
+          "Lesão periférica"
+        ],
+        "answer": 0,
+        "level": "Fácil",
+        "why": [
+          "O crescimento suprasselar pode comprimir o quiasma e comprometer fibras nasais cruzadas, causando perda típica dos campos temporais.",
+          "Obstrução ureteral causa manifestações urinárias e não tem relação anatômica com a via visual.",
+          "Hipertensão portal causa complicações hepáticas e esplâncnicas e não explica o padrão visual.",
+          "Lesão periférica inespecífica não explica um defeito quiasmático associado a massa suprasselar."
+        ],
+        "key": "Tumores selares podem comprimir quiasma e causar hemianopsia bitemporal.",
+        "ref": "Pituitary Society 2025 — incidentaloma hipofisário",
+        "url": "https://www.nature.com/articles/s41574-025-01134-8",
+        "checkedOn": "2026-12-05"
+      }
     },
     {
       "id": "doencas-da-hipofise-e-da-tireoide:q002",
@@ -198,8 +218,28 @@
       "answer": 0,
       "explanation": "IGF-1 ajustado por idade é teste inicial; confirmação e imagem seguem.",
       "difficulty": "Fácil",
-      "review": "legacy",
-      "editorial": null
+      "review": "editorial",
+      "editorial": {
+        "stem": "Teste bioquímico inicial para acromegalia:",
+        "options": [
+          "IGF-1 sérico",
+          "TSH isolado",
+          "Troponina",
+          "Amilase"
+        ],
+        "answer": 0,
+        "level": "Fácil",
+        "why": [
+          "IGF-1 ajustado para a idade reflete exposição ao GH e é exame inicial útil diante de suspeita clínica de acromegalia.",
+          "TSH avalia eixo tireoidiano; não mede excesso de GH ou sua ação periférica.",
+          "Troponina sinaliza lesão miocárdica e não serve para rastrear hipersecreção de GH.",
+          "Amilase não informa sobre o eixo GH–IGF-1 e tem outras indicações."
+        ],
+        "key": "IGF-1 ajustado por idade é teste inicial; confirmação e imagem seguem.",
+        "ref": "Endocrine Society — Acromegaly Clinical Practice Guideline",
+        "url": "https://www.endocrine.org/clinical-practice-guidelines/acromegaly",
+        "checkedOn": "2026-12-05"
+      }
     },
     {
       "id": "doencas-da-hipofise-e-da-tireoide:q003",
@@ -213,8 +253,28 @@
       "answer": 0,
       "explanation": "Hipotireoidismo e fármacos antidopaminérgicos são causas frequentes.",
       "difficulty": "Fácil",
-      "review": "legacy",
-      "editorial": null
+      "review": "editorial",
+      "editorial": {
+        "stem": "Causa secundária importante de hiperprolactinemia:",
+        "options": [
+          "Hipotireoidismo e medicamentos",
+          "Asma",
+          "Nefrolitíase sempre",
+          "Miopia"
+        ],
+        "answer": 0,
+        "level": "Fácil",
+        "why": [
+          "Hipotireoidismo primário e fármacos antidopaminérgicos podem elevar prolactina; ambas as causas devem ser consideradas antes de atribuí-la a um tumor.",
+          "Asma não é causa habitual de elevação sustentada da prolactina.",
+          "O cálculo renal não eleva prolactina por si; insuficiência renal importante é outro contexto.",
+          "Miopia é um erro de refração sem relação causal com secreção de prolactina."
+        ],
+        "key": "Hipotireoidismo e fármacos antidopaminérgicos são causas frequentes.",
+        "ref": "Pituitary Society 2023 — Prolactinoma consensus",
+        "url": "https://www.nature.com/articles/s41574-023-00886-5",
+        "checkedOn": "2026-12-05"
+      }
     },
     {
       "id": "doencas-da-hipofise-e-da-tireoide:q004",
@@ -228,8 +288,28 @@
       "answer": 0,
       "explanation": "TSH é medido inicialmente; se baixo, considerar cintilografia; ultrassom estratifica risco.",
       "difficulty": "Fácil",
-      "review": "legacy",
-      "editorial": null
+      "review": "editorial",
+      "editorial": {
+        "stem": "Avaliação laboratorial inicial de nódulo tireoidiano:",
+        "options": [
+          "TSH sérico",
+          "CEA em todos",
+          "Calcitonina obrigatória em todos",
+          "Cortisol salivar"
+        ],
+        "answer": 0,
+        "level": "Fácil",
+        "why": [
+          "TSH ajuda a identificar autonomia e decide se é preciso complementar a investigação com cintilografia.",
+          "CEA não é teste de rotina para todos os nódulos; pode ser usado em contextos específicos de câncer medular.",
+          "Não há indicação universal de calcitonina em todo nódulo; sua utilidade depende da diretriz e do contexto.",
+          "Cortisol salivar investiga hipercortisolismo em cenário próprio, não caracteriza função do nódulo."
+        ],
+        "key": "TSH é medido inicialmente; se baixo, considerar cintilografia; ultrassom estratifica risco.",
+        "ref": "ATA 2015 — Thyroid nodules guideline (still listed by ATA for adult nodules)",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/4739132/",
+        "checkedOn": "2026-12-05"
+      }
     },
     {
       "id": "doencas-da-hipofise-e-da-tireoide:q005",
@@ -243,8 +323,28 @@
       "answer": 1,
       "explanation": "Rastreamento populacional não é recomendado; nódulo já identificado deve ser investigado individualmente.",
       "difficulty": "Fácil",
-      "review": "legacy",
-      "editorial": null
+      "review": "editorial",
+      "editorial": {
+        "stem": "Sobre rastreamento de câncer de tireoide:",
+        "options": [
+          "Ultrassom anual para todos",
+          "Não se recomenda rastreamento populacional em assintomáticos",
+          "PAAF de todo nódulo",
+          "TSH normal exclui câncer"
+        ],
+        "answer": 1,
+        "level": "Fácil",
+        "why": [
+          "Ultrassom anual de toda pessoa assintomática pode detectar tumores indolentes e provocar sobrediagnóstico sem benefício demonstrado.",
+          "Não se recomenda rastreamento populacional em adultos assintomáticos; sinais, sintomas ou riscos específicos pedem avaliação individualizada.",
+          "PAAF é indicada por combinação de risco ultrassonográfico, tamanho e contexto, não para qualquer nódulo.",
+          "TSH informa função tireoidiana, mas não exclui neoplasia em um nódulo."
+        ],
+        "key": "Rastreamento populacional não é recomendado; nódulo já identificado deve ser investigado individualmente.",
+        "ref": "USPSTF — Thyroid Cancer: Screening",
+        "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/thyroid-cancer-screening",
+        "checkedOn": "2026-12-05"
+      }
     },
     {
       "id": "doencas-da-hipofise-e-da-tireoide:q006",
@@ -258,8 +358,28 @@
       "answer": 1,
       "explanation": "Antipsicóticos, gravidez, hipotireoidismo, DRC, macroprolactina e estresse podem elevar prolactina. Revisar causas secundárias e repetir/confirmar conforme contexto.",
       "difficulty": "Difícil",
-      "review": "legacy",
-      "editorial": null
+      "review": "editorial",
+      "editorial": {
+        "stem": "Mulher com galactorreia, amenorreia e prolactina elevada usa antipsicótico. Qual deve ser a primeira etapa do raciocínio?",
+        "options": [
+          "Diagnosticar prolactinoma sem revisar medicamentos",
+          "Rever causas secundárias e medicamentos antes de concluir prolactinoma",
+          "Indicar cirurgia imediata",
+          "Iniciar levotiroxina sem dosar TSH"
+        ],
+        "answer": 1,
+        "level": "Difícil",
+        "why": [
+          "Prolactina elevada também pode ocorrer por medicamentos e outras causas; a dosagem isolada não determina prolactinoma.",
+          "Revisar antipsicótico, outras medicações, gravidez e hipotireoidismo evita diagnóstico incorreto; não se suspende antipsicótico sem coordenação com o prescritor.",
+          "Sem diagnóstico etiológico ou indicação compressiva, cirurgia imediata é prematura; prolactinoma tem terapia médica inicial em muitos casos.",
+          "Levotiroxina só se justifica se houver hipotireoidismo demonstrado; não é tratamento empírico para toda hiperprolactinemia."
+        ],
+        "key": "Antipsicóticos, gravidez, hipotireoidismo, DRC, macroprolactina e estresse podem elevar prolactina. Revisar causas secundárias e repetir/confirmar conforme contexto.",
+        "ref": "Pituitary Society 2023 — Prolactinoma consensus",
+        "url": "https://www.nature.com/articles/s41574-023-00886-5",
+        "checkedOn": "2026-12-05"
+      }
     },
     {
       "id": "doencas-da-hipofise-e-da-tireoide:q007",
@@ -273,8 +393,28 @@
       "answer": 1,
       "explanation": "Lesões em contato com o quiasma exigem avaliação visual formal e investigação de hipersecreção/hipopituitarismo, com acompanhamento multidisciplinar.",
       "difficulty": "Médio",
-      "review": "legacy",
-      "editorial": null
+      "review": "editorial",
+      "editorial": {
+        "stem": "Paciente tem macroadenoma hipofisário tocando o quiasma óptico. Qual avaliação adicional é especialmente importante?",
+        "options": [
+          "Somente glicemia capilar",
+          "Campo visual formal e avaliação da função hipofisária",
+          "Densitometria isolada",
+          "Urocultura"
+        ],
+        "answer": 1,
+        "level": "Médio",
+        "why": [
+          "Glicemia capilar não avalia compressão quiasmática nem detecta perdas hormonais hipofisárias.",
+          "Campimetria formal avalia déficit por proximidade do quiasma, e o estudo hormonal pesquisa hipersecreção e hipopituitarismo.",
+          "Densitometria pode ter indicação em hipogonadismo crônico, mas não substitui avaliação visual e hormonal.",
+          "Urocultura investiga infecção urinária, sem relação com compressão de vias ópticas."
+        ],
+        "key": "Lesões em contato com o quiasma exigem avaliação visual formal e investigação de hipersecreção/hipopituitarismo, com acompanhamento multidisciplinar.",
+        "ref": "Pituitary Society 2025 — incidentaloma hipofisário",
+        "url": "https://www.nature.com/articles/s41574-025-01134-8",
+        "checkedOn": "2026-12-05"
+      }
     },
     {
       "id": "doencas-da-hipofise-e-da-tireoide:q008",
@@ -288,8 +428,28 @@
       "answer": 0,
       "explanation": "TSH suprimido sugere possível nódulo hiperfuncionante. A cintilografia pode identificar autonomia; nódulos quentes têm risco menor de malignidade e geralmente não demandam PAAF de rotina.",
       "difficulty": "Médio",
-      "review": "legacy",
-      "editorial": null
+      "review": "editorial",
+      "editorial": {
+        "stem": "Paciente com nódulo tireoidiano apresenta TSH suprimido. Qual exame pode ser indicado para avaliar autonomia funcional?",
+        "options": [
+          "Cintilografia tireoidiana",
+          "PET cerebral de rotina",
+          "Colonoscopia",
+          "Eletromiografia"
+        ],
+        "answer": 0,
+        "level": "Médio",
+        "why": [
+          "Cintilografia avalia se o nódulo é hiperfuncionante em relação ao tecido adjacente quando o TSH está suprimido.",
+          "PET cerebral não demonstra a captação funcional do nódulo tireoidiano nesse contexto.",
+          "Colonoscopia não avalia autonomia do tecido tireoidiano.",
+          "Eletromiografia avalia nervo e músculo, não a produção hormonal do nódulo."
+        ],
+        "key": "TSH suprimido sugere possível nódulo hiperfuncionante. A cintilografia pode identificar autonomia; nódulos quentes têm risco menor de malignidade e geralmente não demandam PAAF de rotina.",
+        "ref": "ATA 2015 — Thyroid nodules guideline (still listed by ATA for adult nodules)",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/4739132/",
+        "checkedOn": "2026-12-05"
+      }
     },
     {
       "id": "doencas-da-hipofise-e-da-tireoide:q009",
@@ -303,8 +463,28 @@
       "answer": 1,
       "explanation": "No ACR TI-RADS, TR5 geralmente atinge limiar de PAAF a partir de 1,0 cm. A decisão final considera linfonodos, fatores clínicos e diretrizes locais.",
       "difficulty": "Médio",
-      "review": "legacy",
-      "editorial": null
+      "review": "editorial",
+      "editorial": {
+        "stem": "Nódulo tireoidiano TR5 pelo ACR TI-RADS mede 1,3 cm. Em geral, qual conduta é sugerida pelo sistema?",
+        "options": [
+          "Nenhum seguimento ou avaliação",
+          "Indicar PAAF, considerando contexto clínico e características adicionais",
+          "Prescrever levotiroxina supressiva para todos",
+          "Fazer tireoidectomia sem citologia em todos"
+        ],
+        "answer": 1,
+        "level": "Médio",
+        "why": [
+          "TR5 de 1,3 cm ultrapassa o limiar de PAAF; ignorá-lo sem justificativa abandona estratificação indicada pelo sistema.",
+          "TR5 indica alta suspeição pelo ACR, e 1,3 cm ultrapassa o limiar usual de 1 cm para PAAF, respeitado o contexto.",
+          "Supressão com levotiroxina não substitui avaliação citológica e pode causar tireotoxicose iatrogênica.",
+          "A categoria não define cirurgia automática; citologia e avaliação clínica orientam o próximo passo."
+        ],
+        "key": "No ACR TI-RADS, TR5 geralmente atinge limiar de PAAF a partir de 1,0 cm. A decisão final considera linfonodos, fatores clínicos e diretrizes locais.",
+        "ref": "ACR — TI-RADS",
+        "url": "https://www.acr.org/Clinical-Resources/Reporting-and-Data-Systems/TI-RADS",
+        "checkedOn": "2026-12-05"
+      }
     },
     {
       "id": "doencas-da-hipofise-e-da-tireoide:q010",
@@ -318,8 +498,28 @@
       "answer": 1,
       "explanation": "Agonista dopaminérgico costuma ser mantido por período prolongado. Suspensão pode ser considerada em casos selecionados após controle sustentado e redução tumoral, com seguimento após retirada.",
       "difficulty": "Médio",
-      "review": "legacy",
-      "editorial": null
+      "review": "editorial",
+      "editorial": {
+        "stem": "Paciente com prolactinoma inicia cabergolina e normaliza prolactina. Qual afirmação é correta?",
+        "options": [
+          "Suspender após a primeira dosagem normal",
+          "A retirada não é automática; considerar duração do controle, redução tumoral e risco de recorrência",
+          "A dose deve ser aumentada indefinidamente",
+          "Não é necessário acompanhar prolactina"
+        ],
+        "answer": 1,
+        "level": "Médio",
+        "why": [
+          "Uma dosagem normal comprova resposta naquele momento, mas não prevê remissão sustentada após retirada.",
+          "A decisão considera duração do controle, dose, tamanho residual e risco de recidiva, com seguimento após a retirada se indicada.",
+          "A dose é titulada pela resposta, tolerabilidade e objetivos, não aumentada indefinidamente após normalização.",
+          "Prolactina é marcador de resposta e de recorrência; o acompanhamento continua necessário."
+        ],
+        "key": "Agonista dopaminérgico costuma ser mantido por período prolongado. Suspensão pode ser considerada em casos selecionados após controle sustentado e redução tumoral, com seguimento após retirada.",
+        "ref": "Pituitary Society 2023 — Prolactinoma consensus",
+        "url": "https://www.nature.com/articles/s41574-023-00886-5",
+        "checkedOn": "2026-12-05"
+      }
     }
   ],
   "provenance": {

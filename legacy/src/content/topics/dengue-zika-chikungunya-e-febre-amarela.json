@@ -167,8 +167,28 @@
       "answer": 2,
       "explanation": "Sinais de alarme classificam no Grupo C. Grupo D exige dengue grave, como choque, sangramento grave ou disfunção orgânica grave.",
       "difficulty": "Médio",
-      "review": "legacy",
-      "editorial": null
+      "review": "editorial",
+      "editorial": {
+        "stem": "Dengue com dor abdominal intensa, vômitos persistentes e hematócrito crescente: grupo?",
+        "options": [
+          "Grupo A",
+          "Grupo B",
+          "Grupo C – sinais de alarme",
+          "Grupo D obrigatoriamente"
+        ],
+        "answer": 2,
+        "level": "Médio",
+        "why": [
+          "Grupo A pressupõe ausência de sinais de alarme; dor intensa e vômitos persistentes excluem essa classificação.",
+          "Grupo B também não tem sinais de alarme, embora inclua condições de risco ou sangramento cutâneo conforme o protocolo.",
+          "Dor abdominal intensa, vômitos persistentes e elevação do hematócrito são sinais de alarme compatíveis com grupo C, sem critérios de dengue grave descritos.",
+          "Grupo D exige sinais de gravidade como choque, hemorragia grave ou disfunção importante de órgão, não apenas sinais de alarme."
+        ],
+        "key": "Sinais de alarme classificam no Grupo C. Grupo D exige dengue grave, como choque, sangramento grave ou disfunção orgânica grave.",
+        "ref": "Ministério da Saúde — Dengue: diagnóstico e manejo clínico",
+        "url": "https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/svsa/dengue/dengue-diagnostico-e-manejo-clinico-adulto-e-crianca/view",
+        "checkedOn": "2026-12-05"
+      }
     },
     {
       "id": "dengue-zika-chikungunya-e-febre-amarela:q002",
@@ -182,8 +202,28 @@
       "answer": 1,
       "explanation": "AAS e AINE aumentam risco hemorrágico e devem ser evitados.",
       "difficulty": "Fácil",
-      "review": "legacy",
-      "editorial": null
+      "review": "editorial",
+      "editorial": {
+        "stem": "Qual fármaco evitar na suspeita de dengue?",
+        "options": [
+          "Paracetamol em dose adequada",
+          "Ácido acetilsalicílico",
+          "Soro de reidratação oral",
+          "Dipirona conforme protocolo"
+        ],
+        "answer": 1,
+        "level": "Fácil",
+        "why": [
+          "Paracetamol em dose adequada é opção sintomática; ajuste e contraindicações devem considerar o contexto clínico.",
+          "AAS inibe a função plaquetária e aumenta a preocupação com sangramento em doença que pode cursar com trombocitopenia.",
+          "Soro oral é medida de hidratação, não produz o efeito antiplaquetário que motiva a contraindicação.",
+          "Dipirona é opção prevista no protocolo brasileiro em dose adequada, salvo contraindicações individuais."
+        ],
+        "key": "AAS e AINE aumentam risco hemorrágico e devem ser evitados.",
+        "ref": "Ministério da Saúde — Dengue: diagnóstico e manejo clínico",
+        "url": "https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/svsa/dengue/dengue-diagnostico-e-manejo-clinico-adulto-e-crianca/view",
+        "checkedOn": "2026-12-05"
+      }
     },
     {
       "id": "dengue-zika-chikungunya-e-febre-amarela:q003",
@@ -197,8 +237,28 @@
       "answer": 0,
       "explanation": "Artralgia intensa e prolongada é marca clínica importante da chikungunya.",
       "difficulty": "Fácil",
-      "review": "legacy",
-      "editorial": null
+      "review": "editorial",
+      "editorial": {
+        "stem": "Achado mais sugestivo de chikungunya?",
+        "options": [
+          "Poliartralgia intensa persistente",
+          "Icterícia em todos os casos",
+          "Hemorragia grave habitual",
+          "Ausência invariável de febre"
+        ],
+        "answer": 0,
+        "level": "Fácil",
+        "why": [
+          "Artralgia intensa, frequentemente incapacitante, pode persistir meses e diferencia chikungunya de outras arboviroses no contexto apropriado.",
+          "Icterícia não é universal na chikungunya; quando proeminente, requer avaliação de outras causas, inclusive febre amarela.",
+          "Hemorragia grave não é padrão habitual da chikungunya e orienta investigação de dengue grave e outros diagnósticos.",
+          "Febre aguda é apresentação frequente; sua ausência não é característica invariável."
+        ],
+        "key": "Artralgia intensa e prolongada é marca clínica importante da chikungunya.",
+        "ref": "Ministério da Saúde — Manejo clínico da chikungunya",
+        "url": "https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/guias-e-manuais/2025/chikungunya-manejo-clinico-2o-edicao-revisada.pdf/view",
+        "checkedOn": "2026-12-05"
+      }
     },
     {
       "id": "dengue-zika-chikungunya-e-febre-amarela:q004",
@@ -212,8 +272,28 @@
       "answer": 0,
       "explanation": "Zika costuma produzir exantema pruriginoso, febre baixa e conjuntivite não purulenta.",
       "difficulty": "Fácil",
-      "review": "legacy",
-      "editorial": null
+      "review": "editorial",
+      "editorial": {
+        "stem": "Quadro associado à Zika?",
+        "options": [
+          "Exantema pruriginoso e conjuntivite não purulenta",
+          "Artrite incapacitante em todos",
+          "Choque hemorrágico como regra",
+          "Hepatite fulminante típica"
+        ],
+        "answer": 0,
+        "level": "Fácil",
+        "why": [
+          "Exantema pruriginoso e conjuntivite sem secreção purulenta são pistas de Zika, embora não confirmem etiologia sozinhos.",
+          "Artrite incapacitante persistente é mais sugestiva de chikungunya e não ocorre universalmente na Zika.",
+          "Choque hemorrágico não caracteriza Zika; deve motivar avaliação urgente de outras causas.",
+          "Hepatite fulminante não é manifestação típica de Zika e levanta outros diagnósticos."
+        ],
+        "key": "Zika costuma produzir exantema pruriginoso, febre baixa e conjuntivite não purulenta.",
+        "ref": "Ministério da Saúde — Zika vírus",
+        "url": "https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/z/zika-virus",
+        "checkedOn": "2026-12-05"
+      }
     },
     {
       "id": "dengue-zika-chikungunya-e-febre-amarela:q005",
@@ -227,8 +307,28 @@
       "answer": 1,
       "explanation": "Vacinação é a principal estratégia preventiva, respeitando contraindicações e risco epidemiológico.",
       "difficulty": "Fácil",
-      "review": "legacy",
-      "editorial": null
+      "review": "editorial",
+      "editorial": {
+        "stem": "Principal prevenção da febre amarela?",
+        "options": [
+          "Antibiótico profilático",
+          "Vacinação conforme indicação",
+          "Corticoide preventivo",
+          "Imunoglobulina anual"
+        ],
+        "answer": 1,
+        "level": "Fácil",
+        "why": [
+          "Antibiótico atua em bactérias, não gera proteção específica contra o vírus da febre amarela.",
+          "Vacinação segundo calendário, exposição e contraindicações é a principal medida individual de prevenção específica.",
+          "Corticoide não previne infecção pelo vírus ou doença clínica.",
+          "Imunoglobulina anual não integra a rotina de prevenção da febre amarela."
+        ],
+        "key": "Vacinação é a principal estratégia preventiva, respeitando contraindicações e risco epidemiológico.",
+        "ref": "Ministério da Saúde — Febre amarela",
+        "url": "https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/f/febre-amarela",
+        "checkedOn": "2026-12-05"
+      }
     },
     {
       "id": "dengue-zika-chikungunya-e-febre-amarela:q006",
@@ -242,8 +342,28 @@
       "answer": 1,
       "explanation": "A fase crítica pode iniciar na defervescência. Dor abdominal intensa e vômitos persistentes são sinais de alarme e exigem reavaliação clínica, perfusão e hematócrito.",
       "difficulty": "Médio",
-      "review": "legacy",
-      "editorial": null
+      "review": "editorial",
+      "editorial": {
+        "stem": "Paciente com suspeita de dengue no 5º dia, com dor abdominal intensa e vômitos persistentes após a febre começar a ceder. O que esses achados representam?",
+        "options": [
+          "Evolução obrigatoriamente benigna",
+          "Sinais de alarme, que exigem avaliação e manejo conforme grupo de risco",
+          "Indicação automática de AINE",
+          "Critério isolado de alta"
+        ],
+        "answer": 1,
+        "level": "Médio",
+        "why": [
+          "A fase de queda da febre pode coincidir com a fase crítica, portanto não comprova melhora.",
+          "Dor intensa e vômitos persistentes na defervescência são sinais de alarme que exigem classificação e manejo oportunos.",
+          "AINE aumenta risco hemorrágico e não trata extravasamento plasmático.",
+          "A presença de sinais de alarme impede interpretar a queda da febre como critério de alta isolado."
+        ],
+        "key": "A fase crítica pode iniciar na defervescência. Dor abdominal intensa e vômitos persistentes são sinais de alarme e exigem reavaliação clínica, perfusão e hematócrito.",
+        "ref": "Ministério da Saúde — Dengue: diagnóstico e manejo clínico",
+        "url": "https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/svsa/dengue/dengue-diagnostico-e-manejo-clinico-adulto-e-crianca/view",
+        "checkedOn": "2026-12-05"
+      }
     },
     {
       "id": "dengue-zika-chikungunya-e-febre-amarela:q007",
@@ -257,8 +377,28 @@
       "answer": 1,
       "explanation": "AINEs e ácido acetilsalicílico aumentam preocupação com sangramento e lesão renal. Preferir paracetamol ou dipirona conforme protocolo e contraindicações.",
       "difficulty": "Médio",
-      "review": "legacy",
-      "editorial": null
+      "review": "editorial",
+      "editorial": {
+        "stem": "Em paciente com suspeita de dengue, qual analgésico deve ser evitado enquanto a doença não for excluída?",
+        "options": [
+          "Paracetamol em dose apropriada",
+          "Anti-inflamatório não esteroidal, como ibuprofeno ou diclofenaco",
+          "Hidratação oral orientada",
+          "Repouso"
+        ],
+        "answer": 1,
+        "level": "Médio",
+        "why": [
+          "Paracetamol nas doses orientadas é opção de alívio, desde que respeitadas contraindicações individuais.",
+          "AINEs podem aumentar risco hemorrágico, gastrointestinal e renal, devendo ser evitados na suspeita de dengue.",
+          "Hidratação orientada auxilia a manter perfusão e não é o analgésico contraindicado.",
+          "Repouso é uma medida de suporte, não um fármaco que aumente sangramento."
+        ],
+        "key": "AINEs e ácido acetilsalicílico aumentam preocupação com sangramento e lesão renal. Preferir paracetamol ou dipirona conforme protocolo e contraindicações.",
+        "ref": "Ministério da Saúde — Dengue: diagnóstico e manejo clínico",
+        "url": "https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/svsa/dengue/dengue-diagnostico-e-manejo-clinico-adulto-e-crianca/view",
+        "checkedOn": "2026-12-05"
+      }
     },
     {
       "id": "dengue-zika-chikungunya-e-febre-amarela:q008",
@@ -272,8 +412,28 @@
       "answer": 1,
       "explanation": "Na fase inicial, NS1 e métodos moleculares podem ser úteis. A sensibilidade depende do dia de doença, tipo de teste e contexto epidemiológico; sorologia ganha utilidade em fases posteriores.",
       "difficulty": "Difícil",
-      "review": "legacy",
-      "editorial": null
+      "review": "editorial",
+      "editorial": {
+        "stem": "Paciente no 2º dia de sintomas compatíveis com dengue. Qual exame pode auxiliar o diagnóstico nessa fase inicial, conforme disponibilidade e contexto?",
+        "options": [
+          "IgM como único teste confiável em todo o primeiro dia",
+          "Detecção de antígeno NS1 ou teste molecular (RT-PCR)",
+          "Sorologia IgG isolada para confirmar infecção aguda",
+          "Hemocultura"
+        ],
+        "answer": 1,
+        "level": "Difícil",
+        "why": [
+          "IgM pode estar negativa no início; não é o método confiável isolado no segundo dia.",
+          "Na fase inicial, NS1 ou RT-PCR detectam componentes virais antes de a resposta de anticorpos ser plenamente detectável.",
+          "IgG isolada pode refletir exposição prévia ou reação cruzada e não confirma esse episódio agudo.",
+          "Hemocultura investiga bacteremia, não é um teste de confirmação do vírus da dengue."
+        ],
+        "key": "Na fase inicial, NS1 e métodos moleculares podem ser úteis. A sensibilidade depende do dia de doença, tipo de teste e contexto epidemiológico; sorologia ganha utilidade em fases posteriores.",
+        "ref": "Ministério da Saúde — Dengue: diagnóstico e manejo clínico",
+        "url": "https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/svsa/dengue/dengue-diagnostico-e-manejo-clinico-adulto-e-crianca/view",
+        "checkedOn": "2026-12-05"
+      }
     },
     {
       "id": "dengue-zika-chikungunya-e-febre-amarela:q009",
@@ -287,8 +447,28 @@
       "answer": 1,
       "explanation": "A fase crônica pode envolver artrite inflamatória persistente. A escolha de anti-inflamatório, corticoide por tempo limitado ou DMARD depende da avaliação especializada e da exclusão de outras causas.",
       "difficulty": "Médio",
-      "review": "legacy",
-      "editorial": null
+      "review": "editorial",
+      "editorial": {
+        "stem": "Paciente com chikungunya há 5 meses mantém artrite inflamatória incapacitante. Qual conduta é mais apropriada?",
+        "options": [
+          "Prescrever corticoide sistêmico por tempo indefinido para todos",
+          "Reavaliar fenótipo e diagnósticos diferenciais e considerar encaminhamento para manejo reumatológico",
+          "Tratar com antibiótico prolongado",
+          "Considerar que todo sintoma persistente é infecção ativa"
+        ],
+        "answer": 1,
+        "level": "Médio",
+        "why": [
+          "Corticoide sistêmico indefinido aumenta toxicidade e não é abordagem universal para artrite crônica pós-chikungunya.",
+          "Após meses, é importante distinguir artrite inflamatória de dor não inflamatória e outras doenças para orientar tratamento específico e encaminhamento.",
+          "Não há indicação de antibiótico por persistência da artrite após infecção viral, sem evidência bacteriana independente.",
+          "Persistência dos sintomas não demonstra replicação viral ativa e não dispensa o diagnóstico diferencial."
+        ],
+        "key": "A fase crônica pode envolver artrite inflamatória persistente. A escolha de anti-inflamatório, corticoide por tempo limitado ou DMARD depende da avaliação especializada e da exclusão de outras causas.",
+        "ref": "Ministério da Saúde — Manejo clínico da chikungunya",
+        "url": "https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/guias-e-manuais/2025/chikungunya-manejo-clinico-2o-edicao-revisada.pdf/view",
+        "checkedOn": "2026-12-05"
+      }
     },
     {
       "id": "dengue-zika-chikungunya-e-febre-amarela:q010",
@@ -302,8 +482,28 @@
       "answer": 1,
       "explanation": "A reposição é guiada por grupo clínico, perfusão, hematócrito, diurese e comorbidades. Sobrecarga pode precipitar edema pulmonar, sobretudo quando o extravasamento é reabsorvido.",
       "difficulty": "Médio",
-      "review": "legacy",
-      "editorial": null
+      "review": "editorial",
+      "editorial": {
+        "stem": "Em paciente com dengue e cardiopatia, por que a reposição de cristalóide exige reavaliações frequentes?",
+        "options": [
+          "Porque cristaloide é sempre contraindicado",
+          "Porque tanto a hipoperfusão quanto a sobrecarga de volume podem causar dano, especialmente na fase de reabsorção",
+          "Porque a diurese não tem valor clínico",
+          "Porque o hematócrito nunca auxilia"
+        ],
+        "answer": 1,
+        "level": "Médio",
+        "why": [
+          "Cardiopatia não proíbe toda reposição; indica individualização da quantidade e da velocidade e vigilância clínica.",
+          "Extravasamento pode causar hipovolemia, mas reabsorção e baixa reserva cardíaca aumentam risco de congestão após fluidos; ambos exigem reavaliação.",
+          "Diurese é uma das medidas de perfusão e deve ser interpretada junto com exame e sinais vitais.",
+          "A tendência do hematócrito ajuda a interpretar extravasamento, diluição ou sangramento, sempre em conjunto com a evolução clínica."
+        ],
+        "key": "A reposição é guiada por grupo clínico, perfusão, hematócrito, diurese e comorbidades. Sobrecarga pode precipitar edema pulmonar, sobretudo quando o extravasamento é reabsorvido.",
+        "ref": "Ministério da Saúde — Dengue: diagnóstico e manejo clínico",
+        "url": "https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/svsa/dengue/dengue-diagnostico-e-manejo-clinico-adulto-e-crianca/view",
+        "checkedOn": "2026-12-05"
+      }
     }
   ],
   "provenance": {

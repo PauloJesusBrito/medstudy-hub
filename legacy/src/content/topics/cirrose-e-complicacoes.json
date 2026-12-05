@@ -235,8 +235,28 @@
       "answer": 1,
       "explanation": "PMN ≥250 células/mm³ é critério diagnóstico que permite iniciar tratamento mesmo se a cultura for negativa (PBE com cultura negativa).",
       "difficulty": "Fácil",
-      "review": "legacy",
-      "editorial": null
+      "review": "editorial",
+      "editorial": {
+        "stem": "Qual achado do líquido ascítico define PBE na prática?",
+        "options": [
+          "Proteína total >5 g/dL isoladamente",
+          "Contagem de PMN ≥250 células/mm³",
+          "GASA <1,1 g/dL",
+          "Cultura positiva obrigatória para todos os casos"
+        ],
+        "answer": 1,
+        "level": "Fácil",
+        "why": [
+          "Proteína total informa características da ascite, mas não substitui a contagem de neutrófilos para diagnosticar infecção.",
+          "PMN ascíticos ≥250/mm³ sustentam o diagnóstico e a conduta para PBE, na ausência de foco intra-abdominal cirúrgico.",
+          "GASA ajuda a identificar hipertensão portal, não é critério microbiológico ou inflamatório para PBE.",
+          "A cultura pode ser negativa mesmo com neutrofilia diagnóstica; esperar positividade atrasa o tratamento."
+        ],
+        "key": "PMN ≥250 células/mm³ é critério diagnóstico que permite iniciar tratamento mesmo se a cultura for negativa (PBE com cultura negativa).",
+        "ref": "AASLD 2021 — ascite, PBE e síndrome hepatorrenal",
+        "url": "https://www.aasld.org/practice-guidelines/diagnosis-evaluation-and-management-ascites-spontaneous-bacterial-peritonitis",
+        "checkedOn": "2026-12-05"
+      }
     },
     {
       "id": "cirrose-e-complicacoes:q002",
@@ -250,8 +270,28 @@
       "answer": 1,
       "explanation": "Internação de paciente com cirrose e ascite requer paracentese diagnóstica para excluir PBE, inclusive sem sinais clássicos de infecção.",
       "difficulty": "Médio",
-      "review": "legacy",
-      "editorial": null
+      "review": "editorial",
+      "editorial": {
+        "stem": "Em paciente internado com cirrose e ascite, mesmo sem febre, qual exame é importante?",
+        "options": [
+          "Biópsia hepática obrigatória",
+          "Paracentese diagnóstica",
+          "Colonoscopia imediata",
+          "Teste ergométrico"
+        ],
+        "answer": 1,
+        "level": "Médio",
+        "why": [
+          "A biópsia pode esclarecer a etiologia hepática em situações específicas, mas não pesquisa infecção no líquido ascítico.",
+          "Paracentese na internação permite detectar PBE, que pode ocorrer sem febre ou dor evidente.",
+          "Colonoscopia não amostra a ascite e não exclui PBE; tem outras indicações no trato digestivo.",
+          "Teste ergométrico avalia resposta cardiovascular ao esforço e não investiga complicações do líquido ascítico."
+        ],
+        "key": "Internação de paciente com cirrose e ascite requer paracentese diagnóstica para excluir PBE, inclusive sem sinais clássicos de infecção.",
+        "ref": "AASLD 2021 — ascite, PBE e síndrome hepatorrenal",
+        "url": "https://www.aasld.org/practice-guidelines/diagnosis-evaluation-and-management-ascites-spontaneous-bacterial-peritonitis",
+        "checkedOn": "2026-12-05"
+      }
     },
     {
       "id": "cirrose-e-complicacoes:q003",
@@ -265,8 +305,28 @@
       "answer": 1,
       "explanation": "GASA ≥1,1 g/dL apoia hipertensão portal; interpretar com contexto e demais parâmetros do líquido.",
       "difficulty": "Fácil",
-      "review": "legacy",
-      "editorial": null
+      "review": "editorial",
+      "editorial": {
+        "stem": "Qual GASA/SAAG favorece hipertensão portal como causa de ascite?",
+        "options": [
+          "<0,5 g/dL",
+          "≥1,1 g/dL",
+          "Sempre zero",
+          "Não pode ser calculado"
+        ],
+        "answer": 1,
+        "level": "Fácil",
+        "why": [
+          "Um gradiente baixo torna hipertensão portal menos provável e levanta causas como doença peritoneal.",
+          "GASA é albumina sérica menos albumina ascítica; valor ≥1,1 g/dL favorece hipertensão portal, não identifica sozinho sua causa.",
+          "O gradiente varia com as concentrações medidas e não é necessariamente nulo.",
+          "Pode ser calculado com amostras sérica e ascítica próximas no tempo."
+        ],
+        "key": "GASA ≥1,1 g/dL apoia hipertensão portal; interpretar com contexto e demais parâmetros do líquido.",
+        "ref": "AASLD 2021 — ascite, PBE e síndrome hepatorrenal",
+        "url": "https://www.aasld.org/practice-guidelines/diagnosis-evaluation-and-management-ascites-spontaneous-bacterial-peritonitis",
+        "checkedOn": "2026-12-05"
+      }
     },
     {
       "id": "cirrose-e-complicacoes:q004",
@@ -280,8 +340,28 @@
       "answer": 1,
       "explanation": "A relação 100:40 ajuda a manter equilíbrio de potássio; titular cuidadosamente, monitorando peso, creatinina, sódio e potássio.",
       "difficulty": "Fácil",
-      "review": "legacy",
-      "editorial": null
+      "review": "editorial",
+      "editorial": {
+        "stem": "Qual combinação diurética é um esquema inicial comum para ascite moderada?",
+        "options": [
+          "Espironolactona 10 mg + furosemida 400 mg",
+          "Espironolactona 100 mg/dia + furosemida 40 mg/dia",
+          "Hidroclorotiazida isolada para todos",
+          "Manitol contínuo"
+        ],
+        "answer": 1,
+        "level": "Fácil",
+        "why": [
+          "Essa relação inverte o balanço esperado e a dose de furosemida é excessiva como início, aumentando risco renal e eletrolítico.",
+          "A razão 100:40 é um esquema usual quando se inicia a combinação, com ajuste conforme peso, função renal e eletrólitos.",
+          "Tiazídico não substitui o antagonista de aldosterona na estratégia habitual e pode agravar hiponatremia.",
+          "Manitol não trata a retenção de sódio da ascite cirrótica e não compõe o esquema inicial."
+        ],
+        "key": "A relação 100:40 ajuda a manter equilíbrio de potássio; titular cuidadosamente, monitorando peso, creatinina, sódio e potássio.",
+        "ref": "AASLD 2021 — ascite, PBE e síndrome hepatorrenal",
+        "url": "https://www.aasld.org/practice-guidelines/diagnosis-evaluation-and-management-ascites-spontaneous-bacterial-peritonitis",
+        "checkedOn": "2026-12-05"
+      }
     },
     {
       "id": "cirrose-e-complicacoes:q005",
@@ -295,8 +375,28 @@
       "answer": 1,
       "explanation": "Albumina associada a antibiótico reduz risco de disfunção renal/mortalidade, sobretudo em pacientes com risco aumentado; monitorar volemia.",
       "difficulty": "Fácil",
-      "review": "legacy",
-      "editorial": null
+      "review": "editorial",
+      "editorial": {
+        "stem": "Qual é a reposição de albumina na PBE frequentemente recomendada?",
+        "options": [
+          "20 g uma vez na semana",
+          "1,5 g/kg no dia 1 e 1 g/kg no dia 3",
+          "Não usar albumina em nenhum caso",
+          "10 g/dia por 30 dias"
+        ],
+        "answer": 1,
+        "level": "Fácil",
+        "why": [
+          "Dose fixa semanal não corresponde ao esquema avaliado para reduzir complicações renais da PBE.",
+          "Quando indicada, albumina em 1,5 g/kg no dia 1 e 1 g/kg no dia 3 complementa o antibiótico, sobretudo no maior risco renal.",
+          "Albumina tem indicação reconhecida em PBE, especialmente com disfunção renal ou maior risco; não deve ser excluída indiscriminadamente.",
+          "O esquema prolongado diário não é o regime avaliado para o episódio agudo e expõe a sobrecarga desnecessária."
+        ],
+        "key": "Albumina associada a antibiótico reduz risco de disfunção renal/mortalidade, sobretudo em pacientes com risco aumentado; monitorar volemia.",
+        "ref": "AASLD 2021 — ascite, PBE e síndrome hepatorrenal",
+        "url": "https://www.aasld.org/practice-guidelines/diagnosis-evaluation-and-management-ascites-spontaneous-bacterial-peritonitis",
+        "checkedOn": "2026-12-05"
+      }
     },
     {
       "id": "cirrose-e-complicacoes:q006",
@@ -310,8 +410,28 @@
       "answer": 0,
       "explanation": "Lactulose reduz carga nitrogenada intestinal e deve ser titulada para evacuações amolecidas; excesso causa diarreia, desidratação e distúrbios eletrolíticos.",
       "difficulty": "Fácil",
-      "review": "legacy",
-      "editorial": null
+      "review": "editorial",
+      "editorial": {
+        "stem": "Qual é a primeira linha farmacológica para encefalopatia hepática manifesta?",
+        "options": [
+          "Lactulose titulada para 2–3 evacuações amolecidas/dia",
+          "Benzodiazepínico",
+          "Loperamida",
+          "Restrição proteica prolongada"
+        ],
+        "answer": 0,
+        "level": "Fácil",
+        "why": [
+          "Lactulose reduz a carga intestinal de amônia e é ajustada para evacuações amolecidas sem provocar diarreia e desidratação.",
+          "Benzodiazepínicos deprimem o sistema nervoso central e podem agravar o nível de consciência na encefalopatia.",
+          "Loperamida retarda o trânsito e não reduz a carga de amônia; constipação pode precipitar encefalopatia.",
+          "Restrição prolongada favorece sarcopenia e desnutrição; é preciso manter aporte proteico adequado."
+        ],
+        "key": "Lactulose reduz carga nitrogenada intestinal e deve ser titulada para evacuações amolecidas; excesso causa diarreia, desidratação e distúrbios eletrolíticos.",
+        "ref": "ACG 2026 — Clinical Guideline: Hepatic Encephalopathy",
+        "url": "https://doi.org/10.14309/AJG.0000000000003899",
+        "checkedOn": "2026-12-05"
+      }
     },
     {
       "id": "cirrose-e-complicacoes:q007",
@@ -325,8 +445,28 @@
       "answer": 1,
       "explanation": "Rifaximina 550 mg 12/12 h é adicionada à lactulose em pacientes com episódios recorrentes; ACG 2026 também considera adjuvante precoce em episódios hospitalares selecionados.",
       "difficulty": "Fácil",
-      "review": "legacy",
-      "editorial": null
+      "review": "editorial",
+      "editorial": {
+        "stem": "Quando acrescentar rifaximina na encefalopatia hepática?",
+        "options": [
+          "No lugar de investigar precipitantes",
+          "Como adjuvante, sobretudo na recorrência apesar de lactulose",
+          "Para tratar ascite isolada",
+          "Somente em hepatite aguda"
+        ],
+        "answer": 1,
+        "level": "Fácil",
+        "why": [
+          "O antibiótico intestinal não corrige precipitantes como infecção, sangramento ou constipação, que precisam ser procurados e tratados.",
+          "Rifaximina complementa lactulose principalmente para reduzir recorrência; não substitui o manejo dos precipitantes.",
+          "O medicamento atua no contexto da encefalopatia, não é diurético nem trata ascite isolada.",
+          "A indicação descrita se relaciona à encefalopatia na cirrose, não é restrita a hepatite aguda."
+        ],
+        "key": "Rifaximina 550 mg 12/12 h é adicionada à lactulose em pacientes com episódios recorrentes; ACG 2026 também considera adjuvante precoce em episódios hospitalares selecionados.",
+        "ref": "ACG 2026 — Clinical Guideline: Hepatic Encephalopathy",
+        "url": "https://doi.org/10.14309/AJG.0000000000003899",
+        "checkedOn": "2026-12-05"
+      }
     },
     {
       "id": "cirrose-e-complicacoes:q008",
@@ -340,8 +480,28 @@
       "answer": 1,
       "explanation": "A avaliação de volume deve ser individualizada. Não se recomenda administrar albumina por 48 h sistematicamente como condição obrigatória se não houver indicação de expansão volêmica.",
       "difficulty": "Médio",
-      "review": "legacy",
-      "editorial": null
+      "review": "editorial",
+      "editorial": {
+        "stem": "Qual mudança importante o consenso ADQI-ICA 2024 trouxe para diagnóstico de HRS-AKI?",
+        "options": [
+          "Exigir biópsia renal em todos",
+          "Não exigir albumina sistemática por 48 h como pré-requisito diagnóstico",
+          "Diagnosticar HRS sem cirrose/ascite",
+          "Usar apenas ureia"
+        ],
+        "answer": 1,
+        "level": "Médio",
+        "why": [
+          "Biópsia não é pré-requisito universal; outras causas são investigadas conforme a apresentação e os achados disponíveis.",
+          "O consenso dispensa albumina obrigatória por 48 horas; avalia a resposta em até 24 horas após ressuscitação adequada, quando clinicamente indicada.",
+          "O critério de HRS-AKI pressupõe cirrose com ascite; outros contextos têm diagnósticos diferenciais próprios.",
+          "Ureia isolada sofre influência de sangramento e catabolismo e não substitui creatinina, diurese e avaliação de causas alternativas."
+        ],
+        "key": "A avaliação de volume deve ser individualizada. Não se recomenda administrar albumina por 48 h sistematicamente como condição obrigatória se não houver indicação de expansão volêmica.",
+        "ref": "ADQI–ICA 2024 — lesão renal aguda na cirrose",
+        "url": "https://doi.org/10.1016/j.jhep.2024.03.031",
+        "checkedOn": "2026-12-05"
+      }
     },
     {
       "id": "cirrose-e-complicacoes:q009",
@@ -355,8 +515,28 @@
       "answer": 1,
       "explanation": "Terlipressina e albumina podem reverter HRS-AKI em pacientes selecionados. Exigem monitorização cuidadosa de oxigenação, volemia, isquemia e resposta renal.",
       "difficulty": "Médio",
-      "review": "legacy",
-      "editorial": null
+      "review": "editorial",
+      "editorial": {
+        "stem": "Qual tratamento vasoconstritor é primeira linha em muitos protocolos para HRS-AKI?",
+        "options": [
+          "AINE associado a diurético",
+          "Terlipressina associada à albumina",
+          "IECA em alta dose",
+          "Propranolol isolado"
+        ],
+        "answer": 1,
+        "level": "Médio",
+        "why": [
+          "AINE reduz a perfusão renal, e diurético pode piorar hipovolemia; a combinação não reverte a vasodilatação esplâncnica.",
+          "Terlipressina é vasoconstritor de primeira linha quando apropriada, associada a albumina com monitorização de oxigenação e sobrecarga.",
+          "IECA pode reduzir a pressão de filtração no cenário de baixo volume arterial efetivo e não trata HRS-AKI.",
+          "Propranolol tem indicações na hipertensão portal, mas não substitui o vasoconstritor indicado para HRS-AKI."
+        ],
+        "key": "Terlipressina e albumina podem reverter HRS-AKI em pacientes selecionados. Exigem monitorização cuidadosa de oxigenação, volemia, isquemia e resposta renal.",
+        "ref": "ADQI–ICA 2024 — lesão renal aguda na cirrose",
+        "url": "https://doi.org/10.1016/j.jhep.2024.03.031",
+        "checkedOn": "2026-12-05"
+      }
     },
     {
       "id": "cirrose-e-complicacoes:q010",
@@ -370,8 +550,28 @@
       "answer": 0,
       "explanation": "AINE pode reduzir perfusão renal, precipitar IRA, hiponatremia e resistência a diuréticos; revisar também nefrotóxicos e drogas que reduzem pressão/perfusão.",
       "difficulty": "Médio",
-      "review": "legacy",
-      "editorial": null
+      "review": "editorial",
+      "editorial": {
+        "stem": "Qual fármaco deve ser evitado em geral na cirrose com ascite por risco de IRA e retenção de sódio?",
+        "options": [
+          "AINEs",
+          "Lactulose quando indicada",
+          "Albumina em indicação formal",
+          "Espironolactona sob monitorização"
+        ],
+        "answer": 0,
+        "level": "Médio",
+        "why": [
+          "AINEs inibem prostaglandinas renais, podendo reduzir a perfusão dos rins e agravar retenção hidrossalina.",
+          "Lactulose é útil na encefalopatia; o cuidado é evitar diarreia e hipovolemia, não proibi-la na presença de ascite.",
+          "Albumina pode ser benéfica em indicações como paracentese de grande volume; o volume deve ser monitorado.",
+          "Espironolactona é usada para ascite selecionada com controle de potássio e função renal; não tem a contraindicação geral dos AINEs."
+        ],
+        "key": "AINE pode reduzir perfusão renal, precipitar IRA, hiponatremia e resistência a diuréticos; revisar também nefrotóxicos e drogas que reduzem pressão/perfusão.",
+        "ref": "EASL 2018 — Decompensated cirrhosis Clinical Practice Guidelines",
+        "url": "https://www.journal-of-hepatology.eu/article/S0168-8278(18)31966-4/fulltext",
+        "checkedOn": "2026-12-05"
+      }
     }
   ],
   "provenance": {

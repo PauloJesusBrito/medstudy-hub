@@ -221,8 +221,28 @@
       "answer": 1,
       "explanation": "Febre e dor lombar/flanco sugerem infecção urinária alta.",
       "difficulty": "Fácil",
-      "review": "legacy",
-      "editorial": null
+      "review": "editorial",
+      "editorial": {
+        "stem": "Febre, dor em flanco e sintomas urinários sugerem:",
+        "options": [
+          "Cistite sem complicação",
+          "Pielonefrite",
+          "Dermatite",
+          "Litíase assintomática"
+        ],
+        "answer": 1,
+        "level": "Fácil",
+        "why": [
+          "Cistite localizada costuma causar sintomas urinários baixos sem febre e dor em flanco; esses achados sugerem infecção alta.",
+          "Febre e dor em flanco associadas a sintomas urinários favorecem pielonefrite, com avaliação de gravidade e de possível obstrução.",
+          "Dermatite não explica febre e dor em flanco associadas a sintomas do trato urinário.",
+          "Litíase incidental não explica síndrome infecciosa; se houver cálculo com febre, descarte obstrução infectada."
+        ],
+        "key": "Febre e dor lombar/flanco sugerem infecção urinária alta.",
+        "ref": "EAU 2026 — infecções urológicas",
+        "url": "https://uroweb.org/guidelines/urological-infections/chapter/the-guideline",
+        "checkedOn": "2026-12-05"
+      }
     },
     {
       "id": "infeccao-do-trato-urinario-e-nefrolitiase:q002",
@@ -236,8 +256,28 @@
       "answer": 2,
       "explanation": "Principais exceções são gestação e antes de procedimento urológico endoscópico com trauma de mucosa.",
       "difficulty": "Fácil",
-      "review": "legacy",
-      "editorial": null
+      "review": "editorial",
+      "editorial": {
+        "stem": "Bacteriúria assintomática deve ser tratada classicamente em:",
+        "options": [
+          "Todo idoso",
+          "Todo diabético",
+          "Gestação",
+          "Todo portador de cateter"
+        ],
+        "answer": 2,
+        "level": "Fácil",
+        "why": [
+          "Idade ou cultura positiva isolada não justificam tratar toda pessoa idosa sem sintomas urinários ou sistêmicos.",
+          "Diabetes isoladamente não indica tratar bacteriúria assintomática de rotina.",
+          "Na gestação, rastreio e tratamento segundo protocolo reduzem risco de pielonefrite; também há indicações específicas fora dela.",
+          "Colonização em quem usa cateter é frequente e não deve ser tratada indiscriminadamente em assintomáticos."
+        ],
+        "key": "Principais exceções são gestação e antes de procedimento urológico endoscópico com trauma de mucosa.",
+        "ref": "EAU 2026 — infecções urológicas",
+        "url": "https://uroweb.org/guidelines/urological-infections/chapter/the-guideline",
+        "checkedOn": "2026-12-05"
+      }
     },
     {
       "id": "infeccao-do-trato-urinario-e-nefrolitiase:q003",
@@ -251,8 +291,28 @@
       "answer": 1,
       "explanation": "Sistema obstruído e infectado é emergência urológica e exige drenagem urgente.",
       "difficulty": "Fácil",
-      "review": "legacy",
-      "editorial": null
+      "review": "editorial",
+      "editorial": {
+        "stem": "Cálculo obstrutivo, febre, hipotensão e piúria:",
+        "options": [
+          "Analgesia e alta",
+          "Antibiótico e descompressão urgente",
+          "Aguardar expulsão",
+          "Diurético em alta dose"
+        ],
+        "answer": 1,
+        "level": "Fácil",
+        "why": [
+          "Analgesia pode ser adjuvante, mas alta deixa sem tratamento a sepse provável e sem drenagem a obstrução.",
+          "Obstrução infectada com sinais sistêmicos é emergência: antibiótico e drenagem urgente controlam infecção e foco, sem aguardar extração definitiva do cálculo.",
+          "Esperar expulsão expõe a agravamento da sepse e perda de função renal.",
+          "Diurético não desobstrui o ureter e pode agravar instabilidade; não substitui drenagem."
+        ],
+        "key": "Sistema obstruído e infectado é emergência urológica e exige drenagem urgente.",
+        "ref": "EAU 2026 — urolitíase",
+        "url": "https://uroweb.org/guidelines/urolithiasis/chapter/guidelines",
+        "checkedOn": "2026-12-05"
+      }
     },
     {
       "id": "infeccao-do-trato-urinario-e-nefrolitiase:q004",
@@ -266,8 +326,28 @@
       "answer": 0,
       "explanation": "TC sem contraste tem alta sensibilidade/especificidade; US é preferível em gestação.",
       "difficulty": "Médio",
-      "review": "legacy",
-      "editorial": null
+      "review": "editorial",
+      "editorial": {
+        "stem": "Exame de alta acurácia para cálculo em adulto não gestante:",
+        "options": [
+          "TC sem contraste",
+          "EEG",
+          "Ecocardiograma",
+          "Endoscopia"
+        ],
+        "answer": 0,
+        "level": "Médio",
+        "why": [
+          "TC sem contraste localiza cálculos, estima tamanho e avalia sinais de obstrução com alta acurácia; ultrassom pode precedê-la conforme o contexto.",
+          "EEG avalia atividade cerebral, não visualiza rins ou ureteres.",
+          "Ecocardiograma avalia o coração, não é exame para detectar cálculo urinário.",
+          "Endoscopia diagnóstica digestiva não localiza cálculo urinário; ureteroscopia é outra intervenção e não substitui a imagem inicial habitual."
+        ],
+        "key": "TC sem contraste tem alta sensibilidade/especificidade; US é preferível em gestação.",
+        "ref": "EAU 2026 — urolitíase",
+        "url": "https://uroweb.org/guidelines/urolithiasis/chapter/guidelines",
+        "checkedOn": "2026-12-05"
+      }
     },
     {
       "id": "infeccao-do-trato-urinario-e-nefrolitiase:q005",
@@ -281,8 +361,28 @@
       "answer": 1,
       "explanation": "Restrição excessiva de cálcio pode elevar absorção de oxalato; hidratação e redução de sódio são importantes.",
       "difficulty": "Fácil",
-      "review": "legacy",
-      "editorial": null
+      "review": "editorial",
+      "editorial": {
+        "stem": "Prevenção de cálculos de cálcio:",
+        "options": [
+          "Zerar cálcio alimentar",
+          "Cálcio alimentar normal e reduzir sódio",
+          "Aumentar sal",
+          "Evitar água"
+        ],
+        "answer": 1,
+        "level": "Fácil",
+        "why": [
+          "Restrição excessiva de cálcio pode aumentar absorção intestinal de oxalato e não é recomendação geral.",
+          "Cálcio alimentar habitual ajuda a ligar oxalato no intestino, e reduzir sódio pode diminuir calciúria.",
+          "Ingestão elevada de sódio aumenta excreção urinária de cálcio e pode favorecer recorrência.",
+          "Baixo consumo de água concentra solutos urinários; maior volume urinário costuma ajudar a prevenir cálculos, salvo restrições individuais."
+        ],
+        "key": "Restrição excessiva de cálcio pode elevar absorção de oxalato; hidratação e redução de sódio são importantes.",
+        "ref": "EAU 2026 — urolitíase",
+        "url": "https://uroweb.org/guidelines/urolithiasis/chapter/guidelines",
+        "checkedOn": "2026-12-05"
+      }
     },
     {
       "id": "infeccao-do-trato-urinario-e-nefrolitiase:q006",
@@ -296,8 +396,28 @@
       "answer": 1,
       "explanation": "Sintomas urinários baixos sem sinais sistêmicos favorecem cistite localizada. Selecionar antibiótico conforme diretriz, função renal, alergias e resistência local.",
       "difficulty": "Difícil",
-      "review": "legacy",
-      "editorial": null
+      "review": "editorial",
+      "editorial": {
+        "stem": "Mulher não gestante com disúria e polaciúria, sem febre, dor lombar ou fatores complicadores. Qual é o quadro mais provável?",
+        "options": [
+          "Pielonefrite com sepse",
+          "Cistite localizada não complicada",
+          "Nefrite intersticial",
+          "Glomerulonefrite"
+        ],
+        "answer": 1,
+        "level": "Difícil",
+        "why": [
+          "Não há febre, dor lombar ou sinais sistêmicos descritos que favoreçam pielonefrite ou sepse.",
+          "Disúria e frequência, sem sinais sistêmicos nem fatores complicadores, localizam o quadro na bexiga.",
+          "Nefrite intersticial se manifesta por disfunção renal e outros achados, não tipicamente por disúria e polaciúria isoladas.",
+          "Glomerulonefrite tende a cursar com sedimento ativo, proteinúria ou disfunção renal, não sintomas irritativos baixos isolados."
+        ],
+        "key": "Sintomas urinários baixos sem sinais sistêmicos favorecem cistite localizada. Selecionar antibiótico conforme diretriz, função renal, alergias e resistência local.",
+        "ref": "EAU 2026 — infecções urológicas",
+        "url": "https://uroweb.org/guidelines/urological-infections/chapter/the-guideline",
+        "checkedOn": "2026-12-05"
+      }
     },
     {
       "id": "infeccao-do-trato-urinario-e-nefrolitiase:q007",
@@ -311,8 +431,28 @@
       "answer": 1,
       "explanation": "Em pielonefrite/ITU sistêmica, a urocultura orienta terapia dirigida. Em pacientes graves, não se deve atrasar antibiótico e suporte necessários.",
       "difficulty": "Difícil",
-      "review": "legacy",
-      "editorial": null
+      "review": "editorial",
+      "editorial": {
+        "stem": "Paciente com febre, calafrios, dor lombar e vômitos, com suspeita de pielonefrite. Qual exame microbiológico é indicado antes do antibiótico, se possível sem atrasar o tratamento?",
+        "options": [
+          "Nenhum exame é útil",
+          "Urocultura com antibiograma",
+          "Somente citologia urinária",
+          "Somente cultura de pele"
+        ],
+        "answer": 1,
+        "level": "Difícil",
+        "why": [
+          "Exames microbiológicos são úteis na pielonefrite, inclusive para ajustar a terapia empírica.",
+          "Urocultura com antibiograma identifica o agente e sua sensibilidade; colher antes é desejável quando não atrasar o tratamento.",
+          "Citologia urinária pesquisa células anormais em outras indicações e não identifica adequadamente o patógeno.",
+          "Cultura de pele não determina o agente da infecção do trato urinário superior."
+        ],
+        "key": "Em pielonefrite/ITU sistêmica, a urocultura orienta terapia dirigida. Em pacientes graves, não se deve atrasar antibiótico e suporte necessários.",
+        "ref": "EAU 2026 — infecções urológicas",
+        "url": "https://uroweb.org/guidelines/urological-infections/chapter/the-guideline",
+        "checkedOn": "2026-12-05"
+      }
     },
     {
       "id": "infeccao-do-trato-urinario-e-nefrolitiase:q008",
@@ -326,8 +466,28 @@
       "answer": 1,
       "explanation": "Obstrução infectada é emergência urológica. Exige antibiótico sistêmico, culturas e drenagem urgente (cateter duplo J ou nefrostomia) conforme equipe.",
       "difficulty": "Médio",
-      "review": "legacy",
-      "editorial": null
+      "review": "editorial",
+      "editorial": {
+        "stem": "Paciente apresenta cálculo ureteral obstrutivo, febre, hipotensão e piúria. Qual é a conduta prioritária?",
+        "options": [
+          "Tansulosina isolada e observação domiciliar",
+          "Antibiótico urgente e descompressão do trato urinário, não apenas analgesia",
+          "Aguardar eliminação espontânea por um mês",
+          "Aumentar ingestão hídrica e dar alta"
+        ],
+        "answer": 1,
+        "level": "Médio",
+        "why": [
+          "Tansulosina não controla sepse nem substitui a drenagem de obstrução infectada; observação domiciliar é inadequada.",
+          "Antibiótico imediato e descompressão urgente são medidas de controle do foco; o tratamento definitivo do cálculo costuma aguardar estabilização.",
+          "Aguardar um mês mantém o foco obstruído e permite deterioração hemodinâmica.",
+          "Aumentar líquidos por via oral e dar alta não trata sepse nem resolve a obstrução."
+        ],
+        "key": "Obstrução infectada é emergência urológica. Exige antibiótico sistêmico, culturas e drenagem urgente (cateter duplo J ou nefrostomia) conforme equipe.",
+        "ref": "EAU 2026 — urolitíase",
+        "url": "https://uroweb.org/guidelines/urolithiasis/chapter/guidelines",
+        "checkedOn": "2026-12-05"
+      }
     },
     {
       "id": "infeccao-do-trato-urinario-e-nefrolitiase:q009",
@@ -341,8 +501,28 @@
       "answer": 1,
       "explanation": "Alfa-bloqueador pode aumentar a chance de expulsão em cálculos distais selecionados. A decisão considera tamanho, localização, contraindicações e acompanhamento.",
       "difficulty": "Fácil",
-      "review": "legacy",
-      "editorial": null
+      "review": "editorial",
+      "editorial": {
+        "stem": "Qual é o cenário em que a tansulosina pode ser considerada para terapia expulsiva?",
+        "options": [
+          "Qualquer cálculo renal, independentemente do tamanho",
+          "Cálculo ureteral distal selecionado, especialmente >5 mm, sem infecção ou obstrução complicada",
+          "Cálculo obstrutivo febril com sepse",
+          "Anúria por obstrução bilateral sem drenagem"
+        ],
+        "answer": 1,
+        "level": "Fácil",
+        "why": [
+          "O benefício de alfabloqueador não é uniforme para cálculos dentro do rim ou para todo tamanho e localização.",
+          "Cálculos ureterais distais selecionados, especialmente acima de 5 mm, podem se beneficiar, desde que observação seja segura.",
+          "Obstrução infectada com sepse exige drenagem urgente, não terapia expulsiva isolada.",
+          "Anúria por obstrução bilateral é urgência de descompressão, não indicação de aguardar expulsão."
+        ],
+        "key": "Alfa-bloqueador pode aumentar a chance de expulsão em cálculos distais selecionados. A decisão considera tamanho, localização, contraindicações e acompanhamento.",
+        "ref": "EAU 2026 — urolitíase",
+        "url": "https://uroweb.org/guidelines/urolithiasis/chapter/guidelines",
+        "checkedOn": "2026-12-05"
+      }
     },
     {
       "id": "infeccao-do-trato-urinario-e-nefrolitiase:q010",
@@ -356,8 +536,28 @@
       "answer": 2,
       "explanation": "Prevenção é guiada pela composição do cálculo e perfil urinário. Recomendações de líquidos, sódio, cálcio alimentar, citrato, tiazídicos e alopurinol dependem do fenótipo metabólico.",
       "difficulty": "Médio",
-      "review": "legacy",
-      "editorial": null
+      "review": "editorial",
+      "editorial": {
+        "stem": "Paciente com cálculos recorrentes deve receber qual estratégia para prevenir recorrência?",
+        "options": [
+          "Alopurinol para todos sem investigação",
+          "Restrição universal de cálcio alimentar",
+          "Análise do cálculo e avaliação metabólica individualizada, associadas a medidas dietéticas e tratamento dirigido",
+          "Antibiótico contínuo"
+        ],
+        "answer": 2,
+        "level": "Médio",
+        "why": [
+          "Alopurinol pode ter papel em perfis metabólicos específicos, mas não é prevenção para todo cálculo recorrente.",
+          "Cálcio alimentar usualmente é mantido; restrição indiscriminada pode elevar a absorção de oxalato.",
+          "Composição e avaliação metabólica direcionam hidratação, dieta e estratégias como citrato ou outros fármacos conforme a anormalidade.",
+          "Antibiótico contínuo não previne a maioria dos cálculos; infecção associada exige avaliação e tratamento dirigidos."
+        ],
+        "key": "Prevenção é guiada pela composição do cálculo e perfil urinário. Recomendações de líquidos, sódio, cálcio alimentar, citrato, tiazídicos e alopurinol dependem do fenótipo metabólico.",
+        "ref": "EAU 2026 — urolitíase",
+        "url": "https://uroweb.org/guidelines/urolithiasis/chapter/guidelines",
+        "checkedOn": "2026-12-05"
+      }
     }
   ],
   "provenance": {

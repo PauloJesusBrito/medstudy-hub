@@ -259,7 +259,7 @@
         "answer": 2,
         "why": [
           "Insuficiente para doença ativa.",
-          "Monoterapia seleciona resistência.",
+          "Etambutol isolado não é tratamento eficaz para tuberculose ativa e favorece resistência; o esquema inicial exige associação de fármacos.",
           "Regime básico de seis meses.",
           "Não trata TB adequadamente."
         ],
@@ -294,8 +294,8 @@
         "why": [
           "Dose abaixo da faixa.",
           "Faixa de peso menor.",
-          "Faixa 36–50 kg.",
-          "Faixa 51–70 kg."
+          "Três comprimidos são para a faixa de 36–50 kg no esquema apresentado; 60 kg pertence à faixa seguinte.",
+          "Sessenta quilos situa o paciente na faixa de 51–70 kg, para a qual a combinação de dose fixa descrita prevê quatro comprimidos na fase intensiva."
         ],
         "key": "Conferir peso e apresentação.",
         "ref": "Ministério da Saúde — esquema básico por faixa de peso",
@@ -328,7 +328,7 @@
         "why": [
           "É necessária avaliação para TB resistente.",
           "Risco de falha e transmissão.",
-          "Monoterapia inadequada.",
+          "Isoniazida isolada não trata tuberculose ativa com resistência detectada à rifampicina; é necessária investigação de resistência e definição de esquema especializado.",
           "Resistência não significa cura."
         ],
         "key": "Resistência modifica fluxo terapêutico.",

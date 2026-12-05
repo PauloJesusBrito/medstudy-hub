@@ -196,8 +196,28 @@
       "answer": 2,
       "explanation": "São necessários pelo menos três componentes entre cintura, TG, HDL, PA e glicemia.",
       "difficulty": "Médio",
-      "review": "legacy",
-      "editorial": null
+      "review": "editorial",
+      "editorial": {
+        "stem": "Quantos critérios definem síndrome metabólica?",
+        "options": [
+          "Um",
+          "Dois",
+          "Três de cinco",
+          "Todos os cinco"
+        ],
+        "answer": 2,
+        "level": "Médio",
+        "why": [
+          "Um fator isolado já pode aumentar risco, mas não preenche a definição harmonizada de síndrome metabólica.",
+          "Dois componentes ainda ficam abaixo do limiar usado na definição harmonizada.",
+          "Na definição harmonizada, três de cinco critérios bastam: cintura, triglicerídeos, HDL, pressão arterial e glicemia, com critérios próprios de corte.",
+          "Não é necessário haver todos os cinco componentes; diferentes combinações de três atendem à definição."
+        ],
+        "key": "São necessários pelo menos três componentes entre cintura, TG, HDL, PA e glicemia.",
+        "ref": "IDF, NHLBI, AHA e outras sociedades — Definição harmonizada da síndrome metabólica",
+        "url": "https://doi.org/10.1161/CIRCULATIONAHA.109.192644",
+        "checkedOn": "2026-12-05"
+      }
     },
     {
       "id": "sindrome-metabolica-e-dislipidemias:q002",
@@ -211,8 +231,28 @@
       "answer": 0,
       "explanation": "Reduzir LDL com estatinas e terapias adicionais reduz eventos cardiovasculares.",
       "difficulty": "Fácil",
-      "review": "legacy",
-      "editorial": null
+      "review": "editorial",
+      "editorial": {
+        "stem": "Principal alvo lipídico clássico de redução farmacológica:",
+        "options": [
+          "LDL-C",
+          "HDL-C",
+          "Albumina",
+          "Bilirrubina"
+        ],
+        "answer": 0,
+        "level": "Fácil",
+        "why": [
+          "LDL-C é alvo central para reduzir exposição aterogênica e eventos, com intensidade e metas dependentes do risco.",
+          "HDL-C ajuda na estimativa de risco, mas elevá-lo farmacologicamente como alvo isolado não demonstrou benefício consistente.",
+          "Albumina é proteína plasmática, não alvo lipídico para prevenção de aterosclerose.",
+          "Bilirrubina é produto do metabolismo do heme, sem papel como alvo de tratamento hipolipemiante."
+        ],
+        "key": "Reduzir LDL com estatinas e terapias adicionais reduz eventos cardiovasculares.",
+        "ref": "SBC — Diretriz Brasileira de Dislipidemias 2025",
+        "url": "https://doi.org/10.36660/abc.20250640",
+        "checkedOn": "2026-12-05"
+      }
     },
     {
       "id": "sindrome-metabolica-e-dislipidemias:q003",
@@ -226,8 +266,28 @@
       "answer": 1,
       "explanation": "TG muito elevados, particularmente ≥1.000 mg/dL, aumentam risco de pancreatite.",
       "difficulty": "Fácil",
-      "review": "legacy",
-      "editorial": null
+      "review": "editorial",
+      "editorial": {
+        "stem": "Complicação de hipertrigliceridemia muito grave:",
+        "options": [
+          "Asma",
+          "Pancreatite aguda",
+          "Endocardite",
+          "Glaucoma"
+        ],
+        "answer": 1,
+        "level": "Fácil",
+        "why": [
+          "Asma é doença inflamatória de vias aéreas e não é a complicação aguda típica da hipertrigliceridemia intensa.",
+          "Triglicerídeos muito elevados, particularmente em torno de 1.000 mg/dL ou mais, aumentam risco de pancreatite aguda.",
+          "Endocardite é infecção endovascular; não se origina diretamente do excesso de triglicerídeos.",
+          "Glaucoma não é o desfecho agudo orientador do manejo de hipertrigliceridemia grave."
+        ],
+        "key": "TG muito elevados, particularmente ≥1.000 mg/dL, aumentam risco de pancreatite.",
+        "ref": "SBC — Diretriz Brasileira de Dislipidemias 2025",
+        "url": "https://doi.org/10.36660/abc.20250640",
+        "checkedOn": "2026-12-05"
+      }
     },
     {
       "id": "sindrome-metabolica-e-dislipidemias:q004",
@@ -241,8 +301,28 @@
       "answer": 1,
       "explanation": "Estatinas são base da prevenção farmacológica, com intensidade conforme risco.",
       "difficulty": "Fácil",
-      "review": "legacy",
-      "editorial": null
+      "review": "editorial",
+      "editorial": {
+        "stem": "Classe base para reduzir LDL e eventos:",
+        "options": [
+          "Antibióticos",
+          "Estatinas",
+          "Corticoides",
+          "Anti-histamínicos"
+        ],
+        "answer": 1,
+        "level": "Fácil",
+        "why": [
+          "Antibióticos tratam infecções e não reduzem de modo indicado LDL ou eventos ateroscleróticos.",
+          "Estatinas reduzem síntese hepática de colesterol e aumentam remoção de LDL, com redução comprovada de eventos em populações indicadas.",
+          "Corticoides não são hipolipemiantes e podem agravar dislipidemia e glicemia.",
+          "Anti-histamínicos atuam em outras condições e não têm papel de base na redução do risco aterosclerótico."
+        ],
+        "key": "Estatinas são base da prevenção farmacológica, com intensidade conforme risco.",
+        "ref": "SBC — Diretriz Brasileira de Dislipidemias 2025",
+        "url": "https://doi.org/10.36660/abc.20250640",
+        "checkedOn": "2026-12-05"
+      }
     },
     {
       "id": "sindrome-metabolica-e-dislipidemias:q005",
@@ -256,8 +336,28 @@
       "answer": 1,
       "explanation": "HDL baixo é componente da síndrome metabólica, mas fármacos para elevar HDL isoladamente não demonstraram benefício consistente.",
       "difficulty": "Fácil",
-      "review": "legacy",
-      "editorial": null
+      "review": "editorial",
+      "editorial": {
+        "stem": "Sobre HDL, é correto:",
+        "options": [
+          "Quanto maior, elimina risco",
+          "HDL baixo é componente; elevar HDL isoladamente não é alvo comprovado",
+          "HDL substitui LDL",
+          "HDL não tem relação com risco"
+        ],
+        "answer": 1,
+        "level": "Fácil",
+        "why": [
+          "HDL alto não neutraliza LDL elevado, tabagismo, diabetes ou outros fatores; o risco deve ser avaliado em conjunto.",
+          "HDL baixo é um dos critérios da síndrome metabólica, mas elevar seu valor isoladamente não é alvo terapêutico com benefício comprovado.",
+          "HDL e LDL medem frações diferentes; o HDL não substitui a avaliação nem as metas de LDL.",
+          "HDL participa da estratificação de risco, embora sua modificação isolada não seja alvo terapêutico comprovado."
+        ],
+        "key": "HDL baixo é componente da síndrome metabólica, mas fármacos para elevar HDL isoladamente não demonstraram benefício consistente.",
+        "ref": "SBC — Diretriz Brasileira de Dislipidemias 2025",
+        "url": "https://doi.org/10.36660/abc.20250640",
+        "checkedOn": "2026-12-05"
+      }
     },
     {
       "id": "sindrome-metabolica-e-dislipidemias:q006",
@@ -271,8 +371,28 @@
       "answer": 1,
       "explanation": "A diretriz 2026 recomenda dosar Lp(a) ao menos uma vez em adultos. Valores elevados atuam como fator agravante de risco e justificam intensificar o controle dos fatores modificáveis.",
       "difficulty": "Difícil",
-      "review": "legacy",
-      "editorial": null
+      "review": "editorial",
+      "editorial": {
+        "stem": "Na atualização ACC/AHA 2026, qual exame é recomendado pelo menos uma vez na vida adulta para refinar risco aterosclerótico?",
+        "options": [
+          "Troponina ultrassensível",
+          "Lipoproteína(a) [Lp(a)]",
+          "CK-MB",
+          "D-dímero"
+        ],
+        "answer": 1,
+        "level": "Difícil",
+        "why": [
+          "Troponina ultrassensível é usada principalmente para investigar lesão miocárdica, não como dosagem única recomendada de risco lipídico.",
+          "Lp(a) é em grande parte determinada geneticamente; pelo menos uma medida na vida adulta pode identificar risco aterosclerótico adicional.",
+          "CK-MB é marcador de lesão muscular cardíaca em contextos específicos, não um marcador de risco lipídico recomendado nesse cenário.",
+          "D-dímero auxilia avaliação de trombose em situações específicas, não substitui medição de Lp(a)."
+        ],
+        "key": "A diretriz 2026 recomenda dosar Lp(a) ao menos uma vez em adultos. Valores elevados atuam como fator agravante de risco e justificam intensificar o controle dos fatores modificáveis.",
+        "ref": "JACC — Full 2026 multisociety dyslipidemia guideline",
+        "url": "https://www.jacc.org/doi/10.1016/j.jacc.2025.11.016",
+        "checkedOn": "2026-12-05"
+      }
     },
     {
       "id": "sindrome-metabolica-e-dislipidemias:q007",
@@ -286,8 +406,28 @@
       "answer": 2,
       "explanation": "Para ASCVD clínica com risco muito alto, a diretriz 2026 recomenda alta intensidade, redução de pelo menos 50% e alvo LDL-C <55 mg/dL. A aplicação exige estratificação individual.",
       "difficulty": "Difícil",
-      "review": "legacy",
-      "editorial": null
+      "review": "editorial",
+      "editorial": {
+        "stem": "Paciente com doença aterosclerótica clínica e risco muito alto está em prevenção secundária. Qual meta de LDL-C aparece na diretriz ACC/AHA 2026?",
+        "options": [
+          "LDL-C abaixo de 190 mg/dL",
+          "LDL-C abaixo de 130 mg/dL",
+          "LDL-C abaixo de 55 mg/dL, com redução de pelo menos 50%",
+          "Não é necessário avaliar LDL-C"
+        ],
+        "answer": 2,
+        "level": "Difícil",
+        "why": [
+          "LDL-C de 190 mg/dL identifica hipercolesterolemia grave em outro contexto, não meta de prevenção secundária de risco muito alto.",
+          "130 mg/dL está acima da meta indicada para prevenção secundária de risco muito alto nessa diretriz.",
+          "Em ASCVD de risco muito alto, a diretriz orienta LDL-C abaixo de 55 mg/dL e redução de pelo menos 50% do basal.",
+          "Medir LDL-C permite avaliar resposta, adesão e necessidade de intensificação."
+        ],
+        "key": "Para ASCVD clínica com risco muito alto, a diretriz 2026 recomenda alta intensidade, redução de pelo menos 50% e alvo LDL-C <55 mg/dL. A aplicação exige estratificação individual.",
+        "ref": "JACC — Full 2026 multisociety dyslipidemia guideline",
+        "url": "https://www.jacc.org/doi/10.1016/j.jacc.2025.11.016",
+        "checkedOn": "2026-12-05"
+      }
     },
     {
       "id": "sindrome-metabolica-e-dislipidemias:q008",
@@ -301,8 +441,28 @@
       "answer": 1,
       "explanation": "PREVENT-ASCVD passa a orientar decisões em prevenção primária na diretriz americana. Não substitui automaticamente ferramentas e protocolos brasileiros; contexto e validação local importam.",
       "difficulty": "Médio",
-      "review": "legacy",
-      "editorial": null
+      "review": "editorial",
+      "editorial": {
+        "stem": "Qual ferramenta de risco cardiovascular é adotada pela diretriz ACC/AHA 2026 para prevenção primária nos EUA?",
+        "options": [
+          "CURB-65",
+          "Equações PREVENT-ASCVD",
+          "Wells",
+          "CHA2DS2-VASc"
+        ],
+        "answer": 1,
+        "level": "Médio",
+        "why": [
+          "CURB-65 estratifica gravidade de pneumonia, não estima risco aterosclerótico em prevenção primária.",
+          "PREVENT-ASCVD é a ferramenta adotada nessa diretriz dos EUA para estimar risco em adultos elegíveis sem doença estabelecida.",
+          "Wells estima probabilidade clínica de tromboembolismo venoso, não risco cardiovascular aterosclerótico de longo prazo.",
+          "CHA₂DS₂-VASc estima risco tromboembólico em fibrilação atrial, não orienta prevenção lipídica geral."
+        ],
+        "key": "PREVENT-ASCVD passa a orientar decisões em prevenção primária na diretriz americana. Não substitui automaticamente ferramentas e protocolos brasileiros; contexto e validação local importam.",
+        "ref": "JACC — Full 2026 multisociety dyslipidemia guideline",
+        "url": "https://www.jacc.org/doi/10.1016/j.jacc.2025.11.016",
+        "checkedOn": "2026-12-05"
+      }
     },
     {
       "id": "sindrome-metabolica-e-dislipidemias:q009",
@@ -316,8 +476,28 @@
       "answer": 1,
       "explanation": "Hipertrigliceridemia grave, especialmente ≥1.000 mg/dL, eleva o risco de pancreatite e exige intervenção dietética e investigação de causas secundárias, além de terapia selecionada.",
       "difficulty": "Médio",
-      "review": "legacy",
-      "editorial": null
+      "review": "editorial",
+      "editorial": {
+        "stem": "Paciente com triglicerídeos de 1.200 mg/dL apresenta maior preocupação imediata com qual complicação?",
+        "options": [
+          "Hipotireoidismo central",
+          "Pancreatite aguda",
+          "Anemia ferropriva",
+          "Hipocalcemia crônica"
+        ],
+        "answer": 1,
+        "level": "Médio",
+        "why": [
+          "Hipotireoidismo pode contribuir para dislipidemia, mas não é a complicação aguda esperada de triglicerídeos a 1.200 mg/dL.",
+          "Nesse nível, pancreatite aguda se torna preocupação importante, sobretudo se houver dor abdominal ou vômitos.",
+          "Anemia ferropriva não decorre diretamente de hipertrigliceridemia grave e não é o risco imediato indicado.",
+          "Hipocalcemia pode ser observada numa pancreatite grave, mas hipocalcemia crônica não é o desfecho imediato principal."
+        ],
+        "key": "Hipertrigliceridemia grave, especialmente ≥1.000 mg/dL, eleva o risco de pancreatite e exige intervenção dietética e investigação de causas secundárias, além de terapia selecionada.",
+        "ref": "JACC — Full 2026 multisociety dyslipidemia guideline",
+        "url": "https://www.jacc.org/doi/10.1016/j.jacc.2025.11.016",
+        "checkedOn": "2026-12-05"
+      }
     },
     {
       "id": "sindrome-metabolica-e-dislipidemias:q010",
@@ -331,8 +511,28 @@
       "answer": 1,
       "explanation": "Sintomas musculares exigem investigação de fatores predisponentes, interações, função tireoidiana e CK conforme gravidade. Tenta-se manter estatina máxima tolerada e associar não estatina se necessário.",
       "difficulty": "Médio",
-      "review": "legacy",
-      "editorial": null
+      "review": "editorial",
+      "editorial": {
+        "stem": "Paciente refere mialgia durante estatina. Qual abordagem inicial é mais adequada?",
+        "options": [
+          "Suspender definitivamente todas as terapias lipídicas sem avaliação",
+          "Avaliar gravidade, CK quando indicado, interações e causas secundárias; tentar estratégia de máxima dose tolerada",
+          "Trocar por fibrato automaticamente",
+          "Ignorar sintomas e aumentar a dose"
+        ],
+        "answer": 1,
+        "level": "Médio",
+        "why": [
+          "Interromper definitivamente todas as estratégias sem investigar o sintoma pode deixar risco cardiovascular elevado e perder opções toleráveis.",
+          "Avalie relação temporal, gravidade, interações e causas associadas; CK quando indicada e reexposição ou troca podem definir dose tolerada.",
+          "Fibrato não substitui automaticamente estatina para reduzir LDL e pode interagir com certas estatinas.",
+          "Ignorar sintomas e elevar a dose pode piorar intolerância ou atrasar reconhecimento de lesão muscular significativa."
+        ],
+        "key": "Sintomas musculares exigem investigação de fatores predisponentes, interações, função tireoidiana e CK conforme gravidade. Tenta-se manter estatina máxima tolerada e associar não estatina se necessário.",
+        "ref": "JACC — Full 2026 multisociety dyslipidemia guideline",
+        "url": "https://www.jacc.org/doi/10.1016/j.jacc.2025.11.016",
+        "checkedOn": "2026-12-05"
+      }
     }
   ],
   "provenance": {

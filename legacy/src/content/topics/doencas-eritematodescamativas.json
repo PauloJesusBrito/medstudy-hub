@@ -207,8 +207,28 @@
       "answer": 1,
       "explanation": "Psoríase em placas causa lesões eritematoescamosas bem delimitadas em superfícies extensoras.",
       "difficulty": "Fácil",
-      "review": "legacy",
-      "editorial": null
+      "review": "editorial",
+      "editorial": {
+        "stem": "Placas bem delimitadas com escamas prateadas nos cotovelos:",
+        "options": [
+          "Dermatite atópica",
+          "Psoríase em placas",
+          "Urticária",
+          "Escabiose"
+        ],
+        "answer": 1,
+        "level": "Fácil",
+        "why": [
+          "Dermatite atópica costuma ter xerose e prurido, frequentemente com lesões em dobras; escamas prateadas em áreas extensoras favorece outro diagnóstico.",
+          "Placas simétricas bem delimitadas com escamas prateadas em superfície extensora são típicas de psoríase em placas.",
+          "Urticária cursa com urticas transitórias, não com placas fixas e descamativas.",
+          "Escabiose costuma causar prurido noturno e pápulas ou sulcos em distribuição característica, não esse padrão de placas."
+        ],
+        "key": "Psoríase em placas causa lesões eritematoescamosas bem delimitadas em superfícies extensoras.",
+        "ref": "AAD — diretriz de psoríase",
+        "url": "https://www.aad.org/member/clinical-quality/guidelines/psoriasis",
+        "checkedOn": "2026-12-05"
+      }
     },
     {
       "id": "doencas-eritematodescamativas:q002",
@@ -222,8 +242,28 @@
       "answer": 0,
       "explanation": "Prurido é cardinal e alimenta o ciclo coçar-inflamar.",
       "difficulty": "Fácil",
-      "review": "legacy",
-      "editorial": null
+      "review": "editorial",
+      "editorial": {
+        "stem": "Sintoma central da dermatite atópica:",
+        "options": [
+          "Prurido",
+          "Anestesia",
+          "Icterícia",
+          "Dor torácica"
+        ],
+        "answer": 0,
+        "level": "Fácil",
+        "why": [
+          "Prurido é elemento central da dermatite atópica e perpetua a inflamação pelo ciclo coçar–lesionar a barreira.",
+          "Anestesia não é característica da dermatite atópica e sugere avaliação sensitiva se presente.",
+          "Icterícia é manifestação hepatobiliar ou hematológica; embora possa coexistir com prurido, não caracteriza dermatite atópica.",
+          "Dor torácica não integra o quadro e exige avaliação separada conforme o contexto."
+        ],
+        "key": "Prurido é cardinal e alimenta o ciclo coçar-inflamar.",
+        "ref": "AAD — diretriz e atualizações de dermatite atópica",
+        "url": "https://www.aad.org/member/clinical-quality/guidelines/atopic-dermatitis",
+        "checkedOn": "2026-12-05"
+      }
     },
     {
       "id": "doencas-eritematodescamativas:q003",
@@ -237,8 +277,28 @@
       "answer": 0,
       "explanation": "Terapias tópicas são centrais na doença leve/localizada; potência e duração dependem da região.",
       "difficulty": "Médio",
-      "review": "legacy",
-      "editorial": null
+      "review": "editorial",
+      "editorial": {
+        "stem": "Tratamento inicial comum da psoríase localizada:",
+        "options": [
+          "Corticoide tópico adequado",
+          "Antibiótico contínuo",
+          "Corticoide sistêmico prolongado para todos",
+          "Anticoagulação"
+        ],
+        "answer": 0,
+        "level": "Médio",
+        "why": [
+          "Corticoide tópico de potência adequada ao local e à espessura da placa é opção inicial para doença localizada.",
+          "Psoríase em placa não é infecção bacteriana; antibiótico contínuo não trata sua inflamação.",
+          "Corticoide sistêmico prolongado não é rotina, diante da toxicidade e da possibilidade de rebote após retirada.",
+          "Anticoagulação não modifica inflamação cutânea psoriásica."
+        ],
+        "key": "Terapias tópicas são centrais na doença leve/localizada; potência e duração dependem da região.",
+        "ref": "AAD — diretriz de psoríase",
+        "url": "https://www.aad.org/member/clinical-quality/guidelines/psoriasis",
+        "checkedOn": "2026-12-05"
+      }
     },
     {
       "id": "doencas-eritematodescamativas:q004",
@@ -252,8 +312,28 @@
       "answer": 0,
       "explanation": "Emolientes e reparo da barreira cutânea são fundamentais, mesmo fora dos surtos.",
       "difficulty": "Fácil",
-      "review": "legacy",
-      "editorial": null
+      "review": "editorial",
+      "editorial": {
+        "stem": "Medida de base na dermatite atópica:",
+        "options": [
+          "Emoliente regular",
+          "Evitar hidratação",
+          "Antibiótico em todo surto",
+          "Fotoproteção isolada"
+        ],
+        "answer": 0,
+        "level": "Fácil",
+        "why": [
+          "Emoliente regular reduz perda de água e ajuda a manter a barreira cutânea, mesmo quando as lesões melhoram.",
+          "Evitar hidratação piora xerose e pode perpetuar fissuras, prurido e inflamação.",
+          "Antibiótico é considerado em infecção bacteriana indicada clinicamente, não em todo surto inflamatório.",
+          "Fotoproteção pode ter utilidade geral, mas isoladamente não trata a barreira alterada."
+        ],
+        "key": "Emolientes e reparo da barreira cutânea são fundamentais, mesmo fora dos surtos.",
+        "ref": "AAD — diretriz e atualizações de dermatite atópica",
+        "url": "https://www.aad.org/member/clinical-quality/guidelines/atopic-dermatitis",
+        "checkedOn": "2026-12-05"
+      }
     },
     {
       "id": "doencas-eritematodescamativas:q005",
@@ -267,8 +347,28 @@
       "answer": 0,
       "explanation": "Psoríase é sistêmica e se associa a artrite psoriásica, obesidade e risco cardiovascular.",
       "difficulty": "Fácil",
-      "review": "legacy",
-      "editorial": null
+      "review": "editorial",
+      "editorial": {
+        "stem": "Comorbidade a pesquisar na psoríase:",
+        "options": [
+          "Artrite psoriásica e risco cardiometabólico",
+          "Apendicite crônica",
+          "Miopia obrigatória",
+          "Parkinson em todos"
+        ],
+        "answer": 0,
+        "level": "Fácil",
+        "why": [
+          "Artrite psoriásica pode causar dano articular, e avaliação cardiometabólica é pertinente ao risco associado à psoríase.",
+          "Apendicite não integra o rastreio de comorbidades relacionadas à psoríase.",
+          "Miopia não é obrigatória nem é comorbidade característica a rastrear apenas pela psoríase.",
+          "Parkinson não ocorre em todo paciente e não é o alvo de rastreio indicado nesse contexto."
+        ],
+        "key": "Psoríase é sistêmica e se associa a artrite psoriásica, obesidade e risco cardiovascular.",
+        "ref": "AAD — diretriz de psoríase",
+        "url": "https://www.aad.org/member/clinical-quality/guidelines/psoriasis",
+        "checkedOn": "2026-12-05"
+      }
     },
     {
       "id": "doencas-eritematodescamativas:q006",
@@ -282,8 +382,28 @@
       "answer": 1,
       "explanation": "A escolha terapêutica considera BSA, PGA, PASI quando apropriado, DLQI, áreas especiais, artrite e comorbidades. Terapia sistêmica deve ser individualizada e monitorizada.",
       "difficulty": "Difícil",
-      "review": "legacy",
-      "editorial": null
+      "review": "editorial",
+      "editorial": {
+        "stem": "Paciente com psoríase em placas extensa, DLQI elevado e falha de terapia tópica otimizada. Qual é o próximo princípio terapêutico?",
+        "options": [
+          "Manter indefinidamente apenas emoliente",
+          "Avaliar fototerapia ou tratamento sistêmico conforme gravidade, comorbidades e contraindicações",
+          "Usar antibiótico prolongado",
+          "Prescrever corticoide sistêmico crônico como rotina"
+        ],
+        "answer": 1,
+        "level": "Difícil",
+        "why": [
+          "Emolientes ajudam a barreira, mas isoladamente não controlam inflamação extensa após falha de terapia tópica otimizada.",
+          "Fototerapia ou terapia sistêmica pode ser indicada pelo impacto elevado e extensão, com escolha guiada por riscos e contraindicações individuais.",
+          "Na ausência de infecção, antibiótico não trata a inflamação psoriásica nem é terapia de escalonamento.",
+          "Corticoide sistêmico crônico não é estratégia padrão para controle da psoríase extensa, considerando toxicidade e rebote."
+        ],
+        "key": "A escolha terapêutica considera BSA, PGA, PASI quando apropriado, DLQI, áreas especiais, artrite e comorbidades. Terapia sistêmica deve ser individualizada e monitorizada.",
+        "ref": "AAD — diretriz de psoríase",
+        "url": "https://www.aad.org/member/clinical-quality/guidelines/psoriasis",
+        "checkedOn": "2026-12-05"
+      }
     },
     {
       "id": "doencas-eritematodescamativas:q007",
@@ -297,8 +417,28 @@
       "answer": 1,
       "explanation": "Pele fina e áreas intertriginosas têm maior risco de atrofia, estrias e absorção. Potência, veículo, área e duração precisam ser ajustados.",
       "difficulty": "Fácil",
-      "review": "legacy",
-      "editorial": null
+      "review": "editorial",
+      "editorial": {
+        "stem": "Qual região exige especial cautela com corticosteroide tópico de alta potência?",
+        "options": [
+          "Placas espessas em cotovelos, quando por curso curto e monitorizado",
+          "Face, dobras e região genital",
+          "Toda superfície corporal sem restrição",
+          "Somente couro cabeludo"
+        ],
+        "answer": 1,
+        "level": "Fácil",
+        "why": [
+          "Cotovelos têm pele mais espessa e, em contexto selecionado, toleram cursos breves de maior potência com vigilância.",
+          "Face, dobras e genitais têm pele mais fina ou efeito oclusivo, elevando absorção, risco de atrofia e efeitos locais.",
+          "Uso amplo sem restrições eleva exposição e risco de efeitos adversos; a potência deve considerar área e tempo.",
+          "O couro cabeludo não é a única região de cautela; face, genitais e dobras são mais vulneráveis à atrofia."
+        ],
+        "key": "Pele fina e áreas intertriginosas têm maior risco de atrofia, estrias e absorção. Potência, veículo, área e duração precisam ser ajustados.",
+        "ref": "AAD — diretriz de psoríase",
+        "url": "https://www.aad.org/member/clinical-quality/guidelines/psoriasis",
+        "checkedOn": "2026-12-05"
+      }
     },
     {
       "id": "doencas-eritematodescamativas:q008",
@@ -312,8 +452,28 @@
       "answer": 1,
       "explanation": "Inibidores de calcineurina são úteis em áreas sensíveis e estratégias de manutenção, evitando exposição repetida a corticoide potente em pele fina.",
       "difficulty": "Difícil",
-      "review": "legacy",
-      "editorial": null
+      "review": "editorial",
+      "editorial": {
+        "stem": "Paciente com dermatite atópica moderada apresenta surtos recorrentes em pálpebras e pescoço. Qual opção poupadora de corticoide pode ser considerada?",
+        "options": [
+          "Clobetasol contínuo em pálpebras",
+          "Inibidor tópico da calcineurina, como tacrolimo, em contexto apropriado",
+          "Antibiótico oral contínuo",
+          "Corticoide sistêmico recorrente sem plano"
+        ],
+        "answer": 1,
+        "level": "Difícil",
+        "why": [
+          "Clobetasol é muito potente e o uso contínuo em pálpebras aumenta risco de atrofia e complicações locais.",
+          "Tacrolimo tópico pode controlar inflamação em pele sensível sem a atrofia induzida por corticoide, nas indicações e faixas etárias apropriadas.",
+          "Antibiótico oral contínuo não trata eczema recorrente sem infecção bacteriana documentada.",
+          "Corticoide sistêmico repetido não é manutenção adequada e pode causar toxicidade e rebote."
+        ],
+        "key": "Inibidores de calcineurina são úteis em áreas sensíveis e estratégias de manutenção, evitando exposição repetida a corticoide potente em pele fina.",
+        "ref": "AAD — diretriz e atualizações de dermatite atópica",
+        "url": "https://www.aad.org/member/clinical-quality/guidelines/atopic-dermatitis",
+        "checkedOn": "2026-12-05"
+      }
     },
     {
       "id": "doencas-eritematodescamativas:q009",
@@ -327,8 +487,28 @@
       "answer": 1,
       "explanation": "A barreira cutânea é central na fisiopatologia; emolientes regulares, banho breve e limpeza suave ajudam a reduzir xerose e frequência dos surtos.",
       "difficulty": "Médio",
-      "review": "legacy",
-      "editorial": null
+      "review": "editorial",
+      "editorial": {
+        "stem": "Qual medida é basal e contínua no cuidado da dermatite atópica, mesmo fora das exacerbações?",
+        "options": [
+          "Suspender emolientes quando a pele melhora",
+          "Hidratação regular com emolientes e cuidado da barreira cutânea",
+          "Antisséptico diário em toda a pele",
+          "Antibiótico profilático"
+        ],
+        "answer": 1,
+        "level": "Médio",
+        "why": [
+          "A barreira continua vulnerável quando as lesões somem; retirar emoliente facilita retorno de xerose e prurido.",
+          "Hidratação regular com emoliente apoia a barreira e é parte do cuidado também entre crises.",
+          "Antisséptico diário universal pode irritar a pele e não substitui emolientes e cuidados com a barreira.",
+          "Antibiótico profilático não é indicado na rotina da dermatite atópica sem infecção."
+        ],
+        "key": "A barreira cutânea é central na fisiopatologia; emolientes regulares, banho breve e limpeza suave ajudam a reduzir xerose e frequência dos surtos.",
+        "ref": "AAD — diretriz e atualizações de dermatite atópica",
+        "url": "https://www.aad.org/member/clinical-quality/guidelines/atopic-dermatitis",
+        "checkedOn": "2026-12-05"
+      }
     },
     {
       "id": "doencas-eritematodescamativas:q010",
@@ -342,8 +522,28 @@
       "answer": 1,
       "explanation": "Biológicos e JAK exigem seleção clínica, avaliação de infecções, vacinação, comorbidades, interações e monitorização. A disponibilidade regulatória local deve ser confirmada.",
       "difficulty": "Médio",
-      "review": "legacy",
-      "editorial": null
+      "review": "editorial",
+      "editorial": {
+        "stem": "Antes de iniciar imunobiológico ou inibidor de JAK para dermatite atópica moderada/grave, qual etapa é fundamental?",
+        "options": [
+          "Iniciar sem revisar infecções ou comorbidades",
+          "Confirmar indicação e realizar avaliação de segurança/rastreios específicos da classe",
+          "Dispensar vacinação e exames em todos os casos",
+          "Associar automaticamente outro imunossupressor"
+        ],
+        "answer": 1,
+        "level": "Médio",
+        "why": [
+          "Omissão de revisão de comorbidades e infecções pode expor a riscos que variam entre imunobiológicos e inibidores de JAK.",
+          "É necessário confirmar indicação e avaliar contraindicações, vacinação e rastreios pertinentes ao fármaco, sem aplicar o mesmo protocolo a todas as classes.",
+          "Vacinas e exames não devem ser dispensados indiscriminadamente; alguns tratamentos exigem revisão vacinal e exames basais específicos.",
+          "Somar imunossupressor automaticamente pode elevar riscos infecciosos e outros efeitos adversos sem benefício estabelecido."
+        ],
+        "key": "Biológicos e JAK exigem seleção clínica, avaliação de infecções, vacinação, comorbidades, interações e monitorização. A disponibilidade regulatória local deve ser confirmada.",
+        "ref": "AAD — diretriz e atualizações de dermatite atópica",
+        "url": "https://www.aad.org/member/clinical-quality/guidelines/atopic-dermatitis",
+        "checkedOn": "2026-12-05"
+      }
     }
   ],
   "provenance": {

@@ -26,7 +26,7 @@ export default async function PracticePage({ searchParams }: { searchParams: Par
   const scope = selected?.title ?? (selection.area ? studyAreas.find(entry => entry.id === selection.area)?.name : undefined);
   return <>
     <h1>Banco de Questões</h1>
-    <p className="lede">Monte seu treino por área, especialidade, capítulo e dificuldade.</p>
+    <p className="lede">Monte seu treino por área, especialidade, capítulo e dificuldade. Depois de responder, confira a justificativa de cada alternativa.</p>
     <p><a href={formato ? '/pratica' : '/pratica?formato=casos'}>{formato ? 'Mostrar todo o banco' : `Treinar os ${revised} casos reformulados`}</a></p>
     <p><a href="/cientifica/acervo?tipo=questoes">Consultar provas e questões do Drive</a></p>
     <PracticeFilter key={key} initial={selection} initialFormat={formato} chapters={topics.filter(topic => topic.questions.length > 0).map(({ id, title, area, specialty }) => ({ id, title, area, specialty }))} />

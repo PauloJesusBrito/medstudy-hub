@@ -290,8 +290,8 @@
         "answer": 0,
         "why": [
           "Registra a PA fora do consultório.",
-          "Avalia lesão miocárdica.",
-          "Avalia função ventilatória.",
+          "Troponina detecta lesão miocárdica; não compara pressões dentro e fora do consultório para demonstrar efeito do avental branco.",
+          "Espirometria avalia função ventilatória e não fornece as medidas de pressão fora do consultório necessárias para identificar esse fenótipo.",
           "Auxilia investigação de tromboembolismo."
         ],
         "key": "Confirmar PA fora do consultório.",
@@ -324,9 +324,9 @@
         ],
         "answer": 1,
         "why": [
-          "É combinação possível.",
+          "BRA com bloqueador de canais de cálcio combina mecanismos complementares, sem duplicar o bloqueio do sistema renina–angiotensina.",
           "Bloqueio duplo aumenta riscos renais e hipercalemia sem benefício rotineiro.",
-          "É combinação possível.",
+          "BRA com tiazídico é combinação usual em pacientes elegíveis; o diurético não duplica o bloqueio do sistema renina–angiotensina.",
           "Pode ser indicada conforme perfil."
         ],
         "key": "Evitar bloqueio duplo do SRAA.",
@@ -359,7 +359,7 @@
         ],
         "answer": 2,
         "why": [
-          "Há manifestação grave.",
+          "Edema pulmonar agudo indica lesão aguda de órgão-alvo com pressão muito elevada e não é explicável pelo efeito do avental branco.",
           "Há lesão aguda de órgão-alvo.",
           "Edema pulmonar associado à hipertensão grave caracteriza emergência.",
           "Resistência exige avaliação de esquema e adesão."
