@@ -115,6 +115,10 @@
     {
       "title": "Clarissa Cerqueira — Resumo Estratégico de Pneumonias, 2025",
       "url": "https://drive.google.com/file/d/1tb2eDupEG8W73_tyEuF7QnzFphlaxexM/view"
+    },
+    {
+      "title": "British Thoracic Society — Guideline for pleural disease (2023)",
+      "url": "https://thorax.bmj.com/content/78/Suppl_3/s1"
     }
   ],
   "case": {
@@ -1085,6 +1089,788 @@
         "ref": "NICE NG250 — Pneumonia: diagnosis and management (2025)",
         "url": "https://www.nice.org.uk/guidance/ng250/chapter/recommendations"
       }
+    },
+    {
+      "id": "pneumonia-adquirida-na-comunidade:q028",
+      "stem": "Qual apresentação em idoso com tosse nova pode sinalizar PAC mesmo sem febre evidente?",
+      "options": [
+        "Sudorese crônica sem mudança clínica",
+        "Confusão aguda",
+        "Rinite sazonal habitual",
+        "Prurido ocular isolado"
+      ],
+      "answer": 1,
+      "explanation": "A apresentação pode ser atípica e exige avaliação.",
+      "difficulty": "Fácil",
+      "review": "editorial",
+      "editorial": {
+        "level": "Fácil",
+        "stem": "Qual apresentação em idoso com tosse nova pode sinalizar PAC mesmo sem febre evidente?",
+        "options": [
+          "Sudorese crônica sem mudança clínica",
+          "Confusão aguda",
+          "Rinite sazonal habitual",
+          "Prurido ocular isolado"
+        ],
+        "answer": 1,
+        "why": [
+          "Importa a alteração aguda em relação ao estado basal.",
+          "A apresentação pode ser atípica e exige avaliação.",
+          "O quadro habitual isolado pouco sustenta uma infecção pulmonar.",
+          "É mais compatível com acometimento ocular ou alérgico."
+        ],
+        "key": "A apresentação pode ser atípica e exige avaliação.",
+        "ref": "NICE NG250 — Pneumonia: diagnosis and management (2025)",
+        "url": "https://www.nice.org.uk/guidance/ng250/chapter/recommendations"
+      }
+    },
+    {
+      "id": "pneumonia-adquirida-na-comunidade:q029",
+      "stem": "O que a radiografia inicial pode acrescentar além de apoiar o diagnóstico de PAC?",
+      "options": [
+        "Medir a pressão arterial média",
+        "Identificar com certeza o agente etiológico",
+        "Identificar um derrame pleural associado",
+        "Determinar a sensibilidade bacteriana"
+      ],
+      "answer": 2,
+      "explanation": "A imagem pode revelar uma complicação que pede avaliação adicional.",
+      "difficulty": "Fácil",
+      "review": "editorial",
+      "editorial": {
+        "level": "Fácil",
+        "stem": "O que a radiografia inicial pode acrescentar além de apoiar o diagnóstico de PAC?",
+        "options": [
+          "Medir a pressão arterial média",
+          "Identificar com certeza o agente etiológico",
+          "Identificar um derrame pleural associado",
+          "Determinar a sensibilidade bacteriana"
+        ],
+        "answer": 2,
+        "why": [
+          "A pressão é aferida diretamente.",
+          "Há sobreposição dos padrões radiográficos entre diferentes agentes.",
+          "A imagem pode revelar uma complicação que pede avaliação adicional.",
+          "A sensibilidade depende de testes microbiológicos."
+        ],
+        "key": "A imagem pode revelar uma complicação que pede avaliação adicional.",
+        "ref": "NICE NG250 — Pneumonia: diagnosis and management (2025)",
+        "url": "https://www.nice.org.uk/guidance/ng250/chapter/recommendations"
+      }
+    },
+    {
+      "id": "pneumonia-adquirida-na-comunidade:q030",
+      "stem": "Qual dado de anamnese é diretamente relevante antes de escolher o antibiótico?",
+      "options": [
+        "Lateralidade manual",
+        "Cor habitual do cabelo",
+        "Uso de óculos",
+        "Reação prévia a antibióticos"
+      ],
+      "answer": 3,
+      "explanation": "Tipo e gravidade da reação influenciam a escolha.",
+      "difficulty": "Fácil",
+      "review": "editorial",
+      "editorial": {
+        "level": "Fácil",
+        "stem": "Qual dado de anamnese é diretamente relevante antes de escolher o antibiótico?",
+        "options": [
+          "Lateralidade manual",
+          "Cor habitual do cabelo",
+          "Uso de óculos",
+          "Reação prévia a antibióticos"
+        ],
+        "answer": 3,
+        "why": [
+          "Esse dado não orienta a seleção antimicrobiana.",
+          "Não há relação com escolha do antibiótico.",
+          "Esse dado isolado não modifica o esquema.",
+          "Tipo e gravidade da reação influenciam a escolha."
+        ],
+        "key": "Tipo e gravidade da reação influenciam a escolha.",
+        "ref": "NICE NG250 — Pneumonia: diagnosis and management (2025)",
+        "url": "https://www.nice.org.uk/guidance/ng250/chapter/recommendations"
+      }
+    },
+    {
+      "id": "pneumonia-adquirida-na-comunidade:q031",
+      "stem": "Qual achado do exame físico compõe o CRB65?",
+      "options": [
+        "Pressão diastólica ≤60 mmHg",
+        "Pulso de 100/min",
+        "Temperatura de 38 °C",
+        "Saturação de 90%"
+      ],
+      "answer": 0,
+      "explanation": "Esse é um dos limiares do componente de pressão arterial.",
+      "difficulty": "Fácil",
+      "review": "editorial",
+      "editorial": {
+        "level": "Fácil",
+        "stem": "Qual achado do exame físico compõe o CRB65?",
+        "options": [
+          "Pressão diastólica ≤60 mmHg",
+          "Pulso de 100/min",
+          "Temperatura de 38 °C",
+          "Saturação de 90%"
+        ],
+        "answer": 0,
+        "why": [
+          "Esse é um dos limiares do componente de pressão arterial.",
+          "A frequência cardíaca ajuda na avaliação de estabilidade, mas não compõe o escore.",
+          "A febre é clinicamente relevante, mas não pontua.",
+          "A oxigenação influencia a conduta clínica fora do escore."
+        ],
+        "key": "Esse é um dos limiares do componente de pressão arterial.",
+        "ref": "NICE NG250 — Pneumonia: diagnosis and management (2025)",
+        "url": "https://www.nice.org.uk/guidance/ng250/chapter/recommendations"
+      }
+    },
+    {
+      "id": "pneumonia-adquirida-na-comunidade:q032",
+      "stem": "Na PAC, como se chama a presença de pus na cavidade pleural?",
+      "options": [
+        "Atelectasia",
+        "Empiema",
+        "Abscesso pulmonar",
+        "Pneumotórax simples"
+      ],
+      "answer": 1,
+      "explanation": "O pus no espaço pleural caracteriza empiema.",
+      "difficulty": "Fácil",
+      "review": "editorial",
+      "editorial": {
+        "level": "Fácil",
+        "stem": "Na PAC, como se chama a presença de pus na cavidade pleural?",
+        "options": [
+          "Atelectasia",
+          "Empiema",
+          "Abscesso pulmonar",
+          "Pneumotórax simples"
+        ],
+        "answer": 1,
+        "why": [
+          "Trata-se de perda de expansão pulmonar.",
+          "O pus no espaço pleural caracteriza empiema.",
+          "O abscesso é intraparenquimatoso.",
+          "Nesse quadro há ar na cavidade pleural."
+        ],
+        "key": "O pus no espaço pleural caracteriza empiema.",
+        "ref": "British Thoracic Society — Guideline for pleural disease (2023)",
+        "url": "https://thorax.bmj.com/content/78/Suppl_3/s1"
+      }
+    },
+    {
+      "id": "pneumonia-adquirida-na-comunidade:q033",
+      "stem": "Paciente de 64 anos, alerta, FR 29/min e PA 89/72. Qual é o CRB65?",
+      "options": [
+        "2",
+        "3",
+        "1",
+        "0"
+      ],
+      "answer": 2,
+      "explanation": "A sistólica inferior a 90 é o único critério presente.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Paciente de 64 anos, alerta, FR 29/min e PA 89/72. Qual é o CRB65?",
+        "options": [
+          "2",
+          "3",
+          "1",
+          "0"
+        ],
+        "answer": 2,
+        "why": [
+          "A frequência respiratória de 29 não alcança o limiar.",
+          "Idade e estado mental apresentados não pontuam.",
+          "A sistólica inferior a 90 é o único critério presente.",
+          "A pressão sistólica apresentada pontua."
+        ],
+        "key": "A sistólica inferior a 90 é o único critério presente.",
+        "ref": "NICE NG250 — Pneumonia: diagnosis and management (2025)",
+        "url": "https://www.nice.org.uk/guidance/ng250/chapter/recommendations"
+      }
+    },
+    {
+      "id": "pneumonia-adquirida-na-comunidade:q034",
+      "stem": "Um adulto com PAC recebe prescrição intravenosa no hospital. Por que programar revisão em 48 horas?",
+      "options": [
+        "Para exigir imagem normal antes de qualquer troca",
+        "Para aumentar o espectro em todos",
+        "Para garantir suspensão em exatamente 48 horas",
+        "Para avaliar resposta e possibilidade de passar à via oral"
+      ],
+      "answer": 3,
+      "explanation": "A revisão evita manter uma via invasiva além do necessário.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Um adulto com PAC recebe prescrição intravenosa no hospital. Por que programar revisão em 48 horas?",
+        "options": [
+          "Para exigir imagem normal antes de qualquer troca",
+          "Para aumentar o espectro em todos",
+          "Para garantir suspensão em exatamente 48 horas",
+          "Para avaliar resposta e possibilidade de passar à via oral"
+        ],
+        "answer": 3,
+        "why": [
+          "Imagem e recuperação clínica têm ritmos diferentes.",
+          "O ajuste depende de resposta e microbiologia.",
+          "A revisão da via não é o mesmo que encerrar o tratamento.",
+          "A revisão evita manter uma via invasiva além do necessário."
+        ],
+        "key": "A revisão evita manter uma via invasiva além do necessário.",
+        "ref": "NICE NG250 — Pneumonia: diagnosis and management (2025)",
+        "url": "https://www.nice.org.uk/guidance/ng250/chapter/recommendations"
+      }
+    },
+    {
+      "id": "pneumonia-adquirida-na-comunidade:q035",
+      "stem": "Paciente melhora da febre e da dispneia, mas ainda tem tosse no retorno. Qual informação ajuda a decidir se é falha terapêutica?",
+      "options": [
+        "A trajetória dos sintomas e os sinais vitais",
+        "A presença isolada de tosse",
+        "A cor inicial do escarro",
+        "O nome comercial do antibiótico"
+      ],
+      "answer": 0,
+      "explanation": "Sintomas residuais podem persistir mesmo quando a recuperação é adequada.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Paciente melhora da febre e da dispneia, mas ainda tem tosse no retorno. Qual informação ajuda a decidir se é falha terapêutica?",
+        "options": [
+          "A trajetória dos sintomas e os sinais vitais",
+          "A presença isolada de tosse",
+          "A cor inicial do escarro",
+          "O nome comercial do antibiótico"
+        ],
+        "answer": 0,
+        "why": [
+          "Sintomas residuais podem persistir mesmo quando a recuperação é adequada.",
+          "Tosse residual isolada não demonstra falha.",
+          "A cor inicial não informa adequadamente a evolução atual.",
+          "O nome não determina resposta clínica."
+        ],
+        "key": "Sintomas residuais podem persistir mesmo quando a recuperação é adequada.",
+        "ref": "NICE NG250 — Pneumonia: diagnosis and management (2025)",
+        "url": "https://www.nice.org.uk/guidance/ng250/chapter/recommendations"
+      }
+    },
+    {
+      "id": "pneumonia-adquirida-na-comunidade:q036",
+      "stem": "Quem tem indicação mais clara para considerar radiografia de seguimento após alta por PAC?",
+      "options": [
+        "Paciente recuperado, apenas porque teve febre na chegada",
+        "Paciente com sintomas respiratórios persistentes ou progressivos",
+        "Adulto jovem assintomático e sem fatores de risco",
+        "Adulto sem sintomas, apenas porque recebeu antibiótico oral"
+      ],
+      "answer": 1,
+      "explanation": "A persistência ou piora pode indicar complicação ou diagnóstico subjacente.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Quem tem indicação mais clara para considerar radiografia de seguimento após alta por PAC?",
+        "options": [
+          "Paciente recuperado, apenas porque teve febre na chegada",
+          "Paciente com sintomas respiratórios persistentes ou progressivos",
+          "Adulto jovem assintomático e sem fatores de risco",
+          "Adulto sem sintomas, apenas porque recebeu antibiótico oral"
+        ],
+        "answer": 1,
+        "why": [
+          "A febre inicial isolada não indica seguimento radiográfico.",
+          "A persistência ou piora pode indicar complicação ou diagnóstico subjacente.",
+          "O exame de controle não é rotina nesse perfil.",
+          "A via utilizada não define a necessidade de imagem."
+        ],
+        "key": "A persistência ou piora pode indicar complicação ou diagnóstico subjacente.",
+        "ref": "NICE NG250 — Pneumonia: diagnosis and management (2025)",
+        "url": "https://www.nice.org.uk/guidance/ng250/chapter/recommendations"
+      }
+    },
+    {
+      "id": "pneumonia-adquirida-na-comunidade:q037",
+      "stem": "Adulto com PAC e derrame suspeito será submetido à punção. Qual recurso orienta a escolha de um ponto seguro?",
+      "options": [
+        "Palpação da parede",
+        "Oximetria",
+        "Ultrassonografia torácica",
+        "Ausculta isolada"
+      ],
+      "answer": 2,
+      "explanation": "A imagem identifica líquido e ajuda a escolher uma janela segura.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Adulto com PAC e derrame suspeito será submetido à punção. Qual recurso orienta a escolha de um ponto seguro?",
+        "options": [
+          "Palpação da parede",
+          "Oximetria",
+          "Ultrassonografia torácica",
+          "Ausculta isolada"
+        ],
+        "answer": 2,
+        "why": [
+          "Não confirma a posição do diafragma nem a profundidade do líquido.",
+          "Avalia oxigenação e não a anatomia do procedimento.",
+          "A imagem identifica líquido e ajuda a escolher uma janela segura.",
+          "A ausculta não delimita com precisão estruturas e profundidade."
+        ],
+        "key": "A imagem identifica líquido e ajuda a escolher uma janela segura.",
+        "ref": "British Thoracic Society — Guideline for pleural disease (2023)",
+        "url": "https://thorax.bmj.com/content/78/Suppl_3/s1"
+      }
+    },
+    {
+      "id": "pneumonia-adquirida-na-comunidade:q038",
+      "stem": "Paciente alerta com dispneia, tosse e suspeita de PAC tem PA 96/58. Por que esse achado pontua no CRB65?",
+      "options": [
+        "As duas pressões precisam estar abaixo do limiar",
+        "A sistólica está abaixo de 90",
+        "A diastólica determina dois pontos",
+        "A diastólica é ≤60 mmHg"
+      ],
+      "answer": 3,
+      "explanation": "Basta atingir um dos limiares de pressão para pontuar esse componente.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Paciente alerta com dispneia, tosse e suspeita de PAC tem PA 96/58. Por que esse achado pontua no CRB65?",
+        "options": [
+          "As duas pressões precisam estar abaixo do limiar",
+          "A sistólica está abaixo de 90",
+          "A diastólica determina dois pontos",
+          "A diastólica é ≤60 mmHg"
+        ],
+        "answer": 3,
+        "why": [
+          "Sistólica e diastólica são critérios alternativos para o mesmo ponto.",
+          "Ela está acima do limiar sistólico.",
+          "O componente de pressão vale um ponto.",
+          "Basta atingir um dos limiares de pressão para pontuar esse componente."
+        ],
+        "key": "Basta atingir um dos limiares de pressão para pontuar esse componente.",
+        "ref": "NICE NG250 — Pneumonia: diagnosis and management (2025)",
+        "url": "https://www.nice.org.uk/guidance/ng250/chapter/recommendations"
+      }
+    },
+    {
+      "id": "pneumonia-adquirida-na-comunidade:q039",
+      "stem": "Na suspeita de infecção pleural, a aspiração mostra líquido sem pus franco. Qual teste rápido ajuda a estratificar o risco?",
+      "options": [
+        "pH do líquido pleural",
+        "pH da urina",
+        "Hemoglobina isolada",
+        "Saturação venosa periférica"
+      ],
+      "answer": 0,
+      "explanation": "A medida imediata orienta a avaliação do risco de derrame complicado.",
+      "difficulty": "Difícil",
+      "review": "editorial",
+      "editorial": {
+        "level": "Difícil",
+        "stem": "Na suspeita de infecção pleural, a aspiração mostra líquido sem pus franco. Qual teste rápido ajuda a estratificar o risco?",
+        "options": [
+          "pH do líquido pleural",
+          "pH da urina",
+          "Hemoglobina isolada",
+          "Saturação venosa periférica"
+        ],
+        "answer": 0,
+        "why": [
+          "A medida imediata orienta a avaliação do risco de derrame complicado.",
+          "Não representa a bioquímica do derrame.",
+          "Não substitui a avaliação do líquido pleural.",
+          "Não classifica o derrame parapneumônico."
+        ],
+        "key": "A medida imediata orienta a avaliação do risco de derrame complicado.",
+        "ref": "British Thoracic Society — Guideline for pleural disease (2023)",
+        "url": "https://thorax.bmj.com/content/78/Suppl_3/s1"
+      }
+    },
+    {
+      "id": "pneumonia-adquirida-na-comunidade:q040",
+      "stem": "Em suspeita de infecção pleural, líquido não purulento apresenta pH 7,18 e há volume acessível com segurança ao ultrassom. Qual interpretação?",
+      "options": [
+        "Resultado inconclusivo até a saturação cair",
+        "Alto risco de derrame complicado e indicação de avaliar drenagem",
+        "Baixo risco porque não há pus",
+        "Indicação apenas de repetir radiografia semanas depois"
+      ],
+      "answer": 1,
+      "explanation": "O pH ≤7,2 sustenta drenagem quando existe janela segura.",
+      "difficulty": "Difícil",
+      "review": "editorial",
+      "editorial": {
+        "level": "Difícil",
+        "stem": "Em suspeita de infecção pleural, líquido não purulento apresenta pH 7,18 e há volume acessível com segurança ao ultrassom. Qual interpretação?",
+        "options": [
+          "Resultado inconclusivo até a saturação cair",
+          "Alto risco de derrame complicado e indicação de avaliar drenagem",
+          "Baixo risco porque não há pus",
+          "Indicação apenas de repetir radiografia semanas depois"
+        ],
+        "answer": 1,
+        "why": [
+          "O pH fornece informação mesmo sem hipoxemia.",
+          "O pH ≤7,2 sustenta drenagem quando existe janela segura.",
+          "A ausência de pus não exclui infecção pleural complicada.",
+          "O pH baixo indica necessidade de decisão no episódio agudo."
+        ],
+        "key": "O pH ≤7,2 sustenta drenagem quando existe janela segura.",
+        "ref": "British Thoracic Society — Guideline for pleural disease (2023)",
+        "url": "https://thorax.bmj.com/content/78/Suppl_3/s1"
+      }
+    },
+    {
+      "id": "pneumonia-adquirida-na-comunidade:q041",
+      "stem": "Em adulto inicialmente tratado para PAC, a dispneia piora com dor pleurítica súbita e edema unilateral de perna. Qual hipótese exige investigação dirigida?",
+      "options": [
+        "Efeito esperado da recuperação",
+        "Rinossinusite como explicação isolada",
+        "Tromboembolismo pulmonar",
+        "Tosse residual da pneumonia"
+      ],
+      "answer": 2,
+      "explanation": "Dor súbita e sinais de trombose ampliam o diferencial.",
+      "difficulty": "Difícil",
+      "review": "editorial",
+      "editorial": {
+        "level": "Difícil",
+        "stem": "Em adulto inicialmente tratado para PAC, a dispneia piora com dor pleurítica súbita e edema unilateral de perna. Qual hipótese exige investigação dirigida?",
+        "options": [
+          "Efeito esperado da recuperação",
+          "Rinossinusite como explicação isolada",
+          "Tromboembolismo pulmonar",
+          "Tosse residual da pneumonia"
+        ],
+        "answer": 2,
+        "why": [
+          "A piora com novo sinal focal merece reavaliação.",
+          "Não explica o conjunto de sinais.",
+          "Dor súbita e sinais de trombose ampliam o diferencial.",
+          "Não explica bem o início súbito nem a assimetria da perna."
+        ],
+        "key": "Dor súbita e sinais de trombose ampliam o diferencial.",
+        "ref": "NICE NG250 — Pneumonia: diagnosis and management (2025)",
+        "url": "https://www.nice.org.uk/guidance/ng250/chapter/recommendations"
+      }
+    },
+    {
+      "id": "pneumonia-adquirida-na-comunidade:q042",
+      "stem": "Adulto volta após dois dias com vômitos persistentes e relata que não reteve o antibiótico oral. Qual dado muda a estratégia imediatamente?",
+      "options": [
+        "O número de dias planejados na receita",
+        "A ausência de expectoração purulenta",
+        "O horário do primeiro comprimido isoladamente",
+        "A incapacidade de manter o tratamento por via oral"
+      ],
+      "answer": 3,
+      "explanation": "É preciso reavaliar local de cuidado e via de administração.",
+      "difficulty": "Difícil",
+      "review": "editorial",
+      "editorial": {
+        "level": "Difícil",
+        "stem": "Adulto volta após dois dias com vômitos persistentes e relata que não reteve o antibiótico oral. Qual dado muda a estratégia imediatamente?",
+        "options": [
+          "O número de dias planejados na receita",
+          "A ausência de expectoração purulenta",
+          "O horário do primeiro comprimido isoladamente",
+          "A incapacidade de manter o tratamento por via oral"
+        ],
+        "answer": 3,
+        "why": [
+          "Duração prescrita não resolve falta de absorção.",
+          "A cor ou a ausência de escarro não resolve a intolerância.",
+          "O problema central é a impossibilidade de manter a via oral.",
+          "É preciso reavaliar local de cuidado e via de administração."
+        ],
+        "key": "É preciso reavaliar local de cuidado e via de administração.",
+        "ref": "NICE NG250 — Pneumonia: diagnosis and management (2025)",
+        "url": "https://www.nice.org.uk/guidance/ng250/chapter/recommendations"
+      }
+    },
+    {
+      "id": "pneumonia-adquirida-na-comunidade:q043",
+      "stem": "Ao decidir interromper antibiótico no quinto dia conforme a NICE, qual informação exige reconsideração mesmo com sinais vitais estáveis?",
+      "options": [
+        "Um resultado microbiológico que indique curso mais longo",
+        "A radiografia inicial mostrou consolidação focal",
+        "Houve tosse durante os primeiros dois dias",
+        "O paciente usou via oral desde o início"
+      ],
+      "answer": 0,
+      "explanation": "A duração precisa considerar a etiologia e complicações específicas.",
+      "difficulty": "Difícil",
+      "review": "editorial",
+      "editorial": {
+        "level": "Difícil",
+        "stem": "Ao decidir interromper antibiótico no quinto dia conforme a NICE, qual informação exige reconsideração mesmo com sinais vitais estáveis?",
+        "options": [
+          "Um resultado microbiológico que indique curso mais longo",
+          "A radiografia inicial mostrou consolidação focal",
+          "Houve tosse durante os primeiros dois dias",
+          "O paciente usou via oral desde o início"
+        ],
+        "answer": 0,
+        "why": [
+          "A duração precisa considerar a etiologia e complicações específicas.",
+          "A imagem de entrada, isoladamente, não indica prolongamento.",
+          "É compatível com o curso inicial da doença.",
+          "A via oral não obriga prolongar quando apropriada."
+        ],
+        "key": "A duração precisa considerar a etiologia e complicações específicas.",
+        "ref": "NICE NG250 — Pneumonia: diagnosis and management (2025)",
+        "url": "https://www.nice.org.uk/guidance/ng250/chapter/recommendations"
+      }
+    },
+    {
+      "id": "pneumonia-adquirida-na-comunidade:q044",
+      "stem": "O que pode falsear o pH de uma amostra pleural por acidificação?",
+      "options": [
+        "Uso de ultrassom para guiar a punção",
+        "Contaminação com anestésico local",
+        "Processamento imediato",
+        "Coleta separada para cultura"
+      ],
+      "answer": 1,
+      "explanation": "O anestésico residual pode reduzir artificialmente o pH.",
+      "difficulty": "Difícil",
+      "review": "editorial",
+      "editorial": {
+        "level": "Difícil",
+        "stem": "O que pode falsear o pH de uma amostra pleural por acidificação?",
+        "options": [
+          "Uso de ultrassom para guiar a punção",
+          "Contaminação com anestésico local",
+          "Processamento imediato",
+          "Coleta separada para cultura"
+        ],
+        "answer": 1,
+        "why": [
+          "A orientação por imagem não modifica o pH químico.",
+          "O anestésico residual pode reduzir artificialmente o pH.",
+          "A análise imediata ajuda a preservar a confiabilidade.",
+          "A coleta separada não altera por si só a amostra de pH."
+        ],
+        "key": "O anestésico residual pode reduzir artificialmente o pH.",
+        "ref": "British Thoracic Society — Guideline for pleural disease (2023)",
+        "url": "https://thorax.bmj.com/content/78/Suppl_3/s1"
+      }
+    },
+    {
+      "id": "pneumonia-adquirida-na-comunidade:q045",
+      "stem": "Paciente febril com derrame parapneumônico tem pH 7,30, LDH pleural de 1.230 UI/L e septações. Qual interpretação pela BTS?",
+      "options": [
+        "Drenagem descartada até obter cultura positiva",
+        "Diagnóstico de transudato pelo pH isolado",
+        "Risco intermediário pelo pH, com outros achados que favorecem considerar drenagem",
+        "Baixo risco porque o pH supera 7,2"
+      ],
+      "answer": 2,
+      "explanation": "LDH >900 e septações dão peso à intervenção nesse intervalo de pH.",
+      "difficulty": "Avançado",
+      "review": "editorial",
+      "editorial": {
+        "level": "Avançado",
+        "stem": "Paciente febril com derrame parapneumônico tem pH 7,30, LDH pleural de 1.230 UI/L e septações. Qual interpretação pela BTS?",
+        "options": [
+          "Drenagem descartada até obter cultura positiva",
+          "Diagnóstico de transudato pelo pH isolado",
+          "Risco intermediário pelo pH, com outros achados que favorecem considerar drenagem",
+          "Baixo risco porque o pH supera 7,2"
+        ],
+        "answer": 2,
+        "why": [
+          "A decisão pode se apoiar na bioquímica e na imagem antes da cultura.",
+          "O pH não estabelece a classificação transudato/exsudato sozinho.",
+          "LDH >900 e septações dão peso à intervenção nesse intervalo de pH.",
+          "Entre 7,2 e 7,4 a BTS orienta refinar a decisão com outros achados."
+        ],
+        "key": "LDH >900 e septações dão peso à intervenção nesse intervalo de pH.",
+        "ref": "British Thoracic Society — Guideline for pleural disease (2023)",
+        "url": "https://thorax.bmj.com/content/78/Suppl_3/s1"
+      }
+    },
+    {
+      "id": "pneumonia-adquirida-na-comunidade:q046",
+      "stem": "Qual dreno a BTS recomenda como escolha inicial na infecção pleural estabelecida?",
+      "options": [
+        "Dreno grande obrigatório em todo caso",
+        "Punção única como estratégia obrigatória",
+        "Drenagem somente após cultura positiva",
+        "Dreno de pequeno calibre, até 14 F"
+      ],
+      "answer": 3,
+      "explanation": "Essa é a recomendação inicial da BTS para a maioria desses casos.",
+      "difficulty": "Avançado",
+      "review": "editorial",
+      "editorial": {
+        "level": "Avançado",
+        "stem": "Qual dreno a BTS recomenda como escolha inicial na infecção pleural estabelecida?",
+        "options": [
+          "Dreno grande obrigatório em todo caso",
+          "Punção única como estratégia obrigatória",
+          "Drenagem somente após cultura positiva",
+          "Dreno de pequeno calibre, até 14 F"
+        ],
+        "answer": 3,
+        "why": [
+          "O calibre maior não é a escolha inicial universal.",
+          "A infecção pleural estabelecida frequentemente requer drenagem continuada.",
+          "O manejo pode ser indicado por pus, pH e demais achados.",
+          "Essa é a recomendação inicial da BTS para a maioria desses casos."
+        ],
+        "key": "Essa é a recomendação inicial da BTS para a maioria desses casos.",
+        "ref": "British Thoracic Society — Guideline for pleural disease (2023)",
+        "url": "https://thorax.bmj.com/content/78/Suppl_3/s1"
+      }
+    },
+    {
+      "id": "pneumonia-adquirida-na-comunidade:q047",
+      "stem": "Derrame parapneumônico sem pus tem pH 7,42 e quadro clínico em melhora. O que esse pH sugere segundo a BTS?",
+      "options": [
+        "Baixo risco de infecção pleural complicada e ausência de indicação imediata de drenagem pelo pH",
+        "Alto risco que exige dreno imediato",
+        "Risco intermediário apenas por haver derrame",
+        "Alta automática"
+      ],
+      "answer": 0,
+      "explanation": "pH ≥7,4 favorece acompanhamento clínico, considerando a evolução.",
+      "difficulty": "Avançado",
+      "review": "editorial",
+      "editorial": {
+        "level": "Avançado",
+        "stem": "Derrame parapneumônico sem pus tem pH 7,42 e quadro clínico em melhora. O que esse pH sugere segundo a BTS?",
+        "options": [
+          "Baixo risco de infecção pleural complicada e ausência de indicação imediata de drenagem pelo pH",
+          "Alto risco que exige dreno imediato",
+          "Risco intermediário apenas por haver derrame",
+          "Alta automática"
+        ],
+        "answer": 0,
+        "why": [
+          "pH ≥7,4 favorece acompanhamento clínico, considerando a evolução.",
+          "O limiar de alto risco é ≤7,2 no contexto avaliado.",
+          "O intervalo intermediário situa-se entre os dois limiares.",
+          "A decisão de alta depende da avaliação clínica completa."
+        ],
+        "key": "pH ≥7,4 favorece acompanhamento clínico, considerando a evolução.",
+        "ref": "British Thoracic Society — Guideline for pleural disease (2023)",
+        "url": "https://thorax.bmj.com/content/78/Suppl_3/s1"
+      }
+    },
+    {
+      "id": "pneumonia-adquirida-na-comunidade:q048",
+      "stem": "Adulto com PAC passa de melhora inicial para nova febre e instabilidade depois de vários dias. Qual abordagem integra melhor essa trajetória?",
+      "options": [
+        "Considerar a melhora inicial suficiente para alta",
+        "Reavaliar gravidade, complicações, microbiologia e causas alternativas",
+        "Atribuir a febre à lentidão esperada da imagem",
+        "Alongar a receita sem reexaminar"
+      ],
+      "answer": 1,
+      "explanation": "Uma mudança de trajetória exige ampliar a investigação e revisar o plano.",
+      "difficulty": "Avançado",
+      "review": "editorial",
+      "editorial": {
+        "level": "Avançado",
+        "stem": "Adulto com PAC passa de melhora inicial para nova febre e instabilidade depois de vários dias. Qual abordagem integra melhor essa trajetória?",
+        "options": [
+          "Considerar a melhora inicial suficiente para alta",
+          "Reavaliar gravidade, complicações, microbiologia e causas alternativas",
+          "Atribuir a febre à lentidão esperada da imagem",
+          "Alongar a receita sem reexaminar"
+        ],
+        "answer": 1,
+        "why": [
+          "O estado atual deve orientar o local de cuidado.",
+          "Uma mudança de trajetória exige ampliar a investigação e revisar o plano.",
+          "A evolução radiográfica isolada não explica instabilidade nova.",
+          "A piora exige avaliação, inclusive de foco que possa demandar intervenção."
+        ],
+        "key": "Uma mudança de trajetória exige ampliar a investigação e revisar o plano.",
+        "ref": "NICE NG250 — Pneumonia: diagnosis and management (2025)",
+        "url": "https://www.nice.org.uk/guidance/ng250/chapter/recommendations"
+      }
+    },
+    {
+      "id": "pneumonia-adquirida-na-comunidade:q049",
+      "stem": "Tabagista de 70 anos melhora da PAC, mas teve episódios prévios de opacidade no mesmo lobo e perda ponderal. Qual objetivo do seguimento dirigido?",
+      "options": [
+        "Confirmar resistência pelo tempo de regressão radiográfica",
+        "Documentar somente a resposta da febre",
+        "Investigar lesão obstrutiva ou outra doença subjacente",
+        "Demonstrar qual bactéria causou o episódio pela imagem"
+      ],
+      "answer": 2,
+      "explanation": "Recorrência no mesmo local e perda ponderal indicam que a investigação deve ir além do episódio agudo.",
+      "difficulty": "Avançado",
+      "review": "editorial",
+      "editorial": {
+        "level": "Avançado",
+        "stem": "Tabagista de 70 anos melhora da PAC, mas teve episódios prévios de opacidade no mesmo lobo e perda ponderal. Qual objetivo do seguimento dirigido?",
+        "options": [
+          "Confirmar resistência pelo tempo de regressão radiográfica",
+          "Documentar somente a resposta da febre",
+          "Investigar lesão obstrutiva ou outra doença subjacente",
+          "Demonstrar qual bactéria causou o episódio pela imagem"
+        ],
+        "answer": 2,
+        "why": [
+          "Persistência radiográfica pode ter outras causas.",
+          "A melhora da febre não esclarece a recorrência focal.",
+          "Recorrência no mesmo local e perda ponderal indicam que a investigação deve ir além do episódio agudo.",
+          "A imagem não identifica de modo confiável o agente."
+        ],
+        "key": "Recorrência no mesmo local e perda ponderal indicam que a investigação deve ir além do episódio agudo.",
+        "ref": "NICE NG250 — Pneumonia: diagnosis and management (2025)",
+        "url": "https://www.nice.org.uk/guidance/ng250/chapter/recommendations"
+      }
+    },
+    {
+      "id": "pneumonia-adquirida-na-comunidade:q050",
+      "stem": "Adulto hospitalizado por PAC tem SpO₂ de 89% em ar ambiente, igual ao valor basal documentado, mas está confuso e não consegue se alimentar. O que deve pesar na decisão de alta?",
+      "options": [
+        "Usar apenas a comparação da saturação com o basal",
+        "Considerar somente a ausência de febre",
+        "Basear a alta na regressão da opacidade isolada",
+        "Os novos sinais de instabilidade, incluindo confusão e incapacidade de se alimentar"
+      ],
+      "answer": 3,
+      "explanation": "O valor basal de oxigenação contextualiza a saturação e não anula os demais sinais.",
+      "difficulty": "Avançado",
+      "review": "editorial",
+      "editorial": {
+        "level": "Avançado",
+        "stem": "Adulto hospitalizado por PAC tem SpO₂ de 89% em ar ambiente, igual ao valor basal documentado, mas está confuso e não consegue se alimentar. O que deve pesar na decisão de alta?",
+        "options": [
+          "Usar apenas a comparação da saturação com o basal",
+          "Considerar somente a ausência de febre",
+          "Basear a alta na regressão da opacidade isolada",
+          "Os novos sinais de instabilidade, incluindo confusão e incapacidade de se alimentar"
+        ],
+        "answer": 3,
+        "why": [
+          "Há alterações clínicas independentes que precisam ser avaliadas.",
+          "A estabilidade é multiparamétrica.",
+          "A imagem não substitui a avaliação de segurança.",
+          "O valor basal de oxigenação contextualiza a saturação e não anula os demais sinais."
+        ],
+        "key": "O valor basal de oxigenação contextualiza a saturação e não anula os demais sinais.",
+        "ref": "NICE NG250 — Pneumonia: diagnosis and management (2025)",
+        "url": "https://www.nice.org.uk/guidance/ng250/chapter/recommendations"
+      }
     }
   ],
   "provenance": {
@@ -1096,6 +1882,11 @@
         "title": "NICE NG250 — Pneumonia: diagnosis and management (2025)",
         "url": "https://www.nice.org.uk/guidance/ng250/chapter/recommendations",
         "scope": "Estratificação e local de cuidado, antibióticos, estabilidade, orientações e radiografia de seguimento."
+      },
+      {
+        "title": "British Thoracic Society — Guideline for pleural disease (2023)",
+        "url": "https://thorax.bmj.com/content/78/Suppl_3/s1",
+        "scope": "Infecção pleural em adultos. Coleta, interpretação do pH, fatores de risco intermediário e drenagem inicial."
       }
     ],
     "reviewDate": "2026-12-04",
