@@ -42,6 +42,18 @@
     [
       "Seguimento e prevenção",
       "Reavaliar sintomas, exacerbações, espirometria, técnica e adesão; plano escrito para asma. Na DPOC, vacinação, cessação tabágica, reabilitação, suporte nutricional e oxigenoterapia de longa duração apenas quando critérios de hipoxemia crônica forem cumpridos."
+    ],
+    [
+      "Espirometria normal com suspeita de asma",
+      "Documente a variabilidade do fluxo. Se a prova inicial for normal, repita a espirometria em período sintomático ou avalie a variabilidade seriada do pico de fluxo. Conforme disponibilidade e contexto, considere provocação brônquica em ambiente apropriado."
+    ],
+    [
+      "Quando há características de asma e DPOC",
+      "Reúna a história de sintomas variáveis, exposições e espirometria pós-broncodilatador. Obstrução persistente pode coexistir com características de asma. Se houver asma concomitante, a terapia inalatória deve conter corticoide, inclusive quando se acrescenta broncodilatação de longa ação."
+    ],
+    [
+      "Dispneia residual e seguimento funcional na DPOC",
+      "Reavalie técnica, adesão, exposição a fumaça e comorbidades diante de dispneia persistente. A reabilitação pulmonar complementa a farmacoterapia e trabalha tolerância ao esforço e autogerenciamento. Use a trajetória de sintomas e exacerbações para acompanhar o impacto do tratamento."
     ]
   ],
   "sections": [
@@ -80,6 +92,18 @@
     {
       "title": "9. Erros comuns e pontos de prova",
       "html": "<p>Não diagnosticar DPOC apenas por tabagismo ou radiografia; precisa de espirometria. Não descartar asma por espirometria normal fora de crise; repetir quando sintomático. Não manter SABA como única terapia para asma. Não prescrever CI a todos os pacientes com DPOC sem considerar exacerbações/eosinófilos/asma. Não fornecer oxigênio indiscriminadamente sem alvo. Na exacerbação, pensar em diagnósticos alternativos e documentar resposta terapêutica.</p>"
+    },
+    {
+      "title": "Espirometria normal com suspeita de asma",
+      "html": "<p>Documente a variabilidade do fluxo. Se a prova inicial for normal, repita a espirometria em período sintomático ou avalie a variabilidade seriada do pico de fluxo. Conforme disponibilidade e contexto, considere provocação brônquica em ambiente apropriado.</p>"
+    },
+    {
+      "title": "Quando há características de asma e DPOC",
+      "html": "<p>Reúna a história de sintomas variáveis, exposições e espirometria pós-broncodilatador. Obstrução persistente pode coexistir com características de asma. Se houver asma concomitante, a terapia inalatória deve conter corticoide, inclusive quando se acrescenta broncodilatação de longa ação.</p>"
+    },
+    {
+      "title": "Dispneia residual e seguimento funcional na DPOC",
+      "html": "<p>Reavalie técnica, adesão, exposição a fumaça e comorbidades diante de dispneia persistente. A reabilitação pulmonar complementa a farmacoterapia e trabalha tolerância ao esforço e autogerenciamento. Use a trajetória de sintomas e exacerbações para acompanhar o impacto do tratamento.</p>"
     }
   ],
   "drugs": [
@@ -161,6 +185,10 @@
     {
       "title": "SBPT — Sociedade Brasileira de Pneumologia e Tisiologia",
       "url": "https://sbpt.org.br/"
+    },
+    {
+      "title": "Juan Demolinari — Asma, aula resumo",
+      "url": "https://drive.google.com/file/d/13VhbcnAHgIBNNEjarjtBTA6BxaURlHig/view"
     }
   ],
   "case": {
@@ -201,6 +229,21 @@
       "id": "asma-e-dpoc:f005",
       "question": "Quando considerar VNI em exacerbação de DPOC?",
       "answer": "Em insuficiência respiratória aguda, especialmente hipercápnica com acidose respiratória, quando o paciente é candidato e há equipe/monitorização; observar contraindicações e falha terapêutica."
+    },
+    {
+      "id": "asma-e-dpoc:f006",
+      "question": "Espirometria normal entre episódios encerra a investigação de asma?",
+      "answer": "Pode ser necessário repetir durante sintomas ou documentar variabilidade com outro teste."
+    },
+    {
+      "id": "asma-e-dpoc:f007",
+      "question": "O que incluir no esquema inalatório se a DPOC coexistir com asma?",
+      "answer": "Corticoide inalatório, combinado com broncodilatadores de acordo com o quadro."
+    },
+    {
+      "id": "asma-e-dpoc:f008",
+      "question": "O que revisar se persiste dispneia na DPOC?",
+      "answer": "Técnica, adesão, exposições, comorbidades e indicação de reabilitação."
     }
   ],
   "questions": [
@@ -458,11 +501,441 @@
         "url": "https://goldcopd.org/",
         "key": "Confirmar DPOC com espirometria pós-broncodilatador no contexto apropriado."
       }
+    },
+    {
+      "id": "asma-e-dpoc:q014",
+      "stem": "Qual dado clínico favorece a suspeita de asma?",
+      "options": [
+        "Escarro diário purulento como única manifestação",
+        "Ortopneia acompanhada de edema periférico",
+        "Episódios variáveis com períodos de melhora",
+        "Dispneia invariável ao esforço há anos"
+      ],
+      "answer": 2,
+      "explanation": "O padrão flutuante é compatível com asma e motiva confirmação objetiva.",
+      "difficulty": "Fácil",
+      "review": "editorial",
+      "editorial": {
+        "level": "Fácil",
+        "stem": "Qual dado clínico favorece a suspeita de asma?",
+        "options": [
+          "Escarro diário purulento como única manifestação",
+          "Ortopneia acompanhada de edema periférico",
+          "Episódios variáveis com períodos de melhora",
+          "Dispneia invariável ao esforço há anos"
+        ],
+        "answer": 2,
+        "why": [
+          "Sugere investigar outras causas, como bronquiectasias.",
+          "O conjunto favorece investigação de congestão.",
+          "O padrão flutuante é compatível com asma e motiva confirmação objetiva.",
+          "Esse padrão amplia o diferencial, inclusive DPOC ou causa cardíaca."
+        ],
+        "key": "O padrão flutuante é compatível com asma e motiva confirmação objetiva.",
+        "ref": "GINA 2026 — Summary Guide",
+        "url": "https://ginasthma.org/wp-content/uploads/2026/07/GINA-Summary-Guide-2026-WEB-WMS.pdf"
+      }
+    },
+    {
+      "id": "asma-e-dpoc:q015",
+      "stem": "Qual intervenção aborda diretamente a dependência do tabaco na DPOC?",
+      "options": [
+        "Troca de broncodilatador a cada retorno",
+        "Espirometria mensal como intervenção isolada",
+        "Vacinação sem abordar tabagismo",
+        "Aconselhamento associado a avaliação de tratamento para cessação"
+      ],
+      "answer": 3,
+      "explanation": "A intervenção estruturada facilita abandonar a exposição.",
+      "difficulty": "Fácil",
+      "review": "editorial",
+      "editorial": {
+        "level": "Fácil",
+        "stem": "Qual intervenção aborda diretamente a dependência do tabaco na DPOC?",
+        "options": [
+          "Troca de broncodilatador a cada retorno",
+          "Espirometria mensal como intervenção isolada",
+          "Vacinação sem abordar tabagismo",
+          "Aconselhamento associado a avaliação de tratamento para cessação"
+        ],
+        "answer": 3,
+        "why": [
+          "Ajustar o inalador pode ajudar sintomas, mas não trata a dependência.",
+          "O exame mede função pulmonar.",
+          "A vacinação reduz riscos infecciosos, mas tem outro objetivo.",
+          "A intervenção estruturada facilita abandonar a exposição."
+        ],
+        "key": "A intervenção estruturada facilita abandonar a exposição.",
+        "ref": "GOLD 2027 — Report and Pocket Guide",
+        "url": "https://goldcopd.org/2027-gold-report-and-pocket-guide/"
+      }
+    },
+    {
+      "id": "asma-e-dpoc:q016",
+      "stem": "Qual documento ajuda a orientar o que fazer quando a asma começa a piorar em casa?",
+      "options": [
+        "Plano de ação escrito e individualizado",
+        "Laudo espirométrico sem orientações",
+        "Receita de manutenção sem instruções para crise",
+        "Calendário de consultas como única medida"
+      ],
+      "answer": 0,
+      "explanation": "Ele dá instruções sobre monitoramento, ajustes previstos e quando buscar ajuda.",
+      "difficulty": "Fácil",
+      "review": "editorial",
+      "editorial": {
+        "level": "Fácil",
+        "stem": "Qual documento ajuda a orientar o que fazer quando a asma começa a piorar em casa?",
+        "options": [
+          "Plano de ação escrito e individualizado",
+          "Laudo espirométrico sem orientações",
+          "Receita de manutenção sem instruções para crise",
+          "Calendário de consultas como única medida"
+        ],
+        "answer": 0,
+        "why": [
+          "Ele dá instruções sobre monitoramento, ajustes previstos e quando buscar ajuda.",
+          "Registra resultados, mas não descreve conduta diante da piora.",
+          "Define a rotina e pode deixar dúvidas em uma exacerbação.",
+          "Organiza o seguimento e não substitui orientações de ação."
+        ],
+        "key": "Ele dá instruções sobre monitoramento, ajustes previstos e quando buscar ajuda.",
+        "ref": "GINA 2026 — Summary Guide",
+        "url": "https://ginasthma.org/wp-content/uploads/2026/07/GINA-Summary-Guide-2026-WEB-WMS.pdf"
+      }
+    },
+    {
+      "id": "asma-e-dpoc:q017",
+      "stem": "Mulher tem tosse e sibilos intermitentes com espirometria normal fora dos episódios. Qual passo pode documentar variabilidade?",
+      "options": [
+        "Usar radiografia de tórax como substituto funcional",
+        "Repetir espirometria durante sintomas",
+        "Encerrar investigação pelo primeiro resultado normal",
+        "Usar apenas o antecedente de rinite"
+      ],
+      "answer": 1,
+      "explanation": "O teste pode captar alteração ausente entre episódios.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Mulher tem tosse e sibilos intermitentes com espirometria normal fora dos episódios. Qual passo pode documentar variabilidade?",
+        "options": [
+          "Usar radiografia de tórax como substituto funcional",
+          "Repetir espirometria durante sintomas",
+          "Encerrar investigação pelo primeiro resultado normal",
+          "Usar apenas o antecedente de rinite"
+        ],
+        "answer": 1,
+        "why": [
+          "A imagem não quantifica variação do fluxo.",
+          "O teste pode captar alteração ausente entre episódios.",
+          "O fluxo pode estar normal fora do período sintomático.",
+          "A rinite apoia o contexto, sem comprovar variabilidade."
+        ],
+        "key": "O teste pode captar alteração ausente entre episódios.",
+        "ref": "GINA 2026 — Summary Guide",
+        "url": "https://ginasthma.org/wp-content/uploads/2026/07/GINA-Summary-Guide-2026-WEB-WMS.pdf"
+      }
+    },
+    {
+      "id": "asma-e-dpoc:q018",
+      "stem": "Paciente com DPOC controla exacerbações, mas evita caminhar por limitação aos esforços. Qual intervenção complementar é direcionada a esse problema?",
+      "options": [
+        "Repouso continuado para poupar os pulmões",
+        "Corticoide oral contínuo para tolerância ao esforço",
+        "Reabilitação pulmonar",
+        "Antibiótico de resgate para qualquer dispneia"
+      ],
+      "answer": 2,
+      "explanation": "Inclui exercício estruturado e educação para melhorar a capacidade funcional.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Paciente com DPOC controla exacerbações, mas evita caminhar por limitação aos esforços. Qual intervenção complementar é direcionada a esse problema?",
+        "options": [
+          "Repouso continuado para poupar os pulmões",
+          "Corticoide oral contínuo para tolerância ao esforço",
+          "Reabilitação pulmonar",
+          "Antibiótico de resgate para qualquer dispneia"
+        ],
+        "answer": 2,
+        "why": [
+          "O descondicionamento pode agravar a limitação funcional.",
+          "O uso crônico acarreta efeitos adversos e não tem esse propósito.",
+          "Inclui exercício estruturado e educação para melhorar a capacidade funcional.",
+          "Dispneia estável isolada não sugere indicação antimicrobiana."
+        ],
+        "key": "Inclui exercício estruturado e educação para melhorar a capacidade funcional.",
+        "ref": "GOLD 2027 — Report and Pocket Guide",
+        "url": "https://goldcopd.org/2027-gold-report-and-pocket-guide/"
+      }
+    },
+    {
+      "id": "asma-e-dpoc:q019",
+      "stem": "No seguimento, um adulto relata poucos sintomas diários, porém foi internado por crise no último ano. Como classificar o impacto clínico dessa informação?",
+      "options": [
+        "Poucos sintomas atuais eliminam risco importante",
+        "Internação prévia só importa se o VEF1 atual estiver alterado",
+        "A internação confirma asma grave por si só",
+        "Há risco futuro relevante apesar dos poucos sintomas atuais"
+      ],
+      "answer": 3,
+      "explanation": "História de exacerbação grave informa risco independentemente dos sintomas diários.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "No seguimento, um adulto relata poucos sintomas diários, porém foi internado por crise no último ano. Como classificar o impacto clínico dessa informação?",
+        "options": [
+          "Poucos sintomas atuais eliminam risco importante",
+          "Internação prévia só importa se o VEF1 atual estiver alterado",
+          "A internação confirma asma grave por si só",
+          "Há risco futuro relevante apesar dos poucos sintomas atuais"
+        ],
+        "answer": 3,
+        "why": [
+          "Controle de sintomas e risco futuro são domínios distintos.",
+          "O evento é relevante mesmo com espirometria normal entre crises.",
+          "Gravidade exige avaliar necessidade de tratamento e obstáculos ao controle.",
+          "História de exacerbação grave informa risco independentemente dos sintomas diários."
+        ],
+        "key": "História de exacerbação grave informa risco independentemente dos sintomas diários.",
+        "ref": "GINA 2026 — Summary Guide",
+        "url": "https://ginasthma.org/wp-content/uploads/2026/07/GINA-Summary-Guide-2026-WEB-WMS.pdf"
+      }
+    },
+    {
+      "id": "asma-e-dpoc:q020",
+      "stem": "Paciente com obstrução persistente, tabagismo e asma concomitante confirmada usa LABA/LAMA. Qual princípio deve orientar a revisão?",
+      "options": [
+        "Incluir corticoide inalatório no esquema",
+        "Manter LABA/LAMA por causa da obstrução fixa",
+        "Usar salbutamol como estratégia única",
+        "Aguardar exacerbação para considerar corticoide inalatório"
+      ],
+      "answer": 0,
+      "explanation": "A presença de asma exige terapia que contenha corticoide inalatório.",
+      "difficulty": "Difícil",
+      "review": "editorial",
+      "editorial": {
+        "level": "Difícil",
+        "stem": "Paciente com obstrução persistente, tabagismo e asma concomitante confirmada usa LABA/LAMA. Qual princípio deve orientar a revisão?",
+        "options": [
+          "Incluir corticoide inalatório no esquema",
+          "Manter LABA/LAMA por causa da obstrução fixa",
+          "Usar salbutamol como estratégia única",
+          "Aguardar exacerbação para considerar corticoide inalatório"
+        ],
+        "answer": 0,
+        "why": [
+          "A presença de asma exige terapia que contenha corticoide inalatório.",
+          "A persistência da obstrução não elimina a necessidade de tratar a asma.",
+          "O alívio do broncoespasmo não cobre o componente inflamatório.",
+          "A terapia de manutenção deve incorporar a proteção indicada pela asma."
+        ],
+        "key": "A presença de asma exige terapia que contenha corticoide inalatório.",
+        "ref": "GINA 2026 — Summary Guide",
+        "url": "https://ginasthma.org/wp-content/uploads/2026/07/GINA-Summary-Guide-2026-WEB-WMS.pdf"
+      }
+    },
+    {
+      "id": "asma-e-dpoc:q021",
+      "stem": "Homem com DPOC e piora súbita de dispneia apresenta dor pleurítica e edema unilateral de perna. Qual hipótese alternativa precisa de investigação?",
+      "options": [
+        "Rinite como explicação principal",
+        "Tromboembolismo pulmonar",
+        "Progressão lenta do enfisema",
+        "Descondicionamento isolado"
+      ],
+      "answer": 1,
+      "explanation": "O início súbito e os sinais de trombose elevam a suspeita.",
+      "difficulty": "Difícil",
+      "review": "editorial",
+      "editorial": {
+        "level": "Difícil",
+        "stem": "Homem com DPOC e piora súbita de dispneia apresenta dor pleurítica e edema unilateral de perna. Qual hipótese alternativa precisa de investigação?",
+        "options": [
+          "Rinite como explicação principal",
+          "Tromboembolismo pulmonar",
+          "Progressão lenta do enfisema",
+          "Descondicionamento isolado"
+        ],
+        "answer": 1,
+        "why": [
+          "Não explica dor pleurítica ou edema unilateral.",
+          "O início súbito e os sinais de trombose elevam a suspeita.",
+          "É menos compatível com início súbito e edema unilateral.",
+          "Não explica bem os sinais agudos associados."
+        ],
+        "key": "O início súbito e os sinais de trombose elevam a suspeita.",
+        "ref": "GOLD 2027 — Report and Pocket Guide",
+        "url": "https://goldcopd.org/2027-gold-report-and-pocket-guide/"
+      }
+    },
+    {
+      "id": "asma-e-dpoc:q022",
+      "stem": "Paciente desorientado com esforço respiratório em queda e murmúrio vesicular muito reduzido durante crise de asma. Qual interpretação?",
+      "options": [
+        "Crise leve se a frequência respiratória cair",
+        "Boa resposta inferida pelo silêncio auscultatório",
+        "Possível insuficiência respiratória iminente",
+        "Melhora porque o sibilo diminuiu"
+      ],
+      "answer": 2,
+      "explanation": "Queda do esforço e tórax silencioso podem refletir ventilação crítica.",
+      "difficulty": "Difícil",
+      "review": "editorial",
+      "editorial": {
+        "level": "Difícil",
+        "stem": "Paciente desorientado com esforço respiratório em queda e murmúrio vesicular muito reduzido durante crise de asma. Qual interpretação?",
+        "options": [
+          "Crise leve se a frequência respiratória cair",
+          "Boa resposta inferida pelo silêncio auscultatório",
+          "Possível insuficiência respiratória iminente",
+          "Melhora porque o sibilo diminuiu"
+        ],
+        "answer": 2,
+        "why": [
+          "Queda pode refletir fadiga.",
+          "O achado acompanhado de alteração mental é sinal de alarme.",
+          "Queda do esforço e tórax silencioso podem refletir ventilação crítica.",
+          "O som pode desaparecer por fluxo aéreo muito baixo."
+        ],
+        "key": "Queda do esforço e tórax silencioso podem refletir ventilação crítica.",
+        "ref": "GINA 2026 — Summary Guide",
+        "url": "https://ginasthma.org/wp-content/uploads/2026/07/GINA-Summary-Guide-2026-WEB-WMS.pdf"
+      }
+    },
+    {
+      "id": "asma-e-dpoc:q023",
+      "stem": "Paciente com DPOC relata dispneia nova ao deitar e edema bilateral, sem mudança no escarro. Que abordagem é mais adequada?",
+      "options": [
+        "Aumentar apenas a broncodilatação e aguardar",
+        "Inferir pneumonia bacteriana pelo edema",
+        "Atribuir a piora a progressão espirométrica",
+        "Investigar insuficiência cardíaca como causa ou condição concomitante"
+      ],
+      "answer": 3,
+      "explanation": "Ortopneia e edema sugerem congestão e mudam a avaliação.",
+      "difficulty": "Avançado",
+      "review": "editorial",
+      "editorial": {
+        "level": "Avançado",
+        "stem": "Paciente com DPOC relata dispneia nova ao deitar e edema bilateral, sem mudança no escarro. Que abordagem é mais adequada?",
+        "options": [
+          "Aumentar apenas a broncodilatação e aguardar",
+          "Inferir pneumonia bacteriana pelo edema",
+          "Atribuir a piora a progressão espirométrica",
+          "Investigar insuficiência cardíaca como causa ou condição concomitante"
+        ],
+        "answer": 3,
+        "why": [
+          "Isso pode atrasar investigação de uma causa cardíaca.",
+          "Edema isolado não sustenta essa hipótese.",
+          "Sintomas novos exigem avaliação de outras causas.",
+          "Ortopneia e edema sugerem congestão e mudam a avaliação."
+        ],
+        "key": "Ortopneia e edema sugerem congestão e mudam a avaliação.",
+        "ref": "GOLD 2027 — Report and Pocket Guide",
+        "url": "https://goldcopd.org/2027-gold-report-and-pocket-guide/"
+      }
+    },
+    {
+      "id": "asma-e-dpoc:q024",
+      "stem": "Asma persiste com sintomas apesar de prescrição de alta intensidade, mas há falhas de técnica e acesso irregular. O que precede o rótulo de asma grave?",
+      "options": [
+        "Corrigir barreiras e reavaliar o controle com tratamento otimizado",
+        "Classificar pela dose prescrita isoladamente",
+        "Indicar biológico antes de verificar técnica",
+        "Definir gravidade só pelo número de sintomas desta semana"
+      ],
+      "answer": 0,
+      "explanation": "Asma grave pressupõe avaliação com terapia otimizada e fatores contribuintes abordados.",
+      "difficulty": "Avançado",
+      "review": "editorial",
+      "editorial": {
+        "level": "Avançado",
+        "stem": "Asma persiste com sintomas apesar de prescrição de alta intensidade, mas há falhas de técnica e acesso irregular. O que precede o rótulo de asma grave?",
+        "options": [
+          "Corrigir barreiras e reavaliar o controle com tratamento otimizado",
+          "Classificar pela dose prescrita isoladamente",
+          "Indicar biológico antes de verificar técnica",
+          "Definir gravidade só pelo número de sintomas desta semana"
+        ],
+        "answer": 0,
+        "why": [
+          "Asma grave pressupõe avaliação com terapia otimizada e fatores contribuintes abordados.",
+          "A dose prescrita pode diferir muito da efetivamente recebida.",
+          "A técnica inadequada é um fator tratável que deve ser avaliado primeiro.",
+          "A classificação requer avaliação longitudinal e terapêutica."
+        ],
+        "key": "Asma grave pressupõe avaliação com terapia otimizada e fatores contribuintes abordados.",
+        "ref": "GINA 2026 — Summary Guide",
+        "url": "https://ginasthma.org/wp-content/uploads/2026/07/GINA-Summary-Guide-2026-WEB-WMS.pdf"
+      }
+    },
+    {
+      "id": "asma-e-dpoc:q025",
+      "stem": "Na DPOC estável, o paciente domina um tipo de dispositivo após demonstração, mas não consegue coordenar o outro. O que pesa na escolha?",
+      "options": [
+        "Adiar nova conferência depois de trocar o dispositivo",
+        "Capacidade de usar o dispositivo corretamente e acesso continuado",
+        "Preferir sempre o inalador mais recente",
+        "Usar apenas critérios espirométricos para selecionar o dispositivo"
+      ],
+      "answer": 1,
+      "explanation": "O medicamento precisa chegar à via aérea e estar disponível de modo consistente.",
+      "difficulty": "Avançado",
+      "review": "editorial",
+      "editorial": {
+        "level": "Avançado",
+        "stem": "Na DPOC estável, o paciente domina um tipo de dispositivo após demonstração, mas não consegue coordenar o outro. O que pesa na escolha?",
+        "options": [
+          "Adiar nova conferência depois de trocar o dispositivo",
+          "Capacidade de usar o dispositivo corretamente e acesso continuado",
+          "Preferir sempre o inalador mais recente",
+          "Usar apenas critérios espirométricos para selecionar o dispositivo"
+        ],
+        "answer": 1,
+        "why": [
+          "A demonstração seguida de observação da técnica ajuda a identificar erros.",
+          "O medicamento precisa chegar à via aérea e estar disponível de modo consistente.",
+          "A novidade não garante técnica adequada ou acesso.",
+          "Exame funcional não substitui avaliar destreza e técnica."
+        ],
+        "key": "O medicamento precisa chegar à via aérea e estar disponível de modo consistente.",
+        "ref": "GOLD 2027 — Report and Pocket Guide",
+        "url": "https://goldcopd.org/2027-gold-report-and-pocket-guide/"
+      }
     }
   ],
   "provenance": {
-    "origin": "MedStudy Hub 3.3",
+    "origin": "Lote de Pneumologia com leitura dirigida do Drive e confronto com GINA 2026 e GOLD 2027.",
     "reviewStatus": "independent-review-pending",
-    "acervoConsultado": false
+    "acervoConsultado": true,
+    "reviewDate": "2026-12-04",
+    "externalReview": [
+      {
+        "title": "GINA 2026 — Summary Guide",
+        "url": "https://ginasthma.org/wp-content/uploads/2026/07/GINA-Summary-Guide-2026-WEB-WMS.pdf",
+        "scope": "Confirmação da asma, risco futuro, plano de ação e avaliação do controle."
+      },
+      {
+        "title": "GOLD 2027 — Report and Pocket Guide",
+        "url": "https://goldcopd.org/2027-gold-report-and-pocket-guide/",
+        "scope": "Dispositivos, cessação de tabagismo, reabilitação e avaliação de sintomas novos."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "driveFileId": "13VhbcnAHgIBNNEjarjtBTA6BxaURlHig",
+        "title": "Juan Demolinari — Asma, aula resumo",
+        "url": "https://drive.google.com/file/d/13VhbcnAHgIBNNEjarjtBTA6BxaURlHig/view",
+        "scope": "Leitura dirigida dos slides sobre sintomas variáveis, espirometria e testes funcionais alternativos. A investigação da variabilidade foi conferida com a GINA 2026.",
+        "status": "textual-partial"
+      }
+    ]
   }
 }
