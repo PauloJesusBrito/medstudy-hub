@@ -60,6 +60,10 @@
     {
       "title": "Atualização de evidências — Urologia",
       "html": "<div class='call good'><b>Revisão de fontes — 21/11/2026</b></div><p>As diretrizes EAU 2026 atualizaram cistite/terapia antimicrobiana e incluíram capítulo de ITU fúngica; urolitíase teve revisão de cólica, expulsão medicamentosa, procedimentos e prevenção. Também foi localizada uma atualização AUA 2026 para manejo médico de cálculos. Resistência bacteriana brasileira pode diferir dos dados europeus: usar cultura, antibiograma e protocolos locais.</p>"
+    },
+    {
+      "title": "Cólica com febre muda a urgência",
+      "html": "<p>Febre, calafrios, dor lombar e sinais de disfunção orgânica sugerem infecção urinária sistêmica, não cistite simples. Obstrução associada a infecção é emergência: iniciar avaliação, culturas e antimicrobianos conforme protocolo sem atraso indevido e acionar urologia para descompressão. O tratamento definitivo do cálculo usualmente fica para depois do controle da infecção.</p><p>Nitrofurantoína para cistite localizada não é opção para infecção que envolve o parênquima renal. A bacteriúria sem sintomas tem manejo próprio e não deve ser rotulada automaticamente como infecção sintomática.</p>"
     }
   ],
   "drugs": [
@@ -144,8 +148,12 @@
   "notes": "Doses são esquemas adultos de referência. No Brasil, resistência bacteriana local pode diferir dos dados europeus; sempre considerar antibiograma e protocolos locais. Nunca tratar cólica com febre/obstrução como caso ambulatorial simples.",
   "references": [
     {
-      "title": "EAU 2026 — Urological Infections",
+      "title": "EAU 2026 — infecções urológicas",
       "url": "https://uroweb.org/guidelines/urological-infections/chapter/the-guideline"
+    },
+    {
+      "title": "EAU 2026 — urolitíase",
+      "url": "https://uroweb.org/guidelines/urolithiasis/chapter/guidelines"
     },
     {
       "title": "EAU 2026 — Summary of changes: urinary infections",
@@ -353,8 +361,49 @@
     }
   ],
   "provenance": {
-    "origin": "MedStudy Hub 3.3",
+    "origin": "MedStudy Hub 3.3 Lote 5: ampliação e conferência editorial das seções indicadas. ",
     "reviewStatus": "independent-review-pending",
-    "acervoConsultado": false
-  }
+    "acervoConsultado": true,
+    "reviewDate": "2026-12-05",
+    "sourceCoverage": [
+      {
+        "title": "Diego Ennes — Infecção do trato urinário",
+        "url": "https://drive.google.com/file/d/1Yk6FIYf-E8pim6hhFBc46bkkpODAiQAm/view",
+        "scope": "Seções de cistite, pielonefrite e bacteriúria assintomática; condutas confrontadas com EAU 2026.",
+        "driveFileId": "1Yk6FIYf-E8pim6hhFBc46bkkpODAiQAm",
+        "status": "textual-partial"
+      }
+    ],
+    "externalReview": [
+      {
+        "title": "EAU 2026 — infecções urológicas",
+        "url": "https://uroweb.org/guidelines/urological-infections/chapter/the-guideline",
+        "scope": "Infecção localizada versus sistêmica, urocultura e indicação clínica de imagem."
+      },
+      {
+        "title": "EAU 2026 — urolitíase",
+        "url": "https://uroweb.org/guidelines/urolithiasis/chapter/guidelines",
+        "scope": "Obstrução infectada, descompressão urgente e momento do tratamento definitivo."
+      }
+    ]
+  },
+  "additionalCases": [
+    {
+      "title": "Febre com cálculo obstrutivo",
+      "presentation": "Pessoa com febre, taquicardia, dor lombar e tomografia mostrando cálculo ureteral com hidronefrose chega ao pronto atendimento.",
+      "question": "Qual princípio deve orientar o manejo?",
+      "options": [
+        "Tratar como cólica simples e dar alta",
+        "Tratar como cistite com nitrofurantoína oral",
+        "Acionar avaliação urgente para antibiótico e descompressão",
+        "Aguardar retirada definitiva do cálculo antes do antibiótico"
+      ],
+      "answer": 2,
+      "explanation": "Infecção associada à obstrução requer controle urgente do foco e antimicrobianos. A resolução definitiva do cálculo é geralmente posterior à estabilização.",
+      "reference": {
+        "title": "EAU 2026 — urolitíase",
+        "url": "https://uroweb.org/guidelines/urolithiasis/chapter/guidelines"
+      }
+    }
+  ]
 }

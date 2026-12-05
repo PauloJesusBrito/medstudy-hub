@@ -60,6 +60,10 @@
     {
       "title": "Atualização de evidências — Arboviroses",
       "html": "<div class='call good'><b>Revisão de fontes — 21/11/2026</b></div><p>O Ministério da Saúde atualizou o manejo clínico da dengue em 10/07/2026, reforçando grupos de risco, vulnerabilidade de idosos, hidratação IV em cardiopatas, anticoagulantes/antiagregantes e diagnóstico diferencial. A OMS publicou diretriz clínica de manejo de dengue, chikungunya, Zika e febre amarela em 2025. Em divergência, priorizar o protocolo nacional e a rede local.</p>"
+    },
+    {
+      "title": "Na dengue, melhora da febre não é alta automática",
+      "html": "<p>A queda da febre pode coincidir com início da fase crítica. Dor abdominal intensa e contínua, vômitos persistentes, sangramento de mucosa, letargia ou acúmulo de líquidos pedem reavaliação imediata. A tendência do hematócrito e o exame hemodinâmico orientam interpretação; uma plaquetopenia isolada não substitui a classificação de risco.</p><p>Na suspeita de dengue, evite AAS e anti-inflamatórios não esteroidais para o controle sintomático enquanto dengue não for afastada, salvo revisão individualizada de tratamentos crônicos pela equipe. Em gestantes, idosos ou pessoas com comorbidades, considere risco de descompensação e sobrecarga na estratégia de hidratação.</p>"
     }
   ],
   "drugs": [
@@ -102,11 +106,11 @@
   "notes": "As doses sintomáticas são referências usuais de adultos, não substituem a tabela de doses do protocolo nacional. Em dengue, a decisão mais importante é o grupo de risco, a fase da doença e a reavaliação — não o antitérmico.",
   "references": [
     {
-      "title": "Ministério da Saúde — Dengue: diagnóstico e manejo clínico (atualizado em 10/07/2026)",
+      "title": "Ministério da Saúde — Dengue: diagnóstico e manejo clínico",
       "url": "https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/svsa/dengue/dengue-diagnostico-e-manejo-clinico-adulto-e-crianca/view"
     },
     {
-      "title": "OMS — Clinical management of dengue, chikungunya, Zika and yellow fever (2025)",
+      "title": "OMS 2025 — manejo clínico de arboviroses",
       "url": "https://www.who.int/publications/i/item/9789240111110"
     }
   ],
@@ -303,8 +307,49 @@
     }
   ],
   "provenance": {
-    "origin": "MedStudy Hub 3.3",
+    "origin": "MedStudy Hub 3.3 Lote 5: ampliação e conferência editorial das seções indicadas. ",
     "reviewStatus": "independent-review-pending",
-    "acervoConsultado": false
-  }
+    "acervoConsultado": true,
+    "reviewDate": "2026-12-05",
+    "sourceCoverage": [
+      {
+        "title": "Sérgio Beduschi Filho — Arboviroses (2026)",
+        "url": "https://drive.google.com/file/d/1zgns_eWvIOlBzK2m3iCG5ScoGu4ywlDW/view",
+        "scope": "Fase crítica e sinais de alarme da dengue; grupos de risco e conduta confrontados com Ministério da Saúde.",
+        "driveFileId": "1zgns_eWvIOlBzK2m3iCG5ScoGu4ywlDW",
+        "status": "textual-partial"
+      }
+    ],
+    "externalReview": [
+      {
+        "title": "Ministério da Saúde — Dengue: diagnóstico e manejo clínico",
+        "url": "https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/svsa/dengue/dengue-diagnostico-e-manejo-clinico-adulto-e-crianca/view",
+        "scope": "Fase crítica, grupos de risco, reavaliação e manejo de sinais de alarme."
+      },
+      {
+        "title": "OMS 2025 — manejo clínico de arboviroses",
+        "url": "https://www.who.int/publications/i/item/9789240111110",
+        "scope": "Orientação clínica para dengue, chikungunya, Zika e febre amarela; não extrapolar protocolos específicos."
+      }
+    ]
+  },
+  "additionalCases": [
+    {
+      "title": "Dor abdominal após a febre baixar",
+      "presentation": "Pessoa no quinto dia de síndrome febril compatível com dengue relata queda da febre, seguida de vômitos repetidos e dor abdominal contínua.",
+      "question": "Qual interpretação é mais adequada?",
+      "options": [
+        "Melhora garantida pelo fim da febre",
+        "Sinais de alarme durante possível fase crítica: reavaliar imediatamente",
+        "Aguardar o resultado sorológico para estratificar",
+        "Usar AAS para a dor enquanto se aguarda avaliação"
+      ],
+      "answer": 1,
+      "explanation": "A defervescência não garante recuperação. Dor intensa e vômitos persistentes indicam risco aumentado e a conduta deve ser guiada pela avaliação clínica.",
+      "reference": {
+        "title": "Ministério da Saúde — Dengue: diagnóstico e manejo clínico",
+        "url": "https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/svsa/dengue/dengue-diagnostico-e-manejo-clinico-adulto-e-crianca/view"
+      }
+    }
+  ]
 }

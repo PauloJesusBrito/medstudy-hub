@@ -60,6 +60,14 @@
     {
       "title": "Atualização de evidências — Glomerulopatias",
       "html": "<div class='call good'><b>Revisão de fontes — 21/11/2026</b></div><p>A diretriz KDIGO 2025 de nefropatia por IgA/vasculite por IgA atualiza o capítulo anterior de 2021 e incorpora terapias específicas como budesonida de liberação direcionada e sparsentan em pacientes elegíveis e onde aprovados. Para nefrite lúpica, usar KDIGO 2024; outras glomerulopatias seguem a diretriz geral KDIGO 2021 e atualizações específicas. Imunossupressão depende de histologia, risco e avaliação nefrológica.</p>"
+    },
+    {
+      "title": "O sedimento orienta a velocidade da investigação",
+      "html": "<p>Hematúria com acantócitos ou cilindros hemáticos e elevação de creatinina orienta para origem glomerular. Quantifique proteinúria e compare a creatinina com valores anteriores; a velocidade da piora importa. Complemento, autoanticorpos e sorologias são dirigidos pelo quadro clínico. Um teste isolado não substitui o conjunto nem define sozinho indicação de imunossupressão.</p>"
+    },
+    {
+      "title": "Quando não é ambulatório",
+      "html": "<p>Piora em dias ou semanas com sedimento ativo ou combinação de hemoptise, hipoxemia e lesão renal exige avaliação urgente de síndrome pulmão-rim, entre outras causas. Biópsia pode confirmar o diagnóstico, mas não se deve atrasar avaliação ou manejo especializado de um quadro ameaçador esperando todos os resultados. Piúria, exposição a fármacos e padrão predominantemente tubular levantam outro diagnóstico; a tríade clássica da nefrite intersticial pode faltar.</p>"
     }
   ],
   "drugs": [
@@ -116,7 +124,15 @@
   "notes": "Este capítulo contém terapias de alta complexidade e doses de indução de adultos. Biópsia, microbiologia, classe histológica, fertilidade, risco infeccioso e função renal definem tratamento. Não iniciar imunossupressão empírica sem excluir infecção e discutir com nefrologia.",
   "references": [
     {
-      "title": "KDIGO 2025 — IgA Nephropathy / IgA Vasculitis",
+      "title": "KDIGO — doenças glomerulares",
+      "url": "https://kdigo.org/guidelines/gd/"
+    },
+    {
+      "title": "KDIGO 2024 — vasculites ANCA",
+      "url": "https://kdigo.org/guidelines/antineutrophilic-cytoplasmic-antibody-anca-associated-vasculitis-aav/"
+    },
+    {
+      "title": "KDIGO 2025 — nefropatia e vasculite por IgA",
       "url": "https://kdigo.org/guidelines/iga-nephropathy/"
     },
     {
@@ -126,10 +142,6 @@
     {
       "title": "KDIGO 2024 — Lupus Nephritis",
       "url": "https://kdigo.org/wp-content/uploads/2024/01/KDIGO-2024-Lupus-Nephritis-Guideline.pdf"
-    },
-    {
-      "title": "KDIGO 2021 — Glomerular Diseases",
-      "url": "https://kdigo.org/guidelines/gd/"
     }
   ],
   "case": {
@@ -325,8 +337,46 @@
     }
   ],
   "provenance": {
-    "origin": "MedStudy Hub 3.3",
+    "origin": "MedStudy Hub 3.3 Lote 4: ampliação e conferência editorial das seções indicadas. Sem trecho específico do Drive confirmado para estas condutas.",
     "reviewStatus": "independent-review-pending",
-    "acervoConsultado": false
-  }
+    "acervoConsultado": false,
+    "reviewDate": "2026-12-05",
+    "sourceCoverage": [],
+    "externalReview": [
+      {
+        "title": "KDIGO — doenças glomerulares",
+        "url": "https://kdigo.org/guidelines/gd/",
+        "scope": "Interpretação do sedimento, proteína urinária e papel da biópsia."
+      },
+      {
+        "title": "KDIGO 2024 — vasculites ANCA",
+        "url": "https://kdigo.org/guidelines/antineutrophilic-cytoplasmic-antibody-anca-associated-vasculitis-aav/",
+        "scope": "Reconhecimento de deterioração renal rápida e avaliação especializada sem atraso desnecessário."
+      },
+      {
+        "title": "KDIGO 2025 — nefropatia e vasculite por IgA",
+        "url": "https://kdigo.org/guidelines/iga-nephropathy/",
+        "scope": "Atualização específica para IgA; não extrapolar para todas as glomerulopatias."
+      }
+    ]
+  },
+  "additionalCases": [
+    {
+      "title": "Creatinina em rápida ascensão e hemoptise",
+      "presentation": "Pessoa previamente com função renal normal evolui em duas semanas com creatinina em ascensão, cilindros hemáticos, dispneia e hemoptise.",
+      "question": "Qual encaminhamento é mais adequado?",
+      "options": [
+        "Repetir creatinina em seis meses",
+        "Tratar como cistite sem investigar",
+        "Acionar avaliação hospitalar urgente para síndrome pulmão-rim",
+        "Concluir etiologia por dipstick e iniciar esquema eletivo"
+      ],
+      "answer": 2,
+      "explanation": "Sedimento glomerular ativo e comprometimento pulmonar com curso rápido levantam uma emergência. O diagnóstico etiológico precisa de investigação e equipe especializada sem atraso.",
+      "reference": {
+        "title": "KDIGO 2024 — vasculites ANCA",
+        "url": "https://kdigo.org/guidelines/antineutrophilic-cytoplasmic-antibody-anca-associated-vasculitis-aav/"
+      }
+    }
+  ]
 }

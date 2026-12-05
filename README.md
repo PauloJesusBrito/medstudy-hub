@@ -6,7 +6,7 @@ Versão **5.0.0-alpha.1**. Primeira etapa da evolução do MedStudy Hub 4.4 para
 
 No GitHub, abra **Actions → Validação web** e selecione uma execução aprovada. Baixe o artefato **MedStudy_Hub_Offline**, extraia os dois arquivos ZIP em sequência e abra `MedStudy_Hub.html` no navegador. Não precisa de Node.js. Os links para materiais originais do Drive continuam exigindo conexão e permissão.
 
-Resumo da [versão de referência](docs/versao-referencia.md), do [lote 1 de teoria](docs/lote-teoria-01.md), do [lote 2 de teoria](docs/lote-teoria-02.md) e do [lote 3 de teoria](docs/lote-teoria-03.md).
+Resumo da [versão de referência](docs/versao-referencia.md), do [lote 1 de teoria](docs/lote-teoria-01.md), do [lote 2 de teoria](docs/lote-teoria-02.md), do [lote 3 de teoria](docs/lote-teoria-03.md) e do [fechamento editorial](docs/ciclo-editorial-04-a-06.md).
 
 ## Executar o projeto no Windows
 

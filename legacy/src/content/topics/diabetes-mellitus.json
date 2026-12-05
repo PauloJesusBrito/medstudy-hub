@@ -60,6 +60,14 @@
     {
       "title": "Atualização de evidências — Diabetes",
       "html": "<div class='call good'><b>Revisão de fontes — 21/11/2026</b></div><p>A ADA publica Standards of Care anualmente; esta edição utiliza os Standards 2026. Escolhas de fármacos no DM2 devem integrar ASCVD, insuficiência cardíaca, DRC, peso, risco de hipoglicemia, custo e preferência. A diretriz americana não substitui bula Anvisa, PCDT e protocolos brasileiros.</p>"
+    },
+    {
+      "title": "Diagnóstico: confirmação e limites da HbA1c",
+      "html": "<p>Na pessoa assintomática, confirme a alteração por nova amostra ou por dois testes diagnósticos concordantes, conforme a diretriz. Se os resultados discordarem, repita o teste acima do limiar e considere interferentes. Hemoglobinopatias, transfusão recente e condições que mudem a sobrevida das hemácias podem tornar a HbA1c inadequada.</p><p>Além dos critérios clássicos, a SBD admite no TTGO de uma hora glicemia ≥209 mg/dL como ponto de corte para diabetes. Nomeie o teste e a diretriz ao interpretar; não confunda esse valor com o do TTGO de duas horas.</p>"
+    },
+    {
+      "title": "A escolha inicial vai além da HbA1c",
+      "html": "<p>Em DM2, separe a necessidade imediata de controle glicêmico das indicações cardiorrenais. Verifique doença cardiovascular aterosclerótica, insuficiência cardíaca, DRC, peso, risco de hipoglicemia, função renal e acesso. Catabolismo, perda de peso inexplicada ou suspeita de deficiência grave de insulina exigem avaliação urgente do tipo de diabetes e não apenas escalada de fármacos orais. As opções recomendadas por sociedades não têm necessariamente os mesmos critérios de dispensação do SUS.</p>"
     }
   ],
   "drugs": [
@@ -123,16 +131,24 @@
   "notes": "A tabela mostra doses usuais de adultos para estudo. A escolha depende de comorbidades, função renal/hepática, gestação, acesso e bula brasileira. Não usar doses de apresentações de obesidade como se fossem equivalentes às apresentações para DM.",
   "references": [
     {
+      "title": "SBD — Diagnóstico de diabetes mellitus",
+      "url": "https://diretriz.diabetes.org.br/diagnostico-de-diabetes-mellitus/"
+    },
+    {
+      "title": "SBD — Manejo do diabetes mellitus tipo 2",
+      "url": "https://diretriz.diabetes.org.br/manejo-do-diabetes-mellitus-tipo-2/"
+    },
+    {
+      "title": "SBD — Tratamento do DM2 no SUS",
+      "url": "https://diretriz.diabetes.org.br/tratamento-do-dm2-no-sistema-unico-de-saude-sus/"
+    },
+    {
       "title": "ADA — Standards of Care in Diabetes 2026",
       "url": "https://professional.diabetes.org/standards-of-care"
     },
     {
       "title": "ADA 2026 — Pharmacologic Approaches to Glycemic Treatment",
       "url": "https://diabetesjournals.org/care/issue/49/Supplement_1"
-    },
-    {
-      "title": "KDIGO 2024 — CKD Evaluation and Management",
-      "url": "https://kdigo.org/guidelines/ckd-evaluation-and-management/"
     },
     {
       "title": "KDIGO 2027 CKD medications focused update — draft under revision, not final",
@@ -402,8 +418,54 @@
     }
   ],
   "provenance": {
-    "origin": "MedStudy Hub 3.3",
+    "origin": "MedStudy Hub 3.3 Lote 4: ampliação e conferência editorial das seções indicadas. ",
     "reviewStatus": "independent-review-pending",
-    "acervoConsultado": false
-  }
+    "acervoConsultado": true,
+    "reviewDate": "2026-12-05",
+    "sourceCoverage": [
+      {
+        "title": "Larissa Montechi — Diabetes mellitus tipo 2, aula-resumo",
+        "url": "https://drive.google.com/file/d/16XNSgvI0q5sMR3Huzn4vHrCT4rZDFFPG/view",
+        "scope": "Slides de estratificação cardiovascular e seleção por comorbidade.",
+        "driveFileId": "16XNSgvI0q5sMR3Huzn4vHrCT4rZDFFPG",
+        "status": "textual-partial"
+      }
+    ],
+    "externalReview": [
+      {
+        "title": "SBD — Diagnóstico de diabetes mellitus",
+        "url": "https://diretriz.diabetes.org.br/diagnostico-de-diabetes-mellitus/",
+        "scope": "Critérios de diagnóstico e confirmação, incluindo TTGO de uma hora segundo a SBD."
+      },
+      {
+        "title": "SBD — Manejo do diabetes mellitus tipo 2",
+        "url": "https://diretriz.diabetes.org.br/manejo-do-diabetes-mellitus-tipo-2/",
+        "scope": "Individualização e estratégia com base nas comorbidades."
+      },
+      {
+        "title": "SBD — Tratamento do DM2 no SUS",
+        "url": "https://diretriz.diabetes.org.br/tratamento-do-dm2-no-sistema-unico-de-saude-sus/",
+        "scope": "Diferença entre recomendações da sociedade e critérios do PCDT do SUS."
+      }
+    ]
+  },
+  "additionalCases": [
+    {
+      "title": "Jejum e HbA1c discordantes",
+      "presentation": "Pessoa de 48 anos, sem sintomas, tem glicemia de jejum de 129 mg/dL e HbA1c de 6,1% em exames colhidos na mesma manhã.",
+      "question": "Qual o próximo passo mais apropriado?",
+      "options": [
+        "Confirmar DM apenas pelo primeiro jejum",
+        "Excluir DM porque a HbA1c é menor que 6,5%",
+        "Repetir a glicemia de jejum alterada e verificar fatores de interferência",
+        "Iniciar insulina sem nova avaliação"
+      ],
+      "answer": 2,
+      "explanation": "Sem quadro inequívoco, a alteração precisa de confirmação. Quando os testes discordam, vale repetir o que ultrapassou o limiar em vez de ignorá-lo ou concluir o diagnóstico automaticamente.",
+      "reference": {
+        "title": "SBD — Diagnóstico de diabetes mellitus",
+        "url": "https://diretriz.diabetes.org.br/diagnostico-de-diabetes-mellitus/"
+      }
+    }
+  ]
 }

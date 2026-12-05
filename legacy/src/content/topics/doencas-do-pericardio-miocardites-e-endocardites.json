@@ -60,6 +60,14 @@
     {
       "title": "Atualização de evidências — Cardiologia",
       "html": "<div class='call good'><b>Revisão de fontes — 21/11/2026</b></div><p>A diretriz ESC 2025 aborda miocardite e pericardite. Para endocardite infecciosa, a referência ESC vigente identificada é a diretriz de 2023. Tratamento antimicrobiano de endocardite deve ser individualizado por culturas, MIC, válvula nativa/prótese, complicações, função renal e equipe especializada; não transpor uma tabela de exemplo para terapia empírica universal.</p>"
+    },
+    {
+      "title": "Achados sobrepostos, hipóteses diferentes",
+      "html": "<p>Dor pleurítica ou posicional pode sugerir componente pericárdico, mas não exclui síndrome coronariana. Disfunção ventricular nova, síncope ou arritmia sustentada em suspeita de miocardite indicam avaliação urgente. Derrame associado a hipotensão e sinais de baixo débito exige avaliar tamponamento de imediato.</p>"
+    },
+    {
+      "title": "Endocardite: quando o ecocardiograma inicial não encerra a avaliação",
+      "html": "<p>Em suspeita de endocardite, obtenha hemoculturas antes do antibiótico se isso não atrasar assistência urgente, e faça ecocardiografia conforme o contexto. Exame transtorácico inicial negativo não exclui a doença em pessoa com prótese, bacteremia persistente ou alta suspeita. Avalie ecocardiograma transesofágico, repetição de imagem e equipe especializada conforme a diretriz.</p>"
     }
   ],
   "drugs": [
@@ -122,6 +130,14 @@
   ],
   "notes": "Os esquemas para endocardite são exemplos de tratamento dirigido, não de cobertura empírica. A prescrição real deve ser feita em hospital após hemoculturas, com ajuste renal, antibiograma, prótese/dispositivo e discussão com infectologia/cirurgia cardíaca.",
   "references": [
+    {
+      "title": "ESC 2025 — miocardite e pericardite",
+      "url": "https://doi.org/10.1093/eurheartj/ehaf192"
+    },
+    {
+      "title": "ESC 2023 — endocardite infecciosa",
+      "url": "https://doi.org/10.1093/eurheartj/ehad193"
+    },
     {
       "title": "ESC 2025 — Myocarditis and Pericarditis",
       "url": "https://academic.oup.com/eurheartj/article/46/40/3952/8234483"
@@ -324,8 +340,49 @@
     }
   ],
   "provenance": {
-    "origin": "MedStudy Hub 3.3",
+    "origin": "MedStudy Hub 3.3 Lote 6: ampliação e conferência editorial das seções indicadas. ",
     "reviewStatus": "independent-review-pending",
-    "acervoConsultado": false
-  }
+    "acervoConsultado": true,
+    "reviewDate": "2026-12-05",
+    "sourceCoverage": [
+      {
+        "title": "Sérgio Beduschi Filho — Endocardite infecciosa (2026)",
+        "url": "https://drive.google.com/file/d/1f0W-ygiDG0oC7nsy4IBySWcbbqri42sA/view",
+        "scope": "Seções de hemoculturas e ecocardiograma em suspeita de endocardite.",
+        "driveFileId": "1f0W-ygiDG0oC7nsy4IBySWcbbqri42sA",
+        "status": "textual-partial"
+      }
+    ],
+    "externalReview": [
+      {
+        "title": "ESC 2025 — miocardite e pericardite",
+        "url": "https://doi.org/10.1093/eurheartj/ehaf192",
+        "scope": "Avaliação de risco, imagem e complicações nos quadros inflamatórios."
+      },
+      {
+        "title": "ESC 2023 — endocardite infecciosa",
+        "url": "https://doi.org/10.1093/eurheartj/ehad193",
+        "scope": "Hemoculturas, ecocardiografia e escalonamento diante da suspeita persistente."
+      }
+    ]
+  },
+  "additionalCases": [
+    {
+      "title": "Prótese valvar e ecocardiograma inicial negativo",
+      "presentation": "Pessoa com prótese valvar tem febre persistente e hemoculturas repetidas positivas para Staphylococcus aureus. O ecocardiograma transtorácico inicial não evidenciou vegetação.",
+      "question": "Qual é a melhor interpretação?",
+      "options": [
+        "O exame inicial exclui endocardite",
+        "Persistindo alta suspeita, prosseguir com avaliação especializada e ecocardiografia transesofágica",
+        "Aguardar várias semanas sem reavaliação",
+        "Substituir o ecocardiograma por um ECG simples"
+      ],
+      "answer": 1,
+      "explanation": "Prótese, bacteremia persistente e febre mantêm a probabilidade alta. O transtorácico isolado não encerra a investigação.",
+      "reference": {
+        "title": "ESC 2023 — endocardite infecciosa",
+        "url": "https://doi.org/10.1093/eurheartj/ehad193"
+      }
+    }
+  ]
 }

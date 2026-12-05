@@ -60,6 +60,10 @@
     {
       "title": "Atualização de evidências — Hipófise e tireoide",
       "html": "<div class='call good'><b>Revisão de fontes — 21/11/2026</b></div><p>O consenso internacional Pituitary Society 2025 é a referência mais recente identificada para incidentaloma hipofisário e atualiza a prática em relação ao documento Endocrine Society 2011. Para nódulos tireoidianos adultos, a página oficial da ATA ainda lista a diretriz de 2015; a diretriz ATA 2025 localizada trata de câncer diferenciado, não da avaliação inicial de nódulos. Manter ACR TI-RADS como sistema ultrassonográfico adicional.</p>"
+    },
+    {
+      "title": "Quando o TSH normal não tranquiliza",
+      "html": "<p>Em doença hipofisária, T4 livre baixo com TSH normal, baixo ou inadequadamente discreto pode indicar hipotireoidismo central. Avalie outros eixos, sobretudo a reserva adrenal, antes de iniciar levotiroxina. Se insuficiência adrenal não puder ser excluída, a ordem do tratamento e eventual cobertura com glicocorticoide devem ser decididas pela equipe; iniciar hormônio tireoidiano isoladamente pode precipitar descompensação.</p><p>No seguimento do hipotireoidismo central, T4 livre e quadro clínico são mais úteis que ajustar a reposição pelo TSH. Em incidentaloma, alteração visual nova ou cefaleia abrupta com perda visual impõe avaliação urgente, não o calendário de vigilância.</p>"
     }
   ],
   "drugs": [
@@ -102,8 +106,16 @@
   "notes": "Tratamentos hipofisários e de nódulos são dependentes da função hormonal, tamanho, compressão, histologia e preferências. A maior parte dos nódulos benignos não necessita fármaco. Doses de acromegalia são específicas para terapias especializadas.",
   "references": [
     {
-      "title": "Pituitary Society 2025 — Pituitary incidentaloma consensus",
+      "title": "Endocrine Society — reposição hormonal no hipopituitarismo",
+      "url": "https://www.endocrine.org/clinical-practice-guidelines/hormone-replacement-in-hypopituitarism"
+    },
+    {
+      "title": "Pituitary Society 2025 — incidentaloma hipofisário",
       "url": "https://www.nature.com/articles/s41574-025-01134-8"
+    },
+    {
+      "title": "ACR — TI-RADS",
+      "url": "https://www.acr.org/Clinical-Resources/Reporting-and-Data-Systems/TI-RADS"
     },
     {
       "title": "Pituitary Society 2023 — Prolactinoma consensus",
@@ -116,10 +128,6 @@
     {
       "title": "ATA — Current guideline directory (2025 differentiated cancer guideline is a separate topic)",
       "url": "https://www.thyroid.org/professionals/ata-professional-guidelines/"
-    },
-    {
-      "title": "ACR — TI-RADS resources",
-      "url": "https://www.acr.org/Clinical-Resources/Reporting-and-Data-Systems/TI-RADS"
     }
   ],
   "case": {
@@ -315,8 +323,61 @@
     }
   ],
   "provenance": {
-    "origin": "MedStudy Hub 3.3",
+    "origin": "MedStudy Hub 3.3 Lote 4: ampliação e conferência editorial das seções indicadas. ",
     "reviewStatus": "independent-review-pending",
-    "acervoConsultado": false
-  }
+    "acervoConsultado": true,
+    "reviewDate": "2026-12-05",
+    "sourceCoverage": [
+      {
+        "title": "Maria Tereza Guerra — Tireoide, fisiologia e avaliação diagnóstica",
+        "url": "https://drive.google.com/file/d/1y4GdmzSV8tR6OoD5cqw1PoqZSXQK0P0J/view",
+        "scope": "Interpretação conjunta de TSH e T4 livre.",
+        "driveFileId": "1y4GdmzSV8tR6OoD5cqw1PoqZSXQK0P0J",
+        "status": "textual-partial"
+      },
+      {
+        "title": "Larissa Montechi — Acromegalia e incidentaloma hipofisário",
+        "url": "https://drive.google.com/file/d/11qm2QsZLK9Nlm4r9dQZOCVvuuyNjLIrK/view",
+        "scope": "Avaliação dos eixos e repercussões por efeito de massa.",
+        "driveFileId": "11qm2QsZLK9Nlm4r9dQZOCVvuuyNjLIrK",
+        "status": "textual-partial"
+      }
+    ],
+    "externalReview": [
+      {
+        "title": "Endocrine Society — reposição hormonal no hipopituitarismo",
+        "url": "https://www.endocrine.org/clinical-practice-guidelines/hormone-replacement-in-hypopituitarism",
+        "scope": "TSH/T4 livre e avaliação adrenal antes da levotiroxina no hipotireoidismo central."
+      },
+      {
+        "title": "Pituitary Society 2025 — incidentaloma hipofisário",
+        "url": "https://www.nature.com/articles/s41574-025-01134-8",
+        "scope": "Avaliação hormonal, impacto visual e seguimento individualizado por tipo de lesão."
+      },
+      {
+        "title": "ACR — TI-RADS",
+        "url": "https://www.acr.org/Clinical-Resources/Reporting-and-Data-Systems/TI-RADS",
+        "scope": "Classificação ultrassonográfica de nódulos e indicação conforme risco e dimensões."
+      }
+    ]
+  },
+  "additionalCases": [
+    {
+      "title": "TSH normal em doença hipofisária",
+      "presentation": "Pessoa com lesão hipofisária conhecida apresenta astenia, T4 livre abaixo da referência e TSH de 1,6 mUI/L. A função adrenal não foi avaliada.",
+      "question": "Qual a prioridade antes da reposição tireoidiana?",
+      "options": [
+        "Excluir hipotireoidismo pelo TSH",
+        "Avaliar o eixo adrenal e considerar hipotireoidismo central",
+        "Iniciar levotiroxina e seguir exclusivamente o TSH",
+        "Solicitar punção de nódulo tireoidiano sem evidência de nódulo"
+      ],
+      "answer": 1,
+      "explanation": "Na doença hipofisária, o TSH pode não subir apesar de T4 livre baixo. Antes de repor hormônio tireoidiano, é necessário considerar insuficiência adrenal e evitar precipitar crise.",
+      "reference": {
+        "title": "Endocrine Society — reposição hormonal no hipopituitarismo",
+        "url": "https://www.endocrine.org/clinical-practice-guidelines/hormone-replacement-in-hypopituitarism"
+      }
+    }
+  ]
 }

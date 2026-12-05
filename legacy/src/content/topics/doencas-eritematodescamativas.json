@@ -60,6 +60,14 @@
     {
       "title": "Atualização de evidências — Dermatologia",
       "html": "<div class='call good'><b>Revisão de fontes — 21/11/2026</b></div><p>A AAD publicou atualização focada em 2025 para dermatite atópica adulta, incluindo evidência sobre tapinarof, roflumilaste, lebrikizumabe e nemolizumabe com terapia tópica concomitante. A disponibilidade, indicação aprovada e acesso no Brasil podem diferir. A AAD informa que nova atualização ampla de dermatite atópica está em desenvolvimento; revalidar antes de adicionar novos agentes.</p>"
+    },
+    {
+      "title": "Morfologia e distribuição antes da prescrição",
+      "html": "<p>Placas bem delimitadas em extensores, couro cabeludo e alterações ungueais favorecem psoríase. Prurido intenso, xerose e padrão flexural favorecem eczema atópico, conforme idade. Em placa anular assimétrica com borda ativa, considere dermatofitose e exame micológico se houver dúvida. Corticoide isolado pode mascarar micose e atrasar o diagnóstico.</p>"
+    },
+    {
+      "title": "Gravidade não é só extensão",
+      "html": "<p>Palmas, plantas, face, genitais e impacto funcional podem tornar relevante doença de pequena área. Na suspeita de psoríase, pergunte sobre rigidez matinal, dor articular e dactilite; isso muda a avaliação. Eritrodermia extensa, pústulas difusas com sintomas sistêmicos ou lesões dolorosas infectadas em pessoa vulnerável pedem atenção urgente.</p>"
     }
   ],
   "drugs": [
@@ -130,12 +138,16 @@
   "notes": "Dose, potência e duração tópica variam com idade, região anatômica, veículo e extensão. Metotrexato, ciclosporina, retinoides, biológicos e JAK são terapias de prescrição especializada, com rastreio e monitorização obrigatórios.",
   "references": [
     {
-      "title": "AAD — Psoriasis clinical guideline",
+      "title": "AAD — diretriz de psoríase",
       "url": "https://www.aad.org/member/clinical-quality/guidelines/psoriasis"
     },
     {
-      "title": "AAD — Atopic dermatitis clinical guideline and 2025 focused update",
+      "title": "AAD — diretriz e atualizações de dermatite atópica",
       "url": "https://www.aad.org/member/clinical-quality/guidelines/atopic-dermatitis"
+    },
+    {
+      "title": "CDC — diagnóstico e tratamento de dermatofitose",
+      "url": "https://www.cdc.gov/ringworm/hcp/clinical-overview/"
     },
     {
       "title": "AAD — Guidelines in development (monitor future releases)",
@@ -335,8 +347,46 @@
     }
   ],
   "provenance": {
-    "origin": "MedStudy Hub 3.3",
+    "origin": "MedStudy Hub 3.3 Lote 6: ampliação e conferência editorial das seções indicadas. Sem trecho dermatológico específico do Drive confirmado.",
     "reviewStatus": "independent-review-pending",
-    "acervoConsultado": false
-  }
+    "acervoConsultado": false,
+    "reviewDate": "2026-12-05",
+    "sourceCoverage": [],
+    "externalReview": [
+      {
+        "title": "AAD — diretriz de psoríase",
+        "url": "https://www.aad.org/member/clinical-quality/guidelines/psoriasis",
+        "scope": "Fenótipo, comorbidades, gravidade e princípios do tratamento da psoríase."
+      },
+      {
+        "title": "AAD — diretriz e atualizações de dermatite atópica",
+        "url": "https://www.aad.org/member/clinical-quality/guidelines/atopic-dermatitis",
+        "scope": "Barreira cutânea e seleção de tratamento tópico/sistêmico."
+      },
+      {
+        "title": "CDC — diagnóstico e tratamento de dermatofitose",
+        "url": "https://www.cdc.gov/ringworm/hcp/clinical-overview/",
+        "scope": "Reconhecimento de apresentações e risco de confusão após uso de corticoide."
+      }
+    ]
+  },
+  "additionalCases": [
+    {
+      "title": "Placa anular após corticoide tópico",
+      "presentation": "Adulto teve expansão de uma placa assimétrica pruriginosa, inicialmente anular, após uso de corticoide tópico sem diagnóstico.",
+      "question": "Qual decisão é mais adequada antes de intensificar o corticoide?",
+      "options": [
+        "Considerar dermatofitose e confirmar quando necessário",
+        "Presumir psoríase apenas pela descamação",
+        "Aumentar o corticoide pois a expansão exclui micose",
+        "Descartar infecção porque não há febre"
+      ],
+      "answer": 0,
+      "explanation": "Dermatofitose pode ser modificada por corticoide e nem sempre tem aspecto clássico após seu uso. Examinar a borda e confirmar conforme a apresentação reduz atraso diagnóstico.",
+      "reference": {
+        "title": "CDC — diagnóstico e tratamento de dermatofitose",
+        "url": "https://www.cdc.gov/ringworm/hcp/clinical-overview/"
+      }
+    }
+  ]
 }

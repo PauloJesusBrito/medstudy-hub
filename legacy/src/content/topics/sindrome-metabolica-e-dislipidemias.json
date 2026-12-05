@@ -60,6 +60,10 @@
     {
       "title": "Atualização de evidências — Dislipidemia",
       "html": "<div class='call good'><b>Revisão de fontes — 21/11/2026</b></div><p>A diretriz multissocietária ACC/AHA 2026 substitui a de colesterol de 2018 e inclui PREVENT-ASCVD em prevenção primária, Lp(a) ao menos uma vez na vida adulta, ApoB seletiva, CAC e metas explícitas de LDL-C/não-HDL. É referência internacional; a decisão no Brasil deve integrar estratificação e recomendações nacionais, disponibilidade e risco absoluto.</p>"
+    },
+    {
+      "title": "A meta acompanha o risco, não o intervalo do laboratório",
+      "html": "<p>Diferencie prevenção primária de doença aterosclerótica estabelecida. LDL-C ≥190 mg/dL em adulto sugere hipercolesterolemia importante: confirme o valor quando necessário, procure causas secundárias e considere história familiar de doença prematura. Na diretriz brasileira, esse nível por si só já muda a estratificação; não neutralize o achado com um escore de curto prazo aparentemente baixo.</p><p>Ao reavaliar resposta, verifique adesão, tolerabilidade, intensidade do tratamento e causa secundária antes de escalar. Use metas da diretriz e do cenário escolhidos, sem misturar automaticamente faixas brasileiras com calculadoras estrangeiras.</p>"
     }
   ],
   "drugs": [
@@ -123,7 +127,11 @@
   "notes": "O esquema é guiado por risco absoluto, LDL basal, doença aterosclerótica, diabetes/DRC e metas. A diretriz ACC/AHA 2026 traz metas específicas; a disponibilidade e o protocolo brasileiro podem diferir.",
   "references": [
     {
-      "title": "ACC/AHA 2026 — Guideline on the Management of Dyslipidemia",
+      "title": "SBC — Diretriz Brasileira de Dislipidemias 2025",
+      "url": "https://doi.org/10.36660/abc.20250640"
+    },
+    {
+      "title": "AHA/ACC 2026 — manejo de dislipidemias",
       "url": "https://professional.heart.org/en/science-news/2026-guideline-on-the-management-of-dyslipidemia"
     },
     {
@@ -328,8 +336,49 @@
     }
   ],
   "provenance": {
-    "origin": "MedStudy Hub 3.3",
+    "origin": "MedStudy Hub 3.3 Lote 4: ampliação e conferência editorial das seções indicadas. ",
     "reviewStatus": "independent-review-pending",
-    "acervoConsultado": false
-  }
+    "acervoConsultado": true,
+    "reviewDate": "2026-12-05",
+    "sourceCoverage": [
+      {
+        "title": "Paulo Dalto — Dislipidemia e estratificação de risco cardiovascular",
+        "url": "https://drive.google.com/file/d/1Hw-4_2laQvsLVUOxchrT4fL86v7TdWYk/view",
+        "scope": "Seções de estratificação e metas; limiares confrontados com a diretriz brasileira de 2025.",
+        "driveFileId": "1Hw-4_2laQvsLVUOxchrT4fL86v7TdWYk",
+        "status": "textual-partial"
+      }
+    ],
+    "externalReview": [
+      {
+        "title": "SBC — Diretriz Brasileira de Dislipidemias 2025",
+        "url": "https://doi.org/10.36660/abc.20250640",
+        "scope": "Estratificação brasileira, LDL muito elevado e intensificação conforme risco."
+      },
+      {
+        "title": "AHA/ACC 2026 — manejo de dislipidemias",
+        "url": "https://professional.heart.org/en/science-news/2026-guideline-on-the-management-of-dyslipidemia",
+        "scope": "Referência internacional: avaliação de risco, marcadores selecionados e prevenção."
+      }
+    ]
+  },
+  "additionalCases": [
+    {
+      "title": "LDL elevado com escore baixo em adulto jovem",
+      "presentation": "Adulto de 36 anos tem LDL-C persistente de 204 mg/dL e relata infarto paterno aos 43 anos. Um cálculo de dez anos parece baixo.",
+      "question": "Qual interpretação orienta a avaliação?",
+      "options": [
+        "O cálculo baixo permite ignorar o LDL",
+        "O LDL muito elevado e a história familiar exigem investigação e manejo pelo risco próprio",
+        "O valor diagnostica, sozinho, uma variante genética específica",
+        "Só investigar após cinco anos"
+      ],
+      "answer": 1,
+      "explanation": "O risco em dez anos pode parecer baixo pela idade. LDL muito elevado e história de doença prematura pedem avaliação de causas secundárias e de possível hipercolesterolemia familiar.",
+      "reference": {
+        "title": "SBC — Diretriz Brasileira de Dislipidemias 2025",
+        "url": "https://doi.org/10.36660/abc.20250640"
+      }
+    }
+  ]
 }

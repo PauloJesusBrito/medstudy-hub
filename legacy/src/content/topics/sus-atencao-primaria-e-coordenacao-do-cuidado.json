@@ -56,11 +56,27 @@
     {
       "title": "Aplicação clínica",
       "html": "<p>A referência a especialistas não encerra responsabilidade da APS. Compartilhar informações, acompanhar adesão e resultados, reconciliar medicações e garantir retorno. Prevenção deve ser orientada por risco e evidências, evitando rastreamentos sem indicação.</p>"
+    },
+    {
+      "title": "Encaminhamento responsável em circuito fechado",
+      "html": "<p>A unidade de referência mantém o vínculo após o encaminhamento. Registre a pergunta clínica, justificativa, urgência, achados, exames e tratamento já iniciado. Nos retornos, confira o parecer, reconcilie medicações, combine responsabilidades e estabeleça prazo para reavaliar. Se a consulta não ocorrer, busque a barreira e revise a prioridade; não trate a fila como transferência de responsabilidade.</p>"
+    },
+    {
+      "title": "Atributos da APS vistos na prática",
+      "html": "<p>Primeiro contato é acesso preferencial; longitudinalidade é vínculo ao longo do tempo; integralidade é resposta ao conjunto de necessidades; coordenação integra informação e decisões entre serviços. A visita domiciliar e o planejamento territorial são meios para reduzir barreiras e acompanhar necessidades, e não critérios para limitar o acesso de uma pessoa em situação de urgência.</p>"
     }
   ],
   "drugs": [],
   "notes": "Material educacional. Esquemas ilustrativos em adultos quando aplicáveis, salvo indicação explícita. Conferir diretriz integral, bula e protocolo local. Revisão clínica independente pendente.",
   "references": [
+    {
+      "title": "Ministério da Saúde — PNAB na Portaria de Consolidação nº 2/2017",
+      "url": "https://bvsms.saude.gov.br/bvs/saudelegis/gm/2017/prc0002_03_10_2017.html"
+    },
+    {
+      "title": "Ministério do Planejamento — Política Nacional de Atenção Primária",
+      "url": "https://www.gov.br/planejamento/pt-br/assuntos/avaliacao-de-politicas-publicas/conselho-de-monitoramento-e-avaliacao-de-politicas-publicas-cmap/avaliacoes/politica-nacional-de-atencao-primaria-atencao-basica-pnab"
+    },
     {
       "title": "Ministério da Saúde — SUS e Atenção Primária",
       "url": "https://www.gov.br/saude/pt-br/composicao/saps/atencao-primaria"
@@ -201,8 +217,49 @@
     }
   ],
   "provenance": {
-    "origin": "MedStudy Hub 3.3",
+    "origin": "MedStudy Hub 3.3 Lote 6: ampliação e conferência editorial das seções indicadas. ",
     "reviewStatus": "independent-review-pending",
-    "acervoConsultado": false
-  }
+    "acervoConsultado": true,
+    "reviewDate": "2026-12-05",
+    "sourceCoverage": [
+      {
+        "title": "Camilo Ramos — Atenção primária à saúde",
+        "url": "https://drive.google.com/file/d/1PFoV0xz0vpucQ8zfpopzqG_ZtkMgbSx9/view",
+        "scope": "Trechos sobre atributos de Starfield, longitudinalidade e coordenação.",
+        "driveFileId": "1PFoV0xz0vpucQ8zfpopzqG_ZtkMgbSx9",
+        "status": "textual-partial"
+      }
+    ],
+    "externalReview": [
+      {
+        "title": "Ministério da Saúde — PNAB na Portaria de Consolidação nº 2/2017",
+        "url": "https://bvsms.saude.gov.br/bvs/saudelegis/gm/2017/prc0002_03_10_2017.html",
+        "scope": "Anexo XXII, princípios e diretrizes da APS, organização da rede e coordenação do cuidado."
+      },
+      {
+        "title": "Ministério do Planejamento — Política Nacional de Atenção Primária",
+        "url": "https://www.gov.br/planejamento/pt-br/assuntos/avaliacao-de-politicas-publicas/conselho-de-monitoramento-e-avaliacao-de-politicas-publicas-cmap/avaliacoes/politica-nacional-de-atencao-primaria-atencao-basica-pnab",
+        "scope": "Contexto institucional e referência ao texto vigente consolidado."
+      }
+    ]
+  },
+  "additionalCases": [
+    {
+      "title": "Seguimento após alta especializada",
+      "presentation": "Pessoa com múltiplas comorbidades volta à UBS após alta hospitalar com receita nova que duplica dois medicamentos da lista habitual. A consulta especializada ainda não está marcada.",
+      "question": "Qual ação representa coordenação do cuidado?",
+      "options": [
+        "Suspender o seguimento da UBS",
+        "Conciliar prescrições, documentar plano e acompanhar o encaminhamento",
+        "Apenas renovar as duas receitas, sem verificar",
+        "Esperar a consulta especializada para revisar qualquer risco"
+      ],
+      "answer": 1,
+      "explanation": "Coordenação implica integrar informações, resolver inconsistências, manter responsabilidade longitudinal e combinar o próximo passo, não apenas encaminhar.",
+      "reference": {
+        "title": "Ministério da Saúde — PNAB na Portaria de Consolidação nº 2/2017",
+        "url": "https://bvsms.saude.gov.br/bvs/saudelegis/gm/2017/prc0002_03_10_2017.html"
+      }
+    }
+  ]
 }

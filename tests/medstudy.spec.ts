@@ -193,3 +193,44 @@ test('lote 3: febre na criança fica disponível sem conexão', async ({ page, c
     .getByRole('button', { name: 'Estudar teoria' }).click();
   await expect(page.getByText('Febre em lactente de 19 dias', { exact: true })).toBeVisible();
 });
+
+test('o ciclo editorial abre todos os casos novos e registra as fontes oficiais', async ({ page }) => {
+  const cases = [
+    ['diabetes-mellitus', 'Jejum e HbA1c discordantes', 2],
+    ['doencas-da-hipofise-e-da-tireoide', 'TSH normal em doença hipofisária', 1],
+    ['doencas-tubulointersticiais-e-glomerulares', 'Creatinina em rápida ascensão e hemoptise', 2],
+    ['sindrome-metabolica-e-dislipidemias', 'LDL elevado com escore baixo em adulto jovem', 1],
+    ['cirrose-e-complicacoes', 'Confusão e ascite sem febre', 0],
+    ['hiv-e-criptococose', 'Cefaleia e visão turva durante a indução', 0],
+    ['tuberculose', 'Contato sintomático com teste de infecção positivo', 1],
+    ['dengue-zika-chikungunya-e-febre-amarela', 'Dor abdominal após a febre baixar', 1],
+    ['infeccao-do-trato-urinario-e-nefrolitiase', 'Febre com cálculo obstrutivo', 2],
+    ['doencas-do-pericardio-miocardites-e-endocardites', 'Prótese valvar e ecocardiograma inicial negativo', 1],
+    ['trombose-venosa-profunda-e-tromboembolismo-pulmonar', 'D-dímero positivo não fecha TEP', 2],
+    ['doencas-eritematodescamativas', 'Placa anular após corticoide tópico', 0],
+    ['sus-atencao-primaria-e-coordenacao-do-cuidado', 'Seguimento após alta especializada', 1],
+  ] as const;
+  for (const [slug, title, answer] of cases) {
+    expect((await page.goto(`/biblioteca/${slug}`))?.status()).toBe(200);
+    const item = page.locator('#casos article').filter({ hasText: title });
+    await expect(item.getByRole('radio')).toHaveCount(4);
+    await item.getByRole('radio').nth(answer).check();
+    await item.getByRole('button', { name: 'Analisar decisão' }).click();
+    await expect(item.getByRole('status')).toContainText('Decisão adequada');
+    await page.getByRole('link', { name: 'Consultar revisão científica' }).click();
+    await expect(page.getByRole('heading', { name: 'Fontes de confronto editorial' })).toBeVisible();
+  }
+});
+
+test('o pacote portátil final abre o novo caso de cirrose sem conexão', async ({ page, context }) => {
+  await context.route(/^https?:\/\//, route => route.abort());
+  await page.goto(new URL('../src/generated/portable.html', import.meta.url).href);
+  await page.getByRole('button', { name: 'Explorar áreas de estudo' }).click();
+  await page.locator('article').filter({ has: page.getByRole('heading', { name: 'Clínica Médica', exact: true }) })
+    .getByRole('button', { name: 'Ver especialidades' }).click();
+  await page.locator('article').filter({ has: page.getByRole('heading', { name: 'Gastroenterologia', exact: true }) })
+    .getByRole('button', { name: 'Ver capítulos e materiais' }).click();
+  await page.locator('article').filter({ has: page.getByRole('heading', { name: /^Cirrose/ }) })
+    .getByRole('button', { name: 'Estudar teoria' }).click();
+  await expect(page.getByText('Confusão e ascite sem febre', { exact: true })).toBeVisible();
+});
