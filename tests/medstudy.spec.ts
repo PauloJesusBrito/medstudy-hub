@@ -36,7 +36,8 @@ test('fluxo do estudante com correção pela API e progresso acessível nas duas
   await expect(page.getByText('Questão 2 de 50')).toBeVisible();
   await page.getByRole('link', { name: 'Painel', exact: true }).click();
   await page.getByRole('link', { name: 'Abrir caderno anterior' }).click();
-  await expect(page).toHaveURL(/caderno\.html$/);
+  await expect(page).toHaveURL(/\/caderno(?:\.html)?$/);
+  await expect(page.getByRole('heading', { name: 'Central de estudos' })).toBeVisible();
   expect(await page.evaluate(() => JSON.parse(localStorage.getItem('msh_v4_stable_state')!).msh_attempts_3))
     .toHaveLength(1);
   await page.goto('/');
