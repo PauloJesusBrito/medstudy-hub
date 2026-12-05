@@ -1,0 +1,163 @@
+{
+  "schemaVersion": 1,
+  "id": "displasia-do-desenvolvimento-do-quadril",
+  "legacyIndex": null,
+  "area": "Ortopedia e Traumatologia",
+  "specialty": "Ortopedia pediátrica",
+  "title": "Displasia do desenvolvimento do quadril",
+  "subtitle": "Vigilância clínica, ultrassom seletivo e encaminhamento da instabilidade",
+  "summary": [
+    [
+      "O que procurar",
+      "Displasia é um espectro: alteração acetabular, instabilidade, subluxação ou luxação. Identifique história de apresentação pélvica, familiares com displasia e instabilidade previamente observada. Um exame neonatal normal não encerra a vigilância clínica durante a puericultura."
+    ],
+    [
+      "Exame físico muda com a idade",
+      "No lactente pequeno, a manobra suave de Ortolani detecta a redução de quadril luxado, enquanto Barlow identifica a possibilidade de deslocar um quadril instável. Clique inespecífico de partes moles não equivale ao ressalto de redução. Depois dos primeiros meses, avalie limitação ou assimetria da abdução e diferença aparente de comprimento."
+    ],
+    [
+      "Seleção da imagem",
+      "Não se recomenda ultrassom universal de rotina na estratégia AAOS/AAP. Com exame normal e risco relevante, programe imagem seletiva: ultrassom por volta de seis semanas é opção frequente; radiografia anteroposterior pode ser alternativa a partir de cerca de quatro meses, segundo protocolo e disponibilidade. A interpretação precisa considerar idade e experiência do examinador."
+    ],
+    [
+      "Encaminhar sem esperar o exame",
+      "Ortolani positivo ou quadril clinicamente luxado justificam avaliação ortopédica pediátrica oportuna. Não condicione o encaminhamento a um ultrassom ambulatorial tardio. Achados leves e estáveis podem demandar vigilância especializada em vez de órtese imediata; a decisão depende da estabilidade e evolução."
+    ],
+    [
+      "Acompanhamento",
+      "Quando há indicação, o tratamento depende da idade e da possibilidade de reduzir o quadril e mantê-lo centrado. Órteses, como o suspensório de Pavlik, exigem indicação especializada e monitorização clínica e por imagem. Oriente retorno, documente encaminhamento e não use fraldas duplas como substituto da avaliação."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "O que procurar",
+      "html": "<p>Displasia é um espectro: alteração acetabular, instabilidade, subluxação ou luxação. Identifique história de apresentação pélvica, familiares com displasia e instabilidade previamente observada. Um exame neonatal normal não encerra a vigilância clínica durante a puericultura.</p>"
+    },
+    {
+      "title": "Exame físico muda com a idade",
+      "html": "<p>No lactente pequeno, a manobra suave de Ortolani detecta a redução de quadril luxado, enquanto Barlow identifica a possibilidade de deslocar um quadril instável. Clique inespecífico de partes moles não equivale ao ressalto de redução. Depois dos primeiros meses, avalie limitação ou assimetria da abdução e diferença aparente de comprimento.</p>"
+    },
+    {
+      "title": "Seleção da imagem",
+      "html": "<p>Não se recomenda ultrassom universal de rotina na estratégia AAOS/AAP. Com exame normal e risco relevante, programe imagem seletiva: ultrassom por volta de seis semanas é opção frequente; radiografia anteroposterior pode ser alternativa a partir de cerca de quatro meses, segundo protocolo e disponibilidade. A interpretação precisa considerar idade e experiência do examinador.</p>"
+    },
+    {
+      "title": "Encaminhar sem esperar o exame",
+      "html": "<p>Ortolani positivo ou quadril clinicamente luxado justificam avaliação ortopédica pediátrica oportuna. Não condicione o encaminhamento a um ultrassom ambulatorial tardio. Achados leves e estáveis podem demandar vigilância especializada em vez de órtese imediata; a decisão depende da estabilidade e evolução.</p>"
+    },
+    {
+      "title": "Acompanhamento",
+      "html": "<p>Quando há indicação, o tratamento depende da idade e da possibilidade de reduzir o quadril e mantê-lo centrado. Órteses, como o suspensório de Pavlik, exigem indicação especializada e monitorização clínica e por imagem. Oriente retorno, documente encaminhamento e não use fraldas duplas como substituto da avaliação.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material de estudo. Aplique a diretriz e o protocolo institucional à situação clínica; revisão clínica independente ainda pendente.",
+  "references": [
+    {
+      "title": "AAOS 2022 — Displasia do quadril até seis meses",
+      "url": "https://www.aaos.org/quality/quality-programs/pediatric-developmental-dysplasia-of-the-hip"
+    },
+    {
+      "title": "AAP — Evaluation and Referral for Developmental Dysplasia of the Hip in Infants",
+      "url": "https://publications.aap.org/pediatrics/article/138/6/e20163107/52541"
+    },
+    {
+      "title": "David Nordon — Quadril Pediátrico, resumo (2023)",
+      "url": "https://drive.google.com/file/d/1fu6PmewzXY_XncecS1hOQn-5u0OuGiYX/view"
+    }
+  ],
+  "case": {
+    "title": "Ressalto no exame neonatal",
+    "presentation": "Recém-nascido de 11 dias tem ressalto inequívoco de redução do quadril esquerdo à manobra de Ortolani.",
+    "question": "Qual é o próximo passo?",
+    "options": [
+      "Aguardar a marcha",
+      "Orientar fraldas duplas sem outro cuidado",
+      "Encaminhar para ortopedia pediátrica sem atrasar por exame eletivo",
+      "Dar alta do acompanhamento se não houver dor"
+    ],
+    "answer": 2,
+    "explanation": "Ortolani positivo indica instabilidade importante com redução do quadril no exame; encaminhe cedo, sem exigir imagem prévia para acesso ao especialista.",
+    "reference": {
+      "title": "AAOS 2022 — Displasia do quadril até seis meses",
+      "url": "https://www.aaos.org/quality/quality-programs/pediatric-developmental-dysplasia-of-the-hip"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "displasia-do-desenvolvimento-do-quadril:f001",
+      "question": "Qual diferença entre Ortolani e Barlow?",
+      "answer": "Ortolani identifica redução de quadril luxado; Barlow identifica um quadril que pode ser deslocado."
+    },
+    {
+      "id": "displasia-do-desenvolvimento-do-quadril:f002",
+      "question": "História de apresentação pélvica com exame normal muda o plano?",
+      "answer": "Sim: mantenha vigilância clínica e programe imagem seletiva conforme idade e protocolo."
+    }
+  ],
+  "questions": [
+    {
+      "id": "displasia-do-desenvolvimento-do-quadril:q001",
+      "stem": "Uma lactente de seis semanas, nascida a termo após apresentação pélvica no terceiro trimestre, retorna à puericultura. Os quadris têm abdução simétrica, sem ressalto nas manobras e sem diferença aparente de comprimento. A família pergunta se o exame físico normal dispensa qualquer imagem ou seguimento específico.\n\nQual é a conduta mais apropriada?",
+      "options": [
+        "Solicitar radiografia imediata como primeira escolha para todas as crianças de seis semanas.",
+        "Manter vigilância clínica e programar ultrassom seletivo agora, considerando a apresentação pélvica.",
+        "Não programar imagem porque um exame normal elimina o risco associado à apresentação pélvica.",
+        "Iniciar suspensório de Pavlik preventivamente, sem confirmação ou avaliação especializada."
+      ],
+      "answer": 1,
+      "explanation": "A apresentação pélvica mantém indicação de imagem seletiva, mesmo com exame normal. Aos seis meses a estratégia poderá ser diferente.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Uma lactente de seis semanas, nascida a termo após apresentação pélvica no terceiro trimestre, retorna à puericultura. Os quadris têm abdução simétrica, sem ressalto nas manobras e sem diferença aparente de comprimento. A família pergunta se o exame físico normal dispensa qualquer imagem ou seguimento específico.\n\nQual é a conduta mais apropriada?",
+        "options": [
+          "Solicitar radiografia imediata como primeira escolha para todas as crianças de seis semanas.",
+          "Manter vigilância clínica e programar ultrassom seletivo agora, considerando a apresentação pélvica.",
+          "Não programar imagem porque um exame normal elimina o risco associado à apresentação pélvica.",
+          "Iniciar suspensório de Pavlik preventivamente, sem confirmação ou avaliação especializada."
+        ],
+        "answer": 1,
+        "why": [
+          "Nessa idade, ultrassom é mais apropriado para avaliação seletiva das estruturas ainda cartilaginosas; radiografia ganha utilidade mais adiante.",
+          "A apresentação pélvica mantém indicação de imagem seletiva, mesmo com exame normal. Aos seis meses a estratégia poderá ser diferente.",
+          "O exame normal reduz suspeita de instabilidade naquele momento, mas não elimina displasia e não anula o fator de risco.",
+          "Não se usa órtese preventiva em todo lactente de risco com exame normal; o tratamento exige indicação e seguimento especializado."
+        ],
+        "key": "Exame clínico normal não cancela imagem seletiva quando há apresentação pélvica ou outro risco relevante.",
+        "ref": "AAOS 2022 — Displasia do quadril até seis meses",
+        "url": "https://www.aaos.org/quality/quality-programs/pediatric-developmental-dysplasia-of-the-hip",
+        "checkedOn": "2026-12-05",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese original guiada por leitura de material do acervo da área, conferida com fontes externas.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-05",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "AAOS 2022 — Displasia do quadril até seis meses",
+        "url": "https://www.aaos.org/quality/quality-programs/pediatric-developmental-dysplasia-of-the-hip",
+        "scope": "Rastreio por exame, imagem seletiva e papel da vigilância."
+      },
+      {
+        "title": "AAP — Evaluation and Referral for Developmental Dysplasia of the Hip in Infants",
+        "url": "https://publications.aap.org/pediatrics/article/138/6/e20163107/52541",
+        "scope": "Exame seriado, encaminhamento e modalidade de imagem por faixa etária."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "David Nordon — Quadril Pediátrico, resumo (2023)",
+        "url": "https://drive.google.com/file/d/1fu6PmewzXY_XncecS1hOQn-5u0OuGiYX/view",
+        "scope": "Seção 2: fatores de risco, exame por idade, instabilidade e escolha da imagem. Fluxos e indicações de rastreio conferidos com AAOS e AAP.",
+        "driveFileId": "1fu6PmewzXY_XncecS1hOQn-5u0OuGiYX",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}

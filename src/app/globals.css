@@ -97,9 +97,9 @@ select { appearance: auto; }
 .result-count { color: var(--muted); font-size: .875rem; margin: .6rem 0 1rem; }
 .chapter-grid { @apply grid list-none; grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr)); gap: 1rem; }
 .chapter-card { @apply flex flex-col; min-width: 0; min-height: 13.5rem; padding: 1.25rem; background: var(--surface); border: 1px solid var(--line); border-radius: .55rem; }
-.chapter-card h2 { font-size: 1.48rem; margin-bottom: .55rem; }
-.chapter-card h2 a { text-decoration: none; }
-.chapter-card h2 a:hover { text-decoration: underline; }
+.chapter-card :is(h2,h3) { font-size: 1.48rem; margin-bottom: .55rem; }
+.chapter-card :is(h2,h3) a { text-decoration: none; }
+.chapter-card :is(h2,h3) a:hover { text-decoration: underline; }
 .chapter-card p:not(.eyebrow) { color: var(--muted); font-size: .9rem; }
 .chapter-meta { @apply flex flex-wrap justify-between; gap: .4rem; font-size: .8rem; color: var(--muted); margin-top: auto; padding-top: .85rem; }
 .back-link { display: inline-block; margin-block: .2rem .8rem; font-size: .92rem; font-weight: 650; }

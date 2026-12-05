@@ -1,4 +1,7 @@
+import { readFileSync } from 'node:fs';
 import { expect, test } from '@playwright/test';
+
+const chapterCount = JSON.parse(readFileSync(new URL('../legacy/src/content/catalog.json', import.meta.url), 'utf8')).order.length;
 
 test('resgata a última leitura e continua um treino web após sair', async ({ page }) => {
   await page.goto('/');
@@ -8,7 +11,7 @@ test('resgata a última leitura e continua um treino web após sair', async ({ p
   await expect(page.getByRole('checkbox', { name: 'Marcar como estudado' })).toBeEnabled();
   await page.getByRole('link', { name: 'Painel', exact: true }).click();
   await expect(page.getByRole('complementary', { name: 'Último capítulo aberto' })).toContainText(/sepse/i);
-  await expect(page.getByRole('region', { name: 'Seu progresso neste navegador' })).toContainText('0/46');
+  await expect(page.getByRole('region', { name: 'Seu progresso neste navegador' })).toContainText(`0/${chapterCount}`);
   await page.goto('/pratica?tema=sepse-e-choque-septico&formato=casos');
   await page.getByRole('button', { name: 'Iniciar treino' }).click();
   await page.getByRole('radio').first().check();

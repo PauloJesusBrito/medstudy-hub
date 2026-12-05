@@ -1,0 +1,154 @@
+{
+  "schemaVersion": 1,
+  "id": "ictericia-neonatal",
+  "legacyIndex": null,
+  "area": "Pediatria",
+  "specialty": "Pediatria geral",
+  "title": "Icterícia neonatal",
+  "subtitle": "Icterícia precoce, limiares por idade em horas, fototerapia e investigação de colestase",
+  "summary": [
+    [
+      "Primeiras perguntas à beira do leito",
+      "Comece pela idade gestacional e pelas horas exatas desde o nascimento. Registre quando o amarelecimento foi percebido, como está a alimentação, a perda de peso, a diurese e a coloração de fezes e urina. A icterícia nas primeiras 24 horas exige medida objetiva imediata e investigação guiada pelo resultado; não espere a alta."
+    ],
+    [
+      "Bilirrubina indireta: interpretação",
+      "A bilirrubina transcutânea ajuda a triagem, mas a sérica total determina fototerapia e escalonamento. Na AAP, confirme por coleta sérica se a transcutânea é ≥15 mg/dL ou se alcança, ultrapassa ou fica a até 3 mg/dL do limiar de fototerapia. Velocidade de subida, DAT quando indicado, história de hemólise ou deficiência de G6PD e estado clínico ajudam a orientar a investigação."
+    ],
+    [
+      "Escolha da curva e conduta",
+      "Para recém-nascidos com 35 semanas ou mais, selecione pelo tempo em horas, idade gestacional e fatores de neurotoxicidade pertinentes à curva, como hemólise, sepse, instabilidade recente ou albumina baixa. Não subtraia a fração direta da bilirrubina total para aplicar as curvas. Os nomogramas da AAP não se aplicam diretamente aos menores de 35 semanas."
+    ],
+    [
+      "Tratamento e seguimento",
+      "Use fototerapia intensiva quando a bilirrubina sérica atinge o limiar adequado. Valor a 2 mg/dL do limiar de exsanguineotransfusão exige escalonamento urgente em unidade capacitada, não uma nova avaliação de rotina. Antes da alta, planeje seguimento considerando a distância ao limiar de fototerapia, alimentação, peso e possibilidade real de retorno."
+    ],
+    [
+      "Quando pensar em colestase",
+      "Acolia, colúria ou hepatomegalia mudam o raciocínio: solicite bilirrubina fracionada e avalie colestase prontamente. Não atribua fezes claras persistentes ao leite materno. Ensine a família a reconhecer fezes anormalmente claras e a procurar atendimento."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Primeiras perguntas à beira do leito",
+      "html": "<p>Comece pela idade gestacional e pelas horas exatas desde o nascimento. Registre quando o amarelecimento foi percebido, como está a alimentação, a perda de peso, a diurese e a coloração de fezes e urina. A icterícia nas primeiras 24 horas exige medida objetiva imediata e investigação guiada pelo resultado; não espere a alta.</p>"
+    },
+    {
+      "title": "Bilirrubina indireta: interpretação",
+      "html": "<p>A bilirrubina transcutânea ajuda a triagem, mas a sérica total determina fototerapia e escalonamento. Na AAP, confirme por coleta sérica se a transcutânea é ≥15 mg/dL ou se alcança, ultrapassa ou fica a até 3 mg/dL do limiar de fototerapia. Velocidade de subida, DAT quando indicado, história de hemólise ou deficiência de G6PD e estado clínico ajudam a orientar a investigação.</p>"
+    },
+    {
+      "title": "Escolha da curva e conduta",
+      "html": "<p>Para recém-nascidos com 35 semanas ou mais, selecione pelo tempo em horas, idade gestacional e fatores de neurotoxicidade pertinentes à curva, como hemólise, sepse, instabilidade recente ou albumina baixa. Não subtraia a fração direta da bilirrubina total para aplicar as curvas. Os nomogramas da AAP não se aplicam diretamente aos menores de 35 semanas.</p>"
+    },
+    {
+      "title": "Tratamento e seguimento",
+      "html": "<p>Use fototerapia intensiva quando a bilirrubina sérica atinge o limiar adequado. Valor a 2 mg/dL do limiar de exsanguineotransfusão exige escalonamento urgente em unidade capacitada, não uma nova avaliação de rotina. Antes da alta, planeje seguimento considerando a distância ao limiar de fototerapia, alimentação, peso e possibilidade real de retorno.</p>"
+    },
+    {
+      "title": "Quando pensar em colestase",
+      "html": "<p>Acolia, colúria ou hepatomegalia mudam o raciocínio: solicite bilirrubina fracionada e avalie colestase prontamente. Não atribua fezes claras persistentes ao leite materno. Ensine a família a reconhecer fezes anormalmente claras e a procurar atendimento.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material de estudo. Aplique a diretriz e o protocolo institucional à situação clínica; revisão clínica independente ainda pendente.",
+  "references": [
+    {
+      "title": "AAP 2022 — Hiperbilirrubinemia em recém-nascidos ≥35 semanas",
+      "url": "https://doi.org/10.1542/peds.2022-058859"
+    },
+    {
+      "title": "Helena Schetinger — Icterícia e Sepse Neonatal, resumo (2025)",
+      "url": "https://drive.google.com/file/d/1GK5U6BGGiuu3MzqXQuubaSTkj8IB3P63/view"
+    }
+  ],
+  "case": {
+    "title": "Fezes claras após a alta",
+    "presentation": "Lactente de 20 dias com icterícia persistente, urina escura e fezes muito claras, sem febre.",
+    "question": "Qual é a prioridade?",
+    "options": [
+      "Rever apenas em um mês",
+      "Dosar bilirrubinas fracionadas e encaminhar para investigação de colestase",
+      "Suspender aleitamento como teste único",
+      "Iniciar fototerapia pela cor"
+    ],
+    "answer": 1,
+    "explanation": "Acolia e colúria sugerem colestase. Não espere resolução espontânea, pois diagnósticos como atresia biliar exigem abordagem precoce.",
+    "reference": {
+      "title": "AAP 2022 — Hiperbilirrubinemia em recém-nascidos ≥35 semanas",
+      "url": "https://doi.org/10.1542/peds.2022-058859"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "ictericia-neonatal:f001",
+      "question": "Qual dado temporal não pode faltar ao interpretar a bilirrubina?",
+      "answer": "Idade pós-natal em horas, além da idade gestacional e dos fatores de neurotoxicidade."
+    },
+    {
+      "id": "ictericia-neonatal:f002",
+      "question": "Fezes acólicas mudam a hipótese para quê?",
+      "answer": "Colestase; investigar bilirrubina direta e causas como atresia biliar sem demora."
+    }
+  ],
+  "questions": [
+    {
+      "id": "ictericia-neonatal:q001",
+      "stem": "Na maternidade, um recém-nascido de 38 semanas apresenta amarelecimento de face e tronco com 17 horas de vida. Está ativo, mama ao seio e não tem febre. A mãe pergunta se é seguro aguardar até o retorno da primeira semana porque o irmão também ficou amarelo.\n\nQual é a próxima medida mais apropriada?",
+      "options": [
+        "Aguardar consulta de rotina se o recém-nascido continuar mamando.",
+        "Medir bilirrubina prontamente e definir investigação e conduta pelo resultado e idade em horas.",
+        "Iniciar fototerapia por estimativa visual, sem dosar bilirrubina.",
+        "Solicitar apenas bilirrubina direta após a primeira semana."
+      ],
+      "answer": 1,
+      "explanation": "O início com 17 horas exige quantificar bilirrubina agora e interpretar o valor pela idade gestacional, pelas horas e pelos riscos associados.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Na maternidade, um recém-nascido de 38 semanas apresenta amarelecimento de face e tronco com 17 horas de vida. Está ativo, mama ao seio e não tem febre. A mãe pergunta se é seguro aguardar até o retorno da primeira semana porque o irmão também ficou amarelo.\n\nQual é a próxima medida mais apropriada?",
+        "options": [
+          "Aguardar consulta de rotina se o recém-nascido continuar mamando.",
+          "Medir bilirrubina prontamente e definir investigação e conduta pelo resultado e idade em horas.",
+          "Iniciar fototerapia por estimativa visual, sem dosar bilirrubina.",
+          "Solicitar apenas bilirrubina direta após a primeira semana."
+        ],
+        "answer": 1,
+        "why": [
+          "Icterícia antes de 24 horas pode ser a primeira pista de hemólise, mesmo em criança que aparenta estar bem.",
+          "O início com 17 horas exige quantificar bilirrubina agora e interpretar o valor pela idade gestacional, pelas horas e pelos riscos associados.",
+          "A impressão visual não determina o limiar terapêutico e pode subestimar concentrações relevantes, por isso não substitui medição objetiva.",
+          "A fração direta tem papel quando há suspeita de colestase, mas não resolve sozinha a avaliação urgente de icterícia precoce."
+        ],
+        "key": "Icterícia antes de 24 horas não deve ser simplesmente observada até a consulta de rotina.",
+        "ref": "AAP 2022 — Hiperbilirrubinemia em recém-nascidos ≥35 semanas",
+        "url": "https://doi.org/10.1542/peds.2022-058859",
+        "checkedOn": "2026-12-05",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese original guiada por leitura de material do acervo da área, conferida com fontes externas.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-05",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "AAP 2022 — Hiperbilirrubinemia em recém-nascidos ≥35 semanas",
+        "url": "https://doi.org/10.1542/peds.2022-058859",
+        "scope": "Medição objetiva, curvas de tratamento, risco e seguimento."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Helena Schetinger — Icterícia e Sepse Neonatal, resumo (2025)",
+        "url": "https://drive.google.com/file/d/1GK5U6BGGiuu3MzqXQuubaSTkj8IB3P63/view",
+        "scope": "Seções 1.1–1.6 do material: diferenciação entre icterícia fisiológica, hemólise, tratamento e colestase; não se incorporou o conteúdo de sepse nem as questões do PDF.",
+        "driveFileId": "1GK5U6BGGiuu3MzqXQuubaSTkj8IB3P63",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}
