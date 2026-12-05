@@ -153,3 +153,4 @@ function openPortableRoute(){
   library();
 }
 openPortableRoute();
+document.getElementById('offlineStartup')?.remove();

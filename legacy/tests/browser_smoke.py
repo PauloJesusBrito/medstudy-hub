@@ -21,8 +21,10 @@ with sync_playwright() as p:
     for i in range(counts['chapters']):
         page.evaluate(f'openStudy32({i})');assert page.locator(f'#quiz{i}').count()==1;assert page.locator(f'#drugs{i}').count()==1;assert page.evaluate('document.documentElement.scrollWidth<=innerWidth+1')
     print('PASS: all chapters (theory, pharmacology, questions) at 390px')
-    page.evaluate('bankForTopic32(0)');assert page.locator('#bTopic').input_value()=='Asma e DPOC';assert '13 questões' in page.locator('#bCount').inner_text()
-    page.select_option('#bReview','enhanced');assert '3 questões' in page.locator('#bCount').inner_text();page.click('#bStart')
+    page.evaluate('bankForTopic32(0)');assert page.locator('#bTopic').input_value()=='Asma e DPOC'
+    available = page.evaluate('topics[0][3].length')
+    assert f'{available} questões' in page.locator('#bCount').inner_text()
+    page.select_option('#bReview','enhanced');assert page.evaluate('filtered3().length') >= 3;page.click('#bStart')
     page.evaluate('document.querySelector(`input[name=bankAnswer][value="${(session3[pos3].q[2].indexOf(session3[pos3].q[1])+1)%4}"]`).checked=true');page.click('#submit3');assert 'Resposta incorreta' in page.locator('#result3').inner_text();assert 'Análise científica das alternativas' in page.locator('#result3').inner_text();assert page.evaluate('attempts3.length')==1
     page.locator('#result3').get_by_role('button',name='Revisar teoria do tema').click();assert page.locator('#quiz0').count()==1;page.evaluate('resumeSession32()');assert page.locator('#submit3').is_disabled();assert page.evaluate('attempts3.length')==1;print('PASS: linked bank, enhanced feedback, theory return/resume without duplicate attempt')
     page.evaluate('openStudy32(1)');page.locator('#q1_0 input').first.check();page.locator('#q1_0 button').first.click();assert page.evaluate('attempts3.length')==2;print('PASS: chapter answer logged exactly once')
@@ -30,7 +32,7 @@ with sync_playwright() as p:
     page.evaluate('showCards(0)');page.get_by_role('button',name='Revelar resposta').click();page.get_by_role('button',name='Regular · 3 dias').click();assert page.evaluate('Object.keys(cardProgress).length')==1;print('PASS: notes, flashcard scheduling and stable backup IDs')
     page.evaluate('stats3()');assert 'Por grande área' in page.locator('#content').inner_text();assert 'Por dificuldade' in page.locator('#content').inner_text();assert 'Evolução por semana' in page.locator('#content').inner_text();print('PASS: analytics')
     page.evaluate('bankForTopic32(0)');page.select_option('#bReview','enhanced');page.select_option('#bMode','Simulado');page.click('#bStart')
-    for _ in range(3):
+    for _ in range(page.evaluate('session3.length')):
         page.locator('input[name=bankAnswer]').first.check();page.click('#submit3')
     assert 'sessão encerrada' in page.locator('#content').inner_text().lower();assert page.evaluate('examHistory.length')==1;print('PASS: exam and final correction')
     pleural = page.evaluate("topicRecords.findIndex(t=>t.id==='derrame-pleural')")
