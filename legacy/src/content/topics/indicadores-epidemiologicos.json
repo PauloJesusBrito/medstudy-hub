@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "id": "indicadores-epidemiologicos",
+  "legacyIndex": null,
+  "area": "Medicina Preventiva e APS",
+  "specialty": "Saúde coletiva",
+  "title": "Indicadores epidemiológicos",
+  "subtitle": "Incidência, prevalência, mortalidade e interpretação no território",
+  "summary": [
+    [
+      "Numerador, denominador e janela",
+      "Antes de interpretar um indicador, identifique o evento, a população de referência, o intervalo e a unidade. O mesmo número de casos pode significar riscos diferentes quando os denominadores diferem."
+    ],
+    [
+      "Incidência acumulada e densidade",
+      "A incidência acumulada relaciona casos novos à população inicialmente sob risco em um intervalo. A densidade de incidência divide casos novos pelo tempo total em risco. Exemplo: 12 casos em 600 pessoas-ano correspondem a 2 por 100 pessoas-ano."
+    ],
+    [
+      "Prevalência e duração da doença",
+      "A prevalência pontual mede a proporção de pessoas com a condição em uma data. A de período inclui quem apresentou a condição durante a janela. A prevalência varia quando mudam a ocorrência de novos casos, a duração da condição, a detecção ou a composição da população."
+    ],
+    [
+      "Surto, mortalidade e letalidade",
+      "Em um surto, a proporção de ataque relaciona casos novos ao grupo sob risco no período. Se 15 de 75 pessoas expostas adoecem, a proporção é 20%. Mortalidade relaciona óbitos à população. Letalidade relaciona óbitos pela doença aos casos da mesma doença, com janela e critérios compatíveis."
+    ],
+    [
+      "Uso na atenção primária e na vigilância",
+      "Compare territórios com denominadores e definições equivalentes. Revise duplicidades, subnotificação, mudanças na testagem e atrasos de registro. Uma taxa baseada em poucos eventos pode oscilar; examine também números absolutos e séries históricas antes de concluir que houve mudança real."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Numerador, denominador e janela",
+      "html": "<p>Antes de interpretar um indicador, identifique o evento, a população de referência, o intervalo e a unidade. O mesmo número de casos pode significar riscos diferentes quando os denominadores diferem.</p>"
+    },
+    {
+      "title": "Incidência acumulada e densidade",
+      "html": "<p>A incidência acumulada relaciona casos novos à população inicialmente sob risco em um intervalo. A densidade de incidência divide casos novos pelo tempo total em risco. Exemplo: 12 casos em 600 pessoas-ano correspondem a 2 por 100 pessoas-ano.</p>"
+    },
+    {
+      "title": "Prevalência e duração da doença",
+      "html": "<p>A prevalência pontual mede a proporção de pessoas com a condição em uma data. A de período inclui quem apresentou a condição durante a janela. A prevalência varia quando mudam a ocorrência de novos casos, a duração da condição, a detecção ou a composição da população.</p>"
+    },
+    {
+      "title": "Surto, mortalidade e letalidade",
+      "html": "<p>Em um surto, a proporção de ataque relaciona casos novos ao grupo sob risco no período. Se 15 de 75 pessoas expostas adoecem, a proporção é 20%. Mortalidade relaciona óbitos à população. Letalidade relaciona óbitos pela doença aos casos da mesma doença, com janela e critérios compatíveis.</p>"
+    },
+    {
+      "title": "Uso na atenção primária e na vigilância",
+      "html": "<p>Compare territórios com denominadores e definições equivalentes. Revise duplicidades, subnotificação, mudanças na testagem e atrasos de registro. Uma taxa baseada em poucos eventos pode oscilar; examine também números absolutos e séries históricas antes de concluir que houve mudança real.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional. Revisão clínica independente pendente.",
+  "references": [
+    {
+      "title": "Bárbara D’Alegria — Indicadores de Morbidade, 2021",
+      "url": "https://drive.google.com/file/d/1g7nyS54OLsQHt-okfvXdQzNNKsr28j-I/view"
+    },
+    {
+      "title": "RIPSA — Indicadores e Dados Básicos para a Saúde",
+      "url": "https://tabnetbd.saude.gov.br/cgi/idb2025/"
+    }
+  ],
+  "case": null,
+  "flashcards": [],
+  "questions": [],
+  "provenance": {
+    "origin": "Expansão editorial das grandes áreas de estudo.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-05",
+    "acervoConsultado": true,
+    "sourceCoverage": [
+      {
+        "driveFileId": "1g7nyS54OLsQHt-okfvXdQzNNKsr28j-I",
+        "title": "Bárbara D’Alegria — Indicadores de Morbidade, 2021",
+        "url": "https://drive.google.com/file/d/1g7nyS54OLsQHt-okfvXdQzNNKsr28j-I/view",
+        "scope": "Seções 2.2.1.2, 2.2.1.3 e 2.2.2, medidas de incidência, ataque e prevalência.",
+        "status": "textual-partial"
+      }
+    ],
+    "externalReview": [
+      {
+        "title": "RIPSA — Indicadores e Dados Básicos para a Saúde",
+        "url": "https://tabnetbd.saude.gov.br/cgi/idb2025/",
+        "scope": "Conferência das seções acrescentadas ao capítulo."
+      }
+    ]
+  }
+}

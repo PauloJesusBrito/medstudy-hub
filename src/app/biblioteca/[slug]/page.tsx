@@ -25,7 +25,7 @@ export default async function Chapter({ params }: Props) {
     </nav>
     <header className="chapter-header">
       <h1>{topic.title}</h1><p className="lede">{topic.subtitle}</p>
-      <div className="actions"><Link href={`/pratica?tema=${topic.id}`} className="button">Praticar {topic.questions.length} questões</Link><StudyMark index={index} /></div>
+      <div className="actions">{topic.questions.length > 0 && <Link href={`/pratica?tema=${topic.id}`} className="button">Praticar {topic.questions.length} questões</Link>}<StudyMark index={index} /></div>
     </header>
     <div className="reading-layout">
       <aside className="reading-index"><nav aria-label="Nesta leitura">

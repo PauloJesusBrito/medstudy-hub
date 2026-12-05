@@ -30,6 +30,26 @@
     [
       "Antibioticoterapia e pós-operatório",
       "Administrar profilaxia perioperatória com cobertura de flora entérica conforme protocolo. Na apendicite não complicada com ressecção adequada, não prolongar antibiótico rotineiramente. Complicada requer controle de foco e curso individualizado, geralmente curto após controle adequado."
+    ],
+    [
+      "Dor visceral e dor parietal",
+      "A dor inicial pode ser mal localizada. Quando o peritônio parietal é afetado, a dor pode se concentrar na fossa ilíaca direita. Variações anatômicas modificam a apresentação, e a ausência da sequência clássica não descarta a hipótese."
+    ],
+    [
+      "Estratificação e reavaliação",
+      "Use história, sinais vitais, exame, exames laboratoriais e um escore validado conforme a população atendida. No risco intermediário, a observação com exame seriado e a imagem ajudam a reduzir incerteza. Defesa involuntária, deterioração sistêmica ou suspeita de peritonite exigem avaliação cirúrgica urgente."
+    ],
+    [
+      "Imagem em crianças e gestantes",
+      "Em crianças e na gestação, a ultrassonografia costuma ser o exame inicial. Se o exame for inconclusivo e a suspeita persistir, escolha o exame seguinte conforme população e disponibilidade. Para gestantes, a ressonância sem contraste pode ajudar quando disponível."
+    ],
+    [
+      "Apendicite complicada e controle do foco",
+      "Perfuração, coleção e peritonite mudam a estratégia. Diferencie peritonite difusa de coleção localizada em paciente estável. A escolha envolve controle de foco, antibióticos, experiência local e possibilidade de seguimento."
+    ],
+    [
+      "Tratamento sem cirurgia em casos selecionados",
+      "Apendicectomia laparoscópica continua a ser opção definitiva. Tratamento inicial com antibióticos pode ser discutido em pacientes selecionados com diagnóstico de apendicite não complicada, acesso a reavaliação e compreensão do risco de falha ou recorrência."
     ]
   ],
   "sections": [
@@ -56,6 +76,26 @@
     {
       "title": "Antibioticoterapia e pós-operatório",
       "html": "<p>Administrar profilaxia perioperatória com cobertura de flora entérica conforme protocolo. Na apendicite não complicada com ressecção adequada, não prolongar antibiótico rotineiramente. Complicada requer controle de foco e curso individualizado, geralmente curto após controle adequado.</p>"
+    },
+    {
+      "title": "Dor visceral e dor parietal",
+      "html": "<p>A dor inicial pode ser mal localizada. Quando o peritônio parietal é afetado, a dor pode se concentrar na fossa ilíaca direita. Variações anatômicas modificam a apresentação, e a ausência da sequência clássica não descarta a hipótese.</p>"
+    },
+    {
+      "title": "Estratificação e reavaliação",
+      "html": "<p>Use história, sinais vitais, exame, exames laboratoriais e um escore validado conforme a população atendida. No risco intermediário, a observação com exame seriado e a imagem ajudam a reduzir incerteza. Defesa involuntária, deterioração sistêmica ou suspeita de peritonite exigem avaliação cirúrgica urgente.</p>"
+    },
+    {
+      "title": "Imagem em crianças e gestantes",
+      "html": "<p>Em crianças e na gestação, a ultrassonografia costuma ser o exame inicial. Se o exame for inconclusivo e a suspeita persistir, escolha o exame seguinte conforme população e disponibilidade. Para gestantes, a ressonância sem contraste pode ajudar quando disponível.</p>"
+    },
+    {
+      "title": "Apendicite complicada e controle do foco",
+      "html": "<p>Perfuração, coleção e peritonite mudam a estratégia. Diferencie peritonite difusa de coleção localizada em paciente estável. A escolha envolve controle de foco, antibióticos, experiência local e possibilidade de seguimento.</p>"
+    },
+    {
+      "title": "Tratamento sem cirurgia em casos selecionados",
+      "html": "<p>Apendicectomia laparoscópica continua a ser opção definitiva. Tratamento inicial com antibióticos pode ser discutido em pacientes selecionados com diagnóstico de apendicite não complicada, acesso a reavaliação e compreensão do risco de falha ou recorrência.</p>"
     }
   ],
   "drugs": [
@@ -72,6 +112,14 @@
     {
       "title": "WSES Jerusalem Guidelines — edição 2025",
       "url": "https://doi.org/10.1001/jamasurg.2025.6218"
+    },
+    {
+      "title": "Renatha Paiva — Urgências abdominais, 2026",
+      "url": "https://drive.google.com/file/d/1-ApMlxMxZpaSZXI9jfNFUSiEQ7MFIRhX/view"
+    },
+    {
+      "title": "WSES — Diretriz de Jerusalém para apendicite aguda, edição de 2025",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41604201/"
     }
   ],
   "case": {
@@ -209,8 +257,25 @@
     }
   ],
   "provenance": {
-    "origin": "MedStudy Hub 3.3",
+    "origin": "Expansão editorial das grandes áreas de estudo.",
     "reviewStatus": "independent-review-pending",
-    "acervoConsultado": false
+    "acervoConsultado": true,
+    "reviewDate": "2026-12-05",
+    "sourceCoverage": [
+      {
+        "driveFileId": "1-ApMlxMxZpaSZXI9jfNFUSiEQ7MFIRhX",
+        "title": "Renatha Paiva — Urgências abdominais, 2026",
+        "url": "https://drive.google.com/file/d/1-ApMlxMxZpaSZXI9jfNFUSiEQ7MFIRhX/view",
+        "scope": "Seções 4.2 e 8.2, sinais de irritação peritoneal e avaliação da gestante.",
+        "status": "textual-partial"
+      }
+    ],
+    "externalReview": [
+      {
+        "title": "WSES — Diretriz de Jerusalém para apendicite aguda, edição de 2025",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41604201/",
+        "scope": "Conferência das seções acrescentadas ao capítulo."
+      }
+    ]
   }
 }

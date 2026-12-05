@@ -30,6 +30,26 @@
     [
       "Alta e segurança",
       "Alta exige estabilidade clínica, ingestão adequada, oxigenação aceitável em ar ambiente pelo período recomendado e cuidadores capazes de reconhecer sinais de alerta. Orientar retorno imediato por apneia, cianose, piora respiratória ou redução importante da ingestão."
+    ],
+    [
+      "Diagnóstico e sinais que mudam o diferencial",
+      "Após pródromo corizal, o lactente pode evoluir com tosse, taquipneia ou retrações e sibilos ou estertores. Febre alta ou estertores persistentes e focais sugerem pneumonia. Em crianças maiores, sibilância recorrente e história de atopia favorecem investigar asma ou sibilância viral."
+    ],
+    [
+      "Risco e encaminhamento",
+      "Procure apneia, cianose, exaustão, desconforto respiratório intenso e incapacidade para manter alimentação. Idade muito baixa, prematuridade e comorbidades cardíacas, pulmonares, neuromusculares ou imunológicas pesam na decisão. Inclua a capacidade da família de reconhecer piora e retornar ao serviço."
+    ],
+    [
+      "Oxigênio e interpretação da oximetria",
+      "A NICE recomenda oxigênio na saturação persistentemente abaixo de 90% a partir de 6 semanas de idade, ou abaixo de 92% em menores de 6 semanas ou crianças com condições subjacentes. Esses são limiares de suplementação, com critérios próprios para encaminhamento e alta. Confirme medidas limítrofes com sensor correto e avaliação clínica."
+    ],
+    [
+      "Hidratação e intervenções de baixo benefício",
+      "Avalie ingestão, diurese e fadiga às mamadas. A NICE contempla hidratação por sonda se a via oral for insuficiente e via intravenosa se a sonda não for tolerada ou houver insuficiência respiratória iminente. Na bronquiolite típica, não indique por rotina radiografia, broncodilatadores, corticoides ou antibióticos."
+    ],
+    [
+      "Alta e orientação à família",
+      "Antes da alta, confirme estabilidade, ingestão adequada e oxigenação sustentada em ar ambiente pelo período indicado no protocolo, incluindo sono. Oriente retorno por apneia, cianose, esforço respiratório crescente ou queda importante da ingestão e da diurese."
     ]
   ],
   "sections": [
@@ -56,6 +76,26 @@
     {
       "title": "Alta e segurança",
       "html": "<p>Alta exige estabilidade clínica, ingestão adequada, oxigenação aceitável em ar ambiente pelo período recomendado e cuidadores capazes de reconhecer sinais de alerta. Orientar retorno imediato por apneia, cianose, piora respiratória ou redução importante da ingestão.</p>"
+    },
+    {
+      "title": "Diagnóstico e sinais que mudam o diferencial",
+      "html": "<p>Após pródromo corizal, o lactente pode evoluir com tosse, taquipneia ou retrações e sibilos ou estertores. Febre alta ou estertores persistentes e focais sugerem pneumonia. Em crianças maiores, sibilância recorrente e história de atopia favorecem investigar asma ou sibilância viral.</p>"
+    },
+    {
+      "title": "Risco e encaminhamento",
+      "html": "<p>Procure apneia, cianose, exaustão, desconforto respiratório intenso e incapacidade para manter alimentação. Idade muito baixa, prematuridade e comorbidades cardíacas, pulmonares, neuromusculares ou imunológicas pesam na decisão. Inclua a capacidade da família de reconhecer piora e retornar ao serviço.</p>"
+    },
+    {
+      "title": "Oxigênio e interpretação da oximetria",
+      "html": "<p>A NICE recomenda oxigênio na saturação persistentemente abaixo de 90% a partir de 6 semanas de idade, ou abaixo de 92% em menores de 6 semanas ou crianças com condições subjacentes. Esses são limiares de suplementação, com critérios próprios para encaminhamento e alta. Confirme medidas limítrofes com sensor correto e avaliação clínica.</p>"
+    },
+    {
+      "title": "Hidratação e intervenções de baixo benefício",
+      "html": "<p>Avalie ingestão, diurese e fadiga às mamadas. A NICE contempla hidratação por sonda se a via oral for insuficiente e via intravenosa se a sonda não for tolerada ou houver insuficiência respiratória iminente. Na bronquiolite típica, não indique por rotina radiografia, broncodilatadores, corticoides ou antibióticos.</p>"
+    },
+    {
+      "title": "Alta e orientação à família",
+      "html": "<p>Antes da alta, confirme estabilidade, ingestão adequada e oxigenação sustentada em ar ambiente pelo período indicado no protocolo, incluindo sono. Oriente retorno por apneia, cianose, esforço respiratório crescente ou queda importante da ingestão e da diurese.</p>"
     }
   ],
   "drugs": [],
@@ -64,6 +104,10 @@
     {
       "title": "NICE NG9 — Bronchiolitis in children",
       "url": "https://www.nice.org.uk/guidance/ng9/chapter/recommendations"
+    },
+    {
+      "title": "Andrea Makssoudian e Raquel Quiles — Bronquiolite, 2021",
+      "url": "https://drive.google.com/file/d/1zK8ojaDs6aOy4gl8dTOUUUR54bkfLg0S/view"
     }
   ],
   "case": {
@@ -201,8 +245,25 @@
     }
   ],
   "provenance": {
-    "origin": "MedStudy Hub 3.3",
+    "origin": "Expansão editorial das grandes áreas de estudo.",
     "reviewStatus": "independent-review-pending",
-    "acervoConsultado": false
+    "acervoConsultado": true,
+    "reviewDate": "2026-12-05",
+    "sourceCoverage": [
+      {
+        "driveFileId": "1zK8ojaDs6aOy4gl8dTOUUUR54bkfLg0S",
+        "title": "Andrea Makssoudian e Raquel Quiles — Bronquiolite, 2021",
+        "url": "https://drive.google.com/file/d/1zK8ojaDs6aOy4gl8dTOUUUR54bkfLg0S/view",
+        "scope": "Seções 6.0 e 7.2, diagnóstico diferencial e tratamento hospitalar. Os limiares de oxigênio abaixo seguem a NICE NG9.",
+        "status": "textual-partial"
+      }
+    ],
+    "externalReview": [
+      {
+        "title": "NICE NG9 — Bronquiolite em crianças",
+        "url": "https://www.nice.org.uk/guidance/ng9/chapter/recommendations",
+        "scope": "Conferência das seções acrescentadas ao capítulo."
+      }
+    ]
   }
 }

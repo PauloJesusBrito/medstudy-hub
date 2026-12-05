@@ -25,7 +25,7 @@ for(const [index,t] of topics.entries()){
   assert(Array.isArray(t.sections)&&t.sections.length&&t.sections.every(s=>text(s.title)&&htmlSafe(s.html)),`Seções inválidas/inseguras: ${t.id}`);
   assert(Array.isArray(t.drugs)&&t.drugs.every(d=>Array.isArray(d)&&d.length===5&&d.every(x=>typeof x==='string')),`Tabela farmacológica inválida: ${t.id}`);
   assert(Array.isArray(t.references)&&t.references.length&&t.references.every(r=>text(r.title)&&url(r.url)),`Referências inválidas: ${t.id}`);
-  assert(Array.isArray(t.questions)&&t.questions.length,`Sem questões: ${t.id}`);
+  assert(Array.isArray(t.questions),`Lista de questões inválida: ${t.id}`);
   for(const q of t.questions){unique(q.id);assert(q.id.startsWith(t.id+':q')&&text(q.stem)&&q.options?.length===4&&q.options.every(text)&&new Set(q.options).size===4&&Number.isInteger(q.answer)&&q.answer>=0&&q.answer<4&&text(q.explanation)&&difficulty.includes(q.difficulty),`Questão inválida: ${q.id}`);assert(['legacy','editorial'].includes(q.review),`Status inválido: ${q.id}`);if(q.review==='editorial'){const e=q.editorial;assert(e&&e.answer===q.answer&&JSON.stringify(e.options)===JSON.stringify(q.options)&&e.why?.length===4&&e.why.every(text)&&text(e.key)&&text(e.ref)&&url(e.url),`Justificativa incompleta: ${q.id}`)}else assert(!q.editorial,`Status editorial inconsistente: ${q.id}`)}
   assert(Array.isArray(t.flashcards),`Flashcards inválidos: ${t.id}`);for(const f of t.flashcards){unique(f.id);assert(f.id.startsWith(t.id+':f')&&text(f.question)&&text(f.answer),`Flashcard inválido: ${f.id}`)}
   assert(t.case === null || validCase(t.case), `Caso clínico inválido: ${t.id}`);

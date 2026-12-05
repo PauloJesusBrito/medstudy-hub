@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "id": "sindromes-hipertensivas-da-gestacao",
+  "legacyIndex": null,
+  "area": "Ginecologia e Obstetrícia",
+  "specialty": "Obstetrícia",
+  "title": "Síndromes hipertensivas da gestação",
+  "subtitle": "Pré-eclâmpsia, eclâmpsia, HELLP e seguimento puerperal",
+  "summary": [
+    [
+      "Classificação e confirmação",
+      "Hipertensão crônica é identificada antes da gestação ou antes de 20 semanas. Após esse ponto, pressão nova elevada sem critérios adicionais sugere hipertensão gestacional. Confirme a técnica da medida e interprete os achados na trajetória da gestação."
+    ],
+    [
+      "Pré-eclâmpsia com ou sem proteinúria",
+      "Em gestante previamente normotensa, hipertensão de início após 20 semanas com proteinúria, disfunção materna ou disfunção uteroplacentária pode caracterizar pré-eclâmpsia. Integre sintomas, plaquetas, função renal e hepática e avaliação fetal. Uma fita urinária negativa isolada não encerra a investigação."
+    ],
+    [
+      "Gravidade, eclâmpsia e HELLP",
+      "Pressão sistólica de pelo menos 160 ou diastólica de pelo menos 110 mmHg, sintomas neurológicos persistentes, dor epigástrica ou em hipocôndrio direito, dispneia ou deterioração laboratorial exigem escalonamento urgente. Convulsão nesse contexto levanta suspeita de eclâmpsia. HELLP combina hemólise, elevação de enzimas hepáticas e plaquetopenia."
+    ],
+    [
+      "Estabilização e decisão obstétrica",
+      "Em quadro grave, acione a equipe obstétrica, estabilize a paciente, monitore mãe e feto e trate a hipertensão grave de acordo com o protocolo. Sulfato de magnésio é usado na eclâmpsia e considerado na pré-eclâmpsia grave em situações definidas por protocolo. O momento do parto depende da estabilidade, idade gestacional e condições fetais."
+    ],
+    [
+      "Puerpério e continuidade do cuidado",
+      "A doença pode persistir ou aparecer após o parto. Planeje aferições de pressão, revisão dos medicamentos e avaliação de sintomas após a alta. Cefaleia intensa, alterações visuais, dor epigástrica ou falta de ar exigem reavaliação imediata. Inclua orientação sobre risco cardiovascular futuro."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Classificação e confirmação",
+      "html": "<p>Hipertensão crônica é identificada antes da gestação ou antes de 20 semanas. Após esse ponto, pressão nova elevada sem critérios adicionais sugere hipertensão gestacional. Confirme a técnica da medida e interprete os achados na trajetória da gestação.</p>"
+    },
+    {
+      "title": "Pré-eclâmpsia com ou sem proteinúria",
+      "html": "<p>Em gestante previamente normotensa, hipertensão de início após 20 semanas com proteinúria, disfunção materna ou disfunção uteroplacentária pode caracterizar pré-eclâmpsia. Integre sintomas, plaquetas, função renal e hepática e avaliação fetal. Uma fita urinária negativa isolada não encerra a investigação.</p>"
+    },
+    {
+      "title": "Gravidade, eclâmpsia e HELLP",
+      "html": "<p>Pressão sistólica de pelo menos 160 ou diastólica de pelo menos 110 mmHg, sintomas neurológicos persistentes, dor epigástrica ou em hipocôndrio direito, dispneia ou deterioração laboratorial exigem escalonamento urgente. Convulsão nesse contexto levanta suspeita de eclâmpsia. HELLP combina hemólise, elevação de enzimas hepáticas e plaquetopenia.</p>"
+    },
+    {
+      "title": "Estabilização e decisão obstétrica",
+      "html": "<p>Em quadro grave, acione a equipe obstétrica, estabilize a paciente, monitore mãe e feto e trate a hipertensão grave de acordo com o protocolo. Sulfato de magnésio é usado na eclâmpsia e considerado na pré-eclâmpsia grave em situações definidas por protocolo. O momento do parto depende da estabilidade, idade gestacional e condições fetais.</p>"
+    },
+    {
+      "title": "Puerpério e continuidade do cuidado",
+      "html": "<p>A doença pode persistir ou aparecer após o parto. Planeje aferições de pressão, revisão dos medicamentos e avaliação de sintomas após a alta. Cefaleia intensa, alterações visuais, dor epigástrica ou falta de ar exigem reavaliação imediata. Inclua orientação sobre risco cardiovascular futuro.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional. Revisão clínica independente pendente.",
+  "references": [
+    {
+      "title": "Natália Carvalho — Síndromes hipertensivas da gestação, 2023",
+      "url": "https://drive.google.com/file/d/1YFacsmGhFoR0onZMMSaw2JpOxASDrgXZ/view"
+    },
+    {
+      "title": "NICE NG133 — Hipertensão na gestação",
+      "url": "https://www.nice.org.uk/guidance/ng133/chapter/recommendations"
+    }
+  ],
+  "case": null,
+  "flashcards": [],
+  "questions": [],
+  "provenance": {
+    "origin": "Expansão editorial das grandes áreas de estudo.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-05",
+    "acervoConsultado": true,
+    "sourceCoverage": [
+      {
+        "driveFileId": "1YFacsmGhFoR0onZMMSaw2JpOxASDrgXZ",
+        "title": "Natália Carvalho — Síndromes hipertensivas da gestação, 2023",
+        "url": "https://drive.google.com/file/d/1YFacsmGhFoR0onZMMSaw2JpOxASDrgXZ/view",
+        "scope": "Seções 1.4 e 2.8, diagnóstico de pré-eclâmpsia e cuidados no puerpério.",
+        "status": "textual-partial"
+      }
+    ],
+    "externalReview": [
+      {
+        "title": "NICE NG133 — Hipertensão na gestação",
+        "url": "https://www.nice.org.uk/guidance/ng133/chapter/recommendations",
+        "scope": "Conferência das seções acrescentadas ao capítulo."
+      }
+    ]
+  }
+}

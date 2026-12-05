@@ -30,6 +30,26 @@
     [
       "Diálise e seguimento",
       "Não decidir diálise por creatinina isolada. Indicações: hipercalemia refratária, acidose grave, edema pulmonar/sobrecarga refratária, complicações urêmicas e intoxicações selecionadas. Após IRA, reavaliar função renal e albuminúria."
+    ],
+    [
+      "Primeiras horas na lesão renal aguda",
+      "Reveja creatininas anteriores, diurese, ingestão, perdas, pressão, perfusão e sinais de congestão. Uma creatinina isolada pode representar doença renal crônica. Sepse, hipovolemia, exposição a medicamentos e obstrução podem coexistir."
+    ],
+    [
+      "Urina e suspeita de glomerulonefrite",
+      "Hemácias e proteína na fita urinária, sem infecção urinária nem trauma de sondagem, levantam suspeita de nefrite quando a causa não está clara. Integre a urinálise aos achados sistêmicos e discuta com nefrologia, sobretudo quando a função piora rapidamente."
+    ],
+    [
+      "Busca de obstrução e urgência do exame",
+      "Em LRA sem causa identificada ou com risco de obstrução, a NICE recomenda ultrassom urinário em até 24 horas. Na suspeita de rim infectado e obstruído, o prazo recomendado é de até 6 horas. Sepse com obstrução exige avaliação urológica urgente."
+    ],
+    [
+      "Medicamentos, balanço hídrico e monitorização",
+      "Revise medicamentos potencialmente nefrotóxicos e ajustes de dose com a equipe. Registre balanço, evolução do potássio, equilíbrio ácido-base e sinais de sobrecarga. Decida sobre volume com base na perfusão e na congestão. Diuréticos não revertem a lesão renal e podem ter papel no controle da sobrecarga."
+    ],
+    [
+      "Quando discutir suporte renal",
+      "Hipercalemia ou acidose refratárias, complicações urêmicas e edema pulmonar ou sobrecarga refratários exigem encaminhamento imediato para avaliação de terapia renal substitutiva. A decisão considera o estado clínico como um todo."
     ]
   ],
   "sections": [
@@ -60,6 +80,26 @@
     {
       "title": "Atualização de evidências — IRA e DRC",
       "html": "<div class='call good'><b>Revisão de fontes — 21/11/2026</b></div><p>A diretriz publicada de DRC continua sendo KDIGO 2024. A revisão focada de medicamentos KDIGO 2027 teve consulta pública encerrada em 04/11/2026 e estava em revisão, portanto NÃO é diretriz final. A atualização KDIGO 2026 de IRA/AKD também permanece em fase de preparação após revisão pública; usar critérios KDIGO publicados e protocolos atuais, sem apresentar o draft como norma final.</p>"
+    },
+    {
+      "title": "Primeiras horas na lesão renal aguda",
+      "html": "<p>Reveja creatininas anteriores, diurese, ingestão, perdas, pressão, perfusão e sinais de congestão. Uma creatinina isolada pode representar doença renal crônica. Sepse, hipovolemia, exposição a medicamentos e obstrução podem coexistir.</p>"
+    },
+    {
+      "title": "Urina e suspeita de glomerulonefrite",
+      "html": "<p>Hemácias e proteína na fita urinária, sem infecção urinária nem trauma de sondagem, levantam suspeita de nefrite quando a causa não está clara. Integre a urinálise aos achados sistêmicos e discuta com nefrologia, sobretudo quando a função piora rapidamente.</p>"
+    },
+    {
+      "title": "Busca de obstrução e urgência do exame",
+      "html": "<p>Em LRA sem causa identificada ou com risco de obstrução, a NICE recomenda ultrassom urinário em até 24 horas. Na suspeita de rim infectado e obstruído, o prazo recomendado é de até 6 horas. Sepse com obstrução exige avaliação urológica urgente.</p>"
+    },
+    {
+      "title": "Medicamentos, balanço hídrico e monitorização",
+      "html": "<p>Revise medicamentos potencialmente nefrotóxicos e ajustes de dose com a equipe. Registre balanço, evolução do potássio, equilíbrio ácido-base e sinais de sobrecarga. Decida sobre volume com base na perfusão e na congestão. Diuréticos não revertem a lesão renal e podem ter papel no controle da sobrecarga.</p>"
+    },
+    {
+      "title": "Quando discutir suporte renal",
+      "html": "<p>Hipercalemia ou acidose refratárias, complicações urêmicas e edema pulmonar ou sobrecarga refratários exigem encaminhamento imediato para avaliação de terapia renal substitutiva. A decisão considera o estado clínico como um todo.</p>"
     }
   ],
   "drugs": [
@@ -133,6 +173,14 @@
     {
       "title": "KDIGO 2027 CKD medication update (draft under revision; not final)",
       "url": "https://kdigo.org/guidelines/ckd-evaluation-and-management/"
+    },
+    {
+      "title": "Fernanda Badiani — Lesão Renal Aguda, 2026",
+      "url": "https://drive.google.com/file/d/1n0O6gjaIWVWgTXG-higpP-oN-VbciGZb/view"
+    },
+    {
+      "title": "NICE NG148 — Lesão renal aguda",
+      "url": "https://www.nice.org.uk/guidance/ng148/chapter/recommendations"
     }
   ],
   "case": {
@@ -433,8 +481,25 @@
     }
   ],
   "provenance": {
-    "origin": "MedStudy Hub 3.3",
+    "origin": "Expansão editorial das grandes áreas de estudo.",
     "reviewStatus": "independent-review-pending",
-    "acervoConsultado": false
+    "acervoConsultado": true,
+    "reviewDate": "2026-12-05",
+    "sourceCoverage": [
+      {
+        "driveFileId": "1n0O6gjaIWVWgTXG-higpP-oN-VbciGZb",
+        "title": "Fernanda Badiani — Lesão Renal Aguda, 2026",
+        "url": "https://drive.google.com/file/d/1n0O6gjaIWVWgTXG-higpP-oN-VbciGZb/view",
+        "scope": "Seções 3.3 e 8.0, obstrução urinária e suporte dialítico.",
+        "status": "textual-partial"
+      }
+    ],
+    "externalReview": [
+      {
+        "title": "NICE NG148 — Lesão renal aguda",
+        "url": "https://www.nice.org.uk/guidance/ng148/chapter/recommendations",
+        "scope": "Conferência das seções acrescentadas ao capítulo."
+      }
+    ]
   }
 }
