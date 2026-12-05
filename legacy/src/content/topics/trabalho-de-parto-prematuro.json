@@ -1,0 +1,171 @@
+{
+  "schemaVersion": 1,
+  "id": "trabalho-de-parto-prematuro",
+  "legacyIndex": null,
+  "area": "Ginecologia e Obstetrícia",
+  "specialty": "Obstetrícia",
+  "title": "Trabalho de parto prematuro",
+  "subtitle": "Reconhecer risco de nascimento iminente e decidir corticoide, encaminhamento e tocólise",
+  "summary": [
+    [
+      "Separar risco de trabalho de parto estabelecido",
+      "Nascimento antes de 37 semanas completas é prematuro. Contrações isoladas não comprovam trabalho de parto. Avalie padrão, modificações cervicais, membranas, sangramento, infecção e vitalidade fetal. Quando houver suspeita de perda de líquido, escolha a avaliação apropriada antes de toques repetidos."
+    ],
+    [
+      "Defina os fatores que mudam a conduta",
+      "Confirme idade gestacional e probabilidade de nascimento próximo. Documente disponibilidade de unidade neonatal e necessidade de transferência materna, se segura. Sangramento significativo, suspeita de infecção ou comprometimento fetal podem tornar inadequada a tentativa de adiar o parto."
+    ],
+    [
+      "Corticoide antenatal é uma decisão por risco e janela",
+      "A OMS recomenda corticoide antenatal na faixa de 24 a 34 semanas se o parto tiver alta probabilidade de ocorrer nos próximos sete dias, idade gestacional confiável, ausência de sinais clínicos de infecção materna e acesso a cuidado obstétrico e neonatal adequado. Diretrizes diferem nas bordas da faixa; confira o protocolo. Não adie nascimento clinicamente indicado apenas para completar o esquema."
+    ],
+    [
+      "Tocólise tem objetivo curto",
+      "A tocólise pode ganhar tempo para corticoide e transferência em situações selecionadas, especialmente com membranas íntegras e sem contraindicações. Não é tratamento de manutenção até o termo. No NICE, a nifedipina é opção em faixas específicas; decisão depende de idade gestacional, risco de adiar o parto e protocolo."
+    ],
+    [
+      "Neuroproteção e outros fluxos",
+      "Considere sulfato de magnésio para neuroproteção quando o parto for iminente na faixa prevista pelo protocolo; não é substituto do corticoide. Rotura prematura pré-termo, profilaxia intraparto para estreptococo do grupo B e suspeita de infecção têm fluxos próprios. Reavalie mãe e feto após cada decisão."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Separar risco de trabalho de parto estabelecido",
+      "html": "<p>Nascimento antes de 37 semanas completas é prematuro. Contrações isoladas não comprovam trabalho de parto. Avalie padrão, modificações cervicais, membranas, sangramento, infecção e vitalidade fetal. Quando houver suspeita de perda de líquido, escolha a avaliação apropriada antes de toques repetidos.</p>"
+    },
+    {
+      "title": "Defina os fatores que mudam a conduta",
+      "html": "<p>Confirme idade gestacional e probabilidade de nascimento próximo. Documente disponibilidade de unidade neonatal e necessidade de transferência materna, se segura. Sangramento significativo, suspeita de infecção ou comprometimento fetal podem tornar inadequada a tentativa de adiar o parto.</p>"
+    },
+    {
+      "title": "Corticoide antenatal é uma decisão por risco e janela",
+      "html": "<p>A OMS recomenda corticoide antenatal na faixa de 24 a 34 semanas se o parto tiver alta probabilidade de ocorrer nos próximos sete dias, idade gestacional confiável, ausência de sinais clínicos de infecção materna e acesso a cuidado obstétrico e neonatal adequado. Diretrizes diferem nas bordas da faixa; confira o protocolo. Não adie nascimento clinicamente indicado apenas para completar o esquema.</p>"
+    },
+    {
+      "title": "Tocólise tem objetivo curto",
+      "html": "<p>A tocólise pode ganhar tempo para corticoide e transferência em situações selecionadas, especialmente com membranas íntegras e sem contraindicações. Não é tratamento de manutenção até o termo. No NICE, a nifedipina é opção em faixas específicas; decisão depende de idade gestacional, risco de adiar o parto e protocolo.</p>"
+    },
+    {
+      "title": "Neuroproteção e outros fluxos",
+      "html": "<p>Considere sulfato de magnésio para neuroproteção quando o parto for iminente na faixa prevista pelo protocolo; não é substituto do corticoide. Rotura prematura pré-termo, profilaxia intraparto para estreptococo do grupo B e suspeita de infecção têm fluxos próprios. Reavalie mãe e feto após cada decisão.</p>"
+    }
+  ],
+  "drugs": [
+    [
+      "Corticoide antenatal",
+      "Glicocorticoide para maturação fetal",
+      "IM; betametasona ou dexametasona segundo esquema institucional",
+      "Curso padrão do protocolo, se indicado",
+      "Não adiar parto necessário só para concluir o curso; revisar critérios de segurança e monitorização."
+    ]
+  ],
+  "notes": "Material educacional. Consulte a diretriz e o protocolo institucional; revisão clínica independente pendente.",
+  "references": [
+    {
+      "title": "OMS 2022 — Corticoide antenatal e desfechos do parto prematuro",
+      "url": "https://www.who.int/publications/i/item/9789240057296/"
+    },
+    {
+      "title": "NICE NG25 — Preterm labour and birth",
+      "url": "https://www.nice.org.uk/guidance/ng25/chapter/Recommendations"
+    },
+    {
+      "title": "Natália Carvalho — Prematuridade e trabalho de parto prematuro, resumo (2023)",
+      "url": "https://drive.google.com/file/d/1l9uqvioBG0RWHdFi1f36W6rGwxYI0Y_R/view"
+    }
+  ],
+  "case": {
+    "title": "Sangramento e instabilidade",
+    "presentation": "Gestante de 30 semanas apresenta contrações, sangramento intenso e instabilidade. A equipe considera que o nascimento pode ser necessário imediatamente.",
+    "question": "Deve-se atrasar o parto para concluir corticoide?",
+    "options": [
+      "Sim, sempre por dois dias",
+      "Não; estabilize e priorize a indicação materno-fetal",
+      "Aguardar exames ambulatoriais",
+      "Usar tocólise de manutenção até o termo"
+    ],
+    "answer": 1,
+    "explanation": "Corticoide não justifica atrasar um nascimento clinicamente indicado. Estabilização e resolução da causa urgente são prioritárias.",
+    "reference": {
+      "title": "OMS 2022 — Corticoide antenatal e desfechos do parto prematuro",
+      "url": "https://www.who.int/publications/i/item/9789240057296/"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "trabalho-de-parto-prematuro:f001",
+      "question": "Contrações isoladas confirmam trabalho de parto prematuro?",
+      "answer": "Não. Procure modificações cervicais e avalie membranas, sintomas e outros achados."
+    },
+    {
+      "id": "trabalho-de-parto-prematuro:f002",
+      "question": "Qual é o objetivo de uma tocólise indicada?",
+      "answer": "Ganhar tempo curto para intervenções úteis, como corticoide ou transferência segura, não manter gestação indefinidamente."
+    }
+  ],
+  "questions": [
+    {
+      "id": "trabalho-de-parto-prematuro:q001",
+      "stem": "Uma gestante de 30 semanas e dois dias, com idade gestacional confiável, chega à maternidade com contrações regulares e progressão documentada do colo. As membranas estão íntegras, ela está afebril, sem sinais de infecção ou sangramento, e o feto está bem. A equipe avalia alta probabilidade de nascimento na próxima semana e tem suporte neonatal.\n\nQual medida reduz complicações neonatais da prematuridade nesse contexto?",
+      "options": [
+        "Aguardar o rompimento das membranas para avaliar corticoide.",
+        "Indicar corticoide antenatal agora, se não houver contraindicação e conforme protocolo.",
+        "Adiar todas as medidas até completar 34 semanas.",
+        "Iniciar tocólise de manutenção como substituto do corticoide antenatal."
+      ],
+      "answer": 1,
+      "explanation": "Trinta semanas, evolução cervical e risco próximo, sem infecção e com suporte neonatal, atendem aos elementos centrais para oferecer corticoide antenatal.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Uma gestante de 30 semanas e dois dias, com idade gestacional confiável, chega à maternidade com contrações regulares e progressão documentada do colo. As membranas estão íntegras, ela está afebril, sem sinais de infecção ou sangramento, e o feto está bem. A equipe avalia alta probabilidade de nascimento na próxima semana e tem suporte neonatal.\n\nQual medida reduz complicações neonatais da prematuridade nesse contexto?",
+        "options": [
+          "Aguardar o rompimento das membranas para avaliar corticoide.",
+          "Indicar corticoide antenatal agora, se não houver contraindicação e conforme protocolo.",
+          "Adiar todas as medidas até completar 34 semanas.",
+          "Iniciar tocólise de manutenção como substituto do corticoide antenatal."
+        ],
+        "answer": 1,
+        "why": [
+          "Membranas íntegras não impedem corticoide quando há risco alto de nascimento dentro da janela e critérios adequados de idade gestacional.",
+          "Trinta semanas, evolução cervical e risco próximo, sem infecção e com suporte neonatal, atendem aos elementos centrais para oferecer corticoide antenatal.",
+          "Esperar 34 semanas ignora o risco de nascimento precoce já presente e pode perder a oportunidade de maturação fetal ainda neste episódio.",
+          "Tocólise tem uso curto e seletivo, quando apropriado, e não reproduz o benefício do corticoide antenatal nem substitui sua indicação."
+        ],
+        "key": "A janela depende da idade gestacional e da probabilidade de nascer nos próximos sete dias, não de esperar a bolsa romper.",
+        "ref": "OMS 2022 — Corticoide antenatal e desfechos do parto prematuro",
+        "url": "https://www.who.int/publications/i/item/9789240057296/",
+        "checkedOn": "2026-12-05",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese original após consulta dirigida ao Drive e confronto com fonte externa.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-05",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "OMS 2022 — Corticoide antenatal e desfechos do parto prematuro",
+        "url": "https://www.who.int/publications/i/item/9789240057296/",
+        "scope": "Probabilidade de parto em sete dias, faixa gestacional e critérios de segurança."
+      },
+      {
+        "title": "NICE NG25 — Preterm labour and birth",
+        "url": "https://www.nice.org.uk/guidance/ng25/chapter/Recommendations",
+        "scope": "Avaliação, tocólise e sulfato de magnésio por faixa de idade gestacional."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Natália Carvalho — Prematuridade e trabalho de parto prematuro, resumo (2023)",
+        "url": "https://drive.google.com/file/d/1l9uqvioBG0RWHdFi1f36W6rGwxYI0Y_R/view",
+        "scope": "Seções 1.2 e 1.3: diagnóstico, corticoide antenatal, tocólise e neuroproteção, revistos em diretrizes.",
+        "driveFileId": "1l9uqvioBG0RWHdFi1f36W6rGwxYI0Y_R",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}

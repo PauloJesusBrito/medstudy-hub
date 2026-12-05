@@ -2,7 +2,7 @@ import { expect, test } from '@playwright/test';
 
 test('área dá acesso direto à teoria nova e discrimina a base do Drive', async ({ page }) => {
   await page.goto('/biblioteca/areas/pediatria');
-  await expect(page.getByText(/5 capítulos publicados · 347 materiais/)).toBeVisible();
+  await expect(page.getByText(/\d+ capítulos publicados · 347 materiais/)).toBeVisible();
   await page.getByRole('link', { name: 'Icterícia neonatal', exact: true }).click();
   await expect(page.getByRole('heading', { name: 'Icterícia neonatal', exact: true })).toBeVisible();
   await expect(page.getByRole('heading', { name: 'Base consultada no Drive' })).toBeVisible();

@@ -1,0 +1,171 @@
+{
+  "schemaVersion": 1,
+  "id": "hiponatremia-sintomatica-na-uti",
+  "legacyIndex": null,
+  "area": "Medicina Intensiva",
+  "specialty": "Distúrbios hidroeletrolíticos",
+  "title": "Hiponatremia sintomática na UTI",
+  "subtitle": "Classificação da tonicidade, salina hipertônica e prevenção da correção excessiva",
+  "summary": [
+    [
+      "Comece pela gravidade e pela tonicidade",
+      "Sódio sérico baixo não indica automaticamente hiponatremia hipotônica. Confira glicemia, osmolalidade e, quando pertinente, método de medida. Convulsão, rebaixamento profundo ou outros sinais neurológicos graves compatíveis com hiponatremia exigem estabilização e tratamento sem esperar a investigação etiológica completa."
+    ],
+    [
+      "Use amostras simultâneas se não atrasarem o cuidado",
+      "Na hiponatremia hipotônica, osmolalidade urinária muito baixa sugere supressão adequada do ADH. Se a urina estiver mais concentrada, sódio urinário, volemia, medicamentos e função renal ajudam a discriminar mecanismos. Diuréticos tornam o sódio urinário menos simples de interpretar. Não conclua SIADH sem avaliar causas concorrentes."
+    ],
+    [
+      "Alívio inicial não é normalização",
+      "Em adulto com sintomas neurológicos graves atribuíveis à hiponatremia, a diretriz europeia emprega bolus de NaCl a 3% com reavaliação clínica e laboratorial imediata, buscando pequena elevação inicial em torno de 5 mmol/L. Outros protocolos adotam volumes diferentes; siga um regime, com vigilância intensiva, sem combinar esquemas como se fossem equivalentes."
+    ],
+    [
+      "Previna supercorreção",
+      "Use a menor correção eficaz. Para hiponatremia crônica ou de duração incerta, o limite europeu é de 10 mmol/L no primeiro dia e 8 mmol/L a cada dia seguinte; em alto risco de desmielinização, adote limites mais conservadores com equipe especializada. Hipocalemia, desnutrição, alcoolismo e hepatopatia elevam risco. Considere que repor potássio pode também contribuir para a elevação do sódio."
+    ],
+    [
+      "Observe diurese e tendência, não só o bolus",
+      "A resolução da causa pode produzir diurese aquosa e subida inesperadamente rápida. Monitore sódio e diurese de perto. Se a correção ultrapassar a meta, interrompa o agente ativo e acione avaliação especializada urgente para considerar medidas de conter ou rebaixar a correção sob monitorização."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Comece pela gravidade e pela tonicidade",
+      "html": "<p>Sódio sérico baixo não indica automaticamente hiponatremia hipotônica. Confira glicemia, osmolalidade e, quando pertinente, método de medida. Convulsão, rebaixamento profundo ou outros sinais neurológicos graves compatíveis com hiponatremia exigem estabilização e tratamento sem esperar a investigação etiológica completa.</p>"
+    },
+    {
+      "title": "Use amostras simultâneas se não atrasarem o cuidado",
+      "html": "<p>Na hiponatremia hipotônica, osmolalidade urinária muito baixa sugere supressão adequada do ADH. Se a urina estiver mais concentrada, sódio urinário, volemia, medicamentos e função renal ajudam a discriminar mecanismos. Diuréticos tornam o sódio urinário menos simples de interpretar. Não conclua SIADH sem avaliar causas concorrentes.</p>"
+    },
+    {
+      "title": "Alívio inicial não é normalização",
+      "html": "<p>Em adulto com sintomas neurológicos graves atribuíveis à hiponatremia, a diretriz europeia emprega bolus de NaCl a 3% com reavaliação clínica e laboratorial imediata, buscando pequena elevação inicial em torno de 5 mmol/L. Outros protocolos adotam volumes diferentes; siga um regime, com vigilância intensiva, sem combinar esquemas como se fossem equivalentes.</p>"
+    },
+    {
+      "title": "Previna supercorreção",
+      "html": "<p>Use a menor correção eficaz. Para hiponatremia crônica ou de duração incerta, o limite europeu é de 10 mmol/L no primeiro dia e 8 mmol/L a cada dia seguinte; em alto risco de desmielinização, adote limites mais conservadores com equipe especializada. Hipocalemia, desnutrição, alcoolismo e hepatopatia elevam risco. Considere que repor potássio pode também contribuir para a elevação do sódio.</p>"
+    },
+    {
+      "title": "Observe diurese e tendência, não só o bolus",
+      "html": "<p>A resolução da causa pode produzir diurese aquosa e subida inesperadamente rápida. Monitore sódio e diurese de perto. Se a correção ultrapassar a meta, interrompa o agente ativo e acione avaliação especializada urgente para considerar medidas de conter ou rebaixar a correção sob monitorização.</p>"
+    }
+  ],
+  "drugs": [
+    [
+      "Cloreto de sódio a 3%",
+      "Solução hipertônica",
+      "IV em bolus conforme protocolo; exemplo europeu: 150 mL em 20 minutos com reavaliação",
+      "Somente enquanto indicado pela gravidade e pela resposta",
+      "Sódio e diurese seriados; a meta inicial é pequena elevação, não normalização."
+    ]
+  ],
+  "notes": "Material educacional. Consulte a diretriz e o protocolo institucional; revisão clínica independente pendente.",
+  "references": [
+    {
+      "title": "ESE, ESICM e ERA — Diretriz de diagnóstico e tratamento da hiponatremia",
+      "url": "https://academic.oup.com/ejendo/article/170/3/G1/6668028"
+    },
+    {
+      "title": "Society for Endocrinology — Emergência na hiponatremia sintomática do adulto",
+      "url": "https://www.endocrinology.org/media/xhrhxhxm/emergency-management-of-severe-and-moderately-severely-symptomatic-hyponatraemia-in-adult-patients-2022.pdf"
+    },
+    {
+      "title": "Fernanda Badiani — Distúrbios do Sódio, slides de aula resumo",
+      "url": "https://drive.google.com/file/d/1jUCuwqATaq8D9fP2uMUThAJG0WcMMf1n/view"
+    }
+  ],
+  "case": {
+    "title": "Subida acelerada após resposta inicial",
+    "presentation": "Paciente com hiponatremia crônica tratada com salina hipertônica começa a urinar muito e o sódio sobe mais rápido que o planejado.",
+    "question": "Qual é a resposta inicial?",
+    "options": [
+      "Continuar infusão até normalizar",
+      "Suspender a correção ativa, repetir sódio e discutir contenção da supercorreção",
+      "Desconsiderar a diurese",
+      "Dar alta pela melhora inicial"
+    ],
+    "answer": 1,
+    "explanation": "Diurese aquosa pode acelerar a correção. Interrompa o estímulo ativo, intensifique a vigilância e avalie medidas de resgate com especialista.",
+    "reference": {
+      "title": "ESE, ESICM e ERA — Diretriz de diagnóstico e tratamento da hiponatremia",
+      "url": "https://academic.oup.com/ejendo/article/170/3/G1/6668028"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "hiponatremia-sintomatica-na-uti:f001",
+      "question": "No sintomático grave, qual o objetivo do primeiro tratamento?",
+      "answer": "Melhora dos sintomas com pequena elevação controlada do sódio, evitando normalização brusca."
+    },
+    {
+      "id": "hiponatremia-sintomatica-na-uti:f002",
+      "question": "O que pode alertar para correção excessiva mesmo após suspender o soro?",
+      "answer": "Início abrupto de diurese aquosa ou elevação mais rápida do sódio do que a prevista."
+    }
+  ],
+  "questions": [
+    {
+      "id": "hiponatremia-sintomatica-na-uti:q001",
+      "stem": "Um homem de 58 anos chega à UTI após convulsão nova. O sódio é 112 mmol/L, a glicemia é normal e a osmolalidade sérica confirma hipotonicidade. Não há medida recente de sódio, e a equipe mantém suporte inicial e monitorização. A convulsão é considerada manifestação da hiponatremia no contexto clínico.\n\nAlém do controle da crise, qual estratégia inicial é mais adequada?",
+      "options": [
+        "Corrigir rapidamente até sódio normal na primeira hora.",
+        "Aguardar coleta urinária e diagnóstico etiológico antes de tratar.",
+        "Iniciar bolus monitorado de salina hipertônica a 3%, buscando pequena elevação inicial e reavaliando a resposta.",
+        "Usar exclusivamente restrição de líquidos até recuperar a consciência."
+      ],
+      "answer": 2,
+      "explanation": "Salina hipertônica em bolus monitorado pode reduzir rapidamente sintomas graves, enquanto medições seriadas e exame clínico evitam ultrapassar o necessário.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Um homem de 58 anos chega à UTI após convulsão nova. O sódio é 112 mmol/L, a glicemia é normal e a osmolalidade sérica confirma hipotonicidade. Não há medida recente de sódio, e a equipe mantém suporte inicial e monitorização. A convulsão é considerada manifestação da hiponatremia no contexto clínico.\n\nAlém do controle da crise, qual estratégia inicial é mais adequada?",
+        "options": [
+          "Corrigir rapidamente até sódio normal na primeira hora.",
+          "Aguardar coleta urinária e diagnóstico etiológico antes de tratar.",
+          "Iniciar bolus monitorado de salina hipertônica a 3%, buscando pequena elevação inicial e reavaliando a resposta.",
+          "Usar exclusivamente restrição de líquidos até recuperar a consciência."
+        ],
+        "answer": 2,
+        "why": [
+          "O objetivo urgente é aliviar edema cerebral com uma elevação modesta; normalização rápida aumenta o risco de desmielinização, sobretudo com duração desconhecida.",
+          "A investigação ajuda a tratar a causa, mas não deve atrasar intervenção em presença de sintomas neurológicos graves atribuíveis à hiponatremia.",
+          "Salina hipertônica em bolus monitorado pode reduzir rapidamente sintomas graves, enquanto medições seriadas e exame clínico evitam ultrapassar o necessário.",
+          "Restrição hídrica pode ter papel em situações selecionadas e estáveis, mas é lenta e insuficiente como tratamento único de convulsão hiponatrêmica."
+        ],
+        "key": "Em hiponatremia com sintomas graves, trate cedo e corrija apenas o necessário inicialmente, com monitorização próxima.",
+        "ref": "ESE, ESICM e ERA — Diretriz de diagnóstico e tratamento da hiponatremia",
+        "url": "https://academic.oup.com/ejendo/article/170/3/G1/6668028",
+        "checkedOn": "2026-12-05",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese original após consulta dirigida ao Drive e confronto com fonte externa.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-05",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "ESE, ESICM e ERA — Diretriz de diagnóstico e tratamento da hiponatremia",
+        "url": "https://academic.oup.com/ejendo/article/170/3/G1/6668028",
+        "scope": "Estratificação de sintomas, salina hipertônica, limites e vigilância de correção."
+      },
+      {
+        "title": "Society for Endocrinology — Emergência na hiponatremia sintomática do adulto",
+        "url": "https://www.endocrinology.org/media/xhrhxhxm/emergency-management-of-severe-and-moderately-severely-symptomatic-hyponatraemia-in-adult-patients-2022.pdf",
+        "scope": "Tratamento inicial, metas prudentes e monitorização."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Fernanda Badiani — Distúrbios do Sódio, slides de aula resumo",
+        "url": "https://drive.google.com/file/d/1jUCuwqATaq8D9fP2uMUThAJG0WcMMf1n/view",
+        "scope": "Bloco de hiponatremia: tonicidade, apresentação e correção; metas e vigilância conferidas nas diretrizes.",
+        "driveFileId": "1jUCuwqATaq8D9fP2uMUThAJG0WcMMf1n",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}

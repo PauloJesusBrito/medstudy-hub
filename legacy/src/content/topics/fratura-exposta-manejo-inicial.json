@@ -1,0 +1,154 @@
+{
+  "schemaVersion": 1,
+  "id": "fratura-exposta-manejo-inicial",
+  "legacyIndex": null,
+  "area": "Ortopedia e Traumatologia",
+  "specialty": "Trauma musculoesquelético",
+  "title": "Fratura exposta: manejo inicial",
+  "subtitle": "Antibiótico precoce, proteção da ferida, avaliação neurovascular e transferência",
+  "summary": [
+    [
+      "Reconheça a comunicação com o exterior",
+      "Fratura exposta é aquela em que há comunicação do foco ou hematoma de fratura com o meio externo. Osso visível não é obrigatório: uma ferida pequena próxima ao foco pode comunicar com ele. Se houver dúvida razoável, conduza como suspeita de fratura exposta até avaliação especializada."
+    ],
+    [
+      "Proteja vida, perfusão e membro",
+      "Controle hemorragia e faça abordagem inicial de trauma. Registre pulso, perfusão, força e sensibilidade distais antes e depois de alinhamento ou imobilização quando viável. Isquemia, sangramento importante ou suspeita de síndrome compartimental exigem avaliação imediata da equipe apropriada; pulso palpável não afasta síndrome compartimental."
+    ],
+    [
+      "Feche o ciclo do primeiro atendimento",
+      "Inicie antibiótico IV assim que possível, idealmente até uma hora da lesão segundo BOAST, sem esperar exame de imagem, classificação definitiva ou ida ao centro cirúrgico. Escolha cobertura conforme protocolo local e contaminação. Revise profilaxia antitetânica. Cubra a ferida com curativo estéril apropriado, imobilize e providencie avaliação ou transferência."
+    ],
+    [
+      "Não faça desbridamento improvisado",
+      "Em fraturas abertas de ossos longos, retira-se apenas contaminação grosseira evidente no atendimento inicial conforme protocolo; não traumatize repetidamente a ferida, não faça lavagens parciais como substituto do desbridamento e não suture rotineiramente na emergência. O desbridamento definitivo e o planejamento de cobertura são cirúrgicos."
+    ],
+    [
+      "Classificação não é tamanho isolado",
+      "Gustilo-Anderson considera energia, contaminação, partes moles e lesão vascular, além da extensão da ferida. A avaliação cirúrgica refina a classificação. O tempo para desbridamento depende de contaminação, perfusão e tipo de lesão; avaliação precoce não é sinônimo de usar um único relógio para todos."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Reconheça a comunicação com o exterior",
+      "html": "<p>Fratura exposta é aquela em que há comunicação do foco ou hematoma de fratura com o meio externo. Osso visível não é obrigatório: uma ferida pequena próxima ao foco pode comunicar com ele. Se houver dúvida razoável, conduza como suspeita de fratura exposta até avaliação especializada.</p>"
+    },
+    {
+      "title": "Proteja vida, perfusão e membro",
+      "html": "<p>Controle hemorragia e faça abordagem inicial de trauma. Registre pulso, perfusão, força e sensibilidade distais antes e depois de alinhamento ou imobilização quando viável. Isquemia, sangramento importante ou suspeita de síndrome compartimental exigem avaliação imediata da equipe apropriada; pulso palpável não afasta síndrome compartimental.</p>"
+    },
+    {
+      "title": "Feche o ciclo do primeiro atendimento",
+      "html": "<p>Inicie antibiótico IV assim que possível, idealmente até uma hora da lesão segundo BOAST, sem esperar exame de imagem, classificação definitiva ou ida ao centro cirúrgico. Escolha cobertura conforme protocolo local e contaminação. Revise profilaxia antitetânica. Cubra a ferida com curativo estéril apropriado, imobilize e providencie avaliação ou transferência.</p>"
+    },
+    {
+      "title": "Não faça desbridamento improvisado",
+      "html": "<p>Em fraturas abertas de ossos longos, retira-se apenas contaminação grosseira evidente no atendimento inicial conforme protocolo; não traumatize repetidamente a ferida, não faça lavagens parciais como substituto do desbridamento e não suture rotineiramente na emergência. O desbridamento definitivo e o planejamento de cobertura são cirúrgicos.</p>"
+    },
+    {
+      "title": "Classificação não é tamanho isolado",
+      "html": "<p>Gustilo-Anderson considera energia, contaminação, partes moles e lesão vascular, além da extensão da ferida. A avaliação cirúrgica refina a classificação. O tempo para desbridamento depende de contaminação, perfusão e tipo de lesão; avaliação precoce não é sinônimo de usar um único relógio para todos.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional. Consulte a diretriz e o protocolo institucional; revisão clínica independente pendente.",
+  "references": [
+    {
+      "title": "British Orthopaedic Association — BOAST: Open Fractures",
+      "url": "https://www.boa.ac.uk/resource/boast-4-pdf.html"
+    },
+    {
+      "title": "David Nordon — Fratura Exposta, resumo (2023)",
+      "url": "https://drive.google.com/file/d/1mffA-EE3NRgrMEBWJVMGp9QxNEwWg-fc/view"
+    }
+  ],
+  "case": {
+    "title": "Alteração vascular distal",
+    "presentation": "Pessoa com deformidade na perna e ferida comunicante não apresenta pulso distal, com extremidade fria e pálida.",
+    "question": "O que muda na prioridade?",
+    "options": [
+      "Aguardar classificação no ambulatório",
+      "Tratar a ausência de pulso como irrelevante",
+      "Acionar avaliação urgente ortopédica e vascular, além do suporte e tratamento inicial",
+      "Suturar e liberar"
+    ],
+    "answer": 2,
+    "explanation": "Sinais de isquemia tornam necessária avaliação imediata em paralelo ao cuidado da fratura exposta; não é seguro postergar pela classificação.",
+    "reference": {
+      "title": "British Orthopaedic Association — BOAST: Open Fractures",
+      "url": "https://www.boa.ac.uk/resource/boast-4-pdf.html"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "fratura-exposta-manejo-inicial:f001",
+      "question": "Osso não visível exclui fratura exposta?",
+      "answer": "Não. O critério é comunicação da fratura com o meio externo, mesmo por ferida pequena."
+    },
+    {
+      "id": "fratura-exposta-manejo-inicial:f002",
+      "question": "Quando deve começar o antibiótico IV?",
+      "answer": "Assim que possível na abordagem inicial; não aguardar desbridamento, imagem ou classificação definitiva."
+    }
+  ],
+  "questions": [
+    {
+      "id": "fratura-exposta-manejo-inicial:q001",
+      "stem": "Uma mulher de 42 anos chega ao pronto atendimento com fratura aberta da diáfise da tíbia após queda de altura. A ferida já foi coberta e perfusão e sensibilidade distais estão preservadas. O hospital não possui equipe para o desbridamento definitivo e organiza a transferência. A paciente ainda não recebeu antibiótico.\n\nQual conduta não deve ser adiada pela transferência?",
+      "options": [
+        "Iniciar antibiótico IV conforme o protocolo de fratura exposta.",
+        "Esperar nova radiografia no hospital de destino antes da primeira dose.",
+        "Aguardar classificação definitiva no desbridamento para então prescrever antibiótico.",
+        "Suturar a ferida no pronto atendimento como substituto do antibiótico precoce."
+      ],
+      "answer": 0,
+      "explanation": "A proteção sistêmica deve começar o mais cedo possível na fratura exposta; transferência, imagem e desbridamento não justificam adiar a primeira dose.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Uma mulher de 42 anos chega ao pronto atendimento com fratura aberta da diáfise da tíbia após queda de altura. A ferida já foi coberta e perfusão e sensibilidade distais estão preservadas. O hospital não possui equipe para o desbridamento definitivo e organiza a transferência. A paciente ainda não recebeu antibiótico.\n\nQual conduta não deve ser adiada pela transferência?",
+        "options": [
+          "Iniciar antibiótico IV conforme o protocolo de fratura exposta.",
+          "Esperar nova radiografia no hospital de destino antes da primeira dose.",
+          "Aguardar classificação definitiva no desbridamento para então prescrever antibiótico.",
+          "Suturar a ferida no pronto atendimento como substituto do antibiótico precoce."
+        ],
+        "answer": 0,
+        "why": [
+          "A proteção sistêmica deve começar o mais cedo possível na fratura exposta; transferência, imagem e desbridamento não justificam adiar a primeira dose.",
+          "A imagem auxilia o planejamento, mas o diagnóstico de fratura exposta já é conhecido e a profilaxia inicial não depende da nova radiografia.",
+          "A classificação definitiva pode refinar a cobertura e o plano cirúrgico, mas não é pré-requisito para iniciar o tratamento antimicrobiano precoce.",
+          "Sutura de emergência não substitui profilaxia sistêmica e pode comprometer o manejo da ferida. O fechamento depende de avaliação cirúrgica adequada."
+        ],
+        "key": "Fratura exposta em transferência ainda é fratura exposta: inicie o antibiótico antes de transportar, quando possível e sem atrasar medidas críticas.",
+        "ref": "British Orthopaedic Association — BOAST: Open Fractures",
+        "url": "https://www.boa.ac.uk/resource/boast-4-pdf.html",
+        "checkedOn": "2026-12-05",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese original após consulta dirigida ao Drive e confronto com fonte externa.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-05",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "British Orthopaedic Association — BOAST: Open Fractures",
+        "url": "https://www.boa.ac.uk/resource/boast-4-pdf.html",
+        "scope": "Antibiótico precoce, curativo, transporte, exame e fluxo cirúrgico de fraturas expostas de ossos longos."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "David Nordon — Fratura Exposta, resumo (2023)",
+        "url": "https://drive.google.com/file/d/1mffA-EE3NRgrMEBWJVMGp9QxNEwWg-fc/view",
+        "scope": "Seção 1 e 1.1–1.2: critérios, avaliação de emergência, antibiótico e desbridamento.",
+        "driveFileId": "1mffA-EE3NRgrMEBWJVMGp9QxNEwWg-fc",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}

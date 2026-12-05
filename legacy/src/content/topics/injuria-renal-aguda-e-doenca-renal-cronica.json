@@ -507,37 +507,38 @@
     },
     {
       "id": "injuria-renal-aguda-e-doenca-renal-cronica:q009",
-      "stem": "Qual conjunto de achados configura indicação clássica para considerar terapia renal substitutiva urgente?",
+      "stem": "Um paciente internado desenvolve oligúria e lesão renal aguda. Apesar do tratamento inicial, segue com potássio de 6,8 mEq/L e edema pulmonar que não respondeu às medidas clínicas. A creatinina subiu, mas não é o único achado, e a equipe discute a indicação de terapia renal substitutiva.\n\nQual achado do caso sustenta avaliação urgente para terapia renal substitutiva?",
       "options": [
-        "Creatinina elevada isoladamente",
-        "TFGe abaixo de 60 em uma única coleta",
-        "Hipercalemia refratária, acidose grave refratária, edema pulmonar refratário ou complicações urêmicas",
-        "Oligúria de uma hora sem outros dados"
+        "O valor absoluto da creatinina elevada, independentemente de sintomas ou tendência.",
+        "Uma TFGe abaixo de 60 em uma única coleta, sem levar em conta a situação clínica.",
+        "Hipercalemia e edema pulmonar refratários ao tratamento clínico adequado.",
+        "Oligúria de uma hora isoladamente, sem outras complicações."
       ],
       "answer": 2,
-      "explanation": "A decisão é clínica e guiada por complicações refratárias, não por um valor isolado de creatinina ou ureia. O mnemônico AEIOU pode ajudar a organizar a avaliação.",
+      "explanation": "Hipercalemia persistente e edema pulmonar refratário comprometem segurança imediata; a combinação justifica avaliação urgente para remoção de potássio e volume.",
       "difficulty": "Médio",
       "review": "editorial",
       "editorial": {
-        "stem": "Qual conjunto de achados configura indicação clássica para considerar terapia renal substitutiva urgente?",
+        "stem": "Um paciente internado desenvolve oligúria e lesão renal aguda. Apesar do tratamento inicial, segue com potássio de 6,8 mEq/L e edema pulmonar que não respondeu às medidas clínicas. A creatinina subiu, mas não é o único achado, e a equipe discute a indicação de terapia renal substitutiva.\n\nQual achado do caso sustenta avaliação urgente para terapia renal substitutiva?",
         "options": [
-          "Creatinina elevada isoladamente",
-          "TFGe abaixo de 60 em uma única coleta",
-          "Hipercalemia refratária, acidose grave refratária, edema pulmonar refratário ou complicações urêmicas",
-          "Oligúria de uma hora sem outros dados"
+          "O valor absoluto da creatinina elevada, independentemente de sintomas ou tendência.",
+          "Uma TFGe abaixo de 60 em uma única coleta, sem levar em conta a situação clínica.",
+          "Hipercalemia e edema pulmonar refratários ao tratamento clínico adequado.",
+          "Oligúria de uma hora isoladamente, sem outras complicações."
         ],
         "answer": 2,
         "level": "Médio",
         "why": [
-          "Creatinina isolada não capta urgência nem grau de refratariedade; a tendência e as complicações orientam decisão.",
-          "Alterações eletrolíticas, acidose ou sobrecarga refratárias e complicações urêmicas são indicações reconhecidas para avaliação urgente de diálise.",
-          "TFGe abaixo de 60 em coleta única não equivale a insuficiência renal dialítica e nem confirma cronicidade.",
-          "Uma hora de oligúria sem outros dados requer avaliação, não indica diálise automaticamente."
+          "Creatinina informa função renal e tendência, mas não é um limiar isolado que determina diálise urgente sem considerar complicações e contexto.",
+          "Uma TFGe reduzida isolada não demonstra necessidade de diálise e a estimativa é menos confiável quando a função está mudando rapidamente.",
+          "Hipercalemia persistente e edema pulmonar refratário comprometem segurança imediata; a combinação justifica avaliação urgente para remoção de potássio e volume.",
+          "A oligúria breve merece avaliação de causa e persistência, mas isoladamente não define necessidade imediata de terapia renal substitutiva neste contexto."
         ],
-        "key": "A decisão é clínica e guiada por complicações refratárias, não por um valor isolado de creatinina ou ureia. O mnemônico AEIOU pode ajudar a organizar a avaliação.",
+        "key": "Decida pelo conjunto de complicações e pela refratariedade, não por um número isolado de creatinina ou TFGe.",
         "ref": "NICE NG148 — Lesão renal aguda",
         "url": "https://www.nice.org.uk/guidance/ng148/chapter/recommendations",
-        "checkedOn": "2026-12-05"
+        "checkedOn": "2026-12-05",
+        "format": "clinical-vignette"
       }
     },
     {

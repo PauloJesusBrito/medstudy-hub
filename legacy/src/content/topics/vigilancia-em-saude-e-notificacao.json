@@ -1,0 +1,163 @@
+{
+  "schemaVersion": 1,
+  "id": "vigilancia-em-saude-e-notificacao",
+  "legacyIndex": null,
+  "area": "Medicina Preventiva e APS",
+  "specialty": "Saúde coletiva",
+  "title": "Vigilância em saúde e notificação",
+  "subtitle": "Da suspeita à comunicação e ao seguimento, sem esperar confirmação quando a norma assim exige",
+  "summary": [
+    [
+      "Vigilância e assistência se complementam",
+      "A equipe atende a necessidade individual e, quando reconhece um evento notificável, comunica a vigilância. A vigilância epidemiológica acompanha doenças e eventos para orientar prevenção e resposta; a sanitária atua sobre riscos de produtos e serviços; a ambiental e a de saúde do trabalhador observam seus próprios riscos e exposições, com articulação entre elas."
+    ],
+    [
+      "Identifique o evento e a regra aplicável",
+      "Consulte a lista nacional vigente e as listas estaduais ou municipais. Veja se a definição exige notificação diante da suspeita ou da confirmação, a periodicidade e as instâncias que devem receber a informação. Não use listas antigas da apostila como se fossem norma atual."
+    ],
+    [
+      "Não troque prazo por sistema",
+      "A notificação imediata é feita em até 24 horas a partir do conhecimento, pelo meio mais rápido disponível e conforme fluxo. A semanal segue prazo e encaminhamento próprios. Preencher o prontuário ou solicitar exame não substitui a comunicação devida; registre no sistema indicado segundo orientação oficial."
+    ],
+    [
+      "Diferencie comunicar, investigar e encerrar",
+      "A comunicação inicial aciona o fluxo e pode preceder confirmação. Investigar significa qualificar a hipótese e os dados; classificar e encerrar o caso exige aplicar a definição pertinente. Caso descartado após investigação não torna errada uma notificação de suspeita que a norma exigia."
+    ],
+    [
+      "Proteja dado pessoal e acompanhe",
+      "Registre dados necessários pelos canais institucionais autorizados, confira completude e evite enviar dados sensíveis por meios informais. Combine responsável pelo acompanhamento, mantenha a assistência e atualize o registro após os desdobramentos."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Vigilância e assistência se complementam",
+      "html": "<p>A equipe atende a necessidade individual e, quando reconhece um evento notificável, comunica a vigilância. A vigilância epidemiológica acompanha doenças e eventos para orientar prevenção e resposta; a sanitária atua sobre riscos de produtos e serviços; a ambiental e a de saúde do trabalhador observam seus próprios riscos e exposições, com articulação entre elas.</p>"
+    },
+    {
+      "title": "Identifique o evento e a regra aplicável",
+      "html": "<p>Consulte a lista nacional vigente e as listas estaduais ou municipais. Veja se a definição exige notificação diante da suspeita ou da confirmação, a periodicidade e as instâncias que devem receber a informação. Não use listas antigas da apostila como se fossem norma atual.</p>"
+    },
+    {
+      "title": "Não troque prazo por sistema",
+      "html": "<p>A notificação imediata é feita em até 24 horas a partir do conhecimento, pelo meio mais rápido disponível e conforme fluxo. A semanal segue prazo e encaminhamento próprios. Preencher o prontuário ou solicitar exame não substitui a comunicação devida; registre no sistema indicado segundo orientação oficial.</p>"
+    },
+    {
+      "title": "Diferencie comunicar, investigar e encerrar",
+      "html": "<p>A comunicação inicial aciona o fluxo e pode preceder confirmação. Investigar significa qualificar a hipótese e os dados; classificar e encerrar o caso exige aplicar a definição pertinente. Caso descartado após investigação não torna errada uma notificação de suspeita que a norma exigia.</p>"
+    },
+    {
+      "title": "Proteja dado pessoal e acompanhe",
+      "html": "<p>Registre dados necessários pelos canais institucionais autorizados, confira completude e evite enviar dados sensíveis por meios informais. Combine responsável pelo acompanhamento, mantenha a assistência e atualize o registro após os desdobramentos.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional. Consulte a diretriz e o protocolo institucional; revisão clínica independente pendente.",
+  "references": [
+    {
+      "title": "Ministério da Saúde — Notificação compulsória e lista nacional vigente",
+      "url": "https://www.gov.br/saude/pt-br/composicao/svsa/notificacao-compulsoria/notificacao-compulsoria/"
+    },
+    {
+      "title": "Ministério da Saúde — Portaria de Consolidação GM/MS nº 4, Anexo V",
+      "url": "https://bvsms.saude.gov.br/bvs/saudelegis/gm/2017/prc0004_03_10_2017_comp.html"
+    },
+    {
+      "title": "Camilo Ramos — Vigilância em Saúde, resumo (2021)",
+      "url": "https://drive.google.com/file/d/1HypP--npXDDn28aMdE0dVqc6zVeZ2_e3/view"
+    }
+  ],
+  "case": {
+    "title": "Comunicação e cuidado simultâneos",
+    "presentation": "A equipe de uma UBS identifica um evento que deve ser comunicado de imediato pela regra local; a pessoa ainda está sendo atendida.",
+    "question": "Como conciliar as duas tarefas?",
+    "options": [
+      "Tratar e comunicar pelo fluxo institucional, sem interromper assistência",
+      "Aguardar alta para avisar vigilância",
+      "Transmitir dados em grupo informal",
+      "Registrar apenas no prontuário"
+    ],
+    "answer": 0,
+    "explanation": "Assistência e comunicação são complementares. O canal institucional protege os dados e permite o encaminhamento no prazo.",
+    "reference": {
+      "title": "Ministério da Saúde — Notificação compulsória e lista nacional vigente",
+      "url": "https://www.gov.br/saude/pt-br/composicao/svsa/notificacao-compulsoria/notificacao-compulsoria/"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "vigilancia-em-saude-e-notificacao:f001",
+      "question": "Qual o prazo máximo da notificação compulsória imediata?",
+      "answer": "Até 24 horas a partir do conhecimento, usando o meio mais rápido disponível previsto no fluxo."
+    },
+    {
+      "id": "vigilancia-em-saude-e-notificacao:f002",
+      "question": "Suspeita notificada é confirmação diagnóstica?",
+      "answer": "Não. A notificação inicia o fluxo; investigação e classificação final são etapas diferentes."
+    }
+  ],
+  "questions": [
+    {
+      "id": "vigilancia-em-saude-e-notificacao:q001",
+      "stem": "Em um plantão de sábado, uma médica identifica caso que, conforme a lista vigente e o protocolo local da rede, deve ser notificado imediatamente já na suspeita. A amostra para exame confirmatório foi colhida, mas o resultado só ficará disponível na semana seguinte. A unidade possui canal institucional de contato com a vigilância.\n\nQual é a conduta correta quanto à notificação?",
+      "options": [
+        "Aguardar confirmação laboratorial para evitar registrar um caso que pode ser descartado.",
+        "Registrar apenas no prontuário e revisar a lista na próxima reunião da equipe.",
+        "Comunicar no fluxo imediato pelo meio institucional mais rápido, em até 24 horas do conhecimento.",
+        "Aguardar a consolidação semanal porque o atendimento ocorreu no fim de semana."
+      ],
+      "answer": 2,
+      "explanation": "A regra apresentada exige comunicação imediata na suspeita. Utilize o meio institucional mais rápido dentro de 24 horas e acompanhe a investigação.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Em um plantão de sábado, uma médica identifica caso que, conforme a lista vigente e o protocolo local da rede, deve ser notificado imediatamente já na suspeita. A amostra para exame confirmatório foi colhida, mas o resultado só ficará disponível na semana seguinte. A unidade possui canal institucional de contato com a vigilância.\n\nQual é a conduta correta quanto à notificação?",
+        "options": [
+          "Aguardar confirmação laboratorial para evitar registrar um caso que pode ser descartado.",
+          "Registrar apenas no prontuário e revisar a lista na próxima reunião da equipe.",
+          "Comunicar no fluxo imediato pelo meio institucional mais rápido, em até 24 horas do conhecimento.",
+          "Aguardar a consolidação semanal porque o atendimento ocorreu no fim de semana."
+        ],
+        "answer": 2,
+        "why": [
+          "O critério deste evento exige comunicação na suspeita, e eventual descarte após investigação não torna inadequado o aviso feito no prazo.",
+          "Prontuário documenta o atendimento individual, mas não substitui a comunicação obrigatória à autoridade de saúde pelo canal indicado para esse evento.",
+          "A regra apresentada exige comunicação imediata na suspeita. Utilize o meio institucional mais rápido dentro de 24 horas e acompanhe a investigação.",
+          "A classificação de periodicidade não muda com o dia da semana; o plantão deve seguir o fluxo imediato previsto para aquele evento."
+        ],
+        "key": "Notifique a suspeita quando a regra do evento assim exigir. Confirmação e encerramento vêm depois.",
+        "ref": "Ministério da Saúde — Notificação compulsória e lista nacional vigente",
+        "url": "https://www.gov.br/saude/pt-br/composicao/svsa/notificacao-compulsoria/notificacao-compulsoria/",
+        "checkedOn": "2026-12-05",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese original após consulta dirigida ao Drive e confronto com fonte externa.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-05",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "Ministério da Saúde — Notificação compulsória e lista nacional vigente",
+        "url": "https://www.gov.br/saude/pt-br/composicao/svsa/notificacao-compulsoria/notificacao-compulsoria/",
+        "scope": "Fluxos, caráter obrigatório e consulta da lista e normas atualizadas."
+      },
+      {
+        "title": "Ministério da Saúde — Portaria de Consolidação GM/MS nº 4, Anexo V",
+        "url": "https://bvsms.saude.gov.br/bvs/saudelegis/gm/2017/prc0004_03_10_2017_comp.html",
+        "scope": "Definições e prazos de notificação imediata e semanal; conferir alterações posteriores."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Camilo Ramos — Vigilância em Saúde, resumo (2021)",
+        "url": "https://drive.google.com/file/d/1HypP--npXDDn28aMdE0dVqc6zVeZ2_e3/view",
+        "scope": "Seções 1 e 2: componentes da vigilância, atribuições e notificação; lista e prazos conferidos em fontes oficiais.",
+        "driveFileId": "1HypP--npXDDn28aMdE0dVqc6zVeZ2_e3",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}
