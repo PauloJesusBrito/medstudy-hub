@@ -74,7 +74,8 @@ with sync_playwright() as p:
     page.select_option('#scienceCoverage','yes')
     assert page.locator('.science-record').count()==consulted
     page.select_option('#scienceArea','Pediatria')
-    assert page.locator('.science-record').count()==0
+    consulted_pediatrics = page.evaluate('topicRecords.filter(topic=>topic.area==="Pediatria"&&topic.provenance.acervoConsultado).length')
+    assert page.locator('.science-record').count()==consulted_pediatrics
     page.select_option('#scienceArea','')
     page.select_option('#scienceCoverage','no')
     assert page.locator('.science-record').count()==counts['chapters']-consulted
