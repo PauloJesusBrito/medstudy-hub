@@ -1,32 +1,24 @@
 # Mapa de lacunas das áreas de estudo
 
-Levantamento de 5 de dezembro de 2026. O inventário das 26 coleções e dos 2.861 arquivos foi cruzado com o catálogo do Hub. A tabela é uma fila inicial de temas, não uma auditoria de conteúdo de todos os PDFs. Busca por título e pasta também não exclui que um assunto esteja dentro de outro documento.
+Fechamento do recorte editorial de 5 de dezembro de 2026. A fila anterior de lacunas nas 10 áreas foi cruzada com o inventário da pasta Estratégia Med (26 coleções, 2.861 arquivos). Esta entrega cobre os temas nomeados nessa fila; não equivale a uma síntese integral de todos os PDFs do acervo.
 
-- **Publicado**: o Hub tem capítulo. A contagem é da área inteira.
-- **Tem material e falta capítulo**: foi identificado material pertinente pelo título/pasta; o texto ainda deve ser consultado antes de escrever.
-- **Falta fonte adequada no recorte**: não foi localizada fonte específica na busca inicial para a lacuna indicada. Não avançar usando nomes genéricos como se fossem evidência.
+| Área | Capítulos no Hub | Temas do lote consolidado | Base e limites |
+|---|---:|---|---|
+| Medicina Intensiva | 8 | Lesão renal aguda na UTI; SDRA; desmame; sedação e delirium na UTI | LRA: Drive e KDIGO. Os outros três usam diretrizes de sociedades; sem correspondência direta confirmada no Drive. |
+| Urgência e Emergência | 7 | Via aérea difícil e capnografia; intoxicações exógenas e toxíndromes | Drive consultado em trauma/vias aéreas e intoxicações; algoritmo e capnografia conferidos na DAS; toxicologia na AHA e no CIATox. Trauma hemorrágico está em Cirurgia. |
+| Medicina Preventiva e APS | 8 | Sistemas de Informação em Saúde; segurança do paciente na APS | Sistemas: Drive e Ministério da Saúde, incluindo Siaps. Segurança: OMS e Anvisa, sem fonte direta confirmada no Drive. |
+| Clínica Médica | 22 | Hepatites virais | Drive e fontes do Ministério da Saúde; abordagem clínica e diagnóstica, sem duplicar cirrose. |
+| Cirurgia | 7 | Trauma e choque hemorrágico | Drive e diretriz europeia; capítulo único, também pertinente a Urgência. |
+| Pediatria | 7 | Choque pediátrico | Drive, SSC 2026 e AHA/AAP. |
+| Ginecologia e Obstetrícia | 7 | Rastreamento do câncer de mama | Drive e INCA/Ministério da Saúde, com distinção entre rastreamento populacional, acesso por demanda e investigação de sintomas. |
+| Ortopedia e Traumatologia | 4 | Lombalgia e sinais de alerta | Drive e ACR. |
+| Psiquiatria | 4 | Delirium no hospital | NICE para o contexto hospitalar, sem fonte direta confirmada no Drive. Intoxicações está em Urgência para não duplicar. |
+| Fundamentos e habilidades médicas | 6 | Semiologia musculoesquelética; comunicação de notícias difíceis | Semiologia: Drive e referências profissionais. Comunicação: INCA, sem fonte direta confirmada no Drive. |
 
-| Área | Publicado após este lote | Tem material e falta capítulo | Falta fonte adequada no recorte |
-|---|---|---|---|
-| Medicina Intensiva | 4: monitorização, gasometria, choque cardiogênico e hiponatremia | Lesão renal aguda na UTI: coleção Nefrologia, slides de LRA. Antes de criar um capítulo, verificar se extensão da seção existente é suficiente. | Ventilação protetora na SDRA, desmame ventilatório e sedação/delirium na UTI. |
-| Urgência e Emergência | 5: sepse, ACLS, anafilaxia, hipercalemia e HDA não varicosa | Trauma e choque: resumo da coleção Cirurgia e resumo de politrauma ortopédico. | Capnografia e via aérea difícil: não foi localizado material com título/pasta específico. |
-| Medicina Preventiva e APS | 6: SUS/APS, indicadores, epidemiologia, testes diagnósticos, rastreamento de colo e vigilância | Sistemas de Informação em Saúde: material na coleção Medicina Preventiva (pasta 21). | Segurança do paciente na APS como tema específico. |
-| Clínica Médica | 21, incluindo insuficiência cardíaca, cirrose e DRC | Hepatites virais: coleção Hepatologia. HDA não varicosa já publicada em Urgência. | — |
-| Cirurgia | 6, incluindo hérnias, apendicite e vias biliares | Trauma e choque: resumo de Cirurgia. Planejar junto ao tema de Urgência para evitar duplicação. | — |
-| Pediatria | 6, incluindo diarreia, icterícia e reanimação neonatal | Choque pediátrico: resumo da coleção Pediatria. | — |
-| Ginecologia e Obstetrícia | 6, incluindo partograma, hipertensão gestacional e parto prematuro | Rastreamento de câncer de mama: coleção Ginecologia. | — |
-| Ortopedia e Traumatologia | 3: fraturas, displasia de quadril e manejo da fratura exposta | Doenças da coluna: resumo da coleção Ortopedia. | — |
-| Psiquiatria | 3: depressão, bipolaridade e ansiedade/pânico | Intoxicações exógenas: material da coleção Psiquiatria para avaliar interseção com Urgência. | Delirium como capítulo específico: não encontrado por título/pasta nesta passada. |
-| Fundamentos e habilidades médicas | 4, incluindo ECG e radiografia de tórax | Anatomia e semiologia musculoesquelética: resumo da coleção Ortopedia. Reanimação neonatal já publicada em Pediatria. | Componente específico de comunicação de más notícias: ainda requer verificar a coleção de habilidades. |
+## Critérios de cobertura
 
-## Lote anterior (2)
-
-Foram lidos seis PDFs do Drive para escrever capítulos originais: gasometria arterial na UTI, choque cardiogênico, anafilaxia, hipercalemia, testes diagnósticos e rastreamento de colo na APS. Os PDFs não foram copiados para o repositório. As seções consultadas e referências externas ficam em cada capítulo.
-
-As questões sobre elevação passiva das pernas, hipercalemia na lesão renal aguda e coordenação da APS ganharam enunciados clínicos, sem alterar IDs, posição do gabarito ou escopo. Os capítulos novos trazem um caso guiado, dois flashcards e uma questão de quatro alternativas comentadas. Revisão clínica independente segue pendente.
-
-## Lote 3
-
-Foram incluídos seis capítulos após leitura de trechos de seis materiais do Drive: HDA não varicosa em Urgência, fratura exposta em Ortopedia, vigilância/notificação em APS, reanimação neonatal em Pediatria, trabalho de parto prematuro em Obstetrícia e hiponatremia em Intensiva. Com a reanimação, a estação de 2023 foi fonte de pontos para treino e o algoritmo da SBP 2026 orientou a conduta.
-
-Dois enunciados anteriores foram reformulados, sobre longitudinalidade na APS e indicações urgentes de terapia renal substitutiva. Os IDs e as posições de gabarito permaneceram.
+- São 16 capítulos novos, 16 casos guiados, 32 flashcards e 16 questões originais no formato de vinheta, cada uma com quatro justificativas individuais.
+- Dez capítulos trazem registros da leitura dirigida de PDFs do Drive; seis foram escritos com fontes oficiais externas, sem atribuir a elas uma cobertura inexistente no Drive. Na via aérea, a cobertura do acervo é parcial: a fonte interna trata de vias aéreas no trauma, e a referência da DAS orienta a parte específica de intubação difícil e capnografia.
+- A navegação e os IDs anteriores foram preservados. LRA na UTI foca em perfusão, congestão e reavaliação à beira do leito; o capítulo de LRA e DRC permanece como fundamento. O delirium na enfermaria e a sedação na UTI têm objetivos distintos.
+- As referências aparecem por capítulo, com os trechos do Drive consultados descritos separadamente das diretrizes. Os PDFs originais permanecem no Drive, sem redistribuição.
+- Trata-se de material de estudo. A revisão clínica independente permanece pendente. O formato de vinheta dos exercícios novos não converte retroativamente o restante do banco.

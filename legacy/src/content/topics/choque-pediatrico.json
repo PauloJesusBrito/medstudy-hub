@@ -1,0 +1,163 @@
+{
+  "schemaVersion": 1,
+  "id": "choque-pediatrico",
+  "legacyIndex": null,
+  "area": "Pediatria",
+  "specialty": "Emergências pediátricas",
+  "title": "Choque pediátrico",
+  "subtitle": "Hipoperfusão antes da hipotensão, reavaliação e escalonamento",
+  "summary": [
+    [
+      "Aprender a reconhecer",
+      "Alteração do estado mental, perfusão periférica e pulsos, enchimento capilar e queda de diurese levantam suspeita. Hipotensão pode ser tardia e a frequência cardíaca depende de idade e contexto."
+    ],
+    [
+      "Classificar pelo mecanismo",
+      "Considere perda de volume, vasodilatação, falha de bomba ou obstrução. Achados se sobrepõem; crepitações, fígado aumentado ou piora respiratória após fluido pedem avaliação cardiopulmonar e revisão da estratégia."
+    ],
+    [
+      "Abordar em paralelo",
+      "Assegure oxigenação e acesso apropriado, avalie glicemia e trate rapidamente a causa provável. Na suspeita de sepse, integração da assistência, antimicrobiano precoce e controle de foco não dependem de hipotensão."
+    ],
+    [
+      "Reavaliar cada etapa",
+      "Quando indicada, reposição é titulada com reavaliação de perfusão e sobrecarga a cada etapa. Recomendação varia com recursos e mecanismo; não aplique um alvo fixo indistintamente."
+    ],
+    [
+      "Escalonar e transferir",
+      "Perfusão inadequada persistente requer ajuda especializada e avaliação de suporte vasoativo segundo perfil e protocolo. Use critérios atuais de sepse pediátrica conforme a finalidade; não espere um escore para reconhecer deterioração."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Aprender a reconhecer",
+      "html": "<p>Alteração do estado mental, perfusão periférica e pulsos, enchimento capilar e queda de diurese levantam suspeita. Hipotensão pode ser tardia e a frequência cardíaca depende de idade e contexto.</p>"
+    },
+    {
+      "title": "Classificar pelo mecanismo",
+      "html": "<p>Considere perda de volume, vasodilatação, falha de bomba ou obstrução. Achados se sobrepõem; crepitações, fígado aumentado ou piora respiratória após fluido pedem avaliação cardiopulmonar e revisão da estratégia.</p>"
+    },
+    {
+      "title": "Abordar em paralelo",
+      "html": "<p>Assegure oxigenação e acesso apropriado, avalie glicemia e trate rapidamente a causa provável. Na suspeita de sepse, integração da assistência, antimicrobiano precoce e controle de foco não dependem de hipotensão.</p>"
+    },
+    {
+      "title": "Reavaliar cada etapa",
+      "html": "<p>Quando indicada, reposição é titulada com reavaliação de perfusão e sobrecarga a cada etapa. Recomendação varia com recursos e mecanismo; não aplique um alvo fixo indistintamente.</p>"
+    },
+    {
+      "title": "Escalonar e transferir",
+      "html": "<p>Perfusão inadequada persistente requer ajuda especializada e avaliação de suporte vasoativo segundo perfil e protocolo. Use critérios atuais de sepse pediátrica conforme a finalidade; não espere um escore para reconhecer deterioração.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional. Consulte a diretriz e o protocolo institucional; revisão clínica independente pendente.",
+  "references": [
+    {
+      "title": "SCCM — Surviving Sepsis Campaign pediátrica (2026)",
+      "url": "https://www.sccm.org/clinical-resources/guidelines/guidelines/surviving-sepsis-campaign-international-guidelines-for-the-management-of-sepsis-and-septic-shock-in"
+    },
+    {
+      "title": "AHA/AAP — Suporte avançado de vida pediátrico (2025)",
+      "url": "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/pediatric-advanced-life-support"
+    },
+    {
+      "title": "Andrea Makssoudian — Choque em Pediatria (2023)",
+      "url": "https://drive.google.com/file/d/1_Yhy2BO6Q1rg9peUb9GH6ZzJGVyALzA7/view"
+    }
+  ],
+  "case": {
+    "title": "Piora depois de fluido",
+    "presentation": "Uma criança com má perfusão recebe reposição inicial. Fica mais dispneica, surgem estertores e o fígado torna-se palpável mais abaixo do rebordo.",
+    "question": "Qual é o próximo raciocínio?",
+    "options": [
+      "Repetir bolus automaticamente",
+      "Pausar bolus e reavaliar sobrecarga e função cardíaca",
+      "Excluir choque pois há congestão",
+      "Aguardar hipotensão antes de agir"
+    ],
+    "answer": 1,
+    "explanation": "Sobrecarga nova aponta para risco de fluido adicional e exige reavaliação do mecanismo e do suporte.",
+    "reference": {
+      "title": "SCCM — Surviving Sepsis Campaign pediátrica (2026)",
+      "url": "https://www.sccm.org/clinical-resources/guidelines/guidelines/surviving-sepsis-campaign-international-guidelines-for-the-management-of-sepsis-and-septic-shock-in"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "choque-pediatrico:f001",
+      "question": "Pressão normal afasta choque pediátrico?",
+      "answer": "Não. Avalie perfusão, pulsos, estado mental e diurese."
+    },
+    {
+      "id": "choque-pediatrico:f002",
+      "question": "Por que examinar após cada etapa da reposição?",
+      "answer": "Para identificar melhora, persistência da hipoperfusão ou aparecimento de sobrecarga antes de continuar."
+    }
+  ],
+  "questions": [
+    {
+      "id": "choque-pediatrico:q001",
+      "stem": "Um menino de cinco anos chega com febre e tosse há três dias. Está sonolento, taquicárdico para a idade, com pulsos periféricos fracos, enchimento capilar de cinco segundos e pouca urina, embora a pressão medida ainda não esteja baixa.\n\nQual interpretação é mais adequada?",
+      "options": [
+        "A pressão normal exclui choque até segunda medida",
+        "A febre explica todos os achados e permite observação sem reavaliação",
+        "O quadro já comprova mecanismo exclusivamente cardiogênico",
+        "Há sinais de choque apesar da pressão preservada, com necessidade de intervenção e reavaliação imediatas"
+      ],
+      "answer": 3,
+      "explanation": "A pressão ainda preservada é compatível com choque compensado; reconhecer a hipoperfusão permite estabilizar e tratar a causa antes da descompensação.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Um menino de cinco anos chega com febre e tosse há três dias. Está sonolento, taquicárdico para a idade, com pulsos periféricos fracos, enchimento capilar de cinco segundos e pouca urina, embora a pressão medida ainda não esteja baixa.\n\nQual interpretação é mais adequada?",
+        "options": [
+          "A pressão normal exclui choque até segunda medida",
+          "A febre explica todos os achados e permite observação sem reavaliação",
+          "O quadro já comprova mecanismo exclusivamente cardiogênico",
+          "Há sinais de choque apesar da pressão preservada, com necessidade de intervenção e reavaliação imediatas"
+        ],
+        "answer": 3,
+        "why": [
+          "Crianças podem manter pressão por compensação vasomotora; pulsos fracos, oligúria e alteração de consciência precisam ser considerados antes que surja hipotensão franca.",
+          "Febre pode elevar a frequência cardíaca, mas não explica de maneira segura o conjunto de alteração de consciência, oligúria e perfusão periférica ruim.",
+          "Os achados confirmam preocupação com hipoperfusão, não um mecanismo exclusivo de falha de bomba; a infecção deve orientar investigação e tratamento concomitantes.",
+          "A pressão ainda preservada é compatível com choque compensado; reconhecer a hipoperfusão permite estabilizar e tratar a causa antes da descompensação."
+        ],
+        "key": "Reconheça choque pela perfusão, e não somente pela pressão.",
+        "ref": "SCCM — Surviving Sepsis Campaign pediátrica (2026)",
+        "url": "https://www.sccm.org/clinical-resources/guidelines/guidelines/surviving-sepsis-campaign-international-guidelines-for-the-management-of-sepsis-and-septic-shock-in",
+        "checkedOn": "2026-12-05",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese original após consulta dirigida ao Drive e confronto com fonte externa.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-05",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "SCCM — Surviving Sepsis Campaign pediátrica (2026)",
+        "url": "https://www.sccm.org/clinical-resources/guidelines/guidelines/surviving-sepsis-campaign-international-guidelines-for-the-management-of-sepsis-and-septic-shock-in",
+        "scope": "Reconhecimento, recursos e decisão de reposição guiada pela resposta."
+      },
+      {
+        "title": "AHA/AAP — Suporte avançado de vida pediátrico (2025)",
+        "url": "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/pediatric-advanced-life-support",
+        "scope": "Reconhecimento de instabilidade e suporte inicial."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Andrea Makssoudian — Choque em Pediatria (2023)",
+        "url": "https://drive.google.com/file/d/1_Yhy2BO6Q1rg9peUb9GH6ZzJGVyALzA7/view",
+        "scope": "Seções 1–3 e 8: compensação, tipos e choque distributivo; critérios e tratamento atualizados nas diretrizes.",
+        "driveFileId": "1_Yhy2BO6Q1rg9peUb9GH6ZzJGVyALzA7",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}

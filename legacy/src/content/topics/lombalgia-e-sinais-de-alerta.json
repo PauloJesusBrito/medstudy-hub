@@ -1,0 +1,154 @@
+{
+  "schemaVersion": 1,
+  "id": "lombalgia-e-sinais-de-alerta",
+  "legacyIndex": null,
+  "area": "Ortopedia e Traumatologia",
+  "specialty": "Coluna vertebral",
+  "title": "Lombalgia e sinais de alerta",
+  "subtitle": "Avaliação neurológica, cauda equina e uso de imagem",
+  "summary": [
+    [
+      "Classificar a apresentação",
+      "Diferencie dor lombar inespecífica, radicular e suspeita de doença grave. Observe função, duração, trauma, histórico de câncer, imunossupressão, febre e evolução neurológica."
+    ],
+    [
+      "Examinar com propósito",
+      "Teste força, sensibilidade, reflexos e marcha quando possível. Irradiação compatível com raiz e testes de tensão ajudam na localização, mas não substituem a avaliação de déficit progressivo."
+    ],
+    [
+      "Sinais de cauda equina",
+      "Retenção urinária nova, alteração de sensibilidade em sela e fraqueza bilateral ou progressiva exigem investigação urgente. A combinação é particularmente preocupante; não espere todos os sinais para encaminhar."
+    ],
+    [
+      "Quando pedir imagem",
+      "Evite imagem de rotina na lombalgia aguda sem sinais de alerta. Se houver suspeita de cauda equina, a ressonância lombar é usualmente apropriada e a avaliação deve ser urgente."
+    ],
+    [
+      "Manejo e retorno",
+      "Em quadros inespecíficos, oriente atividade tolerada e retorno se houver sinais novos. Discuta analgesia individual considerando contraindicações e reavalie evolução funcional; achados degenerativos na imagem nem sempre explicam os sintomas."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Classificar a apresentação",
+      "html": "<p>Diferencie dor lombar inespecífica, radicular e suspeita de doença grave. Observe função, duração, trauma, histórico de câncer, imunossupressão, febre e evolução neurológica.</p>"
+    },
+    {
+      "title": "Examinar com propósito",
+      "html": "<p>Teste força, sensibilidade, reflexos e marcha quando possível. Irradiação compatível com raiz e testes de tensão ajudam na localização, mas não substituem a avaliação de déficit progressivo.</p>"
+    },
+    {
+      "title": "Sinais de cauda equina",
+      "html": "<p>Retenção urinária nova, alteração de sensibilidade em sela e fraqueza bilateral ou progressiva exigem investigação urgente. A combinação é particularmente preocupante; não espere todos os sinais para encaminhar.</p>"
+    },
+    {
+      "title": "Quando pedir imagem",
+      "html": "<p>Evite imagem de rotina na lombalgia aguda sem sinais de alerta. Se houver suspeita de cauda equina, a ressonância lombar é usualmente apropriada e a avaliação deve ser urgente.</p>"
+    },
+    {
+      "title": "Manejo e retorno",
+      "html": "<p>Em quadros inespecíficos, oriente atividade tolerada e retorno se houver sinais novos. Discuta analgesia individual considerando contraindicações e reavalie evolução funcional; achados degenerativos na imagem nem sempre explicam os sintomas.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional. Consulte a diretriz e o protocolo institucional; revisão clínica independente pendente.",
+  "references": [
+    {
+      "title": "ACR — Critérios de adequação: lombalgia",
+      "url": "https://acsearch.acr.org/docs/69483/Narrative/"
+    },
+    {
+      "title": "David Nordon — Doenças da Coluna Vertebral (2023)",
+      "url": "https://drive.google.com/file/d/1NYGhUSZQvIXzZXSj_nxB5-KTwKqHl_FP/view"
+    }
+  ],
+  "case": {
+    "title": "Dor depois de esforço",
+    "presentation": "Uma pessoa de 37 anos refere dor lombar há quatro dias após carregar caixas, sem irradiação, febre, trauma relevante ou déficit neurológico.",
+    "question": "Qual conduta de imagem é mais adequada?",
+    "options": [
+      "Ressonância urgente",
+      "Tomografia em todos os casos",
+      "Não pedir imagem imediata e orientar retorno com sinais de alarme",
+      "Radiografia diária até resolver a dor"
+    ],
+    "answer": 2,
+    "explanation": "Na lombalgia aguda sem sinais de alerta, imagem inicial de rotina não costuma acrescentar informação que modifique o manejo.",
+    "reference": {
+      "title": "ACR — Critérios de adequação: lombalgia",
+      "url": "https://acsearch.acr.org/docs/69483/Narrative/"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "lombalgia-e-sinais-de-alerta:f001",
+      "question": "Quais sinais levantam suspeita de cauda equina?",
+      "answer": "Retenção urinária recente, anestesia em sela e déficit bilateral ou progressivo."
+    },
+    {
+      "id": "lombalgia-e-sinais-de-alerta:f002",
+      "question": "Toda dor irradiada exige ressonância imediata?",
+      "answer": "Não. O momento depende de sinais de alerta, progressão, persistência e se o resultado vai modificar o manejo."
+    }
+  ],
+  "questions": [
+    {
+      "id": "lombalgia-e-sinais-de-alerta:q001",
+      "stem": "Um motorista de 46 anos chega à emergência com lombalgia e dor posterior nas duas pernas. Nas últimas horas, não conseguiu urinar, percebeu perda de sensibilidade ao se higienizar e passou a ter dificuldade de elevar ambos os pés.\n\nQual conduta é mais apropriada?",
+      "options": [
+        "Antiinflamatório e retorno eletivo em seis semanas",
+        "Suspeitar de síndrome da cauda equina e providenciar avaliação e ressonância urgentes",
+        "Radiografia simples e alta se não houver fratura",
+        "Tratar inicialmente como infecção urinária isolada"
+      ],
+      "answer": 1,
+      "explanation": "Retenção nova, alteração sensitiva em sela e fraqueza bilateral configuram forte suspeita de compressão da cauda equina, exigindo avaliação urgente e imagem apropriada.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Um motorista de 46 anos chega à emergência com lombalgia e dor posterior nas duas pernas. Nas últimas horas, não conseguiu urinar, percebeu perda de sensibilidade ao se higienizar e passou a ter dificuldade de elevar ambos os pés.\n\nQual conduta é mais apropriada?",
+        "options": [
+          "Antiinflamatório e retorno eletivo em seis semanas",
+          "Suspeitar de síndrome da cauda equina e providenciar avaliação e ressonância urgentes",
+          "Radiografia simples e alta se não houver fratura",
+          "Tratar inicialmente como infecção urinária isolada"
+        ],
+        "answer": 1,
+        "why": [
+          "O atraso pode prolongar uma compressão com ameaça de déficit persistente e não se justifica diante da associação de retenção e alterações neurológicas.",
+          "Retenção nova, alteração sensitiva em sela e fraqueza bilateral configuram forte suspeita de compressão da cauda equina, exigindo avaliação urgente e imagem apropriada.",
+          "Uma radiografia pode mostrar alterações ósseas, mas não exclui compressão neural e não autoriza alta em presença dos sinais descritos no caso.",
+          "Infecção urinária isolada não explica a distribuição sensitiva em sela nem a fraqueza bilateral; priorize investigação de uma emergência neurológica."
+        ],
+        "key": "A pergunta sobre bexiga muda a urgência quando há sinais neurológicos.",
+        "ref": "ACR — Critérios de adequação: lombalgia",
+        "url": "https://acsearch.acr.org/docs/69483/Narrative/",
+        "checkedOn": "2026-12-05",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese original após consulta dirigida ao Drive e confronto com fonte externa.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-05",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "ACR — Critérios de adequação: lombalgia",
+        "url": "https://acsearch.acr.org/docs/69483/Narrative/",
+        "scope": "Imagem em lombalgia sem alertas e suspeita de cauda equina."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "David Nordon — Doenças da Coluna Vertebral (2023)",
+        "url": "https://drive.google.com/file/d/1NYGhUSZQvIXzZXSj_nxB5-KTwKqHl_FP/view",
+        "scope": "Seções 1–3: exame, lombalgia e radiculopatia.",
+        "driveFileId": "1NYGhUSZQvIXzZXSj_nxB5-KTwKqHl_FP",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}

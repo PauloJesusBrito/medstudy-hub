@@ -1,0 +1,163 @@
+{
+  "schemaVersion": 1,
+  "id": "rastreamento-do-cancer-de-mama",
+  "legacyIndex": null,
+  "area": "Ginecologia e Obstetrícia",
+  "specialty": "Ginecologia",
+  "title": "Rastreamento do câncer de mama",
+  "subtitle": "Faixa de rastreio no SUS, sintomas e BI-RADS",
+  "summary": [
+    [
+      "Quem está sendo avaliada?",
+      "Rastreamento é exame em pessoa assintomática; nódulo persistente, retração recente ou secreção suspeita exigem investigação diagnóstica, sem esperar a próxima rodada de rastreio."
+    ],
+    [
+      "Programa populacional do SUS",
+      "Para risco habitual e sem sintomas, o Ministério da Saúde orienta mamografia bienal dos 50 aos 74 anos. Entre 40 e 49 e acima de 74, o acesso por demanda com orientação não equivale à convocação populacional."
+    ],
+    [
+      "Alto risco e decisão compartilhada",
+      "História familiar sugestiva, variante patogênica e irradiação torácica prévia podem mudar o plano. Avalie idade ao diagnóstico dos familiares, padrão familiar e necessidade de aconselhamento ou referência especializada."
+    ],
+    [
+      "Leia a conclusão do laudo",
+      "BI-RADS 0 requer complementação; 1 e 2 retornam à rotina se houver coerência clínica; 3 usualmente pede seguimento de curto intervalo; 4 e 5 exigem investigação tecidual conforme fluxo."
+    ],
+    [
+      "Feche o ciclo",
+      "Explique falsos positivos e sobrediagnóstico, identifique quem cuida do resultado e assegure encaminhamento. Uma mamografia anterior normal não invalida um novo achado clínico suspeito."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Quem está sendo avaliada?",
+      "html": "<p>Rastreamento é exame em pessoa assintomática; nódulo persistente, retração recente ou secreção suspeita exigem investigação diagnóstica, sem esperar a próxima rodada de rastreio.</p>"
+    },
+    {
+      "title": "Programa populacional do SUS",
+      "html": "<p>Para risco habitual e sem sintomas, o Ministério da Saúde orienta mamografia bienal dos 50 aos 74 anos. Entre 40 e 49 e acima de 74, o acesso por demanda com orientação não equivale à convocação populacional.</p>"
+    },
+    {
+      "title": "Alto risco e decisão compartilhada",
+      "html": "<p>História familiar sugestiva, variante patogênica e irradiação torácica prévia podem mudar o plano. Avalie idade ao diagnóstico dos familiares, padrão familiar e necessidade de aconselhamento ou referência especializada.</p>"
+    },
+    {
+      "title": "Leia a conclusão do laudo",
+      "html": "<p>BI-RADS 0 requer complementação; 1 e 2 retornam à rotina se houver coerência clínica; 3 usualmente pede seguimento de curto intervalo; 4 e 5 exigem investigação tecidual conforme fluxo.</p>"
+    },
+    {
+      "title": "Feche o ciclo",
+      "html": "<p>Explique falsos positivos e sobrediagnóstico, identifique quem cuida do resultado e assegure encaminhamento. Uma mamografia anterior normal não invalida um novo achado clínico suspeito.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional. Consulte a diretriz e o protocolo institucional; revisão clínica independente pendente.",
+  "references": [
+    {
+      "title": "INCA — Detecção precoce do câncer de mama",
+      "url": "https://www.gov.br/inca/pt-br/assuntos/cancer/tipos/mama/versao-para-profissionais-de-saude/deteccao-precoce"
+    },
+    {
+      "title": "Ministério da Saúde — Nota Técnica 626/2025",
+      "url": "https://ninho.inca.gov.br/jspui/bitstream/123456789/17713/1/SEI_0050548355_Nota_Tecnica_626.pdf"
+    },
+    {
+      "title": "Alexandre Melitto — Rastreamento do Câncer de Mama (2023)",
+      "url": "https://drive.google.com/file/d/1Dla3ajQYeiOap6E4qEJAC-qpefvDvbcq/view"
+    }
+  ],
+  "case": {
+    "title": "Nódulo novo entre exames",
+    "presentation": "Mulher de 45 anos relata nódulo firme persistente; a mamografia anterior, realizada por demanda, não registrava alterações.",
+    "question": "Qual fluxo se aplica agora?",
+    "options": [
+      "Esperar completar 50 anos",
+      "Realizar investigação diagnóstica do sintoma",
+      "Aguardar o próximo exame bienal",
+      "Dar alta pelo resultado prévio normal"
+    ],
+    "answer": 1,
+    "explanation": "Um nódulo novo muda o objetivo do exame: não se trata mais de rastreamento em pessoa assintomática.",
+    "reference": {
+      "title": "INCA — Detecção precoce do câncer de mama",
+      "url": "https://www.gov.br/inca/pt-br/assuntos/cancer/tipos/mama/versao-para-profissionais-de-saude/deteccao-precoce"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "rastreamento-do-cancer-de-mama:f001",
+      "question": "Qual faixa e intervalo do rastreamento populacional do SUS?",
+      "answer": "50 a 74 anos, mamografia a cada dois anos em assintomáticas de risco habitual."
+    },
+    {
+      "id": "rastreamento-do-cancer-de-mama:f002",
+      "question": "O que significa BI-RADS 0?",
+      "answer": "Avaliação incompleta; requer complementação de imagem ou comparação apropriada."
+    }
+  ],
+  "questions": [
+    {
+      "id": "rastreamento-do-cancer-de-mama:q001",
+      "stem": "Em uma ação organizada da UBS, uma mulher de 72 anos sem sintomas e sem fatores conhecidos de alto risco procura orientação. Sua última mamografia, há pouco mais de dois anos, foi normal. Ela quer saber se ainda está na faixa prioritária.\n\nQual orientação corresponde ao rastreamento populacional do SUS?",
+      "options": [
+        "Oferecer mamografia bienal, pois ela segue na faixa prioritária",
+        "Encerrar o rastreamento aos 69 anos em todos os casos",
+        "Substituir a mamografia de rotina por ultrassonografia isolada",
+        "Solicitar ressonância anual por ter mais de 70 anos"
+      ],
+      "answer": 0,
+      "explanation": "A orientação populacional atual inclui mulheres assintomáticas de risco habitual entre 50 e 74 anos, com intervalo de dois anos entre mamografias.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Em uma ação organizada da UBS, uma mulher de 72 anos sem sintomas e sem fatores conhecidos de alto risco procura orientação. Sua última mamografia, há pouco mais de dois anos, foi normal. Ela quer saber se ainda está na faixa prioritária.\n\nQual orientação corresponde ao rastreamento populacional do SUS?",
+        "options": [
+          "Oferecer mamografia bienal, pois ela segue na faixa prioritária",
+          "Encerrar o rastreamento aos 69 anos em todos os casos",
+          "Substituir a mamografia de rotina por ultrassonografia isolada",
+          "Solicitar ressonância anual por ter mais de 70 anos"
+        ],
+        "answer": 0,
+        "why": [
+          "A orientação populacional atual inclui mulheres assintomáticas de risco habitual entre 50 e 74 anos, com intervalo de dois anos entre mamografias.",
+          "A faixa até 69 anos aparece em recomendações anteriores; o limite adotado na orientação ministerial atual é 74 anos para o programa populacional.",
+          "Ultrassonografia pode complementar investigação de achados selecionados, mas não é substituto rotineiro da mamografia no programa populacional de mulheres de risco habitual.",
+          "Idade acima de 70 anos, sem outro fator de alto risco, não constitui indicação isolada de ressonância anual para esta paciente assintomática."
+        ],
+        "key": "Distinga a faixa populacional do acesso individual e da investigação de sintomas.",
+        "ref": "INCA — Detecção precoce do câncer de mama",
+        "url": "https://www.gov.br/inca/pt-br/assuntos/cancer/tipos/mama/versao-para-profissionais-de-saude/deteccao-precoce",
+        "checkedOn": "2026-12-05",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese original após consulta dirigida ao Drive e confronto com fonte externa.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-05",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "INCA — Detecção precoce do câncer de mama",
+        "url": "https://www.gov.br/inca/pt-br/assuntos/cancer/tipos/mama/versao-para-profissionais-de-saude/deteccao-precoce",
+        "scope": "Faixa prioritária, demanda e investigação de sinais suspeitos."
+      },
+      {
+        "title": "Ministério da Saúde — Nota Técnica 626/2025",
+        "url": "https://ninho.inca.gov.br/jspui/bitstream/123456789/17713/1/SEI_0050548355_Nota_Tecnica_626.pdf",
+        "scope": "Distingue rastreio populacional e acesso por demanda."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Alexandre Melitto — Rastreamento do Câncer de Mama (2023)",
+        "url": "https://drive.google.com/file/d/1Dla3ajQYeiOap6E4qEJAC-qpefvDvbcq/view",
+        "scope": "Seções 1–2: rastreamento e categorias BI-RADS; faixa do programa SUS atualizada em fonte oficial.",
+        "driveFileId": "1Dla3ajQYeiOap6E4qEJAC-qpefvDvbcq",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}

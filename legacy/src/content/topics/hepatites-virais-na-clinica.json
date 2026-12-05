@@ -1,0 +1,172 @@
+{
+  "schemaVersion": 1,
+  "id": "hepatites-virais-na-clinica",
+  "legacyIndex": null,
+  "area": "Clínica Médica",
+  "specialty": "Hepatologia",
+  "title": "Hepatites virais: diagnóstico e seguimento",
+  "subtitle": "Interpretar marcadores, confirmar infecção ativa e encaminhar",
+  "summary": [
+    [
+      "Primeira leitura clínica",
+      "Reconheça padrões hepatocelular e colestático e avalie medicamentos, exposições, vacinação e data de início. Icterícia com alteração de consciência e coagulopatia exige avaliação urgente."
+    ],
+    [
+      "Hepatites A e E",
+      "Podem causar hepatite aguda por transmissão fecal-oral. A avaliação laboratorial depende de quadro e exposição. Hepatite E merece atenção especial na gestação e em imunossupressão."
+    ],
+    [
+      "Interpretar marcadores de B",
+      "HBsAg sugere infecção atual; anti-HBs indica imunidade no contexto apropriado. Anti-HBc total sugere exposição natural e não aparece somente por vacinação. Em resultados discordantes ou antes de imunossupressão, não interprete um único marcador isoladamente."
+    ],
+    [
+      "Hepatite C",
+      "Anti-HCV reagente indica contato possível e não comprova viremia. HCV-RNA confirma infecção ativa quando detectável. Antes de tratar, avalie estágio hepático, interações medicamentosas e coinfecções conforme o PCDT."
+    ],
+    [
+      "Hepatite D e seguimento",
+      "HDV depende do HBV; investigue conforme PCDT e risco. Oriente prevenção e vacinação quando indicada, organize vínculo com o serviço e registre a conclusão diagnóstica ou a necessidade de nova coleta."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Primeira leitura clínica",
+      "html": "<p>Reconheça padrões hepatocelular e colestático e avalie medicamentos, exposições, vacinação e data de início. Icterícia com alteração de consciência e coagulopatia exige avaliação urgente.</p>"
+    },
+    {
+      "title": "Hepatites A e E",
+      "html": "<p>Podem causar hepatite aguda por transmissão fecal-oral. A avaliação laboratorial depende de quadro e exposição. Hepatite E merece atenção especial na gestação e em imunossupressão.</p>"
+    },
+    {
+      "title": "Interpretar marcadores de B",
+      "html": "<p>HBsAg sugere infecção atual; anti-HBs indica imunidade no contexto apropriado. Anti-HBc total sugere exposição natural e não aparece somente por vacinação. Em resultados discordantes ou antes de imunossupressão, não interprete um único marcador isoladamente.</p>"
+    },
+    {
+      "title": "Hepatite C",
+      "html": "<p>Anti-HCV reagente indica contato possível e não comprova viremia. HCV-RNA confirma infecção ativa quando detectável. Antes de tratar, avalie estágio hepático, interações medicamentosas e coinfecções conforme o PCDT.</p>"
+    },
+    {
+      "title": "Hepatite D e seguimento",
+      "html": "<p>HDV depende do HBV; investigue conforme PCDT e risco. Oriente prevenção e vacinação quando indicada, organize vínculo com o serviço e registre a conclusão diagnóstica ou a necessidade de nova coleta.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional. Consulte a diretriz e o protocolo institucional; revisão clínica independente pendente.",
+  "references": [
+    {
+      "title": "Ministério da Saúde — Linha de cuidado de hepatites virais na APS",
+      "url": "https://linhasdecuidado.saude.gov.br/portal/hepatites-virais/unidade-de-atencao-primaria/rastreamento-diagnostico/"
+    },
+    {
+      "title": "Ministério da Saúde — Hepatite B",
+      "url": "https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/h/hepatites-virais/hepatite-b"
+    },
+    {
+      "title": "Ministério da Saúde — PCDT da Hepatite C",
+      "url": "https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/svsa/hepatites/pcdt-da-hepatite-c/view"
+    },
+    {
+      "title": "Fernanda Canedo e Giordanne Freitas — Hepatites Virais",
+      "url": "https://drive.google.com/file/d/1-yAlrwKPzCZY0w7AK3oSz5RmNOPrbQg1/view"
+    }
+  ],
+  "case": {
+    "title": "Imunidade por vacina",
+    "presentation": "Em avaliação ocupacional, uma pessoa com esquema vacinal documentado tem HBsAg e anti-HBc total não reagentes e anti-HBs reagente.",
+    "question": "Qual interpretação melhor explica o padrão?",
+    "options": [
+      "Infecção ativa pelo HBV",
+      "Resposta compatível com vacinação",
+      "Hepatite B pregressa confirmada",
+      "Coinfecção B e D"
+    ],
+    "answer": 1,
+    "explanation": "Anti-HBs isoladamente reagente, nesse contexto, é padrão compatível com resposta vacinal; exposição natural costuma produzir anti-HBc.",
+    "reference": {
+      "title": "Ministério da Saúde — Linha de cuidado de hepatites virais na APS",
+      "url": "https://linhasdecuidado.saude.gov.br/portal/hepatites-virais/unidade-de-atencao-primaria/rastreamento-diagnostico/"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "hepatites-virais-na-clinica:f001",
+      "question": "O anti-HCV confirma infecção ativa?",
+      "answer": "Não. Para confirmar viremia, avalie HCV-RNA conforme o fluxo oficial."
+    },
+    {
+      "id": "hepatites-virais-na-clinica:f002",
+      "question": "O anti-HBc total é gerado somente pela vacina contra hepatite B?",
+      "answer": "Não. Em geral indica contato natural com o HBV e deve ser interpretado com os demais marcadores."
+    }
+  ],
+  "questions": [
+    {
+      "id": "hepatites-virais-na-clinica:q001",
+      "stem": "Um homem de 51 anos retorna à unidade após teste anti-HCV reagente. Não tem icterícia, as transaminases da última coleta estavam perto do limite normal, ele nunca tratou hepatite e não dispõe de exame molecular anterior.\n\nQual é a próxima etapa para esclarecer se há infecção ativa?",
+      "options": [
+        "Repetir somente as transaminases em um ano",
+        "Considerar o anti-HCV confirmação suficiente de viremia",
+        "Solicitar HCV-RNA conforme o fluxo diagnóstico",
+        "Solicitar anti-HBs para decidir se o HCV está ativo"
+      ],
+      "answer": 2,
+      "explanation": "A detecção de HCV-RNA demonstra viremia e permite planejar estadiamento e tratamento conforme o protocolo, mesmo sem sintomas ou elevação importante de enzimas.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Um homem de 51 anos retorna à unidade após teste anti-HCV reagente. Não tem icterícia, as transaminases da última coleta estavam perto do limite normal, ele nunca tratou hepatite e não dispõe de exame molecular anterior.\n\nQual é a próxima etapa para esclarecer se há infecção ativa?",
+        "options": [
+          "Repetir somente as transaminases em um ano",
+          "Considerar o anti-HCV confirmação suficiente de viremia",
+          "Solicitar HCV-RNA conforme o fluxo diagnóstico",
+          "Solicitar anti-HBs para decidir se o HCV está ativo"
+        ],
+        "answer": 2,
+        "why": [
+          "Transaminases próximas do normal não excluem infecção ativa, e repeti-las sem teste molecular não resolve se o vírus está presente no sangue.",
+          "O anticorpo pode persistir após eliminação espontânea ou tratamento e indica exposição possível, mas não demonstra replicação viral atual por si só.",
+          "A detecção de HCV-RNA demonstra viremia e permite planejar estadiamento e tratamento conforme o protocolo, mesmo sem sintomas ou elevação importante de enzimas.",
+          "Anti-HBs avalia imunidade ao vírus da hepatite B e não responde à pergunta diagnóstica sobre replicação do vírus da hepatite C."
+        ],
+        "key": "Anticorpo de triagem e confirmação de viremia respondem a perguntas diferentes.",
+        "ref": "Ministério da Saúde — Linha de cuidado de hepatites virais na APS",
+        "url": "https://linhasdecuidado.saude.gov.br/portal/hepatites-virais/unidade-de-atencao-primaria/rastreamento-diagnostico/",
+        "checkedOn": "2026-12-05",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese original após consulta dirigida ao Drive e confronto com fonte externa.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-05",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "Ministério da Saúde — Linha de cuidado de hepatites virais na APS",
+        "url": "https://linhasdecuidado.saude.gov.br/portal/hepatites-virais/unidade-de-atencao-primaria/rastreamento-diagnostico/",
+        "scope": "Interpretação clínica e fluxo de diagnóstico."
+      },
+      {
+        "title": "Ministério da Saúde — Hepatite B",
+        "url": "https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/h/hepatites-virais/hepatite-b",
+        "scope": "Vacinação, diagnóstico e acompanhamento."
+      },
+      {
+        "title": "Ministério da Saúde — PCDT da Hepatite C",
+        "url": "https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/svsa/hepatites/pcdt-da-hepatite-c/view",
+        "scope": "Diagnóstico molecular, avaliação e tratamento."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Fernanda Canedo e Giordanne Freitas — Hepatites Virais",
+        "url": "https://drive.google.com/file/d/1-yAlrwKPzCZY0w7AK3oSz5RmNOPrbQg1/view",
+        "scope": "Seções de marcadores sorológicos B e C e visão geral de A, D e E.",
+        "driveFileId": "1-yAlrwKPzCZY0w7AK3oSz5RmNOPrbQg1",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}

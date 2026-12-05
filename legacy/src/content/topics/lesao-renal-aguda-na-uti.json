@@ -1,0 +1,154 @@
+{
+  "schemaVersion": 1,
+  "id": "lesao-renal-aguda-na-uti",
+  "legacyIndex": null,
+  "area": "Medicina Intensiva",
+  "specialty": "Disfunção orgânica",
+  "title": "Lesão renal aguda na UTI",
+  "subtitle": "Oligúria, congestão e decisão sobre suporte renal",
+  "summary": [
+    [
+      "Reconhecer mais cedo",
+      "Cruze creatinina basal com medidas seriadas e débito urinário confiável. Oligúria persistente pode preceder aumento da creatinina; confirme coleta e permeabilidade do cateter antes de interpretar."
+    ],
+    [
+      "Três mecanismos, às vezes juntos",
+      "Procure hipoperfusão ou congestão, lesão intrínseca e obstrução. Faça revisão de fármacos, urina e sedimento, avaliação hemodinâmica e imagem quando houver suspeita de obstrução."
+    ],
+    [
+      "Fluidos com objetivo",
+      "Não dê bolus sucessivos para normalizar diurese sem evidência de que o paciente precisa e tolera volume. Congestão e hipoperfusão exigem decisões distintas; reavalie perfusão, oxigenação e balanço após intervenção."
+    ],
+    [
+      "Complicações e terapia renal substitutiva",
+      "A urgência depende de alterações ameaçadoras de eletrólitos, acidose, sobrecarga refratária com repercussão ou complicações urêmicas, não de um valor isolado de creatinina. Solicite apoio especializado conforme trajetória."
+    ],
+    [
+      "Depois da fase aguda",
+      "Ajuste doses à função renal em mudança, documente a recuperação e programe controle de creatinina e outros marcadores conforme risco, inclusive avaliação para doença renal crônica."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Reconhecer mais cedo",
+      "html": "<p>Cruze creatinina basal com medidas seriadas e débito urinário confiável. Oligúria persistente pode preceder aumento da creatinina; confirme coleta e permeabilidade do cateter antes de interpretar.</p>"
+    },
+    {
+      "title": "Três mecanismos, às vezes juntos",
+      "html": "<p>Procure hipoperfusão ou congestão, lesão intrínseca e obstrução. Faça revisão de fármacos, urina e sedimento, avaliação hemodinâmica e imagem quando houver suspeita de obstrução.</p>"
+    },
+    {
+      "title": "Fluidos com objetivo",
+      "html": "<p>Não dê bolus sucessivos para normalizar diurese sem evidência de que o paciente precisa e tolera volume. Congestão e hipoperfusão exigem decisões distintas; reavalie perfusão, oxigenação e balanço após intervenção.</p>"
+    },
+    {
+      "title": "Complicações e terapia renal substitutiva",
+      "html": "<p>A urgência depende de alterações ameaçadoras de eletrólitos, acidose, sobrecarga refratária com repercussão ou complicações urêmicas, não de um valor isolado de creatinina. Solicite apoio especializado conforme trajetória.</p>"
+    },
+    {
+      "title": "Depois da fase aguda",
+      "html": "<p>Ajuste doses à função renal em mudança, documente a recuperação e programe controle de creatinina e outros marcadores conforme risco, inclusive avaliação para doença renal crônica.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional. Consulte a diretriz e o protocolo institucional; revisão clínica independente pendente.",
+  "references": [
+    {
+      "title": "KDIGO — Lesão renal aguda e doença renal aguda",
+      "url": "https://kdigo.org/guidelines/acute-kidney-injury/"
+    },
+    {
+      "title": "Fernanda Badiani — Lesão Renal Aguda, slides de aula resumo",
+      "url": "https://drive.google.com/file/d/15K_8mcbXMu2KKfTjq-7YM9s2WhJWhKUu/view"
+    }
+  ],
+  "case": {
+    "title": "Diurese cai de repente",
+    "presentation": "Um paciente com cateter urinário passa a ter registro zerado após mobilização no leito, mas permanece hemodinamicamente estável.",
+    "question": "Qual verificação é imediata?",
+    "options": [
+      "Iniciar diálise sem avaliação",
+      "Aumentar fluido sem examinar",
+      "Verificar dobra, posição, permeabilidade e distensão vesical",
+      "Presumir necrose tubular"
+    ],
+    "answer": 2,
+    "explanation": "Exclua um problema de mensuração ou obstrução baixa prontamente, sem retardar investigação de LRA caso a ausência de débito se confirme.",
+    "reference": {
+      "title": "KDIGO — Lesão renal aguda e doença renal aguda",
+      "url": "https://kdigo.org/guidelines/acute-kidney-injury/"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "lesao-renal-aguda-na-uti:f001",
+      "question": "Um valor isolado de creatinina indica diálise?",
+      "answer": "Não. Contexto, trajetória e complicações ameaçadoras orientam a decisão."
+    },
+    {
+      "id": "lesao-renal-aguda-na-uti:f002",
+      "question": "Por que reavaliar após um bolus?",
+      "answer": "Para verificar resposta da perfusão e detectar sobrecarga, não apenas para acompanhar diurese."
+    }
+  ],
+  "questions": [
+    {
+      "id": "lesao-renal-aguda-na-uti:q001",
+      "stem": "Uma mulher internada por sepse apresentou queda de diurese nas últimas oito horas. A pressão melhorou, mas após a reposição inicial aumentou a necessidade de oxigênio, surgiram estertores bilaterais e o exame à beira do leito aponta congestão.\n\nQual é o próximo raciocínio mais apropriado?",
+      "options": [
+        "Repetir volume até normalizar a diurese",
+        "Reavaliar perfusão e congestão, confirmar o débito e investigar causas de LRA",
+        "Excluir LRA enquanto a creatinina estiver perto do basal",
+        "Indicar diálise imediatamente apenas pelo tempo de oligúria"
+      ],
+      "answer": 1,
+      "explanation": "A avaliação integrada distingue erro de medida, congestão e outras causas enquanto orienta manejo e monitorização das possíveis complicações da lesão renal.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Uma mulher internada por sepse apresentou queda de diurese nas últimas oito horas. A pressão melhorou, mas após a reposição inicial aumentou a necessidade de oxigênio, surgiram estertores bilaterais e o exame à beira do leito aponta congestão.\n\nQual é o próximo raciocínio mais apropriado?",
+        "options": [
+          "Repetir volume até normalizar a diurese",
+          "Reavaliar perfusão e congestão, confirmar o débito e investigar causas de LRA",
+          "Excluir LRA enquanto a creatinina estiver perto do basal",
+          "Indicar diálise imediatamente apenas pelo tempo de oligúria"
+        ],
+        "answer": 1,
+        "why": [
+          "Oligúria não identifica responsividade a fluidos e bolus repetidos diante de congestão podem agravar troca gasosa sem melhorar a perfusão renal.",
+          "A avaliação integrada distingue erro de medida, congestão e outras causas enquanto orienta manejo e monitorização das possíveis complicações da lesão renal.",
+          "A creatinina pode se elevar depois da queda de diurese, e um resultado próximo do basal não elimina disfunção renal precoce.",
+          "Oligúria persistente é sinal de alerta e ajuda no estadiamento, mas não determina sozinha início imediato de terapia renal substitutiva."
+        ],
+        "key": "Oligúria é um sinal a investigar, não uma ordem para administrar volume.",
+        "ref": "KDIGO — Lesão renal aguda e doença renal aguda",
+        "url": "https://kdigo.org/guidelines/acute-kidney-injury/",
+        "checkedOn": "2026-12-05",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese original após consulta dirigida ao Drive e confronto com fonte externa.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-05",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "KDIGO — Lesão renal aguda e doença renal aguda",
+        "url": "https://kdigo.org/guidelines/acute-kidney-injury/",
+        "scope": "Reconhecimento, manejo e suporte renal; distinguir diretriz vigente de atualização em minuta."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Fernanda Badiani — Lesão Renal Aguda, slides de aula resumo",
+        "url": "https://drive.google.com/file/d/15K_8mcbXMu2KKfTjq-7YM9s2WhJWhKUu/view",
+        "scope": "Definição, mecanismos pré-renais, renais e pós-renais, e complicações; aplicação dirigida à UTI.",
+        "driveFileId": "15K_8mcbXMu2KKfTjq-7YM9s2WhJWhKUu",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}

@@ -64,7 +64,23 @@
     "vigilancia-em-saude-e-notificacao",
     "reanimacao-neonatal-sala-de-parto",
     "trabalho-de-parto-prematuro",
-    "hiponatremia-sintomatica-na-uti"
+    "hiponatremia-sintomatica-na-uti",
+    "sdra-e-ventilacao-protetora",
+    "desmame-ventilatorio-na-uti",
+    "sedacao-e-delirium-na-uti",
+    "via-aerea-dificil-e-capnografia",
+    "lesao-renal-aguda-na-uti",
+    "trauma-e-choque-hemorragico",
+    "sistemas-de-informacao-em-saude",
+    "seguranca-do-paciente-na-aps",
+    "hepatites-virais-na-clinica",
+    "choque-pediatrico",
+    "rastreamento-do-cancer-de-mama",
+    "lombalgia-e-sinais-de-alerta",
+    "intoxicacoes-exogenas-e-toxindromes",
+    "delirium-no-hospital",
+    "semiologia-musculoesqueletica",
+    "comunicacao-de-noticias-dificeis"
   ],
   "areas": [
     [

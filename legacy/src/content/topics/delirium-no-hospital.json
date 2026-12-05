@@ -1,0 +1,142 @@
+{
+  "schemaVersion": 1,
+  "id": "delirium-no-hospital",
+  "legacyIndex": null,
+  "area": "Psiquiatria",
+  "specialty": "Interconsulta psiquiátrica",
+  "title": "Delirium no hospital",
+  "subtitle": "Mudança aguda da atenção, forma hipoativa e causas reversíveis",
+  "summary": [
+    [
+      "Reconhecer mudança aguda",
+      "Delirium é alteração aguda ou subaguda, flutuante, da atenção e da cognição. Pergunte à família sobre o estado basal e procure variação ao longo do dia."
+    ],
+    [
+      "Não perder o hipoativo",
+      "Paciente quieto, retraído e sonolento também pode estar em delirium. Demência aumenta a vulnerabilidade, mas não explica sozinha uma mudança em horas ou dias."
+    ],
+    [
+      "Avaliar de modo estruturado",
+      "Em ambiente hospitalar fora da UTI, o NICE recomenda 4AT diante de indicadores. Na UTI e na recuperação pós-anestésica, use CAM-ICU ou ICDSC conforme o cenário e a capacitação."
+    ],
+    [
+      "Investigar precipitando e predispondo",
+      "Procure hipoxemia, infecção, fármacos, abstinência, retenção urinária, constipação, dor e desidratação conforme quadro. Associe exame clínico e pesquisa orientada ao contexto."
+    ],
+    [
+      "Tratar a causa e prevenir dano",
+      "Reoriente, use dispositivos sensoriais, preserve o ciclo sono-vigília e reduza estímulos desnecessários. Medidas de segurança proporcionais precedem sedação não indicada; trate causas e reavalie."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Reconhecer mudança aguda",
+      "html": "<p>Delirium é alteração aguda ou subaguda, flutuante, da atenção e da cognição. Pergunte à família sobre o estado basal e procure variação ao longo do dia.</p>"
+    },
+    {
+      "title": "Não perder o hipoativo",
+      "html": "<p>Paciente quieto, retraído e sonolento também pode estar em delirium. Demência aumenta a vulnerabilidade, mas não explica sozinha uma mudança em horas ou dias.</p>"
+    },
+    {
+      "title": "Avaliar de modo estruturado",
+      "html": "<p>Em ambiente hospitalar fora da UTI, o NICE recomenda 4AT diante de indicadores. Na UTI e na recuperação pós-anestésica, use CAM-ICU ou ICDSC conforme o cenário e a capacitação.</p>"
+    },
+    {
+      "title": "Investigar precipitando e predispondo",
+      "html": "<p>Procure hipoxemia, infecção, fármacos, abstinência, retenção urinária, constipação, dor e desidratação conforme quadro. Associe exame clínico e pesquisa orientada ao contexto.</p>"
+    },
+    {
+      "title": "Tratar a causa e prevenir dano",
+      "html": "<p>Reoriente, use dispositivos sensoriais, preserve o ciclo sono-vigília e reduza estímulos desnecessários. Medidas de segurança proporcionais precedem sedação não indicada; trate causas e reavalie.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional. Consulte a diretriz e o protocolo institucional; revisão clínica independente pendente.",
+  "references": [
+    {
+      "title": "NICE — Delirium: prevenção, diagnóstico e manejo (CG103)",
+      "url": "https://www.nice.org.uk/guidance/cg103/chapter/Recommendations"
+    }
+  ],
+  "case": {
+    "title": "Demência não encerra o diagnóstico",
+    "presentation": "Uma mulher com demência leve fica desatenta e vira a noite acordada após internação por pneumonia. A família relata mudança abrupta.",
+    "question": "Qual hipótese deve ser investigada?",
+    "options": [
+      "Delirium sobreposto à demência",
+      "Progressão esperada da demência sem investigação",
+      "Transtorno bipolar isolado",
+      "Envelhecimento normal"
+    ],
+    "answer": 0,
+    "explanation": "Mudança aguda e flutuante da atenção em uma pessoa vulnerável sustenta delirium sobreposto e exige pesquisa de precipitantes.",
+    "reference": {
+      "title": "NICE — Delirium: prevenção, diagnóstico e manejo (CG103)",
+      "url": "https://www.nice.org.uk/guidance/cg103/chapter/Recommendations"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "delirium-no-hospital:f001",
+      "question": "Delirium pode ocorrer sem agitação?",
+      "answer": "Sim. O subtipo hipoativo pode se manifestar com sonolência, retraimento e desatenção."
+    },
+    {
+      "id": "delirium-no-hospital:f002",
+      "question": "Quais instrumentos o NICE distingue entre enfermaria e UTI?",
+      "answer": "4AT fora da UTI e CAM-ICU ou ICDSC na UTI ou recuperação pós-anestésica."
+    }
+  ],
+  "questions": [
+    {
+      "id": "delirium-no-hospital:q001",
+      "stem": "Um homem de 79 anos, previamente capaz de conversar e seguir sua rotina, está internado após cirurgia. Hoje responde devagar, perde o fio de perguntas simples e alterna momentos de maior lucidez com períodos de sonolência. Não está agitado.\n\nQual abordagem inicial mais bem se sustenta?",
+      "options": [
+        "Excluir delirium por ausência de agitação",
+        "Considerar delirium hipoativo, avaliar de forma estruturada e procurar precipitantes",
+        "Diagnosticar demência definitiva pelo exame de hoje",
+        "Iniciar sedativo regularmente para normalizar o comportamento"
+      ],
+      "answer": 1,
+      "explanation": "A mudança aguda, flutuante e com desatenção indica suspeita de delirium e justifica avaliação estruturada, comparação com o basal e busca de causas.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Um homem de 79 anos, previamente capaz de conversar e seguir sua rotina, está internado após cirurgia. Hoje responde devagar, perde o fio de perguntas simples e alterna momentos de maior lucidez com períodos de sonolência. Não está agitado.\n\nQual abordagem inicial mais bem se sustenta?",
+        "options": [
+          "Excluir delirium por ausência de agitação",
+          "Considerar delirium hipoativo, avaliar de forma estruturada e procurar precipitantes",
+          "Diagnosticar demência definitiva pelo exame de hoje",
+          "Iniciar sedativo regularmente para normalizar o comportamento"
+        ],
+        "answer": 1,
+        "why": [
+          "A agitação não é critério necessário: a forma hipoativa pode se expressar pela lentidão, sonolência e desatenção observadas neste quadro pós-operatório.",
+          "A mudança aguda, flutuante e com desatenção indica suspeita de delirium e justifica avaliação estruturada, comparação com o basal e busca de causas.",
+          "O diagnóstico definitivo de demência não deve se basear numa avaliação isolada durante alteração aguda, sobretudo com funcionamento prévio bem descrito pela família.",
+          "Sedação de rotina pode mascarar a evolução e agravar a sonolência, sem identificar causas tratáveis como hipóxia, efeitos de medicamentos ou retenção urinária."
+        ],
+        "key": "Na forma hipoativa, flutuação e desatenção valem mais que o nível de ruído.",
+        "ref": "NICE — Delirium: prevenção, diagnóstico e manejo (CG103)",
+        "url": "https://www.nice.org.uk/guidance/cg103/chapter/Recommendations",
+        "checkedOn": "2026-12-05",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese original de diretrizes oficiais; fonte diretamente correspondente não confirmada no Drive.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-05",
+    "acervoConsultado": false,
+    "externalReview": [
+      {
+        "title": "NICE — Delirium: prevenção, diagnóstico e manejo (CG103)",
+        "url": "https://www.nice.org.uk/guidance/cg103/chapter/Recommendations",
+        "scope": "Reconhecimento, instrumentos conforme cenário, investigação e manejo."
+      }
+    ],
+    "sourceCoverage": []
+  }
+}
