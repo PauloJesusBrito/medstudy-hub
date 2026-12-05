@@ -31,60 +31,109 @@
   "sections": [
     {
       "title": "Classificação e confirmação",
-      "html": "<p>Hipertensão crônica é identificada antes da gestação ou antes de 20 semanas. Após esse ponto, pressão nova elevada sem critérios adicionais sugere hipertensão gestacional. Confirme a técnica da medida e interprete os achados na trajetória da gestação.</p>"
+      "html": "<p>Hipertensão antes da gravidez ou antes de 20 semanas sugere hipertensão crônica. Após 20 semanas, pressão nova elevada sem critérios adicionais aponta para hipertensão gestacional; ela pode evoluir. Em hipertensão crônica, novos achados de disfunção orgânica, proteinúria ou outros critérios compatíveis levantam suspeita de pré-eclâmpsia sobreposta. Use manguito e técnica corretos; valores graves e sintomas exigem confirmação rápida e ação, sem aguardar a janela usada em medidas ambulatoriais de rotina.</p>"
     },
     {
       "title": "Pré-eclâmpsia com ou sem proteinúria",
-      "html": "<p>Em gestante previamente normotensa, hipertensão de início após 20 semanas com proteinúria, disfunção materna ou disfunção uteroplacentária pode caracterizar pré-eclâmpsia. Integre sintomas, plaquetas, função renal e hepática e avaliação fetal. Uma fita urinária negativa isolada não encerra a investigação.</p>"
+      "html": "<p>O envolvimento placentário e a disfunção endotelial ajudam a explicar o caráter multissistêmico. Na nova hipertensão após 20 semanas, a proteinúria é uma via diagnóstica, mas não é obrigatória se houver disfunção materna compatível. A NICE também inclui disfunção uteroplacentária na definição. Avalie plaquetas, creatinina, transaminases, proteinúria e bem-estar fetal conforme apresentação. Uma fita negativa não encerra investigação de uma paciente sintomática.</p>"
     },
     {
-      "title": "Gravidade, eclâmpsia e HELLP",
-      "html": "<p>Pressão sistólica de pelo menos 160 ou diastólica de pelo menos 110 mmHg, sintomas neurológicos persistentes, dor epigástrica ou em hipocôndrio direito, dispneia ou deterioração laboratorial exigem escalonamento urgente. Convulsão nesse contexto levanta suspeita de eclâmpsia. HELLP combina hemólise, elevação de enzimas hepáticas e plaquetopenia.</p>"
+      "title": "Sinais de gravidade, eclâmpsia e HELLP",
+      "html": "<p>Pressão sistólica de pelo menos 160 ou diastólica de pelo menos 110 mmHg, cefaleia persistente, alteração visual, dor epigástrica ou subcostal direita, dispneia e deterioração laboratorial exigem avaliação obstétrica urgente. Convulsão nova nesse contexto pode ser eclâmpsia, inclusive no puerpério, sem esquecer causas neurológicas alternativas. HELLP combina hemólise, enzimas hepáticas elevadas e plaquetopenia.</p>"
     },
     {
-      "title": "Estabilização e decisão obstétrica",
-      "html": "<p>Em quadro grave, acione a equipe obstétrica, estabilize a paciente, monitore mãe e feto e trate a hipertensão grave de acordo com o protocolo. Sulfato de magnésio é usado na eclâmpsia e considerado na pré-eclâmpsia grave em situações definidas por protocolo. O momento do parto depende da estabilidade, idade gestacional e condições fetais.</p>"
+      "title": "Intervenções com objetivos distintos",
+      "html": "<p>Anti-hipertensivo de ação rápida trata a pressão grave; sulfato de magnésio é anticonvulsivante, não substituto do anti-hipertensivo. Em eclâmpsia e em pré-eclâmpsia grave elegível, usar magnésio conforme protocolo, monitorando diurese, respiração, reflexos e função renal. Toxicidade suspeita exige interromper a infusão e acionar avaliação imediata conforme o protocolo local.</p>"
     },
     {
-      "title": "Puerpério e continuidade do cuidado",
-      "html": "<p>A doença pode persistir ou aparecer após o parto. Planeje aferições de pressão, revisão dos medicamentos e avaliação de sintomas após a alta. Cefaleia intensa, alterações visuais, dor epigástrica ou falta de ar exigem reavaliação imediata. Inclua orientação sobre risco cardiovascular futuro.</p>"
+      "title": "Parto após estabilização",
+      "html": "<p>Combine idade gestacional, estabilidade materna e fetal e recursos locais. Não atrasar uma interrupção indicada por deterioração materna ou fetal. Em pré-eclâmpsia estável a partir de 37 semanas, a NICE orienta iniciar o nascimento nas próximas 24–48 horas; antes disso, a estratégia depende da gravidade e das condições de vigilância. A via de parto é uma decisão obstétrica, não consequência automática do diagnóstico.</p>"
+    },
+    {
+      "title": "Puerpério e seguimento de longo prazo",
+      "html": "<p>Hipertensão e sintomas podem reaparecer ou começar após o parto. Defina plano de monitoramento, revisão dos fármacos considerando amamentação e retorno imediato por cefaleia forte, escotomas, epigastralgia ou dispneia. Registre risco futuro de hipertensão e doença cardiovascular e encaminhe para seguimento na atenção primária.</p>"
     }
   ],
-  "drugs": [],
+  "drugs": [
+    [
+      "Sulfato de magnésio",
+      "Anticonvulsivante na eclâmpsia",
+      "Exemplo NICE: ataque 4 g IV em 5–15 min, seguido de 1 g/h IV com monitorização",
+      "24 h no esquema NICE; após eclâmpsia, 24 h desde a última crise",
+      "Não substitui anti-hipertensivo; monitorar respiração, reflexos, débito urinário e função renal. Seguir protocolo obstétrico do serviço."
+    ]
+  ],
   "notes": "Material educacional. Revisão clínica independente pendente.",
   "references": [
     {
-      "title": "Natália Carvalho — Síndromes hipertensivas da gestação, 2023",
-      "url": "https://drive.google.com/file/d/1YFacsmGhFoR0onZMMSaw2JpOxASDrgXZ/view"
+      "title": "NICE NG133 — hipertensão na gestação",
+      "url": "https://www.nice.org.uk/guidance/ng133/chapter/recommendations"
     },
     {
-      "title": "NICE NG133 — Hipertensão na gestação",
-      "url": "https://www.nice.org.uk/guidance/ng133/chapter/recommendations"
+      "title": "Ministério da Saúde — urgências no pré-natal",
+      "url": "https://linhasdecuidado.saude.gov.br/portal/pre-natal-baixo-risco/unidade-de-pronto-atendimento/situacoes-urgencia/"
+    },
+    {
+      "title": "Diretriz Brasileira de Hipertensão Arterial 2025 — gestação",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13671149/"
+    },
+    {
+      "title": "Natália Carvalho — Síndromes hipertensivas da gestação, 2023",
+      "url": "https://drive.google.com/file/d/1YFacsmGhFoR0onZMMSaw2JpOxASDrgXZ/view"
     }
   ],
   "case": null,
   "flashcards": [],
   "questions": [],
   "provenance": {
-    "origin": "Expansão editorial das grandes áreas de estudo.",
+    "origin": "Ampliação teórica do MedStudy Hub, lote 3. Diferencia confirmação ambulatorial de emergência, tratamento pressórico de anticonvulsivante e conduta no puerpério.",
     "reviewStatus": "independent-review-pending",
     "reviewDate": "2026-12-05",
     "acervoConsultado": true,
     "sourceCoverage": [
       {
-        "driveFileId": "1YFacsmGhFoR0onZMMSaw2JpOxASDrgXZ",
-        "title": "Natália Carvalho — Síndromes hipertensivas da gestação, 2023",
+        "title": "Natália Carvalho — Síndromes hipertensivas da gestação (2023)",
         "url": "https://drive.google.com/file/d/1YFacsmGhFoR0onZMMSaw2JpOxASDrgXZ/view",
-        "scope": "Seções 1.4 e 2.8, diagnóstico de pré-eclâmpsia e cuidados no puerpério.",
+        "scope": "Seções 1.4, 2.2–2.5 e 2.8: diagnóstico, magnésio, controle pressórico, parto e puerpério.",
+        "driveFileId": "1YFacsmGhFoR0onZMMSaw2JpOxASDrgXZ",
         "status": "textual-partial"
       }
     ],
     "externalReview": [
       {
-        "title": "NICE NG133 — Hipertensão na gestação",
+        "title": "NICE NG133 — hipertensão na gestação",
         "url": "https://www.nice.org.uk/guidance/ng133/chapter/recommendations",
-        "scope": "Conferência das seções acrescentadas ao capítulo."
+        "scope": "Pré-eclâmpsia, critérios de gravidade, magnésio, momento do parto e seguimento."
+      },
+      {
+        "title": "Ministério da Saúde — urgências no pré-natal",
+        "url": "https://linhasdecuidado.saude.gov.br/portal/pre-natal-baixo-risco/unidade-de-pronto-atendimento/situacoes-urgencia/",
+        "scope": "Reconhecimento, encaminhamento e manejo inicial da hipertensão grave, pré-eclâmpsia e eclâmpsia."
+      },
+      {
+        "title": "Diretriz Brasileira de Hipertensão Arterial 2025 — gestação",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13671149/",
+        "scope": "Classificação, técnica de medida, risco materno e prevenção."
       }
     ]
-  }
+  },
+  "additionalCases": [
+    {
+      "title": "Proteinúria ausente, quadro grave",
+      "presentation": "Gestante de 33 semanas, previamente normotensa, tem PA 164/112 mmHg confirmada, escotomas e plaquetas de 84.000/mm³. A pesquisa inicial de proteinúria não é positiva.",
+      "question": "Qual interpretação deve orientar o atendimento?",
+      "options": [
+        "A ausência de proteinúria exclui pré-eclâmpsia",
+        "Provável pré-eclâmpsia com gravidade: acionar a equipe e iniciar estabilização urgente",
+        "É hipertensão leve; reavaliar no retorno de rotina",
+        "Aguardar proteinúria de 24 horas antes de tratar a pressão"
+      ],
+      "answer": 1,
+      "explanation": "Hipertensão grave acompanhada de sintomas visuais e plaquetopenia indica quadro de alto risco. A ausência de proteinúria não exclui pré-eclâmpsia quando há disfunção orgânica.",
+      "reference": {
+        "title": "Ministério da Saúde — urgências no pré-natal",
+        "url": "https://linhasdecuidado.saude.gov.br/portal/pre-natal-baixo-risco/unidade-de-pronto-atendimento/situacoes-urgencia/"
+      }
+    }
+  ]
 }

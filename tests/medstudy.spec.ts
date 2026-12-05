@@ -159,3 +159,37 @@ test('lote 2: a edição portátil mostra os novos casos sem acesso à rede', as
     .getByRole('button', { name: 'Estudar teoria' }).click();
   await expect(page.getByText('Quatro dias de ativação na história', { exact: true })).toBeVisible();
 });
+
+test('lote 3: casos guiados e fontes de Pediatria e Obstetrícia em tela estreita', async ({ page }) => {
+  const topics = [
+    ['febre-na-crianca', 'Febre em lactente de 19 dias', 2, 'AAP 2021'],
+    ['convulsao-febril', 'Crise breve que se repete no mesmo dia', 1, 'Royal Children'],
+    ['sindromes-hipertensivas-da-gestacao', 'Proteinúria ausente, quadro grave', 1, 'Ministério da Saúde'],
+    ['hemorragia-pos-parto', 'Resposta precoce antes de 500 mL', 1, 'OMS/FIGO/ICM 2025'],
+  ] as const;
+  await page.setViewportSize({ width: 390, height: 810 });
+  for (const [slug, title, answer, source] of topics) {
+    expect((await page.goto(`/biblioteca/${slug}`))?.status()).toBe(200);
+    const example = page.locator('#casos article').filter({ hasText: title });
+    await expect(example.getByRole('radio')).toHaveCount(4);
+    await example.getByRole('radio').nth(answer).check();
+    await example.getByRole('button', { name: 'Analisar decisão' }).click();
+    await expect(example.getByRole('status')).toContainText('Decisão adequada');
+    await page.getByRole('link', { name: 'Consultar revisão científica' }).click();
+    await expect(page.getByRole('heading', { name: 'Trechos consultados do acervo' })).toBeVisible();
+    await expect(page.getByRole('link', { name: new RegExp(source) }).first()).toBeVisible();
+  }
+});
+
+test('lote 3: febre na criança fica disponível sem conexão', async ({ page, context }) => {
+  await context.route(/^https?:\/\//, route => route.abort());
+  await page.goto(new URL('../src/generated/portable.html', import.meta.url).href);
+  await page.getByRole('button', { name: 'Explorar áreas de estudo' }).click();
+  await page.locator('article').filter({ has: page.getByRole('heading', { name: 'Pediatria', exact: true }) })
+    .getByRole('button', { name: 'Ver especialidades' }).click();
+  await page.locator('article').filter({ has: page.getByRole('heading', { name: 'Pediatria geral', exact: true }) })
+    .getByRole('button', { name: 'Ver capítulos e materiais' }).click();
+  await page.locator('article').filter({ has: page.getByRole('heading', { name: 'Febre na criança', exact: true }) })
+    .getByRole('button', { name: 'Estudar teoria' }).click();
+  await expect(page.getByText('Febre em lactente de 19 dias', { exact: true })).toBeVisible();
+});

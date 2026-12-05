@@ -26,20 +26,28 @@
   ],
   "sections": [
     {
-      "title": "Avaliar aparência e sinais vitais",
-      "html": "<p>Considere idade, vacinação, duração, ingestão, diurese e sintomas focais. Meça temperatura, frequência cardíaca e respiratória e tempo de enchimento capilar. Avalie nível de alerta, perfusão e trabalho respiratório.</p>"
+      "title": "Avaliação inicial e sinais vitais",
+      "html": "<p>Diferencie febre, elevação regulada do ponto de ajuste térmico, de hipertermia por falha de dissipação ou produção excessiva de calor. Registre idade exata, método e momento da medida, duração, vacinação, ingestão e diurese. Avalie consciência, esforço respiratório e perfusão; se houver instabilidade, estabilize e acione atendimento de emergência antes de aprofundar a investigação.</p>"
     },
     {
-      "title": "Reconhecer alto risco",
-      "html": "<p>Em lactentes com menos de três meses, temperatura de 38 °C ou mais é marcador de alto risco na NICE. Disfunção respiratória, baixa responsividade, perfusão ruim, rigidez de nuca e exantema não branqueável também exigem avaliação urgente.</p>"
+      "title": "Idade muda o risco",
+      "html": "<p>No NICE, temperatura de pelo menos 38 °C em menor de três meses sinaliza alto risco, mesmo que a criança pareça bem. De três a seis meses, temperatura de pelo menos 39 °C é marcador de risco intermediário ou maior. Em maiores de seis meses, a altura da temperatura isolada não estabelece gravidade.</p>"
     },
     {
-      "title": "Sem foco aparente",
-      "html": "<p>A investigação varia com idade, aparência e achados. Mantenha infecção urinária no diferencial da febre sem foco, especialmente em crianças pequenas. A resposta a um antitérmico não distingue de forma confiável doença grave de quadro autolimitado.</p>"
+      "title": "Lactente jovem com boa aparência",
+      "html": "<p>O algoritmo AAP 2021 é para lactentes elegíveis, a termo e com boa aparência, dos 8 aos 60 dias, com febre documentada. Não se aplica automaticamente a recém-nascidos menores de 8 dias, prematuros, lactentes com aparência duvidosa ou outras exclusões. O grupo de 8–21 dias tem avaliação mais abrangente, incluindo urina, sangue e líquor e manejo hospitalar após avaliação; nos grupos de 22–28 e 29–60 dias, exames, observação e seguimento variam conforme marcadores e protocolo.</p>"
     },
     {
-      "title": "Orientação à família",
-      "html": "<p>Explique evolução esperada, hidratação e onde retornar. Redução importante de ingestão ou diurese, prostração progressiva, convulsão, dificuldade respiratória ou surgimento de exantema não branqueável pedem reavaliação.</p>"
+      "title": "Febre sem foco: procure o que muda conduta",
+      "html": "<p>Ausência de foco após exame não significa infecção viral. Considere infecção urinária, particularmente em lactentes; a urina para cultura deve ser obtida por método apropriado quando indicada. Dificuldade respiratória ou achado pulmonar orienta avaliação de pneumonia. Irritabilidade extrema, prostração, perfusão ruim, rigidez de nuca ou rash não branqueável exigem avaliação urgente.</p>"
+    },
+    {
+      "title": "Quando a febre se prolonga",
+      "html": "<p>Com cinco dias ou mais, procure sinais de doença de Kawasaki, inclusive sinais transitórios já resolvidos: conjuntivite bilateral sem secreção, alterações orais, rash, alterações nas extremidades e linfonodo cervical. Lactentes podem apresentar menos critérios clínicos. Duração não substitui a avaliação imediata da aparência e perfusão.</p>"
+    },
+    {
+      "title": "Conforto, reavaliação e retorno",
+      "html": "<p>Antitérmicos podem aliviar desconforto, mas a melhora da temperatura não diferencia infecção grave de quadro benigno. Ao orientar observação em casa quando apropriada, indique hidratação, prazo e local de reavaliação. Dificuldade respiratória, sonolência progressiva, piora da perfusão, convulsão ou queda importante da ingestão ou diurese pedem assistência imediata.</p>"
     }
   ],
   "drugs": [],
@@ -48,22 +56,59 @@
     {
       "title": "NICE NG143 — Febre em menores de cinco anos",
       "url": "https://www.nice.org.uk/guidance/ng143/chapter/recommendations"
+    },
+    {
+      "title": "AAP 2021 — lactente febril de 8 a 60 dias com boa aparência",
+      "url": "https://doi.org/10.1542/peds.2021-052228"
     }
   ],
   "case": null,
   "flashcards": [],
   "questions": [],
   "provenance": {
-    "origin": "Expansão teórica por especialidade.",
+    "origin": "Ampliação teórica do MedStudy Hub, lote 3. Inclui distinção por idade, aplicabilidade do algoritmo AAP e orientações de segurança.",
     "reviewStatus": "independent-review-pending",
     "reviewDate": "2026-12-05",
-    "acervoConsultado": false,
+    "acervoConsultado": true,
     "externalReview": [
       {
         "title": "NICE NG143 — Febre em menores de cinco anos",
         "url": "https://www.nice.org.uk/guidance/ng143/chapter/recommendations",
-        "scope": "Conferência da abordagem e dos conceitos apresentados no capítulo."
+        "scope": "Avaliação por idade, sinais de gravidade, febre sem foco e orientação de retorno."
+      },
+      {
+        "title": "AAP 2021 — lactente febril de 8 a 60 dias com boa aparência",
+        "url": "https://doi.org/10.1542/peds.2021-052228",
+        "scope": "População elegível e estratificação de 8–21, 22–28 e 29–60 dias."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Helena Schetinger — Febre sem sinais localizatórios (2021)",
+        "url": "https://drive.google.com/file/d/1jnuzMjFB1Tsi452o4BdQaA-XIjh0WoDC/view",
+        "scope": "Seções 2.1 e 3.1–3.3: causas bacterianas, ITU e estratificação etária, confrontadas com NICE e AAP.",
+        "driveFileId": "1jnuzMjFB1Tsi452o4BdQaA-XIjh0WoDC",
+        "status": "textual-partial"
       }
     ]
-  }
+  },
+  "additionalCases": [
+    {
+      "title": "Febre em lactente de 19 dias",
+      "presentation": "Recém-nascido a termo, de 19 dias, tem temperatura retal de 38,1 °C documentada no domicílio, está alerta na avaliação e não tem foco aparente.",
+      "question": "Qual decisão é mais adequada?",
+      "options": [
+        "Dar alta porque está alerta",
+        "Esperar que a temperatura atinja 39 °C",
+        "Encaminhar para avaliação imediata conforme o protocolo de lactente febril jovem",
+        "Usar a resposta ao antitérmico como critério de segurança"
+      ],
+      "answer": 2,
+      "explanation": "A pouca idade aumenta o risco de infecção invasiva mesmo com boa aparência. A AAP prevê avaliação hospitalar e investigação ampla no grupo elegível de 8 a 21 dias.",
+      "reference": {
+        "title": "AAP 2021 — lactente febril de 8 a 60 dias com boa aparência",
+        "url": "https://doi.org/10.1542/peds.2021-052228"
+      }
+    }
+  ]
 }
