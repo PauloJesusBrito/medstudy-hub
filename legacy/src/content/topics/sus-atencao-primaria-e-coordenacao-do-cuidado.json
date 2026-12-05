@@ -183,36 +183,38 @@
     },
     {
       "id": "sus-atencao-primaria-e-coordenacao-do-cuidado:q003",
-      "stem": "Paciente encaminhado ao cardiologista continua precisando de acompanhamento pela UBS. Qual atributo?",
+      "stem": "Uma mulher de 57 anos, acompanhada pela UBS por hipertensão e diabetes, é encaminhada à cardiologia após piora da dispneia. Ela volta com um plano de ajuste medicamentoso. A equipe confere a contrarreferência, concilia a prescrição, agenda revisão de pressão e glicemia e combina com o especialista como acompanhar a evolução.\n\nQual atributo da APS é demonstrado mais diretamente nesse caso?",
       "options": [
-        "Coordenação do cuidado",
-        "Somente vigilância sanitária",
-        "Terceirização integral",
-        "Encerramento do vínculo"
+        "Coordenação do cuidado entre a UBS e a atenção especializada.",
+        "Vigilância sanitária de estabelecimentos de saúde.",
+        "Transferência integral da responsabilidade para o especialista.",
+        "Encerramento do vínculo com a equipe após a consulta especializada."
       ],
       "answer": 0,
-      "explanation": "A APS integra informações e mantém seguimento.",
+      "explanation": "A UBS integra informação, plano e seguimento em níveis diferentes da rede, mantendo responsabilidade compartilhada pelo cuidado da pessoa.",
       "difficulty": "Difícil",
       "review": "editorial",
       "editorial": {
         "level": "Difícil",
-        "stem": "Paciente encaminhado ao cardiologista continua precisando de acompanhamento pela UBS. Qual atributo?",
+        "stem": "Uma mulher de 57 anos, acompanhada pela UBS por hipertensão e diabetes, é encaminhada à cardiologia após piora da dispneia. Ela volta com um plano de ajuste medicamentoso. A equipe confere a contrarreferência, concilia a prescrição, agenda revisão de pressão e glicemia e combina com o especialista como acompanhar a evolução.\n\nQual atributo da APS é demonstrado mais diretamente nesse caso?",
         "options": [
-          "Coordenação do cuidado",
-          "Somente vigilância sanitária",
-          "Terceirização integral",
-          "Encerramento do vínculo"
+          "Coordenação do cuidado entre a UBS e a atenção especializada.",
+          "Vigilância sanitária de estabelecimentos de saúde.",
+          "Transferência integral da responsabilidade para o especialista.",
+          "Encerramento do vínculo com a equipe após a consulta especializada."
         ],
         "answer": 0,
         "why": [
-          "A APS integra informações e mantém seguimento.",
-          "Não descreve o caso.",
-          "Transferir todo o cuidado ao especialista fragmenta a assistência; na coordenação, a UBS segue acompanhando e integra as condutas.",
-          "O encaminhamento não encerra vínculo."
+          "A UBS integra informação, plano e seguimento em níveis diferentes da rede, mantendo responsabilidade compartilhada pelo cuidado da pessoa.",
+          "O caso não envolve regulação sanitária ou fiscalização de serviços; trata da continuidade das informações e decisões entre equipes assistenciais.",
+          "O encaminhamento não descaracteriza a responsabilidade da UBS. A conciliação e a revisão planejada mostram que a equipe permanece responsável pelo seguimento.",
+          "O vínculo não termina na consulta especializada. A UBS retoma acompanhamento, traduz recomendações em tarefas e combina retorno conforme o plano."
         ],
-        "key": "Coordenação articula a rede.",
-        "ref": "Ministério da Saúde — SUS e Atenção Primária",
-        "url": "https://www.gov.br/saude/pt-br/composicao/saps/atencao-primaria"
+        "key": "Coordenação do cuidado se evidencia quando as informações e as condutas circulam entre os níveis, com seguimento pela APS.",
+        "ref": "Ministério da Saúde — Política Nacional de Atenção Básica",
+        "url": "https://bvsms.saude.gov.br/bvs/saudelegis/gm/2017/prt2436_22_09_2017.html",
+        "format": "clinical-vignette",
+        "checkedOn": "2026-12-05"
       }
     }
   ],

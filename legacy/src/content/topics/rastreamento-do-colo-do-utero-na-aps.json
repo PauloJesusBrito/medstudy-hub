@@ -1,0 +1,163 @@
+{
+  "schemaVersion": 1,
+  "id": "rastreamento-do-colo-do-utero-na-aps",
+  "legacyIndex": null,
+  "area": "Medicina Preventiva e APS",
+  "specialty": "Atenção Primária",
+  "title": "Rastreamento do câncer do colo do útero na APS",
+  "subtitle": "DNA-HPV no SUS, fluxo de seguimento e diferença entre rastrear e investigar sintomas",
+  "summary": [
+    [
+      "Rastreamento não é investigação de sintomas",
+      "Rastreamento é uma oferta programada para pessoas assintomáticas. Sangramento pós-coital persistente, sangramento anormal ou lesão visível no colo requerem avaliação diagnóstica, independentemente da data ou do resultado do último rastreamento."
+    ],
+    [
+      "Reconheça a transição no SUS",
+      "A diretriz de 2025 adota teste de DNA-HPV oncogênico como exame primário onde implantado. Na população de risco padrão, o programa se destina a pessoas com colo do útero que já iniciaram atividade sexual, na faixa-alvo de 25 a 64 anos. Um resultado negativo a partir dos 60 anos permite encerrar no fluxo molecular usual. Regras para imunossupressão, antecedentes e outras situações são próprias."
+    ],
+    [
+      "Resultado negativo no fluxo molecular",
+      "Na população de risco padrão, fora do critério de encerramento, teste molecular negativo permite nova rodada em cinco anos. Onde o DNA-HPV ainda não foi implantado, mantenha o fluxo citológico recomendado; não aplique o intervalo molecular a uma citologia isolada. Registre o método realmente utilizado."
+    ],
+    [
+      "Resultado positivo não é diagnóstico de câncer",
+      "Na diretriz nacional, detecção de HPV 16 ou 18 direciona à colposcopia. Para outros tipos oncogênicos, usa-se triagem com citologia reflexa, preferencialmente na mesma amostra quando possível. Persistência, triagem alterada ou teste inválido seguem fluxos próprios; não devolva a pessoa automaticamente ao intervalo de rotina."
+    ],
+    [
+      "Feche o ciclo do rastreamento",
+      "Avise o resultado, registre prazo e conduta, acompanhe o encaminhamento e confirme que foi realizado. Segunda coleta indicada ou colposcopia não devem ficar sem responsável definido. Vacinação e prevenção continuam importantes, sem substituir o rastreamento nas pessoas elegíveis."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Rastreamento não é investigação de sintomas",
+      "html": "<p>Rastreamento é uma oferta programada para pessoas assintomáticas. Sangramento pós-coital persistente, sangramento anormal ou lesão visível no colo requerem avaliação diagnóstica, independentemente da data ou do resultado do último rastreamento.</p>"
+    },
+    {
+      "title": "Reconheça a transição no SUS",
+      "html": "<p>A diretriz de 2025 adota teste de DNA-HPV oncogênico como exame primário onde implantado. Na população de risco padrão, o programa se destina a pessoas com colo do útero que já iniciaram atividade sexual, na faixa-alvo de 25 a 64 anos. Um resultado negativo a partir dos 60 anos permite encerrar no fluxo molecular usual. Regras para imunossupressão, antecedentes e outras situações são próprias.</p>"
+    },
+    {
+      "title": "Resultado negativo no fluxo molecular",
+      "html": "<p>Na população de risco padrão, fora do critério de encerramento, teste molecular negativo permite nova rodada em cinco anos. Onde o DNA-HPV ainda não foi implantado, mantenha o fluxo citológico recomendado; não aplique o intervalo molecular a uma citologia isolada. Registre o método realmente utilizado.</p>"
+    },
+    {
+      "title": "Resultado positivo não é diagnóstico de câncer",
+      "html": "<p>Na diretriz nacional, detecção de HPV 16 ou 18 direciona à colposcopia. Para outros tipos oncogênicos, usa-se triagem com citologia reflexa, preferencialmente na mesma amostra quando possível. Persistência, triagem alterada ou teste inválido seguem fluxos próprios; não devolva a pessoa automaticamente ao intervalo de rotina.</p>"
+    },
+    {
+      "title": "Feche o ciclo do rastreamento",
+      "html": "<p>Avise o resultado, registre prazo e conduta, acompanhe o encaminhamento e confirme que foi realizado. Segunda coleta indicada ou colposcopia não devem ficar sem responsável definido. Vacinação e prevenção continuam importantes, sem substituir o rastreamento nas pessoas elegíveis.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional. Consulte a diretriz e o protocolo institucional; revisão clínica independente pendente.",
+  "references": [
+    {
+      "title": "Ministério da Saúde — Diretriz brasileira de rastreamento do colo do útero, Parte I (2025)",
+      "url": "https://www.gov.br/saude/pt-br/assuntos/pcdt/c/cancer-de-colo-do-utero-parte-I/view"
+    },
+    {
+      "title": "INCA — Detecção precoce do câncer do colo do útero",
+      "url": "https://www.gov.br/inca/pt-br/assuntos/gestor-e-profissional-de-saude/controle-do-cancer-do-colo-do-utero/acoes/deteccao-precoce"
+    },
+    {
+      "title": "Monalisa Carvalho e Alexandre Melitto — Rastreamento do Câncer de Colo Uterino, resumo (2025)",
+      "url": "https://drive.google.com/file/d/1uC3nD5P4vo_pBrZa5y8CyOo8C8hteqyJ/view"
+    }
+  ],
+  "case": {
+    "title": "Genotipagem positiva",
+    "presentation": "Pessoa de 38 anos, assintomática, teve HPV 16 detectado no teste primário realizado na UBS.",
+    "question": "Qual encaminhamento segue o fluxo nacional?",
+    "options": [
+      "Retornar em cinco anos",
+      "Solicitar colposcopia conforme o fluxo",
+      "Concluir câncer invasivo pelo teste molecular",
+      "Vacinar como único seguimento"
+    ],
+    "answer": 1,
+    "explanation": "HPV 16 detectado indica colposcopia no fluxo de rastreamento. O resultado mostra infecção por tipo de alto risco, não diagnóstico histológico de câncer.",
+    "reference": {
+      "title": "Ministério da Saúde — Diretriz brasileira de rastreamento do colo do útero, Parte I (2025)",
+      "url": "https://www.gov.br/saude/pt-br/assuntos/pcdt/c/cancer-de-colo-do-utero-parte-I/view"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "rastreamento-do-colo-do-utero-na-aps:f001",
+      "question": "Qual o intervalo após DNA-HPV negativo em pessoa de risco padrão de 41 anos?",
+      "answer": "Cinco anos onde o método molecular já foi implantado."
+    },
+    {
+      "id": "rastreamento-do-colo-do-utero-na-aps:f002",
+      "question": "Sangramento pós-coital com exame de rastreio recente normal pode esperar a próxima rodada?",
+      "answer": "Não. Sintomas requerem avaliação diagnóstica independente do rastreamento."
+    }
+  ],
+  "questions": [
+    {
+      "id": "rastreamento-do-colo-do-utero-na-aps:q001",
+      "stem": "Uma mulher de 42 anos, sem sintomas, é acompanhada em uma UBS onde o rastreamento molecular já foi implantado. Ela tem colo do útero, não usa imunossupressores e não tem história de lesão cervical de alto grau. O teste primário de DNA-HPV oncogênico retorna negativo e a equipe precisa programar a próxima convocação.\n\nQual prazo é adequado no fluxo nacional para esse resultado?",
+      "options": [
+        "Um ano, ainda que seja teste molecular primário negativo em risco padrão.",
+        "Três anos, aplicando ao método molecular o mesmo intervalo da citologia anterior.",
+        "Cinco anos, mantendo investigação diagnóstica se surgirem sintomas antes disso.",
+        "Encerramento definitivo do rastreamento, independentemente da idade."
+      ],
+      "answer": 2,
+      "explanation": "Na população de risco padrão nesta idade, o DNA-HPV primário negativo permite repetir em cinco anos. Sintomas novos exigem investigação própria.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Uma mulher de 42 anos, sem sintomas, é acompanhada em uma UBS onde o rastreamento molecular já foi implantado. Ela tem colo do útero, não usa imunossupressores e não tem história de lesão cervical de alto grau. O teste primário de DNA-HPV oncogênico retorna negativo e a equipe precisa programar a próxima convocação.\n\nQual prazo é adequado no fluxo nacional para esse resultado?",
+        "options": [
+          "Um ano, ainda que seja teste molecular primário negativo em risco padrão.",
+          "Três anos, aplicando ao método molecular o mesmo intervalo da citologia anterior.",
+          "Cinco anos, mantendo investigação diagnóstica se surgirem sintomas antes disso.",
+          "Encerramento definitivo do rastreamento, independentemente da idade."
+        ],
+        "answer": 2,
+        "why": [
+          "O prazo de um ano tem utilidade em fluxos específicos de seguimento, não na rotina após DNA-HPV negativo nessa pessoa de risco padrão.",
+          "O intervalo de três anos corresponde a outro contexto, tipicamente ao fluxo citológico após resultados prévios adequados; não deve substituir o intervalo molecular.",
+          "Na população de risco padrão nesta idade, o DNA-HPV primário negativo permite repetir em cinco anos. Sintomas novos exigem investigação própria.",
+          "Ela tem 42 anos e ainda está na faixa rastreada. Um resultado negativo nessa idade permite ampliar o intervalo, mas não encerrar o programa."
+        ],
+        "key": "O intervalo de cinco anos vale para DNA-HPV negativo no fluxo molecular de risco padrão, não para qualquer exame de colo.",
+        "ref": "Ministério da Saúde — Diretriz brasileira de rastreamento do colo do útero, Parte I (2025)",
+        "url": "https://www.gov.br/saude/pt-br/assuntos/pcdt/c/cancer-de-colo-do-utero-parte-I/view",
+        "checkedOn": "2026-12-05",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese original após consulta dirigida ao Drive e confronto com fonte externa.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-05",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "Ministério da Saúde — Diretriz brasileira de rastreamento do colo do útero, Parte I (2025)",
+        "url": "https://www.gov.br/saude/pt-br/assuntos/pcdt/c/cancer-de-colo-do-utero-parte-I/view",
+        "scope": "DNA-HPV como exame primário, intervalo, triagem reflexa e encaminhamento."
+      },
+      {
+        "title": "INCA — Detecção precoce do câncer do colo do útero",
+        "url": "https://www.gov.br/inca/pt-br/assuntos/gestor-e-profissional-de-saude/controle-do-cancer-do-colo-do-utero/acoes/deteccao-precoce",
+        "scope": "População-alvo e transição entre citologia e teste molecular."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Monalisa Carvalho e Alexandre Melitto — Rastreamento do Câncer de Colo Uterino, resumo (2025)",
+        "url": "https://drive.google.com/file/d/1uC3nD5P4vo_pBrZa5y8CyOo8C8hteqyJ/view",
+        "scope": "Seções 2.2 e 3: métodos moleculares e fluxo de citologia. A transição para rastreamento primário molecular segue a diretriz oficial de 2025, não a tabela citológica isolada.",
+        "driveFileId": "1uC3nD5P4vo_pBrZa5y8CyOo8C8hteqyJ",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}

@@ -436,37 +436,38 @@
     },
     {
       "id": "injuria-renal-aguda-e-doenca-renal-cronica:q007",
-      "stem": "Paciente com IRA apresenta potássio de 7,0 mEq/L e ondas T apiculadas no ECG. Qual é a prioridade imediata?",
+      "stem": "Uma mulher de 70 anos é atendida por oligúria e fraqueza após lesão renal aguda no contexto de desidratação e uso de medicamentos que favorecem retenção de potássio. O laboratório informa potássio de 7,0 mEq/L em amostra sem hemólise. O ECG mostra ondas T apiculadas e alargamento novo do QRS. O monitor está disponível.\n\nQual é a prioridade terapêutica imediata?",
       "options": [
-        "Aguardar nova dosagem em 24 horas",
-        "Estabilizar membrana miocárdica com cálcio IV e iniciar medidas de deslocamento/remoção de potássio",
-        "Administrar apenas resina por via oral",
-        "Orientar dieta pobre em potássio e dar alta"
+        "Aguardar nova dosagem em 24 horas para confirmar o resultado.",
+        "Administrar cálcio IV para proteção cardíaca e iniciar medidas de redistribuição e remoção de potássio.",
+        "Usar apenas um ligante oral de potássio e aguardar a normalização do traçado.",
+        "Orientar dieta pobre em potássio e programar reavaliação ambulatorial."
       ],
       "answer": 1,
-      "explanation": "Hipercalemia com alterações eletrocardiográficas é emergência: cálcio IV estabiliza membrana, enquanto insulina/glicose e beta-agonista deslocam K; medidas definitivas removem potássio e tratam a causa.",
+      "explanation": "Cálcio intravenoso estabiliza a membrana cardíaca. Enquanto se monitora o ECG, inicie medidas que baixem temporariamente e removam o potássio, conforme gravidade.",
       "difficulty": "Médio",
       "review": "editorial",
       "editorial": {
-        "stem": "Paciente com IRA apresenta potássio de 7,0 mEq/L e ondas T apiculadas no ECG. Qual é a prioridade imediata?",
+        "stem": "Uma mulher de 70 anos é atendida por oligúria e fraqueza após lesão renal aguda no contexto de desidratação e uso de medicamentos que favorecem retenção de potássio. O laboratório informa potássio de 7,0 mEq/L em amostra sem hemólise. O ECG mostra ondas T apiculadas e alargamento novo do QRS. O monitor está disponível.\n\nQual é a prioridade terapêutica imediata?",
         "options": [
-          "Aguardar nova dosagem em 24 horas",
-          "Estabilizar membrana miocárdica com cálcio IV e iniciar medidas de deslocamento/remoção de potássio",
-          "Administrar apenas resina por via oral",
-          "Orientar dieta pobre em potássio e dar alta"
+          "Aguardar nova dosagem em 24 horas para confirmar o resultado.",
+          "Administrar cálcio IV para proteção cardíaca e iniciar medidas de redistribuição e remoção de potássio.",
+          "Usar apenas um ligante oral de potássio e aguardar a normalização do traçado.",
+          "Orientar dieta pobre em potássio e programar reavaliação ambulatorial."
         ],
         "answer": 1,
         "level": "Médio",
         "why": [
-          "Alterações eletrocardiográficas com potássio de 7,0 indicam risco imediato de arritmia, incompatível com espera de 24 horas.",
-          "O cálcio IV protege o miocárdio sem reduzir o potássio; medidas de redistribuição e remoção e monitorização devem ser iniciadas prontamente.",
-          "Resina oral isolada não protege o miocárdio imediatamente e não é suficiente no quadro de emergência.",
-          "Dieta atua no controle de longo prazo e alta é insegura diante de hipercalemia com alteração elétrica."
+          "Potássio muito elevado em amostra válida com novo alargamento de QRS indica toxicidade elétrica; esperar confirmação tardia aumenta risco de arritmia.",
+          "Cálcio intravenoso estabiliza a membrana cardíaca. Enquanto se monitora o ECG, inicie medidas que baixem temporariamente e removam o potássio, conforme gravidade.",
+          "Ligante oral isolado não estabiliza o miocárdio nem age com rapidez suficiente para a ameaça elétrica no quadro descrito.",
+          "A orientação dietética é complementar no controle futuro; não protege contra arritmias nem resolve elevação aguda de potássio com ECG alterado."
         ],
-        "key": "Hipercalemia com alterações eletrocardiográficas é emergência: cálcio IV estabiliza membrana, enquanto insulina/glicose e beta-agonista deslocam K; medidas definitivas removem potássio e tratam a causa.",
+        "key": "Alterações elétricas por hipercalemia exigem proteção cardíaca sem atrasar a redução e a remoção de potássio.",
         "ref": "UK Kidney Association — Management of Hyperkalaemia in Adults",
         "url": "https://guidelines.ukkidney.org/hyperkalaemia/",
-        "checkedOn": "2026-12-05"
+        "checkedOn": "2026-12-05",
+        "format": "clinical-vignette"
       }
     },
     {

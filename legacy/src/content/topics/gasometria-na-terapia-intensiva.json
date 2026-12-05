@@ -1,0 +1,154 @@
+{
+  "schemaVersion": 1,
+  "id": "gasometria-na-terapia-intensiva",
+  "legacyIndex": null,
+  "area": "Medicina Intensiva",
+  "specialty": "Suporte respiratório",
+  "title": "Gasometria arterial na terapia intensiva",
+  "subtitle": "Distúrbio primário, compensação e reconhecimento de distúrbios mistos",
+  "summary": [
+    [
+      "Leia o contexto antes dos números",
+      "Identifique se a amostra é arterial, o suporte de oxigênio e a hora da coleta. Oximetria não mede ventilação; PaCO₂ ajuda a avaliar eliminação de CO₂. Não use PaO₂ venosa para julgar oxigenação arterial nem compare PaO₂ de momentos diferentes sem considerar a FiO₂."
+    ],
+    [
+      "Encontre o distúrbio primário",
+      "Use o pH para identificar acidemia ou alcalemia, sem presumir que pH normal exclui alteração. Na acidemia, bicarbonato baixo favorece componente metabólico, enquanto PaCO₂ elevada favorece componente respiratório. Ambos podem estar presentes. No choque, correlacione também lactato, perfusão e evolução temporal."
+    ],
+    [
+      "Calcule a compensação",
+      "Na acidose metabólica, PaCO₂ esperada pela fórmula de Winter é 1,5 × HCO₃⁻ + 8, com margem aproximada de ±2 mmHg. Valor medido acima da faixa sugere acidose respiratória associada; abaixo da faixa, alcalose respiratória. Exemplo: HCO₃⁻ de 14 mEq/L prevê PaCO₂ de 27–31 mmHg; PaCO₂ de 41 não é compensação adequada."
+    ],
+    [
+      "Investigue o hiato aniônico",
+      "Calcule Na⁺ − (Cl⁻ + HCO₃⁻) com exames contemporâneos e use o referencial do laboratório. Albumina baixa pode mascarar um hiato aumentado. Em paciente grave, um hiato normal não substitui a avaliação de lactato, função renal, perdas digestivas e outras causas conforme o contexto."
+    ],
+    [
+      "Reavalie após intervenção",
+      "O resultado não substitui o exame à beira do leito. Em caso de acidemia associada a fadiga ventilatória, reavalie a capacidade de ventilação e a causa de base; registre o que mudou entre coletas. Não trate um número isolado sem identificar o mecanismo."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Leia o contexto antes dos números",
+      "html": "<p>Identifique se a amostra é arterial, o suporte de oxigênio e a hora da coleta. Oximetria não mede ventilação; PaCO₂ ajuda a avaliar eliminação de CO₂. Não use PaO₂ venosa para julgar oxigenação arterial nem compare PaO₂ de momentos diferentes sem considerar a FiO₂.</p>"
+    },
+    {
+      "title": "Encontre o distúrbio primário",
+      "html": "<p>Use o pH para identificar acidemia ou alcalemia, sem presumir que pH normal exclui alteração. Na acidemia, bicarbonato baixo favorece componente metabólico, enquanto PaCO₂ elevada favorece componente respiratório. Ambos podem estar presentes. No choque, correlacione também lactato, perfusão e evolução temporal.</p>"
+    },
+    {
+      "title": "Calcule a compensação",
+      "html": "<p>Na acidose metabólica, PaCO₂ esperada pela fórmula de Winter é 1,5 × HCO₃⁻ + 8, com margem aproximada de ±2 mmHg. Valor medido acima da faixa sugere acidose respiratória associada; abaixo da faixa, alcalose respiratória. Exemplo: HCO₃⁻ de 14 mEq/L prevê PaCO₂ de 27–31 mmHg; PaCO₂ de 41 não é compensação adequada.</p>"
+    },
+    {
+      "title": "Investigue o hiato aniônico",
+      "html": "<p>Calcule Na⁺ − (Cl⁻ + HCO₃⁻) com exames contemporâneos e use o referencial do laboratório. Albumina baixa pode mascarar um hiato aumentado. Em paciente grave, um hiato normal não substitui a avaliação de lactato, função renal, perdas digestivas e outras causas conforme o contexto.</p>"
+    },
+    {
+      "title": "Reavalie após intervenção",
+      "html": "<p>O resultado não substitui o exame à beira do leito. Em caso de acidemia associada a fadiga ventilatória, reavalie a capacidade de ventilação e a causa de base; registre o que mudou entre coletas. Não trate um número isolado sem identificar o mecanismo.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional. Consulte a diretriz e o protocolo institucional; revisão clínica independente pendente.",
+  "references": [
+    {
+      "title": "Albert, Dell e Winters — Estudo original sobre compensação na acidose metabólica",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6016545/"
+    },
+    {
+      "title": "Ricardo Leal — Gasometria arterial, resumo (2021)",
+      "url": "https://drive.google.com/file/d/1n99mmYAgcFyPCR9G6kkcgVrRhZu2FM5K/view"
+    }
+  ],
+  "case": {
+    "title": "Compensação durante perda digestiva",
+    "presentation": "Paciente com diarreia volumosa tem pH 7,30, HCO₃⁻ 12 mEq/L e PaCO₂ 27 mmHg após avaliação inicial.",
+    "question": "Como classificar a ventilação em relação à acidose metabólica?",
+    "options": [
+      "Compensação respiratória compatível com a faixa esperada",
+      "Acidose respiratória obrigatória",
+      "Alcalose metabólica primária",
+      "Gasometria normal"
+    ],
+    "answer": 0,
+    "explanation": "Winter prevê 26 ± 2 mmHg. PaCO₂ de 27 é compatível com compensação; é necessário tratar e acompanhar a causa da acidose metabólica.",
+    "reference": {
+      "title": "Albert, Dell e Winters — Estudo original sobre compensação na acidose metabólica",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6016545/"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "gasometria-na-terapia-intensiva:f001",
+      "question": "PaCO₂ acima de Winter na acidose metabólica significa o quê?",
+      "answer": "Acidose respiratória concomitante; o paciente não reduz o CO₂ até a faixa compensatória prevista."
+    },
+    {
+      "id": "gasometria-na-terapia-intensiva:f002",
+      "question": "O pH normal exclui distúrbio misto?",
+      "answer": "Não. Componentes opostos podem mascarar a alteração do pH."
+    }
+  ],
+  "questions": [
+    {
+      "id": "gasometria-na-terapia-intensiva:q001",
+      "stem": "Na UTI, um homem com choque e pneumonia torna-se sonolento e deixa de sustentar a hiperventilação inicial. A gasometria arterial colhida na mesma condição de oxigênio mostra pH 7,16, HCO₃⁻ 14 mEq/L e PaCO₂ 41 mmHg. O lactato está elevado e a equipe avalia fadiga ventilatória.\n\nQual é a interpretação ácido-base mais provável?",
+      "options": [
+        "Acidose metabólica com compensação respiratória apropriada.",
+        "Acidose respiratória isolada, sem componente metabólico.",
+        "Acidose metabólica associada a acidose respiratória.",
+        "Alcalose respiratória primária com compensação renal."
+      ],
+      "answer": 2,
+      "explanation": "Existe acidose metabólica e a PaCO₂ está inadequadamente alta para o bicarbonato; isso revela acidose respiratória concomitante e é compatível com fadiga.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Na UTI, um homem com choque e pneumonia torna-se sonolento e deixa de sustentar a hiperventilação inicial. A gasometria arterial colhida na mesma condição de oxigênio mostra pH 7,16, HCO₃⁻ 14 mEq/L e PaCO₂ 41 mmHg. O lactato está elevado e a equipe avalia fadiga ventilatória.\n\nQual é a interpretação ácido-base mais provável?",
+        "options": [
+          "Acidose metabólica com compensação respiratória apropriada.",
+          "Acidose respiratória isolada, sem componente metabólico.",
+          "Acidose metabólica associada a acidose respiratória.",
+          "Alcalose respiratória primária com compensação renal."
+        ],
+        "answer": 2,
+        "why": [
+          "Com bicarbonato de 14 mEq/L, a PaCO₂ esperada está entre 27 e 31 mmHg; 41 está acima da faixa.",
+          "O bicarbonato baixo e a acidemia indicam um componente metabólico; a PaCO₂ sozinha não explica a queda do pH.",
+          "Existe acidose metabólica e a PaCO₂ está inadequadamente alta para o bicarbonato; isso revela acidose respiratória concomitante e é compatível com fadiga.",
+          "Uma alcalose respiratória exigiria PaCO₂ proporcionalmente baixa; a PaCO₂ aqui está acima da compensação esperada para o componente metabólico."
+        ],
+        "key": "Calcule a compensação. Uma PaCO₂ próxima da faixa normal pode ser anormalmente alta quando o bicarbonato está reduzido.",
+        "ref": "Albert, Dell e Winters — Estudo original sobre compensação na acidose metabólica",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/6016545/",
+        "checkedOn": "2026-12-05",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese original após consulta dirigida ao Drive e confronto com fonte externa.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-05",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "Albert, Dell e Winters — Estudo original sobre compensação na acidose metabólica",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/6016545/",
+        "scope": "Relação entre bicarbonato e PaCO₂ esperada."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Ricardo Leal — Gasometria arterial, resumo (2021)",
+        "url": "https://drive.google.com/file/d/1n99mmYAgcFyPCR9G6kkcgVrRhZu2FM5K/view",
+        "scope": "Seções 1.2 a 4: pH, distúrbios primários, compensação e hiato aniônico.",
+        "driveFileId": "1n99mmYAgcFyPCR9G6kkcgVrRhZu2FM5K",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}

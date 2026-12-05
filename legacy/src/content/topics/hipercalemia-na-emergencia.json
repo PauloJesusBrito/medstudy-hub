@@ -1,0 +1,169 @@
+{
+  "schemaVersion": 1,
+  "id": "hipercalemia-na-emergencia",
+  "legacyIndex": null,
+  "area": "Urgência e Emergência",
+  "specialty": "Emergências clínicas",
+  "title": "Hipercalemia na emergência",
+  "subtitle": "Proteção cardíaca, redistribuição temporária, remoção e monitorização",
+  "summary": [
+    [
+      "Confirme o contexto sem atrasar risco imediato",
+      "Confira hemólise da amostra, função renal, medicamentos e tendência do potássio. Colha repetição rápida se o resultado for duvidoso, mas não espere nova amostra quando o quadro é compatível com hipercalemia significativa e o ECG mostra toxicidade. ECG normal não exclui risco, sobretudo em elevação importante."
+    ],
+    [
+      "Separe as três metas",
+      "Primeiro proteja o coração quando já há alterações elétricas relevantes, com cálcio intravenoso conforme protocolo. Em paralelo, desloque temporariamente potássio para dentro das células e planeje como removê-lo do organismo. O cálcio estabiliza a membrana; não reduz a concentração sérica de potássio."
+    ],
+    [
+      "Faça a redistribuição com vigilância",
+      "Insulina com glicose é uma estratégia de ação temporária. Verifique glicemia basal e monitore a glicemia em série pelo risco de hipoglicemia tardia, especialmente na disfunção renal. Salbutamol nebulizado pode complementar em pacientes adequados, mas não é monoterapia na hipercalemia grave."
+    ],
+    [
+      "Remova potássio quando necessário",
+      "Suspenda fontes e medicamentos contribuintes conforme contexto; a estratégia definitiva depende de eliminação renal, possibilidade de tratamento farmacológico e gravidade. Em hipercalemia grave refratária, oligúria importante ou pacientes já em diálise, acione avaliação nefrológica urgente para considerar terapia renal substitutiva. Não espere que medidas de deslocamento resolvam um excesso persistente."
+    ],
+    [
+      "Monitore resposta e rebote",
+      "Revise o ECG e repita potássio após a intervenção segundo a gravidade, sem perder a vigilância nas horas seguintes. A melhora inicial não garante que o potássio foi removido. Persistência de toxicidade no ECG exige reavaliação imediata, inclusive da proteção cardíaca."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Confirme o contexto sem atrasar risco imediato",
+      "html": "<p>Confira hemólise da amostra, função renal, medicamentos e tendência do potássio. Colha repetição rápida se o resultado for duvidoso, mas não espere nova amostra quando o quadro é compatível com hipercalemia significativa e o ECG mostra toxicidade. ECG normal não exclui risco, sobretudo em elevação importante.</p>"
+    },
+    {
+      "title": "Separe as três metas",
+      "html": "<p>Primeiro proteja o coração quando já há alterações elétricas relevantes, com cálcio intravenoso conforme protocolo. Em paralelo, desloque temporariamente potássio para dentro das células e planeje como removê-lo do organismo. O cálcio estabiliza a membrana; não reduz a concentração sérica de potássio.</p>"
+    },
+    {
+      "title": "Faça a redistribuição com vigilância",
+      "html": "<p>Insulina com glicose é uma estratégia de ação temporária. Verifique glicemia basal e monitore a glicemia em série pelo risco de hipoglicemia tardia, especialmente na disfunção renal. Salbutamol nebulizado pode complementar em pacientes adequados, mas não é monoterapia na hipercalemia grave.</p>"
+    },
+    {
+      "title": "Remova potássio quando necessário",
+      "html": "<p>Suspenda fontes e medicamentos contribuintes conforme contexto; a estratégia definitiva depende de eliminação renal, possibilidade de tratamento farmacológico e gravidade. Em hipercalemia grave refratária, oligúria importante ou pacientes já em diálise, acione avaliação nefrológica urgente para considerar terapia renal substitutiva. Não espere que medidas de deslocamento resolvam um excesso persistente.</p>"
+    },
+    {
+      "title": "Monitore resposta e rebote",
+      "html": "<p>Revise o ECG e repita potássio após a intervenção segundo a gravidade, sem perder a vigilância nas horas seguintes. A melhora inicial não garante que o potássio foi removido. Persistência de toxicidade no ECG exige reavaliação imediata, inclusive da proteção cardíaca.</p>"
+    }
+  ],
+  "drugs": [
+    [
+      "Cálcio intravenoso",
+      "Proteção da membrana cardíaca",
+      "IV; apresentação e dose conforme protocolo e contexto de ressuscitação",
+      "Rever ECG para decidir repetição",
+      "Não desloca nem elimina potássio; atenção à via, formulação e extravasamento."
+    ],
+    [
+      "Insulina com glicose",
+      "Redistribuição intracelular",
+      "IV conforme protocolo de hipercalemia, com glicemia basal",
+      "Efeito transitório; monitorar glicemia seriada nas horas seguintes",
+      "Hipoglicemia pode ocorrer tardiamente; não substitui remoção definitiva."
+    ]
+  ],
+  "notes": "Material educacional. Consulte a diretriz e o protocolo institucional; revisão clínica independente pendente.",
+  "references": [
+    {
+      "title": "UK Kidney Association — Manejo da hipercalemia em adultos",
+      "url": "https://guidelines.ukkidney.org/hyperkalaemia/"
+    },
+    {
+      "title": "Fernanda Badiani — Distúrbios do Potássio, resumo (2025)",
+      "url": "https://drive.google.com/file/d/1GLzdqH5qBus4hYOohn9TO7uWKb_YBDa_/view"
+    }
+  ],
+  "case": {
+    "title": "ECG com toxicidade do potássio",
+    "presentation": "Paciente com insuficiência renal, potássio de 7,1 mEq/L e alargamento novo do QRS está monitorado.",
+    "question": "Qual medida protege imediatamente o miocárdio?",
+    "options": [
+      "Resina oral isolada",
+      "Cálcio intravenoso conforme protocolo",
+      "Restrição dietética isolada",
+      "Aguardar nova dosagem"
+    ],
+    "answer": 1,
+    "explanation": "Cálcio IV protege a membrana na toxicidade elétrica. Deve ser acompanhado por medidas para deslocar e remover potássio.",
+    "reference": {
+      "title": "UK Kidney Association — Manejo da hipercalemia em adultos",
+      "url": "https://guidelines.ukkidney.org/hyperkalaemia/"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "hipercalemia-na-emergencia:f001",
+      "question": "O cálcio IV reduz o valor do potássio sérico?",
+      "answer": "Não. Protege o miocárdio enquanto medidas de redistribuição e remoção são iniciadas."
+    },
+    {
+      "id": "hipercalemia-na-emergencia:f002",
+      "question": "Por que monitorar glicemia depois da melhora do ECG?",
+      "answer": "A insulina pode causar hipoglicemia tardia, mesmo quando as alterações elétricas já melhoraram."
+    }
+  ],
+  "questions": [
+    {
+      "id": "hipercalemia-na-emergencia:q001",
+      "stem": "Um paciente com doença renal avançada chega à emergência com hipercalemia e recebe cálcio intravenoso e insulina com glicose. Após uma hora, o ECG melhora e o potássio cai de 7,0 para 5,8 mEq/L. Ele permanece oligúrico e ainda não houve medida de remoção efetiva do potássio.\n\nComo interpretar a queda inicial e conduzir o seguimento?",
+      "options": [
+        "A redução mostra remoção definitiva, permitindo alta sem nova dosagem.",
+        "A melhora do ECG dispensa monitorização de glicemia após a insulina.",
+        "A queda é compatível com redistribuição temporária; monitorar rebote e glicemia e avaliar remoção do potássio com urgência.",
+        "O efeito principal foi a eliminação renal induzida pelo cálcio, que deve ser repetido para baixar o potássio."
+      ],
+      "answer": 2,
+      "explanation": "O efeito da redistribuição é temporário. O baixo débito urinário aumenta preocupação com rebote e exige avaliação rápida de remoção, além de monitorização.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Um paciente com doença renal avançada chega à emergência com hipercalemia e recebe cálcio intravenoso e insulina com glicose. Após uma hora, o ECG melhora e o potássio cai de 7,0 para 5,8 mEq/L. Ele permanece oligúrico e ainda não houve medida de remoção efetiva do potássio.\n\nComo interpretar a queda inicial e conduzir o seguimento?",
+        "options": [
+          "A redução mostra remoção definitiva, permitindo alta sem nova dosagem.",
+          "A melhora do ECG dispensa monitorização de glicemia após a insulina.",
+          "A queda é compatível com redistribuição temporária; monitorar rebote e glicemia e avaliar remoção do potássio com urgência.",
+          "O efeito principal foi a eliminação renal induzida pelo cálcio, que deve ser repetido para baixar o potássio."
+        ],
+        "answer": 2,
+        "why": [
+          "A insulina desloca potássio para dentro das células. Na oligúria, a melhora sérica inicial não demonstra redução definitiva do excesso corporal.",
+          "A glicemia deve ser acompanhada porque a hipoglicemia pode ocorrer horas depois, mesmo com recuperação do ECG e melhora transitória do potássio.",
+          "O efeito da redistribuição é temporário. O baixo débito urinário aumenta preocupação com rebote e exige avaliação rápida de remoção, além de monitorização.",
+          "Cálcio não promove eliminação renal, nem deve ser usado para baixar o potássio; seu efeito é estabilizar a membrana cardíaca."
+        ],
+        "key": "Potássio que sai do plasma após insulina não necessariamente saiu do organismo; planeje a remoção e monitore rebote.",
+        "ref": "UK Kidney Association — Manejo da hipercalemia em adultos",
+        "url": "https://guidelines.ukkidney.org/hyperkalaemia/",
+        "checkedOn": "2026-12-05",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese original após consulta dirigida ao Drive e confronto com fonte externa.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-05",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "UK Kidney Association — Manejo da hipercalemia em adultos",
+        "url": "https://guidelines.ukkidney.org/hyperkalaemia/",
+        "scope": "ECG, proteção cardíaca, redistribuição, remoção de potássio e monitorização."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Fernanda Badiani — Distúrbios do Potássio, resumo (2025)",
+        "url": "https://drive.google.com/file/d/1GLzdqH5qBus4hYOohn9TO7uWKb_YBDa_/view",
+        "scope": "Seções 3.1–3.3: causas, manifestações e tratamento da hipercalemia.",
+        "driveFileId": "1GLzdqH5qBus4hYOohn9TO7uWKb_YBDa_",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}

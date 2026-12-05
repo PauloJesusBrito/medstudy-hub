@@ -1,0 +1,171 @@
+{
+  "schemaVersion": 1,
+  "id": "anafilaxia-na-emergencia",
+  "legacyIndex": null,
+  "area": "Urgência e Emergência",
+  "specialty": "Emergências clínicas",
+  "title": "Anafilaxia na emergência",
+  "subtitle": "Reconhecimento sem depender de sinais cutâneos e adrenalina intramuscular",
+  "summary": [
+    [
+      "Reconheça a emergência",
+      "Suspeite diante de início rápido com comprometimento de via aérea, respiração ou circulação após exposição provável. Pele e mucosas podem estar normais. Urticária isolada sem disfunção respiratória ou circulatória não tem a mesma apresentação; reavalie se surgirem sinais sistêmicos."
+    ],
+    [
+      "Adrenalina não espera exame",
+      "Adrenalina intramuscular na face anterolateral da coxa é a primeira linha. Na recomendação WAO, 0,01 mg/kg da solução 1 mg/mL, até 0,5 mg por dose, com reavaliação e repetição conforme resposta e protocolo. No adulto, avalie nova dose em cerca de 5 minutos se persistir comprometimento. Não confunda concentração de uso IM com diluições destinadas a outras vias."
+    ],
+    [
+      "Suporte e posicionamento",
+      "Peça ajuda, interrompa a exposição quando possível, monitore e trate hipoxemia. Evite que a pessoa se levante repentinamente; mantenha decúbito quando possível, ajustando para dificuldade respiratória ou gestação. Hipotensão persistente pode requerer cristaloide por via venosa e escalonamento por equipe experiente."
+    ],
+    [
+      "O que não substitui adrenalina",
+      "Anti-histamínicos atuam sobretudo nos sintomas cutâneos. Broncodilatador inalatório pode ajudar como adjuvante no broncoespasmo, mas não corrige edema laríngeo ou choque. Corticoide não age rápido o bastante para a fase inicial nem deve atrasar o tratamento principal. Adrenalina intravenosa não é a primeira via habitual fora de um ambiente monitorado e equipe experiente."
+    ],
+    [
+      "Observação e alta",
+      "Depois de controlar a reação, defina observação conforme gravidade, número de doses, comorbidades e acesso a cuidado. Oriente reconhecimento de recorrência, gatilhos prováveis e encaminhamento para avaliação. Exames como triptase podem auxiliar investigação posterior; não são pré-requisito para tratar."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Reconheça a emergência",
+      "html": "<p>Suspeite diante de início rápido com comprometimento de via aérea, respiração ou circulação após exposição provável. Pele e mucosas podem estar normais. Urticária isolada sem disfunção respiratória ou circulatória não tem a mesma apresentação; reavalie se surgirem sinais sistêmicos.</p>"
+    },
+    {
+      "title": "Adrenalina não espera exame",
+      "html": "<p>Adrenalina intramuscular na face anterolateral da coxa é a primeira linha. Na recomendação WAO, 0,01 mg/kg da solução 1 mg/mL, até 0,5 mg por dose, com reavaliação e repetição conforme resposta e protocolo. No adulto, avalie nova dose em cerca de 5 minutos se persistir comprometimento. Não confunda concentração de uso IM com diluições destinadas a outras vias.</p>"
+    },
+    {
+      "title": "Suporte e posicionamento",
+      "html": "<p>Peça ajuda, interrompa a exposição quando possível, monitore e trate hipoxemia. Evite que a pessoa se levante repentinamente; mantenha decúbito quando possível, ajustando para dificuldade respiratória ou gestação. Hipotensão persistente pode requerer cristaloide por via venosa e escalonamento por equipe experiente.</p>"
+    },
+    {
+      "title": "O que não substitui adrenalina",
+      "html": "<p>Anti-histamínicos atuam sobretudo nos sintomas cutâneos. Broncodilatador inalatório pode ajudar como adjuvante no broncoespasmo, mas não corrige edema laríngeo ou choque. Corticoide não age rápido o bastante para a fase inicial nem deve atrasar o tratamento principal. Adrenalina intravenosa não é a primeira via habitual fora de um ambiente monitorado e equipe experiente.</p>"
+    },
+    {
+      "title": "Observação e alta",
+      "html": "<p>Depois de controlar a reação, defina observação conforme gravidade, número de doses, comorbidades e acesso a cuidado. Oriente reconhecimento de recorrência, gatilhos prováveis e encaminhamento para avaliação. Exames como triptase podem auxiliar investigação posterior; não são pré-requisito para tratar.</p>"
+    }
+  ],
+  "drugs": [
+    [
+      "Adrenalina",
+      "Agonista adrenérgico",
+      "IM na coxa: 0,01 mg/kg, máximo de 0,5 mg por dose; solução de 1 mg/mL conforme WAO",
+      "Reavaliar precocemente e repetir conforme persistência e protocolo",
+      "Primeira linha; confirmar concentração e monitorar resposta. Não substituir por anti-histamínico."
+    ]
+  ],
+  "notes": "Material educacional. Consulte a diretriz e o protocolo institucional; revisão clínica independente pendente.",
+  "references": [
+    {
+      "title": "World Allergy Organization — Anafilaxia (2020)",
+      "url": "https://doi.org/10.1016/j.waojou.2020.100472"
+    },
+    {
+      "title": "Resuscitation Council UK — Tratamento de emergência da anafilaxia",
+      "url": "https://www.resus.org.uk/library/additional-guidance/guidance-anaphylaxis/emergency-treatment-anaphylactic-reactions"
+    },
+    {
+      "title": "Lígia Modelli — Anafilaxia e Urticária, resumo (2023)",
+      "url": "https://drive.google.com/file/d/1sJvq6VfWKFPaiFBCPXMv4JiZgq8VhAc0/view"
+    }
+  ],
+  "case": {
+    "title": "Urticária com hipotensão",
+    "presentation": "Pessoa adulta apresenta placas pruriginosas, sibilos e sensação de desmaio minutos após alimento; PA de 82/50 mmHg.",
+    "question": "Qual ação não pode esperar?",
+    "options": [
+      "Anti-histamínico por via oral",
+      "Resultado de triptase",
+      "Adrenalina intramuscular e suporte imediato",
+      "Corticoide isolado"
+    ],
+    "answer": 2,
+    "explanation": "Há comprometimento respiratório e circulatório com exposição compatível. Adrenalina intramuscular é prioritária.",
+    "reference": {
+      "title": "World Allergy Organization — Anafilaxia (2020)",
+      "url": "https://doi.org/10.1016/j.waojou.2020.100472"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "anafilaxia-na-emergencia:f001",
+      "question": "Anafilaxia pode ocorrer sem urticária?",
+      "answer": "Sim. Alteração de via aérea, respiração ou circulação pode dominar o quadro."
+    },
+    {
+      "id": "anafilaxia-na-emergencia:f002",
+      "question": "Qual é a via inicial habitual da adrenalina?",
+      "answer": "Intramuscular na face anterolateral da coxa, com reavaliação e suporte."
+    }
+  ],
+  "questions": [
+    {
+      "id": "anafilaxia-na-emergencia:q001",
+      "stem": "Uma mulher de 46 anos, com alergia conhecida a vespa, é atendida após nova picada. Há rouquidão de início rápido, estridor e sensação de garganta fechando. A pressão arterial está preservada e, no exame, não há urticária nem edema visível em outras regiões. Ela está consciente, mas fala com dificuldade.\n\nQual conduta inicial é mais apropriada?",
+      "options": [
+        "Observar sem adrenalina até que apareça urticária ou queda de pressão.",
+        "Administrar adrenalina intramuscular prontamente, acionar suporte de via aérea e monitorar.",
+        "Oferecer anti-histamínico como medida única e repetir exame após uma hora.",
+        "Iniciar broncodilatador inalatório isolado para tratar o estridor laríngeo."
+      ],
+      "answer": 1,
+      "explanation": "Estridor e rouquidão após a picada indicam via aérea em risco. Adrenalina IM integra o atendimento imediato junto à preparação de suporte.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Uma mulher de 46 anos, com alergia conhecida a vespa, é atendida após nova picada. Há rouquidão de início rápido, estridor e sensação de garganta fechando. A pressão arterial está preservada e, no exame, não há urticária nem edema visível em outras regiões. Ela está consciente, mas fala com dificuldade.\n\nQual conduta inicial é mais apropriada?",
+        "options": [
+          "Observar sem adrenalina até que apareça urticária ou queda de pressão.",
+          "Administrar adrenalina intramuscular prontamente, acionar suporte de via aérea e monitorar.",
+          "Oferecer anti-histamínico como medida única e repetir exame após uma hora.",
+          "Iniciar broncodilatador inalatório isolado para tratar o estridor laríngeo."
+        ],
+        "answer": 1,
+        "why": [
+          "Comprometimento laríngeo após exposição conhecida pode caracterizar anafilaxia sem lesões de pele ou hipotensão; esperar aumenta o risco de deterioração.",
+          "Estridor e rouquidão após a picada indicam via aérea em risco. Adrenalina IM integra o atendimento imediato junto à preparação de suporte.",
+          "Anti-histamínico pode aliviar lesões cutâneas, mas não é suficiente para edema laríngeo e não deve adiar adrenalina na anafilaxia.",
+          "Broncodilatador inalatório atua sobre broncoespasmo do trato inferior. Não reverte edema laríngeo e não é substituto da adrenalina sistêmica nesse caso."
+        ],
+        "key": "O diagnóstico é clínico. Não espere manifestações cutâneas quando há comprometimento laríngeo após exposição compatível.",
+        "ref": "World Allergy Organization — Anafilaxia (2020)",
+        "url": "https://doi.org/10.1016/j.waojou.2020.100472",
+        "checkedOn": "2026-12-05",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese original após consulta dirigida ao Drive e confronto com fonte externa.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-05",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "World Allergy Organization — Anafilaxia (2020)",
+        "url": "https://doi.org/10.1016/j.waojou.2020.100472",
+        "scope": "Reconhecimento, adrenalina IM e plano na alta."
+      },
+      {
+        "title": "Resuscitation Council UK — Tratamento de emergência da anafilaxia",
+        "url": "https://www.resus.org.uk/library/additional-guidance/guidance-anaphylaxis/emergency-treatment-anaphylactic-reactions",
+        "scope": "Abordagem ABC, reavaliação e observação por risco."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Lígia Modelli — Anafilaxia e Urticária, resumo (2023)",
+        "url": "https://drive.google.com/file/d/1sJvq6VfWKFPaiFBCPXMv4JiZgq8VhAc0/view",
+        "scope": "Seção 1: reconhecimento, critérios clínicos e tratamento inicial. O capítulo não reproduz as questões da apostila.",
+        "driveFileId": "1sJvq6VfWKFPaiFBCPXMv4JiZgq8VhAc0",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}

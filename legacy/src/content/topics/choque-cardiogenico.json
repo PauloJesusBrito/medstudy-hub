@@ -1,0 +1,163 @@
+{
+  "schemaVersion": 1,
+  "id": "choque-cardiogenico",
+  "legacyIndex": null,
+  "area": "Medicina Intensiva",
+  "specialty": "Hemodinâmica",
+  "title": "Choque cardiogênico",
+  "subtitle": "Suspeita clínica, avaliação da perfusão e conduta orientada à causa",
+  "summary": [
+    [
+      "Reconheça hipoperfusão",
+      "Choque cardiogênico é perfusão tecidual inadequada por disfunção cardíaca. Procure extremidades frias, alteração mental, oligúria e lactato elevado ou em ascensão. Hipotensão apoia a suspeita, mas sua ausência isolada não exclui choque, particularmente sob vasopressor."
+    ],
+    [
+      "Foque na causa",
+      "Busque infarto agudo, insuficiência cardíaca descompensada, arritmia e complicação mecânica. ECG e ecocardiografia à beira do leito ajudam a avaliar ventrículos, válvulas e causas concorrentes. Um sopro novo ou edema pulmonar súbito após infarto exige avaliação urgente de complicação mecânica; sopro discreto não exclui lesão grave."
+    ],
+    [
+      "Diferencie perfusão de congestão",
+      "Congestão pode coexistir com hipoperfusão. Use exame, ultrassom quando disponível e resposta prévia a líquidos para decidir; bolus repetidos sem avaliação podem piorar edema pulmonar. Em cenários selecionados de hipovolemia, reposição monitorada pode ser apropriada; o rótulo cardiogênico não substitui a caracterização do perfil."
+    ],
+    [
+      "Trate a causa em paralelo ao suporte",
+      "Em choque associado a infarto com supra, acione fluxo de reperfusão e suporte hemodinâmico em paralelo. Vasoativos são titulados ao perfil e à resposta, com avaliação de arritmia e isquemia. Casos refratários ou com recursos insuficientes exigem discussão precoce de transferência e suporte avançado, não uso indiscriminado de dispositivos."
+    ],
+    [
+      "Meça a resposta",
+      "Reavalie estado mental, diurese, perfusão periférica, lactato e necessidade de vasoativos. Confronte pressão com sinais de fluxo inadequado. Documente a evolução; melhorar a pressão sem melhorar a perfusão não é resolução do choque."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Reconheça hipoperfusão",
+      "html": "<p>Choque cardiogênico é perfusão tecidual inadequada por disfunção cardíaca. Procure extremidades frias, alteração mental, oligúria e lactato elevado ou em ascensão. Hipotensão apoia a suspeita, mas sua ausência isolada não exclui choque, particularmente sob vasopressor.</p>"
+    },
+    {
+      "title": "Foque na causa",
+      "html": "<p>Busque infarto agudo, insuficiência cardíaca descompensada, arritmia e complicação mecânica. ECG e ecocardiografia à beira do leito ajudam a avaliar ventrículos, válvulas e causas concorrentes. Um sopro novo ou edema pulmonar súbito após infarto exige avaliação urgente de complicação mecânica; sopro discreto não exclui lesão grave.</p>"
+    },
+    {
+      "title": "Diferencie perfusão de congestão",
+      "html": "<p>Congestão pode coexistir com hipoperfusão. Use exame, ultrassom quando disponível e resposta prévia a líquidos para decidir; bolus repetidos sem avaliação podem piorar edema pulmonar. Em cenários selecionados de hipovolemia, reposição monitorada pode ser apropriada; o rótulo cardiogênico não substitui a caracterização do perfil.</p>"
+    },
+    {
+      "title": "Trate a causa em paralelo ao suporte",
+      "html": "<p>Em choque associado a infarto com supra, acione fluxo de reperfusão e suporte hemodinâmico em paralelo. Vasoativos são titulados ao perfil e à resposta, com avaliação de arritmia e isquemia. Casos refratários ou com recursos insuficientes exigem discussão precoce de transferência e suporte avançado, não uso indiscriminado de dispositivos.</p>"
+    },
+    {
+      "title": "Meça a resposta",
+      "html": "<p>Reavalie estado mental, diurese, perfusão periférica, lactato e necessidade de vasoativos. Confronte pressão com sinais de fluxo inadequado. Documente a evolução; melhorar a pressão sem melhorar a perfusão não é resolução do choque.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional. Consulte a diretriz e o protocolo institucional; revisão clínica independente pendente.",
+  "references": [
+    {
+      "title": "ACC 2025 — Consenso sobre choque cardiogênico",
+      "url": "https://doi.org/10.1016/j.jacc.2025.02.018"
+    },
+    {
+      "title": "ESICM 2025 — Choque e monitorização hemodinâmica",
+      "url": "https://doi.org/10.1007/s00134-025-08137-z"
+    },
+    {
+      "title": "Bruno Ferraz — Choque, resumo (2021)",
+      "url": "https://drive.google.com/file/d/191zHhhLKMoB0wCLACD7fqT4SuGG-4JPJ/view"
+    }
+  ],
+  "case": {
+    "title": "Congestão com deterioração da perfusão",
+    "presentation": "Paciente com insuficiência cardíaca e estertores mantém pressão de 104/68 mmHg, mas apresenta oligúria nova, extremidades frias e lactato em elevação.",
+    "question": "Qual interpretação é mais segura?",
+    "options": [
+      "Pressão exclui choque",
+      "Hipoperfusão pode persistir; reavaliar função cardíaca e perfil hemodinâmico imediatamente",
+      "Aumentar fluidos de forma indiscriminada",
+      "Aguardar hipotensão"
+    ],
+    "answer": 1,
+    "explanation": "A pressão pode estar preservada apesar de fluxo insuficiente. Congestão e piora de perfusão exigem avaliação e suporte orientados ao mecanismo.",
+    "reference": {
+      "title": "ACC 2025 — Consenso sobre choque cardiogênico",
+      "url": "https://doi.org/10.1016/j.jacc.2025.02.018"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "choque-cardiogenico:f001",
+      "question": "Pressão normal sob vasopressor exclui choque cardiogênico?",
+      "answer": "Não. Procure sinais persistentes de hipoperfusão e determine o mecanismo."
+    },
+    {
+      "id": "choque-cardiogenico:f002",
+      "question": "Que exame ajuda a identificar complicação mecânica após infarto?",
+      "answer": "Ecocardiografia precoce, em paralelo à avaliação especializada."
+    }
+  ],
+  "questions": [
+    {
+      "id": "choque-cardiogenico:q001",
+      "stem": "Um homem de 63 anos chega a um hospital com hemodinâmica por dor torácica há duas horas. O ECG tem supradesnivelamento anterior do ST, a pressão é 78/46 mmHg e há extremidades frias, confusão e estertores difusos. O ecocardiograma à beira do leito sugere disfunção ventricular esquerda importante, sem derrame pericárdico.\n\nQual é a melhor estratégia inicial?",
+      "options": [
+        "Aguardar normalização sustentada da pressão antes de avisar a equipe de reperfusão.",
+        "Ativar reperfusão urgente e iniciar suporte hemodinâmico e respiratório em paralelo.",
+        "Administrar bolus repetidos como intervenção principal até desaparecerem os estertores.",
+        "Tratar apenas com diurético e programar coronariografia eletiva após melhora completa."
+      ],
+      "answer": 1,
+      "explanation": "A apresentação combina infarto com supra e hipoperfusão. Reperfusão urgente e estabilização em paralelo tratam a causa sem adiar o suporte vital.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Um homem de 63 anos chega a um hospital com hemodinâmica por dor torácica há duas horas. O ECG tem supradesnivelamento anterior do ST, a pressão é 78/46 mmHg e há extremidades frias, confusão e estertores difusos. O ecocardiograma à beira do leito sugere disfunção ventricular esquerda importante, sem derrame pericárdico.\n\nQual é a melhor estratégia inicial?",
+        "options": [
+          "Aguardar normalização sustentada da pressão antes de avisar a equipe de reperfusão.",
+          "Ativar reperfusão urgente e iniciar suporte hemodinâmico e respiratório em paralelo.",
+          "Administrar bolus repetidos como intervenção principal até desaparecerem os estertores.",
+          "Tratar apenas com diurético e programar coronariografia eletiva após melhora completa."
+        ],
+        "answer": 1,
+        "why": [
+          "Aguardar a normalização antes de acionar a equipe posterga a correção da causa em um quadro de choque associado a infarto.",
+          "A apresentação combina infarto com supra e hipoperfusão. Reperfusão urgente e estabilização em paralelo tratam a causa sem adiar o suporte vital.",
+          "Os estertores indicam congestão, e volume indiscriminado pode agravar insuficiência respiratória. A necessidade de fluidos depende de avaliação dirigida do perfil.",
+          "Diurese pode ser considerada em perfis selecionados, mas isoladamente não trata isquemia aguda nem corrige o baixo débito do caso."
+        ],
+        "key": "No choque associado a infarto, acione reperfusão urgente enquanto sustenta perfusão e ventilação.",
+        "ref": "ACC 2025 — Consenso sobre choque cardiogênico",
+        "url": "https://doi.org/10.1016/j.jacc.2025.02.018",
+        "checkedOn": "2026-12-05",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese original após consulta dirigida ao Drive e confronto com fonte externa.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-05",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "ACC 2025 — Consenso sobre choque cardiogênico",
+        "url": "https://doi.org/10.1016/j.jacc.2025.02.018",
+        "scope": "Reconhecimento, avaliação inicial, etiologia e estratégia de rede."
+      },
+      {
+        "title": "ESICM 2025 — Choque e monitorização hemodinâmica",
+        "url": "https://doi.org/10.1007/s00134-025-08137-z",
+        "scope": "Avaliação de perfusão, ecocardiografia e reavaliação hemodinâmica."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Bruno Ferraz — Choque, resumo (2021)",
+        "url": "https://drive.google.com/file/d/191zHhhLKMoB0wCLACD7fqT4SuGG-4JPJ/view",
+        "scope": "Trechos de classificação, fisiopatologia do choque cardiogênico e avaliação de perfusão.",
+        "driveFileId": "191zHhhLKMoB0wCLACD7fqT4SuGG-4JPJ",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}
