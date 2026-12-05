@@ -225,37 +225,38 @@
   "questions": [
     {
       "id": "cirrose-e-complicacoes:q001",
-      "stem": "Qual achado do líquido ascítico define PBE na prática?",
+      "stem": "Um homem de 56 anos com cirrose e ascite interna por sonolência nova e piora da função renal. Está afebril, com dor abdominal leve e difusa, sem irritação peritoneal. A paracentese mostra 480 células nucleadas/mm³, com 60% de neutrófilos, proteína de 0,9 g/dL e bacterioscopia negativa. A cultura ainda está em processamento e não há foco intra-abdominal secundário identificado.\n\nQual dado permite iniciar tratamento para peritonite bacteriana espontânea sem aguardar a cultura?",
       "options": [
-        "Proteína total >5 g/dL isoladamente",
-        "Contagem de PMN ≥250 células/mm³",
-        "GASA <1,1 g/dL",
-        "Cultura positiva obrigatória para todos os casos"
+        "Proteína ascítica menor que 1 g/dL, isoladamente.",
+        "Contagem absoluta de 288 neutrófilos/mm³ no líquido ascítico.",
+        "Contagem total de células nucleadas maior que 250/mm³, independentemente da proporção de neutrófilos.",
+        "Bacterioscopia negativa combinada a ausência de febre."
       ],
       "answer": 1,
-      "explanation": "PMN ≥250 células/mm³ é critério diagnóstico que permite iniciar tratamento mesmo se a cultura for negativa (PBE com cultura negativa).",
+      "explanation": "Sessenta por cento de 480 corresponde a 288 neutrófilos/mm³, acima do limiar de 250; a ausência de febre ou a cultura pendente não impedem tratar.",
       "difficulty": "Fácil",
       "review": "editorial",
       "editorial": {
-        "stem": "Qual achado do líquido ascítico define PBE na prática?",
+        "stem": "Um homem de 56 anos com cirrose e ascite interna por sonolência nova e piora da função renal. Está afebril, com dor abdominal leve e difusa, sem irritação peritoneal. A paracentese mostra 480 células nucleadas/mm³, com 60% de neutrófilos, proteína de 0,9 g/dL e bacterioscopia negativa. A cultura ainda está em processamento e não há foco intra-abdominal secundário identificado.\n\nQual dado permite iniciar tratamento para peritonite bacteriana espontânea sem aguardar a cultura?",
         "options": [
-          "Proteína total >5 g/dL isoladamente",
-          "Contagem de PMN ≥250 células/mm³",
-          "GASA <1,1 g/dL",
-          "Cultura positiva obrigatória para todos os casos"
+          "Proteína ascítica menor que 1 g/dL, isoladamente.",
+          "Contagem absoluta de 288 neutrófilos/mm³ no líquido ascítico.",
+          "Contagem total de células nucleadas maior que 250/mm³, independentemente da proporção de neutrófilos.",
+          "Bacterioscopia negativa combinada a ausência de febre."
         ],
         "answer": 1,
         "level": "Fácil",
         "why": [
-          "Proteína total informa características da ascite, mas não substitui a contagem de neutrófilos para diagnosticar infecção.",
-          "PMN ascíticos ≥250/mm³ sustentam o diagnóstico e a conduta para PBE, na ausência de foco intra-abdominal cirúrgico.",
-          "GASA ajuda a identificar hipertensão portal, não é critério microbiológico ou inflamatório para PBE.",
-          "A cultura pode ser negativa mesmo com neutrofilia diagnóstica; esperar positividade atrasa o tratamento."
+          "Proteína baixa está associada a maior risco de PBE, mas não demonstra que o líquido esteja infectado no episódio atual.",
+          "Sessenta por cento de 480 corresponde a 288 neutrófilos/mm³, acima do limiar de 250; a ausência de febre ou a cultura pendente não impedem tratar.",
+          "O limiar diagnóstico se aplica à contagem absoluta de neutrófilos, não à soma de todos os tipos celulares da análise do líquido.",
+          "A bacterioscopia é pouco sensível e a PBE pode ocorrer sem febre; essa combinação não confirma nem exclui o diagnóstico."
         ],
-        "key": "PMN ≥250 células/mm³ é critério diagnóstico que permite iniciar tratamento mesmo se a cultura for negativa (PBE com cultura negativa).",
+        "key": "Use o número absoluto de neutrófilos no líquido ascítico. Com pelo menos 250/mm³, não espere a cultura para agir no contexto compatível.",
         "ref": "AASLD 2021 — ascite, PBE e síndrome hepatorrenal",
         "url": "https://www.aasld.org/practice-guidelines/diagnosis-evaluation-and-management-ascites-spontaneous-bacterial-peritonitis",
-        "checkedOn": "2026-12-05"
+        "checkedOn": "2026-12-05",
+        "format": "clinical-vignette"
       }
     },
     {
@@ -365,37 +366,38 @@
     },
     {
       "id": "cirrose-e-complicacoes:q005",
-      "stem": "Qual é a reposição de albumina na PBE frequentemente recomendada?",
+      "stem": "Uma mulher de 61 anos, com peso seco estimado de 60 kg, é internada com cirrose descompensada. O líquido ascítico contém 760 neutrófilos/mm³. A creatinina atual é 1,8 mg/dL, ante 0,9 mg/dL no último ambulatório, e a bilirrubina total é 5,1 mg/dL. Não há sinais de congestão pulmonar. Já foi iniciado antibiótico para peritonite bacteriana espontânea.\n\nQual esquema de albumina intravenosa deve ser associado, com vigilância de sobrecarga?",
       "options": [
-        "20 g uma vez na semana",
-        "1,5 g/kg no dia 1 e 1 g/kg no dia 3",
-        "Não usar albumina em nenhum caso",
-        "10 g/dia por 30 dias"
+        "60 g no primeiro dia e 90 g no terceiro dia.",
+        "90 g no primeiro dia e 60 g no terceiro dia.",
+        "Albumina somente se o volume retirado na paracentese exceder 5 litros.",
+        "90 g no primeiro dia, sem nova dose programada no terceiro dia."
       ],
       "answer": 1,
-      "explanation": "Albumina associada a antibiótico reduz risco de disfunção renal/mortalidade, sobretudo em pacientes com risco aumentado; monitorar volemia.",
+      "explanation": "O regime é 1,5 g/kg no diagnóstico e 1 g/kg no terceiro dia. Para 60 kg, isso corresponde a 90 g e 60 g.",
       "difficulty": "Fácil",
       "review": "editorial",
       "editorial": {
-        "stem": "Qual é a reposição de albumina na PBE frequentemente recomendada?",
+        "stem": "Uma mulher de 61 anos, com peso seco estimado de 60 kg, é internada com cirrose descompensada. O líquido ascítico contém 760 neutrófilos/mm³. A creatinina atual é 1,8 mg/dL, ante 0,9 mg/dL no último ambulatório, e a bilirrubina total é 5,1 mg/dL. Não há sinais de congestão pulmonar. Já foi iniciado antibiótico para peritonite bacteriana espontânea.\n\nQual esquema de albumina intravenosa deve ser associado, com vigilância de sobrecarga?",
         "options": [
-          "20 g uma vez na semana",
-          "1,5 g/kg no dia 1 e 1 g/kg no dia 3",
-          "Não usar albumina em nenhum caso",
-          "10 g/dia por 30 dias"
+          "60 g no primeiro dia e 90 g no terceiro dia.",
+          "90 g no primeiro dia e 60 g no terceiro dia.",
+          "Albumina somente se o volume retirado na paracentese exceder 5 litros.",
+          "90 g no primeiro dia, sem nova dose programada no terceiro dia."
         ],
         "answer": 1,
         "level": "Fácil",
         "why": [
-          "Dose fixa semanal não corresponde ao esquema avaliado para reduzir complicações renais da PBE.",
-          "Quando indicada, albumina em 1,5 g/kg no dia 1 e 1 g/kg no dia 3 complementa o antibiótico, sobretudo no maior risco renal.",
-          "Albumina tem indicação reconhecida em PBE, especialmente com disfunção renal ou maior risco; não deve ser excluída indiscriminadamente.",
-          "O esquema prolongado diário não é o regime avaliado para o episódio agudo e expõe a sobrecarga desnecessária."
+          "A alternativa inverte as doses do regime para PBE: o maior aporte é dado inicialmente, quando o risco de deterioração circulatória é relevante.",
+          "O regime é 1,5 g/kg no diagnóstico e 1 g/kg no terceiro dia. Para 60 kg, isso corresponde a 90 g e 60 g.",
+          "A indicação associada à paracentese de grande volume é distinta; PBE com disfunção renal tem indicação própria, mesmo após paracentese apenas diagnóstica.",
+          "A primeira dose está correta para o peso, mas omitir a segunda não reproduz o esquema estudado para reduzir complicações da PBE."
         ],
-        "key": "Albumina associada a antibiótico reduz risco de disfunção renal/mortalidade, sobretudo em pacientes com risco aumentado; monitorar volemia.",
+        "key": "Em PBE com disfunção renal, calcule a albumina pelo peso e confirme o regime do primeiro e do terceiro dias.",
         "ref": "AASLD 2021 — ascite, PBE e síndrome hepatorrenal",
         "url": "https://www.aasld.org/practice-guidelines/diagnosis-evaluation-and-management-ascites-spontaneous-bacterial-peritonitis",
-        "checkedOn": "2026-12-05"
+        "checkedOn": "2026-12-05",
+        "format": "clinical-vignette"
       }
     },
     {
@@ -470,37 +472,38 @@
     },
     {
       "id": "cirrose-e-complicacoes:q008",
-      "stem": "Qual mudança importante o consenso ADQI-ICA 2024 trouxe para diagnóstico de HRS-AKI?",
+      "stem": "Um homem de 59 anos com cirrose avançada e ascite tem aumento da creatinina de 0,9 para 1,6 mg/dL em dois dias. Não há choque, exposição recente a nefrotóxico ou obstrução ao ultrassom. A avaliação clínica não sugere hipovolemia: há edema e congestão pulmonar, e a diurese vem caindo. A equipe discute a investigação de síndrome hepatorrenal associada à lesão renal aguda.\n\nQual conduta está mais alinhada ao consenso ADQI–ICA 2024 para a avaliação diagnóstica?",
       "options": [
-        "Exigir biópsia renal em todos",
-        "Não exigir albumina sistemática por 48 h como pré-requisito diagnóstico",
-        "Diagnosticar HRS sem cirrose/ascite",
-        "Usar apenas ureia"
+        "Exigir duas cargas de albumina em 48 horas antes de considerar a hipótese, apesar da congestão.",
+        "Avaliar volemia e causas alternativas, usando reposição apenas se indicada, sem exigir albumina sistemática por 48 horas.",
+        "Aguardar que a creatinina ultrapasse 2,5 mg/dL, independentemente da variação em relação ao basal.",
+        "Descartar a hipótese porque ainda há produção de urina, mesmo em queda."
       ],
       "answer": 1,
-      "explanation": "A avaliação de volume deve ser individualizada. Não se recomenda administrar albumina por 48 h sistematicamente como condição obrigatória se não houver indicação de expansão volêmica.",
+      "explanation": "O consenso retira a obrigatoriedade da albumina por 48 horas. Se reposição for necessária, avalia-se resposta em até 24 horas, sempre investigando outras causas.",
       "difficulty": "Médio",
       "review": "editorial",
       "editorial": {
-        "stem": "Qual mudança importante o consenso ADQI-ICA 2024 trouxe para diagnóstico de HRS-AKI?",
+        "stem": "Um homem de 59 anos com cirrose avançada e ascite tem aumento da creatinina de 0,9 para 1,6 mg/dL em dois dias. Não há choque, exposição recente a nefrotóxico ou obstrução ao ultrassom. A avaliação clínica não sugere hipovolemia: há edema e congestão pulmonar, e a diurese vem caindo. A equipe discute a investigação de síndrome hepatorrenal associada à lesão renal aguda.\n\nQual conduta está mais alinhada ao consenso ADQI–ICA 2024 para a avaliação diagnóstica?",
         "options": [
-          "Exigir biópsia renal em todos",
-          "Não exigir albumina sistemática por 48 h como pré-requisito diagnóstico",
-          "Diagnosticar HRS sem cirrose/ascite",
-          "Usar apenas ureia"
+          "Exigir duas cargas de albumina em 48 horas antes de considerar a hipótese, apesar da congestão.",
+          "Avaliar volemia e causas alternativas, usando reposição apenas se indicada, sem exigir albumina sistemática por 48 horas.",
+          "Aguardar que a creatinina ultrapasse 2,5 mg/dL, independentemente da variação em relação ao basal.",
+          "Descartar a hipótese porque ainda há produção de urina, mesmo em queda."
         ],
         "answer": 1,
         "level": "Médio",
         "why": [
-          "Biópsia não é pré-requisito universal; outras causas são investigadas conforme a apresentação e os achados disponíveis.",
-          "O consenso dispensa albumina obrigatória por 48 horas; avalia a resposta em até 24 horas após ressuscitação adequada, quando clinicamente indicada.",
-          "O critério de HRS-AKI pressupõe cirrose com ascite; outros contextos têm diagnósticos diferenciais próprios.",
-          "Ureia isolada sofre influência de sangramento e catabolismo e não substitui creatinina, diurese e avaliação de causas alternativas."
+          "Exigir albumina por tempo fixo em quem não está hipovolêmico pode agravar sobrecarga e atrasar o diagnóstico e a conduta apropriada.",
+          "O consenso retira a obrigatoriedade da albumina por 48 horas. Se reposição for necessária, avalia-se resposta em até 24 horas, sempre investigando outras causas.",
+          "O aumento agudo em relação ao basal já cumpre critério de lesão renal e o diagnóstico não depende do antigo limiar de creatinina.",
+          "Anúria não é requisito para síndrome hepatorrenal. A diurese e a creatinina devem ser interpretadas junto com volume, evolução e diagnósticos concorrentes."
         ],
-        "key": "A avaliação de volume deve ser individualizada. Não se recomenda administrar albumina por 48 h sistematicamente como condição obrigatória se não houver indicação de expansão volêmica.",
+        "key": "A avaliação de volemia e de outras causas orienta o diagnóstico; não se faz prova obrigatória de albumina em quem já está congesto.",
         "ref": "ADQI–ICA 2024 — lesão renal aguda na cirrose",
         "url": "https://doi.org/10.1016/j.jhep.2024.03.031",
-        "checkedOn": "2026-12-05"
+        "checkedOn": "2026-12-05",
+        "format": "clinical-vignette"
       }
     },
     {

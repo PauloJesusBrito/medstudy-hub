@@ -249,37 +249,38 @@
   "questions": [
     {
       "id": "asma-e-dpoc:q001",
-      "stem": "Adulto com episódios variáveis de sibilância e VEF1/CVF baixo-normal. Qual achado apoia objetivamente asma?",
+      "stem": "Uma professora de 34 anos procura a UBS por tosse seca e chiado há seis meses. Piora ao limpar a casa e em algumas madrugadas; passa semanas sem sintomas. Não fuma e tem rinite desde a adolescência. Está assintomática hoje, e a espirometria basal mostra relação VEF1/CVF próxima do limite inferior da normalidade.\n\nQual resultado adicional documenta variabilidade do fluxo expiratório e sustenta a hipótese de asma?",
       "options": [
-        "VEF1/CVF pós-BD persistentemente <0,70",
-        "Aumento do VEF1 ≥12% e ≥200 mL após broncodilatador",
-        "Radiografia normal isoladamente",
-        "Eosinofilia obrigatória em todos"
+        "Relação VEF1/CVF persistentemente reduzida, sem variação após broncodilatador.",
+        "Aumento do VEF1 de 1,80 para 2,10 L após broncodilatador.",
+        "Aumento da CVF de 2,60 para 2,68 L, com VEF1 praticamente inalterado.",
+        "Eosinofilia periférica de 600 células/mm³, sem mudança nos parâmetros espirométricos."
       ],
       "answer": 1,
-      "explanation": "A variabilidade do fluxo expiratório pode ser demonstrada por resposta broncodilatadora significativa. Resultado negativo isolado não exclui asma; repetir durante sintomas ou usar outros testes quando necessário.",
+      "explanation": "O aumento foi de 300 mL e cerca de 17% sobre o basal, superando os dois limiares de resposta broncodilatadora aplicáveis nesse contexto.",
       "difficulty": "Médio",
       "review": "editorial",
       "editorial": {
-        "stem": "Adulto com episódios variáveis de sibilância e VEF1/CVF baixo-normal. Qual achado apoia objetivamente asma?",
+        "stem": "Uma professora de 34 anos procura a UBS por tosse seca e chiado há seis meses. Piora ao limpar a casa e em algumas madrugadas; passa semanas sem sintomas. Não fuma e tem rinite desde a adolescência. Está assintomática hoje, e a espirometria basal mostra relação VEF1/CVF próxima do limite inferior da normalidade.\n\nQual resultado adicional documenta variabilidade do fluxo expiratório e sustenta a hipótese de asma?",
         "options": [
-          "VEF1/CVF pós-BD persistentemente <0,70",
-          "Aumento do VEF1 ≥12% e ≥200 mL após broncodilatador",
-          "Radiografia normal isoladamente",
-          "Eosinofilia obrigatória em todos"
+          "Relação VEF1/CVF persistentemente reduzida, sem variação após broncodilatador.",
+          "Aumento do VEF1 de 1,80 para 2,10 L após broncodilatador.",
+          "Aumento da CVF de 2,60 para 2,68 L, com VEF1 praticamente inalterado.",
+          "Eosinofilia periférica de 600 células/mm³, sem mudança nos parâmetros espirométricos."
         ],
         "answer": 1,
         "level": "Médio",
         "why": [
-          "A relação pós-broncodilatador persistentemente reduzida sugere obstrução fixa, mas por si só não demonstra a variabilidade característica da asma.",
-          "Em adulto com sintomas variáveis, elevação do VEF1 de pelo menos 12% e 200 mL documenta reversibilidade e apoia asma.",
-          "Radiografia normal pode ocorrer na asma e em outras condições; ela não mede variação do fluxo expiratório.",
-          "Eosinofilia pode indicar inflamação do tipo 2, mas pode faltar na asma e estar presente em outras doenças."
+          "A obstrução fixa pode coexistir com asma de longa data, mas não demonstra a variabilidade do fluxo procurada nesta avaliação.",
+          "O aumento foi de 300 mL e cerca de 17% sobre o basal, superando os dois limiares de resposta broncodilatadora aplicáveis nesse contexto.",
+          "Uma variação de apenas 80 mL na CVF, sem resposta relevante no VEF1, não documenta melhora objetiva suficiente para sustentar o diagnóstico.",
+          "A eosinofilia pode apoiar a presença de inflamação tipo 2, mas não mede o fluxo expiratório nem confirma sua variabilidade."
         ],
-        "key": "A variabilidade do fluxo expiratório pode ser demonstrada por resposta broncodilatadora significativa. Resultado negativo isolado não exclui asma; repetir durante sintomas ou usar outros testes quando necessário.",
+        "key": "Além dos sintomas típicos, procure evidência objetiva de fluxo expiratório variável. Uma espirometria isolada normal não afasta o diagnóstico.",
         "ref": "GINA 2026 — Global Strategy for Asthma Management and Prevention",
         "url": "https://ginasthma.org/2026-gina-strategy-report/",
-        "checkedOn": "2026-12-05"
+        "checkedOn": "2026-12-05",
+        "format": "clinical-vignette"
       }
     },
     {
@@ -494,37 +495,38 @@
     },
     {
       "id": "asma-e-dpoc:q008",
-      "stem": "Paciente com DPOC exacerbada, pH 7,29 e PaCO2 68 mmHg, consciente e sem contraindicação. Qual suporte ventilatório considerar?",
+      "stem": "Um homem de 68 anos com DPOC chega à UPA por dispneia e expectoração aumentadas há dois dias. Após broncodilatadores e oxigênio titulado, mantém FR de 32 irpm e uso de musculatura acessória. A gasometria mostra pH 7,29, PaCO₂ 68 mmHg e bicarbonato de 31 mEq/L. Está alerta, cooperativo, sem vômitos e com pressão arterial estável.\n\nQual suporte ventilatório é o mais apropriado agora?",
       "options": [
-        "Oxigênio em alto fluxo sem monitorização",
-        "Ventilação não invasiva",
-        "Intubação obrigatória em todos",
-        "Alta com broncodilatador"
+        "Manter apenas oxigênio convencional e repetir a gasometria algumas horas depois.",
+        "Iniciar ventilação não invasiva com dois níveis de pressão e reavaliar precocemente.",
+        "Intubar imediatamente, antes de oferecer tentativa de ventilação não invasiva.",
+        "Usar cânula nasal de alto fluxo como substituto inicial do suporte ventilatório com dois níveis de pressão."
       ],
       "answer": 1,
-      "explanation": "Acidose respiratória hipercápnica em exacerbação é indicação frequente de VNI quando não há contraindicação e há monitorização adequada.",
+      "explanation": "A acidose respiratória aguda em paciente cooperativo, estável e capaz de proteger a via aérea favorece ventilação não invasiva, com monitorização da resposta.",
       "difficulty": "Difícil",
       "review": "editorial",
       "editorial": {
-        "stem": "Paciente com DPOC exacerbada, pH 7,29 e PaCO2 68 mmHg, consciente e sem contraindicação. Qual suporte ventilatório considerar?",
+        "stem": "Um homem de 68 anos com DPOC chega à UPA por dispneia e expectoração aumentadas há dois dias. Após broncodilatadores e oxigênio titulado, mantém FR de 32 irpm e uso de musculatura acessória. A gasometria mostra pH 7,29, PaCO₂ 68 mmHg e bicarbonato de 31 mEq/L. Está alerta, cooperativo, sem vômitos e com pressão arterial estável.\n\nQual suporte ventilatório é o mais apropriado agora?",
         "options": [
-          "Oxigênio em alto fluxo sem monitorização",
-          "Ventilação não invasiva",
-          "Intubação obrigatória em todos",
-          "Alta com broncodilatador"
+          "Manter apenas oxigênio convencional e repetir a gasometria algumas horas depois.",
+          "Iniciar ventilação não invasiva com dois níveis de pressão e reavaliar precocemente.",
+          "Intubar imediatamente, antes de oferecer tentativa de ventilação não invasiva.",
+          "Usar cânula nasal de alto fluxo como substituto inicial do suporte ventilatório com dois níveis de pressão."
         ],
         "answer": 1,
         "level": "Difícil",
         "why": [
-          "Oxigênio titulado trata hipoxemia, mas alto fluxo sem vigilância não corrige a hipoventilação e pode agravar hipercapnia.",
-          "A acidose hipercápnica em paciente consciente e sem impedimentos favorece VNI, com reavaliação próxima da resposta.",
-          "Intubação é reservada para falha ou contraindicação da VNI e situações como incapacidade de proteger a via aérea ou deterioração.",
-          "Os dados mostram insuficiência respiratória aguda; broncodilatador ambulatorial não substitui suporte e monitorização."
+          "Oxigênio corrige hipoxemia, mas isoladamente não fornece suporte ventilatório suficiente diante do esforço respiratório e da acidose hipercápnica persistentes.",
+          "A acidose respiratória aguda em paciente cooperativo, estável e capaz de proteger a via aérea favorece ventilação não invasiva, com monitorização da resposta.",
+          "Intubação é necessária na falha ou contraindicação da ventilação não invasiva, ou diante de deterioração crítica; o caso permite tentativa monitorada.",
+          "Alto fluxo pode ter papel na hipoxemia, mas não é a primeira escolha para substituir a ventilação não invasiva na acidose hipercápnica da DPOC."
         ],
-        "key": "Acidose respiratória hipercápnica em exacerbação é indicação frequente de VNI quando não há contraindicação e há monitorização adequada.",
+        "key": "Na exacerbação da DPOC com acidose hipercápnica, o objetivo é ventilar, não apenas corrigir a saturação.",
         "ref": "GOLD 2027 — Report and Pocket Guide",
         "url": "https://goldcopd.org/2027-gold-report-and-pocket-guide/",
-        "checkedOn": "2026-12-05"
+        "checkedOn": "2026-12-05",
+        "format": "clinical-vignette"
       }
     },
     {
@@ -564,37 +566,38 @@
     },
     {
       "id": "asma-e-dpoc:q010",
-      "stem": "Antes de aumentar a etapa do tratamento da asma não controlada, o que revisar?",
+      "stem": "Uma mulher de 29 anos volta à UBS por tosse noturna e uso de resgate quatro vezes na última semana. Recebeu prescrição de budesonida-formoterol de manutenção há três meses. Trouxe um inalador ainda quase cheio e, na demonstração de uso, não consegue descrever os passos nem a frequência que segue. A rinite permanece sintomática. Está sem desconforto respiratório no consultório.\n\nQual é o próximo passo antes de aumentar a etapa de tratamento?",
       "options": [
-        "Apenas radiografia",
-        "Diagnóstico, técnica inalatória, adesão, fatores de risco e comorbidades",
-        "Iniciar antibiótico prolongado",
-        "Suspender corticoide inalatório"
+        "Aumentar imediatamente a dose de manutenção pelo número de despertares, sem revisar a administração.",
+        "Rever o diagnóstico, observar a técnica, investigar adesão e abordar fatores contribuintes, incluindo a rinite.",
+        "Trocar a terapia que contém corticoide inalatório por broncodilatador de resgate isolado e reavaliar em um mês.",
+        "Prescrever um ciclo de corticoide oral por se tratar de falha comprovada do esquema atual."
       ],
       "answer": 1,
-      "explanation": "A revisão sistemática desses fatores evita escalonamento desnecessário e identifica causas corrigíveis de mau controle.",
+      "explanation": "A baixa utilização e a técnica mal demonstrada apontam para tratamento não otimizado; corrigir esses fatores e a rinite ajuda a distinguir descontrole verdadeiro.",
       "difficulty": "Médio",
       "review": "editorial",
       "editorial": {
-        "stem": "Antes de aumentar a etapa do tratamento da asma não controlada, o que revisar?",
+        "stem": "Uma mulher de 29 anos volta à UBS por tosse noturna e uso de resgate quatro vezes na última semana. Recebeu prescrição de budesonida-formoterol de manutenção há três meses. Trouxe um inalador ainda quase cheio e, na demonstração de uso, não consegue descrever os passos nem a frequência que segue. A rinite permanece sintomática. Está sem desconforto respiratório no consultório.\n\nQual é o próximo passo antes de aumentar a etapa de tratamento?",
         "options": [
-          "Apenas radiografia",
-          "Diagnóstico, técnica inalatória, adesão, fatores de risco e comorbidades",
-          "Iniciar antibiótico prolongado",
-          "Suspender corticoide inalatório"
+          "Aumentar imediatamente a dose de manutenção pelo número de despertares, sem revisar a administração.",
+          "Rever o diagnóstico, observar a técnica, investigar adesão e abordar fatores contribuintes, incluindo a rinite.",
+          "Trocar a terapia que contém corticoide inalatório por broncodilatador de resgate isolado e reavaliar em um mês.",
+          "Prescrever um ciclo de corticoide oral por se tratar de falha comprovada do esquema atual."
         ],
         "answer": 1,
         "level": "Médio",
         "why": [
-          "Radiografia pode ajudar em diagnósticos alternativos selecionados, mas não avalia adesão nem técnica do inalador.",
-          "Antes de subir a etapa, confirme diagnóstico, uso correto e adesão e procure exposições e comorbidades que imitam descontrole.",
-          "Antibiótico prolongado não corrige erros de administração nem é escalonamento rotineiro da asma.",
-          "Retirar corticoide inalatório diante de sintomas descontrolados pode aumentar exacerbações; primeiro investigue o motivo do descontrole."
+          "Aumentar a dose prescrita não resolve erros de administração nem uso irregular e pode levar a intensificação desnecessária do tratamento.",
+          "A baixa utilização e a técnica mal demonstrada apontam para tratamento não otimizado; corrigir esses fatores e a rinite ajuda a distinguir descontrole verdadeiro.",
+          "O resgate sem corticoide não trata a inflamação de base; retirar o componente anti-inflamatório tende a aumentar o risco de exacerbações.",
+          "O relato de sintomas não demonstra falha farmacológica comprovada e o caso não descreve exacerbação aguda que justifique corticoide sistêmico."
         ],
-        "key": "A revisão sistemática desses fatores evita escalonamento desnecessário e identifica causas corrigíveis de mau controle.",
+        "key": "Antes de subir a etapa, confirme se a pessoa consegue usar e está usando o tratamento e identifique fatores modificáveis.",
         "ref": "GINA 2026 — Global Strategy for Asthma Management and Prevention",
         "url": "https://ginasthma.org/2026-gina-strategy-report/",
-        "checkedOn": "2026-12-05"
+        "checkedOn": "2026-12-05",
+        "format": "clinical-vignette"
       }
     },
     {

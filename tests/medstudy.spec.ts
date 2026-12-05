@@ -291,7 +291,13 @@ test('versão offline filtra casos reformulados e corrige cada alternativa', asy
   await page.goto(new URL('../src/generated/portable.html', import.meta.url).href);
   await page.getByRole('link', { name: 'Banco de Questões', exact: true }).click();
   await page.getByLabel('Revisão científica').selectOption('vignette');
-  await expect(page.locator('#bCount')).toContainText('15 questões');
+  const revised = catalog.order.flatMap(slug => {
+    const topic: { questions: { editorial?: { format?: string } }[] } = JSON.parse(
+      readFileSync(new URL(`../legacy/src/content/topics/${slug}.json`, import.meta.url), 'utf8'),
+    );
+    return topic.questions.filter(q => q.editorial?.format === 'clinical-vignette');
+  }).length;
+  await expect(page.locator('#bCount')).toContainText(`${revised} questões`);
   await page.getByRole('button', { name: 'Iniciar sessão' }).click();
   await page.getByRole('radio').first().check();
   await page.getByRole('button', { name: 'Corrigir', exact: true }).click();
