@@ -1,0 +1,20 @@
+{
+  "date": "2026-12-05",
+  "root": "https://drive.google.com/drive/folders/1Hp8Dvf_nK7BDEa1QatrryTGIc88SrE9I",
+  "collections": 26,
+  "folders": 768,
+  "pages": 770,
+  "files": 2861,
+  "missing": 0,
+  "obsolete": 0,
+  "inaccessible": 0,
+  "complete": true,
+  "byMime": {
+    "application/pdf": 1903,
+    "application/vnd.google-apps.document": 3,
+    "text/plain": 5,
+    "video/mp4": 949,
+    "video/quicktime": 1
+  },
+  "manifestSha256": "9b5d1a9b967d39537bafd0bfcea35b1277616dcba7553b80e33ee629c13773f2"
+}

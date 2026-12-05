@@ -80,6 +80,10 @@
     {
       "title": "Prevenção",
       "html": "<p>Investigar contatos, excluir doença ativa antes de tratar infecção latente, promover ventilação e precauções respiratórias nos serviços. Oferecer testagem HIV e vinculação ao cuidado. BCG protege especialmente contra formas graves na infância.</p>"
+    },
+    {
+      "title": "Resultado negativo não encerra todo caso suspeito",
+      "html": "<p>O teste rápido molecular detecta material do complexo causador da TB e pode informar resistência à rifampicina conforme o método. Em suspeita clínica persistente, sobretudo com imunossupressão ou apresentação extrapulmonar, um resultado negativo não exclui automaticamente doença ativa. Reavalie diagnóstico diferencial e prossiga com investigação e encaminhamento conforme o protocolo.</p><p>Teste tuberculínico e IGRA apoiam a avaliação da infecção, mas não distinguem por si sós infecção latente de doença ativa. Antes de tratar infecção latente em um contato, exclua doença ativa. Quando há indicação de resistência ou efeitos adversos importantes, acione o serviço de referência em vez de adaptar empiricamente o esquema.</p>"
     }
   ],
   "drugs": [
@@ -101,8 +105,12 @@
   "notes": "Material de estudo, não prescrição individual. Revisão clínica independente pendente. Síntese autoral de fontes oficiais do Ministério da Saúde; pasta Estratégia Med identificada, conteúdo de TB ainda não consultado.",
   "references": [
     {
-      "title": "Ministério da Saúde — diagnóstico de tuberculose (atualização 2026)",
+      "title": "Ministério da Saúde — diagnóstico da tuberculose",
       "url": "https://www.gov.br/aids/pt-br/assuntos/tuberculose/diagnostico"
+    },
+    {
+      "title": "Ministério da Saúde — Manual de controle da tuberculose",
+      "url": "https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/svsa/tuberculose/manual-de-recomendacoes-e-controle-da-tuberculose-no-brasil-2a-ed.pdf/view"
     },
     {
       "title": "Ministério da Saúde — tratamento da tuberculose",
@@ -364,9 +372,49 @@
     }
   ],
   "provenance": {
-    "origin": "Síntese autoral de fontes oficiais do Ministério da Saúde; pasta Estratégia Med identificada, conteúdo de TB ainda não consultado.",
+    "origin": "Síntese autoral de fontes oficiais do Ministério da Saúde; pasta Estratégia Med identificada, conteúdo de TB ainda não consultado. Lote 5: ampliação e conferência editorial das seções indicadas. ",
     "reviewStatus": "independent-review-pending",
-    "acervoConsultado": false,
-    "reviewDate": "2026-12-03"
-  }
+    "acervoConsultado": true,
+    "reviewDate": "2026-12-05",
+    "sourceCoverage": [
+      {
+        "title": "Clarissa Cerqueira — Tuberculose (2026)",
+        "url": "https://drive.google.com/file/d/1MYsi1PViHyTNE3IrpNFtoACF1-GHTMlK/view",
+        "scope": "Seções de diagnóstico, tratamento básico e acompanhamento; condutas confrontadas com o Ministério da Saúde.",
+        "driveFileId": "1MYsi1PViHyTNE3IrpNFtoACF1-GHTMlK",
+        "status": "textual-partial"
+      }
+    ],
+    "externalReview": [
+      {
+        "title": "Ministério da Saúde — diagnóstico da tuberculose",
+        "url": "https://www.gov.br/aids/pt-br/assuntos/tuberculose/diagnostico",
+        "scope": "Métodos de diagnóstico da doença ativa e interpretação no fluxo assistencial."
+      },
+      {
+        "title": "Ministério da Saúde — Manual de controle da tuberculose",
+        "url": "https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/svsa/tuberculose/manual-de-recomendacoes-e-controle-da-tuberculose-no-brasil-2a-ed.pdf/view",
+        "scope": "Tratamento, acompanhamento, contatos e cuidado no SUS."
+      }
+    ]
+  },
+  "additionalCases": [
+    {
+      "title": "Contato sintomático com teste de infecção positivo",
+      "presentation": "Contato domiciliar com tosse persistente e perda de peso tem IGRA positivo.",
+      "question": "Qual o próximo passo?",
+      "options": [
+        "Tratar automaticamente como infecção latente",
+        "Investigar tuberculose ativa antes de indicar tratamento preventivo",
+        "Usar IGRA para determinar resistência",
+        "Excluir doença ativa se não houver febre"
+      ],
+      "answer": 1,
+      "explanation": "O IGRA não separa infecção latente de doença ativa. Sintomas persistentes exigem investigação da doença antes de qualquer esquema preventivo.",
+      "reference": {
+        "title": "Ministério da Saúde — diagnóstico da tuberculose",
+        "url": "https://www.gov.br/aids/pt-br/assuntos/tuberculose/diagnostico"
+      }
+    }
+  ]
 }

@@ -80,6 +80,14 @@
     {
       "title": "9. Prevenção, vigilância e erros comuns",
       "html": "<p>Abstinência alcoólica, manejo etiológico (HBV/HCV, MASLD, autoimune etc.), nutrição e exercício adaptados, vacinação, evitar nefrotóxicos e benzodiazepínicos quando possível, profilaxia de PBE nos elegíveis e avaliação de hipertensão portal/varizes. Rastreamento de hepatocarcinoma com ultrassom a cada 6 meses, com ou sem AFP conforme diretriz/local. Avaliar endoscopia e prevenção de sangramento varicoso de acordo com risco.</p><p>Não diagnosticar EH apenas por amônia, não deixar de fazer paracentese na internação com ascite, não atrasar antibiótico em PBE, não restringir proteína de forma crônica, não manter AINE em ascite e não assumir que aumento de creatinina seja sempre HRS. Sempre procurar infecção, sangramento, hipovolemia, nefrotóxicos e causas estruturais.</p>"
+    },
+    {
+      "title": "Ascite na internação: pergunte o que precipitou a piora",
+      "html": "<p>Em pessoa com cirrose e ascite internada com confusão, dor, febre, hipotensão ou piora renal, faça avaliação hospitalar imediata e não atribua todo o quadro à encefalopatia ou à síndrome hepatorrenal. A paracentese diagnóstica investiga infecção e não depende da presença de febre. Contagem de polimorfonucleares de pelo menos 250 células/mm³ sustenta o tratamento de PBE quando apropriado, mesmo sem crescimento em cultura.</p>"
+    },
+    {
+      "title": "HRS-AKI: distinguir volume, infecção e outras lesões",
+      "html": "<p>Reveja sangramento, perdas, nefrotóxicos, infecção, perfusão e possível lesão tubular. O consenso ADQI–ICA 2024 não exige infusão sistemática de albumina por 48 horas para diagnosticar HRS-AKI; considera a ausência de melhora após ressuscitação adequada quando indicada e a ausência de explicação alternativa predominante. Evite expansão indiscriminada quando já há sobrecarga.</p>"
     }
   ],
   "drugs": [
@@ -150,8 +158,12 @@
   "notes": "Complicações da cirrose podem evoluir rapidamente e exigem ambiente hospitalar. Doses são referências educacionais para adultos e variam por função renal/hepática, peso, infecção comunitária versus hospitalar, resistência local, volemia e disponibilidade. PBE, EH grave e HRS-AKI exigem equipe especializada e avaliação de transplante quando pertinente.",
   "references": [
     {
-      "title": "AASLD — Ascites, Spontaneous Bacterial Peritonitis and Hepatorenal Syndrome (2021 Practice Guidance)",
+      "title": "AASLD 2021 — ascite, PBE e síndrome hepatorrenal",
       "url": "https://www.aasld.org/practice-guidelines/diagnosis-evaluation-and-management-ascites-spontaneous-bacterial-peritonitis"
+    },
+    {
+      "title": "ADQI–ICA 2024 — lesão renal aguda na cirrose",
+      "url": "https://doi.org/10.1016/j.jhep.2024.03.031"
     },
     {
       "title": "ADQI–ICA 2024 — Acute kidney injury in patients with cirrhosis: joint consensus",
@@ -363,8 +375,49 @@
     }
   ],
   "provenance": {
-    "origin": "MedStudy Hub 3.3",
+    "origin": "MedStudy Hub 3.3 Lote 5: ampliação e conferência editorial das seções indicadas. ",
     "reviewStatus": "independent-review-pending",
-    "acervoConsultado": false
-  }
+    "acervoConsultado": true,
+    "reviewDate": "2026-12-05",
+    "sourceCoverage": [
+      {
+        "driveFileId": "1tItwVmkl_bG5sxB5aDa27RuE-lIw-BnN",
+        "title": "Giordanne Freitas — Cirrose hepática (2023)",
+        "url": "https://drive.google.com/file/d/1tItwVmkl_bG5sxB5aDa27RuE-lIw-BnN/view",
+        "scope": "Trechos sobre ascite, descompensação e risco renal. Critérios de PBE e HRS-AKI conferidos nas diretrizes, não neste trecho.",
+        "status": "textual-partial"
+      }
+    ],
+    "externalReview": [
+      {
+        "title": "AASLD 2021 — ascite, PBE e síndrome hepatorrenal",
+        "url": "https://www.aasld.org/practice-guidelines/diagnosis-evaluation-and-management-ascites-spontaneous-bacterial-peritonitis",
+        "scope": "Paracentese diagnóstica, limiar de neutrófilos e abordagem de PBE."
+      },
+      {
+        "title": "ADQI–ICA 2024 — lesão renal aguda na cirrose",
+        "url": "https://doi.org/10.1016/j.jhep.2024.03.031",
+        "scope": "Fenótipos de LRA na cirrose, avaliação de volume e critérios para HRS-AKI."
+      }
+    ]
+  },
+  "additionalCases": [
+    {
+      "title": "Confusão e ascite sem febre",
+      "presentation": "Pessoa com cirrose e ascite é internada por confusão nova e aumento de creatinina, sem febre ou dor intensa.",
+      "question": "Qual avaliação não deve ser adiada?",
+      "options": [
+        "Paracentese diagnóstica para pesquisar PBE",
+        "Apenas repetir amônia em 48 horas",
+        "Concluir HRS-AKI sem investigar precipitantes",
+        "Dar alta porque não há febre"
+      ],
+      "answer": 0,
+      "explanation": "PBE pode se apresentar por descompensação ou lesão renal sem febre. A avaliação do líquido ascítico complementa a investigação de outros precipitantes.",
+      "reference": {
+        "title": "AASLD 2021 — ascite, PBE e síndrome hepatorrenal",
+        "url": "https://www.aasld.org/practice-guidelines/diagnosis-evaluation-and-management-ascites-spontaneous-bacterial-peritonitis"
+      }
+    }
+  ]
 }

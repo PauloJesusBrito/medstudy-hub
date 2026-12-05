@@ -1,4 +1,5 @@
 import inventory from '../../legacy/src/content/drive-inventory.json';
+import audit from '../../legacy/src/content/drive-audit.json';
 import { normalize } from './areas';
 import { placements } from './acervo-placements';
 
@@ -7,7 +8,8 @@ type InventoryCollection = {
   id: string; title: string; url: string; folders: number; files: InventoryFile[];
   issues: { path: string[]; reason: string }[];
 };
-export const inventoryDate = inventory.date;
+export const inventoryAudit = audit;
+export const inventoryDate = audit.date;
 export const collections = (inventory.collections as InventoryCollection[]).map(collection => {
   const placement = placements.find(entry => normalize(collection.title).startsWith(entry.startsWith));
   return { ...collection, area: placement?.area ?? null, specialty: placement?.specialty ?? 'Classificação pendente' };

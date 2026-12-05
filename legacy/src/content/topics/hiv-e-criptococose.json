@@ -80,6 +80,10 @@
     {
       "title": "9. Integração, seguimento e prevenção",
       "html": "<p>Revisar adesão e barreiras, carga viral, CD4, interações (rifampicina, anticonvulsivantes, antiácidos/cátions com DTG), vacinação, rastreamento cardiovascular/metabólico, função renal/óssea, saúde mental, IST e prevenção combinada. Pessoas com criptococose disseminada devem ter seguimento infectológico, confirmação de resposta microbiológica quando indicada e plano claro de antifúngico de manutenção.</p><p><b>Alertas:</b> cefaleia nova em pessoa com CD4 muito baixo, rebaixamento, convulsão, déficit focal, sinais de hipertensão intracraniana, hipercalemia/nefrotoxicidade por antifúngicos e suspeita de IRIS exigem avaliação urgente.</p>"
+    },
+    {
+      "title": "Dois problemas em paralelo: infecção e pressão",
+      "html": "<p>Na meningite criptocócica associada ao HIV, o controle da pressão intracraniana é parte do tratamento e não mero resultado de exame. Cefaleia progressiva, vômitos ou sintomas visuais durante tratamento pedem reavaliação urgente. A equipe decide sobre punção diagnóstica ou terapêutica após avaliar segurança, documenta a pressão de abertura e reavalia pela evolução.</p><p>A neurocriptococose é uma exceção à regra de início imediato de TARV em muitas outras situações. O NIH em geral recomenda adiar o início por quatro a seis semanas após começar antifúngicos na doença do SNC, com decisão individualizada pela equipe e pelo protocolo brasileiro. Não extrapole essa janela para todas as formas de criptococose ou outras oportunistas.</p>"
     }
   ],
   "drugs": [
@@ -136,12 +140,16 @@
   "notes": "Capítulo de alto risco clínico. Meningite criptocócica é emergência hospitalar: não tratar ambulatorialmente. Os esquemas OMS, NIH e protocolos brasileiros diferem conforme recursos e formulações disponíveis; escolher um regime completo, não combinar fragmentos. Ajuste renal e monitorização são mandatórios.",
   "references": [
     {
-      "title": "Ministério da Saúde — PCDT HIV Adultos, Módulo 1: Tratamento (atualizado em 10/07/2026)",
-      "url": "https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/svsa/aids/protocolo-clinico-e-diretrizes-terapeuticas-para-manejo-da-infeccao-pelo-hiv-em-adultos-modulo-1-tratamento/view"
+      "title": "Ministério da Saúde — PCDT HIV, Módulo 2",
+      "url": "https://www.gov.br/saude/pt-br/assuntos/pcdt/m/manejo-da-infeccao-pelo-hiv-em-adultos-modulo-2/view"
     },
     {
-      "title": "Ministério da Saúde — PCDT HIV Adultos, Módulo 2: Coinfecções e Infecções Oportunistas",
-      "url": "https://www.gov.br/saude/pt-br/assuntos/pcdt/m/manejo-da-infeccao-pelo-hiv-em-adultos-modulo-2/view"
+      "title": "NIH — infecção criptocócica em pessoas com HIV",
+      "url": "https://clinicalinfo.hiv.gov/en/guidelines/hiv-clinical-guidelines-adult-and-adolescent-opportunistic-infections/cryptococcosis"
+    },
+    {
+      "title": "Ministério da Saúde — PCDT HIV Adultos, Módulo 1: Tratamento (atualizado em 10/07/2026)",
+      "url": "https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/svsa/aids/protocolo-clinico-e-diretrizes-terapeuticas-para-manejo-da-infeccao-pelo-hiv-em-adultos-modulo-1-tratamento/view"
     },
     {
       "title": "OMS 2022 — Guidelines for diagnosing, preventing and managing cryptococcal disease",
@@ -150,10 +158,6 @@
     {
       "title": "ECMM/ISHAM/ASM 2024 — Global guideline for diagnosis and management of cryptococcosis",
       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11526416/"
-    },
-    {
-      "title": "NIH 2026 — Cryptococcosis: Adult and Adolescent Opportunistic Infections",
-      "url": "https://clinicalinfo.hiv.gov/en/guidelines/hiv-clinical-guidelines-adult-and-adolescent-opportunistic-infections/cryptococcosis"
     },
     {
       "title": "Ministério da Saúde — Criptococose",
@@ -353,8 +357,49 @@
     }
   ],
   "provenance": {
-    "origin": "MedStudy Hub 3.3",
+    "origin": "MedStudy Hub 3.3 Lote 5: ampliação e conferência editorial das seções indicadas. Conduta clínica referenciada. Consulta parcial ao acervo registrada na conferência de 05/12/2026.",
     "reviewStatus": "independent-review-pending",
-    "acervoConsultado": false
-  }
+    "acervoConsultado": true,
+    "reviewDate": "2026-12-05",
+    "sourceCoverage": [
+      {
+        "driveFileId": "1mP8A2S7xVcDXlXaFWcJvJSd2CS1Ca6L4",
+        "title": "Clarissa Cerqueira — HIV (2025)",
+        "url": "https://drive.google.com/file/d/1mP8A2S7xVcDXlXaFWcJvJSd2CS1Ca6L4/view?usp=drivesdk",
+        "scope": "Seção 6.3 de neurocriptococose e contexto de doença avançada; condutas e momento da TARV remetem às diretrizes oficiais.",
+        "status": "textual-partial"
+      }
+    ],
+    "externalReview": [
+      {
+        "title": "Ministério da Saúde — PCDT HIV, Módulo 2",
+        "url": "https://www.gov.br/saude/pt-br/assuntos/pcdt/m/manejo-da-infeccao-pelo-hiv-em-adultos-modulo-2/view",
+        "scope": "Conduta no SUS para infecções oportunistas, incluindo criptococose."
+      },
+      {
+        "title": "NIH — infecção criptocócica em pessoas com HIV",
+        "url": "https://clinicalinfo.hiv.gov/en/guidelines/hiv-clinical-guidelines-adult-and-adolescent-opportunistic-infections/cryptococcosis",
+        "scope": "Avaliação da pressão intracraniana, monitorização e momento da TARV na doença do SNC."
+      }
+    ]
+  },
+  "additionalCases": [
+    {
+      "title": "Cefaleia e visão turva durante a indução",
+      "presentation": "Pessoa com HIV e meningite criptocócica em indução retorna com cefaleia em piora e episódios de visão turva.",
+      "question": "Qual complicação deve ser reavaliada com urgência?",
+      "options": [
+        "Hipertensão intracraniana",
+        "Apenas intolerância gástrica",
+        "Falha da TARV definida pela cefaleia",
+        "Nenhuma; aguardar o fim da indução"
+      ],
+      "answer": 0,
+      "explanation": "Sintomas visuais e cefaleia progressiva são compatíveis com aumento de pressão intracraniana e pedem reavaliação. Não se deve concluir falha antifúngica somente pelos sintomas.",
+      "reference": {
+        "title": "NIH — infecção criptocócica em pessoas com HIV",
+        "url": "https://clinicalinfo.hiv.gov/en/guidelines/hiv-clinical-guidelines-adult-and-adolescent-opportunistic-infections/cryptococcosis"
+      }
+    }
+  ]
 }

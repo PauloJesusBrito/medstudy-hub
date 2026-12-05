@@ -56,6 +56,14 @@
     {
       "title": "Duração e seguimento",
       "html": "<p>Em geral tratar TVP proximal/TEP por pelo menos 3 meses. Avaliar risco de recorrência, fatores provocadores transitórios, sangramento e preferência para decidir extensão. Orientar sinais de hemorragia e recorrência; investigar dispneia persistente.</p>"
+    },
+    {
+      "title": "Probabilidade pré-teste vem antes do D-dímero",
+      "html": "<p>Em pessoa estável com suspeita de TEP, estime a probabilidade com a via validada pelo serviço. Um D-dímero negativo, com o limiar apropriado, pode afastar TEP quando a probabilidade clínica é baixa. D-dímero positivo sozinho não confirma; probabilidade alta pede imagem apropriada sem confiar no exame para excluir. A via PERC é reservada a pacientes selecionados com probabilidade clínica muito baixa.</p><p>Em TVP suspeita, integre probabilidade e ultrassonografia compressiva. Se o ultrassom inicial for negativo mas a combinação de probabilidade e testes ainda exigir investigação, siga o protocolo de repetição ou investigação alternativa. Não aplicar um algoritmo de pacientes estáveis a alguém com hipotensão persistente, hipoxemia grave ou sinais de choque.</p>"
+    },
+    {
+      "title": "Destino e reavaliação são decisões separadas",
+      "html": "<p>Após diagnóstico de TEP, distinga gravidade imediata de risco de recorrência. Sintomas, estabilidade, disfunção de ventrículo direito, biomarcadores, risco de sangramento e acesso a seguimento influenciam o destino. Reavaliar dispneia ou limitação persistente após a fase inicial, inclusive quando houver suspeita de doença tromboembólica crônica.</p>"
     }
   ],
   "drugs": [
@@ -77,8 +85,12 @@
   "notes": "Material educacional. Esquemas ilustrativos em adultos quando aplicáveis, salvo indicação explícita. Conferir diretriz integral, bula e protocolo local. Revisão clínica independente pendente.",
   "references": [
     {
-      "title": "NICE NG158 — Venous thromboembolic diseases",
+      "title": "NICE NG158 — doença tromboembólica venosa",
       "url": "https://www.nice.org.uk/guidance/ng158/chapter/recommendations"
+    },
+    {
+      "title": "AHA/ACC 2026 — embolia pulmonar aguda no adulto",
+      "url": "https://www.jacc.org/doi/10.1016/j.jacc.2025.11.005"
     }
   ],
   "case": {
@@ -216,8 +228,49 @@
     }
   ],
   "provenance": {
-    "origin": "MedStudy Hub 3.3",
+    "origin": "MedStudy Hub 3.3 Lote 6: ampliação e conferência editorial das seções indicadas. ",
     "reviewStatus": "independent-review-pending",
-    "acervoConsultado": false
-  }
+    "acervoConsultado": true,
+    "reviewDate": "2026-12-05",
+    "sourceCoverage": [
+      {
+        "title": "Ricardo Siufi — Tromboembolismo pulmonar (2026)",
+        "url": "https://drive.google.com/file/d/1oJlsZ8fGriEugwA7SsTqGpnYF1PG27fV/view",
+        "scope": "Seções de probabilidade clínica, D-dímero e exames de imagem.",
+        "driveFileId": "1oJlsZ8fGriEugwA7SsTqGpnYF1PG27fV",
+        "status": "textual-partial"
+      }
+    ],
+    "externalReview": [
+      {
+        "title": "NICE NG158 — doença tromboembólica venosa",
+        "url": "https://www.nice.org.uk/guidance/ng158/chapter/recommendations",
+        "scope": "Probabilidade pré-teste, testes diagnósticos de TVP/TEP e duração do tratamento."
+      },
+      {
+        "title": "AHA/ACC 2026 — embolia pulmonar aguda no adulto",
+        "url": "https://www.jacc.org/doi/10.1016/j.jacc.2025.11.005",
+        "scope": "Estratificação clínica, diagnóstico, destino assistencial e seguimento."
+      }
+    ]
+  },
+  "additionalCases": [
+    {
+      "title": "D-dímero positivo não fecha TEP",
+      "presentation": "Pessoa estável com baixa probabilidade clínica estimada de TEP tem D-dímero positivo.",
+      "question": "O que o teste permite concluir?",
+      "options": [
+        "O TEP está confirmado",
+        "A probabilidade clínica deixa de importar",
+        "O TEP não foi afastado; seguir para a imagem indicada na via",
+        "É obrigatório fazer trombólise"
+      ],
+      "answer": 2,
+      "explanation": "O D-dímero é sensível, mas pouco específico. Sua positividade em uma via de investigação não confirma TEP e deve ser seguida da avaliação apropriada.",
+      "reference": {
+        "title": "NICE NG158 — doença tromboembólica venosa",
+        "url": "https://www.nice.org.uk/guidance/ng158/chapter/recommendations"
+      }
+    }
+  ]
 }

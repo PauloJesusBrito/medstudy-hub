@@ -34,28 +34,28 @@
   ],
   "sections": [
     {
-      "title": "Conceito",
-      "html": "<p>Hemorragia pós-parto é perda sanguínea excessiva após nascimento, potencialmente fatal. O reconhecimento deve integrar perda objetivamente medida e sinais hemodinâmicos, sem aguardar choque estabelecido.</p>"
+      "title": "Reconhecimento e perda medida",
+      "html": "<p>Quantificar o sangramento de maneira objetiva sempre que possível, especialmente nas primeiras duas horas. A OMS 2025 propõe ativar a primeira resposta diante de perda medida de pelo menos 500 mL, ou de pelo menos 300 mL com algum sinal hemodinâmico anormal: pulso acima de 100/min, índice de choque acima de 1, PAS abaixo de 100 ou PAD abaixo de 60 mmHg. O gatilho é o primeiro critério atingido nas primeiras 24 horas; suspeita de deterioração requer ação sem esperar um número.</p>"
     },
     {
-      "title": "Etiologias",
-      "html": "<p>Quatro Ts: Tone (atonia uterina), Trauma (lacerações/rotura), Tissue (tecido placentário retido) e Thrombin (coagulopatia). Podem coexistir. Atonia é causa frequente.</p>"
+      "title": "Os quatro Ts e o exame dirigido",
+      "html": "<p>Tônus: útero mal contraído aponta para atonia. Trauma: avaliar lacerações, hematomas, inversão e rotura conforme o contexto. Tecido: verificar integridade placentária e retenção. Trombina: suspeitar de coagulopatia, inclusive em sangramento difuso. Causas coexistem. Útero firme com sangramento persistente exige busca ativa de outra fonte, especialmente trauma.</p>"
     },
     {
-      "title": "Prevenção",
-      "html": "<p>Manejo ativo do terceiro período inclui uterotônico profilático conforme protocolo, preferencialmente ocitocina quando disponível e apropriada. Avaliar risco prévio, anemia e prontidão da equipe.</p>"
+      "title": "Prevenção e prontidão",
+      "html": "<p>Identificar risco, tratar anemia antenatal e conferir plano de resposta, mas lembrar que hemorragia também ocorre sem fatores prévios. Usar uterotônico profilático conforme protocolo; ocitocina é referência quando disponível e apropriada. Massagem uterina sustentada não é profilaxia de rotina após ocitocina, embora faça parte da resposta ao sangramento quando indicado.</p>"
     },
     {
-      "title": "Reconhecimento e resposta",
-      "html": "<p>Acionar equipe, quantificar sangramento, massagear útero quando atonia, administrar uterotônico e ácido tranexâmico quando indicado, obter acesso venoso, fluidos e exames, examinar trato genital e escalar rapidamente. Não aguardar resultados para tratar instabilidade.</p>"
+      "title": "Resposta inicial em paralelo",
+      "html": "<p>Acionar equipe, monitorar e obter acesso venoso enquanto se quantifica a perda. Organizar rapidamente massagem uterina, uterotônico, ácido tranexâmico quando indicado, fluidos, exame do trato genital e escalonamento. Na HPP estabelecida, administrar ácido tranexâmico precocemente e dentro de três horas contadas desde o nascimento; não substitui uterotônico nem correção da causa.</p>"
     },
     {
-      "title": "Controle da causa",
-      "html": "<p>Reparar trauma, manejar retenção placentária, corrigir coagulopatia e considerar tamponamento, cirurgia ou embolização conforme cenário e recursos. Transfusão guiada por clínica e protocolo de hemorragia maciça.</p>"
+      "title": "Escalar e controlar a fonte",
+      "html": "<p>Reparar lesões, tratar retenção e corrigir coagulopatia conforme equipe e recursos. Sangramento que persiste apesar da primeira resposta exige escalonamento, incluindo protocolo transfusional e avaliação de tamponamento, cirurgia ou embolização conforme a causa e a rede. A decisão não se baseia em hemoglobina isolada, que pode não refletir perda recente.</p>"
     },
     {
-      "title": "Seguimento",
-      "html": "<p>Monitorar tônus, sangramento, sinais vitais, diurese e hemoglobina; tratar anemia e oferecer apoio. Registrar eventos e orientar sinais de retorno.</p>"
+      "title": "Monitorização e recuperação",
+      "html": "<p>Reavaliar tônus, perda, sinais vitais, perfusão, diurese e exames de acordo com a evolução. Após controle, avaliar anemia, planejar tratamento e explicar sinais de retorno, como sangramento intenso, tontura ou síncope. Registrar as intervenções e oferecer apoio durante a recuperação.</p>"
     }
   ],
   "drugs": [
@@ -77,8 +77,12 @@
   "notes": "Material educacional. Esquemas ilustrativos em adultos quando aplicáveis, salvo indicação explícita. Conferir diretriz integral, bula e protocolo local. Revisão clínica independente pendente.",
   "references": [
     {
-      "title": "OMS/FIGO/ICM — Hemorragia pós-parto (2025)",
+      "title": "OMS/FIGO/ICM 2025 — diretrizes consolidadas de hemorragia pós-parto",
       "url": "https://www.who.int/publications/i/item/9789240115637/"
+    },
+    {
+      "title": "OMS 2025 — recomendações 22, 27 e 29 para HPP",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK619233/"
     }
   ],
   "case": {
@@ -216,8 +220,49 @@
     }
   ],
   "provenance": {
-    "origin": "MedStudy Hub 3.3",
+    "origin": "Ampliação teórica do MedStudy Hub, lote 3. Incorpora o gatilho precoce da OMS 2025 e separa prevenção, tratamento e controle da causa.",
     "reviewStatus": "independent-review-pending",
-    "acervoConsultado": false
-  }
+    "acervoConsultado": true,
+    "reviewDate": "2026-12-05",
+    "externalReview": [
+      {
+        "title": "OMS/FIGO/ICM 2025 — diretrizes consolidadas de hemorragia pós-parto",
+        "url": "https://www.who.int/publications/i/item/9789240115637/",
+        "scope": "Prevenção, diagnóstico, resposta e tratamento da hemorragia pós-parto."
+      },
+      {
+        "title": "OMS 2025 — recomendações 22, 27 e 29 para HPP",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK619233/",
+        "scope": "Critérios para resposta precoce, ácido tranexâmico e medidas do pacote de primeira resposta."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Natália Carvalho — Hemorragia pós-parto, curso extensivo (2025)",
+        "url": "https://drive.google.com/file/d/1suAov2mEicyfxETW4zFBtCaUIQZDmwuT/view",
+        "scope": "Seções 3, 7 e 9: os quatro Ts, diagnóstico e resposta; gatilhos de perda medidos seguem a OMS 2025.",
+        "driveFileId": "1suAov2mEicyfxETW4zFBtCaUIQZDmwuT",
+        "status": "textual-partial"
+      }
+    ]
+  },
+  "additionalCases": [
+    {
+      "title": "Resposta precoce antes de 500 mL",
+      "presentation": "Quarenta minutos após parto vaginal, a perda objetivamente medida é de 360 mL e continua aumentando. A frequência cardíaca é 116/min, a PA é 105/65 mmHg e o útero está amolecido.",
+      "question": "Qual conduta inicial melhor integra os achados?",
+      "options": [
+        "Aguardar 500 mL para acionar a primeira resposta",
+        "Iniciar a resposta de HPP e avaliar atonia e outras causas",
+        "Aguardar hemoglobina antes de tratar",
+        "Considerar trauma como única causa provável"
+      ],
+      "answer": 1,
+      "explanation": "A perda acima de 300 mL com taquicardia acima de 100/min atinge o critério de primeira resposta da OMS 2025. O útero amolecido favorece atonia, mas causas associadas devem ser procuradas em paralelo.",
+      "reference": {
+        "title": "OMS 2025 — recomendações 22, 27 e 29 para HPP",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK619233/"
+      }
+    }
+  ]
 }

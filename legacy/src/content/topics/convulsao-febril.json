@@ -30,32 +30,36 @@
   ],
   "sections": [
     {
-      "title": "Definição e avaliação inicial",
-      "html": "<p>Considere convulsão febril na faixa etária típica, em geral entre seis meses e cinco anos, com febre e sem evidência de infecção do sistema nervoso central ou outra causa aguda. Avalie via aérea, respiração, circulação, duração do evento e recuperação neurológica.</p>"
+      "title": "Definição e faixa etária",
+      "html": "<p>Evento convulsivo com febre na faixa típica de seis meses a cinco anos, sem infecção do sistema nervoso central, distúrbio metabólico agudo ou histórico de crises sem febre que explique o quadro. Idade muito atípica, crise sem febre prévia, alteração de desenvolvimento ou déficit focal sustentado exigem ampliar o diagnóstico diferencial.</p>"
     },
     {
-      "title": "Simples, complexa e sinais de alerta",
-      "html": "<p>Crise simples é generalizada, dura menos de 15 minutos, tem recuperação completa e não recorre no intervalo definido pelo protocolo. Evento focal, prolongado, recorrente ou com recuperação incompleta pede avaliação ampliada. Crise em curso por cinco minutos exige ativar o protocolo de tratamento.</p>"
+      "title": "Simples, complexa e duas janelas diferentes",
+      "html": "<p>A forma simples clássica é generalizada, dura menos de 15 minutos, não recorre em 24 horas e é seguida de recuperação neurológica completa. Focalidade, duração de 15 minutos ou mais ou recorrência tornam a apresentação complexa; o RCH também usa recorrência durante a mesma doença febril e recuperação prolongada para orientar sua triagem. Para tratar crise em curso, não espere 15 minutos: a partir de cinco minutos, siga o protocolo de emergência.</p>"
     },
     {
-      "title": "Investigação orientada pela apresentação",
-      "html": "<p>Na crise simples com boa recuperação, a investigação deve se concentrar na causa da febre. EEG e neuroimagem não são rotineiros nesse cenário. Considere investigar infecção do sistema nervoso central na presença de sinais meníngeos, rebaixamento persistente ou contexto clínico preocupante.</p>"
+      "title": "Estabilização e investigação",
+      "html": "<p>Durante a crise, avalie via aérea, respiração, circulação e glicemia quando indicado; proteja contra lesão e cronometre. Crise ainda em curso após cinco minutos exige o protocolo local de crise prolongada, habitualmente com benzodiazepínico de resgate em ambiente apropriado. Após a crise, documente duração, simetria, estado neurológico, vacinação, antibiótico prévio e sinais de gravidade.</p>"
     },
     {
-      "title": "Conduta segura durante a crise",
-      "html": "<p>Coloque a criança em superfície segura, proteja a cabeça e acompanhe o tempo. Não contenha os movimentos nem coloque objetos na boca. Procure atendimento de emergência se a crise se prolongar, houver dificuldade respiratória ou a criança não se recuperar como esperado.</p>"
+      "title": "Exames guiados pelo problema",
+      "html": "<p>Após uma crise simples, com boa recuperação, o objetivo é identificar a causa da febre, e EEG ou neuroimagem não são rotineiros. Febre com sinais meníngeos, rebaixamento persistente ou contexto clínico preocupante exige considerar meningite ou encefalite. A decisão de punção lombar depende de sinais, estabilidade, contraindicações e protocolo; não depende só da duração da crise.</p>"
     },
     {
-      "title": "Alta e risco de recorrência",
-      "html": "<p>A alta depende da recuperação e da avaliação da causa da febre. Oriente que pode haver recorrência. Antitérmicos podem aliviar desconforto, mas não previnem de forma confiável novas crises febris. Explique os critérios de retorno e como acionar ajuda.</p>"
+      "title": "Orientações e recorrência",
+      "html": "<p>Explique aos cuidadores como proteger a criança numa superfície segura, colocá-la de lado quando possível e não colocar nada na boca nem conter os movimentos. Crise prolongada, dificuldade respiratória ou ausência de recuperação exigem atendimento imediato. Antitérmicos tratam desconforto, mas não são prevenção confiável de novas crises febris. Não prescrever anticonvulsivante contínuo de rotina para crise simples.</p>"
     }
   ],
   "drugs": [],
   "notes": "Material educacional. Revisão clínica independente pendente.",
   "references": [
     {
-      "title": "Royal Children’s Hospital — Diretriz de convulsão febril",
+      "title": "Royal Children’s Hospital — Convulsão febril",
       "url": "https://www.rch.org.au/clinicalguide/guideline_index/Febrile_seizure/"
+    },
+    {
+      "title": "AAP 2011 — avaliação neurodiagnóstica da convulsão febril simples",
+      "url": "https://doi.org/10.1542/peds.2010-3318"
     },
     {
       "title": "Andrea Makssoudian — Convulsão febril",
@@ -66,25 +70,49 @@
   "flashcards": [],
   "questions": [],
   "provenance": {
-    "origin": "Expansão editorial por especialidade.",
+    "origin": "Ampliação teórica do MedStudy Hub, lote 3. Separa classificação, tratamento da crise prolongada e investigação da causa da febre.",
     "reviewStatus": "independent-review-pending",
     "reviewDate": "2026-12-05",
     "acervoConsultado": true,
     "externalReview": [
       {
-        "title": "Royal Children’s Hospital — Diretriz de convulsão febril",
+        "title": "Royal Children’s Hospital — Convulsão febril",
         "url": "https://www.rch.org.au/clinicalguide/guideline_index/Febrile_seizure/",
-        "scope": "Conferência dos critérios, conceitos e abordagem apresentados no capítulo."
+        "scope": "Avaliação inicial, critérios de complexidade, tratamento de crise em curso e alta."
+      },
+      {
+        "title": "AAP 2011 — avaliação neurodiagnóstica da convulsão febril simples",
+        "url": "https://doi.org/10.1542/peds.2010-3318",
+        "scope": "Definição tradicional de 24 horas, critérios de investigação e exames não rotineiros."
       }
     ],
     "sourceCoverage": [
       {
-        "driveFileId": "1CPUNgglIh01PBvH_0DYbhrLNO4W5OGSF",
-        "title": "Andrea Makssoudian — Convulsão febril",
+        "title": "Andrea Makssoudian — Convulsão febril (2023)",
         "url": "https://drive.google.com/file/d/1CPUNgglIh01PBvH_0DYbhrLNO4W5OGSF/view",
-        "scope": "Trecho sobre apresentação generalizada, duração, recorrência e recuperação após crise febril.",
+        "scope": "Seções 3–7: classificação, avaliação, profilaxia e recorrência.",
+        "driveFileId": "1CPUNgglIh01PBvH_0DYbhrLNO4W5OGSF",
         "status": "textual-partial"
       }
     ]
-  }
+  },
+  "additionalCases": [
+    {
+      "title": "Crise breve que se repete no mesmo dia",
+      "presentation": "Criança de 20 meses tem dois episódios generalizados de três minutos separados por seis horas durante a mesma febre, com retorno ao basal após ambos.",
+      "question": "Qual característica muda a classificação do caso?",
+      "options": [
+        "Ter menos de dois anos",
+        "A recorrência em menos de 24 horas",
+        "A recuperação neurológica completa",
+        "Cada episódio durar menos de cinco minutos"
+      ],
+      "answer": 1,
+      "explanation": "A recorrência em 24 horas é critério de complexidade pela classificação tradicional. Isso pede reavaliação clínica e não determina, por si só, neuroimagem, EEG ou punção lombar.",
+      "reference": {
+        "title": "AAP 2011 — avaliação neurodiagnóstica da convulsão febril simples",
+        "url": "https://doi.org/10.1542/peds.2010-3318"
+      }
+    }
+  ]
 }

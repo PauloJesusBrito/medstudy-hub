@@ -81,7 +81,7 @@ test('todas as rotas de capítulos abrem em tela estreita e as telas principais 
 
 test('consulta acervo por coleção e mantém filtros do banco independentes da biblioteca', async ({ page }) => {
   await page.goto('/cientifica/acervo');
-  await expect(page.getByText(/24 coleções · 2\.321 arquivos/)).toBeVisible();
+  await expect(page.getByText(/26 coleções · 2\.861 arquivos/)).toBeVisible();
   await page.getByRole('searchbox', { name: 'Título ou subpasta' }).fill('Derrame pleural');
   await page.getByRole('button', { name: 'Buscar materiais' }).click();
   await expect(page.getByRole('status')).toContainText('materiais encontrados');
@@ -93,4 +93,173 @@ test('consulta acervo por coleção e mantém filtros do banco independentes da 
   await page.getByLabel('Capítulo', { exact: true }).selectOption('derrame-pleural');
   await page.getByRole('button', { name: 'Aplicar filtros' }).click();
   await expect(page.getByRole('status')).toHaveText('50 questões disponíveis');
+});
+
+test('lote de teoria mostra os quatro casos e mantém a revisão clínica pendente', async ({ page }) => {
+  const cases = [
+    ['sepse-e-choque-septico', 'Antibiótico na sepse sem choque'],
+    ['fraturas-e-avaliacao-inicial-do-trauma-de-extremidades', 'Radiografia normal após queda'],
+    ['transtorno-depressivo-maior', 'Sinais de bipolaridade antes de prescrever'],
+    ['ecg-na-dor-toracica-e-sindrome-coronariana-aguda', 'Primeiro ECG sem sinais conclusivos'],
+  ];
+  for (const [slug, title] of cases) {
+    await page.goto(`/biblioteca/${slug}`);
+    const vignette = page.locator('#casos article').filter({ hasText: title });
+    await expect(vignette).toBeVisible();
+    await expect(vignette.getByRole('radio')).toHaveCount(4);
+    await page.getByRole('link', { name: 'Consultar revisão científica' }).click();
+    await expect(page.getByText(/Revisão clínica independente pendente/).first()).toBeVisible();
+  }
+});
+
+test('o arquivo portátil abre e exibe a teoria nova sem conexão', async ({ page, context }) => {
+  await context.route(/^https?:\/\//, route => route.abort());
+  await page.goto(new URL('../src/generated/portable.html', import.meta.url).href);
+  await page.getByRole('button', { name: 'Explorar áreas de estudo' }).click();
+  await page.locator('article').filter({ has: page.getByRole('heading', { name: 'Urgência e Emergência', exact: true }) })
+    .getByRole('button', { name: 'Ver especialidades' }).click();
+  await page.locator('article').filter({ has: page.getByRole('heading', { name: 'Emergências infecciosas', exact: true }) })
+    .getByRole('button', { name: 'Ver capítulos e materiais' }).click();
+  await page.locator('article').filter({ has: page.getByRole('heading', { name: 'Sepse e choque séptico', exact: true }) })
+    .getByRole('button', { name: 'Estudar teoria' }).click();
+  await expect(page.getByText(/SSC 2026: em choque séptico possível/)).toBeVisible();
+  await expect(page.getByText('Antibiótico na sepse sem choque', { exact: true })).toBeVisible();
+});
+
+test('lote 2: capítulos, fontes e casos guiados aparecem no navegador', async ({ page }) => {
+  const topics = [
+    ['avaliacao-do-transtorno-bipolar', 'Quatro dias de ativação na história', 0, 'NICE CG185'],
+    ['monitorizacao-hemodinamica-e-vasopressores', 'PAM corrigida, perfusão ainda inadequada', 2, 'ESICM 2025'],
+    ['parada-cardiorrespiratoria-e-acls-adulto', 'AESP durante a avaliação do ritmo', 1, 'AHA 2025'],
+    ['avc-isquemico-agudo', 'TC inicial normal com afasia incapacitante', 1, 'AHA/ASA 2026'],
+  ] as const;
+  await page.setViewportSize({ width: 390, height: 810 });
+  for (const [slug, title, answer, source] of topics) {
+    expect((await page.goto(`/biblioteca/${slug}`))?.status()).toBe(200);
+    const example = page.locator('#casos article').filter({ hasText: title });
+    await expect(example.getByRole('radio')).toHaveCount(4);
+    await example.getByRole('radio').nth(answer).check();
+    await example.getByRole('button', { name: 'Analisar decisão' }).click();
+    await expect(example.getByRole('status')).toContainText('Decisão adequada');
+    await page.getByRole('link', { name: 'Consultar revisão científica' }).click();
+    await expect(page.getByRole('heading', { name: 'Fontes de confronto editorial' })).toBeVisible();
+    await expect(page.getByRole('link', { name: new RegExp(source) }).first()).toBeVisible();
+  }
+});
+
+test('lote 2: a edição portátil mostra os novos casos sem acesso à rede', async ({ page, context }) => {
+  await context.route(/^https?:\/\//, route => route.abort());
+  await page.goto(new URL('../src/generated/portable.html', import.meta.url).href);
+  await page.getByRole('button', { name: 'Explorar áreas de estudo' }).click();
+  await page.locator('article').filter({ has: page.getByRole('heading', { name: 'Psiquiatria', exact: true }) })
+    .getByRole('button', { name: 'Ver especialidades' }).click();
+  await page.locator('article').filter({ has: page.getByRole('heading', { name: 'Psiquiatria geral', exact: true }) })
+    .getByRole('button', { name: 'Ver capítulos e materiais' }).click();
+  await page.locator('article').filter({ has: page.getByRole('heading', { name: 'Avaliação do transtorno bipolar', exact: true }) })
+    .getByRole('button', { name: 'Estudar teoria' }).click();
+  await expect(page.getByText('Quatro dias de ativação na história', { exact: true })).toBeVisible();
+});
+
+test('lote 3: casos guiados e fontes de Pediatria e Obstetrícia em tela estreita', async ({ page }) => {
+  const topics = [
+    ['febre-na-crianca', 'Febre em lactente de 19 dias', 2, 'AAP 2021'],
+    ['convulsao-febril', 'Crise breve que se repete no mesmo dia', 1, 'Royal Children'],
+    ['sindromes-hipertensivas-da-gestacao', 'Proteinúria ausente, quadro grave', 1, 'Ministério da Saúde'],
+    ['hemorragia-pos-parto', 'Resposta precoce antes de 500 mL', 1, 'OMS/FIGO/ICM 2025'],
+  ] as const;
+  await page.setViewportSize({ width: 390, height: 810 });
+  for (const [slug, title, answer, source] of topics) {
+    expect((await page.goto(`/biblioteca/${slug}`))?.status()).toBe(200);
+    const example = page.locator('#casos article').filter({ hasText: title });
+    await expect(example.getByRole('radio')).toHaveCount(4);
+    await example.getByRole('radio').nth(answer).check();
+    await example.getByRole('button', { name: 'Analisar decisão' }).click();
+    await expect(example.getByRole('status')).toContainText('Decisão adequada');
+    await page.getByRole('link', { name: 'Consultar revisão científica' }).click();
+    await expect(page.getByRole('heading', { name: 'Trechos consultados do acervo' })).toBeVisible();
+    await expect(page.getByRole('link', { name: new RegExp(source) }).first()).toBeVisible();
+  }
+});
+
+test('lote 3: febre na criança fica disponível sem conexão', async ({ page, context }) => {
+  await context.route(/^https?:\/\//, route => route.abort());
+  await page.goto(new URL('../src/generated/portable.html', import.meta.url).href);
+  await page.getByRole('button', { name: 'Explorar áreas de estudo' }).click();
+  await page.locator('article').filter({ has: page.getByRole('heading', { name: 'Pediatria', exact: true }) })
+    .getByRole('button', { name: 'Ver especialidades' }).click();
+  await page.locator('article').filter({ has: page.getByRole('heading', { name: 'Pediatria geral', exact: true }) })
+    .getByRole('button', { name: 'Ver capítulos e materiais' }).click();
+  await page.locator('article').filter({ has: page.getByRole('heading', { name: 'Febre na criança', exact: true }) })
+    .getByRole('button', { name: 'Estudar teoria' }).click();
+  await expect(page.getByText('Febre em lactente de 19 dias', { exact: true })).toBeVisible();
+});
+
+test('o ciclo editorial abre todos os casos novos e registra as fontes oficiais', async ({ page }) => {
+  const cases = [
+    ['diabetes-mellitus', 'Jejum e HbA1c discordantes', 2],
+    ['doencas-da-hipofise-e-da-tireoide', 'TSH normal em doença hipofisária', 1],
+    ['doencas-tubulointersticiais-e-glomerulares', 'Creatinina em rápida ascensão e hemoptise', 2],
+    ['sindrome-metabolica-e-dislipidemias', 'LDL elevado com escore baixo em adulto jovem', 1],
+    ['cirrose-e-complicacoes', 'Confusão e ascite sem febre', 0],
+    ['hiv-e-criptococose', 'Cefaleia e visão turva durante a indução', 0],
+    ['tuberculose', 'Contato sintomático com teste de infecção positivo', 1],
+    ['dengue-zika-chikungunya-e-febre-amarela', 'Dor abdominal após a febre baixar', 1],
+    ['infeccao-do-trato-urinario-e-nefrolitiase', 'Febre com cálculo obstrutivo', 2],
+    ['doencas-do-pericardio-miocardites-e-endocardites', 'Prótese valvar e ecocardiograma inicial negativo', 1],
+    ['trombose-venosa-profunda-e-tromboembolismo-pulmonar', 'D-dímero positivo não fecha TEP', 2],
+    ['doencas-eritematodescamativas', 'Placa anular após corticoide tópico', 0],
+    ['sus-atencao-primaria-e-coordenacao-do-cuidado', 'Seguimento após alta especializada', 1],
+  ] as const;
+  for (const [slug, title, answer] of cases) {
+    expect((await page.goto(`/biblioteca/${slug}`))?.status()).toBe(200);
+    const item = page.locator('#casos article').filter({ hasText: title });
+    await expect(item.getByRole('radio')).toHaveCount(4);
+    await item.getByRole('radio').nth(answer).check();
+    await item.getByRole('button', { name: 'Analisar decisão' }).click();
+    await expect(item.getByRole('status')).toContainText('Decisão adequada');
+    await page.getByRole('link', { name: 'Consultar revisão científica' }).click();
+    await expect(page.getByRole('heading', { name: 'Fontes de confronto editorial' })).toBeVisible();
+  }
+});
+
+test('o pacote portátil final abre o novo caso de cirrose sem conexão', async ({ page, context }) => {
+  await context.route(/^https?:\/\//, route => route.abort());
+  await page.goto(new URL('../src/generated/portable.html', import.meta.url).href);
+  await page.getByRole('button', { name: 'Explorar áreas de estudo' }).click();
+  await page.locator('article').filter({ has: page.getByRole('heading', { name: 'Clínica Médica', exact: true }) })
+    .getByRole('button', { name: 'Ver especialidades' }).click();
+  await page.locator('article').filter({ has: page.getByRole('heading', { name: 'Gastroenterologia', exact: true }) })
+    .getByRole('button', { name: 'Ver capítulos e materiais' }).click();
+  await page.locator('article').filter({ has: page.getByRole('heading', { name: /^Cirrose/ }) })
+    .getByRole('button', { name: 'Estudar teoria' }).click();
+  await expect(page.getByText('Confusão e ascite sem febre', { exact: true })).toBeVisible();
+});
+
+test('todo o acervo inclui as provas e permite filtrar e paginar por tipo', async ({ page }) => {
+  await page.goto('/cientifica/acervo');
+  await expect(page.getByRole('link', { name: 'Todo o acervo (2.861)' })).toHaveAttribute('aria-current', 'page');
+  await expect(page.getByRole('heading', { name: 'Banco de questões estratégiamed COMPLETO' })).toBeVisible();
+  await page.getByRole('link', { name: 'Listar arquivos' }).click();
+  await expect(page.getByRole('status')).toHaveText('2861 materiais encontrados');
+  await page.getByRole('link', { name: 'Próxima página' }).click();
+  await expect(page.getByText('Página 2 de 72')).toBeVisible();
+  await page.getByRole('link', { name: 'Materiais de estudo (2.321)' }).click();
+  await expect(page.getByText(/24 coleções · 2\.321 arquivos/)).toBeVisible();
+  await expect(page.getByRole('heading', { name: 'Banco de questões estratégiamed COMPLETO' })).toHaveCount(0);
+  await page.getByRole('link', { name: 'Provas e questões (540)' }).click();
+  await expect(page.getByRole('heading', { name: 'Provas e questões do Drive' })).toBeVisible();
+  await expect(page.getByRole('heading', { name: 'Banco de questões estratégiamed COMPLETO' })).toBeVisible();
+});
+
+test('o catálogo offline lista o acervo inteiro, inclusive as provas', async ({ page, context }) => {
+  await context.route(/^https?:\/\//, route => route.abort());
+  await page.goto(new URL('../src/generated/portable.html', import.meta.url).href);
+  await page.getByRole('link', { name: 'Central científica', exact: true }).click();
+  await page.getByRole('button', { name: 'Consultar acervo do Drive' }).click();
+  await expect(page.getByRole('button', { name: 'Todo o acervo (2.861)' })).toHaveAttribute('aria-pressed', 'true');
+  await expect(page.getByRole('heading', { name: 'Banco de questões estratégiamed COMPLETO' })).toBeVisible();
+  await page.getByRole('button', { name: 'Provas e questões (540)' }).click();
+  await expect(page.getByRole('heading', { name: 'Provas e questões do Drive' })).toBeVisible();
+  await page.getByRole('button', { name: 'Todo o acervo (2.861)' }).click();
+  await expect(page.getByText(/26 coleções · 2\.861 arquivos/)).toBeVisible();
 });

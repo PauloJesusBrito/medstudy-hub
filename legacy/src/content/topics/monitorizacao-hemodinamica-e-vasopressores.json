@@ -35,27 +35,27 @@
   "sections": [
     {
       "title": "Conceito",
-      "html": "<p>Pressão arterial não equivale diretamente à perfusão tecidual. O débito cardíaco resulta de frequência cardíaca e volume sistólico; resistência vascular e tônus venoso influenciam pressão e retorno venoso.</p>"
+      "html": "<p>Choque é insuficiência circulatória aguda com comprometimento da perfusão tecidual. Pode ocorrer com pressão arterial ainda preservada. Débito cardíaco combina frequência e volume sistólico; pressão resulta da interação entre fluxo e resistência vascular. Corrigir a pressão não garante corrigir o fluxo nem o metabolismo tecidual.</p>"
     },
     {
-      "title": "Avaliação",
-      "html": "<p>Integrar estado mental, enchimento capilar, temperatura periférica, diurese, lactato, pressão arterial e ecocardiografia à beira-leito quando disponível. Nenhum parâmetro isolado comprova perfusão adequada.</p>"
+      "title": "Avaliação inicial e tendências",
+      "html": "<p>Integre estado mental, enchimento capilar, temperatura e aspecto da pele, diurese, lactato e pressão. Registre tendências antes e depois de intervenções. Lactato pode aumentar por mecanismos além da hipoperfusão; não prescreva fluidos apenas para normalizá-lo. Se a resposta inicial não for suficiente, amplie monitorização conforme a pergunta clínica.</p>"
     },
     {
-      "title": "Choques",
-      "html": "<p>Hipovolêmico: redução de volume circulante; distributivo: vasodilatação e distribuição inadequada; cardiogênico: falência de bomba; obstrutivo: impedimento mecânico. Podem coexistir.</p>"
+      "title": "Choques: reconhecer o mecanismo",
+      "html": "<p>Hipovolêmico é perda de volume efetivo, cardiogênico é falência de bomba, distributivo é má distribuição do fluxo com vasoplegia e obstrutivo decorre de impedimento mecânico ao enchimento ou à ejeção. Podem coexistir. Ecocardiografia à beira-leito é a primeira modalidade de imagem sugerida pela ESICM para definir o fenótipo, junto com história e exame; exemplo: disfunção ventricular esquerda e congestão após infarto.</p>"
     },
     {
       "title": "Responsividade a fluidos",
-      "html": "<p>Elevação passiva das pernas associada à medida confiável de débito/volume sistólico pode indicar resposta a volume. Responsividade não implica necessidade de volume; avaliar risco de congestão e benefício esperado.</p>"
+      "html": "<p>Elevação passiva das pernas é um teste reversível. Para interpretá-lo, acompanhe a variação do volume sistólico ou do débito com método confiável; pressão arterial isolada não basta. Medidas como variação da pressão de pulso dependem de condições específicas de ventilação e ritmo. Uma PVC isolada não deve ser usada como prova de responsividade.</p>"
     },
     {
-      "title": "Vasopressores e inotrópicos",
-      "html": "<p>Noradrenalina é vasopressor central na vasoplegia séptica. Vasopressina pode ser adjuvante quando necessidade crescente. Inotrópicos são reservados a disfunção cardíaca com hipoperfusão persistente em casos selecionados.</p>"
+      "title": "Responsividade não é tolerância",
+      "html": "<p>Pergunte se há hipoperfusão que pode melhorar com fluxo adicional, se o débito tende a subir e se o paciente tolera o volume. Mesmo com teste positivo, edema pulmonar, congestão ou disfunção ventricular direita podem tornar fluidos adicionais desfavoráveis. Em choque persistente, reavalie mecanismo e resposta em vez de repetir volume automaticamente.</p>"
     },
     {
-      "title": "Segurança",
-      "html": "<p>Usar bomba de infusão, concentração padronizada, monitorização frequente e acesso adequado. Início periférico pode evitar atraso em contexto monitorado, com vigilância de extravasamento e conversão conforme necessidade. Desmamar por resposta, não por horário fixo.</p>"
+      "title": "Vasopressores, inotrópicos e segurança",
+      "html": "<p>Na vasoplegia séptica, noradrenalina é a escolha inicial habitual; a vasopressina pode ser adjuvante quando necessário. Se houver disfunção cardíaca e hipoperfusão persistente apesar de volume e pressão adequados, a equipe pode considerar inotrópico e monitorizar arritmia e resposta. Use bomba, concentração institucional e acesso vigiado. O início periférico em ambiente monitorado pode evitar atraso quando indicado; não dispensa inspeção e plano para extravasamento.</p>"
     }
   ],
   "drugs": [
@@ -83,6 +83,10 @@
   ],
   "notes": "Material educacional. Esquemas ilustrativos em adultos quando aplicáveis, salvo indicação explícita. Conferir diretriz integral, bula e protocolo local. Revisão clínica independente pendente.",
   "references": [
+    {
+      "title": "ESICM 2025 — choque circulatório e monitorização hemodinâmica",
+      "url": "https://doi.org/10.1007/s00134-025-08137-z"
+    },
     {
       "title": "Surviving Sepsis Campaign — diretrizes adultas 2026",
       "url": "https://www.sccm.org/clinical-resources/guidelines/guidelines/surviving-sepsis-campaign-international-guidelines-for-management-of-sepsis-and-septic-shock-2026"
@@ -223,8 +227,49 @@
     }
   ],
   "provenance": {
-    "origin": "MedStudy Hub 3.3",
+    "origin": "Ampliação teórica do MedStudy Hub, lote 2. Teoria centrada na relação entre pressão, fluxo e tolerância ao volume.",
     "reviewStatus": "independent-review-pending",
-    "acervoConsultado": false
-  }
+    "acervoConsultado": true,
+    "reviewDate": "2026-12-05",
+    "externalReview": [
+      {
+        "title": "ESICM 2025 — choque circulatório e monitorização hemodinâmica",
+        "url": "https://doi.org/10.1007/s00134-025-08137-z",
+        "scope": "Fenótipo de choque, perfusão periférica, ecocardiografia e medidas dinâmicas."
+      },
+      {
+        "title": "Surviving Sepsis Campaign — diretrizes adultas 2026",
+        "url": "https://www.sccm.org/clinical-resources/guidelines/guidelines/surviving-sepsis-campaign-international-guidelines-for-management-of-sepsis-and-septic-shock-2026",
+        "scope": "Vasopressores, inotrópicos e medidas dinâmicas na sepse e no choque séptico."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Bruno Ferraz — Choque, resumo (2021)",
+        "url": "https://drive.google.com/file/d/191zHhhLKMoB0wCLACD7fqT4SuGG-4JPJ/view",
+        "scope": "Seções de sinais de perfusão, classificação e monitorização hemodinâmica; recomendações confrontadas com ESICM 2025 e SSC 2026.",
+        "driveFileId": "191zHhhLKMoB0wCLACD7fqT4SuGG-4JPJ",
+        "status": "textual-partial"
+      }
+    ]
+  },
+  "additionalCases": [
+    {
+      "title": "PAM corrigida, perfusão ainda inadequada",
+      "presentation": "Após infarto, uma pessoa crítica em uso de vasopressor está com PAM de 69 mmHg, extremidades frias, oligúria e estertores. O eco à beira-leito mostra importante disfunção sistólica esquerda.",
+      "question": "Qual interpretação orienta a próxima decisão?",
+      "options": [
+        "O choque resolveu porque a PAM é maior que 65",
+        "O lactato deve ser tratado com volume, independentemente da congestão",
+        "A hipoperfusão pode persistir por baixo débito e exige reavaliação do mecanismo",
+        "Estertores demonstram responsividade a fluidos"
+      ],
+      "answer": 2,
+      "explanation": "Pressão adequada não exclui baixo débito. Sinais de congestão e alteração do ventrículo esquerdo favorecem reavaliação do componente cardiogênico antes de administrar mais volume.",
+      "reference": {
+        "title": "ESICM 2025 — choque circulatório e monitorização hemodinâmica",
+        "url": "https://doi.org/10.1007/s00134-025-08137-z"
+      }
+    }
+  ]
 }

@@ -62,15 +62,24 @@
   "flashcards": [],
   "questions": [],
   "provenance": {
-    "origin": "Expansão editorial por especialidade.",
+    "origin": "Expansão editorial por especialidade. Consulta parcial ao acervo registrada na conferência de 05/12/2026.",
     "reviewStatus": "independent-review-pending",
     "reviewDate": "2026-12-05",
-    "acervoConsultado": false,
+    "acervoConsultado": true,
     "externalReview": [
       {
         "title": "CDC — Field Epidemiology Manual, estudos analíticos",
         "url": "https://www.cdc.gov/field-epi-manual/php/chapters/design-conduct-analyze-field-studies.html",
         "scope": "Conferência dos critérios, conceitos e abordagem apresentados no capítulo."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "driveFileId": "1q884RtbQIGZoGWD_E_sQuyiMnq_alxFd",
+        "title": "David Nordon — Pesquisa epidemiológica, slides",
+        "url": "https://drive.google.com/file/d/1q884RtbQIGZoGWD_E_sQuyiMnq_alxFd/view?usp=drivesdk",
+        "scope": "Classificação dos desenhos, incluindo estudos transversais, coorte, caso-controle e ensaios.",
+        "status": "textual-partial"
       }
     ]
   }

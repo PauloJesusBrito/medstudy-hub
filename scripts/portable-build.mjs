@@ -10,6 +10,7 @@ const collections = originalCollections.map(collection => {
   return { ...collection, area: placement?.area ?? null, specialty: placement?.specialty ?? 'Classificação pendente' };
 });
 const files = collections.flatMap(group => group.files);
+const driveAudit = JSON.parse(await read('../legacy/src/content/drive-audit.json'));
 if (!files.every(file => /^https:\/\/(?:drive|docs)\.google\.com\//.test(file.url))) {
   throw new Error('URL de origem inesperada no acervo');
 }
@@ -33,7 +34,7 @@ const modernCss = (':root {'+dashboardCss).replace(/@apply ([^;]+);/g,(rule,clas
   if (!utilityStyles[classes]) throw new Error('Regra visual não reconhecida: '+rule);
   return utilityStyles[classes]+';';
 });
-const script = '<script>const portableReport='+safe(report)+';' + 'const offlineGroups='+safe(studyGroups)+';const offlineCatalog='+safe(collections)+';'+await read('./portable-reader.js')+'</script>';
+const script = '<script>const portableReport='+safe(report)+';'  + 'const offlineAudit='+safe(driveAudit)+';const offlineGroups='+safe(studyGroups)+';const offlineCatalog='+safe(collections)+';'+await read('./portable-reader.js')+'</script>';
 const css = '<style>.offline-tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:12px}.offline-tile{border:1px solid var(--line);padding:12px;border-radius:8px;min-width:0;background:var(--panel)}.offline-tile h4{margin:0 0 7px}.offline-tile p{margin:0 0 8px}.drive-preview{width:100%;height:70vh;min-height:320px;border:1px solid currentColor}.offline-source{overflow-wrap:anywhere}#content section[hidden]{display:none!important}.offline-access{padding:8px 12px;background:#e5ede5;color:#173b33;font-size:.9rem}.offline-access button{margin-left:.4rem}</style>';
 const header = `<header class="site-header"><div class="frame header-inner">
   <a class="brand" href="#painel" onclick="showPage('dashboard');goTop3();return false" aria-label="MedStudy Hub, início"><span class="brand-symbol" aria-hidden="true">M</span>MedStudy <i>Hub</i></a>
