@@ -1,0 +1,144 @@
+{
+  "schemaVersion": 1,
+  "id": "vigilancia-carcinoma-hepatocelular-na-cirrose",
+  "legacyIndex": null,
+  "area": "Clínica Médica",
+  "specialty": "Hepatologia",
+  "title": "Vigilância de carcinoma hepatocelular na cirrose",
+  "subtitle": "Periodicidade, papel da alfafetoproteína e investigação de nódulos",
+  "summary": [
+    [
+      "Vigilância é para pessoas sob risco que possam se beneficiar",
+      "Na cirrose, ofereça vigilância programada quando há possibilidade de se beneficiar de diagnóstico e tratamento. A referência brasileira recomenda ultrassonografia semestral; AASLD e ACG recomendam associar alfafetoproteína (AFP). Em doença avançada, comorbidades limitantes ou avaliação para transplante, individualize com a equipe."
+    ],
+    [
+      "AFP isolada não dá alta nem confirma tumor",
+      "Uma AFP normal não exclui carcinoma hepatocelular. Interprete tendência, imagem e contexto. Um ultrassom com visualização insuficiente também não equivale a um exame normal de boa qualidade; registre a limitação e discuta alternativa de imagem conforme o risco e as condições da pessoa."
+    ],
+    [
+      "Um nódulo suspeito muda de vigilância para investigação",
+      "Pela orientação AASLD, lesão suspeita com pelo menos 1 cm em pessoa sob risco costuma indicar tomografia multifásica ou ressonância contrastada para caracterização. Lesões menores podem demandar repetição em intervalo curto conforme os achados. A escolha diagnóstica considera a rede assistencial, não a AFP isoladamente."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Vigilância é para pessoas sob risco que possam se beneficiar",
+      "html": "<p>Na cirrose, ofereça vigilância programada quando há possibilidade de se beneficiar de diagnóstico e tratamento. A referência brasileira recomenda ultrassonografia semestral; AASLD e ACG recomendam associar alfafetoproteína (AFP). Em doença avançada, comorbidades limitantes ou avaliação para transplante, individualize com a equipe.</p>"
+    },
+    {
+      "title": "AFP isolada não dá alta nem confirma tumor",
+      "html": "<p>Uma AFP normal não exclui carcinoma hepatocelular. Interprete tendência, imagem e contexto. Um ultrassom com visualização insuficiente também não equivale a um exame normal de boa qualidade; registre a limitação e discuta alternativa de imagem conforme o risco e as condições da pessoa.</p>"
+    },
+    {
+      "title": "Um nódulo suspeito muda de vigilância para investigação",
+      "html": "<p>Pela orientação AASLD, lesão suspeita com pelo menos 1 cm em pessoa sob risco costuma indicar tomografia multifásica ou ressonância contrastada para caracterização. Lesões menores podem demandar repetição em intervalo curto conforme os achados. A escolha diagnóstica considera a rede assistencial, não a AFP isoladamente.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "Ministério da Saúde — diretrizes de carcinoma hepatocelular no adulto",
+      "url": "https://www.gov.br/saude/pt-br/assuntos/pcdt/c/carcinoma-hepatocelular-no-adulto/view"
+    },
+    {
+      "title": "AASLD — prevenção e diagnóstico do carcinoma hepatocelular",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10663390/"
+    },
+    {
+      "title": "ACG — cuidado preventivo na cirrose",
+      "url": "https://doi.org/10.14309/ajg.0000000000004186"
+    }
+  ],
+  "case": {
+    "title": "Imagem limitada no rastreamento",
+    "presentation": "Pessoa com cirrose recebe ultrassom sem nódulo descrito, mas o radiologista informa visualização muito limitada.",
+    "question": "Como interpretar?",
+    "options": [
+      "Exame equivale a avaliação normal de boa qualidade",
+      "A limitação deve ser registrada e o método de vigilância reavaliado conforme o risco",
+      "AFP normal dispensa qualquer imagem futura",
+      "Considerar carcinoma confirmado sem outra investigação"
+    ],
+    "answer": 1,
+    "explanation": "Visualização limitada reduz o valor de um resultado sem lesão aparente e pode exigir estratégia alternativa.",
+    "reference": {
+      "title": "Ministério da Saúde — diretrizes de carcinoma hepatocelular no adulto",
+      "url": "https://www.gov.br/saude/pt-br/assuntos/pcdt/c/carcinoma-hepatocelular-no-adulto/view"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "vigilancia-carcinoma-hepatocelular-na-cirrose:f001",
+      "question": "Qual é o intervalo habitual da ultrassonografia de vigilância na cirrose elegível?",
+      "answer": "Aproximadamente seis meses, com AFP associada conforme o protocolo usado."
+    },
+    {
+      "id": "vigilancia-carcinoma-hepatocelular-na-cirrose:f002",
+      "question": "Qual o próximo passo quando a vigilância encontra nódulo suspeito de pelo menos 1 cm?",
+      "answer": "Caracterização por tomografia multifásica ou ressonância contrastada conforme o caso e a diretriz."
+    }
+  ],
+  "questions": [
+    {
+      "id": "vigilancia-carcinoma-hepatocelular-na-cirrose:q001",
+      "stem": "Um homem com cirrose compensada, candidato a tratamento se necessário, realiza ultrassonografia de vigilância. O exame descreve um nódulo novo suspeito de 1,6 cm e visualização adequada dos demais segmentos. A alfafetoproteína está dentro do intervalo de referência.\n\nQual conduta é mais apropriada?",
+      "options": [
+        "Aguardar a AFP se elevar antes de investigar",
+        "Voltar ao intervalo de seis meses sem avaliar o nódulo",
+        "Solicitar caracterização com tomografia multifásica ou ressonância contrastada conforme o contexto",
+        "Confirmar neoplasia e iniciar tratamento apenas pelo ultrassom de vigilância"
+      ],
+      "answer": 2,
+      "explanation": "Imagem contrastada em fases apropriadas caracteriza a lesão e orienta os próximos passos conforme o risco e os achados, independentemente da AFP normal.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Um homem com cirrose compensada, candidato a tratamento se necessário, realiza ultrassonografia de vigilância. O exame descreve um nódulo novo suspeito de 1,6 cm e visualização adequada dos demais segmentos. A alfafetoproteína está dentro do intervalo de referência.\n\nQual conduta é mais apropriada?",
+        "options": [
+          "Aguardar a AFP se elevar antes de investigar",
+          "Voltar ao intervalo de seis meses sem avaliar o nódulo",
+          "Solicitar caracterização com tomografia multifásica ou ressonância contrastada conforme o contexto",
+          "Confirmar neoplasia e iniciar tratamento apenas pelo ultrassom de vigilância"
+        ],
+        "answer": 2,
+        "why": [
+          "A AFP pode permanecer normal em pessoas com carcinoma hepatocelular, portanto não deve atrasar a investigação de um nódulo novo e suspeito.",
+          "Um nódulo suspeito acima de um centímetro em pessoa sob risco exige uma via diagnóstica, não apenas a repetição rotineira da vigilância.",
+          "Imagem contrastada em fases apropriadas caracteriza a lesão e orienta os próximos passos conforme o risco e os achados, independentemente da AFP normal.",
+          "O exame de vigilância sinaliza a necessidade de caracterização; não define sozinho todos os critérios diagnósticos nem permite escolher tratamento com segurança."
+        ],
+        "key": "Quando surge um nódulo suspeito, mude de rastreamento periódico para investigação dirigida.",
+        "ref": "Ministério da Saúde — diretrizes de carcinoma hepatocelular no adulto",
+        "url": "https://www.gov.br/saude/pt-br/assuntos/pcdt/c/carcinoma-hepatocelular-no-adulto/view",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "O candidato de slides localizado não foi utilizado; referências públicas são a base deste recorte.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": false,
+    "externalReview": [
+      {
+        "title": "Ministério da Saúde — diretrizes de carcinoma hepatocelular no adulto",
+        "url": "https://www.gov.br/saude/pt-br/assuntos/pcdt/c/carcinoma-hepatocelular-no-adulto/view",
+        "scope": "Rastreamento ultrassonográfico semestral e avaliação diagnóstica no SUS."
+      },
+      {
+        "title": "AASLD — prevenção e diagnóstico do carcinoma hepatocelular",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10663390/",
+        "scope": "Ultrassom e alfafetoproteína, qualidade de visualização e conduta diante de achado suspeito."
+      },
+      {
+        "title": "ACG — cuidado preventivo na cirrose",
+        "url": "https://doi.org/10.14309/ajg.0000000000004186",
+        "scope": "Vigilância semestral dirigida a quem pode se beneficiar de terapias para carcinoma hepatocelular."
+      }
+    ],
+    "sourceCoverage": []
+  }
+}

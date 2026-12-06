@@ -510,3 +510,15 @@ A edição passa a 290 capítulos. As leituras abaixo são dirigidas, não abran
 | Pediatria | `pressao-arterial-na-infancia-e-adolescencia` | Sem leitura textual: Pediatria - Extensivo / 29. Hipertensão Arterial na Criança e Adolescente | Não foram utilizadas as cópias de flashcards e slides localizadas; a síntese segue a diretriz brasileira. |
 | Clínica Médica | `poliuria-hipotonica-e-vasopressina` | [Livro Estratégico — Distúrbios do Sódio](https://drive.google.com/file/d/1viNxveXsTxwMSjMnl-tOviesw1TPE5Lr/view) | Leitura dirigida da comparação entre deficiência e resistência à vasopressina; testes e terminologia cotejados com as referências externas. Arquivo no grupo “7 Distúrbios do Sódio - Disnatremias” da coleção “Nefrologia - Extensivo 9”; não equivale à leitura integral da pasta. |
 | Clínica Médica | `linfangioleiomiomatose-suspeita-clinica` | [Livro Estratégico — Miscelânea (Pneumologia)](https://drive.google.com/file/d/1UJMsP2iXp0sLgQnvieC6A2C65y7a7FaO/view) | Leitura dirigida da seção 3.5.4.2: manifestações pulmonares, tomografia e associações. O livro já foi registrado em outros recortes. Arquivo no grupo “7 Miscelânea” da coleção “Pneumologia 🫁”; não equivale à leitura integral da pasta. |
+
+## Lote de hepatologia, ortopedia, dermatologia e alergia pediátrica: cinco capítulos
+
+A edição passa a 295 capítulos. As leituras abaixo são dirigidas, não abrangem as questões, ilustrações ou o conjunto completo de arquivos dos grupos. Condutas ou gabaritos dos capítulos já revisados não foram alterados.
+
+| Área | Capítulo | Fonte do Drive | Escopo da leitura |
+|---|---|---|---|
+| Clínica Médica | `vigilancia-carcinoma-hepatocelular-na-cirrose` | Sem leitura textual: Hepatologia - Extensivo / 8. Tumores Hepáticos | O candidato de slides localizado não foi utilizado; referências públicas são a base deste recorte. |
+| Pediatria | `escoliose-idiopatica-do-adolescente-avaliacao` | Sem leitura textual: Ortopedia - Extensivo / 15. Coluna Pediátrica | Os candidatos de resumo e slides não foram utilizados. A síntese é baseada na sociedade especializada. |
+| Clínica Médica | `sindrome-hepatopulmonar-suspeita` | Sem leitura textual: Hepatologia - Extensivo / 7. Síndrome Hepatorrenal e Síndrome Hepatopulmonar | Não foi utilizada a cópia de slides localizada. A avaliação descrita segue diretrizes públicas de sociedades. |
+| Clínica Médica | `esporotricose-linfocutanea-reconhecimento` | [Livro Estratégico — Síndromes Verrucosas](https://drive.google.com/file/d/1zOP0zAA5ZCEJ6x6I9O_WlXJLxhEstjuz/view) | Leitura dirigida da seção 3.2.1 sobre o padrão clínico e diagnósticos diferenciais, sem uso de imagens. Arquivo no grupo “10. Síndromes Verrucosas” da coleção “Dermatologia- Extensivo”; não equivale à leitura integral da pasta. |
+| Pediatria | `alergia-alimentar-ige-mediada-na-infancia` | Sem leitura textual: Pediatria - Extensivo / 4. Alergia Alimentar | Mapa sem texto utilizável e cópia de slides não usada; não há leitura atribuída neste capítulo. |

@@ -1,0 +1,135 @@
+{
+  "schemaVersion": 1,
+  "id": "sindrome-hepatopulmonar-suspeita",
+  "legacyIndex": null,
+  "area": "Clínica Médica",
+  "specialty": "Hepatologia",
+  "title": "Síndrome hepatopulmonar: suspeita clínica",
+  "subtitle": "Alteração da oxigenação na hepatopatia e confirmação de dilatação vascular",
+  "summary": [
+    [
+      "Suspeite diante de hepatopatia e alteração de oxigenação",
+      "A síndrome hepatopulmonar combina hepatopatia ou hipertensão portal, alteração da oxigenação arterial e dilatação vascular intrapulmonar. Dispneia pior em posição ereta e queda da oxigenação ao ficar em pé são pistas, mas sua ausência não exclui o diagnóstico."
+    ],
+    [
+      "Não atribua toda dispneia à cirrose",
+      "Avalie sinais vitais e causas pulmonares e cardíacas concorrentes. A gasometria ajuda a caracterizar o defeito de oxigenação, inclusive o gradiente alveoloarterial. Ecocardiografia com contraste, em contexto especializado, avalia a passagem tardia de microbolhas compatível com dilatação vascular intrapulmonar."
+    ],
+    [
+      "Diferencie da hipertensão portopulmonar",
+      "Hipertensão portopulmonar é hipertensão arterial pulmonar associada à hipertensão portal e exige avaliação hemodinâmica especializada. Pode causar dispneia, mas seu mecanismo e investigação não são os mesmos da síndrome hepatopulmonar. A confirmação orienta encaminhamento à hepatologia e discussão de tratamento ou transplante conforme o perfil."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Suspeite diante de hepatopatia e alteração de oxigenação",
+      "html": "<p>A síndrome hepatopulmonar combina hepatopatia ou hipertensão portal, alteração da oxigenação arterial e dilatação vascular intrapulmonar. Dispneia pior em posição ereta e queda da oxigenação ao ficar em pé são pistas, mas sua ausência não exclui o diagnóstico.</p>"
+    },
+    {
+      "title": "Não atribua toda dispneia à cirrose",
+      "html": "<p>Avalie sinais vitais e causas pulmonares e cardíacas concorrentes. A gasometria ajuda a caracterizar o defeito de oxigenação, inclusive o gradiente alveoloarterial. Ecocardiografia com contraste, em contexto especializado, avalia a passagem tardia de microbolhas compatível com dilatação vascular intrapulmonar.</p>"
+    },
+    {
+      "title": "Diferencie da hipertensão portopulmonar",
+      "html": "<p>Hipertensão portopulmonar é hipertensão arterial pulmonar associada à hipertensão portal e exige avaliação hemodinâmica especializada. Pode causar dispneia, mas seu mecanismo e investigação não são os mesmos da síndrome hepatopulmonar. A confirmação orienta encaminhamento à hepatologia e discussão de tratamento ou transplante conforme o perfil.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "AASLD e American Society of Transplantation — avaliação de candidatos a transplante hepático",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13070310/"
+    },
+    {
+      "title": "International Liver Transplantation Society — atualização sobre hipertensão portopulmonar",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40094355/"
+    }
+  ],
+  "case": {
+    "title": "Piora ao ficar em pé",
+    "presentation": "Pessoa com cirrose tem dispneia que piora sentada ou em pé, com queda de saturação nessa posição.",
+    "question": "O achado faz pensar em quê?",
+    "options": [
+      "Síndrome hepatopulmonar como hipótese a investigar",
+      "Confirmação de pneumonia sem outros exames",
+      "Síndrome hepatorrenal como causa obrigatória",
+      "Exclusão de doença pulmonar ou cardíaca"
+    ],
+    "answer": 0,
+    "explanation": "A piora ortostática apoiaria a investigação da síndrome hepatopulmonar, sem excluir causas alternativas.",
+    "reference": {
+      "title": "AASLD e American Society of Transplantation — avaliação de candidatos a transplante hepático",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13070310/"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "sindrome-hepatopulmonar-suspeita:f001",
+      "question": "Quais componentes definem a síndrome hepatopulmonar?",
+      "answer": "Doença hepática ou hipertensão portal, alteração de oxigenação arterial e dilatação vascular intrapulmonar."
+    },
+    {
+      "id": "sindrome-hepatopulmonar-suspeita:f002",
+      "question": "A síndrome hepatopulmonar é sinônimo de hipertensão portopulmonar?",
+      "answer": "Não. As duas se associam a doença hepática, mas têm mecanismos e critérios diferentes."
+    }
+  ],
+  "questions": [
+    {
+      "id": "sindrome-hepatopulmonar-suspeita:q001",
+      "stem": "Uma mulher com cirrose em avaliação ambulatorial refere dispneia progressiva, pior em pé e com alívio parcial ao deitar. Existe alteração da oxigenação, e a equipe ainda investiga causas cardíacas e respiratórias. Não há diagnóstico definitivo de complicação vascular.\n\nQual combinação ajuda a avaliar a hipótese hepatopulmonar?",
+      "options": [
+        "Gasometria para caracterizar oxigenação e ecocardiografia com contraste para avaliar dilatação intrapulmonar",
+        "Creatinina e ultrassom renal como confirmação isolada",
+        "Espirometria normal como critério suficiente para confirmar",
+        "Diagnóstico definitivo apenas pelo relato de piora ao ficar em pé"
+      ],
+      "answer": 0,
+      "explanation": "A gasometria caracteriza o defeito de oxigenação e o eco com contraste pesquisa passagem intrapulmonar; os achados precisam ser integrados ao contexto hepático.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Uma mulher com cirrose em avaliação ambulatorial refere dispneia progressiva, pior em pé e com alívio parcial ao deitar. Existe alteração da oxigenação, e a equipe ainda investiga causas cardíacas e respiratórias. Não há diagnóstico definitivo de complicação vascular.\n\nQual combinação ajuda a avaliar a hipótese hepatopulmonar?",
+        "options": [
+          "Gasometria para caracterizar oxigenação e ecocardiografia com contraste para avaliar dilatação intrapulmonar",
+          "Creatinina e ultrassom renal como confirmação isolada",
+          "Espirometria normal como critério suficiente para confirmar",
+          "Diagnóstico definitivo apenas pelo relato de piora ao ficar em pé"
+        ],
+        "answer": 0,
+        "why": [
+          "A gasometria caracteriza o defeito de oxigenação e o eco com contraste pesquisa passagem intrapulmonar; os achados precisam ser integrados ao contexto hepático.",
+          "Avaliar os rins pode ser necessário por outros motivos na cirrose, mas não identifica o defeito de oxigenação nem demonstra dilatação vascular intrapulmonar.",
+          "Espirometria ajuda a investigar doenças pulmonares concorrentes, mas resultado normal não confirma síndrome hepatopulmonar nem substitui investigação de oxigenação e dilatação intrapulmonar.",
+          "A piora em pé é uma pista clínica, não é exclusiva e deve orientar exames objetivos em vez de estabelecer o diagnóstico isoladamente."
+        ],
+        "key": "Integre os três domínios: doença hepática, oxigenação e circulação intrapulmonar.",
+        "ref": "AASLD e American Society of Transplantation — avaliação de candidatos a transplante hepático",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13070310/",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Não foi utilizada a cópia de slides localizada. A avaliação descrita segue diretrizes públicas de sociedades.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": false,
+    "externalReview": [
+      {
+        "title": "AASLD e American Society of Transplantation — avaliação de candidatos a transplante hepático",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13070310/",
+        "scope": "Diferenças entre síndrome hepatopulmonar e hipertensão portopulmonar, gasometria e ecocardiografia com contraste."
+      },
+      {
+        "title": "International Liver Transplantation Society — atualização sobre hipertensão portopulmonar",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/40094355/",
+        "scope": "Critérios e avaliação especializada do principal diagnóstico vascular concorrente."
+      }
+    ],
+    "sourceCoverage": []
+  }
+}

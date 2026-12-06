@@ -1,0 +1,156 @@
+{
+  "schemaVersion": 1,
+  "id": "esporotricose-linfocutanea-reconhecimento",
+  "legacyIndex": null,
+  "area": "Clínica Médica",
+  "specialty": "Dermatologia",
+  "title": "Esporotricose linfocutânea: reconhecimento",
+  "subtitle": "Padrão de lesões, confirmação diagnóstica e notificação",
+  "summary": [
+    [
+      "Reconheça a sequência nódulo e novas lesões",
+      "Uma lesão inicial que pode ulcerar, seguida de nódulos que progridem em trajeto linfático, é sugestiva da forma linfocutânea no contexto apropriado. Registre a evolução das lesões, exposições relevantes relatadas pelo paciente, sintomas sistêmicos e condições que aumentem o risco de apresentação grave."
+    ],
+    [
+      "O padrão não é exclusivo",
+      "Lesões em trajeto linfático também podem ocorrer em outras infecções. Exame da pele e da cadeia de lesões, história epidemiológica e avaliação laboratorial indicada pela equipe ajudam a distinguir a causa. Não confirme esporotricose somente pela aparência da pele e não descarte pela ausência de febre."
+    ],
+    [
+      "Coordene cuidado e vigilância conforme os critérios vigentes",
+      "Encaminhe para confirmação e tratamento adequado à forma clínica e ao perfil da pessoa. Lesões oculares, sintomas sistêmicos ou imunossupressão mudam a urgência da avaliação. No Brasil a esporotricose humana integra a lista nacional de notificação compulsória; utilize a definição e o fluxo de vigilância vigentes."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Reconheça a sequência nódulo e novas lesões",
+      "html": "<p>Uma lesão inicial que pode ulcerar, seguida de nódulos que progridem em trajeto linfático, é sugestiva da forma linfocutânea no contexto apropriado. Registre a evolução das lesões, exposições relevantes relatadas pelo paciente, sintomas sistêmicos e condições que aumentem o risco de apresentação grave.</p>"
+    },
+    {
+      "title": "O padrão não é exclusivo",
+      "html": "<p>Lesões em trajeto linfático também podem ocorrer em outras infecções. Exame da pele e da cadeia de lesões, história epidemiológica e avaliação laboratorial indicada pela equipe ajudam a distinguir a causa. Não confirme esporotricose somente pela aparência da pele e não descarte pela ausência de febre.</p>"
+    },
+    {
+      "title": "Coordene cuidado e vigilância conforme os critérios vigentes",
+      "html": "<p>Encaminhe para confirmação e tratamento adequado à forma clínica e ao perfil da pessoa. Lesões oculares, sintomas sistêmicos ou imunossupressão mudam a urgência da avaliação. No Brasil a esporotricose humana integra a lista nacional de notificação compulsória; utilize a definição e o fluxo de vigilância vigentes.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "Ministério da Saúde — esporotricose humana",
+      "url": "https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/e/esporotricose-humana"
+    },
+    {
+      "title": "Ministério da Saúde — Nota Técnica nº 20/2025, atualizada em 2026",
+      "url": "https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/notas-tecnicas/2025/nota-tecnica-no-20-2025-cgtm-dathi-svsa-ms.pdf/view"
+    },
+    {
+      "title": "Sociedade Brasileira de Dermatologia — recomendações clínicas de esporotricose humana",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36155712/"
+    },
+    {
+      "title": "Livro Estratégico — Síndromes Verrucosas",
+      "url": "https://drive.google.com/file/d/1zOP0zAA5ZCEJ6x6I9O_WlXJLxhEstjuz/view"
+    }
+  ],
+  "case": {
+    "title": "Nódulos que seguem o membro",
+    "presentation": "Pessoa com úlcera cutânea e nódulos sucessivos no antebraço está afebril e procura atenção primária.",
+    "question": "Qual abordagem é adequada?",
+    "options": [
+      "Excluir esporotricose porque não houve febre",
+      "Considerar a hipótese e encaminhar para confirmação diagnóstica",
+      "Confirmar a causa unicamente pela localização",
+      "Ignorar as lesões se a pessoa mantiver as atividades usuais"
+    ],
+    "answer": 1,
+    "explanation": "A forma linfocutânea pode ocorrer sem sintomas sistêmicos, mas a configuração das lesões não é exclusiva.",
+    "reference": {
+      "title": "Ministério da Saúde — esporotricose humana",
+      "url": "https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/e/esporotricose-humana"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "esporotricose-linfocutanea-reconhecimento:f001",
+      "question": "Que padrão faz suspeitar da forma linfocutânea?",
+      "answer": "Lesão inicial seguida por nódulos distribuídos no trajeto linfático da região."
+    },
+    {
+      "id": "esporotricose-linfocutanea-reconhecimento:f002",
+      "question": "Como lidar com a vigilância no Brasil?",
+      "answer": "Verificar a definição de caso e notificar pelo fluxo vigente quando os critérios se aplicarem."
+    }
+  ],
+  "questions": [
+    {
+      "id": "esporotricose-linfocutanea-reconhecimento:q001",
+      "stem": "Uma pessoa adulta apresenta um nódulo ulcerado na mão e, ao longo de algumas semanas, surgem novos nódulos em linha no antebraço. Está estável e não tem febre. A história e o exame sugerem padrão linfocutâneo, mas a causa ainda não foi estabelecida.\n\nQual abordagem é mais apropriada?",
+      "options": [
+        "Excluir causas infecciosas porque a pessoa não tem febre",
+        "Declarar esporotricose confirmada apenas pela sequência de nódulos",
+        "Incluir esporotricose no diferencial e orientar investigação apropriada, observando os critérios de vigilância",
+        "Adiar avaliação até surgirem sintomas sistêmicos"
+      ],
+      "answer": 2,
+      "explanation": "O quadro é compatível e merece avaliação em tempo oportuno; o diagnóstico e a notificação seguem critérios próprios e não se resumem ao aspecto.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Uma pessoa adulta apresenta um nódulo ulcerado na mão e, ao longo de algumas semanas, surgem novos nódulos em linha no antebraço. Está estável e não tem febre. A história e o exame sugerem padrão linfocutâneo, mas a causa ainda não foi estabelecida.\n\nQual abordagem é mais apropriada?",
+        "options": [
+          "Excluir causas infecciosas porque a pessoa não tem febre",
+          "Declarar esporotricose confirmada apenas pela sequência de nódulos",
+          "Incluir esporotricose no diferencial e orientar investigação apropriada, observando os critérios de vigilância",
+          "Adiar avaliação até surgirem sintomas sistêmicos"
+        ],
+        "answer": 2,
+        "why": [
+          "A forma linfocutânea pode ser localizada e evoluir sem febre, por isso a ausência de síndrome sistêmica não afasta uma etiologia infecciosa.",
+          "O padrão é uma pista diagnóstica importante, porém tem imitadores e precisa ser integrado à história, ao exame e à investigação apropriada.",
+          "O quadro é compatível e merece avaliação em tempo oportuno; o diagnóstico e a notificação seguem critérios próprios e não se resumem ao aspecto.",
+          "Aguardar sintomas sistêmicos atrasa o cuidado de uma apresentação cutânea que pode permanecer localizada, mesmo após várias semanas de sintomas."
+        ],
+        "key": "Use a distribuição das lesões para construir o diferencial, não para dispensar confirmação.",
+        "ref": "Ministério da Saúde — esporotricose humana",
+        "url": "https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/e/esporotricose-humana",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese própria com leitura textual dirigida do acervo e confronto com referências oficiais. Nenhum enunciado ou imagem do acervo foi importado.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "Ministério da Saúde — esporotricose humana",
+        "url": "https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/e/esporotricose-humana",
+        "scope": "Formas clínicas e avaliação das lesões suspeitas na rede."
+      },
+      {
+        "title": "Ministério da Saúde — Nota Técnica nº 20/2025, atualizada em 2026",
+        "url": "https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/notas-tecnicas/2025/nota-tecnica-no-20-2025-cgtm-dathi-svsa-ms.pdf/view",
+        "scope": "Orientações nacionais sobre vigilância e notificação."
+      },
+      {
+        "title": "Sociedade Brasileira de Dermatologia — recomendações clínicas de esporotricose humana",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/36155712/",
+        "scope": "Padrões, diferenciais e investigação médica."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Livro Estratégico — Síndromes Verrucosas",
+        "url": "https://drive.google.com/file/d/1zOP0zAA5ZCEJ6x6I9O_WlXJLxhEstjuz/view",
+        "scope": "Leitura dirigida da seção 3.2.1 sobre o padrão clínico e diagnósticos diferenciais, sem uso de imagens. Arquivo no grupo “10. Síndromes Verrucosas” da coleção “Dermatologia- Extensivo”; não equivale à leitura integral da pasta.",
+        "driveFileId": "1zOP0zAA5ZCEJ6x6I9O_WlXJLxhEstjuz",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}

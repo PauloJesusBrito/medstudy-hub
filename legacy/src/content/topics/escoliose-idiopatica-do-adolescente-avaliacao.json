@@ -1,0 +1,126 @@
+{
+  "schemaVersion": 1,
+  "id": "escoliose-idiopatica-do-adolescente-avaliacao",
+  "legacyIndex": null,
+  "area": "Pediatria",
+  "specialty": "Ortopedia Pediátrica",
+  "title": "Escoliose do adolescente: avaliação de uma assimetria",
+  "subtitle": "Exame dirigido, ângulo de Cobb e fatores de progressão",
+  "summary": [
+    [
+      "Avalie a assimetria que motivou a consulta",
+      "Ombros ou cintura assimétricos e proeminência costal podem levar à suspeita de escoliose. Examine postura, alinhamento e marcha. A flexão anterior de Adams pode tornar assimetrias da rotação do tronco mais visíveis. Um achado no exame não mede o ângulo da curva."
+    ],
+    [
+      "Caracterize por imagem quando indicada",
+      "Diante de suspeita clínica, radiografia apropriada em ortostatismo permite medir o ângulo de Cobb. O risco de progressão não depende só de um valor: considera magnitude, evolução e quanto crescimento resta. A avaliação é de uma criança com achado clínico, não uma recomendação de rastreamento universal."
+    ],
+    [
+      "Procure sinais que mudam o encaminhamento",
+      "Dor incomum ou intensa, alteração neurológica e evolução muito rápida merecem avaliação dirigida e podem modificar a investigação. Para curvas confirmadas, observação, órtese e cirurgia são decisões especializadas conforme risco e características; não indique tratamento apenas pela aparência externa."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Avalie a assimetria que motivou a consulta",
+      "html": "<p>Ombros ou cintura assimétricos e proeminência costal podem levar à suspeita de escoliose. Examine postura, alinhamento e marcha. A flexão anterior de Adams pode tornar assimetrias da rotação do tronco mais visíveis. Um achado no exame não mede o ângulo da curva.</p>"
+    },
+    {
+      "title": "Caracterize por imagem quando indicada",
+      "html": "<p>Diante de suspeita clínica, radiografia apropriada em ortostatismo permite medir o ângulo de Cobb. O risco de progressão não depende só de um valor: considera magnitude, evolução e quanto crescimento resta. A avaliação é de uma criança com achado clínico, não uma recomendação de rastreamento universal.</p>"
+    },
+    {
+      "title": "Procure sinais que mudam o encaminhamento",
+      "html": "<p>Dor incomum ou intensa, alteração neurológica e evolução muito rápida merecem avaliação dirigida e podem modificar a investigação. Para curvas confirmadas, observação, órtese e cirurgia são decisões especializadas conforme risco e características; não indique tratamento apenas pela aparência externa.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "Scoliosis Research Society — escoliose idiopática do adolescente",
+      "url": "https://www.srs.org/Patients/Conditions/Scoliosis/Idiopathic-Scoliosis"
+    }
+  ],
+  "case": {
+    "title": "Proeminência durante a flexão",
+    "presentation": "Adolescente apresenta assimetria do tronco mais evidente durante a manobra de Adams.",
+    "question": "Essa manobra permite o quê?",
+    "options": [
+      "Sugerir rotação do tronco, orientando avaliação posterior",
+      "Medir o ângulo de Cobb com precisão",
+      "Diagnosticar toda dor lombar como consequência da escoliose",
+      "Definir a indicação de cirurgia sem exames"
+    ],
+    "answer": 0,
+    "explanation": "A manobra evidencia assimetria; a quantificação da curva depende da avaliação radiográfica apropriada.",
+    "reference": {
+      "title": "Scoliosis Research Society — escoliose idiopática do adolescente",
+      "url": "https://www.srs.org/Patients/Conditions/Scoliosis/Idiopathic-Scoliosis"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "escoliose-idiopatica-do-adolescente-avaliacao:f001",
+      "question": "Como se quantifica a curva na radiografia?",
+      "answer": "Pela medida do ângulo de Cobb."
+    },
+    {
+      "id": "escoliose-idiopatica-do-adolescente-avaliacao:f002",
+      "question": "O risco de progressão é definido apenas pelo ângulo atual?",
+      "answer": "Não. Considere também crescimento restante, evolução da curva e contexto clínico."
+    }
+  ],
+  "questions": [
+    {
+      "id": "escoliose-idiopatica-do-adolescente-avaliacao:q001",
+      "stem": "Uma adolescente de 12 anos é levada à consulta porque a família percebeu um ombro mais alto. Na flexão anterior, surge uma proeminência costal à direita. Ela não apresenta dor intensa, sintomas neurológicos ou alterações da marcha no exame.\n\nQual abordagem é mais apropriada?",
+      "options": [
+        "Definir o ângulo pelo exame de flexão e indicar órtese imediatamente",
+        "Ignorar o relato porque a marcha está preservada",
+        "Caracterizar e, se indicado, quantificar a curva por radiografia em pé, considerando crescimento e encaminhamento",
+        "Pedir tomografia de rotina como primeira avaliação em toda assimetria"
+      ],
+      "answer": 2,
+      "explanation": "A caracterização clínica e radiográfica quando indicada esclarece a magnitude da curva, e a maturidade esquelética ajuda a interpretar risco e necessidade de encaminhamento.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Uma adolescente de 12 anos é levada à consulta porque a família percebeu um ombro mais alto. Na flexão anterior, surge uma proeminência costal à direita. Ela não apresenta dor intensa, sintomas neurológicos ou alterações da marcha no exame.\n\nQual abordagem é mais apropriada?",
+        "options": [
+          "Definir o ângulo pelo exame de flexão e indicar órtese imediatamente",
+          "Ignorar o relato porque a marcha está preservada",
+          "Caracterizar e, se indicado, quantificar a curva por radiografia em pé, considerando crescimento e encaminhamento",
+          "Pedir tomografia de rotina como primeira avaliação em toda assimetria"
+        ],
+        "answer": 2,
+        "why": [
+          "A flexão pode mostrar rotação e assimetria, mas não fornece ângulo de Cobb nem dados suficientes para indicar órtese naquele momento.",
+          "Marcha normal não exclui curvatura, sobretudo com assimetria torácica visível na flexão, que merece ser caracterizada antes de decidir o seguimento.",
+          "A caracterização clínica e radiográfica quando indicada esclarece a magnitude da curva, e a maturidade esquelética ajuda a interpretar risco e necessidade de encaminhamento.",
+          "Tomografia não é a investigação de rotina em toda assimetria do adolescente; a medida da curva é usualmente feita com radiografia apropriada."
+        ],
+        "key": "Separe suspeita clínica, quantificação da curva e estimativa de progressão.",
+        "ref": "Scoliosis Research Society — escoliose idiopática do adolescente",
+        "url": "https://www.srs.org/Patients/Conditions/Scoliosis/Idiopathic-Scoliosis",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Os candidatos de resumo e slides não foram utilizados. A síntese é baseada na sociedade especializada.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": false,
+    "externalReview": [
+      {
+        "title": "Scoliosis Research Society — escoliose idiopática do adolescente",
+        "url": "https://www.srs.org/Patients/Conditions/Scoliosis/Idiopathic-Scoliosis",
+        "scope": "Exame de assimetria, confirmação radiográfica e critérios usados no seguimento."
+      }
+    ],
+    "sourceCoverage": []
+  }
+}
