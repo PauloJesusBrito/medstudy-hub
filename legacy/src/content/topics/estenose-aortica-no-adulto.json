@@ -1,0 +1,126 @@
+{
+  "schemaVersion": 1,
+  "id": "estenose-aortica-no-adulto",
+  "legacyIndex": null,
+  "area": "Clínica Médica",
+  "specialty": "Cardiologia",
+  "title": "Estenose aórtica no adulto",
+  "subtitle": "Sinais de alerta, ecocardiograma e tratamento especializado",
+  "summary": [
+    [
+      "Sintomas com esforço aumentam a prioridade",
+      "Dispneia, dor torácica, pré-síncope ou síncope ao esforço em pessoa com sopro ejetivo podem sugerir estenose aórtica. Nem todo sopro é valvopatia grave e nem todo sintoma tem causa valvar; avalie contexto, gravidade e diagnósticos alternativos. Sintomas importantes ou instabilidade exigem avaliação urgente."
+    ],
+    [
+      "Ecocardiograma sustenta diagnóstico e quantificação",
+      "Velocidade transvalvar, gradiente médio e área valvar devem ser interpretados em conjunto, considerando fluxo, função ventricular e qualidade das medidas. Um gradiente menor não exclui estenose grave quando o fluxo é reduzido. Casos discordantes podem exigir avaliação especializada complementar."
+    ],
+    [
+      "Se estenose grave é sintomática, encaminhe para decisão em equipe",
+      "Confirme relação dos sintomas com a valvopatia e organize avaliação em serviço capaz de discutir intervenção. Anatomia, idade, risco, preferências e condições associadas influenciam a escolha entre abordagens. A troca valvar não é definida apenas por um número ou pelo volume do sopro."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Sintomas com esforço aumentam a prioridade",
+      "html": "<p>Dispneia, dor torácica, pré-síncope ou síncope ao esforço em pessoa com sopro ejetivo podem sugerir estenose aórtica. Nem todo sopro é valvopatia grave e nem todo sintoma tem causa valvar; avalie contexto, gravidade e diagnósticos alternativos. Sintomas importantes ou instabilidade exigem avaliação urgente.</p>"
+    },
+    {
+      "title": "Ecocardiograma sustenta diagnóstico e quantificação",
+      "html": "<p>Velocidade transvalvar, gradiente médio e área valvar devem ser interpretados em conjunto, considerando fluxo, função ventricular e qualidade das medidas. Um gradiente menor não exclui estenose grave quando o fluxo é reduzido. Casos discordantes podem exigir avaliação especializada complementar.</p>"
+    },
+    {
+      "title": "Se estenose grave é sintomática, encaminhe para decisão em equipe",
+      "html": "<p>Confirme relação dos sintomas com a valvopatia e organize avaliação em serviço capaz de discutir intervenção. Anatomia, idade, risco, preferências e condições associadas influenciam a escolha entre abordagens. A troca valvar não é definida apenas por um número ou pelo volume do sopro.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "ESC e EACTS — Diretriz de doenças valvares de 2025",
+      "url": "https://academic.oup.com/eurheartj/article/46/44/4635/8234488"
+    }
+  ],
+  "case": {
+    "title": "Pré-síncope na caminhada",
+    "presentation": "Paciente relata pré-síncope ao esforço e tem sopro sistólico ejetivo com irradiação cervical.",
+    "question": "Qual exame avalia a suspeita valvar?",
+    "options": [
+      "Ecocardiograma transtorácico",
+      "Radiografia simples como teste de exclusão",
+      "Apenas ausculta anual",
+      "Somente oximetria"
+    ],
+    "answer": 0,
+    "explanation": "O ecocardiograma avalia anatomia, repercussão e gravidade da obstrução.",
+    "reference": {
+      "title": "ESC e EACTS — Diretriz de doenças valvares de 2025",
+      "url": "https://academic.oup.com/eurheartj/article/46/44/4635/8234488"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "estenose-aortica-no-adulto:f001",
+      "question": "Gradiente baixo sempre exclui estenose grave?",
+      "answer": "Não. Fluxo reduzido e outras condições podem produzir medidas discordantes."
+    },
+    {
+      "id": "estenose-aortica-no-adulto:f002",
+      "question": "Quando uma estenose grave sintomática pede ação especializada?",
+      "answer": "Assim que identificada, para confirmar o quadro e avaliar intervenção sem seguimento passivo."
+    }
+  ],
+  "questions": [
+    {
+      "id": "estenose-aortica-no-adulto:q001",
+      "stem": "Um homem de 72 anos apresenta dispneia e episódios de pré-síncope ao caminhar. A ausculta detecta sopro sistólico ejetivo com irradiação para carótidas. Após avaliação inicial, está estável e a equipe quer confirmar se há obstrução valvar e avaliar seus efeitos sobre o ventrículo.\n\nQual é o exame mais apropriado para iniciar a investigação valvar?",
+      "options": [
+        "Radiografia de tórax como exame definitivo",
+        "Ecocardiograma transtorácico com Doppler",
+        "Eletrocardiograma de repouso como medida direta da área valvar",
+        "Oximetria normal para excluir estenose grave"
+      ],
+      "answer": 1,
+      "explanation": "O ecocardiograma com Doppler fornece dados de anatomia, fluxo e função ventricular úteis para integrar diagnóstico e gravidade da estenose.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Um homem de 72 anos apresenta dispneia e episódios de pré-síncope ao caminhar. A ausculta detecta sopro sistólico ejetivo com irradiação para carótidas. Após avaliação inicial, está estável e a equipe quer confirmar se há obstrução valvar e avaliar seus efeitos sobre o ventrículo.\n\nQual é o exame mais apropriado para iniciar a investigação valvar?",
+        "options": [
+          "Radiografia de tórax como exame definitivo",
+          "Ecocardiograma transtorácico com Doppler",
+          "Eletrocardiograma de repouso como medida direta da área valvar",
+          "Oximetria normal para excluir estenose grave"
+        ],
+        "answer": 1,
+        "why": [
+          "A radiografia pode mostrar achados indiretos, mas não mede os parâmetros valvares necessários nem caracteriza a obstrução de modo definitivo.",
+          "O ecocardiograma com Doppler fornece dados de anatomia, fluxo e função ventricular úteis para integrar diagnóstico e gravidade da estenose.",
+          "O eletrocardiograma pode identificar alterações associadas, mas não determina área valvar ou gradiente transaórtico e não substitui o ecocardiograma.",
+          "Saturação normal em repouso não torna improvável uma obstrução valvar que se manifesta particularmente durante esforço ou diminuição da reserva cardíaca."
+        ],
+        "key": "Sintomas ao esforço e sopro ejetivo justificam investigar a válvula por ecocardiografia.",
+        "ref": "ESC e EACTS — Diretriz de doenças valvares de 2025",
+        "url": "https://academic.oup.com/eurheartj/article/46/44/4635/8234488",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Grupo inventariado com dois vídeos e sem PDF ou slide equivalente no próprio grupo. O capítulo foi produzido pela diretriz oficial, sem leitura textual ou transcrição do grupo.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": false,
+    "externalReview": [
+      {
+        "title": "ESC e EACTS — Diretriz de doenças valvares de 2025",
+        "url": "https://academic.oup.com/eurheartj/article/46/44/4635/8234488",
+        "scope": "Avaliação ecocardiográfica integrativa e encaminhamento na estenose aórtica."
+      }
+    ],
+    "sourceCoverage": []
+  }
+}

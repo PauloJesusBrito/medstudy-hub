@@ -1,0 +1,138 @@
+{
+  "schemaVersion": 1,
+  "id": "resposta-metabolica-ao-estresse-cirurgico",
+  "legacyIndex": null,
+  "area": "Cirurgia",
+  "specialty": "Cuidados Perioperatórios",
+  "title": "Resposta metabólica ao estresse cirúrgico",
+  "subtitle": "Catabolismo, risco nutricional e recuperação",
+  "summary": [
+    [
+      "O estresse cirúrgico pode alterar glicemia e balanço proteico",
+      "A resposta hormonal e inflamatória pode aumentar resistência à insulina e favorecer catabolismo. A intensidade depende de porte cirúrgico, complicações e condição clínica prévia. Trate dor, alterações metabólicas e complicações conforme avaliação, sem atribuir toda mudança a uma adaptação normal."
+    ],
+    [
+      "Risco nutricional deve ser avaliado cedo",
+      "Perda de peso, ingestão insuficiente, fragilidade e perda muscular ajudam a reconhecer quem precisa de apoio estruturado. Não espere emagrecimento adicional para avaliar. Situações de desnutrição importante exigem planejamento individual e atenção ao risco de realimentação."
+    ],
+    [
+      "Retome alimentação quando for seguro",
+      "A diretriz favorece alimentação oral precoce se o procedimento e a condição permitirem, evitando jejum prolongado de rotina. Ajuste a estratégia a contraindicações e tolerância. Nutrição, controle metabólico e mobilização devem integrar o plano de recuperação."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "O estresse cirúrgico pode alterar glicemia e balanço proteico",
+      "html": "<p>A resposta hormonal e inflamatória pode aumentar resistência à insulina e favorecer catabolismo. A intensidade depende de porte cirúrgico, complicações e condição clínica prévia. Trate dor, alterações metabólicas e complicações conforme avaliação, sem atribuir toda mudança a uma adaptação normal.</p>"
+    },
+    {
+      "title": "Risco nutricional deve ser avaliado cedo",
+      "html": "<p>Perda de peso, ingestão insuficiente, fragilidade e perda muscular ajudam a reconhecer quem precisa de apoio estruturado. Não espere emagrecimento adicional para avaliar. Situações de desnutrição importante exigem planejamento individual e atenção ao risco de realimentação.</p>"
+    },
+    {
+      "title": "Retome alimentação quando for seguro",
+      "html": "<p>A diretriz favorece alimentação oral precoce se o procedimento e a condição permitirem, evitando jejum prolongado de rotina. Ajuste a estratégia a contraindicações e tolerância. Nutrição, controle metabólico e mobilização devem integrar o plano de recuperação.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "ESPEN — Diretriz de nutrição clínica em cirurgia, atualização de 2025",
+      "url": "https://doi.org/10.1016/j.clnu.2025.08.029"
+    },
+    {
+      "title": "Estratégia MED — Resposta Endócrino-Metabólica ao Trauma, livro digital",
+      "url": "https://drive.google.com/file/d/185wDeobK7JrDufA8Zh5cXoUmX3T8SDfV/view"
+    }
+  ],
+  "case": {
+    "title": "Pós-operatório estável sem contraindicação",
+    "presentation": "A equipe avalia paciente estável no pós-operatório, já liberado para alimentação pelo protocolo.",
+    "question": "Qual princípio favorece recuperação?",
+    "options": [
+      "Retomar alimentação conforme tolerância e plano individual",
+      "Manter jejum por rotina até o fim da internação",
+      "Prescrever nutrição venosa para todos",
+      "Ignorar risco nutricional se a cirurgia ocorreu bem"
+    ],
+    "answer": 0,
+    "explanation": "Evitar jejum desnecessário integra a recuperação, respeitando segurança e condição clínica.",
+    "reference": {
+      "title": "ESPEN — Diretriz de nutrição clínica em cirurgia, atualização de 2025",
+      "url": "https://doi.org/10.1016/j.clnu.2025.08.029"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "resposta-metabolica-ao-estresse-cirurgico:f001",
+      "question": "O estresse cirúrgico pode elevar glicemia sem diabetes prévio?",
+      "answer": "Sim. A resposta aguda pode aumentar resistência à insulina; investigue e acompanhe no contexto."
+    },
+    {
+      "id": "resposta-metabolica-ao-estresse-cirurgico:f002",
+      "question": "Nutrição oral precoce é regra sem exceções?",
+      "answer": "Não. Depende da condição clínica, do procedimento e de contraindicações."
+    }
+  ],
+  "questions": [
+    {
+      "id": "resposta-metabolica-ao-estresse-cirurgico:q001",
+      "stem": "Uma paciente está no primeiro dia após cirurgia abdominal eletiva. Está estável, sem contraindicação específica à alimentação, tem autorização do protocolo cirúrgico e relata perda de peso não planejada no último mês. A equipe quer reduzir o impacto do catabolismo e planejar a recuperação.\n\nQual estratégia é mais apropriada?",
+      "options": [
+        "Manter jejum por vários dias independentemente da evolução",
+        "Avaliar risco nutricional e retomar alimentação conforme segurança e tolerância",
+        "Adotar nutrição parenteral como primeira escolha em todos os casos",
+        "Esperar alta para perguntar sobre alimentação e perda de peso"
+      ],
+      "answer": 1,
+      "explanation": "A perda recente de peso pede avaliação de risco, e alimentação precoce com acompanhamento é apropriada quando tolerância e segurança permitem.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Uma paciente está no primeiro dia após cirurgia abdominal eletiva. Está estável, sem contraindicação específica à alimentação, tem autorização do protocolo cirúrgico e relata perda de peso não planejada no último mês. A equipe quer reduzir o impacto do catabolismo e planejar a recuperação.\n\nQual estratégia é mais apropriada?",
+        "options": [
+          "Manter jejum por vários dias independentemente da evolução",
+          "Avaliar risco nutricional e retomar alimentação conforme segurança e tolerância",
+          "Adotar nutrição parenteral como primeira escolha em todos os casos",
+          "Esperar alta para perguntar sobre alimentação e perda de peso"
+        ],
+        "answer": 1,
+        "why": [
+          "Jejum prolongado de rotina não é indicado quando a avaliação permite alimentação e pode dificultar a recuperação nutricional nessa fase.",
+          "A perda recente de peso pede avaliação de risco, e alimentação precoce com acompanhamento é apropriada quando tolerância e segurança permitem.",
+          "A via parenteral tem indicações específicas e não é a primeira estratégia universal quando a via oral está disponível e liberada.",
+          "Risco nutricional deve ser avaliado no perioperatório, não postergado para depois da alta quando já há sinal de ingestão ou peso comprometidos."
+        ],
+        "key": "Integre nutrição e mobilização à recuperação, sem prolongar jejum por hábito.",
+        "ref": "ESPEN — Diretriz de nutrição clínica em cirurgia, atualização de 2025",
+        "url": "https://doi.org/10.1016/j.clnu.2025.08.029",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese própria com leitura textual dirigida do acervo e confronto com referências oficiais. Nenhum enunciado ou imagem do acervo foi importado.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "ESPEN — Diretriz de nutrição clínica em cirurgia, atualização de 2025",
+        "url": "https://doi.org/10.1016/j.clnu.2025.08.029",
+        "scope": "Integração da nutrição, redução do jejum prolongado e individualização da alimentação no perioperatório."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Estratégia MED — Resposta Endócrino-Metabólica ao Trauma, livro digital",
+        "url": "https://drive.google.com/file/d/185wDeobK7JrDufA8Zh5cXoUmX3T8SDfV/view",
+        "scope": "Leitura dirigida à resposta fisiológica ao estresse cirúrgico e ao catabolismo, sem extrapolar esquemas terapêuticos da apostila. Arquivo no grupo “08. Resposta Endócrino-Metabólica ao Trauma” da coleção “Cirurgia - Extensivo”; não equivale à leitura integral da pasta.",
+        "driveFileId": "185wDeobK7JrDufA8Zh5cXoUmX3T8SDfV",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}

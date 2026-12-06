@@ -1,0 +1,138 @@
+{
+  "schemaVersion": 1,
+  "id": "acolhimento-e-classificacao-de-risco",
+  "legacyIndex": null,
+  "area": "Medicina Preventiva e APS",
+  "specialty": "Políticas de Saúde",
+  "title": "Acolhimento e classificação de risco",
+  "subtitle": "Escuta qualificada e prioridade por necessidade na PNH",
+  "summary": [
+    [
+      "Acolhimento não é um balcão isolado",
+      "Escutar, reconhecer necessidades e construir uma resposta adequada são responsabilidades no percurso assistencial. Isso não significa que toda queixa deva receber consulta imediata ou procedimento. A equipe pode orientar, encaminhar e pactuar retorno sem simplesmente dispensar a pessoa."
+    ],
+    [
+      "Classificação de risco organiza prioridade",
+      "Quando aplicável, ordem de chegada não deve prevalecer sobre necessidade clínica e vulnerabilidade. A classificação segue protocolo, não é diagnóstico definitivo e precisa de reavaliação se o quadro muda. Deixar de classificar como urgente não equivale a negar cuidado."
+    ],
+    [
+      "A orientação precisa ser compreensível",
+      "Informe o próximo passo, o motivo de eventual espera e o que fazer se houver piora. Preserve privacidade e acione a equipe pertinente quando necessário. A classificação ajuda o fluxo, mas não substitui escuta, responsabilidade pelo encaminhamento ou cuidado longitudinal."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Acolhimento não é um balcão isolado",
+      "html": "<p>Escutar, reconhecer necessidades e construir uma resposta adequada são responsabilidades no percurso assistencial. Isso não significa que toda queixa deva receber consulta imediata ou procedimento. A equipe pode orientar, encaminhar e pactuar retorno sem simplesmente dispensar a pessoa.</p>"
+    },
+    {
+      "title": "Classificação de risco organiza prioridade",
+      "html": "<p>Quando aplicável, ordem de chegada não deve prevalecer sobre necessidade clínica e vulnerabilidade. A classificação segue protocolo, não é diagnóstico definitivo e precisa de reavaliação se o quadro muda. Deixar de classificar como urgente não equivale a negar cuidado.</p>"
+    },
+    {
+      "title": "A orientação precisa ser compreensível",
+      "html": "<p>Informe o próximo passo, o motivo de eventual espera e o que fazer se houver piora. Preserve privacidade e acione a equipe pertinente quando necessário. A classificação ajuda o fluxo, mas não substitui escuta, responsabilidade pelo encaminhamento ou cuidado longitudinal.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "Ministério da Saúde — Acolhimento na Política Nacional de Humanização",
+      "url": "https://bvsms.saude.gov.br/acolhimento/"
+    },
+    {
+      "title": "Estratégia MED — Pacto pela Saúde e Políticas de Saúde, apostila",
+      "url": "https://drive.google.com/file/d/1M_xmtSPYJKuWaODoxg5Wda6G1ovDAYi3/view"
+    }
+  ],
+  "case": {
+    "title": "Piora durante a espera",
+    "presentation": "Pessoa inicialmente estável passa a apresentar sintomas mais preocupantes enquanto aguarda na unidade.",
+    "question": "Qual é a resposta adequada?",
+    "options": [
+      "Reavaliar o risco e reorganizar a prioridade",
+      "Manter a classificação original sem escuta",
+      "Atender somente por ordem de chegada",
+      "Pedir que volte outro dia sem avaliação"
+    ],
+    "answer": 0,
+    "explanation": "Classificação é dinâmica quando as condições da pessoa mudam.",
+    "reference": {
+      "title": "Ministério da Saúde — Acolhimento na Política Nacional de Humanização",
+      "url": "https://bvsms.saude.gov.br/acolhimento/"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "acolhimento-e-classificacao-de-risco:f001",
+      "question": "Acolhimento equivale a triagem para negar demanda?",
+      "answer": "Não. É uma diretriz de escuta e de resposta responsável às necessidades da pessoa."
+    },
+    {
+      "id": "acolhimento-e-classificacao-de-risco:f002",
+      "question": "Classificação de risco define diagnóstico definitivo?",
+      "answer": "Não. Organiza prioridade assistencial e pode precisar de reavaliação."
+    }
+  ],
+  "questions": [
+    {
+      "id": "acolhimento-e-classificacao-de-risco:q001",
+      "stem": "Em uma unidade, duas pessoas aguardam atendimento. A primeira chegou antes com demanda estável. A segunda chega depois com sintomas aparentemente mais urgentes. A equipe quer aplicar acolhimento segundo a Política Nacional de Humanização sem abandonar a orientação para quem precisará esperar.\n\nQual conduta é mais coerente?",
+      "options": [
+        "Atender por ordem de chegada ainda que a prioridade clínica seja diferente",
+        "Classificar a necessidade por protocolo, priorizar o maior risco e orientar as duas pessoas",
+        "Tornar a classificação um diagnóstico definitivo que não pode mudar",
+        "Dispensar a primeira pessoa sem orientar porque sua demanda não é urgente"
+      ],
+      "answer": 1,
+      "explanation": "O dispositivo organiza prioridade conforme avaliação de risco, enquanto acolhimento mantém escuta, informação e resposta para quem ainda aguarda.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Em uma unidade, duas pessoas aguardam atendimento. A primeira chegou antes com demanda estável. A segunda chega depois com sintomas aparentemente mais urgentes. A equipe quer aplicar acolhimento segundo a Política Nacional de Humanização sem abandonar a orientação para quem precisará esperar.\n\nQual conduta é mais coerente?",
+        "options": [
+          "Atender por ordem de chegada ainda que a prioridade clínica seja diferente",
+          "Classificar a necessidade por protocolo, priorizar o maior risco e orientar as duas pessoas",
+          "Tornar a classificação um diagnóstico definitivo que não pode mudar",
+          "Dispensar a primeira pessoa sem orientar porque sua demanda não é urgente"
+        ],
+        "answer": 1,
+        "why": [
+          "Ordem de chegada é insuficiente quando as necessidades são diferentes; o fluxo precisa permitir que quadros mais preocupantes sejam atendidos primeiro.",
+          "O dispositivo organiza prioridade conforme avaliação de risco, enquanto acolhimento mantém escuta, informação e resposta para quem ainda aguarda.",
+          "Classificação é uma avaliação de prioridade e pode mudar se o quadro se modificar, sem substituir avaliação diagnóstica mais completa.",
+          "Baixo risco pode justificar espera ou outro fluxo, mas não autoriza deixar a pessoa sem orientação ou resposta compatível com sua demanda."
+        ],
+        "key": "Acolha todos; priorize quem mais precisa e reavalie quando houver mudança.",
+        "ref": "Ministério da Saúde — Acolhimento na Política Nacional de Humanização",
+        "url": "https://bvsms.saude.gov.br/acolhimento/",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese própria com leitura textual dirigida do acervo e confronto com referências oficiais. Nenhum enunciado ou imagem do acervo foi importado.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "Ministério da Saúde — Acolhimento na Política Nacional de Humanização",
+        "url": "https://bvsms.saude.gov.br/acolhimento/",
+        "scope": "Conceito de acolhimento e função da classificação de risco na organização do acesso."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Estratégia MED — Pacto pela Saúde e Políticas de Saúde, apostila",
+        "url": "https://drive.google.com/file/d/1M_xmtSPYJKuWaODoxg5Wda6G1ovDAYi3/view",
+        "scope": "Leitura dirigida à PNH, acolhimento e prioridade de atendimento; a atualização foi conferida na fonte institucional. Arquivo no grupo “20 - Políticas de Saúde” da coleção “Medicina Preventiva”; não equivale à leitura integral da pasta.",
+        "driveFileId": "1M_xmtSPYJKuWaODoxg5Wda6G1ovDAYi3",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}

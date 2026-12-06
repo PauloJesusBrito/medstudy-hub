@@ -1,0 +1,138 @@
+{
+  "schemaVersion": 1,
+  "id": "pressao-elevada-e-emergencia-hipertensiva",
+  "legacyIndex": null,
+  "area": "Urgência e Emergência",
+  "specialty": "Emergências Cardiovasculares",
+  "title": "Pressão muito elevada: reconhecer emergência hipertensiva",
+  "subtitle": "Lesão aguda de órgão-alvo e interpretação clínica da pressão",
+  "summary": [
+    [
+      "Reconfirme a medida sem ignorar sinais de gravidade",
+      "Manguito adequado, posição e repetição após repouso podem evitar interpretação errada em pessoa estável. Dor, estresse, medicações e suspensão de tratamento podem contribuir. Se houver sinal de risco, não atrase o atendimento apenas para repetir uma medição."
+    ],
+    [
+      "Emergência é definida pelo dano agudo, não pelo valor isolado",
+      "Pressão muito elevada com lesão nova ou em progressão, como edema pulmonar agudo ou encefalopatia hipertensiva, muda o nível de cuidado. Sintomas orientam avaliação diagnóstica. Elevação sem dano agudo não se transforma em emergência apenas por cruzar um valor numérico."
+    ],
+    [
+      "Escolha intensidade e velocidade conforme a condição",
+      "Emergências requerem atendimento monitorado e protocolos específicos para o órgão afetado. Na ausência de lesão aguda, evite redução abrupta automática e organize reavaliação e seguimento. Gestação e outras condições especiais usam protocolos próprios."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Reconfirme a medida sem ignorar sinais de gravidade",
+      "html": "<p>Manguito adequado, posição e repetição após repouso podem evitar interpretação errada em pessoa estável. Dor, estresse, medicações e suspensão de tratamento podem contribuir. Se houver sinal de risco, não atrase o atendimento apenas para repetir uma medição.</p>"
+    },
+    {
+      "title": "Emergência é definida pelo dano agudo, não pelo valor isolado",
+      "html": "<p>Pressão muito elevada com lesão nova ou em progressão, como edema pulmonar agudo ou encefalopatia hipertensiva, muda o nível de cuidado. Sintomas orientam avaliação diagnóstica. Elevação sem dano agudo não se transforma em emergência apenas por cruzar um valor numérico.</p>"
+    },
+    {
+      "title": "Escolha intensidade e velocidade conforme a condição",
+      "html": "<p>Emergências requerem atendimento monitorado e protocolos específicos para o órgão afetado. Na ausência de lesão aguda, evite redução abrupta automática e organize reavaliação e seguimento. Gestação e outras condições especiais usam protocolos próprios.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "American Heart Association — Manejo da pressão arterial elevada no atendimento agudo",
+      "url": "https://professional.heart.org/en/science-news/management-of-elevated-blood-pressure-in-the-acute-care-setting/top-things-to-know"
+    },
+    {
+      "title": "Estratégia MED — HA secundária e crise hipertensiva, slides",
+      "url": "https://drive.google.com/file/d/11G8PsoglBohc1lRgC1hlbVEvtPSz-D2m/view"
+    }
+  ],
+  "case": {
+    "title": "Mesmo número, dois cenários",
+    "presentation": "Uma pessoa tem pressão muito elevada e edema pulmonar agudo; outra tem valor parecido, sem sintomas nem lesão após avaliação.",
+    "question": "O que explica a diferença de prioridade?",
+    "options": [
+      "Presença de lesão aguda de órgão-alvo",
+      "Número isolado, sempre equivalente",
+      "A presença de diagnóstico antigo de hipertensão",
+      "O horário da medição"
+    ],
+    "answer": 0,
+    "explanation": "O dano agudo muda a urgência e o local de tratamento.",
+    "reference": {
+      "title": "American Heart Association — Manejo da pressão arterial elevada no atendimento agudo",
+      "url": "https://professional.heart.org/en/science-news/management-of-elevated-blood-pressure-in-the-acute-care-setting/top-things-to-know"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "pressao-elevada-e-emergencia-hipertensiva:f001",
+      "question": "Valor muito elevado isolado define emergência hipertensiva?",
+      "answer": "Não. É preciso considerar lesão aguda de órgão-alvo no contexto."
+    },
+    {
+      "id": "pressao-elevada-e-emergencia-hipertensiva:f002",
+      "question": "Qual princípio vale na elevação sem lesão aguda?",
+      "answer": "Medir corretamente, avaliar causas e organizar manejo e seguimento sem redução abrupta automática."
+    }
+  ],
+  "questions": [
+    {
+      "id": "pressao-elevada-e-emergencia-hipertensiva:q001",
+      "stem": "Duas pessoas chegam ao pronto atendimento com valores semelhantes de pressão muito elevada. Uma tem dispneia importante e edema pulmonar agudo confirmado. A outra está estável, sem sintomas ou evidência de lesão aguda após avaliação. Não há gestação nem outra situação especial descrita.\n\nQual achado define a diferença para o manejo de emergência?",
+      "options": [
+        "Lesão aguda de órgão-alvo no primeiro quadro",
+        "O número da pressão por si só, igual nas duas pessoas",
+        "O fato de a segunda pessoa já ter hipertensão conhecida",
+        "A ausência de sintomas no segundo quadro tornar os casos equivalentes"
+      ],
+      "answer": 0,
+      "explanation": "Edema pulmonar agudo nesse contexto indica lesão aguda e necessidade de atendimento monitorado, diferentemente de elevação sem dano agudo.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Duas pessoas chegam ao pronto atendimento com valores semelhantes de pressão muito elevada. Uma tem dispneia importante e edema pulmonar agudo confirmado. A outra está estável, sem sintomas ou evidência de lesão aguda após avaliação. Não há gestação nem outra situação especial descrita.\n\nQual achado define a diferença para o manejo de emergência?",
+        "options": [
+          "Lesão aguda de órgão-alvo no primeiro quadro",
+          "O número da pressão por si só, igual nas duas pessoas",
+          "O fato de a segunda pessoa já ter hipertensão conhecida",
+          "A ausência de sintomas no segundo quadro tornar os casos equivalentes"
+        ],
+        "answer": 0,
+        "why": [
+          "Edema pulmonar agudo nesse contexto indica lesão aguda e necessidade de atendimento monitorado, diferentemente de elevação sem dano agudo.",
+          "O valor é importante, mas não basta para diagnosticar emergência hipertensiva sem caracterizar se existe lesão aguda associada naquele momento.",
+          "Hipertensão conhecida não esclarece se há complicação aguda atual e não torna o segundo quadro equivalente à lesão confirmada no primeiro.",
+          "Ausência de sintomas exige avaliação contextual, mas a falta de dano documentado no segundo cenário muda a escolha da via e intensidade."
+        ],
+        "key": "Trate a lesão aguda e seu contexto, não um número desligado do quadro.",
+        "ref": "American Heart Association — Manejo da pressão arterial elevada no atendimento agudo",
+        "url": "https://professional.heart.org/en/science-news/management-of-elevated-blood-pressure-in-the-acute-care-setting/top-things-to-know",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese própria com leitura textual dirigida do acervo e confronto com referências oficiais. Nenhum enunciado ou imagem do acervo foi importado.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "American Heart Association — Manejo da pressão arterial elevada no atendimento agudo",
+        "url": "https://professional.heart.org/en/science-news/management-of-elevated-blood-pressure-in-the-acute-care-setting/top-things-to-know",
+        "scope": "Diferenciação de pressão elevada sem lesão e emergência hipertensiva."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Estratégia MED — HA secundária e crise hipertensiva, slides",
+        "url": "https://drive.google.com/file/d/11G8PsoglBohc1lRgC1hlbVEvtPSz-D2m/view",
+        "scope": "Leitura da diferenciação pela presença de lesão aguda; esquemas do slide não foram importados. Arquivo no grupo “13 - HAS (Parte 3) Secundária e Crise Hipertensiva” da coleção “Cardiologia - Extensivo”; não equivale à leitura integral da pasta.",
+        "driveFileId": "11G8PsoglBohc1lRgC1hlbVEvtPSz-D2m",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}
