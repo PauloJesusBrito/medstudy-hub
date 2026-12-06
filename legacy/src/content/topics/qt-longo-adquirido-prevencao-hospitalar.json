@@ -1,0 +1,135 @@
+{
+  "schemaVersion": 1,
+  "id": "qt-longo-adquirido-prevencao-hospitalar",
+  "legacyIndex": null,
+  "area": "Clínica Médica",
+  "specialty": "Cardiologia",
+  "title": "QT longo adquirido: reconhecimento e prevenção no hospital",
+  "subtitle": "Confirmação do QTc, fatores reversíveis e risco de torsades de pointes",
+  "summary": [
+    [
+      "Confirme o achado antes de interpretar o risco",
+      "QT e frequência cardíaca estão relacionados, por isso se usa QT corrigido (QTc). Uma medida automática suspeita merece revisão do traçado, incluindo ritmo, frequência, final da onda T e largura do QRS. Mantenha método consistente ao comparar ECGs e peça ajuda se a morfologia dificultar a medida."
+    ],
+    [
+      "Procure fatores reversíveis em conjunto",
+      "Revise fármacos que prolongam QT, combinações e mudanças recentes, além de potássio e magnésio. Bradicardia, disfunção renal ou hepática e cardiopatia podem aumentar o risco. Em contexto compatível, QTc acima de 500 ms ou aumento de pelo menos 60 ms após início de fármaco de risco deve motivar reavaliação rápida."
+    ],
+    [
+      "Aja conforme risco e quadro clínico",
+      "A equipe pode suspender ou substituir fármacos implicados, corrigir alterações eletrolíticas e reforçar monitorização conforme gravidade. Síncope, instabilidade ou suspeita de arritmia exigem avaliação imediata; taquicardia ventricular polimórfica com QT longo pode ser torsades de pointes."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Confirme o achado antes de interpretar o risco",
+      "html": "<p>QT e frequência cardíaca estão relacionados, por isso se usa QT corrigido (QTc). Uma medida automática suspeita merece revisão do traçado, incluindo ritmo, frequência, final da onda T e largura do QRS. Mantenha método consistente ao comparar ECGs e peça ajuda se a morfologia dificultar a medida.</p>"
+    },
+    {
+      "title": "Procure fatores reversíveis em conjunto",
+      "html": "<p>Revise fármacos que prolongam QT, combinações e mudanças recentes, além de potássio e magnésio. Bradicardia, disfunção renal ou hepática e cardiopatia podem aumentar o risco. Em contexto compatível, QTc acima de 500 ms ou aumento de pelo menos 60 ms após início de fármaco de risco deve motivar reavaliação rápida.</p>"
+    },
+    {
+      "title": "Aja conforme risco e quadro clínico",
+      "html": "<p>A equipe pode suspender ou substituir fármacos implicados, corrigir alterações eletrolíticas e reforçar monitorização conforme gravidade. Síncope, instabilidade ou suspeita de arritmia exigem avaliação imediata; taquicardia ventricular polimórfica com QT longo pode ser torsades de pointes.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "AHA/ACCF — prevenção de torsades de pointes no hospital",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3057430/"
+    },
+    {
+      "title": "AHA — suporte avançado de vida no adulto",
+      "url": "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-advanced-life-support"
+    }
+  ],
+  "case": {
+    "title": "QTc novo prolongado após mudança de prescrição",
+    "presentation": "Pessoa internada desenvolve QTc confirmado acima de 500 ms, com hipocalemia e dois fármacos capazes de prolongar QT.",
+    "question": "Qual passo reduz risco evitável?",
+    "options": [
+      "Manter a prescrição e esperar sintomas",
+      "Rever fármacos, corrigir fatores reversíveis e monitorar conforme risco",
+      "Pedir apenas um ECG daqui a seis meses",
+      "Tratar todo QT longo como congênito"
+    ],
+    "answer": 1,
+    "explanation": "A combinação de QTc muito prolongado, hipocalemia e fármacos de risco requer reavaliação da prescrição, eletrólitos e monitorização.",
+    "reference": {
+      "title": "AHA/ACCF — prevenção de torsades de pointes no hospital",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3057430/"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "qt-longo-adquirido-prevencao-hospitalar:f001",
+      "question": "Um QTc automático sempre é confiável?",
+      "answer": "Não. Avalie o traçado e o método de correção, especialmente com QRS largo, ritmo irregular ou frequência extrema."
+    },
+    {
+      "id": "qt-longo-adquirido-prevencao-hospitalar:f002",
+      "question": "O que procurar no QT longo adquirido durante internação?",
+      "answer": "Fármacos e interações, distúrbios eletrolíticos, bradicardia e condições que elevam o risco."
+    }
+  ],
+  "questions": [
+    {
+      "id": "qt-longo-adquirido-prevencao-hospitalar:q001",
+      "stem": "Uma paciente de 68 anos está internada e começou dois medicamentos com potencial de prolongar QT. O ECG de base mostrava QTc de 440 ms. O novo traçado foi revisto e mostra QTc de 520 ms, com potássio reduzido. A paciente ainda não teve arritmia registrada.\n\nQual estratégia é mais apropriada agora?",
+      "options": [
+        "Manter tudo porque não houve arritmia",
+        "Rever e substituir fármacos implicados quando possível, corrigir fatores reversíveis e monitorar",
+        "Presumir diagnóstico de síndrome congênita e manter fatores adquiridos",
+        "Aguardar sintomas antes de repetir ECG e eletrólitos"
+      ],
+      "answer": 1,
+      "explanation": "Reduzir exposições evitáveis e corrigir alterações eletrolíticas são medidas preventivas; o grau de monitorização depende do contexto e da avaliação clínica.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Uma paciente de 68 anos está internada e começou dois medicamentos com potencial de prolongar QT. O ECG de base mostrava QTc de 440 ms. O novo traçado foi revisto e mostra QTc de 520 ms, com potássio reduzido. A paciente ainda não teve arritmia registrada.\n\nQual estratégia é mais apropriada agora?",
+        "options": [
+          "Manter tudo porque não houve arritmia",
+          "Rever e substituir fármacos implicados quando possível, corrigir fatores reversíveis e monitorar",
+          "Presumir diagnóstico de síndrome congênita e manter fatores adquiridos",
+          "Aguardar sintomas antes de repetir ECG e eletrólitos"
+        ],
+        "answer": 1,
+        "why": [
+          "A ausência de arritmia não elimina o risco quando há QTc superior a 500 ms, mudança relevante e hipocalemia concomitante.",
+          "Reduzir exposições evitáveis e corrigir alterações eletrolíticas são medidas preventivas; o grau de monitorização depende do contexto e da avaliação clínica.",
+          "A mudança temporal sugere contribuição adquirida e não autoriza ignorá-la mesmo quando houver necessidade de avaliar predisposição individual mais tarde.",
+          "A prevenção depende de reconhecer condições de risco antes dos sintomas, não apenas após um episódio potencialmente grave de arritmia."
+        ],
+        "key": "QT longo adquirido pede busca ativa e correção de fatores modificáveis.",
+        "ref": "AHA/ACCF — prevenção de torsades de pointes no hospital",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3057430/",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "A apostila e o resumo do grupo têm marcas explícitas de republicação não autorizada; não foram usados como fontes. O texto segue as referências oficiais.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": false,
+    "externalReview": [
+      {
+        "title": "AHA/ACCF — prevenção de torsades de pointes no hospital",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3057430/",
+        "scope": "Fatores de risco, QTc muito prolongado, correção de causas modificáveis e necessidade de monitorização."
+      },
+      {
+        "title": "AHA — suporte avançado de vida no adulto",
+        "url": "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-advanced-life-support",
+        "scope": "Distinção da taquicardia ventricular polimórfica e reconhecimento da torsades associada a QT prolongado."
+      }
+    ],
+    "sourceCoverage": []
+  }
+}

@@ -330,7 +330,12 @@
     "tosse-cronica-no-adulto-avaliacao-inicial",
     "dlco-baixa-interpretacao",
     "apneia-obstrutiva-do-sono-no-adulto-testagem",
-    "constipacao-cronica-no-adulto-investigacao"
+    "constipacao-cronica-no-adulto-investigacao",
+    "avaliacao-cardiovascular-antes-cirurgia-nao-cardiaca",
+    "neoplasia-mucinosa-apendicular-baixo-grau",
+    "cancer-pulmao-pequenas-celulas-estadiamento",
+    "qt-longo-adquirido-prevencao-hospitalar",
+    "endometrite-puerperal-reconhecimento"
   ],
   "areas": [
     [
