@@ -1,0 +1,138 @@
+{
+  "schemaVersion": 1,
+  "id": "litio-monitoramento-seguro",
+  "legacyIndex": null,
+  "area": "Psiquiatria",
+  "specialty": "Psicofarmacologia",
+  "title": "Lítio: monitoramento seguro no transtorno bipolar",
+  "subtitle": "Função renal e tireoidiana, interações e cuidados no seguimento",
+  "summary": [
+    [
+      "Planeje o acompanhamento desde o início",
+      "Função renal, eletrólitos incluindo cálcio, função tireoidiana e circunstâncias clínicas orientam a avaliação inicial. Combine seguimento entre as equipes e explique por que a coleta precisa respeitar o horário orientado. Interprete litemia conforme fase de tratamento e alvo individualizado."
+    ],
+    [
+      "Reveja condições que podem alterar a segurança",
+      "Mudanças na função renal, desidratação ou medicamentos como alguns anti-inflamatórios podem elevar risco de toxicidade. Oriente a pessoa a comunicar mudanças e procurar avaliação em caso de vômitos persistentes, tremor importante, dificuldade de marcha ou confusão. Não ajuste o esquema com base em uma informação isolada."
+    ],
+    [
+      "Bem-estar clínico não elimina a monitorização",
+      "Repita os exames de acordo com fase, estabilidade, risco e alterações. Verifique efeitos adversos e interação com outras doenças. Se houver suspeita de toxicidade ou mudança clínica importante, organize avaliação oportuna em vez de aguardar só a coleta programada."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Planeje o acompanhamento desde o início",
+      "html": "<p>Função renal, eletrólitos incluindo cálcio, função tireoidiana e circunstâncias clínicas orientam a avaliação inicial. Combine seguimento entre as equipes e explique por que a coleta precisa respeitar o horário orientado. Interprete litemia conforme fase de tratamento e alvo individualizado.</p>"
+    },
+    {
+      "title": "Reveja condições que podem alterar a segurança",
+      "html": "<p>Mudanças na função renal, desidratação ou medicamentos como alguns anti-inflamatórios podem elevar risco de toxicidade. Oriente a pessoa a comunicar mudanças e procurar avaliação em caso de vômitos persistentes, tremor importante, dificuldade de marcha ou confusão. Não ajuste o esquema com base em uma informação isolada.</p>"
+    },
+    {
+      "title": "Bem-estar clínico não elimina a monitorização",
+      "html": "<p>Repita os exames de acordo com fase, estabilidade, risco e alterações. Verifique efeitos adversos e interação com outras doenças. Se houver suspeita de toxicidade ou mudança clínica importante, organize avaliação oportuna em vez de aguardar só a coleta programada.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "NICE — Bipolar disorder: assessment and management, CG185",
+      "url": "https://www.nice.org.uk/guidance/cg185/chapter/recommendations"
+    },
+    {
+      "title": "Estratégia MED — Psicofarmacologia, livro digital",
+      "url": "https://drive.google.com/file/d/1suLfOmBYcjKfAbvbypbFJpfetoYk1a8z/view"
+    }
+  ],
+  "case": {
+    "title": "Pedido de tomar anti-inflamatório",
+    "presentation": "Pessoa estável em tratamento com lítio quer começar anti-inflamatório por conta própria.",
+    "question": "Que orientação protege a segurança?",
+    "options": [
+      "Revisar a interação com a equipe antes de usar",
+      "Liberar qualquer anti-inflamatório sem revisão",
+      "Dispensar litemia se estiver bem",
+      "Ajustar lítio sem orientação durante o uso"
+    ],
+    "answer": 0,
+    "explanation": "Medicamentos novos podem alterar a segurança do tratamento e demandam avaliação.",
+    "reference": {
+      "title": "NICE — Bipolar disorder: assessment and management, CG185",
+      "url": "https://www.nice.org.uk/guidance/cg185/chapter/recommendations"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "litio-monitoramento-seguro:f001",
+      "question": "Quais órgãos têm função acompanhada durante uso de lítio?",
+      "answer": "Rins e tireoide; eletrólitos, cálcio e litemia também integram a avaliação."
+    },
+    {
+      "id": "litio-monitoramento-seguro:f002",
+      "question": "O que fazer diante de confusão ou alteração da marcha nova?",
+      "answer": "Buscar avaliação oportuna para possível toxicidade ou outra causa, sem esperar acompanhamento eletivo."
+    }
+  ],
+  "questions": [
+    {
+      "id": "litio-monitoramento-seguro:q001",
+      "stem": "Uma pessoa com transtorno bipolar está bem há vários meses com lítio. Pretende iniciar um anti-inflamatório por conta própria para dor no joelho. Não há sintomas de toxicidade na consulta e a equipe revisa seu seguimento, incluindo exames de função renal e tireoidiana.\n\nQual abordagem é mais segura?",
+      "options": [
+        "Revisar a possível interação antes do uso e manter monitoramento clínico e laboratorial",
+        "Liberar o anti-inflamatório e suspender litemia enquanto o humor estiver estável",
+        "Reduzir o lítio por conta própria em dias de uso, sem avaliação",
+        "Monitorar apenas os sintomas do humor, sem verificar função renal"
+      ],
+      "answer": 0,
+      "explanation": "Alguns anti-inflamatórios podem interagir com lítio; avaliação prévia e monitoramento ajudam a reduzir risco mesmo quando o humor está estável.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Uma pessoa com transtorno bipolar está bem há vários meses com lítio. Pretende iniciar um anti-inflamatório por conta própria para dor no joelho. Não há sintomas de toxicidade na consulta e a equipe revisa seu seguimento, incluindo exames de função renal e tireoidiana.\n\nQual abordagem é mais segura?",
+        "options": [
+          "Revisar a possível interação antes do uso e manter monitoramento clínico e laboratorial",
+          "Liberar o anti-inflamatório e suspender litemia enquanto o humor estiver estável",
+          "Reduzir o lítio por conta própria em dias de uso, sem avaliação",
+          "Monitorar apenas os sintomas do humor, sem verificar função renal"
+        ],
+        "answer": 0,
+        "why": [
+          "Alguns anti-inflamatórios podem interagir com lítio; avaliação prévia e monitoramento ajudam a reduzir risco mesmo quando o humor está estável.",
+          "Estabilidade do humor não elimina o risco de interação ou toxicidade e não torna desnecessário o seguimento laboratorial recomendado durante tratamento.",
+          "Ajustes não supervisionados podem comprometer segurança e eficácia; o plano deve considerar o medicamento cogitado e os parâmetros clínicos necessários.",
+          "Função renal é relevante para a segurança do lítio e precisa ser verificada, além de sintomas, litemia e outros elementos clínicos."
+        ],
+        "key": "Mantenha monitoramento mesmo no paciente estável e revise mudanças de medicação.",
+        "ref": "NICE — Bipolar disorder: assessment and management, CG185",
+        "url": "https://www.nice.org.uk/guidance/cg185/chapter/recommendations",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese própria com leitura textual dirigida do acervo e confronto com referências oficiais. Nenhum enunciado ou imagem do acervo foi importado.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "NICE — Bipolar disorder: assessment and management, CG185",
+        "url": "https://www.nice.org.uk/guidance/cg185/chapter/recommendations",
+        "scope": "Avaliação antes do início, seguimento clínico-laboratorial e interações."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Estratégia MED — Psicofarmacologia, livro digital",
+        "url": "https://drive.google.com/file/d/1suLfOmBYcjKfAbvbypbFJpfetoYk1a8z/view",
+        "scope": "Leitura dirigida a monitoramento do lítio; periodicidade e parâmetros foram conferidos na diretriz. Arquivo no grupo “9. Psicofarmacologia” da coleção “Psiquiatria - Extensivo”; não equivale à leitura integral da pasta.",
+        "driveFileId": "1suLfOmBYcjKfAbvbypbFJpfetoYk1a8z",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}

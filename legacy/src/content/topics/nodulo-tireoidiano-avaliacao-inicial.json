@@ -1,0 +1,138 @@
+{
+  "schemaVersion": 1,
+  "id": "nodulo-tireoidiano-avaliacao-inicial",
+  "legacyIndex": null,
+  "area": "Clínica Médica",
+  "specialty": "Endocrinologia",
+  "title": "Nódulo tireoidiano: avaliação inicial",
+  "subtitle": "Contexto clínico, TSH, ultrassom e indicação de punção",
+  "summary": [
+    [
+      "A avaliação combina história, exame e função",
+      "Investigue sintomas compressivos, história de exposição relevante, antecedentes familiares e alterações de voz. Dosagem de TSH integra a avaliação inicial. Se vier baixa, teste funcional adicional pode mudar a interpretação do nódulo e deve ser decidido conforme contexto."
+    ],
+    [
+      "Ultrassom orienta a necessidade de punção",
+      "Características do nódulo, tamanho e avaliação de linfonodos cervicais devem ser descritos de forma padronizada. A indicação de punção depende da combinação entre risco, dimensão, achados associados e preferências. Não faça punção de todo nódulo por ser palpável."
+    ],
+    [
+      "Seguimento também é uma decisão",
+      "Nódulos que não atingem indicação de punção podem ter seguimento conforme risco. Crescimento, achados novos e sintomas compressivos mudam a avaliação. Não combine limites de diferentes sistemas de classificação sem verificar qual foi utilizado no laudo."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "A avaliação combina história, exame e função",
+      "html": "<p>Investigue sintomas compressivos, história de exposição relevante, antecedentes familiares e alterações de voz. Dosagem de TSH integra a avaliação inicial. Se vier baixa, teste funcional adicional pode mudar a interpretação do nódulo e deve ser decidido conforme contexto.</p>"
+    },
+    {
+      "title": "Ultrassom orienta a necessidade de punção",
+      "html": "<p>Características do nódulo, tamanho e avaliação de linfonodos cervicais devem ser descritos de forma padronizada. A indicação de punção depende da combinação entre risco, dimensão, achados associados e preferências. Não faça punção de todo nódulo por ser palpável.</p>"
+    },
+    {
+      "title": "Seguimento também é uma decisão",
+      "html": "<p>Nódulos que não atingem indicação de punção podem ter seguimento conforme risco. Crescimento, achados novos e sintomas compressivos mudam a avaliação. Não combine limites de diferentes sistemas de classificação sem verificar qual foi utilizado no laudo.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "European Thyroid Association — Diretriz de manejo dos nódulos tireoidianos, 2023",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10448590/"
+    },
+    {
+      "title": "Estratégia MED — Manejo dos nódulos de tireoide, livro digital",
+      "url": "https://drive.google.com/file/d/1mTsvvDdku0TfGH6MUO_DjfXgostybxW9/view"
+    }
+  ],
+  "case": {
+    "title": "Incidentaloma pequeno e sem sintomas",
+    "presentation": "Um adulto consulta por nódulo descoberto em imagem, sem sintomas compressivos ou fatores de risco evidentes.",
+    "question": "O que orienta a decisão de punção?",
+    "options": [
+      "TSH, características ultrassonográficas e tamanho, integrados ao contexto",
+      "Palpabilidade isolada",
+      "Punção de todos os nódulos",
+      "Somente hemograma"
+    ],
+    "answer": 0,
+    "explanation": "A decisão depende do risco identificado, não apenas da presença de uma alteração nodular.",
+    "reference": {
+      "title": "European Thyroid Association — Diretriz de manejo dos nódulos tireoidianos, 2023",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10448590/"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "nodulo-tireoidiano-avaliacao-inicial:f001",
+      "question": "O TSH faz parte da avaliação inicial de um nódulo?",
+      "answer": "Sim. TSH baixo pode justificar investigação funcional antes de definir a abordagem."
+    },
+    {
+      "id": "nodulo-tireoidiano-avaliacao-inicial:f002",
+      "question": "Nódulos de mesmo tamanho sempre recebem a mesma conduta?",
+      "answer": "Não. Padrão ultrassonográfico, linfonodos e contexto podem mudar a decisão."
+    }
+  ],
+  "questions": [
+    {
+      "id": "nodulo-tireoidiano-avaliacao-inicial:q001",
+      "stem": "Uma mulher de 42 anos tem nódulo tireoidiano identificado em imagem feita por outra indicação. Está sem sintomas compressivos, e o laudo não descreve características suficientes para estimar risco. A equipe quer definir se há indicação de punção sem medicalizar todos os nódulos incidentais.\n\nQual estratégia inicial é apropriada?",
+      "options": [
+        "Puncionar imediatamente todos os nódulos, sem avaliar função ou ultrassom",
+        "Solicitar TSH e ultrassom cervical adequado e combinar achados para decidir sobre punção",
+        "Prescrever tratamento para suprimir TSH antes de classificar o nódulo",
+        "Descartar avaliação porque o nódulo não foi o motivo original do exame"
+      ],
+      "answer": 1,
+      "explanation": "O TSH ajuda a caracterizar função, e o ultrassom permite estimar risco e dimensões para definir quais nódulos se beneficiam de punção.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Uma mulher de 42 anos tem nódulo tireoidiano identificado em imagem feita por outra indicação. Está sem sintomas compressivos, e o laudo não descreve características suficientes para estimar risco. A equipe quer definir se há indicação de punção sem medicalizar todos os nódulos incidentais.\n\nQual estratégia inicial é apropriada?",
+        "options": [
+          "Puncionar imediatamente todos os nódulos, sem avaliar função ou ultrassom",
+          "Solicitar TSH e ultrassom cervical adequado e combinar achados para decidir sobre punção",
+          "Prescrever tratamento para suprimir TSH antes de classificar o nódulo",
+          "Descartar avaliação porque o nódulo não foi o motivo original do exame"
+        ],
+        "answer": 1,
+        "why": [
+          "Punção universal desconsidera diferenças de risco e pode expor pessoas com nódulos de baixo risco a procedimentos que não acrescentam benefício.",
+          "O TSH ajuda a caracterizar função, e o ultrassom permite estimar risco e dimensões para definir quais nódulos se beneficiam de punção.",
+          "Suprimir TSH não substitui investigação diagnóstica e não é uma etapa obrigatória para avaliar um nódulo tireoidiano descoberto incidentalmente.",
+          "Descoberta incidental não confirma gravidade, mas também não exclui a necessidade de estratificação proporcional ao achado e ao contexto clínico."
+        ],
+        "key": "A indicação de punção vem da estratificação, não apenas da descoberta do nódulo.",
+        "ref": "European Thyroid Association — Diretriz de manejo dos nódulos tireoidianos, 2023",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10448590/",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese própria com leitura textual dirigida do acervo e confronto com referências oficiais. Nenhum enunciado ou imagem do acervo foi importado.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "European Thyroid Association — Diretriz de manejo dos nódulos tireoidianos, 2023",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10448590/",
+        "scope": "Estratificação inicial, avaliação funcional e decisão compartilhada sobre punção."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Estratégia MED — Manejo dos nódulos de tireoide, livro digital",
+        "url": "https://drive.google.com/file/d/1mTsvvDdku0TfGH6MUO_DjfXgostybxW9/view",
+        "scope": "Leitura dirigida à seleção de nódulos para avaliação citológica, sem abranger conduta cirúrgica. Arquivo no grupo “6 - Cirurgia de Cabeça e Pescoço - Manejo dos Nódulos de Tireoide, Câncer de Tireoide e Tireoidectomia” da coleção “Otorrinolaringologia e Cirurgia de Cabeça e Pescoço 👂”; não equivale à leitura integral da pasta.",
+        "driveFileId": "1mTsvvDdku0TfGH6MUO_DjfXgostybxW9",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}

@@ -1,0 +1,147 @@
+{
+  "schemaVersion": 1,
+  "id": "sifilis-congenita-avaliacao-do-recem-nascido",
+  "legacyIndex": null,
+  "area": "Pediatria",
+  "specialty": "Neonatologia",
+  "title": "Recém-nascido exposto à sífilis",
+  "subtitle": "Testagem, documentação materna e interpretação conjunta",
+  "summary": [
+    [
+      "O aspecto normal do bebê não encerra a avaliação",
+      "Na avaliação inicial, reúna dados sobre diagnóstico e adequação do tratamento materno e examine o recém-nascido. Parte das crianças expostas pode estar assintomática ao nascimento. A ausência de manifestações não basta para decidir investigação, tratamento ou seguimento."
+    ],
+    [
+      "Prefira amostras de sangue periférico comparáveis",
+      "O teste não treponêmico do recém-nascido é colhido em sangue periférico, não no cordão. Compare o resultado com o teste da mãe, de preferência do mesmo método e em momento semelhante. Títulos iguais ou menores no bebê não descartam infecção por si sós."
+    ],
+    [
+      "Não desvincule a alta do plano de cuidado",
+      "Interprete testagem junto a exame clínico e histórico materno, e use o fluxo do Ministério da Saúde para indicar exames, tratamento e vigilância conforme classificação. Planeje retorno e seguimento sorológico quando indicado, com orientações claras à família."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "O aspecto normal do bebê não encerra a avaliação",
+      "html": "<p>Na avaliação inicial, reúna dados sobre diagnóstico e adequação do tratamento materno e examine o recém-nascido. Parte das crianças expostas pode estar assintomática ao nascimento. A ausência de manifestações não basta para decidir investigação, tratamento ou seguimento.</p>"
+    },
+    {
+      "title": "Prefira amostras de sangue periférico comparáveis",
+      "html": "<p>O teste não treponêmico do recém-nascido é colhido em sangue periférico, não no cordão. Compare o resultado com o teste da mãe, de preferência do mesmo método e em momento semelhante. Títulos iguais ou menores no bebê não descartam infecção por si sós.</p>"
+    },
+    {
+      "title": "Não desvincule a alta do plano de cuidado",
+      "html": "<p>Interprete testagem junto a exame clínico e histórico materno, e use o fluxo do Ministério da Saúde para indicar exames, tratamento e vigilância conforme classificação. Planeje retorno e seguimento sorológico quando indicado, com orientações claras à família.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "Ministério da Saúde — PCDT de Prevenção da Transmissão Vertical de HIV, Sífilis e Hepatites Virais",
+      "url": "https://www.gov.br/saude/pt-br/assuntos/pcdt/p/prevencao-da-transmissao-vertical-do-hiv-sifilis-e-hepatites-virais/view"
+    },
+    {
+      "title": "Ministério da Saúde — Sífilis congênita",
+      "url": "https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/s/sifilis/congenita"
+    },
+    {
+      "title": "Estratégia MED — Sífilis na gestação e sífilis congênita, livro digital",
+      "url": "https://drive.google.com/file/d/1JhrXRUvazTxVZEg_EjlErihHV9BOts4M/view"
+    }
+  ],
+  "case": {
+    "title": "Bebê sem sintomas com antecedente materno",
+    "presentation": "Um recém-nascido está bem e há diagnóstico documentado de sífilis durante a gestação.",
+    "question": "Qual medida inicial faz parte da avaliação?",
+    "options": [
+      "Teste não treponêmico em sangue periférico com comparação ao materno",
+      "Apenas observar pela ausência de sintomas",
+      "Colher exclusivamente sangue de cordão",
+      "Usar título do bebê sem olhar o tratamento materno"
+    ],
+    "answer": 0,
+    "explanation": "A avaliação combina amostra apropriada, comparação e história clínica.",
+    "reference": {
+      "title": "Ministério da Saúde — PCDT de Prevenção da Transmissão Vertical de HIV, Sífilis e Hepatites Virais",
+      "url": "https://www.gov.br/saude/pt-br/assuntos/pcdt/p/prevencao-da-transmissao-vertical-do-hiv-sifilis-e-hepatites-virais/view"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "sifilis-congenita-avaliacao-do-recem-nascido:f001",
+      "question": "O sangue de cordão é a amostra recomendada para a testagem do bebê?",
+      "answer": "Não. Use sangue periférico do recém-nascido, conforme o protocolo."
+    },
+    {
+      "id": "sifilis-congenita-avaliacao-do-recem-nascido:f002",
+      "question": "Um título neonatal igual ao materno exclui sífilis congênita?",
+      "answer": "Não. O resultado deve ser interpretado com tratamento materno e exame do recém-nascido."
+    }
+  ],
+  "questions": [
+    {
+      "id": "sifilis-congenita-avaliacao-do-recem-nascido:q001",
+      "stem": "Um recém-nascido a termo está sem manifestações clínicas no exame inicial. Há diagnóstico de sífilis durante a gestação e informações sobre tratamento materno estão sendo reunidas. Antes da alta, a equipe precisa escolher a amostra e o modo de interpretar a testagem para definir o fluxo neonatal.\n\nQual estratégia é a mais apropriada?",
+      "options": [
+        "Colher sangue periférico do recém-nascido para teste não treponêmico e comparar com o materno no contexto clínico",
+        "Usar sangue de cordão como amostra recomendada e ignorar o título materno",
+        "Dispensar análise laboratorial porque a criança está assintomática",
+        "Considerar título igual ao materno como exclusão automática de infecção"
+      ],
+      "answer": 0,
+      "explanation": "Sangue periférico neonatal e teste materno comparável ajudam a classificar o risco, em conjunto com exame e documentação de tratamento materno.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Um recém-nascido a termo está sem manifestações clínicas no exame inicial. Há diagnóstico de sífilis durante a gestação e informações sobre tratamento materno estão sendo reunidas. Antes da alta, a equipe precisa escolher a amostra e o modo de interpretar a testagem para definir o fluxo neonatal.\n\nQual estratégia é a mais apropriada?",
+        "options": [
+          "Colher sangue periférico do recém-nascido para teste não treponêmico e comparar com o materno no contexto clínico",
+          "Usar sangue de cordão como amostra recomendada e ignorar o título materno",
+          "Dispensar análise laboratorial porque a criança está assintomática",
+          "Considerar título igual ao materno como exclusão automática de infecção"
+        ],
+        "answer": 0,
+        "why": [
+          "Sangue periférico neonatal e teste materno comparável ajudam a classificar o risco, em conjunto com exame e documentação de tratamento materno.",
+          "Sangue de cordão não é a amostra indicada e abandonar a comparação materna compromete a interpretação apropriada do resultado neonatal.",
+          "Crianças expostas podem não ter sinais ao nascimento, por isso o exame normal não substitui testagem e classificação pelo protocolo oficial.",
+          "Título igual ao materno não exclui infecção isoladamente e deve ser avaliado com contexto clínico e adequação do tratamento na gestação."
+        ],
+        "key": "Não descarte exposição por aparência normal ou por um título visto isoladamente.",
+        "ref": "Ministério da Saúde — PCDT de Prevenção da Transmissão Vertical de HIV, Sífilis e Hepatites Virais",
+        "url": "https://www.gov.br/saude/pt-br/assuntos/pcdt/p/prevencao-da-transmissao-vertical-do-hiv-sifilis-e-hepatites-virais/view",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese própria com leitura textual dirigida do acervo e confronto com referências oficiais. Nenhum enunciado ou imagem do acervo foi importado.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "Ministério da Saúde — PCDT de Prevenção da Transmissão Vertical de HIV, Sífilis e Hepatites Virais",
+        "url": "https://www.gov.br/saude/pt-br/assuntos/pcdt/p/prevencao-da-transmissao-vertical-do-hiv-sifilis-e-hepatites-virais/view",
+        "scope": "Avaliação inicial e seguimento da criança exposta."
+      },
+      {
+        "title": "Ministério da Saúde — Sífilis congênita",
+        "url": "https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/s/sifilis/congenita",
+        "scope": "Manifestações, avaliação por risco e cuidado oportuno."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Estratégia MED — Sífilis na gestação e sífilis congênita, livro digital",
+        "url": "https://drive.google.com/file/d/1JhrXRUvazTxVZEg_EjlErihHV9BOts4M/view",
+        "scope": "Leitura específica sobre testagem e seguimento neonatal; não replica o capítulo anterior sobre a gestante. Arquivo no grupo “08. Sífilis na Gestação e Sífilis Congênitas” da coleção “Obstetrícia - Extensivo 25 (1)”; não equivale à leitura integral da pasta.",
+        "driveFileId": "1JhrXRUvazTxVZEg_EjlErihHV9BOts4M",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}
