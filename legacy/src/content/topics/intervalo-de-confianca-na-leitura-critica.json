@@ -1,0 +1,138 @@
+{
+  "schemaVersion": 1,
+  "id": "intervalo-de-confianca-na-leitura-critica",
+  "legacyIndex": null,
+  "area": "Medicina Preventiva e APS",
+  "specialty": "Epidemiologia",
+  "title": "Intervalo de confiança na leitura crítica",
+  "subtitle": "Precisão, pressupostos e diferença entre estimativa e decisão",
+  "summary": [
+    [
+      "Uma estimativa pontual não mostra sua incerteza",
+      "Intervalo de confiança apresenta uma faixa calculada a partir dos dados e do modelo. Nas mesmas condições, faixa mais estreita indica maior precisão da estimativa, não valida automaticamente o desenho. Viés de seleção ou de medida pode persistir mesmo em amostra grande."
+    ],
+    [
+      "O nível de 95% descreve o método repetido",
+      "Sob os pressupostos, aplicar repetidamente o mesmo procedimento a novas amostras geraria intervalos que cobrem o parâmetro verdadeiro cerca de 95% das vezes. Para um intervalo já calculado, essa interpretação não é uma probabilidade frequencista atribuída ao parâmetro fixo."
+    ],
+    [
+      "Leia o intervalo em termos clínicos",
+      "Em uma comparação, verifique quais valores são compatíveis com os dados, inclusive valores sem efeito e diferenças clinicamente relevantes. Um intervalo amplo pode permitir interpretações distintas. Resultado impreciso não prova ausência de efeito, e efeito estatisticamente detectável pode ser clinicamente pequeno."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Uma estimativa pontual não mostra sua incerteza",
+      "html": "<p>Intervalo de confiança apresenta uma faixa calculada a partir dos dados e do modelo. Nas mesmas condições, faixa mais estreita indica maior precisão da estimativa, não valida automaticamente o desenho. Viés de seleção ou de medida pode persistir mesmo em amostra grande.</p>"
+    },
+    {
+      "title": "O nível de 95% descreve o método repetido",
+      "html": "<p>Sob os pressupostos, aplicar repetidamente o mesmo procedimento a novas amostras geraria intervalos que cobrem o parâmetro verdadeiro cerca de 95% das vezes. Para um intervalo já calculado, essa interpretação não é uma probabilidade frequencista atribuída ao parâmetro fixo.</p>"
+    },
+    {
+      "title": "Leia o intervalo em termos clínicos",
+      "html": "<p>Em uma comparação, verifique quais valores são compatíveis com os dados, inclusive valores sem efeito e diferenças clinicamente relevantes. Um intervalo amplo pode permitir interpretações distintas. Resultado impreciso não prova ausência de efeito, e efeito estatisticamente detectável pode ser clinicamente pequeno.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "NIST e SEMATECH — Engineering Statistics Handbook, limites de confiança para a média",
+      "url": "https://www.itl.nist.gov/div898/handbook/eda/section3/eda352.htm"
+    },
+    {
+      "title": "Estratégia MED — Estatística Médica, slides",
+      "url": "https://drive.google.com/file/d/1-mpdvwDKV2UY6TR6GYzucP_TZwQPuqYn/view"
+    }
+  ],
+  "case": {
+    "title": "Estimativas médias iguais",
+    "presentation": "Dois estudos estimam a mesma média, mas um tem intervalo muito mais amplo, com método e pressupostos comparáveis.",
+    "question": "O que a amplitude sugere?",
+    "options": [
+      "Menor precisão naquele estudo",
+      "Maior validade causal garantida",
+      "Prova de erro no artigo",
+      "Efeito maior por definição"
+    ],
+    "answer": 0,
+    "explanation": "A amplitude informa a incerteza, não prova viés ou validade.",
+    "reference": {
+      "title": "NIST e SEMATECH — Engineering Statistics Handbook, limites de confiança para a média",
+      "url": "https://www.itl.nist.gov/div898/handbook/eda/section3/eda352.htm"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "intervalo-de-confianca-na-leitura-critica:f001",
+      "question": "Intervalo estreito exclui viés?",
+      "answer": "Não. Precisão e validade são propriedades distintas."
+    },
+    {
+      "id": "intervalo-de-confianca-na-leitura-critica:f002",
+      "question": "Como interpretar 95% no método frequencista?",
+      "answer": "Como frequência de cobertura em repetição do procedimento, sob seus pressupostos."
+    }
+  ],
+  "questions": [
+    {
+      "id": "intervalo-de-confianca-na-leitura-critica:q001",
+      "stem": "Dois estudos reportam a mesma diferença média entre grupos na duração de sintomas. Um produz intervalo de confiança estreito, enquanto o outro produz intervalo bem mais amplo, com nível de confiança equivalente. Uma estudante quer interpretar a diferença entre as amplitudes sem fazer declarações indevidas de causalidade.\n\nQual interpretação é mais apropriada?",
+      "options": [
+        "O intervalo mais estreito indica estimativa mais precisa, não ausência garantida de viés",
+        "O intervalo mais estreito prova que não houve confusão",
+        "O intervalo mais amplo significa que o efeito verdadeiro é maior",
+        "Intervalos iguais em nível de confiança provam que os estudos têm a mesma precisão"
+      ],
+      "answer": 0,
+      "explanation": "Com cálculos comparáveis, menor amplitude aponta para menor incerteza amostral, mas vieses de seleção ou medida ainda podem estar presentes.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Dois estudos reportam a mesma diferença média entre grupos na duração de sintomas. Um produz intervalo de confiança estreito, enquanto o outro produz intervalo bem mais amplo, com nível de confiança equivalente. Uma estudante quer interpretar a diferença entre as amplitudes sem fazer declarações indevidas de causalidade.\n\nQual interpretação é mais apropriada?",
+        "options": [
+          "O intervalo mais estreito indica estimativa mais precisa, não ausência garantida de viés",
+          "O intervalo mais estreito prova que não houve confusão",
+          "O intervalo mais amplo significa que o efeito verdadeiro é maior",
+          "Intervalos iguais em nível de confiança provam que os estudos têm a mesma precisão"
+        ],
+        "answer": 0,
+        "why": [
+          "Com cálculos comparáveis, menor amplitude aponta para menor incerteza amostral, mas vieses de seleção ou medida ainda podem estar presentes.",
+          "Confusão é questão de validade na comparação e não pode ser excluída apenas pela precisão ou amplitude da estimativa calculada.",
+          "A amplitude informa valores compatíveis e grau de precisão, não determina que o efeito real tenha magnitude maior em um estudo.",
+          "O nível de confiança pode ser idêntico e a precisão diferente por variação, tamanho amostral e outros elementos relevantes do desenho."
+        ],
+        "key": "Separe precisão, magnitude do efeito e validade do estudo.",
+        "ref": "NIST e SEMATECH — Engineering Statistics Handbook, limites de confiança para a média",
+        "url": "https://www.itl.nist.gov/div898/handbook/eda/section3/eda352.htm",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese própria com leitura textual dirigida do acervo e confronto com referências oficiais. Nenhum enunciado ou imagem do acervo foi importado.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "NIST e SEMATECH — Engineering Statistics Handbook, limites de confiança para a média",
+        "url": "https://www.itl.nist.gov/div898/handbook/eda/section3/eda352.htm",
+        "scope": "Interpretação frequencista, precisão e efeito do tamanho de amostra."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Estratégia MED — Estatística Médica, slides",
+        "url": "https://drive.google.com/file/d/1-mpdvwDKV2UY6TR6GYzucP_TZwQPuqYn/view",
+        "scope": "Leitura do trecho de cálculo e interpretação do intervalo de confiança; interpretação conferida no NIST. Arquivo no grupo “8 - Estatística Médica” da coleção “Medicina Preventiva”; não equivale à leitura integral da pasta.",
+        "driveFileId": "1-mpdvwDKV2UY6TR6GYzucP_TZwQPuqYn",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}
