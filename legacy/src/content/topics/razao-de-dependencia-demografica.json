@@ -1,0 +1,138 @@
+{
+  "schemaVersion": 1,
+  "id": "razao-de-dependencia-demografica",
+  "legacyIndex": null,
+  "area": "Medicina Preventiva e APS",
+  "specialty": "Epidemiologia",
+  "title": "Razão de dependência demográfica",
+  "subtitle": "Cálculo por faixas etárias e limites de interpretação",
+  "summary": [
+    [
+      "Numerador e denominador representam faixas etárias",
+      "Na convenção adotada pelo IBGE nessa definição, some as pessoas de 0 a 14 anos e de 65 anos ou mais. Divida pela população de 15 a 64 anos e multiplique por cem. Sempre informe a convenção ao comparar estudos ou séries."
+    ],
+    [
+      "Razão não é proporção sobre a população inteira",
+      "O indicador expressa quantas pessoas das duas faixas do numerador existem para cada cem da faixa intermediária. Também pode ser apresentado em componentes jovem e idoso. Alteração ao longo do tempo pode refletir mudanças diferentes nos grupos."
+    ],
+    [
+      "A idade não prova dependência econômica individual",
+      "O indicador não mede emprego, renda, funcionalidade ou necessidade de cuidado de cada pessoa. Para planejar suporte, combine estrutura etária com indicadores locais de acesso e vulnerabilidade. Evite inferir uma relação causal a partir de um cálculo descritivo."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Numerador e denominador representam faixas etárias",
+      "html": "<p>Na convenção adotada pelo IBGE nessa definição, some as pessoas de 0 a 14 anos e de 65 anos ou mais. Divida pela população de 15 a 64 anos e multiplique por cem. Sempre informe a convenção ao comparar estudos ou séries.</p>"
+    },
+    {
+      "title": "Razão não é proporção sobre a população inteira",
+      "html": "<p>O indicador expressa quantas pessoas das duas faixas do numerador existem para cada cem da faixa intermediária. Também pode ser apresentado em componentes jovem e idoso. Alteração ao longo do tempo pode refletir mudanças diferentes nos grupos.</p>"
+    },
+    {
+      "title": "A idade não prova dependência econômica individual",
+      "html": "<p>O indicador não mede emprego, renda, funcionalidade ou necessidade de cuidado de cada pessoa. Para planejar suporte, combine estrutura etária com indicadores locais de acesso e vulnerabilidade. Evite inferir uma relação causal a partir de um cálculo descritivo.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "IBGE — Indicadores Sociais Mínimos",
+      "url": "https://www.ibge.gov.br/estatisticas/todos-os-produtos-estatisticas/2526-demografia-e-estatisticas-sociais/populacao/np-indicadores-sociais-minimos/17374-indicadores-sociais-minimos.html"
+    },
+    {
+      "title": "Estratégia MED — Indicadores demográficos e transição demográfica, apostila",
+      "url": "https://drive.google.com/file/d/1T6ILB3x9ysFnCuHYXnocw0FTYR3V8AW_/view"
+    }
+  ],
+  "case": {
+    "title": "Uma população com 600 pessoas na faixa intermediária",
+    "presentation": "Há 180 pessoas de 0 a 14 anos e 120 de 65 anos ou mais.",
+    "question": "Qual é a razão de dependência por cem?",
+    "options": [
+      "50",
+      "33,3",
+      "20",
+      "300"
+    ],
+    "answer": 0,
+    "explanation": "O numerador é 300, o denominador é 600, e o resultado por cem é 50.",
+    "reference": {
+      "title": "IBGE — Indicadores Sociais Mínimos",
+      "url": "https://www.ibge.gov.br/estatisticas/todos-os-produtos-estatisticas/2526-demografia-e-estatisticas-sociais/populacao/np-indicadores-sociais-minimos/17374-indicadores-sociais-minimos.html"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "razao-de-dependencia-demografica:f001",
+      "question": "Que denominador é usado na convenção apresentada?",
+      "answer": "População de 15 a 64 anos, não a população total."
+    },
+    {
+      "id": "razao-de-dependencia-demografica:f002",
+      "question": "A razão informa quantas pessoas têm emprego?",
+      "answer": "Não. É construída por idade e não mede situação de trabalho."
+    }
+  ],
+  "questions": [
+    {
+      "id": "razao-de-dependencia-demografica:q001",
+      "stem": "Um município tem 2.000 pessoas de zero a 14 anos, 6.000 entre 15 e 64 anos e 1.000 com 65 anos ou mais. A equipe compara a estrutura etária com a de outro território e usa a convenção do IBGE para calcular a razão total.\n\nQual é a razão de dependência demográfica por cem pessoas da faixa intermediária?",
+      "options": [
+        "50",
+        "33,3",
+        "16,7",
+        "3.000"
+      ],
+      "answer": 0,
+      "explanation": "Some as duas faixas do numerador, 2.000 e 1.000; divida por 6.000 e multiplique por cem para obter cinquenta por cem.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Um município tem 2.000 pessoas de zero a 14 anos, 6.000 entre 15 e 64 anos e 1.000 com 65 anos ou mais. A equipe compara a estrutura etária com a de outro território e usa a convenção do IBGE para calcular a razão total.\n\nQual é a razão de dependência demográfica por cem pessoas da faixa intermediária?",
+        "options": [
+          "50",
+          "33,3",
+          "16,7",
+          "3.000"
+        ],
+        "answer": 0,
+        "why": [
+          "Some as duas faixas do numerador, 2.000 e 1.000; divida por 6.000 e multiplique por cem para obter cinquenta por cem.",
+          "Trinta e três vírgula três indica somente o componente jovem neste exemplo, sem somar o grupo de 65 anos ou mais.",
+          "Dezesseis vírgula sete corresponde ao componente idoso isolado, mas a pergunta pede a razão total combinando as duas faixas do numerador.",
+          "Três mil é a contagem no numerador, não uma razão; ainda é preciso dividir pela população de 15 a 64 anos."
+        ],
+        "key": "Não divida pela população total nem interprete o indicador como situação de emprego.",
+        "ref": "IBGE — Indicadores Sociais Mínimos",
+        "url": "https://www.ibge.gov.br/estatisticas/todos-os-produtos-estatisticas/2526-demografia-e-estatisticas-sociais/populacao/np-indicadores-sociais-minimos/17374-indicadores-sociais-minimos.html",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese própria com leitura textual dirigida do acervo e confronto com referências oficiais. Nenhum enunciado ou imagem do acervo foi importado.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "IBGE — Indicadores Sociais Mínimos",
+        "url": "https://www.ibge.gov.br/estatisticas/todos-os-produtos-estatisticas/2526-demografia-e-estatisticas-sociais/populacao/np-indicadores-sociais-minimos/17374-indicadores-sociais-minimos.html",
+        "scope": "Definição da razão de dependência e grupos etários usados no indicador."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Estratégia MED — Indicadores demográficos e transição demográfica, apostila",
+        "url": "https://drive.google.com/file/d/1T6ILB3x9ysFnCuHYXnocw0FTYR3V8AW_/view",
+        "scope": "Leitura dirigida à composição etária e aos indicadores demográficos. Arquivo no grupo “3 - Medidas de Saúde Coletiva - Parte III Indicadores demográficos + Transição demográfica-epidemiológica” da coleção “Medicina Preventiva”; não equivale à leitura integral da pasta.",
+        "driveFileId": "1T6ILB3x9ysFnCuHYXnocw0FTYR3V8AW_",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}

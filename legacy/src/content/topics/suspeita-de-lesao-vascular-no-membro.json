@@ -1,0 +1,138 @@
+{
+  "schemaVersion": 1,
+  "id": "suspeita-de-lesao-vascular-no-membro",
+  "legacyIndex": null,
+  "area": "Urgência e Emergência",
+  "specialty": "Emergências Ortopédicas",
+  "title": "Suspeita de lesão vascular da extremidade",
+  "subtitle": "Exame de perfusão, sinais de gravidade e avaliação imediata",
+  "summary": [
+    [
+      "O exame comparativo deve ser documentado",
+      "Avalie temperatura, cor, enchimento capilar, pulsos e função sensitivo-motora e compare com o outro membro. Edema, dor e alterações neurológicas podem dificultar a interpretação. Exame inicial tranquilizador não dispensa reavaliação quando o contexto ou evolução sugerem risco."
+    ],
+    [
+      "Alteração importante de perfusão muda a urgência",
+      "Extremidade fria ou pálida, pulso distal ausente e déficit progressivo justificam suspeita de comprometimento vascular. Hematoma em expansão ou sangramento importante também exige atenção imediata. Estabilidade da pressão arterial não exclui risco localizado."
+    ],
+    [
+      "Acione avaliação apropriada sem atraso desnecessário",
+      "A equipe deve integrar exame e estratégia de avaliação vascular conforme estabilidade, perfusão e recursos disponíveis. Registre mudanças e organize prioridade de transferência se o serviço não tem capacidade de resolver o problema. Não use uma radiografia sem fratura como prova de circulação preservada."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "O exame comparativo deve ser documentado",
+      "html": "<p>Avalie temperatura, cor, enchimento capilar, pulsos e função sensitivo-motora e compare com o outro membro. Edema, dor e alterações neurológicas podem dificultar a interpretação. Exame inicial tranquilizador não dispensa reavaliação quando o contexto ou evolução sugerem risco.</p>"
+    },
+    {
+      "title": "Alteração importante de perfusão muda a urgência",
+      "html": "<p>Extremidade fria ou pálida, pulso distal ausente e déficit progressivo justificam suspeita de comprometimento vascular. Hematoma em expansão ou sangramento importante também exige atenção imediata. Estabilidade da pressão arterial não exclui risco localizado.</p>"
+    },
+    {
+      "title": "Acione avaliação apropriada sem atraso desnecessário",
+      "html": "<p>A equipe deve integrar exame e estratégia de avaliação vascular conforme estabilidade, perfusão e recursos disponíveis. Registre mudanças e organize prioridade de transferência se o serviço não tem capacidade de resolver o problema. Não use uma radiografia sem fratura como prova de circulação preservada.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "European Society for Vascular Surgery — Diretriz de trauma vascular, 2025",
+      "url": "https://uu.diva-portal.org/smash/get/diva2%3A1943947/FULLTEXT01.pdf#page=35"
+    },
+    {
+      "title": "Estratégia MED — Trauma Vascular de Extremidades e Musculoesquelético, livro digital",
+      "url": "https://drive.google.com/file/d/1bMJ3ywsSvStPSlpcAlsQRKyxg54lhKWN/view"
+    }
+  ],
+  "case": {
+    "title": "Pé frio após lesão de joelho",
+    "presentation": "Paciente tem pé frio, palidez e pulso distal ausente em comparação ao outro lado após lesão do joelho.",
+    "question": "Qual dado muda a prioridade?",
+    "options": [
+      "Sinais de hipoperfusão que exigem avaliação vascular imediata",
+      "Pressão arterial normal tornar o exame desnecessário",
+      "A ausência de fratura excluir lesão arterial",
+      "Aguardar dor desaparecer espontaneamente"
+    ],
+    "answer": 0,
+    "explanation": "A perfusão do membro pode estar ameaçada mesmo com estabilidade sistêmica.",
+    "reference": {
+      "title": "European Society for Vascular Surgery — Diretriz de trauma vascular, 2025",
+      "url": "https://uu.diva-portal.org/smash/get/diva2%3A1943947/FULLTEXT01.pdf#page=35"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "suspeita-de-lesao-vascular-no-membro:f001",
+      "question": "Radiografia sem fratura exclui lesão vascular?",
+      "answer": "Não. A radiografia não comprova perfusão distal."
+    },
+    {
+      "id": "suspeita-de-lesao-vascular-no-membro:f002",
+      "question": "Qual parte do exame deve ser registrada além do pulso distal?",
+      "answer": "Cor, temperatura, enchimento capilar e função sensitivo-motora, com comparação quando possível."
+    }
+  ],
+  "questions": [
+    {
+      "id": "suspeita-de-lesao-vascular-no-membro:q001",
+      "stem": "Após lesão do joelho em uma queda, uma paciente tem pressão arterial estável, mas o pé distal está frio, pálido e sem pulso palpável. O outro pé tem perfusão normal. A equipe quer decidir se a estabilidade geral permite aguardar reavaliação eletiva.\n\nQual é a melhor interpretação?",
+      "options": [
+        "Considerar suspeita vascular urgente e acionar avaliação imediatamente",
+        "Aguardar consulta ambulatorial porque a pressão arterial está estável",
+        "Atribuir a alteração apenas à dor, sem documentar perfusão",
+        "Usar radiografia sem fratura como demonstração de circulação distal normal"
+      ],
+      "answer": 0,
+      "explanation": "Hipoperfusão unilateral e pulso ausente após lesão sugerem comprometimento vascular com risco ao membro, mesmo que a pressão arterial esteja estável.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Após lesão do joelho em uma queda, uma paciente tem pressão arterial estável, mas o pé distal está frio, pálido e sem pulso palpável. O outro pé tem perfusão normal. A equipe quer decidir se a estabilidade geral permite aguardar reavaliação eletiva.\n\nQual é a melhor interpretação?",
+        "options": [
+          "Considerar suspeita vascular urgente e acionar avaliação imediatamente",
+          "Aguardar consulta ambulatorial porque a pressão arterial está estável",
+          "Atribuir a alteração apenas à dor, sem documentar perfusão",
+          "Usar radiografia sem fratura como demonstração de circulação distal normal"
+        ],
+        "answer": 0,
+        "why": [
+          "Hipoperfusão unilateral e pulso ausente após lesão sugerem comprometimento vascular com risco ao membro, mesmo que a pressão arterial esteja estável.",
+          "Estabilidade sistêmica não mede perfusão local; aguardar avaliação eletiva diante de sinais importantes pode atrasar reconhecimento e cuidado do membro ameaçado.",
+          "A dor isolada não explica de forma segura palidez, frio e pulso ausente e não substitui registro e avaliação adequada.",
+          "A radiografia avalia estruturas ósseas, mas não demonstra circulação suficiente; um exame sem fratura não exclui uma lesão vascular associada."
+        ],
+        "key": "Observe a perfusão local, mesmo quando os sinais vitais gerais parecem tranquilizadores.",
+        "ref": "European Society for Vascular Surgery — Diretriz de trauma vascular, 2025",
+        "url": "https://uu.diva-portal.org/smash/get/diva2%3A1943947/FULLTEXT01.pdf#page=35",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese própria com leitura textual dirigida do acervo e confronto com referências oficiais. Nenhum enunciado ou imagem do acervo foi importado.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "European Society for Vascular Surgery — Diretriz de trauma vascular, 2025",
+        "url": "https://uu.diva-portal.org/smash/get/diva2%3A1943947/FULLTEXT01.pdf#page=35",
+        "scope": "Exame comparativo da extremidade e reconhecimento de sinais vasculares em pacientes traumatizados."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Estratégia MED — Trauma Vascular de Extremidades e Musculoesquelético, livro digital",
+        "url": "https://drive.google.com/file/d/1bMJ3ywsSvStPSlpcAlsQRKyxg54lhKWN/view",
+        "scope": "Leitura dirigida ao reconhecimento clínico da alteração de perfusão e à necessidade de avaliação especializada. Arquivo no grupo “5. Trauma Vascular de Extremidades e Musculoesquelético” da coleção “Cirurgia - Extensivo”; não equivale à leitura integral da pasta.",
+        "driveFileId": "1bMJ3ywsSvStPSlpcAlsQRKyxg54lhKWN",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}

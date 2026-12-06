@@ -1,0 +1,138 @@
+{
+  "schemaVersion": 1,
+  "id": "genograma-e-ecomapa-na-aps",
+  "legacyIndex": null,
+  "area": "Medicina Preventiva e APS",
+  "specialty": "Saúde da Família",
+  "title": "Genograma e ecomapa na atenção primária",
+  "subtitle": "Vínculos familiares e rede de apoio no plano de cuidado",
+  "summary": [
+    [
+      "Genograma ajuda a conhecer a família ao longo do tempo",
+      "Representa pessoas, gerações, vínculos e eventos familiares relevantes ao cuidado. Seus dados dependem da história contada e podem ser revistos. Não conclua risco ou responsabilidade individual apenas pelo desenho."
+    ],
+    [
+      "Ecomapa descreve relações com a rede atual",
+      "Pode trazer pessoas de apoio, unidade de saúde, escola, trabalho, grupos comunitários e serviços de assistência pertinentes. É útil para saber que vínculos apoiam ou sobrecarregam a família naquele momento. Escolha apenas informações relevantes com participação da pessoa."
+    ],
+    [
+      "Os mapas servem à decisão compartilhada",
+      "Use o que aprendeu para pactuar tarefas, apoio à pessoa cuidadora e acompanhamento. Evite registrar detalhes desnecessários ou mostrar informações a quem não participa do cuidado. Se os vínculos mudam, revise o mapa em vez de tratar o registro como diagnóstico fixo."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Genograma ajuda a conhecer a família ao longo do tempo",
+      "html": "<p>Representa pessoas, gerações, vínculos e eventos familiares relevantes ao cuidado. Seus dados dependem da história contada e podem ser revistos. Não conclua risco ou responsabilidade individual apenas pelo desenho.</p>"
+    },
+    {
+      "title": "Ecomapa descreve relações com a rede atual",
+      "html": "<p>Pode trazer pessoas de apoio, unidade de saúde, escola, trabalho, grupos comunitários e serviços de assistência pertinentes. É útil para saber que vínculos apoiam ou sobrecarregam a família naquele momento. Escolha apenas informações relevantes com participação da pessoa.</p>"
+    },
+    {
+      "title": "Os mapas servem à decisão compartilhada",
+      "html": "<p>Use o que aprendeu para pactuar tarefas, apoio à pessoa cuidadora e acompanhamento. Evite registrar detalhes desnecessários ou mostrar informações a quem não participa do cuidado. Se os vínculos mudam, revise o mapa em vez de tratar o registro como diagnóstico fixo.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "Ministério da Saúde — Caderno de Atenção Básica nº 39",
+      "url": "https://bvsms.saude.gov.br/bvs/publicacoes/nucleo_apoio_saude_familia_cab39.pdf#page=78"
+    },
+    {
+      "title": "Estratégia MED — Medicina de Família e Comunidade, apostila",
+      "url": "https://drive.google.com/file/d/12oL3kvbCVs28jw1R06RQo5BzN4JzEo9j/view"
+    }
+  ],
+  "case": {
+    "title": "Quem pode apoiar a cuidadora?",
+    "presentation": "A equipe quer visualizar os vínculos atuais entre família, vizinhos, serviço social e UBS.",
+    "question": "Que ferramenta é mais adequada para mostrar essa rede?",
+    "options": [
+      "Ecomapa",
+      "Genograma como única forma de mapear instituições",
+      "Escala de dor",
+      "Uma lista de diagnósticos sem vínculos"
+    ],
+    "answer": 0,
+    "explanation": "O ecomapa registra conexões externas, complementando a compreensão das relações familiares.",
+    "reference": {
+      "title": "Ministério da Saúde — Caderno de Atenção Básica nº 39",
+      "url": "https://bvsms.saude.gov.br/bvs/publicacoes/nucleo_apoio_saude_familia_cab39.pdf#page=78"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "genograma-e-ecomapa-na-aps:f001",
+      "question": "Que dimensão o genograma representa principalmente?",
+      "answer": "Composição e relações familiares em mais de uma geração, com eventos relevantes."
+    },
+    {
+      "id": "genograma-e-ecomapa-na-aps:f002",
+      "question": "Que dimensão o ecomapa representa principalmente?",
+      "answer": "Vínculos com a rede social e institucional no contexto atual."
+    }
+  ],
+  "questions": [
+    {
+      "id": "genograma-e-ecomapa-na-aps:q001",
+      "stem": "Uma equipe de saúde da família acompanha uma idosa que depende de ajuda nas atividades diárias. A filha relata sobrecarga. A equipe já conhece a composição da família, mas quer visualizar os vínculos com vizinhos, serviços e grupos comunitários que poderiam apoiar o plano de cuidado.\n\nQual ferramenta atende melhor a essa finalidade?",
+      "options": [
+        "Ecomapa da rede de apoio atual, construído com a família",
+        "Genograma como instrumento exclusivo de vínculos externos",
+        "Somente registro de diagnósticos e prescrições",
+        "Publicação da situação familiar para solicitar ajuda indiscriminada"
+      ],
+      "answer": 0,
+      "explanation": "O ecomapa representa conexões da família com pessoas e instituições do território, facilitando reconhecer apoios sem substituir o diálogo clínico.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Uma equipe de saúde da família acompanha uma idosa que depende de ajuda nas atividades diárias. A filha relata sobrecarga. A equipe já conhece a composição da família, mas quer visualizar os vínculos com vizinhos, serviços e grupos comunitários que poderiam apoiar o plano de cuidado.\n\nQual ferramenta atende melhor a essa finalidade?",
+        "options": [
+          "Ecomapa da rede de apoio atual, construído com a família",
+          "Genograma como instrumento exclusivo de vínculos externos",
+          "Somente registro de diagnósticos e prescrições",
+          "Publicação da situação familiar para solicitar ajuda indiscriminada"
+        ],
+        "answer": 0,
+        "why": [
+          "O ecomapa representa conexões da família com pessoas e instituições do território, facilitando reconhecer apoios sem substituir o diálogo clínico.",
+          "O genograma é especialmente útil para estrutura e relações familiares multigeracionais, mas não é a ferramenta específica pedida para vínculos externos.",
+          "Um registro restrito a diagnósticos não identifica recursos e relações que podem participar de um plano de cuidado mais viável no território.",
+          "Compartilhamento indiscriminado expõe informações e não é necessário para construir, com a família, uma rede de apoio respeitosa e adequada."
+        ],
+        "key": "Use o ecomapa para enxergar a rede em volta da família, não para expô-la.",
+        "ref": "Ministério da Saúde — Caderno de Atenção Básica nº 39",
+        "url": "https://bvsms.saude.gov.br/bvs/publicacoes/nucleo_apoio_saude_familia_cab39.pdf#page=78",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese própria com leitura textual dirigida do acervo e confronto com referências oficiais. Nenhum enunciado ou imagem do acervo foi importado.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "Ministério da Saúde — Caderno de Atenção Básica nº 39",
+        "url": "https://bvsms.saude.gov.br/bvs/publicacoes/nucleo_apoio_saude_familia_cab39.pdf#page=78",
+        "scope": "Distinção entre representação multigeracional e relações da família com redes externas."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Estratégia MED — Medicina de Família e Comunidade, apostila",
+        "url": "https://drive.google.com/file/d/12oL3kvbCVs28jw1R06RQo5BzN4JzEo9j/view",
+        "scope": "Leitura dirigida às ferramentas de abordagem familiar. Arquivo no grupo “16 - Medicina de Família e Comunidade” da coleção “Medicina Preventiva”; não equivale à leitura integral da pasta.",
+        "driveFileId": "12oL3kvbCVs28jw1R06RQo5BzN4JzEo9j",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}
