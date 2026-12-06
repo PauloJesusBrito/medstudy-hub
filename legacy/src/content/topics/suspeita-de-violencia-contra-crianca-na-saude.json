@@ -1,0 +1,144 @@
+{
+  "schemaVersion": 1,
+  "id": "suspeita-de-violencia-contra-crianca-na-saude",
+  "legacyIndex": null,
+  "area": "Medicina Preventiva e APS",
+  "specialty": "Proteção da Criança",
+  "title": "Suspeita de violência contra criança: cuidado e proteção",
+  "subtitle": "Acolhimento, registro objetivo e articulação da rede",
+  "summary": [
+    [
+      "A segurança vem junto do cuidado clínico",
+      "Atenda as necessidades clínicas imediatas e avalie se há risco de retornar a uma situação insegura. Ouça com respeito, sem perguntas indutivas nem repetição desnecessária do relato. Explique em linguagem apropriada quais informações precisam ser compartilhadas com a rede para proteção."
+    ],
+    [
+      "Registre o que foi observado e o que foi relatado",
+      "Anote informações objetivas, a fonte do relato e o que foi feito, distinguindo observações de hipóteses. A equipe de saúde não precisa provar autoria para acolher, proteger e cumprir o fluxo diante de uma suspeita. Evite confrontar ou conduzir investigação por conta própria."
+    ],
+    [
+      "Notificação em saúde e comunicação de proteção não são equivalentes",
+      "Siga o fluxo de notificação em saúde previsto para o caso e comunique o Conselho Tutelar conforme o ECA nas situações de suspeita ou confirmação. Articule seguimento na rede e compartilhe somente o necessário nos canais apropriados. Não faça a alta depender de uma investigação judicial, mas avalie a segurança da continuidade imediata do cuidado."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "A segurança vem junto do cuidado clínico",
+      "html": "<p>Atenda as necessidades clínicas imediatas e avalie se há risco de retornar a uma situação insegura. Ouça com respeito, sem perguntas indutivas nem repetição desnecessária do relato. Explique em linguagem apropriada quais informações precisam ser compartilhadas com a rede para proteção.</p>"
+    },
+    {
+      "title": "Registre o que foi observado e o que foi relatado",
+      "html": "<p>Anote informações objetivas, a fonte do relato e o que foi feito, distinguindo observações de hipóteses. A equipe de saúde não precisa provar autoria para acolher, proteger e cumprir o fluxo diante de uma suspeita. Evite confrontar ou conduzir investigação por conta própria.</p>"
+    },
+    {
+      "title": "Notificação em saúde e comunicação de proteção não são equivalentes",
+      "html": "<p>Siga o fluxo de notificação em saúde previsto para o caso e comunique o Conselho Tutelar conforme o ECA nas situações de suspeita ou confirmação. Articule seguimento na rede e compartilhe somente o necessário nos canais apropriados. Não faça a alta depender de uma investigação judicial, mas avalie a segurança da continuidade imediata do cuidado.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "Estatuto da Criança e do Adolescente — art. 13",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/l8069compilado.htm"
+    },
+    {
+      "title": "Ministério da Saúde — Vigilância Contínua VIVA/Sinan",
+      "url": "https://www.gov.br/saude/pt-br/composicao/svsa/inqueritos-de-saude/viva-sinan/viva-sinan-vigilancia-continua"
+    },
+    {
+      "title": "Ministério da Saúde — linha de cuidado para crianças e adolescentes em situação de violência",
+      "url": "https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/s/saude-da-crianca/publicacoes/linha-de-cuidado-para-a-atencao-integral-a-saude-de-criancas-adolescentes-e-suas-familias-em-situacao-de-violencias-orientacao-para-gestores-e-profissionais-de-saude"
+    }
+  ],
+  "case": {
+    "title": "Dúvida na equipe",
+    "presentation": "Uma equipe tem suspeita fundamentada de maus-tratos, mas não dispõe de prova de autoria.",
+    "question": "Qual é a conduta apropriada?",
+    "options": [
+      "Aguardar prova judicial antes de agir",
+      "Atender, registrar, proteger e acionar o fluxo de comunicação aplicável à suspeita",
+      "Divulgar o caso em grupo informal",
+      "Interrogar repetidamente a criança até obter confissão"
+    ],
+    "answer": 1,
+    "explanation": "A suspeita já exige cuidado e comunicação nas situações previstas, sem esperar confirmação judicial ou repetir perguntas invasivas.",
+    "reference": {
+      "title": "Estatuto da Criança e do Adolescente — art. 13",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/l8069compilado.htm"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "suspeita-de-violencia-contra-crianca-na-saude:f001",
+      "question": "A falta de confirmação impede comunicação ao Conselho Tutelar?",
+      "answer": "Não. O art. 13 do ECA abrange suspeita e confirmação nas situações previstas."
+    },
+    {
+      "id": "suspeita-de-violencia-contra-crianca-na-saude:f002",
+      "question": "Qual é a diferença entre registro e julgamento de autoria?",
+      "answer": "Registro descreve relatos, observações e cuidados; julgamento de autoria não é função da avaliação clínica."
+    }
+  ],
+  "questions": [
+    {
+      "id": "suspeita-de-violencia-contra-crianca-na-saude:q001",
+      "stem": "Uma criança é acolhida na UBS com sinais que levantam preocupação de violência. Não há risco clínico imediato, mas a segurança do retorno ao domicílio ainda é incerta. Parte da equipe quer esperar a confirmação da hipótese antes de acionar a rede de proteção.\n\nQual é a melhor abordagem?",
+      "options": [
+        "Adiar comunicação até haver laudo definitivo",
+        "Examinar, documentar objetivamente, avaliar segurança e seguir os fluxos de notificação e proteção aplicáveis",
+        "Prometer sigilo absoluto e não compartilhar com a rede competente",
+        "Dispensar seguimento porque não há emergência clínica naquele momento"
+      ],
+      "answer": 1,
+      "explanation": "A abordagem integra cuidado clínico, avaliação de segurança, documentação e comunicação, mantendo a distinção entre suspeita, confirmação e investigação de autoria.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Uma criança é acolhida na UBS com sinais que levantam preocupação de violência. Não há risco clínico imediato, mas a segurança do retorno ao domicílio ainda é incerta. Parte da equipe quer esperar a confirmação da hipótese antes de acionar a rede de proteção.\n\nQual é a melhor abordagem?",
+        "options": [
+          "Adiar comunicação até haver laudo definitivo",
+          "Examinar, documentar objetivamente, avaliar segurança e seguir os fluxos de notificação e proteção aplicáveis",
+          "Prometer sigilo absoluto e não compartilhar com a rede competente",
+          "Dispensar seguimento porque não há emergência clínica naquele momento"
+        ],
+        "answer": 1,
+        "why": [
+          "A proteção da criança não deve aguardar a prova da violência quando existem sinais de suspeita que exigem o fluxo previsto na legislação.",
+          "A abordagem integra cuidado clínico, avaliação de segurança, documentação e comunicação, mantendo a distinção entre suspeita, confirmação e investigação de autoria.",
+          "Prometer sigilo absoluto é inadequado quando existe dever de comunicação; as informações necessárias devem ser compartilhadas pelos canais protegidos de atendimento.",
+          "Ausência de emergência clínica não significa ausência de risco social, e a continuidade do cuidado e da proteção ainda precisa ser organizada."
+        ],
+        "key": "Suspeita fundamentada pede registro, proteção e cuidado em rede, não espera passiva.",
+        "ref": "Estatuto da Criança e do Adolescente — art. 13",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/l8069compilado.htm",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "O candidato de resumo não foi utilizado; o capítulo segue fontes públicas de cuidado e proteção.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": false,
+    "externalReview": [
+      {
+        "title": "Estatuto da Criança e do Adolescente — art. 13",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/l8069compilado.htm",
+        "scope": "Comunicação ao Conselho Tutelar na suspeita ou confirmação prevista no Estatuto."
+      },
+      {
+        "title": "Ministério da Saúde — Vigilância Contínua VIVA/Sinan",
+        "url": "https://www.gov.br/saude/pt-br/composicao/svsa/inqueritos-de-saude/viva-sinan/viva-sinan-vigilancia-continua",
+        "scope": "Notificação em saúde e relação com a comunicação de proteção."
+      },
+      {
+        "title": "Ministério da Saúde — linha de cuidado para crianças e adolescentes em situação de violência",
+        "url": "https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/s/saude-da-crianca/publicacoes/linha-de-cuidado-para-a-atencao-integral-a-saude-de-criancas-adolescentes-e-suas-familias-em-situacao-de-violencias-orientacao-para-gestores-e-profissionais-de-saude",
+        "scope": "Acolhimento, atendimento, registro e cuidado articulado na rede."
+      }
+    ],
+    "sourceCoverage": []
+  }
+}

@@ -1,0 +1,135 @@
+{
+  "schemaVersion": 1,
+  "id": "insuficiencia-pancreatica-exocrina-elastase",
+  "legacyIndex": null,
+  "area": "Clínica Médica",
+  "specialty": "Gastroenterologia",
+  "title": "Insuficiência pancreática exócrina: interpretação de elastase fecal",
+  "subtitle": "Amostra adequada, probabilidade clínica e cuidado nutricional",
+  "summary": [
+    [
+      "Estime a probabilidade antes do teste",
+      "Pancreatite crônica e cirurgia pancreática são cenários de risco. Fezes oleosas, perda de peso e deficiências nutricionais podem levantar a suspeita, mas não são exclusivas. Investigue causas alternativas de diarreia e desnutrição no contexto clínico."
+    ],
+    [
+      "Qualidade da amostra muda a interpretação",
+      "A elastase fecal é um teste inicial apropriado em amostra sólida ou semissólida. Pelo documento da AGA, valores abaixo de 100 microgramas por grama dão evidência favorável quando a amostra é adequada, e valores entre 100 e 200 são indeterminados. Fezes muito líquidas podem diluir o resultado e gerar valor falsamente baixo."
+    ],
+    [
+      "Planeje acompanhamento além do número",
+      "Reveja resultados discordantes e risco nutricional. Resposta subjetiva a enzimas não confirma o diagnóstico por si só. Quando a insuficiência é estabelecida, a equipe orienta reposição enzimática e avaliação de sintomas, peso e possíveis deficiências, conforme a causa e a gravidade."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Estime a probabilidade antes do teste",
+      "html": "<p>Pancreatite crônica e cirurgia pancreática são cenários de risco. Fezes oleosas, perda de peso e deficiências nutricionais podem levantar a suspeita, mas não são exclusivas. Investigue causas alternativas de diarreia e desnutrição no contexto clínico.</p>"
+    },
+    {
+      "title": "Qualidade da amostra muda a interpretação",
+      "html": "<p>A elastase fecal é um teste inicial apropriado em amostra sólida ou semissólida. Pelo documento da AGA, valores abaixo de 100 microgramas por grama dão evidência favorável quando a amostra é adequada, e valores entre 100 e 200 são indeterminados. Fezes muito líquidas podem diluir o resultado e gerar valor falsamente baixo.</p>"
+    },
+    {
+      "title": "Planeje acompanhamento além do número",
+      "html": "<p>Reveja resultados discordantes e risco nutricional. Resposta subjetiva a enzimas não confirma o diagnóstico por si só. Quando a insuficiência é estabelecida, a equipe orienta reposição enzimática e avaliação de sintomas, peso e possíveis deficiências, conforme a causa e a gravidade.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "American Gastroenterological Association — avaliação de insuficiência pancreática exócrina",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37737818/"
+    },
+    {
+      "title": "Diretriz europeia de insuficiência pancreática exócrina",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11866322/"
+    }
+  ],
+  "case": {
+    "title": "Laudo abaixo do esperado em diarreia aquosa",
+    "presentation": "Uma pessoa entrega amostra muito líquida, e a elastase vem baixa apesar de probabilidade clínica incerta.",
+    "question": "Como interpretar?",
+    "options": [
+      "Confirmar insuficiência pancreática sem reavaliar",
+      "Considerar diluição e interpretar ou repetir em amostra adequada conforme o contexto",
+      "Presumir câncer pancreático pelo resultado",
+      "Considerar a consistência da amostra irrelevante"
+    ],
+    "answer": 1,
+    "explanation": "Amostra aquosa pode diluir a elastase. O contexto e a qualidade da coleta são decisivos.",
+    "reference": {
+      "title": "American Gastroenterological Association — avaliação de insuficiência pancreática exócrina",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37737818/"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "insuficiencia-pancreatica-exocrina-elastase:f001",
+      "question": "Que tipo de amostra é recomendado?",
+      "answer": "Fezes sólidas ou semissólidas."
+    },
+    {
+      "id": "insuficiencia-pancreatica-exocrina-elastase:f002",
+      "question": "Qual faixa é indeterminada na orientação da AGA?",
+      "answer": "De 100 a 200 microgramas por grama, com interpretação clínica."
+    }
+  ],
+  "questions": [
+    {
+      "id": "insuficiencia-pancreatica-exocrina-elastase:q001",
+      "stem": "Um adulto tem diarreia aquosa há algumas semanas, sem histórico conhecido de doença pancreática. A elastase foi medida numa amostra muito líquida e veio de 85 microgramas por grama. A equipe tem dúvida se o resultado comprova insuficiência pancreática.\n\nQual interpretação é a mais apropriada?",
+      "options": [
+        "Confirmar insuficiência pancreática somente pelo valor",
+        "Ignorar toda investigação devido à amostra ruim",
+        "Reconhecer risco de resultado falsamente baixo, reavaliar a probabilidade e considerar repetição em fezes sólidas ou semissólidas",
+        "Confirmar pancreatite crônica apenas pelo número de elastase"
+      ],
+      "answer": 2,
+      "explanation": "Considerar a consistência e a probabilidade prévia evita rotular um falso baixo; a repetição em amostra adequada pode esclarecer o resultado quando indicada.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Um adulto tem diarreia aquosa há algumas semanas, sem histórico conhecido de doença pancreática. A elastase foi medida numa amostra muito líquida e veio de 85 microgramas por grama. A equipe tem dúvida se o resultado comprova insuficiência pancreática.\n\nQual interpretação é a mais apropriada?",
+        "options": [
+          "Confirmar insuficiência pancreática somente pelo valor",
+          "Ignorar toda investigação devido à amostra ruim",
+          "Reconhecer risco de resultado falsamente baixo, reavaliar a probabilidade e considerar repetição em fezes sólidas ou semissólidas",
+          "Confirmar pancreatite crônica apenas pelo número de elastase"
+        ],
+        "answer": 2,
+        "why": [
+          "O valor baixo pode apoiar insuficiência quando a amostra é adequada, mas a diluição em fezes aquosas torna inadequado concluir apenas pelo valor.",
+          "A amostra questionável pede interpretação cautelosa, não abandono da investigação dos sintomas e das outras possíveis causas de diarreia nesse contexto.",
+          "Considerar a consistência e a probabilidade prévia evita rotular um falso baixo; a repetição em amostra adequada pode esclarecer o resultado quando indicada.",
+          "A elastase mede indiretamente função exócrina e não estabelece por si só a causa estrutural, incluindo pancreatite crônica ou neoplasia pancreática."
+        ],
+        "key": "Resultado e qualidade da amostra devem ser lidos juntos.",
+        "ref": "American Gastroenterological Association — avaliação de insuficiência pancreática exócrina",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/37737818/",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "O resumo localizado não foi utilizado. As orientações vêm das diretrizes públicas acima.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": false,
+    "externalReview": [
+      {
+        "title": "American Gastroenterological Association — avaliação de insuficiência pancreática exócrina",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/37737818/",
+        "scope": "Indicações e interpretação da elastase fecal em amostra adequada."
+      },
+      {
+        "title": "Diretriz europeia de insuficiência pancreática exócrina",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11866322/",
+        "scope": "Avaliação conjunta dos sintomas, estado nutricional e função exócrina."
+      }
+    ],
+    "sourceCoverage": []
+  }
+}
