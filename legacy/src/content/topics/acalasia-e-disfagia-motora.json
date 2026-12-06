@@ -1,0 +1,138 @@
+{
+  "schemaVersion": 1,
+  "id": "acalasia-e-disfagia-motora",
+  "legacyIndex": null,
+  "area": "Clínica Médica",
+  "specialty": "Gastroenterologia",
+  "title": "Acalasia e disfagia motora",
+  "subtitle": "Reconhecimento, exclusão de obstrução e confirmação por manometria",
+  "summary": [
+    [
+      "Disfagia para sólidos e líquidos sugere alteração motora",
+      "Quando ocorre desde o início tanto com sólidos quanto com líquidos, a disfagia pode refletir distúrbio motor. Regurgitação e emagrecimento podem ocorrer. Pergunte também se há dificuldade para iniciar a deglutição, tosse e engasgo, que apontam avaliação orofaríngea."
+    ],
+    [
+      "Não pule a exclusão de obstrução estrutural",
+      "Endoscopia é importante para investigar causas mecânicas e pseudoacalasia, especialmente quando há início recente ou perda de peso rápida. A esofagografia pode complementar a avaliação. Manometria de alta resolução documenta o padrão motor e ajuda a classificar o subtipo."
+    ],
+    [
+      "Planeje tratamento com equipe especializada",
+      "As opções são avaliadas segundo subtipo, anatomia, risco, experiência do serviço e preferência. Nenhum achado de sintoma isolado escolhe por si só o procedimento. Reavalie disfagia persistente ou nova após tratamento em vez de presumir falha por um único mecanismo."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Disfagia para sólidos e líquidos sugere alteração motora",
+      "html": "<p>Quando ocorre desde o início tanto com sólidos quanto com líquidos, a disfagia pode refletir distúrbio motor. Regurgitação e emagrecimento podem ocorrer. Pergunte também se há dificuldade para iniciar a deglutição, tosse e engasgo, que apontam avaliação orofaríngea.</p>"
+    },
+    {
+      "title": "Não pule a exclusão de obstrução estrutural",
+      "html": "<p>Endoscopia é importante para investigar causas mecânicas e pseudoacalasia, especialmente quando há início recente ou perda de peso rápida. A esofagografia pode complementar a avaliação. Manometria de alta resolução documenta o padrão motor e ajuda a classificar o subtipo.</p>"
+    },
+    {
+      "title": "Planeje tratamento com equipe especializada",
+      "html": "<p>As opções são avaliadas segundo subtipo, anatomia, risco, experiência do serviço e preferência. Nenhum achado de sintoma isolado escolhe por si só o procedimento. Reavalie disfagia persistente ou nova após tratamento em vez de presumir falha por um único mecanismo.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "American College of Gastroenterology — Diretriz de diagnóstico e manejo da acalasia",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9896940/"
+    },
+    {
+      "title": "Élio Castro — Disfagia e distúrbios da motilidade do esôfago, resumo",
+      "url": "https://drive.google.com/file/d/1ANLF9qdj4tdJVOhOfpuXXNMLfrQDIJh6/view"
+    }
+  ],
+  "case": {
+    "title": "Disfagia para líquidos e sólidos",
+    "presentation": "Adulto descreve engasgo retroesternal com líquidos e sólidos e regurgitação de comida não digerida.",
+    "question": "Qual avaliação é pertinente?",
+    "options": [
+      "Excluir causas estruturais e considerar investigação de motilidade",
+      "Diagnosticar refluxo automaticamente",
+      "Considerar apenas doença da boca",
+      "Indicar procedimento sem confirmar o mecanismo"
+    ],
+    "answer": 0,
+    "explanation": "O padrão aponta para investigação esofágica, incluindo exclusão de obstrução e avaliação motora.",
+    "reference": {
+      "title": "American College of Gastroenterology — Diretriz de diagnóstico e manejo da acalasia",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9896940/"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "acalasia-e-disfagia-motora:f001",
+      "question": "Qual exame confirma e classifica a acalasia pelo padrão motor?",
+      "answer": "Manometria esofágica de alta resolução."
+    },
+    {
+      "id": "acalasia-e-disfagia-motora:f002",
+      "question": "A endoscopia é dispensável diante de suspeita de acalasia?",
+      "answer": "Não. É importante excluir obstrução e pseudoacalasia."
+    }
+  ],
+  "questions": [
+    {
+      "id": "acalasia-e-disfagia-motora:q001",
+      "stem": "Um homem de 59 anos relata disfagia para sólidos e líquidos desde o começo do quadro, regurgitação e perda de peso nas últimas semanas. A equipe suspeita de acalasia, mas ele não fez endoscopia nem estudo de motilidade. A investigação precisa excluir uma causa estrutural que possa produzir sintomas semelhantes.\n\nQual abordagem é mais adequada?",
+      "options": [
+        "Confirmar acalasia pela história e iniciar procedimento",
+        "Avaliar por endoscopia para excluir obstrução e usar manometria conforme a suspeita",
+        "Concluir que se trata apenas de refluxo pela regurgitação",
+        "Solicitar apenas teste respiratório para H. pylori"
+      ],
+      "answer": 1,
+      "explanation": "Endoscopia esclarece lesões estruturais e manometria de alta resolução confirma padrão motor quando indicada, evitando que a suspeita clínica substitua o diagnóstico.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Um homem de 59 anos relata disfagia para sólidos e líquidos desde o começo do quadro, regurgitação e perda de peso nas últimas semanas. A equipe suspeita de acalasia, mas ele não fez endoscopia nem estudo de motilidade. A investigação precisa excluir uma causa estrutural que possa produzir sintomas semelhantes.\n\nQual abordagem é mais adequada?",
+        "options": [
+          "Confirmar acalasia pela história e iniciar procedimento",
+          "Avaliar por endoscopia para excluir obstrução e usar manometria conforme a suspeita",
+          "Concluir que se trata apenas de refluxo pela regurgitação",
+          "Solicitar apenas teste respiratório para H. pylori"
+        ],
+        "answer": 1,
+        "why": [
+          "A história sugere distúrbio motor, mas perda ponderal e início recente tornam importante excluir obstrução e pseudoacalasia antes de planejar um procedimento.",
+          "Endoscopia esclarece lesões estruturais e manometria de alta resolução confirma padrão motor quando indicada, evitando que a suspeita clínica substitua o diagnóstico.",
+          "Regurgitação ocorre na acalasia e em outras condições; não autoriza classificar disfagia progressiva como refluxo sem avaliação dirigida adequada aos sintomas.",
+          "Teste para H. pylori não esclarece o mecanismo de disfagia nem substitui a avaliação endoscópica e motora em um quadro sugestivo como este."
+        ],
+        "key": "Suspeita de alteração motora não é razão para pular a avaliação estrutural.",
+        "ref": "American College of Gastroenterology — Diretriz de diagnóstico e manejo da acalasia",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9896940/",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese própria com leitura textual dirigida do acervo e confronto com referências oficiais. Nenhum enunciado ou imagem do acervo foi importado.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "American College of Gastroenterology — Diretriz de diagnóstico e manejo da acalasia",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9896940/",
+        "scope": "Diferenciais, investigação complementar, manometria e escolha do tratamento."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Élio Castro — Disfagia e distúrbios da motilidade do esôfago, resumo",
+        "url": "https://drive.google.com/file/d/1ANLF9qdj4tdJVOhOfpuXXNMLfrQDIJh6/view",
+        "scope": "Leitura dirigida à disfagia esofágica, à acalasia e aos papéis de endoscopia, imagem contrastada e manometria. Arquivo no grupo “6. Disfagia, Alterações Estruturais e Distúrbios da Motilidade do Esôfago” da coleção “Gastroenterologia - Extensivo”; não equivale à leitura integral da pasta.",
+        "driveFileId": "1ANLF9qdj4tdJVOhOfpuXXNMLfrQDIJh6",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}

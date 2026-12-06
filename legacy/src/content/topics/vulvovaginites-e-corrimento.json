@@ -1,0 +1,138 @@
+{
+  "schemaVersion": 1,
+  "id": "vulvovaginites-e-corrimento",
+  "legacyIndex": null,
+  "area": "Ginecologia e Obstetrícia",
+  "specialty": "Ginecologia",
+  "title": "Vulvovaginites: avaliação do corrimento vaginal",
+  "subtitle": "Diferenciar vaginose, candidíase e tricomoníase e reconhecer outros fluxos",
+  "summary": [
+    [
+      "Separe sintomas vaginais, vulvares e cervicais",
+      "Odor, prurido, ardor, aspecto do corrimento e relação com o ciclo orientam a hipótese, mas há sobreposição. Prurido intenso e inflamação vulvar favorecem candidíase; odor pode sugerir vaginose. Corrimento cervical, sangramento pós-coito, dor pélvica ou febre justificam avaliar outros fluxos."
+    ],
+    [
+      "Use exame e testes dirigidos quando disponíveis",
+      "Exame com consentimento, pH vaginal, microscopia ou testes específicos ajudam a distinguir causas. Candidíase costuma manter pH vaginal usual, enquanto vaginose e tricomoníase com frequência elevam o pH; nenhum achado isolado substitui o conjunto. Reavalie se houver recorrência ou falha após manejo inicial."
+    ],
+    [
+      "Manejo muda conforme causa e contexto",
+      "Gestação, recorrência, alergias, risco de IST e possibilidade de retorno influenciam a estratégia. Tricomoníase exige abordagem de parcerias conforme protocolo; candidíase não implica automaticamente tratar parceiros assintomáticos. Não repita antifúngico para todo corrimento sem reavaliar a causa."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Separe sintomas vaginais, vulvares e cervicais",
+      "html": "<p>Odor, prurido, ardor, aspecto do corrimento e relação com o ciclo orientam a hipótese, mas há sobreposição. Prurido intenso e inflamação vulvar favorecem candidíase; odor pode sugerir vaginose. Corrimento cervical, sangramento pós-coito, dor pélvica ou febre justificam avaliar outros fluxos.</p>"
+    },
+    {
+      "title": "Use exame e testes dirigidos quando disponíveis",
+      "html": "<p>Exame com consentimento, pH vaginal, microscopia ou testes específicos ajudam a distinguir causas. Candidíase costuma manter pH vaginal usual, enquanto vaginose e tricomoníase com frequência elevam o pH; nenhum achado isolado substitui o conjunto. Reavalie se houver recorrência ou falha após manejo inicial.</p>"
+    },
+    {
+      "title": "Manejo muda conforme causa e contexto",
+      "html": "<p>Gestação, recorrência, alergias, risco de IST e possibilidade de retorno influenciam a estratégia. Tricomoníase exige abordagem de parcerias conforme protocolo; candidíase não implica automaticamente tratar parceiros assintomáticos. Não repita antifúngico para todo corrimento sem reavaliar a causa.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "Ministério da Saúde — PCDT de Atenção Integral às Pessoas com IST",
+      "url": "https://www.gov.br/saude/pt-br/assuntos/pcdt/a/atencao-integral-as-pessoas-com-infeccoes-sexualmente-transmissiveis/view"
+    },
+    {
+      "title": "Estratégia MED — Vulvovaginites, resumo",
+      "url": "https://drive.google.com/file/d/1HlGKjJd9pvbsRpk7MeeAn786YbDmh8U-/view"
+    }
+  ],
+  "case": {
+    "title": "Odor sem prurido intenso",
+    "presentation": "Pessoa com corrimento fino e odor diferente, sem prurido intenso, solicita antifúngico.",
+    "question": "Qual conduta é mais útil?",
+    "options": [
+      "Avaliar a hipótese e os achados antes de direcionar o tratamento",
+      "Presumir candidíase em todo corrimento",
+      "Concluir tricomoníase pelo odor isolado",
+      "Ignorar sinais ginecológicos associados"
+    ],
+    "answer": 0,
+    "explanation": "O padrão pode sugerir vaginose, mas avaliação clínica e testes apropriados orientam o manejo.",
+    "reference": {
+      "title": "Ministério da Saúde — PCDT de Atenção Integral às Pessoas com IST",
+      "url": "https://www.gov.br/saude/pt-br/assuntos/pcdt/a/atencao-integral-as-pessoas-com-infeccoes-sexualmente-transmissiveis/view"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "vulvovaginites-e-corrimento:f001",
+      "question": "O pH isolado confirma candidíase, vaginose ou tricomoníase?",
+      "answer": "Não. É achado de apoio e deve ser interpretado com sintomas e testes quando disponíveis."
+    },
+    {
+      "id": "vulvovaginites-e-corrimento:f002",
+      "question": "Corrimento com dor pélvica e febre deve ser atribuído a vaginite simples?",
+      "answer": "Não. É preciso avaliar acometimento pélvico e outros diagnósticos."
+    }
+  ],
+  "questions": [
+    {
+      "id": "vulvovaginites-e-corrimento:q001",
+      "stem": "Uma mulher de 30 anos relata corrimento recorrente tratado várias vezes por conta própria com antifúngico. Desta vez, predomina odor, e não há prurido intenso. Ela não tem febre, mas está preocupada com a persistência e aceita exame para investigar a causa antes de repetir a medicação.\n\nQual estratégia é mais apropriada?",
+      "options": [
+        "Repetir o antifúngico porque toda recorrência é candidíase",
+        "Avaliar sintomas, exame e testes disponíveis antes de escolher tratamento",
+        "Confirmar vaginose pelo odor apenas",
+        "Tratar todas as parcerias como candidíase sem avaliação"
+      ],
+      "answer": 1,
+      "explanation": "O conjunto de exame, pH e testes dirigidos quando disponíveis ajuda a distinguir causas sobrepostas e permite selecionar um plano apropriado com seguimento.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Uma mulher de 30 anos relata corrimento recorrente tratado várias vezes por conta própria com antifúngico. Desta vez, predomina odor, e não há prurido intenso. Ela não tem febre, mas está preocupada com a persistência e aceita exame para investigar a causa antes de repetir a medicação.\n\nQual estratégia é mais apropriada?",
+        "options": [
+          "Repetir o antifúngico porque toda recorrência é candidíase",
+          "Avaliar sintomas, exame e testes disponíveis antes de escolher tratamento",
+          "Confirmar vaginose pelo odor apenas",
+          "Tratar todas as parcerias como candidíase sem avaliação"
+        ],
+        "answer": 1,
+        "why": [
+          "Recorrência sem diagnóstico documentado exige reconsiderar o mecanismo, e repetir antifúngico para todo corrimento pode atrasar a identificação da causa atual.",
+          "O conjunto de exame, pH e testes dirigidos quando disponíveis ajuda a distinguir causas sobrepostas e permite selecionar um plano apropriado com seguimento.",
+          "Odor é uma pista, mas não é específico isoladamente; outras causas e achados ginecológicos precisam ser considerados antes de concluir a etiologia.",
+          "Conduta para parcerias depende do diagnóstico, e tratamento automático de todos sem verificar a causa não corresponde à abordagem de candidíase ou de IST."
+        ],
+        "key": "Trate a causa identificada ou mais provável no fluxo adequado, não o corrimento como rótulo único.",
+        "ref": "Ministério da Saúde — PCDT de Atenção Integral às Pessoas com IST",
+        "url": "https://www.gov.br/saude/pt-br/assuntos/pcdt/a/atencao-integral-as-pessoas-com-infeccoes-sexualmente-transmissiveis/view",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese própria com leitura textual dirigida do acervo e confronto com referências oficiais. Nenhum enunciado ou imagem do acervo foi importado.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "Ministério da Saúde — PCDT de Atenção Integral às Pessoas com IST",
+        "url": "https://www.gov.br/saude/pt-br/assuntos/pcdt/a/atencao-integral-as-pessoas-com-infeccoes-sexualmente-transmissiveis/view",
+        "scope": "Avaliação do corrimento, interpretações clínicas e manejo das causas."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Estratégia MED — Vulvovaginites, resumo",
+        "url": "https://drive.google.com/file/d/1HlGKjJd9pvbsRpk7MeeAn786YbDmh8U-/view",
+        "scope": "Leitura dirigida a características clínicas, vaginose, candidíase e tricomoníase; manejo confrontado com o PCDT atual. Arquivo no grupo “16. Vulvovaginites” da coleção “Ginecologia - Extensivo”; não equivale à leitura integral da pasta.",
+        "driveFileId": "1HlGKjJd9pvbsRpk7MeeAn786YbDmh8U-",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}

@@ -1,0 +1,138 @@
+{
+  "schemaVersion": 1,
+  "id": "hemorragia-digestiva-alta-varicosa",
+  "legacyIndex": null,
+  "area": "Urgência e Emergência",
+  "specialty": "Emergências Digestivas",
+  "title": "Hemorragia digestiva alta varicosa",
+  "subtitle": "Suspeita em cirrose, estabilização e estratégia antes da endoscopia",
+  "summary": [
+    [
+      "Suspeite sem assumir que toda hematêmese na cirrose é varicosa",
+      "Hematêmese ou melena em cirrose e sinais de hipertensão portal elevam a suspeita. Avalie via aérea quando necessário, perfusão e grau de sangramento. Úlcera e outras causas podem coexistir; confirmação e tratamento endoscópicos dependem da avaliação profissional."
+    ],
+    [
+      "A suspeita modifica o cuidado antes do exame",
+      "Fluxos de hemorragia varicosa incluem fármaco vasoativo precoce e profilaxia antibiótica desde a admissão conforme protocolo. Inicie estabilização e organize endoscopia urgente, em geral dentro de 12 horas após ressuscitação segundo Baveno VII; instabilidade pode exigir sequenciamento individualizado para segurança."
+    ],
+    [
+      "Planeje controle do foco e prevenção de recorrência",
+      "Ligadura é tratamento endoscópico habitual das varizes esofágicas no sangramento, enquanto varizes gástricas têm estratégias próprias. Pacientes de alto risco podem se beneficiar de avaliação precoce para TIPS quando elegíveis. Procure sinais de ressangramento e coordene seguimento especializado após o controle."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Suspeite sem assumir que toda hematêmese na cirrose é varicosa",
+      "html": "<p>Hematêmese ou melena em cirrose e sinais de hipertensão portal elevam a suspeita. Avalie via aérea quando necessário, perfusão e grau de sangramento. Úlcera e outras causas podem coexistir; confirmação e tratamento endoscópicos dependem da avaliação profissional.</p>"
+    },
+    {
+      "title": "A suspeita modifica o cuidado antes do exame",
+      "html": "<p>Fluxos de hemorragia varicosa incluem fármaco vasoativo precoce e profilaxia antibiótica desde a admissão conforme protocolo. Inicie estabilização e organize endoscopia urgente, em geral dentro de 12 horas após ressuscitação segundo Baveno VII; instabilidade pode exigir sequenciamento individualizado para segurança.</p>"
+    },
+    {
+      "title": "Planeje controle do foco e prevenção de recorrência",
+      "html": "<p>Ligadura é tratamento endoscópico habitual das varizes esofágicas no sangramento, enquanto varizes gástricas têm estratégias próprias. Pacientes de alto risco podem se beneficiar de avaliação precoce para TIPS quando elegíveis. Procure sinais de ressangramento e coordene seguimento especializado após o controle.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "Consenso Baveno VII — Hipertensão portal",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11090185/"
+    },
+    {
+      "title": "Élio Castro — Hemorragia Digestiva Alta Varicosa, resumo",
+      "url": "https://drive.google.com/file/d/1WHAco1Zilw9mWMSsh-UoNhHwLuAqiIav/view"
+    }
+  ],
+  "case": {
+    "title": "Hematêmese em pessoa com cirrose",
+    "presentation": "Pessoa com cirrose conhecida apresenta hematêmese volumosa e taquicardia, sem endoscopia disponível no momento.",
+    "question": "Que cuidado não precisa esperar confirmação endoscópica?",
+    "options": [
+      "Estabilizar e seguir abordagem precoce da suspeita varicosa",
+      "Aguardar endoscopia para intervir na perfusão",
+      "Assumir que é úlcera em toda cirrose",
+      "Adiar toda avaliação após parar de vomitar"
+    ],
+    "answer": 0,
+    "explanation": "Suspeita forte justifica medidas específicas em paralelo ao suporte e à organização da endoscopia.",
+    "reference": {
+      "title": "Consenso Baveno VII — Hipertensão portal",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11090185/"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "hemorragia-digestiva-alta-varicosa:f001",
+      "question": "Vasoativo em suspeita varicosa depende de confirmação endoscópica prévia?",
+      "answer": "Não. A diretriz recomenda iniciar cedo se a suspeita é relevante."
+    },
+    {
+      "id": "hemorragia-digestiva-alta-varicosa:f002",
+      "question": "Varizes esofágicas e gástricas têm sempre a mesma técnica endoscópica?",
+      "answer": "Não. A abordagem depende da localização e da experiência do serviço."
+    }
+  ],
+  "questions": [
+    {
+      "id": "hemorragia-digestiva-alta-varicosa:q001",
+      "stem": "Um adulto com cirrose e hipertensão portal chega com hematêmese, hipotensão inicial e melena. A equipe começou a estabilização e o serviço organiza endoscopia. Não se sabe se a fonte são varizes, mas a suspeita é alta, e existe um protocolo de emergência para esse cenário.\n\nQual é a estratégia mais adequada nesse momento?",
+      "options": [
+        "Aguardar confirmação das varizes para tomar medidas específicas",
+        "Seguir a abordagem precoce da suspeita varicosa em paralelo à estabilização e à endoscopia",
+        "Orientar apenas retorno ambulatorial após melhora da pressão",
+        "Definir ligadura ou TIPS sem avaliação endoscópica e de risco"
+      ],
+      "answer": 1,
+      "explanation": "A estratégia integra estabilização, início do vasoativo e profilaxia antibiótica conforme protocolo, além de endoscopia urgente de acordo com estabilidade e disponibilidade.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Um adulto com cirrose e hipertensão portal chega com hematêmese, hipotensão inicial e melena. A equipe começou a estabilização e o serviço organiza endoscopia. Não se sabe se a fonte são varizes, mas a suspeita é alta, e existe um protocolo de emergência para esse cenário.\n\nQual é a estratégia mais adequada nesse momento?",
+        "options": [
+          "Aguardar confirmação das varizes para tomar medidas específicas",
+          "Seguir a abordagem precoce da suspeita varicosa em paralelo à estabilização e à endoscopia",
+          "Orientar apenas retorno ambulatorial após melhora da pressão",
+          "Definir ligadura ou TIPS sem avaliação endoscópica e de risco"
+        ],
+        "answer": 1,
+        "why": [
+          "A suspeita clínica significativa permite iniciar cuidados específicos antes da endoscopia, em vez de atrasar medidas durante uma hemorragia potencialmente grave.",
+          "A estratégia integra estabilização, início do vasoativo e profilaxia antibiótica conforme protocolo, além de endoscopia urgente de acordo com estabilidade e disponibilidade.",
+          "Melhora transitória da pressão não comprova controle da hemorragia nem elimina risco de ressangramento, e não deve levar a alta ambulatorial nesse quadro.",
+          "A técnica e a eventual indicação de TIPS exigem avaliação de fonte, anatomia, risco e condições do serviço; não se escolhem automaticamente para todos."
+        ],
+        "key": "Na suspeita varicosa, organize suporte e medidas específicas antes da confirmação, sem perder a avaliação da fonte.",
+        "ref": "Consenso Baveno VII — Hipertensão portal",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11090185/",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese própria com leitura textual dirigida do acervo e confronto com referências oficiais. Nenhum enunciado ou imagem do acervo foi importado.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "Consenso Baveno VII — Hipertensão portal",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11090185/",
+        "scope": "Manejo inicial do sangramento varicoso, antibiótico, vasoativo, endoscopia e avaliação de risco."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Élio Castro — Hemorragia Digestiva Alta Varicosa, resumo",
+        "url": "https://drive.google.com/file/d/1WHAco1Zilw9mWMSsh-UoNhHwLuAqiIav/view",
+        "scope": "Leitura dirigida ao reconhecimento, estabilização e abordagem específica de sangramento varicoso. Arquivo no grupo “2 Hemorragia Digestiva Alta Varicosa” da coleção “Gastroenterologia - Extensivo”; não equivale à leitura integral da pasta.",
+        "driveFileId": "1WHAco1Zilw9mWMSsh-UoNhHwLuAqiIav",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}
