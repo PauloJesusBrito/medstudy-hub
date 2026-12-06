@@ -1,0 +1,138 @@
+{
+  "schemaVersion": 1,
+  "id": "hipopituitarismo-avaliacao-dos-eixos",
+  "legacyIndex": null,
+  "area": "Clínica Médica",
+  "specialty": "Endocrinologia",
+  "title": "Hipopituitarismo: avaliação inicial dos eixos",
+  "subtitle": "Reconhecimento de deficiência central e prioridade do eixo adrenal",
+  "summary": [
+    [
+      "Deficiências de um ou mais eixos podem coexistir",
+      "História de doença selar, cirurgia ou radioterapia pode mudar a suspeita. Alterações de energia, função reprodutiva ou crescimento hormonal no adulto são inespecíficas e devem ser integradas ao contexto. Cefaleia súbita, comprometimento visual ou instabilidade podem exigir avaliação urgente."
+    ],
+    [
+      "TSH normal não exclui hipotireoidismo central",
+      "T4 livre baixo com TSH inadequadamente normal ou baixo em doença hipofisária constitui padrão sugestivo. A investigação envolve outros eixos conforme sintomas e histórico. Não use só TSH para iniciar ou ajustar conduta de uma deficiência central."
+    ],
+    [
+      "Verifique o eixo adrenal antes de repor hormônio tireoidiano",
+      "Em pessoa estável com possível deficiência de cortisol, avalie o eixo adrenal com protocolo apropriado antes de iniciar levotiroxina. Situação de suspeita de crise adrenal exige avaliação e manejo urgente sem depender de confirmação eletiva. Organize avaliação especializada."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Deficiências de um ou mais eixos podem coexistir",
+      "html": "<p>História de doença selar, cirurgia ou radioterapia pode mudar a suspeita. Alterações de energia, função reprodutiva ou crescimento hormonal no adulto são inespecíficas e devem ser integradas ao contexto. Cefaleia súbita, comprometimento visual ou instabilidade podem exigir avaliação urgente.</p>"
+    },
+    {
+      "title": "TSH normal não exclui hipotireoidismo central",
+      "html": "<p>T4 livre baixo com TSH inadequadamente normal ou baixo em doença hipofisária constitui padrão sugestivo. A investigação envolve outros eixos conforme sintomas e histórico. Não use só TSH para iniciar ou ajustar conduta de uma deficiência central.</p>"
+    },
+    {
+      "title": "Verifique o eixo adrenal antes de repor hormônio tireoidiano",
+      "html": "<p>Em pessoa estável com possível deficiência de cortisol, avalie o eixo adrenal com protocolo apropriado antes de iniciar levotiroxina. Situação de suspeita de crise adrenal exige avaliação e manejo urgente sem depender de confirmação eletiva. Organize avaliação especializada.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "Endocrine Society — Hormone Replacement in Hypopituitarism in Adults",
+      "url": "https://www.endocrine.org/clinical-practice-guidelines/hormone-replacement-in-hypopituitarism"
+    },
+    {
+      "title": "Estratégia MED — Hipófise: fisiologia, livro digital",
+      "url": "https://drive.google.com/file/d/1DX1c3LnwD1_vq1EioutU0miPD35plnjn/view"
+    }
+  ],
+  "case": {
+    "title": "TSH normal em pessoa operada da hipófise",
+    "presentation": "Paciente apresenta T4 livre baixo apesar de TSH dentro da faixa, após cirurgia hipofisária.",
+    "question": "Qual aspecto de segurança precisa entrar na avaliação?",
+    "options": [
+      "Possível deficiência associada de cortisol",
+      "Concluir tireoide normal pelo TSH",
+      "Iniciar reposição sem avaliar os demais eixos",
+      "Descartar efeito da doença hipofisária"
+    ],
+    "answer": 0,
+    "explanation": "Hipotireoidismo central pode coexistir com insuficiência adrenal central, que deve ser considerada antes da reposição tireoidiana.",
+    "reference": {
+      "title": "Endocrine Society — Hormone Replacement in Hypopituitarism in Adults",
+      "url": "https://www.endocrine.org/clinical-practice-guidelines/hormone-replacement-in-hypopituitarism"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "hipopituitarismo-avaliacao-dos-eixos:f001",
+      "question": "Qual exame tireoidiano complementa o TSH na suspeita de deficiência central?",
+      "answer": "T4 livre, interpretado com a doença hipofisária e o contexto clínico."
+    },
+    {
+      "id": "hipopituitarismo-avaliacao-dos-eixos:f002",
+      "question": "Qual eixo precisa de atenção antes da levotiroxina quando há risco de deficiência central associada?",
+      "answer": "Eixo adrenal, para reduzir risco de descompensar deficiência de cortisol."
+    }
+  ],
+  "questions": [
+    {
+      "id": "hipopituitarismo-avaliacao-dos-eixos:q001",
+      "stem": "Um homem de 49 anos foi submetido a cirurgia hipofisária e agora apresenta fadiga persistente. Está hemodinamicamente estável. O T4 livre está baixo e o TSH está na faixa de referência. A equipe considera hipotireoidismo central e não tem avaliação recente do eixo adrenal.\n\nQual é a medida mais segura antes de iniciar reposição tireoidiana?",
+      "options": [
+        "Descartar hipotireoidismo porque o TSH é normal",
+        "Avaliar o eixo adrenal, com atenção a deficiência de cortisol antes da levotiroxina",
+        "Iniciar reposição e acompanhar só o TSH",
+        "Solicitar apenas novo TSH em seis meses, sem avaliar outros eixos"
+      ],
+      "answer": 1,
+      "explanation": "Deficiência de cortisol pode coexistir, e avaliar ou proteger o eixo conforme o quadro reduz risco de descompensação ao iniciar reposição tireoidiana.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Um homem de 49 anos foi submetido a cirurgia hipofisária e agora apresenta fadiga persistente. Está hemodinamicamente estável. O T4 livre está baixo e o TSH está na faixa de referência. A equipe considera hipotireoidismo central e não tem avaliação recente do eixo adrenal.\n\nQual é a medida mais segura antes de iniciar reposição tireoidiana?",
+        "options": [
+          "Descartar hipotireoidismo porque o TSH é normal",
+          "Avaliar o eixo adrenal, com atenção a deficiência de cortisol antes da levotiroxina",
+          "Iniciar reposição e acompanhar só o TSH",
+          "Solicitar apenas novo TSH em seis meses, sem avaliar outros eixos"
+        ],
+        "answer": 1,
+        "why": [
+          "O TSH normal pode ser inadequado quando o T4 livre está baixo; em doença hipofisária isso não exclui deficiência central.",
+          "Deficiência de cortisol pode coexistir, e avaliar ou proteger o eixo conforme o quadro reduz risco de descompensação ao iniciar reposição tireoidiana.",
+          "Usar apenas TSH para acompanhar deficiência central ignora o T4 livre e também deixa de verificar a segurança adrenal antes do tratamento.",
+          "A presença de manifestações e de uma alteração hormonal em pessoa com contexto hipofisário favorece investigação atual, não adiamento automático sem avaliação."
+        ],
+        "key": "Em suspeita de hipopituitarismo, pense nos eixos em conjunto e priorize a segurança adrenal.",
+        "ref": "Endocrine Society — Hormone Replacement in Hypopituitarism in Adults",
+        "url": "https://www.endocrine.org/clinical-practice-guidelines/hormone-replacement-in-hypopituitarism",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese própria com leitura textual dirigida do acervo e confronto com referências oficiais. Nenhum enunciado ou imagem do acervo foi importado.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "Endocrine Society — Hormone Replacement in Hypopituitarism in Adults",
+        "url": "https://www.endocrine.org/clinical-practice-guidelines/hormone-replacement-in-hypopituitarism",
+        "scope": "Avaliação da função hipofisária, reconhecimento de hipotireoidismo central e segurança de reposição."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Estratégia MED — Hipófise: fisiologia, livro digital",
+        "url": "https://drive.google.com/file/d/1DX1c3LnwD1_vq1EioutU0miPD35plnjn/view",
+        "scope": "Leitura dos eixos hipofisários e da deficiência central de cortisol, confrontada com a diretriz. Arquivo no grupo “24. Hipófise - Fisiologia da Hipófise e Hipopituitarismo” da coleção “Endocrinologia-extensivo”; não equivale à leitura integral da pasta.",
+        "driveFileId": "1DX1c3LnwD1_vq1EioutU0miPD35plnjn",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}

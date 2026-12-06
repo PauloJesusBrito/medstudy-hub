@@ -1,0 +1,138 @@
+{
+  "schemaVersion": 1,
+  "id": "financiamento-do-sus-e-transparencia",
+  "legacyIndex": null,
+  "area": "Medicina Preventiva e APS",
+  "specialty": "Políticas de Saúde",
+  "title": "Financiamento do SUS: o que entra na conta",
+  "subtitle": "Ações e serviços públicos de saúde, prestação de contas e controle social",
+  "summary": [
+    [
+      "Gasto relacionado à saúde não é automaticamente elegível",
+      "A legislação define as ações e serviços públicos de saúde e lista critérios de inclusão e exclusão. Analise finalidade, universalidade, execução e vínculo com as atribuições de saúde, à luz do texto vigente. Não use apenas o nome da secretaria ou de uma rubrica como prova."
+    ],
+    [
+      "Aplicação mínima e distribuição são conceitos distintos",
+      "O financiamento tem responsabilidades nos diferentes entes, e recursos podem ser transferidos entre fundos sob regras específicas. Cumprir piso não substitui o exame da destinação e dos resultados. Percentuais ou componentes de programas exigem consulta atualizada."
+    ],
+    [
+      "A prestação de contas embasa fiscalização e controle social",
+      "Informações em sistemas oficiais e relatórios permitem acompanhar a aplicação e discutir desvios. O conselho de saúde e órgãos de controle têm papéis próprios de acompanhamento e avaliação. Transparência não equivale a aprovação automática de toda despesa listada."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Gasto relacionado à saúde não é automaticamente elegível",
+      "html": "<p>A legislação define as ações e serviços públicos de saúde e lista critérios de inclusão e exclusão. Analise finalidade, universalidade, execução e vínculo com as atribuições de saúde, à luz do texto vigente. Não use apenas o nome da secretaria ou de uma rubrica como prova.</p>"
+    },
+    {
+      "title": "Aplicação mínima e distribuição são conceitos distintos",
+      "html": "<p>O financiamento tem responsabilidades nos diferentes entes, e recursos podem ser transferidos entre fundos sob regras específicas. Cumprir piso não substitui o exame da destinação e dos resultados. Percentuais ou componentes de programas exigem consulta atualizada.</p>"
+    },
+    {
+      "title": "A prestação de contas embasa fiscalização e controle social",
+      "html": "<p>Informações em sistemas oficiais e relatórios permitem acompanhar a aplicação e discutir desvios. O conselho de saúde e órgãos de controle têm papéis próprios de acompanhamento e avaliação. Transparência não equivale a aprovação automática de toda despesa listada.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "Brasil — Lei Complementar nº 141/2012, texto consolidado",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp141.htm"
+    },
+    {
+      "title": "Estratégia MED — Financiamento em Saúde, resumo",
+      "url": "https://drive.google.com/file/d/1w2k6gtKxKyAtkWiVleBkVxzQVMg32y94/view"
+    }
+  ],
+  "case": {
+    "title": "Uma rubrica não basta",
+    "presentation": "Equipe de controle analisa gasto classificado como saúde na contabilidade local, sem evidência de elegibilidade.",
+    "question": "Qual referência usar?",
+    "options": [
+      "Critérios e exclusões da LC nº 141/2012",
+      "Nome da unidade gestora como única prova",
+      "Aprovação automática por existir relatório",
+      "Soma de toda a despesa municipal"
+    ],
+    "answer": 0,
+    "explanation": "A natureza da despesa precisa atender aos critérios legais.",
+    "reference": {
+      "title": "Brasil — Lei Complementar nº 141/2012, texto consolidado",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp141.htm"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "financiamento-do-sus-e-transparencia:f001",
+      "question": "Uma despesa paga com orçamento da saúde conta automaticamente no mínimo?",
+      "answer": "Não. É necessário verificar se atende à classificação legal vigente."
+    },
+    {
+      "id": "financiamento-do-sus-e-transparencia:f002",
+      "question": "Por que registrar aplicação e resultados nos instrumentos oficiais?",
+      "answer": "Para permitir transparência, fiscalização e acompanhamento pelo controle social."
+    }
+  ],
+  "questions": [
+    {
+      "id": "financiamento-do-sus-e-transparencia:q001",
+      "stem": "Uma equipe municipal prepara a prestação de contas do SUS e encontra uma despesa registrada em rubrica da saúde, mas de finalidade ainda controversa. O relatório foi publicado e uma pessoa propõe incluí-la automaticamente no cálculo do mínimo só porque passou pela secretaria de saúde.\n\nQual análise é mais adequada?",
+      "options": [
+        "Verificar se a despesa atende aos critérios legais de ações e serviços públicos de saúde antes de computá-la",
+        "Aceitar a inclusão por estar em rubrica da secretaria de saúde",
+        "Computar todo gasto público se alguma associação com saúde puder ser alegada",
+        "Considerar que publicação do relatório prova a elegibilidade sem avaliação adicional"
+      ],
+      "answer": 0,
+      "explanation": "A LC nº 141/2012 orienta avaliar finalidade e critérios de elegibilidade, independentemente da rubrica ou do órgão que efetuou a despesa.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Uma equipe municipal prepara a prestação de contas do SUS e encontra uma despesa registrada em rubrica da saúde, mas de finalidade ainda controversa. O relatório foi publicado e uma pessoa propõe incluí-la automaticamente no cálculo do mínimo só porque passou pela secretaria de saúde.\n\nQual análise é mais adequada?",
+        "options": [
+          "Verificar se a despesa atende aos critérios legais de ações e serviços públicos de saúde antes de computá-la",
+          "Aceitar a inclusão por estar em rubrica da secretaria de saúde",
+          "Computar todo gasto público se alguma associação com saúde puder ser alegada",
+          "Considerar que publicação do relatório prova a elegibilidade sem avaliação adicional"
+        ],
+        "answer": 0,
+        "why": [
+          "A LC nº 141/2012 orienta avaliar finalidade e critérios de elegibilidade, independentemente da rubrica ou do órgão que efetuou a despesa.",
+          "O uso de uma rubrica da saúde não demonstra que o objeto do gasto se enquadra nos requisitos e exclusões legais.",
+          "Uma relação indireta com saúde não transforma toda despesa pública em ação ou serviço de saúde elegível para cumprir o mínimo.",
+          "A publicidade permite fiscalização, mas não substitui exame quanto ao fundamento e à classificação exigida pela legislação para determinada despesa."
+        ],
+        "key": "Cheque o que a lei considera elegível antes de somar ao mínimo.",
+        "ref": "Brasil — Lei Complementar nº 141/2012, texto consolidado",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp141.htm",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese própria com leitura textual dirigida do acervo e confronto com referências oficiais. Nenhum enunciado ou imagem do acervo foi importado.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "Brasil — Lei Complementar nº 141/2012, texto consolidado",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp141.htm",
+        "scope": "Despesas elegíveis, aplicação mínima, transparência, fiscalização e avaliação."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Estratégia MED — Financiamento em Saúde, resumo",
+        "url": "https://drive.google.com/file/d/1w2k6gtKxKyAtkWiVleBkVxzQVMg32y94/view",
+        "scope": "Leitura dirigida à Lei Complementar nº 141/2012 e às transferências, com atualização pelo texto oficial. Arquivo no grupo “18 - Financiamento em Saúde” da coleção “Medicina Preventiva”; não equivale à leitura integral da pasta.",
+        "driveFileId": "1w2k6gtKxKyAtkWiVleBkVxzQVMg32y94",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}
