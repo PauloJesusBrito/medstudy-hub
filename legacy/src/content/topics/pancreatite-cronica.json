@@ -1,0 +1,138 @@
+{
+  "schemaVersion": 1,
+  "id": "pancreatite-cronica",
+  "legacyIndex": null,
+  "area": "Clínica Médica",
+  "specialty": "Gastroenterologia",
+  "title": "Pancreatite crônica",
+  "subtitle": "Dor recorrente, insuficiência pancreática e investigação por imagem",
+  "summary": [
+    [
+      "Sugestão clínica não se resume ao álcool",
+      "Dor recorrente no epigástrio, perda ponderal, esteatorreia e diabetes em contexto pancreático podem levantar suspeita. Investigue tabagismo, álcool, episódios prévios de pancreatite, história familiar e outras causas. Ausência de um fator de risco clássico não exclui doença."
+    ],
+    [
+      "Estruture a confirmação com imagem",
+      "TC ou RM podem evidenciar alterações ductais, atrofia ou calcificações e ajudar com os diferenciais. Lipase normal não afasta pancreatite crônica. Quando persiste dúvida após avaliação inicial, exames adicionais e investigação de outras causas são selecionados pela equipe especializada."
+    ],
+    [
+      "Reconheça a perda exócrina e endócrina",
+      "Esteatorreia e perda ponderal orientam avaliar insuficiência exócrina e estado nutricional. Reposição enzimática conforme indicação não substitui avaliar sintomas novos ou outras causas do emagrecimento. Acompanhe glicemia, nutrição, cessação do tabaco e álcool conforme preferências e recursos."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Sugestão clínica não se resume ao álcool",
+      "html": "<p>Dor recorrente no epigástrio, perda ponderal, esteatorreia e diabetes em contexto pancreático podem levantar suspeita. Investigue tabagismo, álcool, episódios prévios de pancreatite, história familiar e outras causas. Ausência de um fator de risco clássico não exclui doença.</p>"
+    },
+    {
+      "title": "Estruture a confirmação com imagem",
+      "html": "<p>TC ou RM podem evidenciar alterações ductais, atrofia ou calcificações e ajudar com os diferenciais. Lipase normal não afasta pancreatite crônica. Quando persiste dúvida após avaliação inicial, exames adicionais e investigação de outras causas são selecionados pela equipe especializada.</p>"
+    },
+    {
+      "title": "Reconheça a perda exócrina e endócrina",
+      "html": "<p>Esteatorreia e perda ponderal orientam avaliar insuficiência exócrina e estado nutricional. Reposição enzimática conforme indicação não substitui avaliar sintomas novos ou outras causas do emagrecimento. Acompanhe glicemia, nutrição, cessação do tabaco e álcool conforme preferências e recursos.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "American College of Gastroenterology — Diretriz de pancreatite crônica",
+      "url": "https://doi.org/10.14309/ajg.0000000000000535"
+    },
+    {
+      "title": "Estratégia MED — Pancreatite Aguda e Crônica, resumo",
+      "url": "https://drive.google.com/file/d/1YLRM7rKaWqTSobp7RCO4AxMyLXIv2r_i/view"
+    }
+  ],
+  "case": {
+    "title": "Esteatorreia e calcificações pancreáticas",
+    "presentation": "Pessoa tem dor epigástrica recorrente, fezes oleosas e calcificações pancreáticas na tomografia.",
+    "question": "Qual complicação deve ser avaliada?",
+    "options": [
+      "Insuficiência pancreática exócrina",
+      "Supor diagnóstico de pancreatite aguda só pela dor crônica",
+      "Excluir doença por lipase normal",
+      "Atribuir todo emagrecimento à dieta sem avaliar"
+    ],
+    "answer": 0,
+    "explanation": "Esteatorreia e perda ponderal podem refletir prejuízo de digestão por insuficiência exócrina.",
+    "reference": {
+      "title": "American College of Gastroenterology — Diretriz de pancreatite crônica",
+      "url": "https://doi.org/10.14309/ajg.0000000000000535"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "pancreatite-cronica:f001",
+      "question": "Lipase normal exclui pancreatite crônica?",
+      "answer": "Não. O diagnóstico integra história, imagem e investigação de função pancreática conforme o caso."
+    },
+    {
+      "id": "pancreatite-cronica:f002",
+      "question": "Qual é o objetivo principal da reposição enzimática indicada?",
+      "answer": "Ajudar no tratamento da insuficiência exócrina e de suas consequências nutricionais, não tratar automaticamente toda dor."
+    }
+  ],
+  "questions": [
+    {
+      "id": "pancreatite-cronica:q001",
+      "stem": "Um homem de 58 anos apresenta dor epigástrica recorrente e relata fezes oleosas que flutuam, com emagrecimento recente. A tomografia mostra calcificações pancreáticas, e a lipase está normal na consulta atual. Não há sinais de emergência e a equipe quer definir a prioridade da investigação ambulatorial.\n\nQual conduta é mais apropriada?",
+      "options": [
+        "Excluir pancreatite crônica pela lipase normal",
+        "Avaliar insuficiência exócrina e estado nutricional em provável pancreatite crônica",
+        "Usar só um valor de lipase para definir extensão",
+        "Ignorar emagrecimento porque a imagem já mostrou calcificações"
+      ],
+      "answer": 1,
+      "explanation": "Alterações estruturais, esteatorreia e perda de peso apoiam investigar insuficiência exócrina e repercussões nutricionais, além de considerar outras causas se houver elementos discordantes.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Um homem de 58 anos apresenta dor epigástrica recorrente e relata fezes oleosas que flutuam, com emagrecimento recente. A tomografia mostra calcificações pancreáticas, e a lipase está normal na consulta atual. Não há sinais de emergência e a equipe quer definir a prioridade da investigação ambulatorial.\n\nQual conduta é mais apropriada?",
+        "options": [
+          "Excluir pancreatite crônica pela lipase normal",
+          "Avaliar insuficiência exócrina e estado nutricional em provável pancreatite crônica",
+          "Usar só um valor de lipase para definir extensão",
+          "Ignorar emagrecimento porque a imagem já mostrou calcificações"
+        ],
+        "answer": 1,
+        "why": [
+          "Lipase normal fora de um episódio agudo não exclui doença crônica e deve ser interpretada com a evolução e os achados de imagem.",
+          "Alterações estruturais, esteatorreia e perda de peso apoiam investigar insuficiência exócrina e repercussões nutricionais, além de considerar outras causas se houver elementos discordantes.",
+          "A lipase não mede gravidade ou extensão da doença crônica e não substitui avaliação da função pancreática, dos sintomas e da imagem.",
+          "Emagrecimento precisa ser caracterizado e acompanhado; calcificações sugerem doença crônica, mas não explicam obrigatoriamente todos os sintomas sem avaliação dirigida."
+        ],
+        "key": "A função pancreática e o estado nutricional precisam ser avaliados além da imagem.",
+        "ref": "American College of Gastroenterology — Diretriz de pancreatite crônica",
+        "url": "https://doi.org/10.14309/ajg.0000000000000535",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese própria com leitura textual dirigida do acervo e confronto com referências oficiais. Nenhum enunciado ou imagem do acervo foi importado.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "American College of Gastroenterology — Diretriz de pancreatite crônica",
+        "url": "https://doi.org/10.14309/ajg.0000000000000535",
+        "scope": "Diagnóstico por imagem, etiologias e medidas de cuidado."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Estratégia MED — Pancreatite Aguda e Crônica, resumo",
+        "url": "https://drive.google.com/file/d/1YLRM7rKaWqTSobp7RCO4AxMyLXIv2r_i/view",
+        "scope": "Leitura adicional da seção de pancreatite crônica, alterações estruturais e consequências exócrinas; não duplica o PDF usado para pancreatite aguda. Arquivo no grupo “8. Pancreatite Aguda e Crônica (Pancreatites)” da coleção “Gastroenterologia - Extensivo”; não equivale à leitura integral da pasta.",
+        "driveFileId": "1YLRM7rKaWqTSobp7RCO4AxMyLXIv2r_i",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}

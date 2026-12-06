@@ -1,0 +1,138 @@
+{
+  "schemaVersion": 1,
+  "id": "restricao-de-crescimento-fetal",
+  "legacyIndex": null,
+  "area": "Ginecologia e Obstetrícia",
+  "specialty": "Obstetrícia",
+  "title": "Restrição do crescimento fetal",
+  "subtitle": "Datação, tamanho, Doppler e vigilância individualizada",
+  "summary": [
+    [
+      "Comece pela datação e pela qualidade das medidas",
+      "Uma datação confiável permite interpretar peso fetal estimado e circunferência abdominal. Na diretriz SMFM, valor abaixo do percentil 10 em um desses indicadores atende à definição operacional de restrição para investigação. Nem todo feto pequeno tem disfunção placentária; evolução, gravidade e Doppler ajudam a estimar risco."
+    ],
+    [
+      "Acrescente avaliação placentária e contexto materno",
+      "Revise pressão arterial, antecedentes e possíveis causas fetais quando indicadas. Doppler de artéria umbilical permite avaliar comprometimento da circulação placentária. Fluxo diastólico ausente ou reverso muda risco e intensidade do acompanhamento, sem ser interpretado isoladamente da idade gestacional e do quadro."
+    ],
+    [
+      "Organize vigilância e nascimento de forma individualizada",
+      "A equipe acompanha crescimento, bem-estar fetal e situação materna, conforme gravidade, janela gestacional e recursos. Não programe momento ou via de parto apenas por um único percentil. Explique retorno por redução de movimentos fetais ou outros alertas e coordene encaminhamento de alto risco."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Comece pela datação e pela qualidade das medidas",
+      "html": "<p>Uma datação confiável permite interpretar peso fetal estimado e circunferência abdominal. Na diretriz SMFM, valor abaixo do percentil 10 em um desses indicadores atende à definição operacional de restrição para investigação. Nem todo feto pequeno tem disfunção placentária; evolução, gravidade e Doppler ajudam a estimar risco.</p>"
+    },
+    {
+      "title": "Acrescente avaliação placentária e contexto materno",
+      "html": "<p>Revise pressão arterial, antecedentes e possíveis causas fetais quando indicadas. Doppler de artéria umbilical permite avaliar comprometimento da circulação placentária. Fluxo diastólico ausente ou reverso muda risco e intensidade do acompanhamento, sem ser interpretado isoladamente da idade gestacional e do quadro.</p>"
+    },
+    {
+      "title": "Organize vigilância e nascimento de forma individualizada",
+      "html": "<p>A equipe acompanha crescimento, bem-estar fetal e situação materna, conforme gravidade, janela gestacional e recursos. Não programe momento ou via de parto apenas por um único percentil. Explique retorno por redução de movimentos fetais ou outros alertas e coordene encaminhamento de alto risco.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "Society for Maternal-Fetal Medicine — Diagnóstico e manejo da restrição de crescimento fetal",
+      "url": "https://publications.smfm.org/publications/289-society-for-maternal-fetal-medicine-consult-series-52/"
+    },
+    {
+      "title": "Natália Carvalho — Restrição do Crescimento Fetal e Óbito Fetal, resumo",
+      "url": "https://drive.google.com/file/d/1WonI8exHw6FJC9Hs4VsPbAQHINK_lM5A/view"
+    }
+  ],
+  "case": {
+    "title": "Biometria pequena e Doppler alterado",
+    "presentation": "Ultrassom mostra peso estimado abaixo do percentil 10 com alteração da artéria umbilical.",
+    "question": "Qual é o próximo passo?",
+    "options": [
+      "Estratificar risco e coordenar vigilância especializada",
+      "Atribuir a tamanho constitucional sem avaliar",
+      "Indicar a mesma data de parto para todos",
+      "Desconsiderar o Doppler"
+    ],
+    "answer": 0,
+    "explanation": "O conjunto exige avaliação da trajetória e da circulação placentária, com planejamento pelo contexto.",
+    "reference": {
+      "title": "Society for Maternal-Fetal Medicine — Diagnóstico e manejo da restrição de crescimento fetal",
+      "url": "https://publications.smfm.org/publications/289-society-for-maternal-fetal-medicine-consult-series-52/"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "restricao-de-crescimento-fetal:f001",
+      "question": "O percentil isolado define data e via de parto?",
+      "answer": "Não. Idade gestacional, Doppler, condições maternas e bem-estar fetal orientam a decisão."
+    },
+    {
+      "id": "restricao-de-crescimento-fetal:f002",
+      "question": "Por que confirmar a idade gestacional?",
+      "answer": "Erros na datação mudam a interpretação dos percentis e podem levar a decisões inadequadas."
+    }
+  ],
+  "questions": [
+    {
+      "id": "restricao-de-crescimento-fetal:q001",
+      "stem": "Uma gestante de 32 semanas com datação bem estabelecida apresenta peso fetal estimado no percentil 7. O Doppler de artéria umbilical está alterado, e a equipe ainda precisa completar a vigilância materno-fetal. A gestante pergunta se o tamanho em si é suficiente para definir quando o bebê deve nascer.\n\nQual resposta é mais adequada?",
+      "options": [
+        "O percentil isolado define data e via de parto",
+        "Confirmar apenas feto constitucionalmente pequeno",
+        "Integrar Doppler, evolução, idade gestacional e bem-estar para planejar o cuidado",
+        "Desconsiderar a alteração Doppler porque o peso não caiu abaixo do percentil 3"
+      ],
+      "answer": 2,
+      "explanation": "O planejamento precisa integrar extensão da alteração, evolução, bem-estar fetal, contexto materno e idade gestacional, evitando decisões apoiadas em um número isolado.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Uma gestante de 32 semanas com datação bem estabelecida apresenta peso fetal estimado no percentil 7. O Doppler de artéria umbilical está alterado, e a equipe ainda precisa completar a vigilância materno-fetal. A gestante pergunta se o tamanho em si é suficiente para definir quando o bebê deve nascer.\n\nQual resposta é mais adequada?",
+        "options": [
+          "O percentil isolado define data e via de parto",
+          "Confirmar apenas feto constitucionalmente pequeno",
+          "Integrar Doppler, evolução, idade gestacional e bem-estar para planejar o cuidado",
+          "Desconsiderar a alteração Doppler porque o peso não caiu abaixo do percentil 3"
+        ],
+        "answer": 2,
+        "why": [
+          "O mesmo achado biométrico pode ter implicações distintas conforme idade gestacional, circulação placentária, evolução de crescimento e situação clínica materna e fetal.",
+          "Uma medida pequena associada a Doppler alterado não deve ser explicada como constitucional sem avaliar gravidade e risco em acompanhamento especializado.",
+          "O planejamento precisa integrar extensão da alteração, evolução, bem-estar fetal, contexto materno e idade gestacional, evitando decisões apoiadas em um número isolado.",
+          "Doppler alterado é clinicamente relevante mesmo quando o peso não está abaixo do percentil três; acompanha a avaliação de provável comprometimento placentário."
+        ],
+        "key": "O percentil abre a investigação; o contexto define a vigilância e o nascimento.",
+        "ref": "Society for Maternal-Fetal Medicine — Diagnóstico e manejo da restrição de crescimento fetal",
+        "url": "https://publications.smfm.org/publications/289-society-for-maternal-fetal-medicine-consult-series-52/",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese própria com leitura textual dirigida do acervo e confronto com referências oficiais. Nenhum enunciado ou imagem do acervo foi importado.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "Society for Maternal-Fetal Medicine — Diagnóstico e manejo da restrição de crescimento fetal",
+        "url": "https://publications.smfm.org/publications/289-society-for-maternal-fetal-medicine-consult-series-52/",
+        "scope": "Definição biométrica, Doppler umbilical e planejamento da vigilância."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Natália Carvalho — Restrição do Crescimento Fetal e Óbito Fetal, resumo",
+        "url": "https://drive.google.com/file/d/1WonI8exHw6FJC9Hs4VsPbAQHINK_lM5A/view",
+        "scope": "Leitura da seção de restrição, diagnóstico biométrico, avaliação placentária e Doppler; não inclui todo o conteúdo de óbito fetal. Arquivo no grupo “20. Restrição de Crescimento Fetal e Óbito Fetal (1)” da coleção “Obstetrícia - Extensivo 25 (1)”; não equivale à leitura integral da pasta.",
+        "driveFileId": "1WonI8exHw6FJC9Hs4VsPbAQHINK_lM5A",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}
