@@ -1,0 +1,138 @@
+{
+  "schemaVersion": 1,
+  "id": "refluxo-gastroesofagico-em-lactentes",
+  "legacyIndex": null,
+  "area": "Pediatria",
+  "specialty": "Gastroenterologia Pediátrica",
+  "title": "Refluxo gastroesofágico em lactentes",
+  "subtitle": "Regurgitação fisiológica, sinais de alarme e cuidado sem excesso de exames",
+  "summary": [
+    [
+      "Observe o efeito no crescimento e no bem-estar",
+      "Regurgitação isolada, sem esforço, é comum no primeiro ano. Lactente que ganha peso, se alimenta e está bem não precisa automaticamente de exames nem supressão ácida. Doença do refluxo implica sintomas incômodos ou complicações atribuíveis ao refluxo."
+    ],
+    [
+      "Não atribua sinais de alarme ao refluxo",
+      "Vômitos biliosos, em jato persistente, perda de peso, hematêmese ou alterações neurológicas pedem avaliação dirigida para causas alternativas. Considere alergia alimentar em contexto compatível; não elimine alimentos indiscriminadamente."
+    ],
+    [
+      "Medidas iniciais e sono seguro",
+      "Revise volume e frequência das mamadas e evite sobrealimentação. Ajustes como espessamento são seletivos. Para dormir, mantenha decúbito dorsal em superfície firme e plana; elevar colchão ou pôr em prono não é recomendado como tratamento. Evite testar IBP empiricamente em lactente saudável com regurgitação simples."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Observe o efeito no crescimento e no bem-estar",
+      "html": "<p>Regurgitação isolada, sem esforço, é comum no primeiro ano. Lactente que ganha peso, se alimenta e está bem não precisa automaticamente de exames nem supressão ácida. Doença do refluxo implica sintomas incômodos ou complicações atribuíveis ao refluxo.</p>"
+    },
+    {
+      "title": "Não atribua sinais de alarme ao refluxo",
+      "html": "<p>Vômitos biliosos, em jato persistente, perda de peso, hematêmese ou alterações neurológicas pedem avaliação dirigida para causas alternativas. Considere alergia alimentar em contexto compatível; não elimine alimentos indiscriminadamente.</p>"
+    },
+    {
+      "title": "Medidas iniciais e sono seguro",
+      "html": "<p>Revise volume e frequência das mamadas e evite sobrealimentação. Ajustes como espessamento são seletivos. Para dormir, mantenha decúbito dorsal em superfície firme e plana; elevar colchão ou pôr em prono não é recomendado como tratamento. Evite testar IBP empiricamente em lactente saudável com regurgitação simples.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "NASPGHAN–ESPGHAN — Diretriz de refluxo gastroesofágico pediátrico",
+      "url": "https://naspghan.org/wp-content/uploads/2024/01/PedGERD-Summary_Short-revised-January-2024.pdf"
+    },
+    {
+      "title": "Estratégia MED — Doença do Refluxo Gastroesofágico em Pediatria, resumo",
+      "url": "https://drive.google.com/file/d/1vfS__B6Q-DlOG0BbwriW4CddGzIm24cZ/view"
+    }
+  ],
+  "case": {
+    "title": "Regurgitação com crescimento preservado",
+    "presentation": "Lactente de quatro meses regurgita após mamadas e acompanha sua curva de peso.",
+    "question": "Qual manejo inicial?",
+    "options": [
+      "Orientação e seguimento, sem IBP de rotina",
+      "IBP obrigatório",
+      "Dormir de bruços",
+      "Endoscopia imediata"
+    ],
+    "answer": 0,
+    "explanation": "Se não há sinais de alarme, o cuidado inicial é avaliação da alimentação e seguimento.",
+    "reference": {
+      "title": "NASPGHAN–ESPGHAN — Diretriz de refluxo gastroesofágico pediátrico",
+      "url": "https://naspghan.org/wp-content/uploads/2024/01/PedGERD-Summary_Short-revised-January-2024.pdf"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "refluxo-gastroesofagico-em-lactentes:f001",
+      "question": "Regurgitação de lactente saudável indica IBP?",
+      "answer": "Não. Regurgitação isolada não é indicação habitual de supressão ácida."
+    },
+    {
+      "id": "refluxo-gastroesofagico-em-lactentes:f002",
+      "question": "Qual posição de sono manter mesmo com refluxo?",
+      "answer": "Decúbito dorsal, em superfície firme e plana."
+    }
+  ],
+  "questions": [
+    {
+      "id": "refluxo-gastroesofagico-em-lactentes:q001",
+      "stem": "Um lactente de quatro meses é levado à unidade por regurgitar pequenas quantidades de leite após algumas mamadas. Não há vômito bilioso ou em jato, dor persistente, recusa alimentar ou perda de peso. Exame físico e trajetória de crescimento são adequados, e a família pergunta sobre medicamentos.\n\nQual abordagem inicial é mais adequada?",
+      "options": [
+        "Iniciar omeprazol para toda regurgitação",
+        "Avaliar alimentação, tranquilizar e programar acompanhamento",
+        "Colocar em prono para dormir",
+        "Solicitar endoscopia de rotina"
+      ],
+      "answer": 1,
+      "explanation": "Crescimento preservado e ausência de sinais de alerta favorecem orientação sobre alimentação e seguimento em vez de investigação ou medicação imediata.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Um lactente de quatro meses é levado à unidade por regurgitar pequenas quantidades de leite após algumas mamadas. Não há vômito bilioso ou em jato, dor persistente, recusa alimentar ou perda de peso. Exame físico e trajetória de crescimento são adequados, e a família pergunta sobre medicamentos.\n\nQual abordagem inicial é mais adequada?",
+        "options": [
+          "Iniciar omeprazol para toda regurgitação",
+          "Avaliar alimentação, tranquilizar e programar acompanhamento",
+          "Colocar em prono para dormir",
+          "Solicitar endoscopia de rotina"
+        ],
+        "answer": 1,
+        "why": [
+          "Supressão ácida não é indicada para regurgitação fisiológica isolada e expõe o lactente a medicação sem benefício esperado nesse contexto.",
+          "Crescimento preservado e ausência de sinais de alerta favorecem orientação sobre alimentação e seguimento em vez de investigação ou medicação imediata.",
+          "Dormir em prono não é tratamento apropriado e conflita com recomendações de sono seguro; mantenha o decúbito dorsal em superfície plana.",
+          "Um lactente que cresce bem e não apresenta sinais de alarme não precisa de endoscopia de rotina por regurgitação simples."
+        ],
+        "key": "O impacto clínico é que diferencia regurgitação habitual de doença a investigar.",
+        "ref": "NASPGHAN–ESPGHAN — Diretriz de refluxo gastroesofágico pediátrico",
+        "url": "https://naspghan.org/wp-content/uploads/2024/01/PedGERD-Summary_Short-revised-January-2024.pdf",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese própria com leitura textual dirigida do acervo e confronto com referências oficiais. Nenhum enunciado ou imagem do acervo foi importado.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "NASPGHAN–ESPGHAN — Diretriz de refluxo gastroesofágico pediátrico",
+        "url": "https://naspghan.org/wp-content/uploads/2024/01/PedGERD-Summary_Short-revised-January-2024.pdf",
+        "scope": "Diferença entre refluxo fisiológico e doença; sinais de alerta e limites de tratamento empírico."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Estratégia MED — Doença do Refluxo Gastroesofágico em Pediatria, resumo",
+        "url": "https://drive.google.com/file/d/1vfS__B6Q-DlOG0BbwriW4CddGzIm24cZ/view",
+        "scope": "Leitura de manifestações, ganho de peso, alimentação e sinais de alarme. Arquivo no grupo “41. Doença do Refluxo Gastroesofágico em Pediatria” da coleção “Pediatria - Extensivo”; não equivale à leitura integral da pasta.",
+        "driveFileId": "1vfS__B6Q-DlOG0BbwriW4CddGzIm24cZ",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}

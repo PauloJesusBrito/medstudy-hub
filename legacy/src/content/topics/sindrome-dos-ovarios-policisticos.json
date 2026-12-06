@@ -1,0 +1,138 @@
+{
+  "schemaVersion": 1,
+  "id": "sindrome-dos-ovarios-policisticos",
+  "legacyIndex": null,
+  "area": "Ginecologia e Obstetrícia",
+  "specialty": "Ginecologia",
+  "title": "Síndrome dos ovários policísticos",
+  "subtitle": "Critérios no adulto, cautelas na adolescência e cuidado metabólico",
+  "summary": [
+    [
+      "Nos adultos, dois de três critérios depois de excluir mimetizadores",
+      "O conjunto inclui disfunção ovulatória, hiperandrogenismo clínico ou bioquímico e morfologia ovariana policística. Na diretriz de 2023, AMH pode substituir ultrassom em adultos dentro do algoritmo, mas não serve como teste isolado. Havendo irregularidade ovulatória e hiperandrogenismo, imagem não é necessária para preencher os critérios."
+    ],
+    [
+      "Adolescência exige mais cuidado",
+      "Use critérios de irregularidade menstrual ajustados ao tempo desde a menarca, com hiperandrogenismo concomitante e exclusão de causas alternativas. Ultrassom ou AMH não são indicados para firmar o diagnóstico na adolescência. Virilização rápida ou andrógenos muito elevados pedem investigação de outra causa."
+    ],
+    [
+      "Considere o objetivo e o risco metabólico",
+      "Avalie pressão, risco glicêmico, lipídios, sintomas psicológicos e impacto percebido. A escolha do tratamento muda com desejo de gestação, sintomas de hiperandrogenismo e necessidade de proteção endometrial. Discuta preferências sem reduzir o cuidado a peso corporal."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Nos adultos, dois de três critérios depois de excluir mimetizadores",
+      "html": "<p>O conjunto inclui disfunção ovulatória, hiperandrogenismo clínico ou bioquímico e morfologia ovariana policística. Na diretriz de 2023, AMH pode substituir ultrassom em adultos dentro do algoritmo, mas não serve como teste isolado. Havendo irregularidade ovulatória e hiperandrogenismo, imagem não é necessária para preencher os critérios.</p>"
+    },
+    {
+      "title": "Adolescência exige mais cuidado",
+      "html": "<p>Use critérios de irregularidade menstrual ajustados ao tempo desde a menarca, com hiperandrogenismo concomitante e exclusão de causas alternativas. Ultrassom ou AMH não são indicados para firmar o diagnóstico na adolescência. Virilização rápida ou andrógenos muito elevados pedem investigação de outra causa.</p>"
+    },
+    {
+      "title": "Considere o objetivo e o risco metabólico",
+      "html": "<p>Avalie pressão, risco glicêmico, lipídios, sintomas psicológicos e impacto percebido. A escolha do tratamento muda com desejo de gestação, sintomas de hiperandrogenismo e necessidade de proteção endometrial. Discuta preferências sem reduzir o cuidado a peso corporal.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "Diretriz internacional baseada em evidências para SOP (2023)",
+      "url": "https://academic.oup.com/jcem/article/108/10/2447/7242360"
+    },
+    {
+      "title": "Estratégia MED — Síndrome dos Ovários Policísticos, resumo",
+      "url": "https://drive.google.com/file/d/1ygqbBBFRGDxflsYwPsaci2ylo1pVlHyH/view"
+    }
+  ],
+  "case": {
+    "title": "Irregularidade persistente e hirsutismo adulto",
+    "presentation": "Mulher adulta com ciclos muito espaçados e hirsutismo foi avaliada para causas alternativas.",
+    "question": "É obrigatório ultrassom para preencher critérios?",
+    "options": [
+      "Não, se dois critérios já estão presentes",
+      "Sim, em toda pessoa",
+      "Sim, e é suficiente sozinho",
+      "AMH isolado substitui toda a avaliação"
+    ],
+    "answer": 0,
+    "explanation": "Quando disfunção ovulatória e hiperandrogenismo estão documentados, imagem pode ser desnecessária para definir a síndrome.",
+    "reference": {
+      "title": "Diretriz internacional baseada em evidências para SOP (2023)",
+      "url": "https://academic.oup.com/jcem/article/108/10/2447/7242360"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "sindrome-dos-ovarios-policisticos:f001",
+      "question": "Ultrassom confirma SOP na adolescência?",
+      "answer": "Não. Não é indicado para diagnóstico nessa faixa etária."
+    },
+    {
+      "id": "sindrome-dos-ovarios-policisticos:f002",
+      "question": "Que achado pede investigar uma causa distinta de SOP?",
+      "answer": "Virilização rápida ou andrógenos muito elevados, entre outros sinais atípicos."
+    }
+  ],
+  "questions": [
+    {
+      "id": "sindrome-dos-ovarios-policisticos:q001",
+      "stem": "Uma mulher de 28 anos relata ciclos de 50 a 70 dias ao longo de três anos e hirsutismo progressivo sem virilização rápida. Ela não está grávida, e a avaliação não sugere outras causas endócrinas para os achados. Pergunta se o ultrassom é indispensável para definir a hipótese.\n\nQual resposta é mais adequada?",
+      "options": [
+        "Só se pode diagnosticar com ultrassom positivo",
+        "AMH isolado deve substituir anamnese e exame",
+        "Já há dois critérios clínicos e imagem não é obrigatória para preenchê-los",
+        "Ciclos longos excluem disfunção ovulatória"
+      ],
+      "answer": 2,
+      "explanation": "A combinação de disfunção ovulatória e hiperandrogenismo clínico pode preencher dois critérios, sem dependência de morfologia ovariana para esse fim.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Uma mulher de 28 anos relata ciclos de 50 a 70 dias ao longo de três anos e hirsutismo progressivo sem virilização rápida. Ela não está grávida, e a avaliação não sugere outras causas endócrinas para os achados. Pergunta se o ultrassom é indispensável para definir a hipótese.\n\nQual resposta é mais adequada?",
+        "options": [
+          "Só se pode diagnosticar com ultrassom positivo",
+          "AMH isolado deve substituir anamnese e exame",
+          "Já há dois critérios clínicos e imagem não é obrigatória para preenchê-los",
+          "Ciclos longos excluem disfunção ovulatória"
+        ],
+        "answer": 2,
+        "why": [
+          "Nos adultos, ultrassom não é obrigatório se já se documentaram irregularidade ovulatória e hiperandrogenismo após considerar causas alternativas relevantes no quadro.",
+          "AMH não deve ser utilizado como teste isolado para SOP e não substitui a avaliação clínica nem a exclusão de outros diagnósticos.",
+          "A combinação de disfunção ovulatória e hiperandrogenismo clínico pode preencher dois critérios, sem dependência de morfologia ovariana para esse fim.",
+          "Ciclos persistentemente espaçados podem demonstrar disfunção ovulatória, especialmente quando interpretados com a história reprodutiva e a exclusão de outras causas."
+        ],
+        "key": "Documente os critérios e descarte os principais mimetizadores antes de rotular.",
+        "ref": "Diretriz internacional baseada em evidências para SOP (2023)",
+        "url": "https://academic.oup.com/jcem/article/108/10/2447/7242360",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese própria com leitura textual dirigida do acervo e confronto com referências oficiais. Nenhum enunciado ou imagem do acervo foi importado.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "Diretriz internacional baseada em evidências para SOP (2023)",
+        "url": "https://academic.oup.com/jcem/article/108/10/2447/7242360",
+        "scope": "Critérios de adultos e adolescentes, exclusões e risco metabólico."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Estratégia MED — Síndrome dos Ovários Policísticos, resumo",
+        "url": "https://drive.google.com/file/d/1ygqbBBFRGDxflsYwPsaci2ylo1pVlHyH/view",
+        "scope": "Leitura dirigida à disfunção ovulatória, hiperandrogenismo e critérios; revisão específica da aplicação na adolescência. Arquivo no grupo “4. Síndrome dos Ovários Policísticos” da coleção “Ginecologia - Extensivo”; não equivale à leitura integral da pasta.",
+        "driveFileId": "1ygqbBBFRGDxflsYwPsaci2ylo1pVlHyH",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}
