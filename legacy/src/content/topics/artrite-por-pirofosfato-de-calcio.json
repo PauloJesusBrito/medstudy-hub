@@ -1,0 +1,147 @@
+{
+  "schemaVersion": 1,
+  "id": "artrite-por-pirofosfato-de-calcio",
+  "legacyIndex": null,
+  "area": "Clínica Médica",
+  "specialty": "Reumatologia",
+  "title": "Artrite por cristais de pirofosfato de cálcio",
+  "subtitle": "Diferenciar achado de imagem, crise inflamatória e possível infecção articular",
+  "summary": [
+    [
+      "Depósito de cristal nem sempre causa sintomas",
+      "Calcificação da cartilagem na imagem pode ser incidental. A artrite aguda por pirofosfato, por outro lado, pode provocar dor intensa, calor e edema em articulação como joelho ou punho. A presença de alteração radiográfica não explica automaticamente uma monoartrite nova."
+    ],
+    [
+      "A análise do líquido ajuda a esclarecer",
+      "Em quadro inflamatório agudo, a equipe pode indicar punção para analisar líquido sinovial, incluindo cristais e investigação de infecção. Cristais de pirofosfato costumam ser romboides e podem apresentar birrefringência positiva fraca. A técnica e a experiência influenciam a identificação; ausência de cristais não exclui todas as apresentações."
+    ],
+    [
+      "Cristais não afastam artrite séptica",
+      "A suspeita de infecção deve orientar prioridade, mesmo quando cristais são identificados. Integre febre, fatores de risco, gravidade, líquido sinovial e evolução. Os critérios ACR/EULAR ajudam a padronizar pesquisa, mas não substituem o julgamento clínico nem o fluxo de urgência."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Depósito de cristal nem sempre causa sintomas",
+      "html": "<p>Calcificação da cartilagem na imagem pode ser incidental. A artrite aguda por pirofosfato, por outro lado, pode provocar dor intensa, calor e edema em articulação como joelho ou punho. A presença de alteração radiográfica não explica automaticamente uma monoartrite nova.</p>"
+    },
+    {
+      "title": "A análise do líquido ajuda a esclarecer",
+      "html": "<p>Em quadro inflamatório agudo, a equipe pode indicar punção para analisar líquido sinovial, incluindo cristais e investigação de infecção. Cristais de pirofosfato costumam ser romboides e podem apresentar birrefringência positiva fraca. A técnica e a experiência influenciam a identificação; ausência de cristais não exclui todas as apresentações.</p>"
+    },
+    {
+      "title": "Cristais não afastam artrite séptica",
+      "html": "<p>A suspeita de infecção deve orientar prioridade, mesmo quando cristais são identificados. Integre febre, fatores de risco, gravidade, líquido sinovial e evolução. Os critérios ACR/EULAR ajudam a padronizar pesquisa, mas não substituem o julgamento clínico nem o fluxo de urgência.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "ACR/EULAR — critérios de classificação para deposição de pirofosfato de cálcio, 2023",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10543651/"
+    },
+    {
+      "title": "European Bone and Joint Infection Society — diretriz SANJO",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9901514/"
+    },
+    {
+      "title": "Livro Estratégico — Artrites Microcristalinas",
+      "url": "https://drive.google.com/file/d/1_hqkfMN1cRHacy48rXOyfKmSSw2Y8d9y/view"
+    }
+  ],
+  "case": {
+    "title": "Condrocalcinose no laudo",
+    "presentation": "Uma pessoa sem queixas no joelho recebe laudo com condrocalcinose em exame solicitado por outro motivo.",
+    "question": "Como interpretar?",
+    "options": [
+      "Artrite aguda confirmada",
+      "Achado de depósito que pode ser assintomático",
+      "Infecção articular confirmada",
+      "Indicação universal de antibiótico"
+    ],
+    "answer": 1,
+    "explanation": "Condrocalcinose descreve imagem, não confirma automaticamente inflamação ativa ou a causa de sintomas.",
+    "reference": {
+      "title": "ACR/EULAR — critérios de classificação para deposição de pirofosfato de cálcio, 2023",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10543651/"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "artrite-por-pirofosfato-de-calcio:f001",
+      "question": "Cristais na análise sinovial excluem infecção articular?",
+      "answer": "Não. Artrite séptica e cristais podem coexistir e a investigação depende da suspeita clínica."
+    },
+    {
+      "id": "artrite-por-pirofosfato-de-calcio:f002",
+      "question": "O que significa condrocalcinose sem sintomas nesse contexto?",
+      "answer": "Um achado de calcificação, que pode ser incidental e não equivale a crise de artrite."
+    }
+  ],
+  "questions": [
+    {
+      "id": "artrite-por-pirofosfato-de-calcio:q001",
+      "stem": "Uma mulher de 72 anos chega com joelho subitamente quente e edemaciado, dor intensa e febre. A radiografia mostra condrocalcinose, e a análise inicial do líquido identifica cristais de pirofosfato. A equipe ainda não concluiu a avaliação microbiológica.\n\nQual é a prioridade?",
+      "options": [
+        "Excluir artrite séptica pela presença dos cristais",
+        "Atribuir a febre à idade e liberar sem reavaliação",
+        "Tratar a condrocalcinose antiga como diagnóstico suficiente",
+        "Manter investigação urgente de infecção articular apesar do achado de cristais"
+      ],
+      "answer": 3,
+      "explanation": "Artrite séptica continua no diferencial, e a suspeita necessita investigação urgente mesmo quando uma causa por cristais também pode estar presente.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Uma mulher de 72 anos chega com joelho subitamente quente e edemaciado, dor intensa e febre. A radiografia mostra condrocalcinose, e a análise inicial do líquido identifica cristais de pirofosfato. A equipe ainda não concluiu a avaliação microbiológica.\n\nQual é a prioridade?",
+        "options": [
+          "Excluir artrite séptica pela presença dos cristais",
+          "Atribuir a febre à idade e liberar sem reavaliação",
+          "Tratar a condrocalcinose antiga como diagnóstico suficiente",
+          "Manter investigação urgente de infecção articular apesar do achado de cristais"
+        ],
+        "answer": 3,
+        "why": [
+          "Cristais apoiam uma causa inflamatória, mas não afastam infecção simultânea, especialmente com febre e monoartrite aguda de grande intensidade no atendimento.",
+          "A febre nesse contexto é um sinal clínico que precisa ser interpretado com o exame articular e a investigação, não descartado pela idade.",
+          "Condrocalcinose anterior pode ser incidental e não resolve a questão de uma possível infecção em uma articulação agora quente, dolorosa e edemaciada.",
+          "Artrite séptica continua no diferencial, e a suspeita necessita investigação urgente mesmo quando uma causa por cristais também pode estar presente."
+        ],
+        "key": "Achar cristais melhora o diagnóstico diferencial; não o fecha quando ainda há sinais de infecção.",
+        "ref": "ACR/EULAR — critérios de classificação para deposição de pirofosfato de cálcio, 2023",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10543651/",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese própria com leitura textual dirigida do acervo e confronto com referências oficiais. Nenhum enunciado ou imagem do acervo foi importado.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "ACR/EULAR — critérios de classificação para deposição de pirofosfato de cálcio, 2023",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10543651/",
+        "scope": "Papel dos cristais, achados de imagem e necessidade de considerar diagnósticos alternativos."
+      },
+      {
+        "title": "European Bone and Joint Infection Society — diretriz SANJO",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9901514/",
+        "scope": "Artrite séptica em articulação nativa e limitação de cristais isolados para excluir infecção."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Livro Estratégico — Artrites Microcristalinas",
+        "url": "https://drive.google.com/file/d/1_hqkfMN1cRHacy48rXOyfKmSSw2Y8d9y/view",
+        "scope": "Leitura dirigida da seção 2 sobre deposição de pirofosfato e apresentações articulares. Arquivo no grupo “2.Artrites Miocristalinas” da coleção “Reumatologia”; não equivale à leitura integral da pasta.",
+        "driveFileId": "1_hqkfMN1cRHacy48rXOyfKmSSw2Y8d9y",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}

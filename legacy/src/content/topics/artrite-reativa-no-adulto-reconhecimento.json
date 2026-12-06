@@ -1,0 +1,147 @@
+{
+  "schemaVersion": 1,
+  "id": "artrite-reativa-no-adulto-reconhecimento",
+  "legacyIndex": null,
+  "area": "Clínica Médica",
+  "specialty": "Reumatologia",
+  "title": "Artrite reativa no adulto: reconhecimento",
+  "subtitle": "Inflamação após infecção, diferenciais e sinais oculares",
+  "summary": [
+    [
+      "Reconheça um padrão inflamatório após outro quadro",
+      "Artrite reativa pode se manifestar com artrite assimétrica de membros inferiores em semanas após uma infecção gastrointestinal ou geniturinária. Entesite e manifestações oculares podem acompanhar o quadro. Não é necessário apresentar uma tríade completa, e a temporalidade sozinha não confirma a causa."
+    ],
+    [
+      "Artrite séptica exige avaliação diferente e rápida",
+      "Uma articulação agudamente quente e muito dolorosa, em especial com febre ou incapacidade de apoio, pede avaliação imediata de infecção articular. A história de infecção prévia não torna o quadro necessariamente reativo. Conforme a apresentação, a equipe investiga a articulação e outras causas de monoartrite ou oligoartrite."
+    ],
+    [
+      "Pergunte por sinais extra-articulares que mudam a prioridade",
+      "Dor ocular com fotofobia ou baixa visual pede avaliação oftalmológica urgente, pela possibilidade de uveíte. Avalie se há infecção ativa que necessite cuidado específico e organize o seguimento da inflamação articular. Antimicrobiano não é resposta automática para toda artrite posterior a uma infecção já resolvida."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Reconheça um padrão inflamatório após outro quadro",
+      "html": "<p>Artrite reativa pode se manifestar com artrite assimétrica de membros inferiores em semanas após uma infecção gastrointestinal ou geniturinária. Entesite e manifestações oculares podem acompanhar o quadro. Não é necessário apresentar uma tríade completa, e a temporalidade sozinha não confirma a causa.</p>"
+    },
+    {
+      "title": "Artrite séptica exige avaliação diferente e rápida",
+      "html": "<p>Uma articulação agudamente quente e muito dolorosa, em especial com febre ou incapacidade de apoio, pede avaliação imediata de infecção articular. A história de infecção prévia não torna o quadro necessariamente reativo. Conforme a apresentação, a equipe investiga a articulação e outras causas de monoartrite ou oligoartrite.</p>"
+    },
+    {
+      "title": "Pergunte por sinais extra-articulares que mudam a prioridade",
+      "html": "<p>Dor ocular com fotofobia ou baixa visual pede avaliação oftalmológica urgente, pela possibilidade de uveíte. Avalie se há infecção ativa que necessite cuidado específico e organize o seguimento da inflamação articular. Antimicrobiano não é resposta automática para toda artrite posterior a uma infecção já resolvida.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "BASHH — diretriz de artrite reativa sexualmente adquirida",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34014782/"
+    },
+    {
+      "title": "European Bone and Joint Infection Society — diretriz SANJO",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9901514/"
+    },
+    {
+      "title": "Livro Estratégico — Espondiloartrites",
+      "url": "https://drive.google.com/file/d/1LQykP5FfyKK0NJPq7nsLJftmQqYu0O_v/view"
+    }
+  ],
+  "case": {
+    "title": "Artrite inflamatória após diarreia",
+    "presentation": "Adulto desenvolve artrite assimétrica após um quadro gastrointestinal, mas chega com joelho muito doloroso e febre.",
+    "question": "O que deve orientar a prioridade?",
+    "options": [
+      "Considerar artrite reativa como exclusão automática de sepse",
+      "Investigar urgentemente artrite séptica enquanto considera causas alternativas",
+      "Atribuir a dor exclusivamente a esforço",
+      "Aguardar por semanas para avaliar se a febre volta"
+    ],
+    "answer": 1,
+    "explanation": "A temporalidade pode sugerir artrite reativa, mas sinais de possível infecção na articulação não permitem esperar.",
+    "reference": {
+      "title": "BASHH — diretriz de artrite reativa sexualmente adquirida",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34014782/"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "artrite-reativa-no-adulto-reconhecimento:f001",
+      "question": "É preciso haver artrite, uretrite e conjuntivite simultaneamente para suspeitar de artrite reativa?",
+      "answer": "Não. O diagnóstico se apoia no padrão e na avaliação de causas alternativas, não na presença obrigatória de uma tríade."
+    },
+    {
+      "id": "artrite-reativa-no-adulto-reconhecimento:f002",
+      "question": "Que sintomas oculares justificam avaliação urgente?",
+      "answer": "Dor ocular, fotofobia ou baixa visual, pela possibilidade de uveíte."
+    }
+  ],
+  "questions": [
+    {
+      "id": "artrite-reativa-no-adulto-reconhecimento:q001",
+      "stem": "Um homem de 29 anos relata diarreia que melhorou há cerca de duas semanas. Agora apresenta edema assimétrico de joelho e tornozelo, dor no calcanhar e, desde hoje, olho doloroso com fotofobia. Ainda não há diagnóstico confirmado para as manifestações articulares.\n\nQual abordagem é mais apropriada?",
+      "options": [
+        "Atribuir o olho a irritação simples e adiar toda avaliação",
+        "Exigir a tríade clássica para considerar artrite reativa",
+        "Avaliar o padrão articular e causas concorrentes e organizar avaliação ocular urgente",
+        "Tratar os sintomas articulares como prova de infecção articular sem investigação"
+      ],
+      "answer": 2,
+      "explanation": "O contexto sugere hipótese reativa, mas requer investigação de alternativas e triagem ocular urgente devido aos sintomas que podem indicar uveíte.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Um homem de 29 anos relata diarreia que melhorou há cerca de duas semanas. Agora apresenta edema assimétrico de joelho e tornozelo, dor no calcanhar e, desde hoje, olho doloroso com fotofobia. Ainda não há diagnóstico confirmado para as manifestações articulares.\n\nQual abordagem é mais apropriada?",
+        "options": [
+          "Atribuir o olho a irritação simples e adiar toda avaliação",
+          "Exigir a tríade clássica para considerar artrite reativa",
+          "Avaliar o padrão articular e causas concorrentes e organizar avaliação ocular urgente",
+          "Tratar os sintomas articulares como prova de infecção articular sem investigação"
+        ],
+        "answer": 2,
+        "why": [
+          "Dor ocular com fotofobia exige avaliação, pois pode corresponder a uveíte e não deve ser presumida como irritação leve em quadro inflamatório.",
+          "A ausência de uma tríade completa não exclui artrite reativa, e não deve impedir avaliação do padrão temporal e dos demais sinais.",
+          "O contexto sugere hipótese reativa, mas requer investigação de alternativas e triagem ocular urgente devido aos sintomas que podem indicar uveíte.",
+          "A infecção da articulação é um diferencial importante conforme o quadro, mas os sintomas não estabelecem sua presença sem avaliação e exames dirigidos."
+        ],
+        "key": "Uma hipótese articular não elimina a necessidade de agir sobre um sintoma ocular potencialmente grave.",
+        "ref": "BASHH — diretriz de artrite reativa sexualmente adquirida",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/34014782/",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese própria com leitura textual dirigida do acervo e confronto com referências oficiais. Nenhum enunciado ou imagem do acervo foi importado.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "BASHH — diretriz de artrite reativa sexualmente adquirida",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/34014782/",
+        "scope": "Reconhecimento, avaliação de infecção concomitante e diferenciação de artrite séptica."
+      },
+      {
+        "title": "European Bone and Joint Infection Society — diretriz SANJO",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9901514/",
+        "scope": "Avaliação de urgência quando há suspeita de artrite séptica."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Livro Estratégico — Espondiloartrites",
+        "url": "https://drive.google.com/file/d/1LQykP5FfyKK0NJPq7nsLJftmQqYu0O_v/view",
+        "scope": "Leitura dirigida da seção 5 sobre artrite reativa, padrão clínico e relação temporal com doença extra-articular. Arquivo no grupo “4. Espondiloartrite” da coleção “Reumatologia”; não equivale à leitura integral da pasta.",
+        "driveFileId": "1LQykP5FfyKK0NJPq7nsLJftmQqYu0O_v",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}
