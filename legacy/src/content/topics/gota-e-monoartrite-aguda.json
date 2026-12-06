@@ -1,0 +1,138 @@
+{
+  "schemaVersion": 1,
+  "id": "gota-e-monoartrite-aguda",
+  "legacyIndex": null,
+  "area": "Clínica Médica",
+  "specialty": "Reumatologia",
+  "title": "Gota e monoartrite aguda",
+  "subtitle": "Cristais, diagnóstico diferencial e prevenção de recorrência",
+  "summary": [
+    [
+      "Reconheça o padrão e não ancore na história",
+      "Dor, edema e calor de início rápido na primeira metatarsofalângica são típicos, mas outras articulações podem ser afetadas. Uma articulação agudamente inflamada também pode ter infecção. Febre, imunossupressão, prótese ou quadro diferente do habitual aumentam a urgência da avaliação."
+    ],
+    [
+      "Urato sérico e líquido sinovial respondem a perguntas diferentes",
+      "Urato pode estar normal durante uma crise. Se houver incerteza, avalie líquido sinovial quando possível; cristais de urato apoiam gota, mas não excluem infecção coexistente. Quando houver suspeita de artrite séptica, organize avaliação urgente e investigação microbiológica."
+    ],
+    [
+      "Crise e prevenção têm objetivos diferentes",
+      "O tratamento da crise considera opções anti-inflamatórias e contraindicações. Após o episódio, reveja recorrências, tofos, função renal e preferência quanto a redução de urato sustentada. O seguimento é guiado por alvo e tolerância, não por proibição indiscriminada de alimentos."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Reconheça o padrão e não ancore na história",
+      "html": "<p>Dor, edema e calor de início rápido na primeira metatarsofalângica são típicos, mas outras articulações podem ser afetadas. Uma articulação agudamente inflamada também pode ter infecção. Febre, imunossupressão, prótese ou quadro diferente do habitual aumentam a urgência da avaliação.</p>"
+    },
+    {
+      "title": "Urato sérico e líquido sinovial respondem a perguntas diferentes",
+      "html": "<p>Urato pode estar normal durante uma crise. Se houver incerteza, avalie líquido sinovial quando possível; cristais de urato apoiam gota, mas não excluem infecção coexistente. Quando houver suspeita de artrite séptica, organize avaliação urgente e investigação microbiológica.</p>"
+    },
+    {
+      "title": "Crise e prevenção têm objetivos diferentes",
+      "html": "<p>O tratamento da crise considera opções anti-inflamatórias e contraindicações. Após o episódio, reveja recorrências, tofos, função renal e preferência quanto a redução de urato sustentada. O seguimento é guiado por alvo e tolerância, não por proibição indiscriminada de alimentos.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "NICE NG219 — Gota: diagnóstico e manejo",
+      "url": "https://www.nice.org.uk/guidance/ng219/chapter/Recommendations"
+    },
+    {
+      "title": "Estratégia MED — Artrites Miocristalinas, resumo",
+      "url": "https://drive.google.com/file/d/1_hqkfMN1cRHacy48rXOyfKmSSw2Y8d9y/view"
+    }
+  ],
+  "case": {
+    "title": "Crise com quadro atípico",
+    "presentation": "Pessoa com gota conhecida apresenta joelho muito doloroso e febre, diferente dos episódios prévios.",
+    "question": "Qual prioridade?",
+    "options": [
+      "Investigar artrite séptica com urgência",
+      "Presumir gota por antecedente",
+      "Descartar infecção se houver cristais",
+      "Aguardar o ácido úrico de rotina"
+    ],
+    "answer": 0,
+    "explanation": "Histórico de gota não exclui infecção; a avaliação do líquido pode ser necessária.",
+    "reference": {
+      "title": "NICE NG219 — Gota: diagnóstico e manejo",
+      "url": "https://www.nice.org.uk/guidance/ng219/chapter/Recommendations"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "gota-e-monoartrite-aguda:f001",
+      "question": "Urato normal durante crise exclui gota?",
+      "answer": "Não. Se a suspeita persistir, reavalie fora da crise conforme protocolo."
+    },
+    {
+      "id": "gota-e-monoartrite-aguda:f002",
+      "question": "Encontrar cristais exclui artrite séptica?",
+      "answer": "Não. As duas condições podem coexistir; avalie risco e recolha amostras quando indicado."
+    }
+  ],
+  "questions": [
+    {
+      "id": "gota-e-monoartrite-aguda:q001",
+      "stem": "Um homem com gota conhecida apresenta febre e monoartrite intensa do joelho, mais grave do que seus episódios prévios. Na avaliação, foi possível colher líquido sinovial e a microscopia encontrou cristais de urato. A cultura ainda está pendente e os demais dados estão sendo integrados.\n\nQual é a interpretação mais apropriada?",
+      "options": [
+        "Cristais comprovam ausência de infecção",
+        "Manter investigação urgente de artrite séptica se houver suspeita",
+        "Descartar infecção por antecedente de gota",
+        "Usar apenas ácido úrico sérico para decisão final"
+      ],
+      "answer": 1,
+      "explanation": "Febre e quadro atípico justificam manter a investigação e o manejo de suspeita séptica, com a estratégia definida pela equipe assistencial.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Um homem com gota conhecida apresenta febre e monoartrite intensa do joelho, mais grave do que seus episódios prévios. Na avaliação, foi possível colher líquido sinovial e a microscopia encontrou cristais de urato. A cultura ainda está pendente e os demais dados estão sendo integrados.\n\nQual é a interpretação mais apropriada?",
+        "options": [
+          "Cristais comprovam ausência de infecção",
+          "Manter investigação urgente de artrite séptica se houver suspeita",
+          "Descartar infecção por antecedente de gota",
+          "Usar apenas ácido úrico sérico para decisão final"
+        ],
+        "answer": 1,
+        "why": [
+          "Cristais demonstram deposição de urato, mas não excluem coinfecção nem dispensam análise de risco quando o quadro também sugere infecção importante.",
+          "Febre e quadro atípico justificam manter a investigação e o manejo de suspeita séptica, com a estratégia definida pela equipe assistencial.",
+          "Uma doença conhecida pode coexistir com uma nova causa de monoartrite; o antecedente não deve substituir exame, cultura e avaliação clínica.",
+          "O ácido úrico sérico não identifica microrganismos e pode variar durante a crise, sem resolver a necessidade de avaliação do líquido sinovial."
+        ],
+        "key": "Cristais e infecção não são mutuamente excludentes.",
+        "ref": "NICE NG219 — Gota: diagnóstico e manejo",
+        "url": "https://www.nice.org.uk/guidance/ng219/chapter/Recommendations",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese própria com leitura textual dirigida do acervo e confronto com referências oficiais. Nenhum enunciado ou imagem do acervo foi importado.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "NICE NG219 — Gota: diagnóstico e manejo",
+        "url": "https://www.nice.org.uk/guidance/ng219/chapter/Recommendations",
+        "scope": "Diagnóstico, investigação de artrite séptica, crise e tratamento de longo prazo."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Estratégia MED — Artrites Miocristalinas, resumo",
+        "url": "https://drive.google.com/file/d/1_hqkfMN1cRHacy48rXOyfKmSSw2Y8d9y/view",
+        "scope": "Leitura dirigida à apresentação, cristais de urato e diferenciais; não compreende as demais doenças por cristais. Arquivo no grupo “2.Artrites Miocristalinas” da coleção “Reumatologia”; não equivale à leitura integral da pasta.",
+        "driveFileId": "1_hqkfMN1cRHacy48rXOyfKmSSw2Y8d9y",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}

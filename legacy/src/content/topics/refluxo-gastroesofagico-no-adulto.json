@@ -1,0 +1,147 @@
+{
+  "schemaVersion": 1,
+  "id": "refluxo-gastroesofagico-no-adulto",
+  "legacyIndex": null,
+  "area": "Clínica Médica",
+  "specialty": "Gastroenterologia",
+  "title": "Doença do refluxo gastroesofágico no adulto",
+  "subtitle": "Pirose, indicação de endoscopia e limites do diagnóstico pelos sintomas",
+  "summary": [
+    [
+      "Reconheça o padrão, mas proteja os diferenciais",
+      "Pirose retroesternal e regurgitação são sintomas típicos. Dor torácica pode ter causa cardíaca; não use resposta a antiácido para excluí-la. Tosse, rouquidão ou sensação de globo isoladas não provam refluxo e precisam de avaliação de outras causas."
+    ],
+    [
+      "Sinais de alarme mudam a estratégia",
+      "Disfagia, perda de peso não explicada, sangramento ou anemia merecem investigação dirigida. Endoscopia costuma ser o exame inicial diante de disfagia ou de outros sinais de alarme compatíveis; não prolongue tratamento empírico para adiar investigação."
+    ],
+    [
+      "Nos sintomas típicos sem alarme, trate e reavalie",
+      "Medidas individualizadas incluem evitar refeições próximas ao sono, reduzir peso se apropriado e ajustar gatilhos percebidos. A diretriz ACG admite tentativa limitada de IBP em cenário típico sem alarme. Revise adesão, indicação de manutenção e necessidade de investigação se não houver resposta."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Reconheça o padrão, mas proteja os diferenciais",
+      "html": "<p>Pirose retroesternal e regurgitação são sintomas típicos. Dor torácica pode ter causa cardíaca; não use resposta a antiácido para excluí-la. Tosse, rouquidão ou sensação de globo isoladas não provam refluxo e precisam de avaliação de outras causas.</p>"
+    },
+    {
+      "title": "Sinais de alarme mudam a estratégia",
+      "html": "<p>Disfagia, perda de peso não explicada, sangramento ou anemia merecem investigação dirigida. Endoscopia costuma ser o exame inicial diante de disfagia ou de outros sinais de alarme compatíveis; não prolongue tratamento empírico para adiar investigação.</p>"
+    },
+    {
+      "title": "Nos sintomas típicos sem alarme, trate e reavalie",
+      "html": "<p>Medidas individualizadas incluem evitar refeições próximas ao sono, reduzir peso se apropriado e ajustar gatilhos percebidos. A diretriz ACG admite tentativa limitada de IBP em cenário típico sem alarme. Revise adesão, indicação de manutenção e necessidade de investigação se não houver resposta.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "ACG — Diretriz de diagnóstico e tratamento da DRGE (2022)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8754510/"
+    },
+    {
+      "title": "ASGE — Diretriz de diagnóstico e manejo da DRGE",
+      "url": "https://www.asge.org/home/resources/publications/guidelines/american-society-for-gastrointestinal-endoscopy-guideline-on-the-diagnosis-and-management-of-gerd--summary-and-recommendations"
+    },
+    {
+      "title": "Estratégia MED — DRGE, esofagites e corpo estranho, resumo",
+      "url": "https://drive.google.com/file/d/1A7Ep4gi24tQNU0-crHZlkFL8fx8-GWOK/view"
+    }
+  ],
+  "case": {
+    "title": "Pirose com disfagia progressiva",
+    "presentation": "Pessoa com pirose relata que alimentos sólidos começaram a parar no peito e perdeu peso recentemente.",
+    "question": "Qual é a prioridade?",
+    "options": [
+      "Investigar disfagia sem adiar pelo teste terapêutico",
+      "Diagnosticar refluxo por resposta a antiácido",
+      "Repetir IBP por meses antes de avaliar",
+      "Considerar disfagia um sintoma benigno habitual"
+    ],
+    "answer": 0,
+    "explanation": "Disfagia progressiva e perda de peso exigem investigação direcionada.",
+    "reference": {
+      "title": "ACG — Diretriz de diagnóstico e tratamento da DRGE (2022)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8754510/"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "refluxo-gastroesofagico-no-adulto:f001",
+      "question": "Tosse isolada confirma refluxo?",
+      "answer": "Não. Existem várias causas possíveis e a investigação é dirigida pelo contexto."
+    },
+    {
+      "id": "refluxo-gastroesofagico-no-adulto:f002",
+      "question": "Quando um teste terapêutico pode ser apropriado?",
+      "answer": "Em sintomas típicos sem alarme, com duração limitada e reavaliação."
+    }
+  ],
+  "questions": [
+    {
+      "id": "refluxo-gastroesofagico-no-adulto:q001",
+      "stem": "Um homem de 58 anos procura atendimento por pirose há meses e disfagia para sólidos que vem piorando. Diminuiu a ingestão e perdeu peso sem intenção desde o início do quadro. Faz uso intermitente de antiácido, com alívio da pirose, mas a disfagia persiste.\n\nQual estratégia é mais adequada?",
+      "options": [
+        "Repetir antiácido até resolver a disfagia",
+        "Investigar com endoscopia e avaliação dirigida",
+        "Excluir doença orgânica porque a pirose melhorou",
+        "Atribuir a disfagia a refluxo sem investigar"
+      ],
+      "answer": 1,
+      "explanation": "Disfagia progressiva e perda de peso justificam endoscopia e investigação dirigida, sem que o alívio da pirose adie a avaliação necessária.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Um homem de 58 anos procura atendimento por pirose há meses e disfagia para sólidos que vem piorando. Diminuiu a ingestão e perdeu peso sem intenção desde o início do quadro. Faz uso intermitente de antiácido, com alívio da pirose, mas a disfagia persiste.\n\nQual estratégia é mais adequada?",
+        "options": [
+          "Repetir antiácido até resolver a disfagia",
+          "Investigar com endoscopia e avaliação dirigida",
+          "Excluir doença orgânica porque a pirose melhorou",
+          "Atribuir a disfagia a refluxo sem investigar"
+        ],
+        "answer": 1,
+        "why": [
+          "A presença de sintomas de alarme invalida uma estratégia baseada apenas em repetir tratamento sintomático e aguardar melhora espontânea em casa.",
+          "Disfagia progressiva e perda de peso justificam endoscopia e investigação dirigida, sem que o alívio da pirose adie a avaliação necessária.",
+          "A resposta a antiácido é inespecífica e não demonstra ausência de obstrução, inflamação ou outra lesão esofágica que precise de investigação.",
+          "Refluxo pode coexistir com outras causas de disfagia, e pressupor etiologia sem avaliar sintomas de alarme pode atrasar um diagnóstico importante."
+        ],
+        "key": "Trate disfagia progressiva como sinal de alerta, não como simples persistência da pirose.",
+        "ref": "ACG — Diretriz de diagnóstico e tratamento da DRGE (2022)",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8754510/",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese própria com leitura textual dirigida do acervo e confronto com referências oficiais. Nenhum enunciado ou imagem do acervo foi importado.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "ACG — Diretriz de diagnóstico e tratamento da DRGE (2022)",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8754510/",
+        "scope": "Sintomas clássicos, teste terapêutico selecionado e investigação de sinais de alarme."
+      },
+      {
+        "title": "ASGE — Diretriz de diagnóstico e manejo da DRGE",
+        "url": "https://www.asge.org/home/resources/publications/guidelines/american-society-for-gastrointestinal-endoscopy-guideline-on-the-diagnosis-and-management-of-gerd--summary-and-recommendations",
+        "scope": "Indicações de endoscopia e estratégias de avaliação."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Estratégia MED — DRGE, esofagites e corpo estranho, resumo",
+        "url": "https://drive.google.com/file/d/1A7Ep4gi24tQNU0-crHZlkFL8fx8-GWOK/view",
+        "scope": "Leitura dirigida à seção de sintomas típicos, sinais de alarme e avaliação; não cobre as outras condições da pasta. Arquivo no grupo “4. Doença do Refluxo Gastroesofágico Esofagites Não-Pépticas e Ingestão de Corpo Estranho” da coleção “Gastroenterologia - Extensivo”; não equivale à leitura integral da pasta.",
+        "driveFileId": "1A7Ep4gi24tQNU0-crHZlkFL8fx8-GWOK",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}
