@@ -1,0 +1,126 @@
+{
+  "schemaVersion": 1,
+  "id": "still-pediatrica-e-ativacao-macrofagica",
+  "legacyIndex": null,
+  "area": "Pediatria",
+  "specialty": "Reumatologia pediátrica",
+  "title": "Doença de Still na infância: alerta para ativação macrofágica",
+  "subtitle": "Como identificar uma mudança de padrão que exige avaliação urgente",
+  "summary": [
+    [
+      "Não confunda uma mudança de padrão com doença de base estável",
+      "Na doença de Still, antiga forma sistêmica da artrite idiopática juvenil, febre, exantema e inflamação sistêmica podem predominar. Uma febre que se torna persistente com deterioração clínica, alterações hepáticas ou coagulopatia exige investigar complicações, incluindo síndrome de ativação macrofágica."
+    ],
+    [
+      "As tendências de exames ajudam mais que um número isolado",
+      "Ferritina crescente, queda de plaquetas ou de outras linhagens, aumento das transaminases, aumento de triglicerídeos e queda de fibrinogênio podem compor o padrão. Compare com os resultados anteriores; em doença de base hiper-inflamatória, reduções relevantes podem ocorrer antes de um valor escapar da faixa de referência."
+    ],
+    [
+      "Acione avaliação urgente e mantenha amplo o diagnóstico diferencial",
+      "A síndrome de ativação macrofágica pode evoluir rapidamente e requer avaliação especializada urgente. Infecção e sepse podem mimetizar o quadro ou coexistir. Não espere todos os exames ou critérios classificatórios para avaliar deterioração clínica e disfunção orgânica."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Não confunda uma mudança de padrão com doença de base estável",
+      "html": "<p>Na doença de Still, antiga forma sistêmica da artrite idiopática juvenil, febre, exantema e inflamação sistêmica podem predominar. Uma febre que se torna persistente com deterioração clínica, alterações hepáticas ou coagulopatia exige investigar complicações, incluindo síndrome de ativação macrofágica.</p>"
+    },
+    {
+      "title": "As tendências de exames ajudam mais que um número isolado",
+      "html": "<p>Ferritina crescente, queda de plaquetas ou de outras linhagens, aumento das transaminases, aumento de triglicerídeos e queda de fibrinogênio podem compor o padrão. Compare com os resultados anteriores; em doença de base hiper-inflamatória, reduções relevantes podem ocorrer antes de um valor escapar da faixa de referência.</p>"
+    },
+    {
+      "title": "Acione avaliação urgente e mantenha amplo o diagnóstico diferencial",
+      "html": "<p>A síndrome de ativação macrofágica pode evoluir rapidamente e requer avaliação especializada urgente. Infecção e sepse podem mimetizar o quadro ou coexistir. Não espere todos os exames ou critérios classificatórios para avaliar deterioração clínica e disfunção orgânica.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "EULAR/PReS — recomendações de diagnóstico e manejo da doença de Still",
+      "url": "https://ard.bmj.com/content/early/2024/10/15/ard-2024-225851"
+    }
+  ],
+  "case": {
+    "title": "Piora febril com queda de plaquetas",
+    "presentation": "Criança com doença de Still apresenta febre contínua, plaquetas em queda e ferritina muito crescente.",
+    "question": "Qual deve ser a preocupação imediata?",
+    "options": [
+      "Considerar apenas doença de base sem complicação",
+      "Investigar ativação macrofágica com urgência e avaliar infecção em paralelo",
+      "Esperar seis semanas antes de repetir exames",
+      "Excluir ativação macrofágica porque não há piora da artrite"
+    ],
+    "answer": 1,
+    "explanation": "Febre persistente e a mudança conjunta de exames exigem avaliação urgente de síndrome hiper-inflamatória e outros diagnósticos graves.",
+    "reference": {
+      "title": "EULAR/PReS — recomendações de diagnóstico e manejo da doença de Still",
+      "url": "https://ard.bmj.com/content/early/2024/10/15/ard-2024-225851"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "still-pediatrica-e-ativacao-macrofagica:f001",
+      "question": "Ferritina elevada isolada confirma ativação macrofágica?",
+      "answer": "Não. A tendência e outros achados clínicos e laboratoriais orientam a suspeita."
+    },
+    {
+      "id": "still-pediatrica-e-ativacao-macrofagica:f002",
+      "question": "Infecção e ativação macrofágica são necessariamente excludentes?",
+      "answer": "Não. Podem coexistir, e a investigação de uma não precisa atrasar a avaliação da outra."
+    }
+  ],
+  "questions": [
+    {
+      "id": "still-pediatrica-e-ativacao-macrofagica:q001",
+      "stem": "Uma menina de 11 anos com doença de Still é avaliada por piora abrupta do estado geral. A febre, antes intermitente, tornou-se contínua. Em dois dias, as plaquetas caíram, a ferritina subiu acentuadamente e as transaminases aumentaram, enquanto o fibrinogênio diminuiu em relação ao valor de base.\n\nQual conduta é mais apropriada?",
+      "options": [
+        "Atribuir à atividade articular e aguardar consulta de rotina",
+        "Tratar como suspeita de ativação macrofágica e acionar avaliação urgente, com investigação paralela de infecção",
+        "Descartar a complicação até que cada marcador ultrapasse um limiar classificatório",
+        "Interpretar apenas a ferritina e ignorar as tendências das demais análises"
+      ],
+      "answer": 1,
+      "explanation": "A evolução é compatível com ativação macrofágica; avaliação urgente e investigação paralela de infecção são adequadas no contexto de deterioração.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Uma menina de 11 anos com doença de Still é avaliada por piora abrupta do estado geral. A febre, antes intermitente, tornou-se contínua. Em dois dias, as plaquetas caíram, a ferritina subiu acentuadamente e as transaminases aumentaram, enquanto o fibrinogênio diminuiu em relação ao valor de base.\n\nQual conduta é mais apropriada?",
+        "options": [
+          "Atribuir à atividade articular e aguardar consulta de rotina",
+          "Tratar como suspeita de ativação macrofágica e acionar avaliação urgente, com investigação paralela de infecção",
+          "Descartar a complicação até que cada marcador ultrapasse um limiar classificatório",
+          "Interpretar apenas a ferritina e ignorar as tendências das demais análises"
+        ],
+        "answer": 1,
+        "why": [
+          "A febre que mudou de padrão e as alterações laboratoriais combinadas sugerem complicação grave, não apenas doença de base sem mudança.",
+          "A evolução é compatível com ativação macrofágica; avaliação urgente e investigação paralela de infecção são adequadas no contexto de deterioração.",
+          "Limiar classificatório não deve impedir resposta clínica urgente quando vários parâmetros se alteram na direção esperada e existe risco de disfunção orgânica.",
+          "Ferritina isolada é inespecífica, enquanto hemograma, marcadores hepáticos e coagulação acrescentam informações importantes sobre a evolução e a gravidade."
+        ],
+        "key": "Observe o conjunto e a velocidade de mudança, não apenas um valor absoluto.",
+        "ref": "EULAR/PReS — recomendações de diagnóstico e manejo da doença de Still",
+        "url": "https://ard.bmj.com/content/early/2024/10/15/ard-2024-225851",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "O candidato textual verificado tem marcas explícitas de republicação não autorizada e não foi usado. O capítulo consolida a diretriz oficial em síntese própria.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": false,
+    "externalReview": [
+      {
+        "title": "EULAR/PReS — recomendações de diagnóstico e manejo da doença de Still",
+        "url": "https://ard.bmj.com/content/early/2024/10/15/ard-2024-225851",
+        "scope": "Reconhecimento de síndrome de ativação macrofágica, tendências laboratoriais, diferenciais e urgência."
+      }
+    ],
+    "sourceCoverage": []
+  }
+}

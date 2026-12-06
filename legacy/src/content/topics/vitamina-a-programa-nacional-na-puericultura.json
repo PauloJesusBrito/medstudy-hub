@@ -1,0 +1,126 @@
+{
+  "schemaVersion": 1,
+  "id": "vitamina-a-programa-nacional-na-puericultura",
+  "legacyIndex": null,
+  "area": "Medicina Preventiva e APS",
+  "specialty": "Puericultura e políticas de nutrição",
+  "title": "Vitamina A na puericultura: como aplicar o programa nacional",
+  "subtitle": "Faixas etárias por região, checagem da última dose e compatibilidade com NutriSUS",
+  "summary": [
+    [
+      "Comece pela idade, região e elegibilidade",
+      "O PNSVA usa faixas etárias diferentes: Norte, Nordeste e Centro-Oeste, 6 a 59 meses; Sul e Sudeste, em geral 6 a 23 meses, com exceções territoriais no caderno; crianças assistidas pelo SasiSUS, 6 a 59 meses. A equipe usa a orientação atual e verifica o público contemplado no seu território."
+    ],
+    [
+      "Compare caderneta e registro antes de qualquer dose",
+      "No esquema do programa, de 6 a 11 meses a dose é de 100.000 UI, uma vez nessa faixa; de 12 meses até o limite aplicável, 200.000 UI a cada seis meses quando elegível. Verifique a data da última administração e o uso de NutriSUS; a megadose do PNSVA não deve ser associada ao NutriSUS. A suplementação programática é administrada pela equipe de saúde, não uma prescrição para uso doméstico."
+    ],
+    [
+      "Não equipare prevenção de rotina a tratamento de deficiência",
+      "O programa complementa estratégias alimentares e não substitui a avaliação quando há sinais clínicos, como alteração visual ou suspeita de má absorção. Registre a administração conforme o fluxo da UBS e mantenha orientação alimentar apropriada para a idade."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Comece pela idade, região e elegibilidade",
+      "html": "<p>O PNSVA usa faixas etárias diferentes: Norte, Nordeste e Centro-Oeste, 6 a 59 meses; Sul e Sudeste, em geral 6 a 23 meses, com exceções territoriais no caderno; crianças assistidas pelo SasiSUS, 6 a 59 meses. A equipe usa a orientação atual e verifica o público contemplado no seu território.</p>"
+    },
+    {
+      "title": "Compare caderneta e registro antes de qualquer dose",
+      "html": "<p>No esquema do programa, de 6 a 11 meses a dose é de 100.000 UI, uma vez nessa faixa; de 12 meses até o limite aplicável, 200.000 UI a cada seis meses quando elegível. Verifique a data da última administração e o uso de NutriSUS; a megadose do PNSVA não deve ser associada ao NutriSUS. A suplementação programática é administrada pela equipe de saúde, não uma prescrição para uso doméstico.</p>"
+    },
+    {
+      "title": "Não equipare prevenção de rotina a tratamento de deficiência",
+      "html": "<p>O programa complementa estratégias alimentares e não substitui a avaliação quando há sinais clínicos, como alteração visual ou suspeita de má absorção. Registre a administração conforme o fluxo da UBS e mantenha orientação alimentar apropriada para a idade.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "Ministério da Saúde — Caderno dos Programas Nacionais de Suplementação de Micronutrientes",
+      "url": "https://bvsms.saude.gov.br/bvs/publicacoes/caderno_programas_nacionais_2edrev_1reimpr.pdf#page=38"
+    }
+  ],
+  "case": {
+    "title": "Dose anterior ainda recente",
+    "presentation": "Criança de 18 meses atendida em Palmas recebeu 200.000 UI pelo programa há dois meses, com registro confirmado.",
+    "question": "A faixa etária por si só indica repetir agora?",
+    "options": [
+      "Sim, a cada consulta de rotina",
+      "Não; verifique calendário e respeite a periodicidade do programa",
+      "Sim, porque o esquema é mensal",
+      "Só se associar a dose ao NutriSUS"
+    ],
+    "answer": 1,
+    "explanation": "A elegibilidade por idade não elimina o intervalo entre administrações; duas consultas não são indicação de repetir megadose.",
+    "reference": {
+      "title": "Ministério da Saúde — Caderno dos Programas Nacionais de Suplementação de Micronutrientes",
+      "url": "https://bvsms.saude.gov.br/bvs/publicacoes/caderno_programas_nacionais_2edrev_1reimpr.pdf#page=38"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "vitamina-a-programa-nacional-na-puericultura:f001",
+      "question": "Qual é a faixa etária geral do PNSVA na Região Norte?",
+      "answer": "6 a 59 meses, conforme público e critérios do programa."
+    },
+    {
+      "id": "vitamina-a-programa-nacional-na-puericultura:f002",
+      "question": "PNSVA em megadose e NutriSUS devem ser administrados concomitantemente?",
+      "answer": "Não. O caderno distingue as estratégias e orienta não associar as duas."
+    }
+  ],
+  "questions": [
+    {
+      "id": "vitamina-a-programa-nacional-na-puericultura:q001",
+      "stem": "Na puericultura em Palmas, uma criança de 30 meses está bem e comparece para atualização das ações preventivas. A caderneta e o prontuário mostram que recebeu a última dose programática de vitamina A há dois meses. Não participa do NutriSUS e não tem suspeita de deficiência clínica.\n\nQual interpretação é correta?",
+      "options": [
+        "A idade exclui a criança do programa em toda a Região Norte",
+        "A criança é da faixa elegível, mas não deve repetir agora porque o intervalo de seis meses ainda não passou",
+        "Repetir a dose a cada consulta, independentemente do registro",
+        "Exigir início de NutriSUS para autorizar a megadose"
+      ],
+      "answer": 1,
+      "explanation": "A decisão depende de idade, território e data da última administração. Aos 30 meses, o esquema não prevê repetição após apenas dois meses.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Na puericultura em Palmas, uma criança de 30 meses está bem e comparece para atualização das ações preventivas. A caderneta e o prontuário mostram que recebeu a última dose programática de vitamina A há dois meses. Não participa do NutriSUS e não tem suspeita de deficiência clínica.\n\nQual interpretação é correta?",
+        "options": [
+          "A idade exclui a criança do programa em toda a Região Norte",
+          "A criança é da faixa elegível, mas não deve repetir agora porque o intervalo de seis meses ainda não passou",
+          "Repetir a dose a cada consulta, independentemente do registro",
+          "Exigir início de NutriSUS para autorizar a megadose"
+        ],
+        "answer": 1,
+        "why": [
+          "Na Região Norte, o programa cobre a faixa dos seis aos 59 meses conforme os critérios; 30 meses não excluem elegibilidade.",
+          "A decisão depende de idade, território e data da última administração. Aos 30 meses, o esquema não prevê repetição após apenas dois meses.",
+          "Doses repetidas sem respeitar o intervalo previsto não fazem parte do programa e a consulta é oportunidade para conferir os registros anteriores.",
+          "NutriSUS e megadose do PNSVA são estratégias que não devem ser sobrepostas e uma não é pré-requisito para a outra."
+        ],
+        "key": "Separe elegibilidade por idade da indicação de dose naquele dia.",
+        "ref": "Ministério da Saúde — Caderno dos Programas Nacionais de Suplementação de Micronutrientes",
+        "url": "https://bvsms.saude.gov.br/bvs/publicacoes/caderno_programas_nacionais_2edrev_1reimpr.pdf#page=38",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "O candidato consultado para triagem não disponibilizou texto legível. Este capítulo usa o caderno oficial do Ministério da Saúde e não atribui leitura à pasta.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": false,
+    "externalReview": [
+      {
+        "title": "Ministério da Saúde — Caderno dos Programas Nacionais de Suplementação de Micronutrientes",
+        "url": "https://bvsms.saude.gov.br/bvs/publicacoes/caderno_programas_nacionais_2edrev_1reimpr.pdf#page=38",
+        "scope": "Quadros de público regional, dose, periodicidade, registros e compatibilidade com NutriSUS."
+      }
+    ],
+    "sourceCoverage": []
+  }
+}

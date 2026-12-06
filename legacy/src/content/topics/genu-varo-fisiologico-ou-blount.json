@@ -1,0 +1,135 @@
+{
+  "schemaVersion": 1,
+  "id": "genu-varo-fisiologico-ou-blount",
+  "legacyIndex": null,
+  "area": "Ortopedia e Traumatologia",
+  "specialty": "Ortopedia pediátrica",
+  "title": "Genu varo na infância: quando observar e quando investigar",
+  "subtitle": "Idade, simetria e evolução diferenciam variantes do desenvolvimento de sinais de alerta",
+  "summary": [
+    [
+      "Use idade e evolução, não apenas uma fotografia",
+      "Um grau de arqueamento simétrico pode ser variante fisiológica em crianças pequenas e tende a melhorar durante os primeiros anos. Pergunte sobre início e progressão, avalie a marcha, observe simetria em pé e registre medidas para acompanhar quando indicado."
+    ],
+    [
+      "Arqueamento progressivo ou assimétrico pede avaliação",
+      "Assimetria, piora após a idade em que se esperava melhora, dor, baixa estatura ou repercussão na marcha tornam a simples observação menos apropriada. Considere doença de Blount e causas metabólicas no diagnóstico diferencial, sem inferir nenhuma delas apenas pela aparência."
+    ],
+    [
+      "Direcione exames e referência pela apresentação",
+      "O genu varo fisiológico típico, simétrico e em melhora não requer a mesma investigação de um varo progressivo. O encaminhamento ortopédico orienta confirmação e radiografias apropriadas conforme idade, exame, progressão e suspeita clínica."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Use idade e evolução, não apenas uma fotografia",
+      "html": "<p>Um grau de arqueamento simétrico pode ser variante fisiológica em crianças pequenas e tende a melhorar durante os primeiros anos. Pergunte sobre início e progressão, avalie a marcha, observe simetria em pé e registre medidas para acompanhar quando indicado.</p>"
+    },
+    {
+      "title": "Arqueamento progressivo ou assimétrico pede avaliação",
+      "html": "<p>Assimetria, piora após a idade em que se esperava melhora, dor, baixa estatura ou repercussão na marcha tornam a simples observação menos apropriada. Considere doença de Blount e causas metabólicas no diagnóstico diferencial, sem inferir nenhuma delas apenas pela aparência.</p>"
+    },
+    {
+      "title": "Direcione exames e referência pela apresentação",
+      "html": "<p>O genu varo fisiológico típico, simétrico e em melhora não requer a mesma investigação de um varo progressivo. O encaminhamento ortopédico orienta confirmação e radiografias apropriadas conforme idade, exame, progressão e suspeita clínica.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "American Academy of Orthopaedic Surgeons — genu varo e doença de Blount",
+      "url": "https://www.orthoinfo.org/bodypart/kneelower-leg/bowed-legs-blounts-disease/"
+    },
+    {
+      "title": "Royal Children's Hospital — guia de encaminhamento para genu varo",
+      "url": "https://www.rch.org.au/ortho/for_health_professionals/Bowed_legs_%E2%80%93_genu_varum/"
+    }
+  ],
+  "case": {
+    "title": "Arqueamento progressivo de um lado",
+    "presentation": "Criança de quatro anos apresenta arqueamento dos membros inferiores claramente mais acentuado de um lado e em progressão.",
+    "question": "Qual é a conduta inicial mais adequada?",
+    "options": [
+      "Observar sem reavaliar até a adolescência",
+      "Tratar empiricamente toda assimetria como raquitismo",
+      "Avaliar direcionadamente e encaminhar conforme a suspeita",
+      "Confirmar variante fisiológica apenas pela ausência de dor"
+    ],
+    "answer": 2,
+    "explanation": "Assimetria progressiva depois dos primeiros anos deve ser investigada mesmo quando não há dor.",
+    "reference": {
+      "title": "American Academy of Orthopaedic Surgeons — genu varo e doença de Blount",
+      "url": "https://www.orthoinfo.org/bodypart/kneelower-leg/bowed-legs-blounts-disease/"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "genu-varo-fisiologico-ou-blount:f001",
+      "question": "O que favorece variação fisiológica na criança pequena?",
+      "answer": "Simetria e melhora progressiva no contexto esperado para a idade."
+    },
+    {
+      "id": "genu-varo-fisiologico-ou-blount:f002",
+      "question": "Que características mudam a conduta para avaliação dirigida?",
+      "answer": "Assimetria, piora progressiva, persistência além da idade esperada ou outros achados clínicos associados."
+    }
+  ],
+  "questions": [
+    {
+      "id": "genu-varo-fisiologico-ou-blount:q001",
+      "stem": "Os responsáveis por uma criança de quatro anos relatam que o arqueamento de uma perna ficou mais evidente no último ano. Ao exame em pé há genu varo assimétrico, com desvio maior à esquerda. A criança caminha sem dor, mas os responsáveis percebem mudança do alinhamento em fotografias sucessivas.\n\nQual estratégia é mais apropriada?",
+      "options": [
+        "Explicar que todo genu varo nessa idade é fisiológico",
+        "Investigar e encaminhar para avaliação de causas como doença de Blount, conforme o exame",
+        "Prescrever vitamina D em dose terapêutica por presunção, sem caracterizar a causa",
+        "Esperar o fim do crescimento para avaliar porque não há dor"
+      ],
+      "answer": 1,
+      "explanation": "A idade e a progressão assimétrica justificam avaliação dirigida; o exame e a imagem quando indicada ajudam a diferenciar as possibilidades.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Os responsáveis por uma criança de quatro anos relatam que o arqueamento de uma perna ficou mais evidente no último ano. Ao exame em pé há genu varo assimétrico, com desvio maior à esquerda. A criança caminha sem dor, mas os responsáveis percebem mudança do alinhamento em fotografias sucessivas.\n\nQual estratégia é mais apropriada?",
+        "options": [
+          "Explicar que todo genu varo nessa idade é fisiológico",
+          "Investigar e encaminhar para avaliação de causas como doença de Blount, conforme o exame",
+          "Prescrever vitamina D em dose terapêutica por presunção, sem caracterizar a causa",
+          "Esperar o fim do crescimento para avaliar porque não há dor"
+        ],
+        "answer": 1,
+        "why": [
+          "A evolução fisiológica tende a melhorar nos primeiros anos e não explica automaticamente um quadro assimétrico que está ficando mais acentuado.",
+          "A idade e a progressão assimétrica justificam avaliação dirigida; o exame e a imagem quando indicada ajudam a diferenciar as possibilidades.",
+          "Raquitismo faz parte do diferencial em apresentações apropriadas, mas o padrão sozinho não confirma deficiência nem justifica tratamento terapêutico presumido.",
+          "A ausência de dor não normaliza a progressão assimétrica, que merece avaliação antes de concluir que o alinhamento se corrigirá espontaneamente."
+        ],
+        "key": "Em genu varo infantil, assimetria e progressão pesam mais que a ausência de dor.",
+        "ref": "American Academy of Orthopaedic Surgeons — genu varo e doença de Blount",
+        "url": "https://www.orthoinfo.org/bodypart/kneelower-leg/bowed-legs-blounts-disease/",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "O slide encontrado tem marcas explícitas de republicação não autorizada e não foi usado; a síntese se baseia em orientações ortopédicas oficiais.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": false,
+    "externalReview": [
+      {
+        "title": "American Academy of Orthopaedic Surgeons — genu varo e doença de Blount",
+        "url": "https://www.orthoinfo.org/bodypart/kneelower-leg/bowed-legs-blounts-disease/",
+        "scope": "Evolução do alinhamento na infância, diagnóstico diferencial e orientação sobre avaliação."
+      },
+      {
+        "title": "Royal Children's Hospital — guia de encaminhamento para genu varo",
+        "url": "https://www.rch.org.au/ortho/for_health_professionals/Bowed_legs_%E2%80%93_genu_varum/",
+        "scope": "Indicações de encaminhamento, sinais de alerta e uso dirigido de radiografia."
+      }
+    ],
+    "sourceCoverage": []
+  }
+}
