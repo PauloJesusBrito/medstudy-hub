@@ -28,14 +28,21 @@ for (const c of manifest.collections) {
     all.set(f.id,{ file:f, isPractice });
   }
 }
+// Os seis PDFs deste grupo foram comparados pelo texto extraído com os
+// correspondentes do grupo de referência. Não atribuir nova leitura ao espelho.
+const verifiedTextMirrors = new Map([
+  [JSON.stringify(['Pneumologia 🫁', '1 Derrame Pleural']), 'Duplicata textual conferida; ver Pneumologia-extensivo / 9. Derrame pleural'],
+]);
+const getMirrorStatus = (title, folder) => verifiedTextMirrors.get(JSON.stringify([title,folder]));
 const rows=[...folders.values()].sort((a,b)=>a.title.localeCompare(b.title,'pt-BR')||a.folder.localeCompare(b.folder,'pt-BR')).map(({title,folder,isPractice,files})=>{
   const covered=[...files.keys()].filter(id=>referenced.has(id));
-  return [title,folder,isPractice?'Prática':'Estudo',files.size,covered.length,[...new Set(covered.flatMap(id=>referenced.get(id)))].sort().join(' '),isPractice?'Provas vinculadas':'Estudo por conferir ou ampliar'];
+  return [title,folder,isPractice?'Prática':'Estudo',files.size,covered.length,[...new Set(covered.flatMap(id=>referenced.get(id)))].sort().join(' '),isPractice?'Provas vinculadas':(getMirrorStatus(title,folder)??'Estudo por conferir ou ampliar')];
 });
 const totals={
   collections:manifest.collections.length,files:all.size,study:[...all.values()].filter(x=>!x.isPractice).length,
   practice:[...all.values()].filter(x=>x.isPractice).length,groupsStudy:rows.filter(r=>r[2]==='Estudo').length,
   groupsPractice:rows.filter(r=>r[2]==='Prática').length, groupsWithReading:rows.filter(r=>r[2]==='Estudo'&&r[4]>0).length,
+  groupsTextMirrors:rows.filter(r=>getMirrorStatus(r[0],r[1])).length,
   directReadingDocuments:referenced.size,chapters:topics.length,questions:topics.reduce((acc,x)=>acc+x.questions.length,0),
 };
 const output = process.argv[2];
