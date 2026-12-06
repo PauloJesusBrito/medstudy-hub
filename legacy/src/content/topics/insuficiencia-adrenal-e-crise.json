@@ -1,0 +1,138 @@
+{
+  "schemaVersion": 1,
+  "id": "insuficiencia-adrenal-e-crise",
+  "legacyIndex": null,
+  "area": "Urgência e Emergência",
+  "specialty": "Emergências Metabólicas",
+  "title": "Insuficiência adrenal e crise adrenal",
+  "subtitle": "Suspeita clínica, situações de estresse e reconhecimento de emergência",
+  "summary": [
+    [
+      "Reconheça pistas na avaliação estável",
+      "Fadiga, emagrecimento, hipotensão postural, náusea e alterações eletrolíticas podem sugerir o diagnóstico. Hiperpigmentação e hipercalemia favorecem insuficiência primária, mas sua ausência não exclui a doença. Na forma central, a secreção de aldosterona costuma estar preservada."
+    ],
+    [
+      "Não espere confirmação para tratar crise suspeita",
+      "Hipotensão importante, vômitos, alteração de consciência ou hipoglicemia durante doença aguda exigem ação em pessoa de risco conhecido ou com suspeita forte. A equipe administra hidrocortisona parenteral e suporte volêmico conforme protocolo. Se der para colher cortisol e ACTH sem atraso, colha; não espere os resultados para tratar."
+    ],
+    [
+      "Planeje prevenção de recorrência",
+      "Reveja uso e retirada de glicocorticoides, informe como ajustar doses em doenças intercorrentes conforme plano individual e ensine quando buscar emergência. Vômitos persistentes podem impedir absorção do medicamento oral. Estabeleça plano de emergência e seguimento com a equipe."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Reconheça pistas na avaliação estável",
+      "html": "<p>Fadiga, emagrecimento, hipotensão postural, náusea e alterações eletrolíticas podem sugerir o diagnóstico. Hiperpigmentação e hipercalemia favorecem insuficiência primária, mas sua ausência não exclui a doença. Na forma central, a secreção de aldosterona costuma estar preservada.</p>"
+    },
+    {
+      "title": "Não espere confirmação para tratar crise suspeita",
+      "html": "<p>Hipotensão importante, vômitos, alteração de consciência ou hipoglicemia durante doença aguda exigem ação em pessoa de risco conhecido ou com suspeita forte. A equipe administra hidrocortisona parenteral e suporte volêmico conforme protocolo. Se der para colher cortisol e ACTH sem atraso, colha; não espere os resultados para tratar.</p>"
+    },
+    {
+      "title": "Planeje prevenção de recorrência",
+      "html": "<p>Reveja uso e retirada de glicocorticoides, informe como ajustar doses em doenças intercorrentes conforme plano individual e ensine quando buscar emergência. Vômitos persistentes podem impedir absorção do medicamento oral. Estabeleça plano de emergência e seguimento com a equipe.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "NICE NG243 — Insuficiência adrenal: identificação e manejo",
+      "url": "https://www.nice.org.uk/guidance/ng243/chapter/Recommendations"
+    },
+    {
+      "title": "Estratégia MED — Hipocortisolismo, resumo",
+      "url": "https://drive.google.com/file/d/1kdGyuSSOTAcIGJaAoIc0M_YlrREQFXFo/view"
+    }
+  ],
+  "case": {
+    "title": "Vômitos e hipotensão",
+    "presentation": "Pessoa com insuficiência primária não consegue manter medicação oral e chega hipotensa.",
+    "question": "Qual prioridade?",
+    "options": [
+      "Tratar crise suspeita imediatamente",
+      "Esperar cortisol retornar",
+      "Oferecer apenas comprimidos",
+      "Dar alta com retorno eletivo"
+    ],
+    "answer": 0,
+    "explanation": "A crise suspeita requer manejo parenteral e suporte sem aguardar confirmação.",
+    "reference": {
+      "title": "NICE NG243 — Insuficiência adrenal: identificação e manejo",
+      "url": "https://www.nice.org.uk/guidance/ng243/chapter/Recommendations"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "insuficiencia-adrenal-e-crise:f001",
+      "question": "Hipercalemia ocorre em toda insuficiência adrenal?",
+      "answer": "Não. É mais típica da primária e pode não estar presente."
+    },
+    {
+      "id": "insuficiencia-adrenal-e-crise:f002",
+      "question": "Por que o vômito persistente altera o plano?",
+      "answer": "Pode impedir absorção oral e exigir manejo parenteral urgente."
+    }
+  ],
+  "questions": [
+    {
+      "id": "insuficiencia-adrenal-e-crise:q001",
+      "stem": "Uma mulher com insuficiência adrenal conhecida apresenta vômitos repetidos durante doença febril e não consegue manter a reposição oral. Chega confusa, com pressão de 78 por 45 mmHg e hipoglicemia. A equipe considera colher cortisol antes de decidir sobre o tratamento emergencial.\n\nQual conduta é mais apropriada?",
+      "options": [
+        "Aguardar confirmação laboratorial",
+        "Oferecer somente a reposição oral habitual",
+        "Dar alta após corrigir glicemia",
+        "Administrar hidrocortisona parenteral e suporte urgente sem esperar exames"
+      ],
+      "answer": 3,
+      "explanation": "A suspeita de crise em paciente instável justifica hidrocortisona parenteral e suporte, com amostras e investigação somente se não atrasarem o cuidado.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Uma mulher com insuficiência adrenal conhecida apresenta vômitos repetidos durante doença febril e não consegue manter a reposição oral. Chega confusa, com pressão de 78 por 45 mmHg e hipoglicemia. A equipe considera colher cortisol antes de decidir sobre o tratamento emergencial.\n\nQual conduta é mais apropriada?",
+        "options": [
+          "Aguardar confirmação laboratorial",
+          "Oferecer somente a reposição oral habitual",
+          "Dar alta após corrigir glicemia",
+          "Administrar hidrocortisona parenteral e suporte urgente sem esperar exames"
+        ],
+        "answer": 3,
+        "why": [
+          "Colher amostras pode ajudar, mas aguardar resultado em pessoa com instabilidade e risco conhecido atrasa uma intervenção que pode ser vital.",
+          "Vômitos impedem absorção confiável da reposição oral, e a pressão muito baixa indica necessidade de manejo parenteral e suporte em urgência.",
+          "Hipoglicemia é só um componente da crise; a instabilidade exige investigação e tratamento do quadro sistêmico e não permite alta imediata.",
+          "A suspeita de crise em paciente instável justifica hidrocortisona parenteral e suporte, com amostras e investigação somente se não atrasarem o cuidado."
+        ],
+        "key": "Na crise suspeita, estabilize e trate antes de ter certeza laboratorial.",
+        "ref": "NICE NG243 — Insuficiência adrenal: identificação e manejo",
+        "url": "https://www.nice.org.uk/guidance/ng243/chapter/Recommendations",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese própria com leitura textual dirigida do acervo e confronto com referências oficiais. Nenhum enunciado ou imagem do acervo foi importado.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "NICE NG243 — Insuficiência adrenal: identificação e manejo",
+        "url": "https://www.nice.org.uk/guidance/ng243/chapter/Recommendations",
+        "scope": "Investigação estável, crise, hidrocortisona e prevenção."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Estratégia MED — Hipocortisolismo, resumo",
+        "url": "https://drive.google.com/file/d/1kdGyuSSOTAcIGJaAoIc0M_YlrREQFXFo/view",
+        "scope": "Leitura dirigida à distinção primária versus central e à abordagem da crise. Arquivo no grupo “20. Adrenal- Hipocortisolismo (Insuficiência Adrenal)” da coleção “Endocrinologia-extensivo”; não equivale à leitura integral da pasta.",
+        "driveFileId": "1kdGyuSSOTAcIGJaAoIc0M_YlrREQFXFo",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}
