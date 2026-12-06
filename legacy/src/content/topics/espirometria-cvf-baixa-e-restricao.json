@@ -1,0 +1,138 @@
+{
+  "schemaVersion": 1,
+  "id": "espirometria-cvf-baixa-e-restricao",
+  "legacyIndex": null,
+  "area": "Fundamentos e habilidades médicas",
+  "specialty": "Pneumologia",
+  "title": "Espirometria: CVF baixa não confirma restrição",
+  "subtitle": "Relação VEF1/CVF, controle técnico e volumes pulmonares",
+  "summary": [
+    [
+      "Antes da interpretação, verifique qualidade",
+      "Esforço, início e fim da manobra, repetibilidade e valores de referência influenciam o resultado. Compare relação VEF1/CVF e CVF com limites adequados ao método e ao paciente. Números sem qualidade documentada ou contexto podem ser enganosos."
+    ],
+    [
+      "Relação reduzida aponta para padrão obstrutivo",
+      "Uma CVF baixa associada a relação reduzida pode refletir alteração mista ou retenção aérea. Com relação preservada, CVF baixa sugere possibilidade de restrição ou manobra inadequada, mas não mede capacidade pulmonar total."
+    ],
+    [
+      "Confirme restrição pela capacidade pulmonar total",
+      "Medidas de volumes pulmonares permitem confirmar redução da capacidade pulmonar total quando clinicamente indicado. Informe a distinção entre suspeita espirométrica e confirmação. Depois, relacione o padrão com história, exame físico e demais testes."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Antes da interpretação, verifique qualidade",
+      "html": "<p>Esforço, início e fim da manobra, repetibilidade e valores de referência influenciam o resultado. Compare relação VEF1/CVF e CVF com limites adequados ao método e ao paciente. Números sem qualidade documentada ou contexto podem ser enganosos.</p>"
+    },
+    {
+      "title": "Relação reduzida aponta para padrão obstrutivo",
+      "html": "<p>Uma CVF baixa associada a relação reduzida pode refletir alteração mista ou retenção aérea. Com relação preservada, CVF baixa sugere possibilidade de restrição ou manobra inadequada, mas não mede capacidade pulmonar total.</p>"
+    },
+    {
+      "title": "Confirme restrição pela capacidade pulmonar total",
+      "html": "<p>Medidas de volumes pulmonares permitem confirmar redução da capacidade pulmonar total quando clinicamente indicado. Informe a distinção entre suspeita espirométrica e confirmação. Depois, relacione o padrão com história, exame físico e demais testes.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "ERS e ATS — Technical Standard on Interpretive Strategies for Routine Lung Function Tests",
+      "url": "https://doi.org/10.1183/13993003.01499-2021"
+    },
+    {
+      "title": "Estratégia MED — Introdução à Pneumologia, livro digital",
+      "url": "https://drive.google.com/file/d/1mneY9JC79Tmw0Sv6ViWB7X0VMN7iSlaA/view"
+    }
+  ],
+  "case": {
+    "title": "CVF reduzida e relação preservada",
+    "presentation": "A espirometria de boa qualidade mostra CVF baixa e VEF1/CVF preservada.",
+    "question": "O que confirma restrição?",
+    "options": [
+      "Capacidade pulmonar total reduzida em medida apropriada",
+      "Relação preservada sozinha",
+      "Oximetria normal",
+      "História de tosse sem exames"
+    ],
+    "answer": 0,
+    "explanation": "A espirometria sugere o padrão; a capacidade pulmonar total confirma o componente restritivo.",
+    "reference": {
+      "title": "ERS e ATS — Technical Standard on Interpretive Strategies for Routine Lung Function Tests",
+      "url": "https://doi.org/10.1183/13993003.01499-2021"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "espirometria-cvf-baixa-e-restricao:f001",
+      "question": "CVF baixa sozinha confirma restrição?",
+      "answer": "Não. Avalie qualidade e contexto e meça capacidade pulmonar total quando indicado."
+    },
+    {
+      "id": "espirometria-cvf-baixa-e-restricao:f002",
+      "question": "O que pode coexistir com CVF baixa e relação reduzida?",
+      "answer": "Obstrução com retenção aérea ou distúrbio misto, conforme a medida de volumes e o contexto."
+    }
+  ],
+  "questions": [
+    {
+      "id": "espirometria-cvf-baixa-e-restricao:q001",
+      "stem": "Uma paciente com dispneia crônica realiza espirometria de qualidade aceitável. A capacidade vital forçada está abaixo do limite inferior da normalidade e a relação VEF1/CVF está preservada. A equipe quer decidir se pode concluir que existe um distúrbio restritivo apenas com esses dados.\n\nQual conclusão é apropriada?",
+      "options": [
+        "Confirmar restrição sem outros dados porque a relação está preservada",
+        "Suspeitar de restrição, mas medir volumes pulmonares para verificar capacidade pulmonar total quando indicado",
+        "Diagnosticar automaticamente obstrução pelo valor reduzido de CVF",
+        "Usar oximetria normal como confirmação do padrão restritivo"
+      ],
+      "answer": 1,
+      "explanation": "A redução da capacidade pulmonar total em medida adequada confirma restrição, enquanto a espirometria de boa qualidade ajuda a orientar essa investigação.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Uma paciente com dispneia crônica realiza espirometria de qualidade aceitável. A capacidade vital forçada está abaixo do limite inferior da normalidade e a relação VEF1/CVF está preservada. A equipe quer decidir se pode concluir que existe um distúrbio restritivo apenas com esses dados.\n\nQual conclusão é apropriada?",
+        "options": [
+          "Confirmar restrição sem outros dados porque a relação está preservada",
+          "Suspeitar de restrição, mas medir volumes pulmonares para verificar capacidade pulmonar total quando indicado",
+          "Diagnosticar automaticamente obstrução pelo valor reduzido de CVF",
+          "Usar oximetria normal como confirmação do padrão restritivo"
+        ],
+        "answer": 1,
+        "why": [
+          "A combinação sugere possibilidade de restrição, mas a capacidade pulmonar total não pode ser determinada apenas pelos valores fornecidos na espirometria.",
+          "A redução da capacidade pulmonar total em medida adequada confirma restrição, enquanto a espirometria de boa qualidade ajuda a orientar essa investigação.",
+          "CVF reduzida não é suficiente para classificar obstrução; a relação VEF1/CVF é um componente central da interpretação e está preservada.",
+          "Oximetria avalia saturação, não os volumes pulmonares necessários para caracterizar com segurança um distúrbio ventilatório restritivo nesse cenário."
+        ],
+        "key": "Use a capacidade pulmonar total para confirmar restrição, não a CVF isolada.",
+        "ref": "ERS e ATS — Technical Standard on Interpretive Strategies for Routine Lung Function Tests",
+        "url": "https://doi.org/10.1183/13993003.01499-2021",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese própria com leitura textual dirigida do acervo e confronto com referências oficiais. Nenhum enunciado ou imagem do acervo foi importado.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "ERS e ATS — Technical Standard on Interpretive Strategies for Routine Lung Function Tests",
+        "url": "https://doi.org/10.1183/13993003.01499-2021",
+        "scope": "Interpretação de padrões, confirmação de restrição e necessidade de medir volumes pulmonares."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Estratégia MED — Introdução à Pneumologia, livro digital",
+        "url": "https://drive.google.com/file/d/1mneY9JC79Tmw0Sv6ViWB7X0VMN7iSlaA/view",
+        "scope": "Leitura dirigida à relação VEF1/CVF e volumes pulmonares, com critérios revistos no padrão técnico. Arquivo no grupo “4 Introdução à Pneumologia” da coleção “Pneumologia 🫁”; não equivale à leitura integral da pasta.",
+        "driveFileId": "1mneY9JC79Tmw0Sv6ViWB7X0VMN7iSlaA",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}

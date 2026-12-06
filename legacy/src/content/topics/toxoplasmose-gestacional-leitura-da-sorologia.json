@@ -1,0 +1,138 @@
+{
+  "schemaVersion": 1,
+  "id": "toxoplasmose-gestacional-leitura-da-sorologia",
+  "legacyIndex": null,
+  "area": "Ginecologia e Obstetrícia",
+  "specialty": "Obstetrícia",
+  "title": "Toxoplasmose na gestação: interpretar sorologia",
+  "subtitle": "Idade gestacional, exames anteriores e limite da avidez de IgG",
+  "summary": [
+    [
+      "IgM reagente isoladamente não data a infecção",
+      "Resultados devem ser lidos junto com IgG, exames anteriores, momento da coleta e método. IgM pode persistir ou exigir confirmação. Não classifique uma infecção como adquirida durante a gestação apenas por teste IgM isolado."
+    ],
+    [
+      "A avidez é dependente do momento da coleta",
+      "Na primeira sorologia precoce com IgG e IgM reagentes, o fluxograma indica considerar avidez de IgG. Valor de alta avidez medido cedo pode apoiar infecção anterior, conforme método e diretriz. Baixa avidez isolada não determina com precisão o momento da infecção."
+    ],
+    [
+      "Garanta encaminhamento quando a suspeita permanece",
+      "Recupere resultados prévios, classifique o risco pelo protocolo e organize avaliação adequada sem atrasar decisões importantes em suspeita de infecção recente. Não use um exame isolado para afirmar infecção fetal. Registre conduta, orientação e acompanhamento conforme a rede."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "IgM reagente isoladamente não data a infecção",
+      "html": "<p>Resultados devem ser lidos junto com IgG, exames anteriores, momento da coleta e método. IgM pode persistir ou exigir confirmação. Não classifique uma infecção como adquirida durante a gestação apenas por teste IgM isolado.</p>"
+    },
+    {
+      "title": "A avidez é dependente do momento da coleta",
+      "html": "<p>Na primeira sorologia precoce com IgG e IgM reagentes, o fluxograma indica considerar avidez de IgG. Valor de alta avidez medido cedo pode apoiar infecção anterior, conforme método e diretriz. Baixa avidez isolada não determina com precisão o momento da infecção.</p>"
+    },
+    {
+      "title": "Garanta encaminhamento quando a suspeita permanece",
+      "html": "<p>Recupere resultados prévios, classifique o risco pelo protocolo e organize avaliação adequada sem atrasar decisões importantes em suspeita de infecção recente. Não use um exame isolado para afirmar infecção fetal. Registre conduta, orientação e acompanhamento conforme a rede.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "Ministério da Saúde — Nota Técnica nº 100/2022 sobre toxoplasmose gestacional e congênita",
+      "url": "https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/notas-tecnicas/2022/nota-tecnica-no-1002022-cgpam-dsmi-saps-ms.pdf/view"
+    },
+    {
+      "title": "Estratégia MED — Infecções Congênitas, livro digital",
+      "url": "https://drive.google.com/file/d/1F4_9P_5FZFkrDxVh7C7EE3R0NzTorViJ/view"
+    }
+  ],
+  "case": {
+    "title": "Primeira sorologia reagente no início do pré-natal",
+    "presentation": "Gestante tem IgG e IgM reagentes na primeira avaliação, sem exames anteriores disponíveis.",
+    "question": "Qual raciocínio é apropriado?",
+    "options": [
+      "Interpretar idade gestacional e avidez conforme fluxograma, sem concluir por IgM isolado",
+      "Confirmar infecção fetal pelo IgM da gestante",
+      "Excluir completamente risco sem verificar o exame",
+      "Presumir que os dois testes datam a infecção com exatidão"
+    ],
+    "answer": 0,
+    "explanation": "A interpretação materna depende de contexto e método; não equivale a confirmação fetal.",
+    "reference": {
+      "title": "Ministério da Saúde — Nota Técnica nº 100/2022 sobre toxoplasmose gestacional e congênita",
+      "url": "https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/notas-tecnicas/2022/nota-tecnica-no-1002022-cgpam-dsmi-saps-ms.pdf/view"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "toxoplasmose-gestacional-leitura-da-sorologia:f001",
+      "question": "O resultado de IgM isolado confirma infecção adquirida na gestação?",
+      "answer": "Não. Considere IgG, resultados anteriores e confirmação conforme o protocolo."
+    },
+    {
+      "id": "toxoplasmose-gestacional-leitura-da-sorologia:f002",
+      "question": "Baixa avidez é capaz de datar com precisão a aquisição?",
+      "answer": "Não. Pode apoiar suspeita, mas não conclui sozinha quando ocorreu a infecção."
+    }
+  ],
+  "questions": [
+    {
+      "id": "toxoplasmose-gestacional-leitura-da-sorologia:q001",
+      "stem": "Uma mulher de dez semanas de gestação apresenta, em sua primeira sorologia disponível, IgG e IgM reagentes para toxoplasmose. Não há resultado anterior para comparação. A equipe pretende estimar a possibilidade de infecção adquirida durante a gestação e definir o seguimento pelo protocolo nacional.\n\nQual é a interpretação mais adequada?",
+      "options": [
+        "IgM positivo confirma aquisição durante a gestação e infecção fetal",
+        "Interpretar idade da coleta, considerar avidez de IgG e integrar os achados ao fluxograma",
+        "Dispensar seguimento porque qualquer IgG positivo comprova infecção antiga",
+        "Considerar que avidez baixa, se confirmada, fornece a data exata de aquisição"
+      ],
+      "answer": 1,
+      "explanation": "O fluxograma considera idade gestacional e sorologia combinada, e avidez na coleta precoce pode ajudar a orientar a interpretação e o próximo passo.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Uma mulher de dez semanas de gestação apresenta, em sua primeira sorologia disponível, IgG e IgM reagentes para toxoplasmose. Não há resultado anterior para comparação. A equipe pretende estimar a possibilidade de infecção adquirida durante a gestação e definir o seguimento pelo protocolo nacional.\n\nQual é a interpretação mais adequada?",
+        "options": [
+          "IgM positivo confirma aquisição durante a gestação e infecção fetal",
+          "Interpretar idade da coleta, considerar avidez de IgG e integrar os achados ao fluxograma",
+          "Dispensar seguimento porque qualquer IgG positivo comprova infecção antiga",
+          "Considerar que avidez baixa, se confirmada, fornece a data exata de aquisição"
+        ],
+        "answer": 1,
+        "why": [
+          "A IgM pode persistir e não prova data de aquisição; sorologia materna isolada também não estabelece o diagnóstico de infecção fetal.",
+          "O fluxograma considera idade gestacional e sorologia combinada, e avidez na coleta precoce pode ajudar a orientar a interpretação e o próximo passo.",
+          "IgG reage após exposição, mas sem outros dados não permite assegurar que a infecção ocorreu antes da gravidez nesse cenário.",
+          "Baixa avidez pode levantar a suspeita de infecção recente, mas não funciona como calendário exato e não deve ser interpretada isoladamente."
+        ],
+        "key": "Use a cronologia da coleta e o protocolo, não o resultado isolado de IgM.",
+        "ref": "Ministério da Saúde — Nota Técnica nº 100/2022 sobre toxoplasmose gestacional e congênita",
+        "url": "https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/notas-tecnicas/2022/nota-tecnica-no-1002022-cgpam-dsmi-saps-ms.pdf/view",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese própria com leitura textual dirigida do acervo e confronto com referências oficiais. Nenhum enunciado ou imagem do acervo foi importado.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "Ministério da Saúde — Nota Técnica nº 100/2022 sobre toxoplasmose gestacional e congênita",
+        "url": "https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/notas-tecnicas/2022/nota-tecnica-no-1002022-cgpam-dsmi-saps-ms.pdf/view",
+        "scope": "Fluxograma de investigação e interpretação da sorologia por idade gestacional."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Estratégia MED — Infecções Congênitas, livro digital",
+        "url": "https://drive.google.com/file/d/1F4_9P_5FZFkrDxVh7C7EE3R0NzTorViJ/view",
+        "scope": "Leitura da seção de sorologia e avidez na toxoplasmose gestacional, confrontada com a nota técnica. Arquivo no grupo “09. Infecções Congênitas na Gestação” da coleção “Obstetrícia - Extensivo 25 (1)”; não equivale à leitura integral da pasta.",
+        "driveFileId": "1F4_9P_5FZFkrDxVh7C7EE3R0NzTorViJ",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}

@@ -1,5 +1,5 @@
-Warning: truncated output (original token count: 19832)
-Total output lines: 364
+Warning: truncated output (original token count: 20509)
+Total output lines: 376
 
 # Incorporação do conteúdo do Drive
 
@@ -157,17 +157,7 @@ A edição passa a 145 capítulos. As leituras abaixo são dirigidas, não abran
 | Área | Capítulo | Fonte do Drive | Escopo da leitura |
 |---|---|---|---|
 | Urgência e Emergência | `hemorragia-digestiva-baixa` | [Estratégia MED — Hemorragia Digestiva Baixa, resumo](https://drive.google.com/file/d/11RtO1RyIEbIUGsxjhAmhvLFK0KaQiXkT/view) | Leitura dirigida à apresentação, repercussão hemodinâmica e investigação; a sequência de exames foi confrontada com a diretriz. Arquivo no grupo “03. Hemorragia Digestiva Baixa” da coleção “Gastroenterologia - Extensivo”; não equivale à leitura integral da pasta. |
-| Clínica Médica | `dispepsia-na-pratica` | [Élio Castro — Gastrites, gastroparesia e dispepsia funcional, resumo](https://drive.google.com/file/d/1gFcNvVkqMDgqVlEtX4OmoG5FKB3IqcpY/view) | Leitura d…3832 tokens truncated…não abrangem as questões, ilustrações ou o conjunto completo de arquivos dos grupos. Condutas ou gabaritos dos capítulos já revisados não foram alterados.
-
-| Área | Capítulo | Fonte do Drive | Escopo da leitura |
-|---|---|---|---|
-| Ginecologia e Obstetrícia | `restricao-de-crescimento-fetal` | [Natália Carvalho — Restrição do Crescimento Fetal e Óbito Fetal, resumo](https://drive.google.com/file/d/1WonI8exHw6FJC9Hs4VsPbAQHINK_lM5A/view) | Leitura da seção de restrição, diagnóstico biométrico, avaliação placentária e Doppler; não inclui todo o conteúdo de óbito fetal. Arquivo no grupo “20. Restrição de Crescimento Fetal e Óbito Fetal (1)” da coleção “Obstetrícia - Extensivo 25 (1)”; não equivale à leitura integral da pasta. |
-| Pediatria | `desconforto-respiratorio-neonatal` | [Estratégia MED — Distúrbios Respiratórios do Período Neonatal, resumo](https://drive.google.com/file/d/1Jl2zIhXWA8Xg0Tk0VMz6wcLHNF5Psnri/view) | Leitura dirigida à doença da membrana hialina, taquipneia transitória e manifestações do desconforto no recém-nascido. Arquivo no grupo “11. Distúrbios Respiratórios do Período Neonatal” da coleção “Pediatria - Extensivo”; não equivale à leitura integral da pasta. |
-| Pediatria | `vigilancia-do-desenvolvimento-infantil` | [Andrea Makssoudian — Desenvolvimento Neuropsicomotor, resumo](https://drive.google.com/file/d/16z11llLRRTdOU6hIhD6jo_WWgKxcSRqF/view) | Leitura da avaliação longitudinal, diferenças de domínio e sinais de atraso; sem importar tabelas de marcos. Arquivo no grupo “40. Desenvolvimento Neuropsicomotor (DNPM)” da coleção “Pediatria - Extensivo”; não equivale à leitura integral da pasta. |
-| Clínica Médica | `pancreatite-cronica` | [Estratégia MED — Pancreatite Aguda e Crônica, resumo](https://drive.google.com/file/d/1YLRM7rKaWqTSobp7RCO4AxMyLXIv2r_i/view) | Leitura adicional da seção de pancreatite crônica, alterações estruturais e consequências exócrinas; não duplica o PDF usado para pancreatite aguda. Arquivo no grupo “8. Pancreatite Aguda e Crônica (Pancreatites)” da coleção “Gastroenterologia - Extensivo”; não equivale à leitura integral da pasta. |
-| Ortopedia e Traumatologia | `osteomielite-hematogenica-na-infancia` | [Estratégia MED — Oncologia Ortopédica e Osteomielite, resumo](https://drive.google.com/file/d/1ZV7vo41FYFkRP9oXifEJrgUdvw3DhXH5/view) | Leitura dirigida à seção de osteomielite, dor óssea, apresentação pediátrica e avaliação inicial. Arquivo no grupo “6. Oncologia Ortopédica e Osteomielite” da coleção “Ortopedia - Extensivo”; não equivale à leitura integral da pasta. |
-
-## Lote de vacinação, puberdade e urgências digestivas: cinco capítulos
+| Clínica Médica | `dispepsia-na-pratica` | [Élio Castro — Gastrites, gastroparesia e dispepsia funcional, resumo](https://drive.google.com/file/d/1gFcNvVkqMDgqVlEtX4OmoG5FKB3IqcpY/view) | Leitura d…4509 tokens truncated…Lote de vacinação, puberdade e urgências digestivas: cinco capítulos
 
 A edição passa a 180 capítulos. As leituras abaixo são dirigidas, não abrangem as questões, ilustrações ou o conjunto completo de arquivos dos grupos. Condutas ou gabaritos dos capítulos já revisados não foram alterados.
 
@@ -298,3 +288,15 @@ A edição passa a 230 capítulos. As leituras abaixo são dirigidas, não abran
 | Pediatria | `tdah-na-infancia-avaliacao` | [Estratégia MED — Psiquiatria Infantil, livro digital](https://drive.google.com/file/d/1-aWZDKlUlWzA_peJHJjJO0MTiE0qsFV3/view) | Leitura dirigida aos critérios e à avaliação inicial de TDAH na infância. Arquivo no grupo “06. Psiquiatria Infantil” da coleção “Psiquiatria - Extensivo”; não equivale à leitura integral da pasta. |
 | Fundamentos e habilidades médicas | `descricao-de-lesoes-elementares-da-pele` | [Estratégia MED — Histologia, Fisiologia da Pele e Lesões Elementares, livro digital](https://drive.google.com/file/d/14s9OJBsgyqClp7bPqX_cinA7xUqKl-iF/view) | Leitura dirigida à diferenciação de lesões elementares e à descrição de erupções, sem importar imagens. Arquivo no grupo “01. Histologia e Fisiologia da Pele e Lesões Elementares” da coleção “Dermatologia- Extensivo”; não equivale à leitura integral da pasta. |
 | Clínica Médica | `oxigenoterapia-domiciliar-na-dpoc` | [Estratégia MED — DPOC, livro digital](https://drive.google.com/file/d/1pjjLPcbuH66m6S5YHSGgURsxaq8wRiu_/view) | Leitura dirigida à seção de oxigenoterapia domiciliar prolongada, confrontada com diretrizes. Arquivo no grupo “2. DPOC” da coleção “Pneumologia-extensivo”; não equivale à leitura integral da pasta. |
+
+## Lote de pré-natal, semiologia e emergências neurológicas: cinco capítulos
+
+A edição passa a 235 capítulos. As leituras abaixo são dirigidas, não abrangem as questões, ilustrações ou o conjunto completo de arquivos dos grupos. Condutas ou gabaritos dos capítulos já revisados não foram alterados.
+
+| Área | Capítulo | Fonte do Drive | Escopo da leitura |
+|---|---|---|---|
+| Ginecologia e Obstetrícia | `primeira-consulta-pre-natal-na-aps` | [Estratégia MED — Assistência ao Pré-Natal, livro digital](https://drive.google.com/file/d/1Rp_H0kbZkmzSXLK60PzxodOfD41M9Sg8/view) | Leitura dirigida à primeira consulta, exames iniciais e estratificação de risco. Arquivo no grupo “21. Pré-Natal (1)” da coleção “Obstetrícia - Extensivo 25 (1)”; não equivale à leitura integral da pasta. |
+| Ginecologia e Obstetrícia | `toxoplasmose-gestacional-leitura-da-sorologia` | [Estratégia MED — Infecções Congênitas, livro digital](https://drive.google.com/file/d/1F4_9P_5FZFkrDxVh7C7EE3R0NzTorViJ/view) | Leitura da seção de sorologia e avidez na toxoplasmose gestacional, confrontada com a nota técnica. Arquivo no grupo “09. Infecções Congênitas na Gestação” da coleção “Obstetrícia - Extensivo 25 (1)”; não equivale à leitura integral da pasta. |
+| Fundamentos e habilidades médicas | `espirometria-cvf-baixa-e-restricao` | [Estratégia MED — Introdução à Pneumologia, livro digital](https://drive.google.com/file/d/1mneY9JC79Tmw0Sv6ViWB7X0VMN7iSlaA/view) | Leitura dirigida à relação VEF1/CVF e volumes pulmonares, com critérios revistos no padrão técnico. Arquivo no grupo “4 Introdução à Pneumologia” da coleção “Pneumologia 🫁”; não equivale à leitura integral da pasta. |
+| Psiquiatria | `alucinacao-ilusao-e-delirio-na-entrevista` | [Estratégia MED — Psicopatologia, livro digital](https://drive.google.com/file/d/1ae1NtpwUAZjI9U5L35VzqtVWYG33qMtS/view) | Leitura da seção de sensopercepção e distinção de fenômenos perceptivos e conteúdo do pensamento. Arquivo no grupo “10. Psicopatologia” da coleção “Psiquiatria - Extensivo”; não equivale à leitura integral da pasta. |
+| Urgência e Emergência | `suspeita-de-meningite-aguda-no-adulto` | [Estratégia MED — Infecções do Sistema Nervoso Central: Meningites, livro digital](https://drive.google.com/file/d/1PyDOo_ZcYkbjBCvVlY9-c8MyTWzbSqdV/view) | Leitura dirigida ao reconhecimento inicial de meningite e à relação entre investigação e início do tratamento. Arquivo no grupo “01. Meningites (Infecções do Sistema Nervoso Central)” da coleção “Infectologia - Extensivo”; não equivale à leitura integral da pasta. |
