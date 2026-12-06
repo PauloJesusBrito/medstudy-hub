@@ -1,0 +1,138 @@
+{
+  "schemaVersion": 1,
+  "id": "determinantes-sociais-no-cuidado-da-aps",
+  "legacyIndex": null,
+  "area": "Medicina Preventiva e APS",
+  "specialty": "Saúde Coletiva",
+  "title": "Determinantes sociais no cuidado da APS",
+  "subtitle": "Como condições de vida afetam o cuidado e o planejamento territorial",
+  "summary": [
+    [
+      "Troque o julgamento pela investigação das barreiras",
+      "A saúde é influenciada por condições como moradia, trabalho, renda, saneamento e transporte. Uma orientação pode ser clinicamente adequada e ainda assim inviável na rotina da pessoa. Pergunte de forma direta e sem julgamento o que tornou difícil seguir o plano."
+    ],
+    [
+      "Combine resposta clínica com alternativas que funcionam no território",
+      "Se faltar transporte, alimento adequado, estabilidade de moradia ou tempo para cuidado, a equipe não precisa adiar a assistência clínica até resolver o problema social. Pode ajustar horários, canal de contato ou seguimento e, quando pertinente e com ciência da pessoa, articular com serviços da rede."
+    ],
+    [
+      "Transforme repetição de casos em pergunta de planejamento",
+      "Quando várias famílias relatam a mesma barreira, registre o padrão sem divulgar dados identificáveis, dialogue com o território e planeje ações intersetoriais. A equidade orienta apoiar mais onde as barreiras são maiores, sem retirar o direito de acesso dos demais."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Troque o julgamento pela investigação das barreiras",
+      "html": "<p>A saúde é influenciada por condições como moradia, trabalho, renda, saneamento e transporte. Uma orientação pode ser clinicamente adequada e ainda assim inviável na rotina da pessoa. Pergunte de forma direta e sem julgamento o que tornou difícil seguir o plano.</p>"
+    },
+    {
+      "title": "Combine resposta clínica com alternativas que funcionam no território",
+      "html": "<p>Se faltar transporte, alimento adequado, estabilidade de moradia ou tempo para cuidado, a equipe não precisa adiar a assistência clínica até resolver o problema social. Pode ajustar horários, canal de contato ou seguimento e, quando pertinente e com ciência da pessoa, articular com serviços da rede.</p>"
+    },
+    {
+      "title": "Transforme repetição de casos em pergunta de planejamento",
+      "html": "<p>Quando várias famílias relatam a mesma barreira, registre o padrão sem divulgar dados identificáveis, dialogue com o território e planeje ações intersetoriais. A equidade orienta apoiar mais onde as barreiras são maiores, sem retirar o direito de acesso dos demais.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "Presidência da República — Lei nº 8.080/1990, art. 3º",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/l8080.htm"
+    },
+    {
+      "title": "Processo Saúde-Doença — slides",
+      "url": "https://drive.google.com/file/d/1pFlMa1aX5xwvd3-HS9thIqmB_ZkO_m8Y/view"
+    }
+  ],
+  "case": {
+    "title": "Ausência repetida de consultas",
+    "presentation": "Uma pessoa quer acompanhar a pressão arterial, mas falta às consultas porque perdeu transporte em horários úteis.",
+    "question": "Qual primeira abordagem ajuda?",
+    "options": [
+      "Classificar como desinteresse",
+      "Explorar a barreira e combinar seguimento que a pessoa consiga acessar",
+      "Cancelar seguimento de rotina",
+      "Repetir a orientação sem ajustar nada"
+    ],
+    "answer": 1,
+    "explanation": "Reconhecer a barreira concreta permite adaptar o cuidado sem culpabilizar nem abandonar a avaliação clínica.",
+    "reference": {
+      "title": "Presidência da República — Lei nº 8.080/1990, art. 3º",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/l8080.htm"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "determinantes-sociais-no-cuidado-da-aps:f001",
+      "question": "Renda, moradia e transporte têm relevância clínica na APS?",
+      "answer": "Sim. Podem interferir na exposição, na possibilidade de seguir um plano e no acesso aos serviços."
+    },
+    {
+      "id": "determinantes-sociais-no-cuidado-da-aps:f002",
+      "question": "O que fazer quando a mesma barreira aparece em vários domicílios?",
+      "answer": "Registrar o padrão, discutir com a comunidade e considerar ação intersetorial sem compartilhar dados pessoais desnecessários."
+    }
+  ],
+  "questions": [
+    {
+      "id": "determinantes-sociais-no-cuidado-da-aps:q001",
+      "stem": "Uma equipe observa que pacientes de um bairro faltam mais a consultas após a interrupção da linha de ônibus. Nas conversas, a maioria quer manter acompanhamento, mas não consegue custear outro transporte. O serviço dispõe de algum horário alternativo e de contato pela equipe.\n\nQual abordagem melhor aplica o conceito de determinantes sociais?",
+      "options": [
+        "Usar apenas lembretes individuais e ignorar a barreira comum",
+        "Concluir que o bairro tem menor interesse em saúde",
+        "Oferecer alternativas viáveis de seguimento e articular uma resposta territorial para a barreira de transporte",
+        "Suspender todas as consultas até que o ônibus retorne"
+      ],
+      "answer": 2,
+      "explanation": "A abordagem preserva o cuidado imediato com ajustes acessíveis e trata a barreira compartilhada como questão de planejamento em rede.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Uma equipe observa que pacientes de um bairro faltam mais a consultas após a interrupção da linha de ônibus. Nas conversas, a maioria quer manter acompanhamento, mas não consegue custear outro transporte. O serviço dispõe de algum horário alternativo e de contato pela equipe.\n\nQual abordagem melhor aplica o conceito de determinantes sociais?",
+        "options": [
+          "Usar apenas lembretes individuais e ignorar a barreira comum",
+          "Concluir que o bairro tem menor interesse em saúde",
+          "Oferecer alternativas viáveis de seguimento e articular uma resposta territorial para a barreira de transporte",
+          "Suspender todas as consultas até que o ônibus retorne"
+        ],
+        "answer": 2,
+        "why": [
+          "Lembretes podem ajudar com esquecimento, mas não eliminam uma barreira documentada de deslocamento e, sozinhos, não respondem à desigualdade de acesso.",
+          "A manifestação de interesse descrita contradiz essa conclusão, que atribui às pessoas um problema relacionado à oferta de transporte no território.",
+          "A abordagem preserva o cuidado imediato com ajustes acessíveis e trata a barreira compartilhada como questão de planejamento em rede.",
+          "Interromper o cuidado até resolver o transporte prolonga a falta de acesso, quando já existem alternativas que podem ser discutidas com as pessoas."
+        ],
+        "key": "Quando o problema é compartilhado, combine cuidado individual com resposta ao contexto.",
+        "ref": "Presidência da República — Lei nº 8.080/1990, art. 3º",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/l8080.htm",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese própria com leitura textual dirigida do acervo e confronto com referências oficiais. Nenhum enunciado ou imagem do acervo foi importado.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "Presidência da República — Lei nº 8.080/1990, art. 3º",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/l8080.htm",
+        "scope": "Determinantes e condicionantes de saúde no marco legal do SUS."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Processo Saúde-Doença — slides",
+        "url": "https://drive.google.com/file/d/1pFlMa1aX5xwvd3-HS9thIqmB_ZkO_m8Y/view",
+        "scope": "Leitura dirigida da seção de determinantes sociais e da distinção entre condições de vida, políticas e aspectos individuais. Arquivo no grupo “6 - Processo Saúde-Doença” da coleção “Medicina Preventiva”; não equivale à leitura integral da pasta.",
+        "driveFileId": "1pFlMa1aX5xwvd3-HS9thIqmB_ZkO_m8Y",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}

@@ -1,0 +1,135 @@
+{
+  "schemaVersion": 1,
+  "id": "mastite-lactacional-reavaliacao-e-abscesso",
+  "legacyIndex": null,
+  "area": "Ginecologia e Obstetrícia",
+  "specialty": "Obstetrícia",
+  "title": "Mastite lactacional: reavaliação e suspeita de abscesso",
+  "subtitle": "Apoio à amamentação, sinais de alerta e investigação de coleção",
+  "summary": [
+    [
+      "Mastite descreve um espectro",
+      "Dor, edema e vermelhidão em uma mama durante a lactação podem representar inflamação sem infecção bacteriana ou evoluir para mastite bacteriana e abscesso. Avalie duração, progressão, sinais gerais e capacidade de amamentar. Piora rápida, sinais sistêmicos intensos ou instabilidade exigem avaliação clínica urgente."
+    ],
+    [
+      "Apoie a amamentação sem aumentar o trauma",
+      "Não indique interrupção de rotina no tratamento da mastite. Quando a pessoa e o bebê conseguem, mantenha mamadas de acordo com a demanda e ofereça apoio à pega e ao conforto. Evite massagem profunda e ordenha excessiva com o objetivo de esvaziar totalmente a mama. Antibiótico é direcionado à suspeita de mastite bacteriana após avaliação clínica, não a todo episódio de desconforto."
+    ],
+    [
+      "Massa persistente muda a investigação",
+      "Área focal que não melhora, coleção suspeita ao exame ou deterioração apesar do manejo pede reavaliação. A ultrassonografia pode identificar uma coleção; abscesso confirmado costuma exigir drenagem organizada pela equipe. O plano de aleitamento após intervenção deve considerar localização da ferida ou dreno, contato do bebê com secreções e avaliação individual."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Mastite descreve um espectro",
+      "html": "<p>Dor, edema e vermelhidão em uma mama durante a lactação podem representar inflamação sem infecção bacteriana ou evoluir para mastite bacteriana e abscesso. Avalie duração, progressão, sinais gerais e capacidade de amamentar. Piora rápida, sinais sistêmicos intensos ou instabilidade exigem avaliação clínica urgente.</p>"
+    },
+    {
+      "title": "Apoie a amamentação sem aumentar o trauma",
+      "html": "<p>Não indique interrupção de rotina no tratamento da mastite. Quando a pessoa e o bebê conseguem, mantenha mamadas de acordo com a demanda e ofereça apoio à pega e ao conforto. Evite massagem profunda e ordenha excessiva com o objetivo de esvaziar totalmente a mama. Antibiótico é direcionado à suspeita de mastite bacteriana após avaliação clínica, não a todo episódio de desconforto.</p>"
+    },
+    {
+      "title": "Massa persistente muda a investigação",
+      "html": "<p>Área focal que não melhora, coleção suspeita ao exame ou deterioração apesar do manejo pede reavaliação. A ultrassonografia pode identificar uma coleção; abscesso confirmado costuma exigir drenagem organizada pela equipe. O plano de aleitamento após intervenção deve considerar localização da ferida ou dreno, contato do bebê com secreções e avaliação individual.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "Academy of Breastfeeding Medicine — protocolo nº 36, espectro da mastite",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35576513/"
+    },
+    {
+      "title": "Ministério da Saúde — Guia Alimentar para Crianças Brasileiras Menores de 2 Anos",
+      "url": "https://bvsms.saude.gov.br/bvs/publicacoes/guia_alimentar_criancas_brasileiras_menores_2_anos.pdf"
+    }
+  ],
+  "case": {
+    "title": "Dor em melhora sem massa",
+    "presentation": "Uma mãe lactante tem dor localizada sem sinais de gravidade, já avaliada pela equipe. A dor vem melhorando e não há massa persistente.",
+    "question": "Que orientação é coerente?",
+    "options": [
+      "Parar o aleitamento abruptamente",
+      "Fazer compressão vigorosa em toda mamada",
+      "Apoiar mamadas conforme tolerância, evitar massagem profunda e orientar retorno se piorar",
+      "Aumentar ordenhas até a mama ficar completamente vazia"
+    ],
+    "answer": 2,
+    "explanation": "Apoio à amamentação e medidas que não agravem edema e trauma são preferíveis; piora ou massa focal justificam reavaliação.",
+    "reference": {
+      "title": "Academy of Breastfeeding Medicine — protocolo nº 36, espectro da mastite",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35576513/"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "mastite-lactacional-reavaliacao-e-abscesso:f001",
+      "question": "A mastite exige interromper rotineiramente a amamentação?",
+      "answer": "Não. Em geral se oferece apoio para manter o aleitamento, com avaliação individual em situações específicas."
+    },
+    {
+      "id": "mastite-lactacional-reavaliacao-e-abscesso:f002",
+      "question": "Que achado faz considerar ultrassonografia?",
+      "answer": "Massa ou área focal dolorosa que persiste ou evolui apesar do manejo, sobretudo se houver suspeita de coleção."
+    }
+  ],
+  "questions": [
+    {
+      "id": "mastite-lactacional-reavaliacao-e-abscesso:q001",
+      "stem": "Duas semanas após o parto, uma mulher em tratamento por suspeita de mastite bacteriana retorna com uma área focal mamária cada vez mais dolorosa, com massa palpável que não regrediu. Ela está estável e teme precisar suspender todas as mamadas.\n\nQual é a próxima etapa mais apropriada?",
+      "options": [
+        "Aumentar ordenhas e dispensar retorno",
+        "Reavaliar na mesma oportunidade, investigar coleção por ultrassonografia e organizar tratamento se confirmada",
+        "Interromper toda amamentação como única medida",
+        "Ignorar a massa porque o tratamento já começou"
+      ],
+      "answer": 1,
+      "explanation": "Ultrassonografia ajuda a confirmar uma coleção quando existe massa focal persistente, e o abscesso confirmado costuma exigir drenagem para controle do foco.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Duas semanas após o parto, uma mulher em tratamento por suspeita de mastite bacteriana retorna com uma área focal mamária cada vez mais dolorosa, com massa palpável que não regrediu. Ela está estável e teme precisar suspender todas as mamadas.\n\nQual é a próxima etapa mais apropriada?",
+        "options": [
+          "Aumentar ordenhas e dispensar retorno",
+          "Reavaliar na mesma oportunidade, investigar coleção por ultrassonografia e organizar tratamento se confirmada",
+          "Interromper toda amamentação como única medida",
+          "Ignorar a massa porque o tratamento já começou"
+        ],
+        "answer": 1,
+        "why": [
+          "Ordenhar em excesso não esclarece a massa e pode agravar o edema; uma lesão focal que progride sob tratamento pede avaliação.",
+          "Ultrassonografia ajuda a confirmar uma coleção quando existe massa focal persistente, e o abscesso confirmado costuma exigir drenagem para controle do foco.",
+          "Suspender todas as mamadas não trata coleção e não é recomendado de rotina; o plano precisa considerar a condição clínica e o procedimento.",
+          "Persistência ou piora após início do tratamento aumenta a importância de reavaliar o diagnóstico e não deve ser atribuída apenas ao tempo de recuperação."
+        ],
+        "key": "Massa progressiva apesar do tratamento é motivo para investigar abscesso, sem presumir que o aleitamento precise parar.",
+        "ref": "Academy of Breastfeeding Medicine — protocolo nº 36, espectro da mastite",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/35576513/",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Cópias localizadas não utilizadas; nenhuma leitura textual desses arquivos foi creditada.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": false,
+    "externalReview": [
+      {
+        "title": "Academy of Breastfeeding Medicine — protocolo nº 36, espectro da mastite",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/35576513/",
+        "scope": "Inflamação, mastite bacteriana, apoio à lactação e avaliação de abscesso."
+      },
+      {
+        "title": "Ministério da Saúde — Guia Alimentar para Crianças Brasileiras Menores de 2 Anos",
+        "url": "https://bvsms.saude.gov.br/bvs/publicacoes/guia_alimentar_criancas_brasileiras_menores_2_anos.pdf",
+        "scope": "Orientação à família para buscar cuidado e não interromper rotineiramente o aleitamento no tratamento da mastite."
+      }
+    ],
+    "sourceCoverage": []
+  }
+}
