@@ -1,0 +1,147 @@
+{
+  "schemaVersion": 1,
+  "id": "angioectasia-colonica-sangramento-e-anemia",
+  "legacyIndex": null,
+  "area": "Clínica Médica",
+  "specialty": "Gastroenterologia",
+  "title": "Angioectasia colônica: sangramento e anemia",
+  "subtitle": "Distinguir achado incidental de fonte provável de hemorragia",
+  "summary": [
+    [
+      "Conheça as duas formas de apresentação",
+      "Angioectasias são lesões vasculares adquiridas da mucosa e submucosa que podem aparecer no cólon, com frequência à direita. Podem ser incidentais ou se apresentar com perda crônica de ferro, hematochezia intermitente ou sangramento agudo. Avalie repercussão hemodinâmica antes de atribuir o quadro a um achado antigo."
+    ],
+    [
+      "Não encerre a investigação ao encontrar uma lesão vascular",
+      "O diagnóstico de uma angioectasia na colonoscopia não prova sozinho que ela originou o sangramento. Correlacione com sinais de hemorragia, outras lesões, qualidade e extensão do exame e o padrão da anemia. Em situação estável, continua importante investigar outras causas, inclusive neoplasia, quando indicado."
+    ],
+    [
+      "Defina prioridade pela clínica e pelas evidências de perda",
+      "Em instabilidade ou sangramento importante em curso, siga o fluxo de hemorragia aguda. Em perdas recorrentes ou anemia ferropriva com lesão considerada causal, a equipe pode propor terapia endoscópica, reposição de ferro e seguimento. Um achado incidental sem evidência de perda não exige a mesma intervenção."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Conheça as duas formas de apresentação",
+      "html": "<p>Angioectasias são lesões vasculares adquiridas da mucosa e submucosa que podem aparecer no cólon, com frequência à direita. Podem ser incidentais ou se apresentar com perda crônica de ferro, hematochezia intermitente ou sangramento agudo. Avalie repercussão hemodinâmica antes de atribuir o quadro a um achado antigo.</p>"
+    },
+    {
+      "title": "Não encerre a investigação ao encontrar uma lesão vascular",
+      "html": "<p>O diagnóstico de uma angioectasia na colonoscopia não prova sozinho que ela originou o sangramento. Correlacione com sinais de hemorragia, outras lesões, qualidade e extensão do exame e o padrão da anemia. Em situação estável, continua importante investigar outras causas, inclusive neoplasia, quando indicado.</p>"
+    },
+    {
+      "title": "Defina prioridade pela clínica e pelas evidências de perda",
+      "html": "<p>Em instabilidade ou sangramento importante em curso, siga o fluxo de hemorragia aguda. Em perdas recorrentes ou anemia ferropriva com lesão considerada causal, a equipe pode propor terapia endoscópica, reposição de ferro e seguimento. Um achado incidental sem evidência de perda não exige a mesma intervenção.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "ACG — diretriz atualizada de hemorragia digestiva baixa aguda",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36735555/"
+    },
+    {
+      "title": "AGA — investigação gastrointestinal na anemia ferropriva",
+      "url": "https://gastro.org/clinical-guidance/gastrointestinal-evaluation-of-iron-deficiency-anemia/"
+    },
+    {
+      "title": "Livro Estratégico — Hemorragia Digestiva Baixa",
+      "url": "https://drive.google.com/file/d/1mxg2R-M6ySaScQi_FWfMO3ZcCyemuSsJ/view"
+    }
+  ],
+  "case": {
+    "title": "Achado incidental em exame de rotina",
+    "presentation": "Uma pessoa sem sangramento e sem anemia tem pequena angioectasia encontrada na colonoscopia de rastreamento.",
+    "question": "Qual a interpretação adequada?",
+    "options": [
+      "Confirmar hemorragia ativa pelo achado",
+      "Correlacionar com o contexto, sem presumir que há perda de sangue",
+      "Iniciar tratamento de emergência sem avaliação",
+      "Excluir que outras patologias do cólon possam coexistir"
+    ],
+    "answer": 1,
+    "explanation": "A lesão pode ser incidental. A conduta depende de evidência clínica de sangramento e do restante da avaliação.",
+    "reference": {
+      "title": "ACG — diretriz atualizada de hemorragia digestiva baixa aguda",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36735555/"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "angioectasia-colonica-sangramento-e-anemia:f001",
+      "question": "O que torna uma angioectasia mais provavelmente causal?",
+      "answer": "Sangramento observado ou um padrão compatível de perdas, sem explicação melhor após avaliação apropriada."
+    },
+    {
+      "id": "angioectasia-colonica-sangramento-e-anemia:f002",
+      "question": "Qual deve ser a primeira preocupação na hemorragia volumosa?",
+      "answer": "Repercussão hemodinâmica e estabilização, antes de discutir a causa definitiva."
+    }
+  ],
+  "questions": [
+    {
+      "id": "angioectasia-colonica-sangramento-e-anemia:q001",
+      "stem": "Um homem de 72 anos tem anemia ferropriva recorrente e relata episódios de sangue vivo nas fezes. Está estável. Uma colonoscopia prévia identificou uma angioectasia no ceco, mas não documentou sangramento ativo e a preparação do exame foi insatisfatória.\n\nQual conclusão é mais prudente?",
+      "options": [
+        "Encerrar investigação, pois a lesão encontrada prova a causa",
+        "Afastar perda gastrointestinal pela falta de sangramento ativo no exame anterior",
+        "Considerar a angioectasia possível fonte e reavaliar a investigação, inclusive causas alternativas",
+        "Tratar como emergência apenas pela idade, sem avaliar quadro atual"
+      ],
+      "answer": 2,
+      "explanation": "É uma fonte plausível, mas a preparação insatisfatória e a falta de atividade documentada justificam revisar a atribuição e o restante do diagnóstico diferencial.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Um homem de 72 anos tem anemia ferropriva recorrente e relata episódios de sangue vivo nas fezes. Está estável. Uma colonoscopia prévia identificou uma angioectasia no ceco, mas não documentou sangramento ativo e a preparação do exame foi insatisfatória.\n\nQual conclusão é mais prudente?",
+        "options": [
+          "Encerrar investigação, pois a lesão encontrada prova a causa",
+          "Afastar perda gastrointestinal pela falta de sangramento ativo no exame anterior",
+          "Considerar a angioectasia possível fonte e reavaliar a investigação, inclusive causas alternativas",
+          "Tratar como emergência apenas pela idade, sem avaliar quadro atual"
+        ],
+        "answer": 2,
+        "why": [
+          "A identificação da lesão não demonstra causalidade, especialmente com exame limitado e possibilidade de outras fontes de perda no trato digestivo.",
+          "Sangramento intermitente pode não ser visível no momento da colonoscopia; anemia ferropriva recorrente continua exigindo investigação apropriada da causa.",
+          "É uma fonte plausível, mas a preparação insatisfatória e a falta de atividade documentada justificam revisar a atribuição e o restante do diagnóstico diferencial.",
+          "A idade influencia o risco, mas a prioridade depende de sinais vitais, intensidade e continuidade do sangramento e outros achados clínicos relevantes."
+        ],
+        "key": "Achado vascular não encerra a busca pela causa se a evidência ainda for insuficiente.",
+        "ref": "ACG — diretriz atualizada de hemorragia digestiva baixa aguda",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/36735555/",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese própria com leitura textual dirigida do acervo e confronto com referências oficiais. Nenhum enunciado ou imagem do acervo foi importado.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "ACG — diretriz atualizada de hemorragia digestiva baixa aguda",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/36735555/",
+        "scope": "Estratificação de gravidade, investigação e manejo endoscópico do sangramento."
+      },
+      {
+        "title": "AGA — investigação gastrointestinal na anemia ferropriva",
+        "url": "https://gastro.org/clinical-guidance/gastrointestinal-evaluation-of-iron-deficiency-anemia/",
+        "scope": "Indicações de avaliação gastrointestinal e necessidade de investigar causas de perdas."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Livro Estratégico — Hemorragia Digestiva Baixa",
+        "url": "https://drive.google.com/file/d/1mxg2R-M6ySaScQi_FWfMO3ZcCyemuSsJ/view",
+        "scope": "Leitura dirigida da seção 1.2 sobre angiectasias, apresentação crônica e localização colônica. Arquivo no grupo “3 Hemorragia Digestiva Baixa” da coleção “Gastroenterologia - Extensivo”; não equivale à leitura integral da pasta.",
+        "driveFileId": "1mxg2R-M6ySaScQi_FWfMO3ZcCyemuSsJ",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}

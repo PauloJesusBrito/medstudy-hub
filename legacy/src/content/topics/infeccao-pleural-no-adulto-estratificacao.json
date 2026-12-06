@@ -1,0 +1,138 @@
+{
+  "schemaVersion": 1,
+  "id": "infeccao-pleural-no-adulto-estratificacao",
+  "legacyIndex": null,
+  "area": "Clínica Médica",
+  "specialty": "Pneumologia",
+  "title": "Infecção pleural no adulto: estratificação inicial",
+  "subtitle": "Derrame parapneumônico, interpretação do pH e indicação de drenagem",
+  "summary": [
+    [
+      "Considere infecção na pneumonia que não evolui bem",
+      "Febre persistente, dor pleurítica ou piora apesar do tratamento da pneumonia devem levar à avaliação de complicações, entre elas a infecção pleural. O ultrassom ajuda a estimar volume, reconhecer septações e planejar se existe acesso seguro para amostragem ou drenagem."
+    ],
+    [
+      "Interprete o líquido no contexto",
+      "Pus indica empiema e a tomada de decisão não depende de aguardar o pH. Sem pus evidente, pH pleural até 7,20 indica alto risco de derrame complicado na diretriz BTS: discutir drenagem se houver líquido acessível com segurança. Na faixa intermediária entre 7,20 e 7,40, integre desidrogenase lática, glicose, febre, imagem e evolução. Use amostra de pH colhida e processada corretamente."
+    ],
+    [
+      "Trate o foco e reavalie a resposta",
+      "Antimicrobianos adequados ao provável foco e contexto de aquisição fazem parte do manejo, mas não substituem drenagem quando ela está indicada. A escolha do procedimento e de tratamentos adicionais depende do quadro clínico, da anatomia da coleção e da equipe. Reavalie se a infecção não estiver controlada."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Considere infecção na pneumonia que não evolui bem",
+      "html": "<p>Febre persistente, dor pleurítica ou piora apesar do tratamento da pneumonia devem levar à avaliação de complicações, entre elas a infecção pleural. O ultrassom ajuda a estimar volume, reconhecer septações e planejar se existe acesso seguro para amostragem ou drenagem.</p>"
+    },
+    {
+      "title": "Interprete o líquido no contexto",
+      "html": "<p>Pus indica empiema e a tomada de decisão não depende de aguardar o pH. Sem pus evidente, pH pleural até 7,20 indica alto risco de derrame complicado na diretriz BTS: discutir drenagem se houver líquido acessível com segurança. Na faixa intermediária entre 7,20 e 7,40, integre desidrogenase lática, glicose, febre, imagem e evolução. Use amostra de pH colhida e processada corretamente.</p>"
+    },
+    {
+      "title": "Trate o foco e reavalie a resposta",
+      "html": "<p>Antimicrobianos adequados ao provável foco e contexto de aquisição fazem parte do manejo, mas não substituem drenagem quando ela está indicada. A escolha do procedimento e de tratamentos adicionais depende do quadro clínico, da anatomia da coleção e da equipe. Reavalie se a infecção não estiver controlada.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "British Thoracic Society — diretriz sobre doença pleural",
+      "url": "https://thorax.bmj.com/content/78/Suppl_3/s1.long"
+    },
+    {
+      "title": "Livro Estratégico — Derrame Pleural",
+      "url": "https://drive.google.com/file/d/1gYRLTx2UVEEfKRAqp5xMv6U-cLSH3ntR/view"
+    }
+  ],
+  "case": {
+    "title": "Líquido purulento",
+    "presentation": "Uma pessoa com pneumonia e derrame é avaliada pela equipe; o líquido obtido é francamente purulento.",
+    "question": "O que esse achado implica?",
+    "options": [
+      "Aguardar pH normal para descartar infecção",
+      "É compatível com empiema e requer discutir prontamente drenagem e antimicrobianos",
+      "Indica derrame não complicado",
+      "Impede coordenação com a equipe cirúrgica"
+    ],
+    "answer": 1,
+    "explanation": "Pus já sustenta empiema. O pH não é necessário para reconhecer o quadro diante desse achado.",
+    "reference": {
+      "title": "British Thoracic Society — diretriz sobre doença pleural",
+      "url": "https://thorax.bmj.com/content/78/Suppl_3/s1.long"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "infeccao-pleural-no-adulto-estratificacao:f001",
+      "question": "Qual pH pleural indica alto risco no contexto parapneumônico, sem pus evidente?",
+      "answer": "Até 7,20, usando coleta/processamento adequados e interpretando com o quadro clínico."
+    },
+    {
+      "id": "infeccao-pleural-no-adulto-estratificacao:f002",
+      "question": "Que papel o ultrassom tem na drenagem?",
+      "answer": "Avalia volume acessível, septações e segurança da janela para o procedimento."
+    }
+  ],
+  "questions": [
+    {
+      "id": "infeccao-pleural-no-adulto-estratificacao:q001",
+      "stem": "Um adulto internado por pneumonia mantém febre apesar do tratamento inicial. A imagem mostra coleção pleural nova e acessível ao ultrassom. O material não é purulento a olho nu, mas o pH pleural adequadamente coletado retorna como 7,15.\n\nQual é a conduta mais apropriada?",
+      "options": [
+        "Discutir prontamente drenagem pleural associada aos antimicrobianos",
+        "Considerar o derrame benigno porque não há pus",
+        "Esperar que a coleção desapareça, sem reavaliar o foco",
+        "Repetir radiografia ambulatorial após várias semanas como única medida"
+      ],
+      "answer": 0,
+      "explanation": "Pneumonia persistente com pH pleural até 7,20 indica alto risco de derrame complicado; há janela segura descrita e cabe avaliação imediata para drenagem.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Um adulto internado por pneumonia mantém febre apesar do tratamento inicial. A imagem mostra coleção pleural nova e acessível ao ultrassom. O material não é purulento a olho nu, mas o pH pleural adequadamente coletado retorna como 7,15.\n\nQual é a conduta mais apropriada?",
+        "options": [
+          "Discutir prontamente drenagem pleural associada aos antimicrobianos",
+          "Considerar o derrame benigno porque não há pus",
+          "Esperar que a coleção desapareça, sem reavaliar o foco",
+          "Repetir radiografia ambulatorial após várias semanas como única medida"
+        ],
+        "answer": 0,
+        "why": [
+          "Pneumonia persistente com pH pleural até 7,20 indica alto risco de derrame complicado; há janela segura descrita e cabe avaliação imediata para drenagem.",
+          "A ausência de pus não exclui infecção pleural; por isso se utiliza o pH e se integra o resultado com imagem e evolução clínica.",
+          "Aguardar sem reavaliar o foco pode atrasar o controle da infecção pleural, principalmente com febre persistente, coleção acessível e pH nesse intervalo.",
+          "Uma revisão eletiva não responde ao risco atual de infecção sem controle e não substitui avaliação da possibilidade de drenagem em tempo oportuno."
+        ],
+        "key": "Pus e pH baixo são pistas diferentes para a mesma decisão: não deixar uma infecção pleural sem controle do foco.",
+        "ref": "British Thoracic Society — diretriz sobre doença pleural",
+        "url": "https://thorax.bmj.com/content/78/Suppl_3/s1.long",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese própria com leitura textual dirigida do acervo e confronto com referências oficiais. Nenhum enunciado ou imagem do acervo foi importado.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "British Thoracic Society — diretriz sobre doença pleural",
+        "url": "https://thorax.bmj.com/content/78/Suppl_3/s1.long",
+        "scope": "Classificação de risco, análise imediata de pH e drenagem conforme janela segura ao ultrassom."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Livro Estratégico — Derrame Pleural",
+        "url": "https://drive.google.com/file/d/1gYRLTx2UVEEfKRAqp5xMv6U-cLSH3ntR/view",
+        "scope": "Leitura dirigida da seção 6.2 do exemplar canônico Pneumologia-extensivo / 9. Derrame pleural. Limiares e decisão atualizados pela BTS; não somar leitura ao espelho. Arquivo no grupo “9. Derrame pleural” da coleção “Pneumologia-extensivo”; não equivale à leitura integral da pasta.",
+        "driveFileId": "1gYRLTx2UVEEfKRAqp5xMv6U-cLSH3ntR",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}

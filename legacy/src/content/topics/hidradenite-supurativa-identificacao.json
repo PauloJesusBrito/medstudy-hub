@@ -1,0 +1,147 @@
+{
+  "schemaVersion": 1,
+  "id": "hidradenite-supurativa-identificacao",
+  "legacyIndex": null,
+  "area": "Clínica Médica",
+  "specialty": "Dermatologia",
+  "title": "Hidradenite supurativa: identificação e avaliação",
+  "subtitle": "Lesões típicas, localização e recorrência",
+  "summary": [
+    [
+      "Reconheça o padrão clínico",
+      "A hidradenite supurativa é uma doença inflamatória crônica do folículo piloso. O diagnóstico se apoia em lesões típicas, localização característica e recorrência. Pergunte sobre nódulos dolorosos, abscessos e drenagem repetida em axilas, virilhas, área anogenital ou regiões inframamárias."
+    ],
+    [
+      "Não reduza lesões recorrentes a furúnculos isolados",
+      "Túneis drenantes e cicatrizes em locais típicos indicam doença de curso crônico, ainda que cada surto pareça um abscesso comum. Examine outras áreas com consentimento e privacidade. Identifique se há sinais de complicação infecciosa aguda, sem presumir que toda lesão inflamatória seja infecção bacteriana."
+    ],
+    [
+      "Documente o impacto e proponha continuidade",
+      "Registre sítios, frequência, dor, efeito funcional, cicatrizes e túneis. A avaliação dermatológica pode orientar o tratamento conforme a atividade e o dano acumulado. Converse sem culpabilização sobre fatores associados e impacto na saúde mental, no sono e na vida cotidiana."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Reconheça o padrão clínico",
+      "html": "<p>A hidradenite supurativa é uma doença inflamatória crônica do folículo piloso. O diagnóstico se apoia em lesões típicas, localização característica e recorrência. Pergunte sobre nódulos dolorosos, abscessos e drenagem repetida em axilas, virilhas, área anogenital ou regiões inframamárias.</p>"
+    },
+    {
+      "title": "Não reduza lesões recorrentes a furúnculos isolados",
+      "html": "<p>Túneis drenantes e cicatrizes em locais típicos indicam doença de curso crônico, ainda que cada surto pareça um abscesso comum. Examine outras áreas com consentimento e privacidade. Identifique se há sinais de complicação infecciosa aguda, sem presumir que toda lesão inflamatória seja infecção bacteriana.</p>"
+    },
+    {
+      "title": "Documente o impacto e proponha continuidade",
+      "html": "<p>Registre sítios, frequência, dor, efeito funcional, cicatrizes e túneis. A avaliação dermatológica pode orientar o tratamento conforme a atividade e o dano acumulado. Converse sem culpabilização sobre fatores associados e impacto na saúde mental, no sono e na vida cotidiana.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "Ministério da Saúde — PCDT de hidradenite supurativa",
+      "url": "https://www.gov.br/saude/pt-br/assuntos/pcdt/h/hidradenite-supurativa/view"
+    },
+    {
+      "title": "European S2k — diretriz de diagnóstico e avaliação clínica da hidradenite supurativa",
+      "url": "https://doi.org/10.1111/jdv.70638"
+    },
+    {
+      "title": "Livro Estratégico — Miscelânea Dermatologia",
+      "url": "https://drive.google.com/file/d/1XRZgTORuxNhHH5sp6Fzq6dThM9USMeDI/view"
+    }
+  ],
+  "case": {
+    "title": "Abscessos repetidos na axila",
+    "presentation": "Pessoa com nódulos dolorosos que retornam na axila e na virilha apresenta cicatrizes e um túnel drenante.",
+    "question": "Qual hipótese deve ser considerada?",
+    "options": [
+      "Urticária",
+      "Hidradenite supurativa",
+      "Micose superficial isolada",
+      "Dermatite de contato como explicação única"
+    ],
+    "answer": 1,
+    "explanation": "Lesões profundas recorrentes em áreas de dobra, com cicatrizes e túneis, são características que favorecem a hipótese de hidradenite.",
+    "reference": {
+      "title": "Ministério da Saúde — PCDT de hidradenite supurativa",
+      "url": "https://www.gov.br/saude/pt-br/assuntos/pcdt/h/hidradenite-supurativa/view"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "hidradenite-supurativa-identificacao:f001",
+      "question": "Quais eixos organizam o diagnóstico clínico?",
+      "answer": "Morfologia das lesões, localização típica e recorrência."
+    },
+    {
+      "id": "hidradenite-supurativa-identificacao:f002",
+      "question": "Que achados sugerem dano acumulado?",
+      "answer": "Cicatrizes e túneis persistentes ou recorrentes."
+    }
+  ],
+  "questions": [
+    {
+      "id": "hidradenite-supurativa-identificacao:q001",
+      "stem": "Uma mulher de 30 anos relata episódios repetidos de nódulos profundos e dolorosos em ambas as axilas e na região inguinal. Algumas lesões drenam e reaparecem perto do mesmo local. Ao exame, há cicatrizes e abertura de um túnel.\n\nQual é a melhor interpretação?",
+      "options": [
+        "Enxergar cada episódio como furúnculo isolado e encerrar o seguimento",
+        "Vincular o quadro à falta de higiene e dispensar investigação",
+        "Considerar hidradenite supurativa e organizar avaliação de extensão e seguimento",
+        "Tratar toda lesão recorrente como alergia de contato"
+      ],
+      "answer": 2,
+      "explanation": "A combinação de lesões profundas recorrentes, localizações típicas e dano estrutural sustenta a suspeita e indica avaliação de extensão e impacto.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Uma mulher de 30 anos relata episódios repetidos de nódulos profundos e dolorosos em ambas as axilas e na região inguinal. Algumas lesões drenam e reaparecem perto do mesmo local. Ao exame, há cicatrizes e abertura de um túnel.\n\nQual é a melhor interpretação?",
+        "options": [
+          "Enxergar cada episódio como furúnculo isolado e encerrar o seguimento",
+          "Vincular o quadro à falta de higiene e dispensar investigação",
+          "Considerar hidradenite supurativa e organizar avaliação de extensão e seguimento",
+          "Tratar toda lesão recorrente como alergia de contato"
+        ],
+        "answer": 2,
+        "why": [
+          "A repetição em dobras com túneis e cicatrizes indica um padrão crônico que não é explicado adequadamente como eventos infecciosos independentes.",
+          "O quadro é inflamatório e não deve ser atribuído à higiene; essa explicação estigmatiza e pode atrasar o diagnóstico e o cuidado.",
+          "A combinação de lesões profundas recorrentes, localizações típicas e dano estrutural sustenta a suspeita e indica avaliação de extensão e impacto.",
+          "Dermatite de contato não explica bem nódulos profundos recorrentes que drenam e deixam túneis em mais de uma região típica de dobra."
+        ],
+        "key": "Quando as lesões retornam nos mesmos territórios, procure o padrão, não só o abscesso do dia.",
+        "ref": "Ministério da Saúde — PCDT de hidradenite supurativa",
+        "url": "https://www.gov.br/saude/pt-br/assuntos/pcdt/h/hidradenite-supurativa/view",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese própria com leitura textual dirigida do acervo e confronto com referências oficiais. Nenhum enunciado ou imagem do acervo foi importado.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "Ministério da Saúde — PCDT de hidradenite supurativa",
+        "url": "https://www.gov.br/saude/pt-br/assuntos/pcdt/h/hidradenite-supurativa/view",
+        "scope": "Diagnóstico, avaliação e tratamento no SUS."
+      },
+      {
+        "title": "European S2k — diretriz de diagnóstico e avaliação clínica da hidradenite supurativa",
+        "url": "https://doi.org/10.1111/jdv.70638",
+        "scope": "Padrão clínico, localizações, recorrência e gravidade."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Livro Estratégico — Miscelânea Dermatologia",
+        "url": "https://drive.google.com/file/d/1XRZgTORuxNhHH5sp6Fzq6dThM9USMeDI/view",
+        "scope": "Leitura dirigida da seção 11 sobre a distribuição das lesões, recorrência e cicatrizes. Arquivo no grupo “09. Miscelânea” da coleção “Dermatologia- Extensivo”; não equivale à leitura integral da pasta.",
+        "driveFileId": "1XRZgTORuxNhHH5sp6Fzq6dThM9USMeDI",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}

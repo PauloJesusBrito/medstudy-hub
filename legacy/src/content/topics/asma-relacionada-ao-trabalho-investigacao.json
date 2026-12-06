@@ -1,0 +1,147 @@
+{
+  "schemaVersion": 1,
+  "id": "asma-relacionada-ao-trabalho-investigacao",
+  "legacyIndex": null,
+  "area": "Clínica Médica",
+  "specialty": "Pneumologia",
+  "title": "Asma relacionada ao trabalho: investigação inicial",
+  "subtitle": "História por tarefas, documentação da variabilidade e proteção ocupacional",
+  "summary": [
+    [
+      "Descreva as tarefas e a linha do tempo",
+      "Asma relacionada ao trabalho abrange asma que surge por uma exposição laboral e asma preexistente que piora no trabalho. Pergunte sobre tarefas, produtos, ventilação e variação de sintomas em turnos, folgas e férias. Sintomas podem ocorrer horas depois da exposição; não exija melhora imediata ao sair do ambiente."
+    ],
+    [
+      "Documente o quadro por testes objetivos",
+      "Confirme a asma com história compatível e demonstração de variabilidade do fluxo expiratório. Quando indicado e seguro, medidas seriadas do pico de fluxo em períodos de trabalho e afastamento podem apoiar a relação temporal. Não provoque exposição para testar uma hipótese, especialmente se episódios prévios foram graves. Encaminhe ao especialista e à rede de saúde do trabalhador conforme o caso."
+    ],
+    [
+      "Planeje proteção e cuidado em paralelo",
+      "Otimize o cuidado da asma e avalie redução ou eliminação da exposição suspeita, ponderando gravidade e impacto sobre a pessoa. Uma associação temporal consistente orienta investigação, não autoriza concluir por um produto específico sem avaliação. Sintomas intensos ou deterioração aguda exigem avaliação imediata."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Descreva as tarefas e a linha do tempo",
+      "html": "<p>Asma relacionada ao trabalho abrange asma que surge por uma exposição laboral e asma preexistente que piora no trabalho. Pergunte sobre tarefas, produtos, ventilação e variação de sintomas em turnos, folgas e férias. Sintomas podem ocorrer horas depois da exposição; não exija melhora imediata ao sair do ambiente.</p>"
+    },
+    {
+      "title": "Documente o quadro por testes objetivos",
+      "html": "<p>Confirme a asma com história compatível e demonstração de variabilidade do fluxo expiratório. Quando indicado e seguro, medidas seriadas do pico de fluxo em períodos de trabalho e afastamento podem apoiar a relação temporal. Não provoque exposição para testar uma hipótese, especialmente se episódios prévios foram graves. Encaminhe ao especialista e à rede de saúde do trabalhador conforme o caso.</p>"
+    },
+    {
+      "title": "Planeje proteção e cuidado em paralelo",
+      "html": "<p>Otimize o cuidado da asma e avalie redução ou eliminação da exposição suspeita, ponderando gravidade e impacto sobre a pessoa. Uma associação temporal consistente orienta investigação, não autoriza concluir por um produto específico sem avaliação. Sintomas intensos ou deterioração aguda exigem avaliação imediata.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "GINA — estratégia global de asma, 2026",
+      "url": "https://ginasthma.org/2026-gina-strategy-report/"
+    },
+    {
+      "title": "CDC/NIOSH — diagnóstico de asma relacionada ao trabalho",
+      "url": "https://www.cdc.gov/niosh/asthma/hcp/diagnosing/index.html"
+    },
+    {
+      "title": "Livro Estratégico — Asma Brônquica",
+      "url": "https://drive.google.com/file/d/1SCf6SCvr3gCVS8pJGYn2tCu4I5cs8nHb/view"
+    }
+  ],
+  "case": {
+    "title": "Sintomas diferentes durante as férias",
+    "presentation": "Uma trabalhadora com chiado frequente relata menos sintomas nas férias, mesmo sem mudança da medicação.",
+    "question": "Qual é o próximo passo para esclarecer a hipótese?",
+    "options": [
+      "Assumir que não é asma",
+      "Investigar tarefas e exposições e propor documentação objetiva da variabilidade",
+      "Realizar reexposição proposital sem supervisão",
+      "Atribuir tudo a um produto sem verificar o ambiente"
+    ],
+    "answer": 1,
+    "explanation": "A diferença entre trabalho e férias justifica história dirigida e testes objetivos, sem necessidade de provocar sintomas.",
+    "reference": {
+      "title": "GINA — estratégia global de asma, 2026",
+      "url": "https://ginasthma.org/2026-gina-strategy-report/"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "asma-relacionada-ao-trabalho-investigacao:f001",
+      "question": "Asma preexistente exclui relação com o trabalho?",
+      "answer": "Não. As exposições laborais podem agravar asma já existente."
+    },
+    {
+      "id": "asma-relacionada-ao-trabalho-investigacao:f002",
+      "question": "Qual registro ajuda a avaliar a relação temporal objetiva?",
+      "answer": "Pico de fluxo expiratório seriado em períodos de trabalho e afastamento, quando indicado e seguro."
+    }
+  ],
+  "questions": [
+    {
+      "id": "asma-relacionada-ao-trabalho-investigacao:q001",
+      "stem": "Um homem de 41 anos passou a ter tosse e chiado após mudar de setor e iniciar tarefas que levantam poeira. Em dias livres refere melhora parcial. O exame fora de uma crise é normal. Ainda não há confirmação funcional de asma.\n\nQual abordagem é mais apropriada?",
+      "options": [
+        "Descartar asma pelo exame normal",
+        "Presumir relação causal com um produto sem obter história ou teste",
+        "Confirmar variabilidade do fluxo respiratório, documentar a relação com o trabalho e avaliar as medidas de proteção",
+        "Orientar aumento voluntário da exposição para produzir sintomas mais típicos"
+      ],
+      "answer": 2,
+      "explanation": "A investigação combina confirmação de asma e relação temporal objetiva, enquanto se planeja segurança ocupacional sem forçar novas exposições para testar a hipótese.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Um homem de 41 anos passou a ter tosse e chiado após mudar de setor e iniciar tarefas que levantam poeira. Em dias livres refere melhora parcial. O exame fora de uma crise é normal. Ainda não há confirmação funcional de asma.\n\nQual abordagem é mais apropriada?",
+        "options": [
+          "Descartar asma pelo exame normal",
+          "Presumir relação causal com um produto sem obter história ou teste",
+          "Confirmar variabilidade do fluxo respiratório, documentar a relação com o trabalho e avaliar as medidas de proteção",
+          "Orientar aumento voluntário da exposição para produzir sintomas mais típicos"
+        ],
+        "answer": 2,
+        "why": [
+          "O exame entre episódios pode ser normal, portanto não exclui asma nem permite dispensar testes objetivos diante do relato compatível com essa hipótese.",
+          "A cronologia é importante, mas o agente causal não deve ser apontado sem detalhar as tarefas, as exposições e os achados de avaliação.",
+          "A investigação combina confirmação de asma e relação temporal objetiva, enquanto se planeja segurança ocupacional sem forçar novas exposições para testar a hipótese.",
+          "Reexposição deliberada pode precipitar crise e não é necessária como teste informal, especialmente antes de classificar o risco clínico e ocupacional."
+        ],
+        "key": "Documente separadamente a presença de asma e o papel do trabalho em seu início ou agravamento.",
+        "ref": "GINA — estratégia global de asma, 2026",
+        "url": "https://ginasthma.org/2026-gina-strategy-report/",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese própria com leitura textual dirigida do acervo e confronto com referências oficiais. Nenhum enunciado ou imagem do acervo foi importado.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "GINA — estratégia global de asma, 2026",
+        "url": "https://ginasthma.org/2026-gina-strategy-report/",
+        "scope": "Confirmação objetiva de asma e investigação do contexto ocupacional."
+      },
+      {
+        "title": "CDC/NIOSH — diagnóstico de asma relacionada ao trabalho",
+        "url": "https://www.cdc.gov/niosh/asthma/hcp/diagnosing/index.html",
+        "scope": "História clínica e ocupacional, espirometria e pico de fluxo seriado."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Livro Estratégico — Asma Brônquica",
+        "url": "https://drive.google.com/file/d/1SCf6SCvr3gCVS8pJGYn2tCu4I5cs8nHb/view",
+        "scope": "Leitura dirigida do quadro de situações especiais: distinção entre asma ocupacional e asma agravada pelo trabalho. Arquivo no grupo “6. Asma” da coleção “Pneumologia-extensivo”; não equivale à leitura integral da pasta.",
+        "driveFileId": "1SCf6SCvr3gCVS8pJGYn2tCu4I5cs8nHb",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}
