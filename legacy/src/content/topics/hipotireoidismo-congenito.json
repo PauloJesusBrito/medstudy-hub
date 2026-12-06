@@ -1,0 +1,138 @@
+{
+  "schemaVersion": 1,
+  "id": "hipotireoidismo-congenito",
+  "legacyIndex": null,
+  "area": "Pediatria",
+  "specialty": "Neonatologia",
+  "title": "Hipotireoidismo congênito",
+  "subtitle": "Do teste do pezinho à confirmação e ao tratamento oportuno",
+  "summary": [
+    [
+      "A triagem alcança bebês que parecem bem",
+      "Recém-nascidos com hipotireoidismo congênito podem não apresentar sinais óbvios nos primeiros dias. A triagem identifica suspeita antes de repercussões importantes. Confirme coleta, registro e contato para busca ativa quando o resultado precisar de retorno."
+    ],
+    [
+      "Teste do pezinho não encerra o diagnóstico",
+      "Um resultado alterado exige avaliação célere e confirmação laboratorial conforme o protocolo, com TSH e T4 livre séricos quando indicados. Prematuridade e outras condições podem exigir repetição da triagem conforme a rede. Suspeita de alteração central não deve ser afastada apenas por um rastreio centrado em TSH."
+    ],
+    [
+      "Não adie tratamento por investigação etiológica",
+      "Levotiroxina é o tratamento de reposição conforme dose, idade e critérios do protocolo. A investigação da causa não deve atrasar sua introdução quando indicada. Organize seguimento com monitorização laboratorial, crescimento, desenvolvimento e apoio à administração pela família."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "A triagem alcança bebês que parecem bem",
+      "html": "<p>Recém-nascidos com hipotireoidismo congênito podem não apresentar sinais óbvios nos primeiros dias. A triagem identifica suspeita antes de repercussões importantes. Confirme coleta, registro e contato para busca ativa quando o resultado precisar de retorno.</p>"
+    },
+    {
+      "title": "Teste do pezinho não encerra o diagnóstico",
+      "html": "<p>Um resultado alterado exige avaliação célere e confirmação laboratorial conforme o protocolo, com TSH e T4 livre séricos quando indicados. Prematuridade e outras condições podem exigir repetição da triagem conforme a rede. Suspeita de alteração central não deve ser afastada apenas por um rastreio centrado em TSH.</p>"
+    },
+    {
+      "title": "Não adie tratamento por investigação etiológica",
+      "html": "<p>Levotiroxina é o tratamento de reposição conforme dose, idade e critérios do protocolo. A investigação da causa não deve atrasar sua introdução quando indicada. Organize seguimento com monitorização laboratorial, crescimento, desenvolvimento e apoio à administração pela família.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "Ministério da Saúde — PCDT do Hipotireoidismo Congênito",
+      "url": "https://www.gov.br/saude/pt-br/assuntos/pcdt/h/hipotireoidismo-congenito/view"
+    },
+    {
+      "title": "Estratégia MED — Hipotireoidismo Congênito, resumo",
+      "url": "https://drive.google.com/file/d/1-9a2t8FLd2EdrMHf9BxrSHWqCgk8xb0o/view"
+    }
+  ],
+  "case": {
+    "title": "Resultado alterado, bebê sem sintomas",
+    "presentation": "Teste do pezinho sugere hipotireoidismo congênito em recém-nascido aparentemente saudável.",
+    "question": "Qual encaminhamento?",
+    "options": [
+      "Acionar confirmação laboratorial e avaliação em tempo oportuno",
+      "Aguardar sinais clínicos",
+      "Pedir imagem antes de qualquer avaliação",
+      "Dar alta sem recontato"
+    ],
+    "answer": 0,
+    "explanation": "A ausência de sinais não reduz o caráter oportuno da confirmação e do tratamento quando indicado.",
+    "reference": {
+      "title": "Ministério da Saúde — PCDT do Hipotireoidismo Congênito",
+      "url": "https://www.gov.br/saude/pt-br/assuntos/pcdt/h/hipotireoidismo-congenito/view"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "hipotireoidismo-congenito:f001",
+      "question": "Um bebê com hipotireoidismo pode parecer assintomático?",
+      "answer": "Sim. A triagem existe também para identificar esses casos antes das repercussões clínicas."
+    },
+    {
+      "id": "hipotireoidismo-congenito:f002",
+      "question": "A imagem etiológica deve adiar levotiroxina indicada?",
+      "answer": "Não. Primeiro garanta confirmação, reposição oportuna e seguimento."
+    }
+  ],
+  "questions": [
+    {
+      "id": "hipotireoidismo-congenito:q001",
+      "stem": "O teste do pezinho de uma recém-nascida de oito dias sugere hipotireoidismo congênito. Ela mama bem e não tem sinais evidentes no exame. A família foi localizada e pode retornar rapidamente para investigação, mas a unidade questiona se a aparência saudável permite esperar por sintomas.\n\nQual conduta é mais apropriada?",
+      "options": [
+        "Aguardar sinais clínicos para confirmar",
+        "Organizar confirmação e tratamento oportuno conforme protocolo",
+        "Realizar imagem como pré-requisito absoluto para tratar",
+        "Ignorar porque a criança mama bem"
+      ],
+      "answer": 1,
+      "explanation": "Resultado alterado exige avaliação e exames confirmatórios no tempo adequado, com início de reposição quando indicada e acompanhamento organizado na rede.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "O teste do pezinho de uma recém-nascida de oito dias sugere hipotireoidismo congênito. Ela mama bem e não tem sinais evidentes no exame. A família foi localizada e pode retornar rapidamente para investigação, mas a unidade questiona se a aparência saudável permite esperar por sintomas.\n\nQual conduta é mais apropriada?",
+        "options": [
+          "Aguardar sinais clínicos para confirmar",
+          "Organizar confirmação e tratamento oportuno conforme protocolo",
+          "Realizar imagem como pré-requisito absoluto para tratar",
+          "Ignorar porque a criança mama bem"
+        ],
+        "answer": 1,
+        "why": [
+          "Sinais clínicos podem estar ausentes nas primeiras semanas, e aguardar sintomas atrasa reconhecimento e tratamento que protegem o desenvolvimento da criança.",
+          "Resultado alterado exige avaliação e exames confirmatórios no tempo adequado, com início de reposição quando indicada e acompanhamento organizado na rede.",
+          "A avaliação etiológica pode ser valiosa, mas não deve postergar tratamento indicado após a avaliação confirmatória no protocolo de triagem.",
+          "Alimentação adequada não exclui hipotireoidismo congênito e não justifica perder o acompanhamento depois de um resultado de triagem alterado."
+        ],
+        "key": "Triagem só protege se houver busca ativa, confirmação e tratamento no tempo certo.",
+        "ref": "Ministério da Saúde — PCDT do Hipotireoidismo Congênito",
+        "url": "https://www.gov.br/saude/pt-br/assuntos/pcdt/h/hipotireoidismo-congenito/view",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese própria com leitura textual dirigida do acervo e confronto com referências oficiais. Nenhum enunciado ou imagem do acervo foi importado.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "Ministério da Saúde — PCDT do Hipotireoidismo Congênito",
+        "url": "https://www.gov.br/saude/pt-br/assuntos/pcdt/h/hipotireoidismo-congenito/view",
+        "scope": "Triagem, confirmação, tratamento e seguimento no SUS."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Estratégia MED — Hipotireoidismo Congênito, resumo",
+        "url": "https://drive.google.com/file/d/1-9a2t8FLd2EdrMHf9BxrSHWqCgk8xb0o/view",
+        "scope": "Leitura de avaliação clínica, triagem neonatal, confirmação e início oportuno do tratamento. Arquivo no grupo “16. Hipotireoidismo Congênito” da coleção “Pediatria - Extensivo”; não equivale à leitura integral da pasta.",
+        "driveFileId": "1-9a2t8FLd2EdrMHf9BxrSHWqCgk8xb0o",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}

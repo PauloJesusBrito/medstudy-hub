@@ -1,0 +1,138 @@
+{
+  "schemaVersion": 1,
+  "id": "pneumotorax-espontaneo",
+  "legacyIndex": null,
+  "area": "Urgência e Emergência",
+  "specialty": "Emergências Respiratórias",
+  "title": "Pneumotórax espontâneo",
+  "subtitle": "Reconhecer instabilidade e individualizar a conduta no paciente estável",
+  "summary": [
+    [
+      "Comece perguntando se há instabilidade",
+      "Dor pleurítica súbita e dispneia podem sugerir pneumotórax, especialmente quando há assimetria do murmúrio vesicular. Hipotensão, dificuldade respiratória grave ou piora rápida com achados compatíveis sugerem pneumotórax hipertensivo, que requer abordagem imediata por equipe treinada sem esperar radiografia quando a suspeita é forte."
+    ],
+    [
+      "Estável não significa risco uniforme",
+      "No paciente estável, imagem ajuda a confirmar e a avaliar complicações. Diferencie quadro primário de secundário a doença pulmonar, que pode comprometer mais a reserva respiratória. Tamanho radiográfico sozinho não decide a conduta; sintomas, oxigenação, doença de base e seguimento têm peso."
+    ],
+    [
+      "Escolha estratégia e assegure retorno",
+      "Observação pode ser apropriada para pneumotórax primário pouco sintomático e sem comprometimento fisiológico, com reavaliação e acompanhamento confiáveis. Sintomas, reserva baixa ou complicações podem exigir intervenção. Oriente sinais de piora e seguimento para prevenção de recorrência conforme o serviço."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Comece perguntando se há instabilidade",
+      "html": "<p>Dor pleurítica súbita e dispneia podem sugerir pneumotórax, especialmente quando há assimetria do murmúrio vesicular. Hipotensão, dificuldade respiratória grave ou piora rápida com achados compatíveis sugerem pneumotórax hipertensivo, que requer abordagem imediata por equipe treinada sem esperar radiografia quando a suspeita é forte.</p>"
+    },
+    {
+      "title": "Estável não significa risco uniforme",
+      "html": "<p>No paciente estável, imagem ajuda a confirmar e a avaliar complicações. Diferencie quadro primário de secundário a doença pulmonar, que pode comprometer mais a reserva respiratória. Tamanho radiográfico sozinho não decide a conduta; sintomas, oxigenação, doença de base e seguimento têm peso.</p>"
+    },
+    {
+      "title": "Escolha estratégia e assegure retorno",
+      "html": "<p>Observação pode ser apropriada para pneumotórax primário pouco sintomático e sem comprometimento fisiológico, com reavaliação e acompanhamento confiáveis. Sintomas, reserva baixa ou complicações podem exigir intervenção. Oriente sinais de piora e seguimento para prevenção de recorrência conforme o serviço.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "British Thoracic Society — Diretriz de doença pleural (2023)",
+      "url": "https://doi.org/10.1136/thorax-2022-219784"
+    },
+    {
+      "title": "Estratégia MED — Interstício, Bronquiectasias, Hipertensão Pulmonar e Pneumotórax, resumo",
+      "url": "https://drive.google.com/file/d/1pXg7bUgwIGRfs7g21f14IFMnv0SMKFuP/view"
+    }
+  ],
+  "case": {
+    "title": "Dispneia súbita com instabilidade",
+    "presentation": "Pessoa com dor unilateral súbita evolui com hipotensão e dificuldade respiratória grave, e o murmúrio está ausente de um lado.",
+    "question": "Qual é a prioridade?",
+    "options": [
+      "Abordar suspeita de pneumotórax hipertensivo sem esperar exame eletivo",
+      "Esperar radiografia para iniciar o atendimento",
+      "Atribuir hipotensão à ansiedade",
+      "Alta com observação domiciliar"
+    ],
+    "answer": 0,
+    "explanation": "O diagnóstico e tratamento imediatos se apoiam no contexto clínico quando instabilidade e sinais compatíveis estão presentes.",
+    "reference": {
+      "title": "British Thoracic Society — Diretriz de doença pleural (2023)",
+      "url": "https://doi.org/10.1136/thorax-2022-219784"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "pneumotorax-espontaneo:f001",
+      "question": "O tamanho na radiografia define sozinho a estratégia?",
+      "answer": "Não. Estado clínico, sintomas, reserva e possibilidade de seguimento também determinam manejo."
+    },
+    {
+      "id": "pneumotorax-espontaneo:f002",
+      "question": "Por que distinguir primário e secundário?",
+      "answer": "Doença pulmonar de base pode reduzir a reserva e alterar avaliação e destino."
+    }
+  ],
+  "questions": [
+    {
+      "id": "pneumotorax-espontaneo:q001",
+      "stem": "Um adulto desenvolve dor torácica pleurítica e dispneia de início súbito. Na triagem, a pressão cai e a dificuldade respiratória progride. O murmúrio vesicular está muito reduzido de um lado, e a equipe considera pneumotórax hipertensivo enquanto o aparelho de radiografia é preparado em outra sala.\n\nQual é a conduta mais apropriada?",
+      "options": [
+        "Aguardar radiografia antes de agir",
+        "Abordar imediatamente como emergência com equipe treinada",
+        "Solicitar consulta ambulatorial de pneumologia",
+        "Excluir pneumotórax porque não foi medida a extensão"
+      ],
+      "answer": 1,
+      "explanation": "Hipotensão e insuficiência respiratória progressiva em contexto compatível justificam abordagem emergencial imediata; a confirmação por imagem não deve atrasar o tratamento.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Um adulto desenvolve dor torácica pleurítica e dispneia de início súbito. Na triagem, a pressão cai e a dificuldade respiratória progride. O murmúrio vesicular está muito reduzido de um lado, e a equipe considera pneumotórax hipertensivo enquanto o aparelho de radiografia é preparado em outra sala.\n\nQual é a conduta mais apropriada?",
+        "options": [
+          "Aguardar radiografia antes de agir",
+          "Abordar imediatamente como emergência com equipe treinada",
+          "Solicitar consulta ambulatorial de pneumologia",
+          "Excluir pneumotórax porque não foi medida a extensão"
+        ],
+        "answer": 1,
+        "why": [
+          "A espera por imagem na presença de instabilidade e suspeita forte pode atrasar uma intervenção crítica, com piora rápida do quadro.",
+          "Hipotensão e insuficiência respiratória progressiva em contexto compatível justificam abordagem emergencial imediata; a confirmação por imagem não deve atrasar o tratamento.",
+          "Seguimento ambulatorial não responde à deterioração hemodinâmica e respiratória, que requer estabilização e tratamento no próprio serviço de urgência.",
+          "A ameaça fisiológica importa mais do que medir a dimensão radiográfica, e a ausência dessa medida não exclui a hipótese emergencial."
+        ],
+        "key": "Na tensão suspeita com instabilidade, aja pela avaliação clínica.",
+        "ref": "British Thoracic Society — Diretriz de doença pleural (2023)",
+        "url": "https://doi.org/10.1136/thorax-2022-219784",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese própria com leitura textual dirigida do acervo e confronto com referências oficiais. Nenhum enunciado ou imagem do acervo foi importado.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "British Thoracic Society — Diretriz de doença pleural (2023)",
+        "url": "https://doi.org/10.1136/thorax-2022-219784",
+        "scope": "Estratégias de manejo do pneumotórax espontâneo e critérios de seleção."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Estratégia MED — Interstício, Bronquiectasias, Hipertensão Pulmonar e Pneumotórax, resumo",
+        "url": "https://drive.google.com/file/d/1pXg7bUgwIGRfs7g21f14IFMnv0SMKFuP/view",
+        "scope": "Leitura da seção de pneumotórax espontâneo e de sua apresentação clínica; as demais condições do grupo não foram cobertas. Arquivo no grupo “7. Miscelânea (Interstício Bronquiectasias Hipertensão Pulmonar e Pneumotórax)” da coleção “Pneumologia-extensivo”; não equivale à leitura integral da pasta.",
+        "driveFileId": "1pXg7bUgwIGRfs7g21f14IFMnv0SMKFuP",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}
