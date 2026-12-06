@@ -1,0 +1,147 @@
+{
+  "schemaVersion": 1,
+  "id": "vasculite-por-iga-na-infancia",
+  "legacyIndex": null,
+  "area": "Pediatria",
+  "specialty": "Nefrologia Pediátrica",
+  "title": "Vasculite por IgA na infância",
+  "subtitle": "Púrpura palpável, sinais abdominais e vigilância renal",
+  "summary": [
+    [
+      "Integre pele, articulações e abdome",
+      "Púrpura palpável, habitualmente em pernas e nádegas, pode acompanhar artralgia e dor abdominal. Verifique plaquetas e contexto conforme necessário para excluir outras causas de púrpura. Dor abdominal intensa ou progressiva, sangramento digestivo e sinais de invaginação exigem avaliação urgente."
+    ],
+    [
+      "A avaliação renal começa mesmo sem queixas urinárias",
+      "Meça pressão arterial e avalie urina para hematúria e proteinúria; complete a avaliação renal conforme contexto. O acometimento pode surgir após as manifestações cutâneas. Primeiro exame de urina normal não dispensa seguimento nos meses seguintes."
+    ],
+    [
+      "Gravidade renal muda o encaminhamento",
+      "Hipertensão, piora de função renal ou proteinúria persistente precisam de avaliação dirigida e possível nefrologia pediátrica. O calendário de acompanhamento segue protocolo, com vigilância durante pelo menos seis meses em crianças inicialmente sem nefrite conforme a recomendação IPNA."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Integre pele, articulações e abdome",
+      "html": "<p>Púrpura palpável, habitualmente em pernas e nádegas, pode acompanhar artralgia e dor abdominal. Verifique plaquetas e contexto conforme necessário para excluir outras causas de púrpura. Dor abdominal intensa ou progressiva, sangramento digestivo e sinais de invaginação exigem avaliação urgente.</p>"
+    },
+    {
+      "title": "A avaliação renal começa mesmo sem queixas urinárias",
+      "html": "<p>Meça pressão arterial e avalie urina para hematúria e proteinúria; complete a avaliação renal conforme contexto. O acometimento pode surgir após as manifestações cutâneas. Primeiro exame de urina normal não dispensa seguimento nos meses seguintes.</p>"
+    },
+    {
+      "title": "Gravidade renal muda o encaminhamento",
+      "html": "<p>Hipertensão, piora de função renal ou proteinúria persistente precisam de avaliação dirigida e possível nefrologia pediátrica. O calendário de acompanhamento segue protocolo, com vigilância durante pelo menos seis meses em crianças inicialmente sem nefrite conforme a recomendação IPNA.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "IPNA — Recomendações para nefropatia por IgA e nefrite da vasculite por IgA na infância",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11666671/"
+    },
+    {
+      "title": "KDIGO — Diretriz sobre nefropatia por IgA e vasculite por IgA (2025)",
+      "url": "https://kdigo.org/wp-content/uploads/2025/09/KDIGO-2025-IgAN-IgAV-Guideline.pdf"
+    },
+    {
+      "title": "Andrea Makssoudian — Púrpura de Henoch–Schönlein, resumo",
+      "url": "https://drive.google.com/file/d/10cfPb8Rxi107IMZFBKppzWzzTfep2NyM/view"
+    }
+  ],
+  "case": {
+    "title": "Púrpura e urina inicial normal",
+    "presentation": "Criança apresenta púrpura palpável e dor articular. Pressão e urina estão normais na avaliação inicial.",
+    "question": "Qual é o plano renal?",
+    "options": [
+      "Acompanhar urina e pressão de forma seriada",
+      "Encerrar após o primeiro exame normal",
+      "Esperar edema para reexaminar",
+      "Solicitar biópsia renal para toda criança"
+    ],
+    "answer": 0,
+    "explanation": "Alterações renais podem ocorrer depois, mesmo com avaliação inicial normal.",
+    "reference": {
+      "title": "IPNA — Recomendações para nefropatia por IgA e nefrite da vasculite por IgA na infância",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11666671/"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "vasculite-por-iga-na-infancia:f001",
+      "question": "Proteinúria ou hematúria podem aparecer após a púrpura?",
+      "answer": "Sim. Por isso, pressão e urina precisam de acompanhamento programado."
+    },
+    {
+      "id": "vasculite-por-iga-na-infancia:f002",
+      "question": "Que sintomas abdominais pedem reavaliação urgente?",
+      "answer": "Dor intensa ou progressiva, sangramento digestivo ou sinais sugestivos de invaginação."
+    }
+  ],
+  "questions": [
+    {
+      "id": "vasculite-por-iga-na-infancia:q001",
+      "stem": "Uma menina de seis anos tem púrpura palpável em membros inferiores e artralgia, com plaquetas normais. A pressão e o exame de urina estão normais na consulta inicial, e ela não apresenta dor abdominal importante. Os pais perguntam se a ausência de alterações urinárias já elimina definitivamente o risco de nefrite.\n\nQual resposta é a mais adequada?",
+      "options": [
+        "Sim, um exame inicial normal exclui nefrite posterior",
+        "Não, e é necessário programar seguimento de urina e pressão",
+        "Sim, se a púrpura melhorar em poucos dias",
+        "Não, portanto toda criança precisa de biópsia imediatamente"
+      ],
+      "answer": 1,
+      "explanation": "Pressão arterial e urina devem ser reavaliadas ao longo dos meses, permitindo reconhecer nefrite posterior e orientar investigação conforme gravidade e persistência.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Uma menina de seis anos tem púrpura palpável em membros inferiores e artralgia, com plaquetas normais. A pressão e o exame de urina estão normais na consulta inicial, e ela não apresenta dor abdominal importante. Os pais perguntam se a ausência de alterações urinárias já elimina definitivamente o risco de nefrite.\n\nQual resposta é a mais adequada?",
+        "options": [
+          "Sim, um exame inicial normal exclui nefrite posterior",
+          "Não, e é necessário programar seguimento de urina e pressão",
+          "Sim, se a púrpura melhorar em poucos dias",
+          "Não, portanto toda criança precisa de biópsia imediatamente"
+        ],
+        "answer": 1,
+        "why": [
+          "A primeira urina normal é importante como referência, mas não exclui acometimento renal que se manifeste semanas após o início dos sintomas.",
+          "Pressão arterial e urina devem ser reavaliadas ao longo dos meses, permitindo reconhecer nefrite posterior e orientar investigação conforme gravidade e persistência.",
+          "Resolução da púrpura não garante ausência de manifestação renal tardia, de modo que a pele não é um critério suficiente para encerrar vigilância.",
+          "Biópsia não é indicada para todas as crianças; depende de manifestações renais e critérios especializados, não somente da presença de vasculite cutânea."
+        ],
+        "key": "Não perder o seguimento da pressão e da urina é parte do diagnóstico e do cuidado.",
+        "ref": "IPNA — Recomendações para nefropatia por IgA e nefrite da vasculite por IgA na infância",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11666671/",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese própria com leitura textual dirigida do acervo e confronto com referências oficiais. Nenhum enunciado ou imagem do acervo foi importado.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "IPNA — Recomendações para nefropatia por IgA e nefrite da vasculite por IgA na infância",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11666671/",
+        "scope": "Avaliação inicial e monitorização urinária, pressão arterial e critérios de encaminhamento."
+      },
+      {
+        "title": "KDIGO — Diretriz sobre nefropatia por IgA e vasculite por IgA (2025)",
+        "url": "https://kdigo.org/wp-content/uploads/2025/09/KDIGO-2025-IgAN-IgAV-Guideline.pdf",
+        "scope": "Estratificação de acometimento renal e cuidado especializado."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Andrea Makssoudian — Púrpura de Henoch–Schönlein, resumo",
+        "url": "https://drive.google.com/file/d/10cfPb8Rxi107IMZFBKppzWzzTfep2NyM/view",
+        "scope": "Leitura das seções de manifestações cutâneas, articulares, abdominais e renais; seguimento comparado com IPNA. Arquivo no grupo “30. Púrpura de Hennoch Schonlein-Vasculite por IGA” da coleção “Pediatria - Extensivo”; não equivale à leitura integral da pasta.",
+        "driveFileId": "10cfPb8Rxi107IMZFBKppzWzzTfep2NyM",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}

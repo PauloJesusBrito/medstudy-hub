@@ -1,0 +1,147 @@
+{
+  "schemaVersion": 1,
+  "id": "coqueluche-na-infancia",
+  "legacyIndex": null,
+  "area": "Pediatria",
+  "specialty": "Infectologia Pediátrica",
+  "title": "Coqueluche na infância",
+  "subtitle": "Tosse paroxística, apneia no lactente e cuidado integrado à vigilância",
+  "summary": [
+    [
+      "Nem toda criança faz guincho",
+      "Paroxismos de tosse, guincho inspiratório e vômito após tossir podem sugerir a hipótese. Lactentes jovens podem ter cianose, apneia ou dificuldade de alimentação sem o guincho clássico. Considere vacina, idade, tempo de tosse e contatos sintomáticos; não use um único sinal para exclusão."
+    ],
+    [
+      "Avalie primeiro quem tem risco de deteriorar",
+      "Apneia, desconforto respiratório, cianose e dificuldade de alimentação em lactente pequeno requerem avaliação urgente. A equipe escolhe a confirmação e o tratamento conforme a etapa da doença e o protocolo. Não espere resultado laboratorial quando a avaliação indicar intervenção imediata."
+    ],
+    [
+      "A suspeita também aciona a vigilância",
+      "Siga as medidas de precaução e notificação vigentes e organize avaliação de contatos conforme a rede, especialmente se houver pessoas vulneráveis. Confira vacinação da criança e da gestante conforme calendário e fluxo local. Vacinação reduz risco, mas não substitui avaliação do quadro sugestivo."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Nem toda criança faz guincho",
+      "html": "<p>Paroxismos de tosse, guincho inspiratório e vômito após tossir podem sugerir a hipótese. Lactentes jovens podem ter cianose, apneia ou dificuldade de alimentação sem o guincho clássico. Considere vacina, idade, tempo de tosse e contatos sintomáticos; não use um único sinal para exclusão.</p>"
+    },
+    {
+      "title": "Avalie primeiro quem tem risco de deteriorar",
+      "html": "<p>Apneia, desconforto respiratório, cianose e dificuldade de alimentação em lactente pequeno requerem avaliação urgente. A equipe escolhe a confirmação e o tratamento conforme a etapa da doença e o protocolo. Não espere resultado laboratorial quando a avaliação indicar intervenção imediata.</p>"
+    },
+    {
+      "title": "A suspeita também aciona a vigilância",
+      "html": "<p>Siga as medidas de precaução e notificação vigentes e organize avaliação de contatos conforme a rede, especialmente se houver pessoas vulneráveis. Confira vacinação da criança e da gestante conforme calendário e fluxo local. Vacinação reduz risco, mas não substitui avaliação do quadro sugestivo.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "Ministério da Saúde — Coqueluche",
+      "url": "https://www.gov.br/saude/pt-br/assuntos/saude-de-a-z/c/coqueluche"
+    },
+    {
+      "title": "Ministério da Saúde — Notas técnicas e informativas sobre coqueluche",
+      "url": "https://www.gov.br/saude/pt-br/assuntos/saude-de-a-z/c/coqueluche/nota-tecnica-e-informativa"
+    },
+    {
+      "title": "Estratégia MED — Coqueluche, resumo",
+      "url": "https://drive.google.com/file/d/1nQpZ3pvDC289SdDo8qy2t8F3QVFcGSR1/view"
+    }
+  ],
+  "case": {
+    "title": "Apneia sem guincho",
+    "presentation": "Lactente pequeno com contato familiar tossidor tem episódios de apneia e coloração azulada, mas sem guincho.",
+    "question": "Qual abordagem é mais segura?",
+    "options": [
+      "Avaliar urgentemente e considerar coqueluche entre os diferenciais",
+      "Excluir coqueluche pela ausência de guincho",
+      "Aguardar tosse típica em casa",
+      "Tratar apenas como refluxo sem examinar"
+    ],
+    "answer": 0,
+    "explanation": "Em lactentes, apneia e cianose podem ser sinais importantes de coqueluche ou de outras urgências.",
+    "reference": {
+      "title": "Ministério da Saúde — Coqueluche",
+      "url": "https://www.gov.br/saude/pt-br/assuntos/saude-de-a-z/c/coqueluche"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "coqueluche-na-infancia:f001",
+      "question": "A ausência de guincho exclui coqueluche em lactentes?",
+      "answer": "Não. O quadro pode se manifestar com apneia, cianose ou dificuldade de alimentação."
+    },
+    {
+      "id": "coqueluche-na-infancia:f002",
+      "question": "Além do cuidado individual, o que deve ser avaliado?",
+      "answer": "A necessidade de precauções, notificação, avaliação de contatos e situação vacinal pelo fluxo vigente."
+    }
+  ],
+  "questions": [
+    {
+      "id": "coqueluche-na-infancia:q001",
+      "stem": "Um lactente de sete semanas tem crises breves de tosse com episódios de apneia e cianose relatados pela família. Um cuidador está tossindo há vários dias, e a criança não produziu guincho. No serviço ela está respirando, mas se alimentou pouco desde o início dos episódios.\n\nQual é o próximo passo mais apropriado?",
+      "options": [
+        "Excluir coqueluche pela ausência de guincho",
+        "Aguardar outro episódio em casa",
+        "Avaliar em urgência com vigilância respiratória e investigar coqueluche no contexto",
+        "Definir refluxo como causa confirmada por exclusão"
+      ],
+      "answer": 2,
+      "explanation": "Há risco de recorrência e deterioração em casa, e a redução de ingestão reforça a necessidade de avaliação presencial proporcional à gravidade.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Um lactente de sete semanas tem crises breves de tosse com episódios de apneia e cianose relatados pela família. Um cuidador está tossindo há vários dias, e a criança não produziu guincho. No serviço ela está respirando, mas se alimentou pouco desde o início dos episódios.\n\nQual é o próximo passo mais apropriado?",
+        "options": [
+          "Excluir coqueluche pela ausência de guincho",
+          "Aguardar outro episódio em casa",
+          "Avaliar em urgência com vigilância respiratória e investigar coqueluche no contexto",
+          "Definir refluxo como causa confirmada por exclusão"
+        ],
+        "answer": 2,
+        "why": [
+          "Lactentes pequenos podem apresentar apneia e cianose sem guincho; a ausência de um sinal clássico tem baixo valor para excluir a hipótese.",
+          "Idade muito jovem, apneia e cianose justificam avaliação respiratória urgente, investigação dirigida e medidas de vigilância, sem esperar diagnóstico definitivo para cuidar.",
+          "Há risco de recorrência e deterioração em casa, e a redução de ingestão reforça a necessidade de avaliação presencial proporcional à gravidade.",
+          "Refluxo não foi demonstrado e não explica obrigatoriamente apneia e contato tossidor; a investigação deve incluir causas respiratórias infecciosas e não infecciosas."
+        ],
+        "key": "Nos lactentes, reconheça primeiro o risco respiratório e só depois procure o padrão clássico.",
+        "ref": "Ministério da Saúde — Coqueluche",
+        "url": "https://www.gov.br/saude/pt-br/assuntos/saude-de-a-z/c/coqueluche",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese própria com leitura textual dirigida do acervo e confronto com referências oficiais. Nenhum enunciado ou imagem do acervo foi importado.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "Ministério da Saúde — Coqueluche",
+        "url": "https://www.gov.br/saude/pt-br/assuntos/saude-de-a-z/c/coqueluche",
+        "scope": "Apresentação, diagnóstico, prevenção e vigilância no Brasil."
+      },
+      {
+        "title": "Ministério da Saúde — Notas técnicas e informativas sobre coqueluche",
+        "url": "https://www.gov.br/saude/pt-br/assuntos/saude-de-a-z/c/coqueluche/nota-tecnica-e-informativa",
+        "scope": "Orientações atualizadas para manejo, medidas de controle e vacinação."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Estratégia MED — Coqueluche, resumo",
+        "url": "https://drive.google.com/file/d/1nQpZ3pvDC289SdDo8qy2t8F3QVFcGSR1/view",
+        "scope": "Leitura dirigida aos padrões de tosse e apresentações infantis, incluindo reconhecimento clínico de gravidade. Arquivo no grupo “36. Coqueluche” da coleção “Pediatria - Extensivo”; não equivale à leitura integral da pasta.",
+        "driveFileId": "1nQpZ3pvDC289SdDo8qy2t8F3QVFcGSR1",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}

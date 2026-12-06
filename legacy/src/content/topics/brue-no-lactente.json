@@ -1,0 +1,138 @@
+{
+  "schemaVersion": 1,
+  "id": "brue-no-lactente",
+  "legacyIndex": null,
+  "area": "Pediatria",
+  "specialty": "Puericultura",
+  "title": "Evento breve, resolvido e inexplicado no lactente (BRUE)",
+  "subtitle": "Definição, estratificação e limites da conduta no baixo risco",
+  "summary": [
+    [
+      "Use o termo somente depois de avaliar e não encontrar explicação",
+      "BRUE é evento breve e resolvido, em lactente menor de um ano, com alteração de cor, respiração, tônus ou responsividade, sem explicação após história e exame adequados. Evento ainda em curso, febre, engasgo bem caracterizado ou sinais de doença pedem avaliação dirigida e não entram automaticamente nessa definição."
+    ],
+    [
+      "O menor risco tem critérios próprios",
+      "A AAP considera idade maior de 60 dias, nascimento com 32 semanas ou mais e idade pós-concepcional de pelo menos 45 semanas, primeiro evento isolado, duração menor que um minuto, ausência de ressuscitação por profissional treinado e ausência de elementos preocupantes na história e no exame. Se algum não for atendido, individualize a investigação."
+    ],
+    [
+      "Evite bateria de testes no menor risco",
+      "A regra de menor risco permite evitar internação e exames extensos de rotina, com observação e discussão conforme o caso. Oriente sinais de retorno, recursos para cuidadores e seguimento. Outros lactentes requerem avaliação da hipótese, gravidade, recorrência e segurança, não uma decisão automática baseada apenas no rótulo."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Use o termo somente depois de avaliar e não encontrar explicação",
+      "html": "<p>BRUE é evento breve e resolvido, em lactente menor de um ano, com alteração de cor, respiração, tônus ou responsividade, sem explicação após história e exame adequados. Evento ainda em curso, febre, engasgo bem caracterizado ou sinais de doença pedem avaliação dirigida e não entram automaticamente nessa definição.</p>"
+    },
+    {
+      "title": "O menor risco tem critérios próprios",
+      "html": "<p>A AAP considera idade maior de 60 dias, nascimento com 32 semanas ou mais e idade pós-concepcional de pelo menos 45 semanas, primeiro evento isolado, duração menor que um minuto, ausência de ressuscitação por profissional treinado e ausência de elementos preocupantes na história e no exame. Se algum não for atendido, individualize a investigação.</p>"
+    },
+    {
+      "title": "Evite bateria de testes no menor risco",
+      "html": "<p>A regra de menor risco permite evitar internação e exames extensos de rotina, com observação e discussão conforme o caso. Oriente sinais de retorno, recursos para cuidadores e seguimento. Outros lactentes requerem avaliação da hipótese, gravidade, recorrência e segurança, não uma decisão automática baseada apenas no rótulo.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "American Academy of Pediatrics — BRUE e avaliação de lactentes de menor risco",
+      "url": "https://publications.aap.org/pediatrics/article/137/5/e20160590/52195/"
+    },
+    {
+      "title": "Estratégia MED — BRUE e síndrome da morte súbita do lactente, resumo",
+      "url": "https://drive.google.com/file/d/18HOUAE9EOslR5Abd3LO4ghvxMNzy6LY5/view"
+    }
+  ],
+  "case": {
+    "title": "Evento explicado por sintomas ativos",
+    "presentation": "Lactente chega com febre, tosse e dificuldade respiratória ainda presente após mudança de cor.",
+    "question": "É BRUE por definição?",
+    "options": [
+      "Não, investigue a condição ativa",
+      "Sim, qualquer cianose é BRUE",
+      "Sim, e é automaticamente de baixo risco",
+      "Sim, e dispensa exame"
+    ],
+    "answer": 0,
+    "explanation": "Evento não resolvido e sinais ativos exigem avaliação da doença subjacente, não o rótulo de BRUE.",
+    "reference": {
+      "title": "American Academy of Pediatrics — BRUE e avaliação de lactentes de menor risco",
+      "url": "https://publications.aap.org/pediatrics/article/137/5/e20160590/52195/"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "brue-no-lactente:f001",
+      "question": "BRUE pode ser atribuído antes de colher história e examinar?",
+      "answer": "Não. O termo exige que não haja explicação após avaliação apropriada."
+    },
+    {
+      "id": "brue-no-lactente:f002",
+      "question": "Todo lactente fora dos critérios de menor risco deve receber a mesma bateria de exames?",
+      "answer": "Não. A investigação é dirigida pela idade, história, exame e hipóteses de risco."
+    }
+  ],
+  "questions": [
+    {
+      "id": "brue-no-lactente:q001",
+      "stem": "Um lactente de quatro meses nasceu de termo e teve uma única pausa respiratória com palidez por cerca de vinte segundos. Já está em seu estado habitual, sem febre ou outros sintomas, não precisou de ressuscitação treinada e a avaliação completa não encontrou explicação nem achados preocupantes.\n\nQual abordagem se alinha à diretriz?",
+      "options": [
+        "Considerar BRUE de menor risco e individualizar orientação e seguimento",
+        "Internar todo lactente por definição de BRUE",
+        "Diagnosticar refluxo sem evidência adicional",
+        "Pedir bateria ampla obrigatória por existência de um evento breve"
+      ],
+      "answer": 0,
+      "explanation": "O evento descrito se encaixa no perfil de menor risco, no qual a avaliação e o seguimento são individualizados sem exames extensos automáticos.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Um lactente de quatro meses nasceu de termo e teve uma única pausa respiratória com palidez por cerca de vinte segundos. Já está em seu estado habitual, sem febre ou outros sintomas, não precisou de ressuscitação treinada e a avaliação completa não encontrou explicação nem achados preocupantes.\n\nQual abordagem se alinha à diretriz?",
+        "options": [
+          "Considerar BRUE de menor risco e individualizar orientação e seguimento",
+          "Internar todo lactente por definição de BRUE",
+          "Diagnosticar refluxo sem evidência adicional",
+          "Pedir bateria ampla obrigatória por existência de um evento breve"
+        ],
+        "answer": 0,
+        "why": [
+          "O evento descrito se encaixa no perfil de menor risco, no qual a avaliação e o seguimento são individualizados sem exames extensos automáticos.",
+          "BRUE de menor risco não exige internação universal; a decisão deve levar em conta a avaliação clínica, a observação e a segurança de retorno.",
+          "A ausência de causa identificável não autoriza atribuir a pausa ao refluxo, e rotular sem evidência pode levar a tratamentos desnecessários.",
+          "Um único evento breve e resolvido, com avaliação sem alertas, não justifica bateria diagnóstica generalizada quando cumpre critérios de menor risco."
+        ],
+        "key": "Defina o evento e seu risco antes de decidir exames ou destino.",
+        "ref": "American Academy of Pediatrics — BRUE e avaliação de lactentes de menor risco",
+        "url": "https://publications.aap.org/pediatrics/article/137/5/e20160590/52195/",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese própria com leitura textual dirigida do acervo e confronto com referências oficiais. Nenhum enunciado ou imagem do acervo foi importado.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "American Academy of Pediatrics — BRUE e avaliação de lactentes de menor risco",
+        "url": "https://publications.aap.org/pediatrics/article/137/5/e20160590/52195/",
+        "scope": "Definição, critérios de menor risco e limites de exames de rotina."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Estratégia MED — BRUE e síndrome da morte súbita do lactente, resumo",
+        "url": "https://drive.google.com/file/d/18HOUAE9EOslR5Abd3LO4ghvxMNzy6LY5/view",
+        "scope": "Leitura dirigida à definição, estratificação e conduta no menor risco; sem transpor regra de internação universal para outros casos. Arquivo no grupo “2. BRUE SMSL (Brief Resolved Unexplained Events Síndrome da Morte Súbita do Lactente)” da coleção “Pediatria - Extensivo”; não equivale à leitura integral da pasta.",
+        "driveFileId": "18HOUAE9EOslR5Abd3LO4ghvxMNzy6LY5",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}
