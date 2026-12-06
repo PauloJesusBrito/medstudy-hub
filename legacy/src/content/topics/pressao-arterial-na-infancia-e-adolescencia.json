@@ -1,0 +1,126 @@
+{
+  "schemaVersion": 1,
+  "id": "pressao-arterial-na-infancia-e-adolescencia",
+  "legacyIndex": null,
+  "area": "Pediatria",
+  "specialty": "Cardiologia Pediátrica",
+  "title": "Pressão arterial na infância e adolescência",
+  "subtitle": "Aferição correta, interpretação por idade e confirmação",
+  "summary": [
+    [
+      "Primeiro, assegure boa técnica",
+      "Use manguito apropriado ao braço, ambiente calmo e posição correta. Em medida automática elevada, confirme com técnica auscultatória conforme a orientação pediátrica. Uma leitura durante choro, dor ou uso de manguito inadequado não basta para classificar a pressão habitual."
+    ],
+    [
+      "A interpretação muda aos 13 anos",
+      "A diretriz brasileira de 2025 usa sexo, idade e estatura para interpretar a pressão em menores de 13 anos. A partir de 13 anos, usa limiares fixos; no consultório, 130/80 mmHg é limiar de hipertensão quando a elevação se confirma conforme a técnica e a sequência de avaliações preconizadas."
+    ],
+    [
+      "Confirme e ajuste urgência à apresentação",
+      "Em criança ou adolescente estável, organize medidas repetidas e monitorização ambulatorial conforme as indicações, distinguindo fenômeno do avental branco de hipertensão sustentada. Pressão muito elevada com sintomas ou sinais de lesão aguda exige avaliação imediata, sem aguardar novas consultas de rotina."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Primeiro, assegure boa técnica",
+      "html": "<p>Use manguito apropriado ao braço, ambiente calmo e posição correta. Em medida automática elevada, confirme com técnica auscultatória conforme a orientação pediátrica. Uma leitura durante choro, dor ou uso de manguito inadequado não basta para classificar a pressão habitual.</p>"
+    },
+    {
+      "title": "A interpretação muda aos 13 anos",
+      "html": "<p>A diretriz brasileira de 2025 usa sexo, idade e estatura para interpretar a pressão em menores de 13 anos. A partir de 13 anos, usa limiares fixos; no consultório, 130/80 mmHg é limiar de hipertensão quando a elevação se confirma conforme a técnica e a sequência de avaliações preconizadas.</p>"
+    },
+    {
+      "title": "Confirme e ajuste urgência à apresentação",
+      "html": "<p>Em criança ou adolescente estável, organize medidas repetidas e monitorização ambulatorial conforme as indicações, distinguindo fenômeno do avental branco de hipertensão sustentada. Pressão muito elevada com sintomas ou sinais de lesão aguda exige avaliação imediata, sem aguardar novas consultas de rotina.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "Diretriz Brasileira de Hipertensão Arterial 2025 — capítulo de crianças e adolescentes",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13671149/"
+    }
+  ],
+  "case": {
+    "title": "Valor elevado durante choro",
+    "presentation": "Criança saudável de 8 anos tem uma leitura automática elevada enquanto chorava, com manguito que parecia pequeno.",
+    "question": "Qual o próximo passo?",
+    "options": [
+      "Confirmar hipertensão crônica pela leitura",
+      "Repetir com técnica e manguito adequados, interpretando pela idade, sexo e estatura",
+      "Aplicar limiar fixo de adulto em qualquer idade",
+      "Prescrever medicamento antes de verificar a medida"
+    ],
+    "answer": 1,
+    "explanation": "A técnica e o contexto podem elevar artificialmente a leitura; confirme antes de classificar.",
+    "reference": {
+      "title": "Diretriz Brasileira de Hipertensão Arterial 2025 — capítulo de crianças e adolescentes",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13671149/"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "pressao-arterial-na-infancia-e-adolescencia:f001",
+      "question": "Em menores de 13 anos, que variáveis orientam o percentil?",
+      "answer": "Sexo, idade e estatura."
+    },
+    {
+      "id": "pressao-arterial-na-infancia-e-adolescencia:f002",
+      "question": "MAPA pode ajudar a distinguir o quê?",
+      "answer": "Pressão elevada principalmente no consultório de hipertensão sustentada fora dele, quando indicada."
+    }
+  ],
+  "questions": [
+    {
+      "id": "pressao-arterial-na-infancia-e-adolescencia:q001",
+      "stem": "Um menino de 10 anos, sem sintomas, tem pressão elevada em aparelho automático durante consulta de rotina. Não há leituras anteriores recentes e foi usado um manguito de adulto sem verificar sua adequação. A família pergunta se o diagnóstico já está confirmado.\n\nQual é a resposta mais apropriada?",
+      "options": [
+        "Confirmar hipertensão crônica por uma única leitura",
+        "Ignorar a aferição até ele ter 13 anos",
+        "Repetir a aferição corretamente, comparar com os percentis pediátricos e programar confirmação conforme o resultado",
+        "Usar apenas o valor de corte dos adultos e dispensar medidas repetidas"
+      ],
+      "answer": 2,
+      "explanation": "Medir com manguito correto e técnica apropriada, usar os percentis pertinentes e planejar confirmação evita rotular erro técnico como doença sustentada.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Um menino de 10 anos, sem sintomas, tem pressão elevada em aparelho automático durante consulta de rotina. Não há leituras anteriores recentes e foi usado um manguito de adulto sem verificar sua adequação. A família pergunta se o diagnóstico já está confirmado.\n\nQual é a resposta mais apropriada?",
+        "options": [
+          "Confirmar hipertensão crônica por uma única leitura",
+          "Ignorar a aferição até ele ter 13 anos",
+          "Repetir a aferição corretamente, comparar com os percentis pediátricos e programar confirmação conforme o resultado",
+          "Usar apenas o valor de corte dos adultos e dispensar medidas repetidas"
+        ],
+        "answer": 2,
+        "why": [
+          "Uma leitura isolada, ainda mais com técnica incerta, não representa adequadamente a pressão habitual e não estabelece diagnóstico de hipertensão crônica.",
+          "A avaliação da pressão já é relevante antes da adolescência; a idade muda como interpretar o resultado, não torna irrelevante investigar a leitura.",
+          "Medir com manguito correto e técnica apropriada, usar os percentis pertinentes e planejar confirmação evita rotular erro técnico como doença sustentada.",
+          "Em menores de treze anos a classificação não se resume a um limiar de adulto, e a confirmação não depende de uma só medida."
+        ],
+        "key": "A qualidade da medida precede a interpretação, e a interpretação precede o rótulo.",
+        "ref": "Diretriz Brasileira de Hipertensão Arterial 2025 — capítulo de crianças e adolescentes",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13671149/",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Não foram utilizadas as cópias de flashcards e slides localizadas; a síntese segue a diretriz brasileira.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": false,
+    "externalReview": [
+      {
+        "title": "Diretriz Brasileira de Hipertensão Arterial 2025 — capítulo de crianças e adolescentes",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13671149/",
+        "scope": "Técnica, classificação nessa faixa etária e confirmação com medições repetidas e MAPA."
+      }
+    ],
+    "sourceCoverage": []
+  }
+}

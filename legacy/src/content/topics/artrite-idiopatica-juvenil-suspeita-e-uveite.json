@@ -1,0 +1,135 @@
+{
+  "schemaVersion": 1,
+  "id": "artrite-idiopatica-juvenil-suspeita-e-uveite",
+  "legacyIndex": null,
+  "area": "Pediatria",
+  "specialty": "Reumatologia Pediátrica",
+  "title": "Artrite idiopática juvenil: suspeita e cuidado ocular",
+  "subtitle": "Artrite persistente, sinais de urgência e rastreamento de uveíte",
+  "summary": [
+    [
+      "Investigue artrite objetiva persistente",
+      "Edema articular, rigidez após repouso, limitação de movimento e claudicação persistente são pistas. A classificação de artrite idiopática juvenil considera início antes dos 16 anos, duração de pelo menos seis semanas e exclusão de outras causas. Esse intervalo é um critério de classificação, não um motivo para atrasar avaliação de uma criança sintomática."
+    ],
+    [
+      "Separe o quadro persistente da urgência aguda",
+      "Febre, dor intensa, incapacidade de usar o membro e piora rápida pedem avaliação imediata, inclusive por possibilidade de infecção articular. Na investigação de artrite persistente, descreva o número de articulações, sintomas sistêmicos e impacto no crescimento e nas atividades, e encaminhe à reumatologia pediátrica."
+    ],
+    [
+      "Ausência de queixa ocular não dispensa rastreamento",
+      "Uveíte anterior crônica pode ser assintomática. Articule com oftalmologia o exame de rastreamento e a periodicidade conforme fatores como subtipo, idade de início, duração da doença e anticorpos antinucleares, seguindo a equipe que acompanha a criança."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Investigue artrite objetiva persistente",
+      "html": "<p>Edema articular, rigidez após repouso, limitação de movimento e claudicação persistente são pistas. A classificação de artrite idiopática juvenil considera início antes dos 16 anos, duração de pelo menos seis semanas e exclusão de outras causas. Esse intervalo é um critério de classificação, não um motivo para atrasar avaliação de uma criança sintomática.</p>"
+    },
+    {
+      "title": "Separe o quadro persistente da urgência aguda",
+      "html": "<p>Febre, dor intensa, incapacidade de usar o membro e piora rápida pedem avaliação imediata, inclusive por possibilidade de infecção articular. Na investigação de artrite persistente, descreva o número de articulações, sintomas sistêmicos e impacto no crescimento e nas atividades, e encaminhe à reumatologia pediátrica.</p>"
+    },
+    {
+      "title": "Ausência de queixa ocular não dispensa rastreamento",
+      "html": "<p>Uveíte anterior crônica pode ser assintomática. Articule com oftalmologia o exame de rastreamento e a periodicidade conforme fatores como subtipo, idade de início, duração da doença e anticorpos antinucleares, seguindo a equipe que acompanha a criança.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "Ministério da Saúde — PCDT de artrite idiopática juvenil, atualização 2026",
+      "url": "https://www.gov.br/saude/pt-br/assuntos/pcdt/a/artrite-idiopatica-juvenil/view"
+    },
+    {
+      "title": "ACR/Arthritis Foundation — rastreamento e monitorização de uveíte associada à artrite idiopática juvenil",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6777949/"
+    }
+  ],
+  "case": {
+    "title": "Sem olho vermelho após diagnóstico",
+    "presentation": "Criança com artrite idiopática juvenil confirmada não tem dor ocular, fotofobia ou alteração visual relatada.",
+    "question": "Qual orientação é adequada?",
+    "options": [
+      "Avaliar olhos apenas se houver olho vermelho",
+      "Programar rastreamento oftalmológico conforme o risco, mesmo sem sintomas",
+      "Substituir exame por pergunta sobre visão na consulta geral",
+      "Dispensar rastreio se a artrite estiver controlada"
+    ],
+    "answer": 1,
+    "explanation": "A uveíte crônica associada pode não causar queixas perceptíveis, de modo que o rastreio não depende de sintomas.",
+    "reference": {
+      "title": "Ministério da Saúde — PCDT de artrite idiopática juvenil, atualização 2026",
+      "url": "https://www.gov.br/saude/pt-br/assuntos/pcdt/a/artrite-idiopatica-juvenil/view"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "artrite-idiopatica-juvenil-suspeita-e-uveite:f001",
+      "question": "Seis semanas de artrite são prazo para aguardar avaliação?",
+      "answer": "Não. A duração ajuda a classificar, mas persistência, limitação e sinais de urgência orientam avaliação sem atraso."
+    },
+    {
+      "id": "artrite-idiopatica-juvenil-suspeita-e-uveite:f002",
+      "question": "Por que agendar oftalmologia se a criança enxerga bem?",
+      "answer": "Porque uveíte anterior crônica pode passar despercebida até causar complicações."
+    }
+  ],
+  "questions": [
+    {
+      "id": "artrite-idiopatica-juvenil-suspeita-e-uveite:q001",
+      "stem": "Uma menina de 5 anos está em acompanhamento após confirmação de artrite idiopática juvenil oligoarticular. A família não percebeu olho vermelho, dor ou dificuldade para enxergar. Durante a consulta, perguntam se podem esperar o aparecimento de sintomas para procurar oftalmologia.\n\nQual recomendação é mais apropriada?",
+      "options": [
+        "Aguardar sintomas, pois não há risco relevante sem olho vermelho",
+        "Solicitar avaliação oftalmológica de rastreamento com intervalos conforme o perfil de risco",
+        "Substituir avaliação da uveíte por teste domiciliar de leitura",
+        "Agendar avaliação apenas quando as articulações voltarem a inflamar"
+      ],
+      "answer": 1,
+      "explanation": "O rastreamento oftalmológico identifica inflamação clinicamente silenciosa, e a frequência é orientada por características da artrite e da criança, não apenas pelas queixas.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Uma menina de 5 anos está em acompanhamento após confirmação de artrite idiopática juvenil oligoarticular. A família não percebeu olho vermelho, dor ou dificuldade para enxergar. Durante a consulta, perguntam se podem esperar o aparecimento de sintomas para procurar oftalmologia.\n\nQual recomendação é mais apropriada?",
+        "options": [
+          "Aguardar sintomas, pois não há risco relevante sem olho vermelho",
+          "Solicitar avaliação oftalmológica de rastreamento com intervalos conforme o perfil de risco",
+          "Substituir avaliação da uveíte por teste domiciliar de leitura",
+          "Agendar avaliação apenas quando as articulações voltarem a inflamar"
+        ],
+        "answer": 1,
+        "why": [
+          "Uveíte anterior crônica pode ser silenciosa; esperar sinais percebidos em casa pode atrasar a identificação de inflamação e a prevenção de complicações.",
+          "O rastreamento oftalmológico identifica inflamação clinicamente silenciosa, e a frequência é orientada por características da artrite e da criança, não apenas pelas queixas.",
+          "Leitura preservada em casa não exclui inflamação ocular anterior, que exige avaliação oftalmológica apropriada mesmo antes de sintomas visuais evidentes.",
+          "Atividade articular e ocular não são referências intercambiáveis, então o calendário de rastreamento não deve depender da ocorrência de nova crise articular."
+        ],
+        "key": "Acompanhamento da articulação e rastreamento ocular são partes paralelas do cuidado.",
+        "ref": "Ministério da Saúde — PCDT de artrite idiopática juvenil, atualização 2026",
+        "url": "https://www.gov.br/saude/pt-br/assuntos/pcdt/a/artrite-idiopatica-juvenil/view",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "As cópias de slides e flashcards localizadas não foram utilizadas. A síntese é baseada no PCDT e na diretriz oftalmológica.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": false,
+    "externalReview": [
+      {
+        "title": "Ministério da Saúde — PCDT de artrite idiopática juvenil, atualização 2026",
+        "url": "https://www.gov.br/saude/pt-br/assuntos/pcdt/a/artrite-idiopatica-juvenil/view",
+        "scope": "Enquadramento diagnóstico, cuidado especializado e manifestações extra-articulares."
+      },
+      {
+        "title": "ACR/Arthritis Foundation — rastreamento e monitorização de uveíte associada à artrite idiopática juvenil",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6777949/",
+        "scope": "Avaliação oftalmológica mesmo sem queixas e periodicidade baseada em risco."
+      }
+    ],
+    "sourceCoverage": []
+  }
+}

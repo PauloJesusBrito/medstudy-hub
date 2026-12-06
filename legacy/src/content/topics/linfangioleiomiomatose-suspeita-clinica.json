@@ -1,0 +1,147 @@
+{
+  "schemaVersion": 1,
+  "id": "linfangioleiomiomatose-suspeita-clinica",
+  "legacyIndex": null,
+  "area": "Clínica Médica",
+  "specialty": "Pneumologia",
+  "title": "Linfangioleiomiomatose: suspeita clínica",
+  "subtitle": "Cistos pulmonares difusos e achados que orientam confirmação",
+  "summary": [
+    [
+      "Reconheça quando a hipótese é pertinente",
+      "A linfangioleiomiomatose (LAM) é uma doença pulmonar cística rara que acomete principalmente mulheres. Dispneia progressiva, pneumotórax espontâneo ou derrame quiloso em contexto de cistos podem motivar investigação. Se houver sintomas agudos importantes, avalie primeiro a complicação imediata."
+    ],
+    [
+      "Não conclua por todo cisto pulmonar",
+      "A tomografia de alta resolução típica mostra numerosos cistos arredondados, de paredes finas e distribuídos difusamente. Integre a imagem com outros dados: angiomiolipoma renal, esclerose tuberosa, quilotórax ou VEGF-D sérico elevado no contexto apropriado. Outras doenças pulmonares císticas também podem alterar a tomografia."
+    ],
+    [
+      "Encaminhe para confirmação com a menor invasividade viável",
+      "Quando a imagem é sugestiva e faltam achados confirmatórios, o especialista pode solicitar VEGF-D sérico antes de considerar biópsia. Interprete o resultado com as características clínicas, a técnica laboratorial e os diagnósticos alternativos; resultado baixo não exclui LAM por si só."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Reconheça quando a hipótese é pertinente",
+      "html": "<p>A linfangioleiomiomatose (LAM) é uma doença pulmonar cística rara que acomete principalmente mulheres. Dispneia progressiva, pneumotórax espontâneo ou derrame quiloso em contexto de cistos podem motivar investigação. Se houver sintomas agudos importantes, avalie primeiro a complicação imediata.</p>"
+    },
+    {
+      "title": "Não conclua por todo cisto pulmonar",
+      "html": "<p>A tomografia de alta resolução típica mostra numerosos cistos arredondados, de paredes finas e distribuídos difusamente. Integre a imagem com outros dados: angiomiolipoma renal, esclerose tuberosa, quilotórax ou VEGF-D sérico elevado no contexto apropriado. Outras doenças pulmonares císticas também podem alterar a tomografia.</p>"
+    },
+    {
+      "title": "Encaminhe para confirmação com a menor invasividade viável",
+      "html": "<p>Quando a imagem é sugestiva e faltam achados confirmatórios, o especialista pode solicitar VEGF-D sérico antes de considerar biópsia. Interprete o resultado com as características clínicas, a técnica laboratorial e os diagnósticos alternativos; resultado baixo não exclui LAM por si só.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "ATS/JRS — diretriz de diagnóstico e manejo da linfangioleiomiomatose",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5803656/"
+    },
+    {
+      "title": "ATS/JRS — diretriz de tomografia e doença pleural na linfangioleiomiomatose",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5694834/"
+    },
+    {
+      "title": "Livro Estratégico — Miscelânea (Pneumologia)",
+      "url": "https://drive.google.com/file/d/1UJMsP2iXp0sLgQnvieC6A2C65y7a7FaO/view"
+    }
+  ],
+  "case": {
+    "title": "Cistos e angiomiolipoma",
+    "presentation": "Mulher com pneumotórax espontâneo prévio tem cistos difusos de paredes finas e angiomiolipoma renal documentado.",
+    "question": "Qual hipótese merece avaliação pneumológica dirigida?",
+    "options": [
+      "Uma única bolha por trauma",
+      "Linfangioleiomiomatose",
+      "Asma definida apenas pela presença de cistos",
+      "Derrame transudativo como única explicação"
+    ],
+    "answer": 1,
+    "explanation": "Cistos típicos associados a angiomiolipoma sustentam a suspeita e podem compor a confirmação clínica especializada.",
+    "reference": {
+      "title": "ATS/JRS — diretriz de diagnóstico e manejo da linfangioleiomiomatose",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5803656/"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "linfangioleiomiomatose-suspeita-clinica:f001",
+      "question": "O que fazer quando há tomografia sugestiva mas nenhum achado confirmatório conhecido?",
+      "answer": "Integrar o diferencial com pneumologia e considerar VEGF-D antes de procedimentos invasivos, conforme orientação especializada."
+    },
+    {
+      "id": "linfangioleiomiomatose-suspeita-clinica:f002",
+      "question": "Um VEGF-D baixo exclui LAM?",
+      "answer": "Não. Um valor baixo não elimina a doença; o resultado deve ser interpretado junto da imagem e do contexto."
+    }
+  ],
+  "questions": [
+    {
+      "id": "linfangioleiomiomatose-suspeita-clinica:q001",
+      "stem": "Uma mulher de 38 anos com dispneia progressiva teve pneumotórax espontâneo anteriormente. A tomografia recente mostra múltiplos cistos pulmonares arredondados de paredes finas em ambos os pulmões. Não há, até o momento, achados extrapulmonares confirmatórios documentados nem diagnóstico estabelecido.\n\nQual abordagem é mais apropriada?",
+      "options": [
+        "Confirmar LAM apenas pela idade e pelo sexo",
+        "Ignorar o padrão de cistos porque a doença é rara",
+        "Encaminhar à pneumologia para correlação com critérios adicionais e considerar VEGF-D antes de biópsia",
+        "Afastar LAM se o exame não mostrar angiomiolipoma renal"
+      ],
+      "answer": 2,
+      "explanation": "O padrão de imagem merece integração com critérios confirmatórios, e a dosagem de VEGF-D pode ajudar a evitar procedimento invasivo quando apropriada.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Uma mulher de 38 anos com dispneia progressiva teve pneumotórax espontâneo anteriormente. A tomografia recente mostra múltiplos cistos pulmonares arredondados de paredes finas em ambos os pulmões. Não há, até o momento, achados extrapulmonares confirmatórios documentados nem diagnóstico estabelecido.\n\nQual abordagem é mais apropriada?",
+        "options": [
+          "Confirmar LAM apenas pela idade e pelo sexo",
+          "Ignorar o padrão de cistos porque a doença é rara",
+          "Encaminhar à pneumologia para correlação com critérios adicionais e considerar VEGF-D antes de biópsia",
+          "Afastar LAM se o exame não mostrar angiomiolipoma renal"
+        ],
+        "answer": 2,
+        "why": [
+          "Idade e sexo podem influenciar a probabilidade, mas não estabelecem o diagnóstico em uma pessoa com alterações pulmonares que têm causas alternativas.",
+          "A raridade não invalida um padrão de sinais sugestivo; a avaliação especializada ajuda a distinguir diagnósticos císticos com prognósticos e tratamentos diferentes.",
+          "O padrão de imagem merece integração com critérios confirmatórios, e a dosagem de VEGF-D pode ajudar a evitar procedimento invasivo quando apropriada.",
+          "Angiomiolipoma é um achado de apoio, mas sua ausência não exclui a doença, que também pode ocorrer de forma esporádica sem essa manifestação."
+        ],
+        "key": "Imagem típica direciona a investigação; achados adicionais aumentam a confiança diagnóstica.",
+        "ref": "ATS/JRS — diretriz de diagnóstico e manejo da linfangioleiomiomatose",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5803656/",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese própria com leitura textual dirigida do acervo e confronto com referências oficiais. Nenhum enunciado ou imagem do acervo foi importado.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "ATS/JRS — diretriz de diagnóstico e manejo da linfangioleiomiomatose",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5803656/",
+        "scope": "Achados associados e papel do VEGF-D sérico na confirmação em contexto compatível."
+      },
+      {
+        "title": "ATS/JRS — diretriz de tomografia e doença pleural na linfangioleiomiomatose",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5694834/",
+        "scope": "Padrão de imagem e uso de critérios adicionais antes de concluir o diagnóstico."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Livro Estratégico — Miscelânea (Pneumologia)",
+        "url": "https://drive.google.com/file/d/1UJMsP2iXp0sLgQnvieC6A2C65y7a7FaO/view",
+        "scope": "Leitura dirigida da seção 3.5.4.2: manifestações pulmonares, tomografia e associações. O livro já foi registrado em outros recortes. Arquivo no grupo “7 Miscelânea” da coleção “Pneumologia 🫁”; não equivale à leitura integral da pasta.",
+        "driveFileId": "1UJMsP2iXp0sLgQnvieC6A2C65y7a7FaO",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}

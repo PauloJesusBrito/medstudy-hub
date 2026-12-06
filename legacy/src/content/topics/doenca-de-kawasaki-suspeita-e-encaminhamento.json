@@ -1,0 +1,135 @@
+{
+  "schemaVersion": 1,
+  "id": "doenca-de-kawasaki-suspeita-e-encaminhamento",
+  "legacyIndex": null,
+  "area": "Pediatria",
+  "specialty": "Cardiologia Pediátrica",
+  "title": "Doença de Kawasaki: suspeita e encaminhamento",
+  "subtitle": "Febre persistente, formas incompletas e avaliação das coronárias",
+  "summary": [
+    [
+      "Observe sinais em conjunto e ao longo do tempo",
+      "Em criança com febre persistente, procure conjuntivite bilateral não purulenta, alterações orais, exantema, alterações de mãos ou pés e linfonodo cervical aumentado. Os achados não precisam ocorrer simultaneamente. Com conjunto típico, a suspeita não deve esperar obrigatoriamente o quinto dia para receber avaliação."
+    ],
+    [
+      "Lembre das apresentações incompletas",
+      "Lactentes e outras crianças podem apresentar febre prolongada com poucos sinais típicos. Se não houver explicação melhor, cabe avaliação pediátrica urgente; marcadores inflamatórios e ecocardiografia podem apoiar a investigação. Um exame cardíaco inicialmente sem alteração não exclui a doença."
+    ],
+    [
+      "Encaminhe cedo para avaliar risco coronariano",
+      "A preocupação aguda é envolvimento coronariano e outras complicações cardiovasculares. Acione avaliação pediátrica e cardiológica para ecocardiografia, decisão terapêutica e seguimento. Não adie o encaminhamento apenas para aguardar descamação ou todos os achados clássicos."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Observe sinais em conjunto e ao longo do tempo",
+      "html": "<p>Em criança com febre persistente, procure conjuntivite bilateral não purulenta, alterações orais, exantema, alterações de mãos ou pés e linfonodo cervical aumentado. Os achados não precisam ocorrer simultaneamente. Com conjunto típico, a suspeita não deve esperar obrigatoriamente o quinto dia para receber avaliação.</p>"
+    },
+    {
+      "title": "Lembre das apresentações incompletas",
+      "html": "<p>Lactentes e outras crianças podem apresentar febre prolongada com poucos sinais típicos. Se não houver explicação melhor, cabe avaliação pediátrica urgente; marcadores inflamatórios e ecocardiografia podem apoiar a investigação. Um exame cardíaco inicialmente sem alteração não exclui a doença.</p>"
+    },
+    {
+      "title": "Encaminhe cedo para avaliar risco coronariano",
+      "html": "<p>A preocupação aguda é envolvimento coronariano e outras complicações cardiovasculares. Acione avaliação pediátrica e cardiológica para ecocardiografia, decisão terapêutica e seguimento. Não adie o encaminhamento apenas para aguardar descamação ou todos os achados clássicos.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "American Heart Association — atualização sobre doença de Kawasaki, 2024",
+      "url": "https://doi.org/10.1161/CIR.0000000000001295"
+    },
+    {
+      "title": "American Heart Association — pontos-chave da atualização de 2024",
+      "url": "https://professional.heart.org/en/science-news/update-on-diagnosis-and-management-of-kawasaki-disease/top-things-to-know"
+    }
+  ],
+  "case": {
+    "title": "Febre com achados mucocutâneos",
+    "presentation": "Uma criança com febre tem lábios fissurados, exantema, conjuntivite não purulenta e edema de mãos. Ainda não completou cinco dias de febre.",
+    "question": "Qual é o melhor próximo passo?",
+    "options": [
+      "Aguardar descamação obrigatoriamente",
+      "Considerar Kawasaki e encaminhar para avaliação pediátrica urgente",
+      "Excluir Kawasaki porque há quatro dias de febre",
+      "Tratar apenas a conjuntivite e não acompanhar"
+    ],
+    "answer": 1,
+    "explanation": "Com constelação típica, avaliação precoce é importante; o quinto dia não deve ser usado como barreira para encaminhar.",
+    "reference": {
+      "title": "American Heart Association — atualização sobre doença de Kawasaki, 2024",
+      "url": "https://doi.org/10.1161/CIR.0000000000001295"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "doenca-de-kawasaki-suspeita-e-encaminhamento:f001",
+      "question": "Ecocardiograma inicial normal exclui doença de Kawasaki?",
+      "answer": "Não. O diagnóstico é clínico com apoio do contexto e a avaliação coronariana pode precisar de seguimento."
+    },
+    {
+      "id": "doenca-de-kawasaki-suspeita-e-encaminhamento:f002",
+      "question": "É preciso observar todos os sinais no mesmo dia?",
+      "answer": "Não. Reconstrua a sequência dos achados e valorize manifestações já resolvidas segundo a história."
+    }
+  ],
+  "questions": [
+    {
+      "id": "doenca-de-kawasaki-suspeita-e-encaminhamento:q001",
+      "stem": "Um lactente apresenta febre há sete dias sem foco claro. A família percebeu conjuntivite sem secreção e alteração dos lábios, mas não há outras manifestações clássicas evidentes. A criança permanece sintomática após a avaliação inicial e as causas mais comuns ainda estão sendo investigadas.\n\nQual conduta é mais apropriada?",
+      "options": [
+        "Excluir Kawasaki por ausência de todos os sinais clássicos",
+        "Aguardar descamação de mãos e pés antes de encaminhar",
+        "Considerar apresentação incompleta e providenciar avaliação pediátrica urgente com investigação cardíaca conforme a equipe",
+        "Solicitar ecocardiografia eletiva em alguns meses como único passo"
+      ],
+      "answer": 2,
+      "explanation": "Febre persistente com sinais compatíveis justifica considerar Kawasaki incompleta e organizar avaliação especializada precoce, sem deixar de pesquisar diagnósticos concorrentes.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Um lactente apresenta febre há sete dias sem foco claro. A família percebeu conjuntivite sem secreção e alteração dos lábios, mas não há outras manifestações clássicas evidentes. A criança permanece sintomática após a avaliação inicial e as causas mais comuns ainda estão sendo investigadas.\n\nQual conduta é mais apropriada?",
+        "options": [
+          "Excluir Kawasaki por ausência de todos os sinais clássicos",
+          "Aguardar descamação de mãos e pés antes de encaminhar",
+          "Considerar apresentação incompleta e providenciar avaliação pediátrica urgente com investigação cardíaca conforme a equipe",
+          "Solicitar ecocardiografia eletiva em alguns meses como único passo"
+        ],
+        "answer": 2,
+        "why": [
+          "Apresentações incompletas ocorrem, especialmente em lactentes, e a ausência de todos os sinais não permite excluir a doença com febre persistente inexplicada.",
+          "Descamação pode não estar presente nessa fase e aguardar seu surgimento pode atrasar a abordagem de uma condição com risco de lesão coronariana.",
+          "Febre persistente com sinais compatíveis justifica considerar Kawasaki incompleta e organizar avaliação especializada precoce, sem deixar de pesquisar diagnósticos concorrentes.",
+          "A avaliação coronariana integra a fase aguda da investigação, e adiar por meses não responde ao risco de complicação nesse quadro."
+        ],
+        "key": "Em lactentes, o padrão incompleto pede mais atenção, não menos.",
+        "ref": "American Heart Association — atualização sobre doença de Kawasaki, 2024",
+        "url": "https://doi.org/10.1161/CIR.0000000000001295",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "O grupo contém somente mídia sem equivalente textual verificado; a síntese usa diretrizes públicas e não atribui leitura ao grupo.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": false,
+    "externalReview": [
+      {
+        "title": "American Heart Association — atualização sobre doença de Kawasaki, 2024",
+        "url": "https://doi.org/10.1161/CIR.0000000000001295",
+        "scope": "Reconhecimento clínico, formas incompletas e avaliação cardíaca precoce."
+      },
+      {
+        "title": "American Heart Association — pontos-chave da atualização de 2024",
+        "url": "https://professional.heart.org/en/science-news/update-on-diagnosis-and-management-of-kawasaki-disease/top-things-to-know",
+        "scope": "Relevância da identificação precoce e da estratificação coronariana."
+      }
+    ],
+    "sourceCoverage": []
+  }
+}
