@@ -1,0 +1,126 @@
+{
+  "schemaVersion": 1,
+  "id": "corpo-estranho-esofagico-adulto-triagem",
+  "legacyIndex": null,
+  "area": "Urgência e Emergência",
+  "specialty": "Emergências Digestivas",
+  "title": "Corpo estranho esofágico no adulto: triagem de urgência",
+  "subtitle": "Obstrução completa, sinais de perfuração e encaminhamento para endoscopia",
+  "summary": [
+    [
+      "Primeiro: respiração e manejo de secreções",
+      "Diferencie engasgo com obstrução de via aérea de um quadro de impactação esofágica. Incapacidade de engolir a própria saliva depois de deglutir alimento sugere obstrução esofágica completa e maior risco de aspiração. Dispneia intensa, estridor ou deterioração exigem resposta imediata de via aérea em paralelo à avaliação."
+    ],
+    [
+      "A urgência depende da localização e do objeto",
+      "Obstrução esofágica completa, bateria no esôfago e objeto pontiagudo no esôfago exigem endoscopia em caráter emergencial. A ESGE recomenda preferencialmente até duas horas, no máximo seis nessas situações. Não ofereça líquidos para testar passagem quando há sinais de obstrução completa; medidas farmacológicas não devem adiar a endoscopia."
+    ],
+    [
+      "Imagem seletiva, sem atrasar o encaminhamento",
+      "Radiografia pode ajudar quando o objeto é radiopaco ou desconhecido. Tomografia é indicada na suspeita de perfuração ou outra complicação que possa exigir cirurgia. Na impactação alimentar, após liberar a obstrução, investigue a causa subjacente, especialmente se houver disfagia prévia ou episódios repetidos."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Primeiro: respiração e manejo de secreções",
+      "html": "<p>Diferencie engasgo com obstrução de via aérea de um quadro de impactação esofágica. Incapacidade de engolir a própria saliva depois de deglutir alimento sugere obstrução esofágica completa e maior risco de aspiração. Dispneia intensa, estridor ou deterioração exigem resposta imediata de via aérea em paralelo à avaliação.</p>"
+    },
+    {
+      "title": "A urgência depende da localização e do objeto",
+      "html": "<p>Obstrução esofágica completa, bateria no esôfago e objeto pontiagudo no esôfago exigem endoscopia em caráter emergencial. A ESGE recomenda preferencialmente até duas horas, no máximo seis nessas situações. Não ofereça líquidos para testar passagem quando há sinais de obstrução completa; medidas farmacológicas não devem adiar a endoscopia.</p>"
+    },
+    {
+      "title": "Imagem seletiva, sem atrasar o encaminhamento",
+      "html": "<p>Radiografia pode ajudar quando o objeto é radiopaco ou desconhecido. Tomografia é indicada na suspeita de perfuração ou outra complicação que possa exigir cirurgia. Na impactação alimentar, após liberar a obstrução, investigue a causa subjacente, especialmente se houver disfagia prévia ou episódios repetidos.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "ESGE — remoção de corpos estranhos do trato gastrointestinal alto em adultos",
+      "url": "https://doi.org/10.1055/s-0042-100456"
+    }
+  ],
+  "case": {
+    "title": "Saliva que não passa após engolir alimento",
+    "presentation": "Adulto chega com salivação e disfagia abrupta após refeição. Respira espontaneamente, mas não consegue deglutir a própria saliva.",
+    "question": "Qual a prioridade?",
+    "options": [
+      "Avaliar via aérea e acionar endoscopia emergencial",
+      "Dar água e aguardar em casa",
+      "Agendar endoscopia eletiva",
+      "Aguardar retorno da deglutição antes de encaminhar"
+    ],
+    "answer": 0,
+    "explanation": "A incapacidade de engolir saliva sugere obstrução completa e risco de aspiração, justificando avaliação e endoscopia em caráter emergencial.",
+    "reference": {
+      "title": "ESGE — remoção de corpos estranhos do trato gastrointestinal alto em adultos",
+      "url": "https://doi.org/10.1055/s-0042-100456"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "corpo-estranho-esofagico-adulto-triagem:f001",
+      "question": "Incapacidade de deglutir a própria saliva após uma refeição sugere o quê?",
+      "answer": "Obstrução esofágica completa, em quadro compatível com impactação, com necessidade de avaliação urgente e proteção da via aérea conforme o risco."
+    },
+    {
+      "id": "corpo-estranho-esofagico-adulto-triagem:f002",
+      "question": "Qual exame pode ajudar se houver indícios de perfuração?",
+      "answer": "Tomografia, junto com avaliação especializada urgente, para identificar lesão e complicações."
+    }
+  ],
+  "questions": [
+    {
+      "id": "corpo-estranho-esofagico-adulto-triagem:q001",
+      "stem": "Um homem de 52 anos refere que um fragmento de alimento parou no peito durante o jantar. Chega ao serviço expelindo saliva continuamente, sem estridor e com ventilação espontânea. Conta episódios leves de disfagia com sólidos nos meses anteriores.\n\nQual conduta respeita a prioridade do quadro?",
+      "options": [
+        "Prescrever tratamento para refluxo e marcar retorno",
+        "Fazer teste com líquido por via oral antes de encaminhar",
+        "Organizar avaliação da via aérea e endoscopia emergencial e, depois, investigar a disfagia prévia",
+        "Aguardar um dia pela passagem espontânea antes de envolver a endoscopia"
+      ],
+      "answer": 2,
+      "explanation": "O manejo imediato resolve o risco atual, e a história de disfagia prévia orienta a investigação de doença esofágica após a desobstrução.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Um homem de 52 anos refere que um fragmento de alimento parou no peito durante o jantar. Chega ao serviço expelindo saliva continuamente, sem estridor e com ventilação espontânea. Conta episódios leves de disfagia com sólidos nos meses anteriores.\n\nQual conduta respeita a prioridade do quadro?",
+        "options": [
+          "Prescrever tratamento para refluxo e marcar retorno",
+          "Fazer teste com líquido por via oral antes de encaminhar",
+          "Organizar avaliação da via aérea e endoscopia emergencial e, depois, investigar a disfagia prévia",
+          "Aguardar um dia pela passagem espontânea antes de envolver a endoscopia"
+        ],
+        "answer": 2,
+        "why": [
+          "Tratar refluxo não resolve uma possível obstrução completa e pode atrasar a retirada do bolo alimentar e a avaliação da via aérea.",
+          "Incapacidade de manejar a saliva já indica risco; acrescentar líquido não esclarece a prioridade e pode aumentar a chance de aspiração.",
+          "O manejo imediato resolve o risco atual, e a história de disfagia prévia orienta a investigação de doença esofágica após a desobstrução.",
+          "O quadro não é adequado para observação prolongada porque há sinais de obstrução completa, mesmo sem desconforto respiratório evidente no momento."
+        ],
+        "key": "Trate primeiro o bloqueio e a segurança da via aérea; investigue depois a causa que predispôs à impactação.",
+        "ref": "ESGE — remoção de corpos estranhos do trato gastrointestinal alto em adultos",
+        "url": "https://doi.org/10.1055/s-0042-100456",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Os slides localizados não foram utilizados; cobertura textual do grupo não é creditada.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": false,
+    "externalReview": [
+      {
+        "title": "ESGE — remoção de corpos estranhos do trato gastrointestinal alto em adultos",
+        "url": "https://doi.org/10.1055/s-0042-100456",
+        "scope": "Classificação de urgência endoscópica, papel da imagem e investigação pós-impactação."
+      }
+    ],
+    "sourceCoverage": []
+  }
+}

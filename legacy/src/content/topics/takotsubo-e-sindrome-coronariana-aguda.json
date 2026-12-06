@@ -1,0 +1,156 @@
+{
+  "schemaVersion": 1,
+  "id": "takotsubo-e-sindrome-coronariana-aguda",
+  "legacyIndex": null,
+  "area": "Clínica Médica",
+  "specialty": "Cardiologia",
+  "title": "Síndrome de Takotsubo: suspeita sem atrasar a avaliação coronariana",
+  "subtitle": "Diagnóstico diferencial da dor aguda, imagem e recuperação ventricular",
+  "summary": [
+    [
+      "Suspeite sem ancorar no gatilho",
+      "Takotsubo é uma síndrome de disfunção ventricular regional geralmente transitória. Dor torácica, dispneia, alterações no ECG e aumento de troponina podem mimetizar infarto. Gatilho emocional ou físico pode existir, mas não é obrigatório e, quando presente, não distingue a síndrome de uma oclusão coronariana."
+    ],
+    [
+      "A conduta inicial é guiada pela emergência",
+      "Dor isquêmica e supradesnivelamento persistente compatível com infarto demandam ativação do fluxo de síndrome coronariana aguda e avaliação coronariana urgente. O ecocardiograma complementa a avaliação da função e das complicações. Uma alteração contrátil que não obedece a um único território pode apoiar Takotsubo, mas não exclui infarto por si só."
+    ],
+    [
+      "Confirme integrando coronárias, miocárdio e evolução",
+      "Doença coronária pode coexistir. Na interpretação, pergunte se uma lesão coronariana explica o padrão contrátil. Quando persistir dúvida, ressonância cardíaca pode ajudar a distinguir infarto ou miocardite. A recuperação contrátil no seguimento apoia a hipótese, mas não justifica alta precoce sem avaliar complicações da fase aguda."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Suspeite sem ancorar no gatilho",
+      "html": "<p>Takotsubo é uma síndrome de disfunção ventricular regional geralmente transitória. Dor torácica, dispneia, alterações no ECG e aumento de troponina podem mimetizar infarto. Gatilho emocional ou físico pode existir, mas não é obrigatório e, quando presente, não distingue a síndrome de uma oclusão coronariana.</p>"
+    },
+    {
+      "title": "A conduta inicial é guiada pela emergência",
+      "html": "<p>Dor isquêmica e supradesnivelamento persistente compatível com infarto demandam ativação do fluxo de síndrome coronariana aguda e avaliação coronariana urgente. O ecocardiograma complementa a avaliação da função e das complicações. Uma alteração contrátil que não obedece a um único território pode apoiar Takotsubo, mas não exclui infarto por si só.</p>"
+    },
+    {
+      "title": "Confirme integrando coronárias, miocárdio e evolução",
+      "html": "<p>Doença coronária pode coexistir. Na interpretação, pergunte se uma lesão coronariana explica o padrão contrátil. Quando persistir dúvida, ressonância cardíaca pode ajudar a distinguir infarto ou miocardite. A recuperação contrátil no seguimento apoia a hipótese, mas não justifica alta precoce sem avaliar complicações da fase aguda.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "Consenso internacional de especialistas sobre Takotsubo — diagnóstico e desafios terapêuticos, 2024",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11589216/"
+    },
+    {
+      "title": "ESC e associações — emergências cardíacas em mulheres",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11020263/"
+    },
+    {
+      "title": "Consenso internacional — critérios diagnósticos de Takotsubo",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5991216/"
+    },
+    {
+      "title": "Livro Estratégico — Cardiomiopatias",
+      "url": "https://drive.google.com/file/d/14QWUGL5tWwtVBbrKoxAHVpkD9qZ-TeLB/view"
+    }
+  ],
+  "case": {
+    "title": "Estresse não substitui protocolo coronariano",
+    "presentation": "Mulher pós-menopausa tem dor opressiva aguda após uma notícia difícil. O ECG mostra supradesnivelamento persistente de ST.",
+    "question": "Qual é a atitude inicial?",
+    "options": [
+      "Esperar a troponina normalizar",
+      "Classificar como crise de ansiedade",
+      "Acionar o fluxo de síndrome coronariana aguda e avaliação coronariana urgente",
+      "Solicitar apenas controle ambulatorial por ecocardiograma"
+    ],
+    "answer": 2,
+    "explanation": "O gatilho emocional não permite excluir oclusão coronariana; a avaliação não deve ser atrasada por suspeita de Takotsubo.",
+    "reference": {
+      "title": "Consenso internacional de especialistas sobre Takotsubo — diagnóstico e desafios terapêuticos, 2024",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11589216/"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "takotsubo-e-sindrome-coronariana-aguda:f001",
+      "question": "A ausência de gatilho emocional exclui Takotsubo?",
+      "answer": "Não. Pode haver gatilho físico, emocional ou nenhum fator precipitante identificado."
+    },
+    {
+      "id": "takotsubo-e-sindrome-coronariana-aguda:f002",
+      "question": "Doença coronária coexistente exclui Takotsubo?",
+      "answer": "Não. Avalie se a doença coronária explica o padrão de disfunção ventricular."
+    }
+  ],
+  "questions": [
+    {
+      "id": "takotsubo-e-sindrome-coronariana-aguda:q001",
+      "stem": "Uma paciente de 67 anos é investigada por dor torácica, alterações eletrocardiográficas e aumento de troponina. O ecocardiograma mostra alteração contrátil em regiões que atravessam territórios coronarianos, e a angiografia não identifica lesão que explique esse padrão.\n\nQual é a melhor interpretação?",
+      "options": [
+        "Excluir qualquer doença cardíaca e dar alta imediata",
+        "Confirmar miocardite apenas pela elevação da troponina",
+        "Atribuir o quadro à existência obrigatória de um gatilho emocional",
+        "Considerar Takotsubo e integrar imagem, diagnósticos concorrentes e recuperação ventricular no seguimento"
+      ],
+      "answer": 3,
+      "explanation": "O padrão apoia Takotsubo, mas pede integração com exames adicionais conforme a dúvida clínica e documentação da recuperação ventricular no seguimento.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Uma paciente de 67 anos é investigada por dor torácica, alterações eletrocardiográficas e aumento de troponina. O ecocardiograma mostra alteração contrátil em regiões que atravessam territórios coronarianos, e a angiografia não identifica lesão que explique esse padrão.\n\nQual é a melhor interpretação?",
+        "options": [
+          "Excluir qualquer doença cardíaca e dar alta imediata",
+          "Confirmar miocardite apenas pela elevação da troponina",
+          "Atribuir o quadro à existência obrigatória de um gatilho emocional",
+          "Considerar Takotsubo e integrar imagem, diagnósticos concorrentes e recuperação ventricular no seguimento"
+        ],
+        "answer": 3,
+        "why": [
+          "A angiografia sem lesão explicativa não transforma elevação de troponina e disfunção ventricular em achados benignos que dispensam investigação e monitorização.",
+          "Troponina elevada sinaliza lesão miocárdica, mas não define miocardite, cuja investigação depende do quadro clínico e de imagem apropriada.",
+          "Gatilho emocional não é requisito diagnóstico; sua presença ou ausência não substitui a avaliação anatômica, funcional e temporal dos achados cardíacos.",
+          "O padrão apoia Takotsubo, mas pede integração com exames adicionais conforme a dúvida clínica e documentação da recuperação ventricular no seguimento."
+        ],
+        "key": "A hipótese ganha força quando anatomia coronariana, imagem ventricular e evolução clínica contam a mesma história.",
+        "ref": "Consenso internacional de especialistas sobre Takotsubo — diagnóstico e desafios terapêuticos, 2024",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11589216/",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese própria com leitura textual dirigida do acervo e confronto com referências oficiais. Nenhum enunciado ou imagem do acervo foi importado.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "Consenso internacional de especialistas sobre Takotsubo — diagnóstico e desafios terapêuticos, 2024",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11589216/",
+        "scope": "Diagnóstico diferencial e investigação de apresentações com e sem supradesnivelamento."
+      },
+      {
+        "title": "ESC e associações — emergências cardíacas em mulheres",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11020263/",
+        "scope": "Apresentação aguda, complicações e necessidade de avaliação urgente."
+      },
+      {
+        "title": "Consenso internacional — critérios diagnósticos de Takotsubo",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5991216/",
+        "scope": "Variações anatômicas do padrão de disfunção e coexistência com coronariopatia."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Livro Estratégico — Cardiomiopatias",
+        "url": "https://drive.google.com/file/d/14QWUGL5tWwtVBbrKoxAHVpkD9qZ-TeLB/view",
+        "scope": "Leitura dirigida à seção de cardiomiopatia por estresse: apresentação semelhante à síndrome coronariana aguda e padrão ventricular típico. Arquivo no grupo “20 - Cardiomiopatias” da coleção “Cardiologia - Extensivo”; não equivale à leitura integral da pasta.",
+        "driveFileId": "14QWUGL5tWwtVBbrKoxAHVpkD9qZ-TeLB",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}

@@ -1,0 +1,147 @@
+{
+  "schemaVersion": 1,
+  "id": "silicose-trajetoria-ocupacional-e-vigilancia",
+  "legacyIndex": null,
+  "area": "Clínica Médica",
+  "specialty": "Pneumologia",
+  "title": "Silicose: história ocupacional e avaliação inicial",
+  "subtitle": "Exposição à sílica, investigação de imagem e articulação com vigilância",
+  "summary": [
+    [
+      "Reconstrua tarefas e exposição",
+      "A silicose decorre da inalação de sílica cristalina respirável. Mais do que anotar o nome da ocupação, pergunte o que a pessoa corta, perfura, tritura ou lixa, quanto tempo faz isso e como o ambiente controla poeira. Registre também vínculos antigos, porque exposição passada pode continuar clinicamente relevante."
+    ],
+    [
+      "Integre sintomas, imagem e causas concorrentes",
+      "A apresentação varia com intensidade e duração da exposição. Tosse e dispneia não são específicas; radiografia de tórax é usada na avaliação inicial conforme a orientação de vigilância. Tomografia pode complementar o exame quando há discordância ou suspeita persistente. Considere tuberculose no diferencial e nos sintomas novos, sobretudo febre, emagrecimento ou sudorese noturna."
+    ],
+    [
+      "O caso individual também informa prevenção",
+      "A prevenção de nova exposição e a avaliação ocupacional são parte do cuidado. Conforme a situação, acione a rede de saúde do trabalhador e os fluxos aplicáveis de vigilância e notificação. A associação com o trabalho exige investigar a história e o ambiente; não deve ser inferida só de um título de cargo ou de um laudo isolado."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Reconstrua tarefas e exposição",
+      "html": "<p>A silicose decorre da inalação de sílica cristalina respirável. Mais do que anotar o nome da ocupação, pergunte o que a pessoa corta, perfura, tritura ou lixa, quanto tempo faz isso e como o ambiente controla poeira. Registre também vínculos antigos, porque exposição passada pode continuar clinicamente relevante.</p>"
+    },
+    {
+      "title": "Integre sintomas, imagem e causas concorrentes",
+      "html": "<p>A apresentação varia com intensidade e duração da exposição. Tosse e dispneia não são específicas; radiografia de tórax é usada na avaliação inicial conforme a orientação de vigilância. Tomografia pode complementar o exame quando há discordância ou suspeita persistente. Considere tuberculose no diferencial e nos sintomas novos, sobretudo febre, emagrecimento ou sudorese noturna.</p>"
+    },
+    {
+      "title": "O caso individual também informa prevenção",
+      "html": "<p>A prevenção de nova exposição e a avaliação ocupacional são parte do cuidado. Conforme a situação, acione a rede de saúde do trabalhador e os fluxos aplicáveis de vigilância e notificação. A associação com o trabalho exige investigar a história e o ambiente; não deve ser inferida só de um título de cargo ou de um laudo isolado.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "Ministério da Saúde — Guia de Vigilância em Saúde, volume 3, 6ª edição revisada",
+      "url": "https://bvsms.saude.gov.br/bvs/publicacoes/guia_vigilancia_saude_6edrev_v3.pdf"
+    },
+    {
+      "title": "Ministério da Saúde — pneumoconioses relacionadas ao trabalho",
+      "url": "https://www.gov.br/saude/pt-br/composicao/svsa/saude-do-trabalhador/vigilancia-em-saude-do-trabalhador-vigisat/doencas-e-agravos-relacionados-ao-trabalho/pneumoconioses"
+    },
+    {
+      "title": "Livro Estratégico — Miscelânea (Pneumologia)",
+      "url": "https://drive.google.com/file/d/1UJMsP2iXp0sLgQnvieC6A2C65y7a7FaO/view"
+    }
+  ],
+  "case": {
+    "title": "A informação que falta no histórico",
+    "presentation": "Uma pessoa com tosse de longa data registra apenas “auxiliar” como ocupação, mas trabalhou em várias marmorarias.",
+    "question": "Qual pergunta ajuda a avaliar exposição relevante?",
+    "options": [
+      "Qual era a marca do uniforme?",
+      "Que materiais eram cortados ou lixados, com que frequência e como se controlava a poeira?",
+      "Quantos colegas trabalhavam sem tosse?",
+      "O trabalho era diurno?"
+    ],
+    "answer": 1,
+    "explanation": "A descrição das tarefas, do material e do controle de poeira é mais informativa para caracterizar exposição do que o cargo genérico.",
+    "reference": {
+      "title": "Ministério da Saúde — Guia de Vigilância em Saúde, volume 3, 6ª edição revisada",
+      "url": "https://bvsms.saude.gov.br/bvs/publicacoes/guia_vigilancia_saude_6edrev_v3.pdf"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "silicose-trajetoria-ocupacional-e-vigilancia:f001",
+      "question": "O afastamento da ocupação torna a exposição passada irrelevante?",
+      "answer": "Não. A anamnese deve reconstruir exposições atuais e anteriores, com tarefas, duração e controles de poeira."
+    },
+    {
+      "id": "silicose-trajetoria-ocupacional-e-vigilancia:f002",
+      "question": "Quais sintomas novos em pessoa com exposição à sílica motivam atenção ao diferencial de tuberculose?",
+      "answer": "Febre, emagrecimento, sudorese noturna e piora respiratória, avaliados no contexto clínico."
+    }
+  ],
+  "questions": [
+    {
+      "id": "silicose-trajetoria-ocupacional-e-vigilancia:q001",
+      "stem": "Um homem de 51 anos com dispneia aos esforços diz que trabalhou por anos com acabamento de bancadas, inclusive lixamento frequente com muita poeira visível. Mudou de profissão há quatro anos. Não tem diagnóstico e não sabe quais equipamentos de controle eram usados.\n\nQual é o próximo passo mais apropriado?",
+      "options": [
+        "Excluir doença ocupacional porque a exposição terminou",
+        "Confirmar silicose apenas pela profissão anterior",
+        "Detalhar tarefas e materiais, avaliar a clínica e a radiografia e encaminhar conforme os achados",
+        "Prescrever sintomático e evitar investigar o contexto de trabalho"
+      ],
+      "answer": 2,
+      "explanation": "Uma história de trabalho detalhada, combinada com avaliação clínica e imagem, permite orientar a investigação e o encaminhamento na rede de saúde.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Um homem de 51 anos com dispneia aos esforços diz que trabalhou por anos com acabamento de bancadas, inclusive lixamento frequente com muita poeira visível. Mudou de profissão há quatro anos. Não tem diagnóstico e não sabe quais equipamentos de controle eram usados.\n\nQual é o próximo passo mais apropriado?",
+        "options": [
+          "Excluir doença ocupacional porque a exposição terminou",
+          "Confirmar silicose apenas pela profissão anterior",
+          "Detalhar tarefas e materiais, avaliar a clínica e a radiografia e encaminhar conforme os achados",
+          "Prescrever sintomático e evitar investigar o contexto de trabalho"
+        ],
+        "answer": 2,
+        "why": [
+          "Encerrar a avaliação pela troca de profissão ignora que doenças relacionadas a poeiras podem se manifestar após exposições acumuladas no passado.",
+          "A exposição plausível orienta a investigação, mas não prova silicose sem correlação clínica, ocupacional e radiológica e análise de diagnósticos concorrentes.",
+          "Uma história de trabalho detalhada, combinada com avaliação clínica e imagem, permite orientar a investigação e o encaminhamento na rede de saúde.",
+          "O tratamento puramente sintomático não esclarece o diagnóstico nem informa se ainda há necessidade de prevenção e vigilância no ambiente de trabalho."
+        ],
+        "key": "Pergunte sobre tarefas, materiais e poeira, não apenas sobre a profissão registrada.",
+        "ref": "Ministério da Saúde — Guia de Vigilância em Saúde, volume 3, 6ª edição revisada",
+        "url": "https://bvsms.saude.gov.br/bvs/publicacoes/guia_vigilancia_saude_6edrev_v3.pdf",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese própria com leitura textual dirigida do acervo e confronto com referências oficiais. Nenhum enunciado ou imagem do acervo foi importado.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "Ministério da Saúde — Guia de Vigilância em Saúde, volume 3, 6ª edição revisada",
+        "url": "https://bvsms.saude.gov.br/bvs/publicacoes/guia_vigilancia_saude_6edrev_v3.pdf",
+        "scope": "Capítulo de pneumoconioses: história ocupacional, investigação e vigilância."
+      },
+      {
+        "title": "Ministério da Saúde — pneumoconioses relacionadas ao trabalho",
+        "url": "https://www.gov.br/saude/pt-br/composicao/svsa/saude-do-trabalhador/vigilancia-em-saude-do-trabalhador-vigisat/doencas-e-agravos-relacionados-ao-trabalho/pneumoconioses",
+        "scope": "Definição de pneumoconioses e contexto de saúde do trabalhador no SUS."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Livro Estratégico — Miscelânea (Pneumologia)",
+        "url": "https://drive.google.com/file/d/1UJMsP2iXp0sLgQnvieC6A2C65y7a7FaO/view",
+        "scope": "Nova leitura dirigida da seção 3.7.1.1 sobre apresentações da silicose; é o mesmo livro já vinculado à pneumonite de hipersensibilidade, não um arquivo novo. Arquivo no grupo “7 Miscelânea” da coleção “Pneumologia 🫁”; não equivale à leitura integral da pasta.",
+        "driveFileId": "1UJMsP2iXp0sLgQnvieC6A2C65y7a7FaO",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}
