@@ -1,0 +1,147 @@
+{
+  "schemaVersion": 1,
+  "id": "disfonia-no-adulto-avaliacao-laringea",
+  "legacyIndex": null,
+  "area": "Clínica Médica",
+  "specialty": "Otorrinolaringologia",
+  "title": "Disfonia no adulto: quando visualizar a laringe",
+  "subtitle": "Sinais de alerta, duração dos sintomas e investigação dirigida",
+  "summary": [
+    [
+      "Diferencie sintoma e causa",
+      "Disfonia é alteração na qualidade, intensidade, altura ou esforço vocal. O sintoma pode ocorrer após sobrecarga vocal e também por lesão estrutural ou imobilidade de prega vocal. Registre início, evolução, impacto funcional, tabagismo, cirurgia recente de cabeça, pescoço ou tórax, intubação e intensidade dos sintomas respiratórios."
+    ],
+    [
+      "Quando antecipar a avaliação",
+      "Estridor ou sofrimento respiratório exigem avaliação imediata da via aérea. Massa cervical, tabagismo ou outros indícios de uma causa grave justificam avaliação laríngea agilizada, independentemente da duração. Sem alerta, faça ou encaminhe para laringoscopia se não houver melhora ou resolução em até quatro semanas."
+    ],
+    [
+      "Evite tratamento que adia a visualização",
+      "Sem visualização da laringe, não atribua disfonia isolada ao refluxo com base apenas nos sintomas nem inicie rotineiramente antibiótico ou corticosteroide para disfonia. Na queixa vocal primária, tomografia e ressonância não devem preceder rotineiramente a laringoscopia. Documente seus achados antes de encaminhar para terapia vocal."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Diferencie sintoma e causa",
+      "html": "<p>Disfonia é alteração na qualidade, intensidade, altura ou esforço vocal. O sintoma pode ocorrer após sobrecarga vocal e também por lesão estrutural ou imobilidade de prega vocal. Registre início, evolução, impacto funcional, tabagismo, cirurgia recente de cabeça, pescoço ou tórax, intubação e intensidade dos sintomas respiratórios.</p>"
+    },
+    {
+      "title": "Quando antecipar a avaliação",
+      "html": "<p>Estridor ou sofrimento respiratório exigem avaliação imediata da via aérea. Massa cervical, tabagismo ou outros indícios de uma causa grave justificam avaliação laríngea agilizada, independentemente da duração. Sem alerta, faça ou encaminhe para laringoscopia se não houver melhora ou resolução em até quatro semanas.</p>"
+    },
+    {
+      "title": "Evite tratamento que adia a visualização",
+      "html": "<p>Sem visualização da laringe, não atribua disfonia isolada ao refluxo com base apenas nos sintomas nem inicie rotineiramente antibiótico ou corticosteroide para disfonia. Na queixa vocal primária, tomografia e ressonância não devem preceder rotineiramente a laringoscopia. Documente seus achados antes de encaminhar para terapia vocal.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "AAO-HNSF — diretriz de disfonia, resumo executivo",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29494316/"
+    },
+    {
+      "title": "AAO-HNSF — avaliação laríngea na disfonia, medida 2026",
+      "url": "https://www.entnet.org/resource/aao37-dysphonia-laryngeal-examination-2026/"
+    },
+    {
+      "title": "Livro Estratégico — Laringologia, Apneia do Sono na Infância e Síndrome do Respirador Oral",
+      "url": "https://drive.google.com/file/d/1RbM9DQ2H2nF8r1GEjt3F2EI7kIiLzKJp/view"
+    }
+  ],
+  "case": {
+    "title": "Rouquidão de curta duração com massa cervical",
+    "presentation": "Adulto tabagista apresenta alteração vocal há 12 dias e massa cervical persistente, sem sinais de obstrução respiratória.",
+    "question": "Qual é o próximo passo?",
+    "options": [
+      "Aguardar quatro semanas em todos os casos",
+      "Iniciar antiácido e postergar encaminhamento",
+      "Agilizar avaliação com visualização laríngea",
+      "Indicar fonoterapia antes de investigar"
+    ],
+    "answer": 2,
+    "explanation": "Suspeita de causa grave exige avaliação laríngea precoce; quatro semanas não é prazo mínimo.",
+    "reference": {
+      "title": "AAO-HNSF — diretriz de disfonia, resumo executivo",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29494316/"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "disfonia-no-adulto-avaliacao-laringea:f001",
+      "question": "Quando indicar laringoscopia na disfonia sem sinais de alerta que não melhora?",
+      "answer": "Se não melhorar ou resolver em quatro semanas, faça ou encaminhe para avaliação laríngea."
+    },
+    {
+      "id": "disfonia-no-adulto-avaliacao-laringea:f002",
+      "question": "Deve-se iniciar terapia vocal sem visualizar a laringe?",
+      "answer": "Não. O exame laríngeo deve preceder a terapia vocal, com comunicação do resultado ao profissional que fará o tratamento."
+    }
+  ],
+  "questions": [
+    {
+      "id": "disfonia-no-adulto-avaliacao-laringea:q001",
+      "stem": "Uma mulher de 39 anos procura a UBS por voz áspera há cinco semanas, iniciada após um quadro respiratório. Não houve melhora nas últimas semanas. Não apresenta estridor, falta de ar, massa cervical ou uso de tabaco.\n\nQual é a próxima etapa mais apropriada?",
+      "options": [
+        "Prescrever antibiótico de rotina",
+        "Solicitar ressonância de pescoço como primeiro exame da disfonia isolada",
+        "Esperar três meses antes de considerar avaliação",
+        "Encaminhar para laringoscopia"
+      ],
+      "answer": 3,
+      "explanation": "Sem melhora após cinco semanas, o próximo passo é avaliar a laringe diretamente para esclarecer a causa e orientar a conduta.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Uma mulher de 39 anos procura a UBS por voz áspera há cinco semanas, iniciada após um quadro respiratório. Não houve melhora nas últimas semanas. Não apresenta estridor, falta de ar, massa cervical ou uso de tabaco.\n\nQual é a próxima etapa mais apropriada?",
+        "options": [
+          "Prescrever antibiótico de rotina",
+          "Solicitar ressonância de pescoço como primeiro exame da disfonia isolada",
+          "Esperar três meses antes de considerar avaliação",
+          "Encaminhar para laringoscopia"
+        ],
+        "answer": 3,
+        "why": [
+          "A persistência após um quadro respiratório não confirma infecção bacteriana; antibiótico de rotina não é recomendado para queixa isolada de disfonia.",
+          "Na queixa vocal primária, visualizar a laringe costuma vir antes da imagem seccional, que pode ser indicada conforme o resultado da avaliação.",
+          "Mesmo sem fatores de alerta, a falta de melhora em quatro semanas é motivo para avaliar a laringe em vez de prolongar a observação.",
+          "Sem melhora após cinco semanas, o próximo passo é avaliar a laringe diretamente para esclarecer a causa e orientar a conduta."
+        ],
+        "key": "Quatro semanas sem melhora indicam visualização; sinais de alerta podem tornar a avaliação necessária antes disso.",
+        "ref": "AAO-HNSF — diretriz de disfonia, resumo executivo",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/29494316/",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese própria com leitura textual dirigida do acervo e confronto com referências oficiais. Nenhum enunciado ou imagem do acervo foi importado.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "AAO-HNSF — diretriz de disfonia, resumo executivo",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/29494316/",
+        "scope": "Indicações de laringoscopia, fatores de escalonamento e intervenções empíricas a evitar."
+      },
+      {
+        "title": "AAO-HNSF — avaliação laríngea na disfonia, medida 2026",
+        "url": "https://www.entnet.org/resource/aao37-dysphonia-laryngeal-examination-2026/",
+        "scope": "Aplicação do prazo de avaliação laríngea para disfonia não resolvida."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Livro Estratégico — Laringologia, Apneia do Sono na Infância e Síndrome do Respirador Oral",
+        "url": "https://drive.google.com/file/d/1RbM9DQ2H2nF8r1GEjt3F2EI7kIiLzKJp/view",
+        "scope": "Leitura dirigida da seção 1.3 para definição de disfonia e diagnósticos diferenciais; urgência e prazo conferidos na diretriz. Arquivo no grupo “5 - Cirurgia de Cabeça e Pescoço - Laringologia, Apneia do Sono e SRO” da coleção “Otorrinolaringologia e Cirurgia de Cabeça e Pescoço 👂”; não equivale à leitura integral da pasta.",
+        "driveFileId": "1RbM9DQ2H2nF8r1GEjt3F2EI7kIiLzKJp",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}

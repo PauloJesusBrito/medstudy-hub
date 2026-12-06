@@ -1,0 +1,147 @@
+{
+  "schemaVersion": 1,
+  "id": "nefrite-intersticial-aguda-induzida-por-farmacos",
+  "legacyIndex": null,
+  "area": "Clínica Médica",
+  "specialty": "Nefrologia",
+  "title": "Nefrite intersticial aguda associada a medicamentos",
+  "subtitle": "Revisão de exposições, interpretação da urina e avaliação nefrológica",
+  "summary": [
+    [
+      "Reconstrua a história da lesão renal",
+      "Na elevação recente da creatinina, revise hidratação, perfusão, possibilidade de obstrução e medicamentos iniciados ou modificados nas semanas anteriores. Inclua medicamentos sem prescrição. Antibióticos betalactâmicos, anti-inflamatórios não esteroides e inibidores da bomba de prótons estão entre os possíveis desencadeantes de nefrite intersticial aguda."
+    ],
+    [
+      "Não espere a tríade para suspeitar",
+      "Febre, exantema e eosinofilia podem ocorrer, mas a tríade é incomum. Piúria, hematúria discreta ou proteinúria podem ajudar a orientar o diferencial, sem ser diagnósticas. Eosinófilos urinários não são suficientemente confiáveis para confirmar ou afastar nefrite intersticial, e piúria também exige considerar infecção."
+    ],
+    [
+      "Interrompa exposições suspeitas com segurança",
+      "Em avaliação clínica, retire o medicamento suspeito quando possível e planeje substituição se a indicação original ainda exigir tratamento. Acompanhe creatinina, diurese e complicações da lesão renal. Procure avaliação nefrológica precoce em deterioração, persistência ou diagnóstico incerto; biópsia pode esclarecer a causa e orientar decisão sobre imunossupressão, que não é automática."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Reconstrua a história da lesão renal",
+      "html": "<p>Na elevação recente da creatinina, revise hidratação, perfusão, possibilidade de obstrução e medicamentos iniciados ou modificados nas semanas anteriores. Inclua medicamentos sem prescrição. Antibióticos betalactâmicos, anti-inflamatórios não esteroides e inibidores da bomba de prótons estão entre os possíveis desencadeantes de nefrite intersticial aguda.</p>"
+    },
+    {
+      "title": "Não espere a tríade para suspeitar",
+      "html": "<p>Febre, exantema e eosinofilia podem ocorrer, mas a tríade é incomum. Piúria, hematúria discreta ou proteinúria podem ajudar a orientar o diferencial, sem ser diagnósticas. Eosinófilos urinários não são suficientemente confiáveis para confirmar ou afastar nefrite intersticial, e piúria também exige considerar infecção.</p>"
+    },
+    {
+      "title": "Interrompa exposições suspeitas com segurança",
+      "html": "<p>Em avaliação clínica, retire o medicamento suspeito quando possível e planeje substituição se a indicação original ainda exigir tratamento. Acompanhe creatinina, diurese e complicações da lesão renal. Procure avaliação nefrológica precoce em deterioração, persistência ou diagnóstico incerto; biópsia pode esclarecer a causa e orientar decisão sobre imunossupressão, que não é automática.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "Kidney360, American Society of Nephrology — abordagem da nefrite intersticial medicamentosa",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8808494/"
+    },
+    {
+      "title": "CJASN — estudo diagnóstico de eosinófilos urinários comparado à biópsia",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3817898/"
+    },
+    {
+      "title": "Livro Estratégico — Túbulo-Interstício Renal",
+      "url": "https://drive.google.com/file/d/1GZauaLuCV9yIkfYDDa-_EME-7MNdA-k-/view"
+    }
+  ],
+  "case": {
+    "title": "Creatinina sobe sem exantema",
+    "presentation": "Uma pessoa adulta tem lesão renal aguda após início recente de um medicamento associado à nefrite intersticial. Está afebril, sem exantema e sem eosinofilia.",
+    "question": "O que se conclui?",
+    "options": [
+      "A ausência da tríade não exclui nefrite intersticial",
+      "A ausência da tríade confirma obstrução",
+      "A ausência da tríade indica alta sem controle",
+      "Eosinofilúria é o único teste útil"
+    ],
+    "answer": 0,
+    "explanation": "A tríade tem baixa sensibilidade; a suspeita depende da cronologia, das causas alternativas e da evolução.",
+    "reference": {
+      "title": "Kidney360, American Society of Nephrology — abordagem da nefrite intersticial medicamentosa",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8808494/"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "nefrite-intersticial-aguda-induzida-por-farmacos:f001",
+      "question": "Eosinófilos urinários negativos excluem nefrite intersticial aguda?",
+      "answer": "Não. O teste tem desempenho insuficiente para excluir ou confirmar a doença isoladamente."
+    },
+    {
+      "id": "nefrite-intersticial-aguda-induzida-por-farmacos:f002",
+      "question": "O que fazer ao encontrar um possível fármaco causal que ainda tem indicação necessária?",
+      "answer": "Avaliar a retirada e escolher uma substituição segura conforme a indicação, com monitorização e avaliação nefrológica conforme gravidade."
+    }
+  ],
+  "questions": [
+    {
+      "id": "nefrite-intersticial-aguda-induzida-por-farmacos:q001",
+      "stem": "Uma mulher de 58 anos apresenta aumento confirmado da creatinina após iniciar por conta própria um anti-inflamatório para dor articular. Está estável, sem febre ou exantema, e o exame de urina mostra leucócitos com cultura negativa. Os exames anteriores tinham função renal normal.\n\nQual abordagem é mais apropriada?",
+      "options": [
+        "Manter o anti-inflamatório porque não há exantema",
+        "Suspender o anti-inflamatório, investigar outras causas de lesão renal e acompanhar a evolução com avaliação nefrológica conforme gravidade",
+        "Prescrever corticoide imediatamente como regra para toda piúria",
+        "Solicitar eosinófilos urinários e encerrar a avaliação se forem negativos"
+      ],
+      "answer": 1,
+      "explanation": "A retirada precoce de uma exposição dispensável, a investigação do diferencial e a monitorização reduzem o risco de atraso na abordagem da lesão renal.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Uma mulher de 58 anos apresenta aumento confirmado da creatinina após iniciar por conta própria um anti-inflamatório para dor articular. Está estável, sem febre ou exantema, e o exame de urina mostra leucócitos com cultura negativa. Os exames anteriores tinham função renal normal.\n\nQual abordagem é mais apropriada?",
+        "options": [
+          "Manter o anti-inflamatório porque não há exantema",
+          "Suspender o anti-inflamatório, investigar outras causas de lesão renal e acompanhar a evolução com avaliação nefrológica conforme gravidade",
+          "Prescrever corticoide imediatamente como regra para toda piúria",
+          "Solicitar eosinófilos urinários e encerrar a avaliação se forem negativos"
+        ],
+        "answer": 1,
+        "why": [
+          "A falta de exantema não exclui nefrite intersticial aguda e não justifica manter um medicamento suspeito diante de lesão renal recente.",
+          "A retirada precoce de uma exposição dispensável, a investigação do diferencial e a monitorização reduzem o risco de atraso na abordagem da lesão renal.",
+          "Piúria não confirma nefrite intersticial, e a decisão sobre corticoide deve considerar evolução, causas alternativas e avaliação especializada antes da imunossupressão.",
+          "O resultado negativo não descarta nefrite intersticial; interromper a investigação nesse ponto pode atrasar a identificação de uma causa tratável."
+        ],
+        "key": "Uma associação temporal relevante orienta a revisão do medicamento; a ausência de tríade não autoriza descartar a hipótese.",
+        "ref": "Kidney360, American Society of Nephrology — abordagem da nefrite intersticial medicamentosa",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8808494/",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese própria com leitura textual dirigida do acervo e confronto com referências oficiais. Nenhum enunciado ou imagem do acervo foi importado.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "Kidney360, American Society of Nephrology — abordagem da nefrite intersticial medicamentosa",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8808494/",
+        "scope": "Reconhecimento, retirada de medicamento suspeito e avaliação especializada."
+      },
+      {
+        "title": "CJASN — estudo diagnóstico de eosinófilos urinários comparado à biópsia",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3817898/",
+        "scope": "Limitações da eosinofilúria para confirmar ou excluir nefrite intersticial."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Livro Estratégico — Túbulo-Interstício Renal",
+        "url": "https://drive.google.com/file/d/1GZauaLuCV9yIkfYDDa-_EME-7MNdA-k-/view",
+        "scope": "Leitura dirigida da seção 4.1 sobre exposição medicamentosa e diagnóstico diferencial. Arquivo no grupo “9. Túbulo-Interstício Renal” da coleção “Nefrologia - Extensivo 9”; não equivale à leitura integral da pasta.",
+        "driveFileId": "1GZauaLuCV9yIkfYDDa-_EME-7MNdA-k-",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}

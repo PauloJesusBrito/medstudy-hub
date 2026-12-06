@@ -1,0 +1,147 @@
+{
+  "schemaVersion": 1,
+  "id": "pneumonite-de-hipersensibilidade-no-adulto",
+  "legacyIndex": null,
+  "area": "Clínica Médica",
+  "specialty": "Pneumologia",
+  "title": "Pneumonite por hipersensibilidade no adulto",
+  "subtitle": "Investigar exposições e interpretar a tomografia sem atalhos diagnósticos",
+  "summary": [
+    [
+      "Descubra onde e quando ocorre a exposição",
+      "Pneumonite por hipersensibilidade pode causar inflamação pulmonar, com ou sem fibrose, em pessoas suscetíveis expostas a antígenos inalados. Em tosse e dispneia com suspeita de doença intersticial, pergunte de forma concreta sobre aves, penas, umidade e mofo, no trabalho e fora dele. Compare sintomas em períodos de exposição e afastamento, sem excluir a hipótese quando não se identifica um agente."
+    ],
+    [
+      "Combine história e imagem",
+      "A tomografia de alta resolução inspiratória e expiratória pode mostrar sinais de infiltração e doença das pequenas vias aéreas; nódulos centrolobulares mal definidos e aprisionamento aéreo são pistas, não confirmação isolada. O aprisionamento aéreo se avalia na série expiratória. Identificar fibrose orienta a discussão prognóstica e o encaminhamento."
+    ],
+    [
+      "Evite diagnóstico por um único teste",
+      "IgG específica pode documentar exposição ou sensibilização, mas não prova causalidade. Discuta o conjunto com pneumologia e radiologia torácica. O lavado broncoalveolar com contagem diferencial pode aumentar a confiança diagnóstica quando indicado; a necessidade de lavado ou biópsia depende da combinação de achados e do risco do procedimento."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Descubra onde e quando ocorre a exposição",
+      "html": "<p>Pneumonite por hipersensibilidade pode causar inflamação pulmonar, com ou sem fibrose, em pessoas suscetíveis expostas a antígenos inalados. Em tosse e dispneia com suspeita de doença intersticial, pergunte de forma concreta sobre aves, penas, umidade e mofo, no trabalho e fora dele. Compare sintomas em períodos de exposição e afastamento, sem excluir a hipótese quando não se identifica um agente.</p>"
+    },
+    {
+      "title": "Combine história e imagem",
+      "html": "<p>A tomografia de alta resolução inspiratória e expiratória pode mostrar sinais de infiltração e doença das pequenas vias aéreas; nódulos centrolobulares mal definidos e aprisionamento aéreo são pistas, não confirmação isolada. O aprisionamento aéreo se avalia na série expiratória. Identificar fibrose orienta a discussão prognóstica e o encaminhamento.</p>"
+    },
+    {
+      "title": "Evite diagnóstico por um único teste",
+      "html": "<p>IgG específica pode documentar exposição ou sensibilização, mas não prova causalidade. Discuta o conjunto com pneumologia e radiologia torácica. O lavado broncoalveolar com contagem diferencial pode aumentar a confiança diagnóstica quando indicado; a necessidade de lavado ou biópsia depende da combinação de achados e do risco do procedimento.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "ATS, JRS e ALAT — diagnóstico de pneumonite por hipersensibilidade",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7397797/"
+    },
+    {
+      "title": "CHEST — diretriz de diagnóstico e avaliação",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33861992/"
+    },
+    {
+      "title": "Livro Estratégico — Miscelânea (Pneumologia)",
+      "url": "https://drive.google.com/file/d/1UJMsP2iXp0sLgQnvieC6A2C65y7a7FaO/view"
+    }
+  ],
+  "case": {
+    "title": "Anticorpo não fecha diagnóstico",
+    "presentation": "Pessoa adulta com dispneia apresenta IgG específica positiva contra antígeno de ave, mas a tomografia ainda não foi revisada.",
+    "question": "Qual a interpretação correta?",
+    "options": [
+      "Prova de que as aves causaram a pneumonite",
+      "Achado que apoia exposição, a interpretar com clínica e imagem",
+      "Indicador obrigatório de fibrose",
+      "Critério de exclusão de pneumonite"
+    ],
+    "answer": 1,
+    "explanation": "IgG específica aponta para contato ou sensibilização, mas não estabelece, sozinha, que o antígeno causou a doença.",
+    "reference": {
+      "title": "ATS, JRS e ALAT — diagnóstico de pneumonite por hipersensibilidade",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7397797/"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "pneumonite-de-hipersensibilidade-no-adulto:f001",
+      "question": "Qual série da tomografia ajuda a documentar aprisionamento aéreo?",
+      "answer": "A série expiratória, interpretada junto com a série inspiratória."
+    },
+    {
+      "id": "pneumonite-de-hipersensibilidade-no-adulto:f002",
+      "question": "Quais domínios ajudam a estabelecer confiança diagnóstica?",
+      "answer": "História de exposição, padrão tomográfico e, quando indicados, celularidade do lavado ou histopatologia, integrados na avaliação multidisciplinar."
+    }
+  ],
+  "questions": [
+    {
+      "id": "pneumonite-de-hipersensibilidade-no-adulto:q001",
+      "stem": "Uma professora de 48 anos passa os fins de semana reformando um imóvel com infiltração crônica. Há meses tem tosse seca e falta de ar ao subir escadas. A tomografia mostra nódulos centrolobulares pouco definidos e áreas de aprisionamento aéreo na expiração.\n\nQual é a melhor estratégia para avançar?",
+      "options": [
+        "Diagnosticar asma apenas pelo aprisionamento aéreo",
+        "Solicitar biópsia cirúrgica antes de discutir a exposição",
+        "Detalhar exposições, revisar a tomografia em conjunto com especialista e decidir se exames adicionais são necessários",
+        "Confirmar pneumonite com um teste positivo de IgG específica isolado"
+      ],
+      "answer": 2,
+      "explanation": "A integração de uma história ambiental dirigida com o padrão da tomografia orienta a confiança diagnóstica e a necessidade de investigar mais.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Uma professora de 48 anos passa os fins de semana reformando um imóvel com infiltração crônica. Há meses tem tosse seca e falta de ar ao subir escadas. A tomografia mostra nódulos centrolobulares pouco definidos e áreas de aprisionamento aéreo na expiração.\n\nQual é a melhor estratégia para avançar?",
+        "options": [
+          "Diagnosticar asma apenas pelo aprisionamento aéreo",
+          "Solicitar biópsia cirúrgica antes de discutir a exposição",
+          "Detalhar exposições, revisar a tomografia em conjunto com especialista e decidir se exames adicionais são necessários",
+          "Confirmar pneumonite com um teste positivo de IgG específica isolado"
+        ],
+        "answer": 2,
+        "why": [
+          "O aprisionamento aéreo é um achado de pequenas vias aéreas, mas não identifica sozinho asma nem explica todo o padrão tomográfico.",
+          "A biópsia tem riscos e deve ser considerada após integrar os achados clínicos e radiológicos, se ainda houver incerteza que altere o manejo.",
+          "A integração de uma história ambiental dirigida com o padrão da tomografia orienta a confiança diagnóstica e a necessidade de investigar mais.",
+          "A IgG específica pode apoiar que houve exposição, mas não estabelece causalidade na ausência de interpretação clínica e radiológica concordante."
+        ],
+        "key": "Padrão tomográfico e exposição plausível levantam a hipótese; o diagnóstico depende da concordância entre os achados.",
+        "ref": "ATS, JRS e ALAT — diagnóstico de pneumonite por hipersensibilidade",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7397797/",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese própria com leitura textual dirigida do acervo e confronto com referências oficiais. Nenhum enunciado ou imagem do acervo foi importado.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "ATS, JRS e ALAT — diagnóstico de pneumonite por hipersensibilidade",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7397797/",
+        "scope": "Integração de exposição, imagem, lavado e discussão multidisciplinar."
+      },
+      {
+        "title": "CHEST — diretriz de diagnóstico e avaliação",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/33861992/",
+        "scope": "Avaliação centrada no paciente; decisão individualizada sobre procedimentos invasivos."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Livro Estratégico — Miscelânea (Pneumologia)",
+        "url": "https://drive.google.com/file/d/1UJMsP2iXp0sLgQnvieC6A2C65y7a7FaO/view",
+        "scope": "Leitura dirigida da seção 3.6: exposições relevantes, manifestações e achados tomográficos. Não foram usados exercícios do material. Arquivo no grupo “7 Miscelânea” da coleção “Pneumologia 🫁”; não equivale à leitura integral da pasta.",
+        "driveFileId": "1UJMsP2iXp0sLgQnvieC6A2C65y7a7FaO",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}

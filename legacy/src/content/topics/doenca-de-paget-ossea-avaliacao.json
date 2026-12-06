@@ -1,0 +1,147 @@
+{
+  "schemaVersion": 1,
+  "id": "doenca-de-paget-ossea-avaliacao",
+  "legacyIndex": null,
+  "area": "Clínica Médica",
+  "specialty": "Endocrinologia",
+  "title": "Doença de Paget óssea: suspeita e avaliação",
+  "subtitle": "Fosfatase alcalina, radiografia dirigida e extensão da doença",
+  "summary": [
+    [
+      "Um distúrbio focal do remodelamento",
+      "Na doença de Paget óssea, o remodelamento excessivo e desorganizado pode aumentar e deformar o osso afetado. O diagnóstico pode começar por achado incidental em radiografia ou por dor focal, alteração de forma ou complicação em osso acometido. Não confunda com osteoporose ou com outras doenças que também levam o nome de Paget."
+    ],
+    [
+      "Interprete a fosfatase alcalina com o perfil hepático",
+      "A fosfatase alcalina total pode subir com a atividade da doença, mas também pode ter origem hepatobiliar ou decorrer de outras condições ósseas. Interprete-a com provas hepáticas, sintomas e imagem. Um valor normal não exclui doença focal; se a suspeita permanece, a avaliação especializada pode indicar marcador ósseo mais específico."
+    ],
+    [
+      "Radiografia ajuda a caracterizar; cintilografia ajuda a mapear",
+      "Use radiografia dirigida ao osso suspeito para buscar achados compatíveis, como expansão, espessamento cortical e alteração trabecular. A cintilografia tem papel complementar na detecção de outros focos metabolicamente ativos. O resultado define extensão junto com a anatomia e não deve ser interpretado como diagnóstico isolado."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Um distúrbio focal do remodelamento",
+      "html": "<p>Na doença de Paget óssea, o remodelamento excessivo e desorganizado pode aumentar e deformar o osso afetado. O diagnóstico pode começar por achado incidental em radiografia ou por dor focal, alteração de forma ou complicação em osso acometido. Não confunda com osteoporose ou com outras doenças que também levam o nome de Paget.</p>"
+    },
+    {
+      "title": "Interprete a fosfatase alcalina com o perfil hepático",
+      "html": "<p>A fosfatase alcalina total pode subir com a atividade da doença, mas também pode ter origem hepatobiliar ou decorrer de outras condições ósseas. Interprete-a com provas hepáticas, sintomas e imagem. Um valor normal não exclui doença focal; se a suspeita permanece, a avaliação especializada pode indicar marcador ósseo mais específico.</p>"
+    },
+    {
+      "title": "Radiografia ajuda a caracterizar; cintilografia ajuda a mapear",
+      "html": "<p>Use radiografia dirigida ao osso suspeito para buscar achados compatíveis, como expansão, espessamento cortical e alteração trabecular. A cintilografia tem papel complementar na detecção de outros focos metabolicamente ativos. O resultado define extensão junto com a anatomia e não deve ser interpretado como diagnóstico isolado.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "Ministério da Saúde — PCDT da doença de Paget",
+      "url": "https://www.gov.br/saude/pt-br/assuntos/pcdt/d/doenca-de-paget/view"
+    },
+    {
+      "title": "Diretriz clínica internacional de doença de Paget do osso",
+      "url": "https://doi.org/10.1002/jbmr.3657"
+    },
+    {
+      "title": "Livro Estratégico — Osteoporose e Doença de Paget do Osso",
+      "url": "https://drive.google.com/file/d/1uI-2cT3TUDLhQ_IEzWV_5B6psYPxSc7J/view"
+    }
+  ],
+  "case": {
+    "title": "Fosfatase alcalina alta não é diagnóstico",
+    "presentation": "Uma pessoa idosa, sem diagnóstico prévio de doença óssea ou hepática, apresenta fosfatase alcalina total elevada em exame de rotina.",
+    "question": "Qual é a interpretação inicial mais adequada?",
+    "options": [
+      "A elevação confirma doença de Paget",
+      "A elevação confirma osteoporose",
+      "O resultado deve ser interpretado com provas hepáticas, história e imagem conforme a suspeita",
+      "A enzima não tem utilidade na avaliação óssea"
+    ],
+    "answer": 2,
+    "explanation": "A fosfatase alcalina é útil, mas sua elevação isolada não identifica a origem nem estabelece o diagnóstico.",
+    "reference": {
+      "title": "Ministério da Saúde — PCDT da doença de Paget",
+      "url": "https://www.gov.br/saude/pt-br/assuntos/pcdt/d/doenca-de-paget/view"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "doenca-de-paget-ossea-avaliacao:f001",
+      "question": "Qual exame caracteriza as alterações ósseas no local suspeito?",
+      "answer": "A radiografia dirigida, interpretada com o contexto clínico e bioquímico."
+    },
+    {
+      "id": "doenca-de-paget-ossea-avaliacao:f002",
+      "question": "Qual é o papel da cintilografia em doença de Paget óssea confirmada?",
+      "answer": "Mapear a extensão da doença metabolicamente ativa e detectar outros ossos acometidos."
+    }
+  ],
+  "questions": [
+    {
+      "id": "doenca-de-paget-ossea-avaliacao:q001",
+      "stem": "Um homem de 70 anos apresenta dor focal no fêmur. As provas hepáticas não sugerem colestase, e a fosfatase alcalina está elevada. A radiografia dirigida mostra expansão óssea, espessamento cortical e alterações compatíveis com doença de Paget.\n\nQual exame ajuda a mapear outros sítios ósseos metabolicamente ativos?",
+      "options": [
+        "Cintilografia óssea",
+        "Densitometria isolada",
+        "Nova fosfatase alcalina total, sem imagem",
+        "Ultrassonografia hepática"
+      ],
+      "answer": 0,
+      "explanation": "A cintilografia complementa a radiografia dirigida ao mostrar focos de atividade em outros ossos, o que ajuda a definir a extensão da doença.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Um homem de 70 anos apresenta dor focal no fêmur. As provas hepáticas não sugerem colestase, e a fosfatase alcalina está elevada. A radiografia dirigida mostra expansão óssea, espessamento cortical e alterações compatíveis com doença de Paget.\n\nQual exame ajuda a mapear outros sítios ósseos metabolicamente ativos?",
+        "options": [
+          "Cintilografia óssea",
+          "Densitometria isolada",
+          "Nova fosfatase alcalina total, sem imagem",
+          "Ultrassonografia hepática"
+        ],
+        "answer": 0,
+        "why": [
+          "A cintilografia complementa a radiografia dirigida ao mostrar focos de atividade em outros ossos, o que ajuda a definir a extensão da doença.",
+          "A densitometria avalia densidade mineral e risco de fratura em contextos específicos, mas não mapeia os focos de remodelamento pagético.",
+          "A fosfatase alcalina total pode acompanhar atividade bioquímica, mas não localiza os ossos acometidos e não substitui imagem para essa finalidade.",
+          "A ultrassonografia pode ser útil na avaliação de alterações hepatobiliares, mas não identifica a distribuição de lesões ósseas metabolicamente ativas."
+        ],
+        "key": "Caracterizar um osso em radiografia e mapear a extensão na cintilografia são tarefas complementares.",
+        "ref": "Ministério da Saúde — PCDT da doença de Paget",
+        "url": "https://www.gov.br/saude/pt-br/assuntos/pcdt/d/doenca-de-paget/view",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese própria com leitura textual dirigida do acervo e confronto com referências oficiais. Nenhum enunciado ou imagem do acervo foi importado.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "Ministério da Saúde — PCDT da doença de Paget",
+        "url": "https://www.gov.br/saude/pt-br/assuntos/pcdt/d/doenca-de-paget/view",
+        "scope": "Diagnóstico, critérios e acompanhamento no SUS."
+      },
+      {
+        "title": "Diretriz clínica internacional de doença de Paget do osso",
+        "url": "https://doi.org/10.1002/jbmr.3657",
+        "scope": "Fosfatase alcalina total e provas hepáticas, radiografias dirigidas e cintilografia."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Livro Estratégico — Osteoporose e Doença de Paget do Osso",
+        "url": "https://drive.google.com/file/d/1uI-2cT3TUDLhQ_IEzWV_5B6psYPxSc7J/view",
+        "scope": "Leitura dirigida à parte de Paget: remodelamento, enzimas e papel complementar dos exames de imagem. Arquivo no grupo “18. Metabolismo Ósseo e Mineral - Osteoporose e Doença Óssea de Paget” da coleção “Endocrinologia-extensivo”; não equivale à leitura integral da pasta.",
+        "driveFileId": "1uI-2cT3TUDLhQ_IEzWV_5B6psYPxSc7J",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}
