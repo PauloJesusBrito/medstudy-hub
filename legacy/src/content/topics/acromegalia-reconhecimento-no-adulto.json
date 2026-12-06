@@ -1,0 +1,138 @@
+{
+  "schemaVersion": 1,
+  "id": "acromegalia-reconhecimento-no-adulto",
+  "legacyIndex": null,
+  "area": "Clínica Médica",
+  "specialty": "Endocrinologia",
+  "title": "Acromegalia: reconhecer e investigar",
+  "subtitle": "Mudanças progressivas, IGF-1 e investigação dirigida",
+  "summary": [
+    [
+      "A evolução lenta dá peso à história",
+      "Aumento progressivo de número de calçado ou tamanho de anel, alterações faciais e afastamento dentário podem se associar a cefaleia, apneia, hipertensão e intolerância à glicose. Uma foto antiga ou relato longitudinal pode ajudar, mas não transforma traços isolados em diagnóstico."
+    ],
+    [
+      "IGF-1 ajustado à idade orienta a avaliação inicial",
+      "GH isolado não é um bom teste de rastreio por sua secreção variável. IGF-1 deve ser interpretado com referência laboratorial e contexto clínico, inclusive condições que o alteram. Quando houver resultados limítrofes ou discordantes, a equipe especializada repete ou complementa os testes conforme protocolo."
+    ],
+    [
+      "Organize investigação hipofisária e das complicações",
+      "Ressonância da região selar costuma seguir evidência bioquímica, para localizar lesão e planejar cuidado. Avalie repercussões sistêmicas e associe avaliação visual conforme sintomas ou relação com o quiasma. Sintomas visuais novos e importantes não devem aguardar o fluxo eletivo."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "A evolução lenta dá peso à história",
+      "html": "<p>Aumento progressivo de número de calçado ou tamanho de anel, alterações faciais e afastamento dentário podem se associar a cefaleia, apneia, hipertensão e intolerância à glicose. Uma foto antiga ou relato longitudinal pode ajudar, mas não transforma traços isolados em diagnóstico.</p>"
+    },
+    {
+      "title": "IGF-1 ajustado à idade orienta a avaliação inicial",
+      "html": "<p>GH isolado não é um bom teste de rastreio por sua secreção variável. IGF-1 deve ser interpretado com referência laboratorial e contexto clínico, inclusive condições que o alteram. Quando houver resultados limítrofes ou discordantes, a equipe especializada repete ou complementa os testes conforme protocolo.</p>"
+    },
+    {
+      "title": "Organize investigação hipofisária e das complicações",
+      "html": "<p>Ressonância da região selar costuma seguir evidência bioquímica, para localizar lesão e planejar cuidado. Avalie repercussões sistêmicas e associe avaliação visual conforme sintomas ou relação com o quiasma. Sintomas visuais novos e importantes não devem aguardar o fluxo eletivo.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "Ministério da Saúde — Protocolo Clínico e Diretrizes Terapêuticas da Acromegalia",
+      "url": "https://www.gov.br/saude/pt-br/assuntos/pcdt/a/acromegalia.pdf/view"
+    },
+    {
+      "title": "Estratégia MED — Acromegalia e incidentaloma hipofisário, livro digital",
+      "url": "https://drive.google.com/file/d/1TZ_jKVBQ9QrAy4U7IfyeOJR-DjtIJ-41/view"
+    }
+  ],
+  "case": {
+    "title": "Anéis não servem mais",
+    "presentation": "Adulto relata aumento lento das mãos e dos pés, com alterações faciais percebidas em fotos de anos anteriores.",
+    "question": "Qual exame inicial é mais apropriado?",
+    "options": [
+      "Dosagem de IGF-1 ajustada à idade",
+      "GH aleatório como único exame de exclusão",
+      "Radiografia de tórax para confirmar acromegalia",
+      "Insulina isolada para confirmar acromegalia"
+    ],
+    "answer": 0,
+    "explanation": "O IGF-1 interpretado com referência adequada orienta a triagem bioquímica.",
+    "reference": {
+      "title": "Ministério da Saúde — Protocolo Clínico e Diretrizes Terapêuticas da Acromegalia",
+      "url": "https://www.gov.br/saude/pt-br/assuntos/pcdt/a/acromegalia.pdf/view"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "acromegalia-reconhecimento-no-adulto:f001",
+      "question": "Por que não depender de GH aleatório para rastrear?",
+      "answer": "A secreção é variável e uma dosagem isolada pode induzir erro."
+    },
+    {
+      "id": "acromegalia-reconhecimento-no-adulto:f002",
+      "question": "A ressonância confirma sozinha secreção excessiva de GH?",
+      "answer": "Não. A imagem descreve anatomia; deve ser interpretada com evidência bioquímica e clínica."
+    }
+  ],
+  "questions": [
+    {
+      "id": "acromegalia-reconhecimento-no-adulto:q001",
+      "stem": "Um homem de 46 anos percebe que anéis e sapatos deixaram de servir ao longo de quatro anos. Fotografias antigas mostram mudança facial progressiva. Desenvolveu roncos e alteração da glicemia. Não há sintomas visuais agudos. A equipe suspeita clinicamente de acromegalia e pretende iniciar a investigação bioquímica.\n\nQual é o teste inicial mais apropriado?",
+      "options": [
+        "GH aleatório isolado, descartando doença se normal",
+        "Prolactina apenas, como marcador de secreção de GH",
+        "IGF-1 interpretado com a faixa de referência ajustada à idade",
+        "Ressonância com contraste, sem necessidade de investigação bioquímica"
+      ],
+      "answer": 2,
+      "explanation": "O IGF-1 com referência ajustada à idade é apropriado na avaliação inicial, com confirmação complementar se necessário conforme o resultado.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Um homem de 46 anos percebe que anéis e sapatos deixaram de servir ao longo de quatro anos. Fotografias antigas mostram mudança facial progressiva. Desenvolveu roncos e alteração da glicemia. Não há sintomas visuais agudos. A equipe suspeita clinicamente de acromegalia e pretende iniciar a investigação bioquímica.\n\nQual é o teste inicial mais apropriado?",
+        "options": [
+          "GH aleatório isolado, descartando doença se normal",
+          "Prolactina apenas, como marcador de secreção de GH",
+          "IGF-1 interpretado com a faixa de referência ajustada à idade",
+          "Ressonância com contraste, sem necessidade de investigação bioquímica"
+        ],
+        "answer": 2,
+        "why": [
+          "A secreção de GH varia ao longo do dia, de modo que um valor aleatório normal não permite excluir acromegalia nesse contexto.",
+          "Prolactina pode ter lugar na avaliação hipofisária, mas não substitui medida apropriada para rastrear excesso de GH e IGF-1.",
+          "O IGF-1 com referência ajustada à idade é apropriado na avaliação inicial, com confirmação complementar se necessário conforme o resultado.",
+          "A ressonância avalia a anatomia selar e pode ser importante, mas não prova sozinha que existe produção excessiva de hormônio."
+        ],
+        "key": "Comece pela suspeita clínica e pelo IGF-1 contextualizado, não por um GH casual isolado.",
+        "ref": "Ministério da Saúde — Protocolo Clínico e Diretrizes Terapêuticas da Acromegalia",
+        "url": "https://www.gov.br/saude/pt-br/assuntos/pcdt/a/acromegalia.pdf/view",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese própria com leitura textual dirigida do acervo e confronto com referências oficiais. Nenhum enunciado ou imagem do acervo foi importado.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "Ministério da Saúde — Protocolo Clínico e Diretrizes Terapêuticas da Acromegalia",
+        "url": "https://www.gov.br/saude/pt-br/assuntos/pcdt/a/acromegalia.pdf/view",
+        "scope": "Reconhecimento, dosagem de IGF-1, confirmação e avaliação hipofisária."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Estratégia MED — Acromegalia e incidentaloma hipofisário, livro digital",
+        "url": "https://drive.google.com/file/d/1TZ_jKVBQ9QrAy4U7IfyeOJR-DjtIJ-41/view",
+        "scope": "Leitura dirigida à manifestação clínica e interpretação de IGF-1 na suspeita de acromegalia, sem abranger incidentaloma. Arquivo no grupo “25. Hipófise - Acromegalia e Incidentaloma Hipofisário” da coleção “Endocrinologia-extensivo”; não equivale à leitura integral da pasta.",
+        "driveFileId": "1TZ_jKVBQ9QrAy4U7IfyeOJR-DjtIJ-41",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}
