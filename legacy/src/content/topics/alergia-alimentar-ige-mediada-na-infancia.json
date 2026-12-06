@@ -1,0 +1,135 @@
+{
+  "schemaVersion": 1,
+  "id": "alergia-alimentar-ige-mediada-na-infancia",
+  "legacyIndex": null,
+  "area": "Pediatria",
+  "specialty": "Alergia e Imunologia",
+  "title": "Alergia alimentar IgE-mediada na infância",
+  "subtitle": "História dirigida, limites dos testes e prevenção de exclusões desnecessárias",
+  "summary": [
+    [
+      "Reconstrua a reação com hora, alimento e sintomas",
+      "Em alergia alimentar IgE-mediada, reações rápidas após exposição podem incluir urticária, edema, vômitos ou sintomas respiratórios. Pergunte o alimento e a quantidade, o intervalo até os sintomas, a repetição do padrão e exposições toleradas. Suspeita de anafilaxia exige resposta de urgência, não aguardar teste ambulatorial."
+    ],
+    [
+      "Teste positivo indica sensibilização, não doença isoladamente",
+      "IgE específica e teste cutâneo devem ser direcionados pela história. Um resultado positivo pode ocorrer em criança que tolera o alimento e não justifica proibição automática. Evite painéis indiscriminados e reavalie diagnósticos concorrentes, principalmente quando o padrão temporal não é sugestivo."
+    ],
+    [
+      "Confirmação e dieta exigem plano individual",
+      "O teste de provocação oral supervisionado pode ser indicado quando persiste dúvida e a equipe considera a segurança apropriada. Não recomende provocação domiciliar após reação preocupante. Se exclusão for necessária, oriente substituições nutricionais, plano de emergência conforme o risco e revisão do diagnóstico com especialista."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Reconstrua a reação com hora, alimento e sintomas",
+      "html": "<p>Em alergia alimentar IgE-mediada, reações rápidas após exposição podem incluir urticária, edema, vômitos ou sintomas respiratórios. Pergunte o alimento e a quantidade, o intervalo até os sintomas, a repetição do padrão e exposições toleradas. Suspeita de anafilaxia exige resposta de urgência, não aguardar teste ambulatorial.</p>"
+    },
+    {
+      "title": "Teste positivo indica sensibilização, não doença isoladamente",
+      "html": "<p>IgE específica e teste cutâneo devem ser direcionados pela história. Um resultado positivo pode ocorrer em criança que tolera o alimento e não justifica proibição automática. Evite painéis indiscriminados e reavalie diagnósticos concorrentes, principalmente quando o padrão temporal não é sugestivo.</p>"
+    },
+    {
+      "title": "Confirmação e dieta exigem plano individual",
+      "html": "<p>O teste de provocação oral supervisionado pode ser indicado quando persiste dúvida e a equipe considera a segurança apropriada. Não recomende provocação domiciliar após reação preocupante. Se exclusão for necessária, oriente substituições nutricionais, plano de emergência conforme o risco e revisão do diagnóstico com especialista.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "EAACI — diretriz de diagnóstico de alergia alimentar IgE-mediada",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37815205/"
+    },
+    {
+      "title": "Sociedade Brasileira de Pediatria — alergia alimentar",
+      "url": "https://www.sbp.com.br/pediatria-para-familias/doencas/alergia-alimentar/"
+    }
+  ],
+  "case": {
+    "title": "Sensibilização sem reação",
+    "presentation": "Painel feito sem história sugestiva mostra IgE específica positiva para um alimento consumido sem sintomas.",
+    "question": "O que o resultado permite concluir?",
+    "options": [
+      "Alergia grave confirmada",
+      "Sensibilização possível, sem comprovar alergia clínica",
+      "Necessidade automática de excluir toda a família de alimentos",
+      "Obrigatoriedade de provocação domiciliar"
+    ],
+    "answer": 1,
+    "explanation": "IgE específica deve ser interpretada com a história de exposição e sintomas; tolerância habitual é informação importante.",
+    "reference": {
+      "title": "EAACI — diretriz de diagnóstico de alergia alimentar IgE-mediada",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37815205/"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "alergia-alimentar-ige-mediada-na-infancia:f001",
+      "question": "O que distingue sensibilização de alergia clínica?",
+      "answer": "Sensibilização é resposta imunológica detectável; alergia clínica exige correlação com sintomas provocados pela exposição."
+    },
+    {
+      "id": "alergia-alimentar-ige-mediada-na-infancia:f002",
+      "question": "Quando existe dúvida após reação preocupante, o teste deve ser feito em casa?",
+      "answer": "Não. A equipe avalia se há indicação e segurança de provocação supervisionada."
+    }
+  ],
+  "questions": [
+    {
+      "id": "alergia-alimentar-ige-mediada-na-infancia:q001",
+      "stem": "Uma criança de 4 anos teve urticária minutos após ingerir um alimento novo. A família trouxe um painel amplo que também mostra positividade para alimentos consumidos habitualmente sem reação. Quer retirar imediatamente todos os itens positivos do cardápio.\n\nQual é a abordagem mais apropriada?",
+      "options": [
+        "Excluir todos os alimentos positivos sem rever a história",
+        "Realizar provocação domiciliar com o alimento associado à reação",
+        "Avaliar a reação e o alimento suspeito de forma dirigida e evitar exclusões baseadas só em sensibilização",
+        "Assumir que a história rápida nunca se relaciona a alergia"
+      ],
+      "answer": 2,
+      "explanation": "A cronologia ajuda a selecionar a investigação, enquanto a tolerância prévia a outros alimentos evita restrições baseadas apenas em resultados laboratoriais positivos.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Uma criança de 4 anos teve urticária minutos após ingerir um alimento novo. A família trouxe um painel amplo que também mostra positividade para alimentos consumidos habitualmente sem reação. Quer retirar imediatamente todos os itens positivos do cardápio.\n\nQual é a abordagem mais apropriada?",
+        "options": [
+          "Excluir todos os alimentos positivos sem rever a história",
+          "Realizar provocação domiciliar com o alimento associado à reação",
+          "Avaliar a reação e o alimento suspeito de forma dirigida e evitar exclusões baseadas só em sensibilização",
+          "Assumir que a história rápida nunca se relaciona a alergia"
+        ],
+        "answer": 2,
+        "why": [
+          "Painéis amplos podem detectar sensibilização sem sintomas; retirar alimentos tolerados pode piorar a variedade e a qualidade da alimentação sem benefício demonstrado.",
+          "Após reação preocupante, provocação domiciliar pode ser insegura; eventual teste precisa ser orientado e supervisionado pela equipe de acordo com o risco.",
+          "A cronologia ajuda a selecionar a investigação, enquanto a tolerância prévia a outros alimentos evita restrições baseadas apenas em resultados laboratoriais positivos.",
+          "Uma reação minutos após ingestão pode ser IgE-mediada e deve ser avaliada no contexto, mesmo que haja outras explicações possíveis para urticária."
+        ],
+        "key": "A história escolhe o teste; um teste isolado não escolhe a dieta.",
+        "ref": "EAACI — diretriz de diagnóstico de alergia alimentar IgE-mediada",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/37815205/",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Mapa sem texto utilizável e cópia de slides não usada; não há leitura atribuída neste capítulo.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": false,
+    "externalReview": [
+      {
+        "title": "EAACI — diretriz de diagnóstico de alergia alimentar IgE-mediada",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/37815205/",
+        "scope": "História, avaliação de sensibilização e papel da provocação oral supervisionada."
+      },
+      {
+        "title": "Sociedade Brasileira de Pediatria — alergia alimentar",
+        "url": "https://www.sbp.com.br/pediatria-para-familias/doencas/alergia-alimentar/",
+        "scope": "Orientações clínicas sobre identificação e avaliação de reações alimentares."
+      }
+    ],
+    "sourceCoverage": []
+  }
+}
