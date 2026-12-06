@@ -1,0 +1,138 @@
+{
+  "schemaVersion": 1,
+  "id": "cicatrizacao-de-feridas-cirurgicas",
+  "legacyIndex": null,
+  "area": "Cirurgia",
+  "specialty": "Cirurgia Geral",
+  "title": "Cicatrização de feridas cirúrgicas",
+  "subtitle": "Fases, modalidades de fechamento e fatores de risco",
+  "summary": [
+    [
+      "As fases se sobrepõem",
+      "Hemostasia e inflamação começam após o trauma tecidual. Depois há tecido de granulação, formação de novos vasos e deposição de matriz, seguido de remodelamento. A evolução não acontece em datas fixas; a resistência não volta imediatamente à do tecido original."
+    ],
+    [
+      "Fechamento não é uma decisão única",
+      "Primeira intenção aproxima bordas quando condições locais e gerais permitem. Na segunda intenção, a ferida permanece aberta e fecha por granulação, contração e epitelização. Em casos selecionados, pode ser fechada após controle de contaminação e nova avaliação; essa escolha é da equipe assistente."
+    ],
+    [
+      "Investigue o que está atrasando a ferida",
+      "Isquemia, infecção, tensão, diabetes, tabagismo, desnutrição e uso de certos medicamentos podem prejudicar recuperação. Avalie profundidade, bordas, exsudato, tecido viável e sintomas. Abertura profunda da incisão ou deterioração sistêmica exige avaliação urgente, não apenas troca de curativo."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "As fases se sobrepõem",
+      "html": "<p>Hemostasia e inflamação começam após o trauma tecidual. Depois há tecido de granulação, formação de novos vasos e deposição de matriz, seguido de remodelamento. A evolução não acontece em datas fixas; a resistência não volta imediatamente à do tecido original.</p>"
+    },
+    {
+      "title": "Fechamento não é uma decisão única",
+      "html": "<p>Primeira intenção aproxima bordas quando condições locais e gerais permitem. Na segunda intenção, a ferida permanece aberta e fecha por granulação, contração e epitelização. Em casos selecionados, pode ser fechada após controle de contaminação e nova avaliação; essa escolha é da equipe assistente.</p>"
+    },
+    {
+      "title": "Investigue o que está atrasando a ferida",
+      "html": "<p>Isquemia, infecção, tensão, diabetes, tabagismo, desnutrição e uso de certos medicamentos podem prejudicar recuperação. Avalie profundidade, bordas, exsudato, tecido viável e sintomas. Abertura profunda da incisão ou deterioração sistêmica exige avaliação urgente, não apenas troca de curativo.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "NICE NG125 — Infecção de sítio cirúrgico: prevenção e tratamento",
+      "url": "https://www.nice.org.uk/guidance/ng125/chapter/Recommendations"
+    },
+    {
+      "title": "Estratégia MED — Cicatrização de Feridas, resumo",
+      "url": "https://drive.google.com/file/d/1Ik7ts1gfBTaIhGouaT95OT5NwcS0jeXt/view"
+    }
+  ],
+  "case": {
+    "title": "Ferida aberta com granulação",
+    "presentation": "Uma ferida foi mantida aberta e vem ganhando granulação sem aproximação primária das bordas.",
+    "question": "Qual modalidade descreve a evolução?",
+    "options": [
+      "Segunda intenção",
+      "Primeira intenção",
+      "Ausência de cicatrização por definição",
+      "Remodelamento completo imediato"
+    ],
+    "answer": 0,
+    "explanation": "Na segunda intenção, o fechamento ocorre sem aproximar as bordas inicialmente.",
+    "reference": {
+      "title": "NICE NG125 — Infecção de sítio cirúrgico: prevenção e tratamento",
+      "url": "https://www.nice.org.uk/guidance/ng125/chapter/Recommendations"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "cicatrizacao-de-feridas-cirurgicas:f001",
+      "question": "As fases da cicatrização têm limites rígidos?",
+      "answer": "Não. Inflamação, proliferação e remodelamento se sobrepõem."
+    },
+    {
+      "id": "cicatrizacao-de-feridas-cirurgicas:f002",
+      "question": "Que sinais mudam a prioridade?",
+      "answer": "Deterioração sistêmica, suspeita de infecção profunda ou abertura importante da incisão."
+    }
+  ],
+  "questions": [
+    {
+      "id": "cicatrizacao-de-feridas-cirurgicas:q001",
+      "stem": "Após avaliação da equipe de cirurgia, uma ferida com perda de tecido é mantida aberta sem aproximação das bordas. No acompanhamento, observa-se tecido de granulação no leito e redução lenta da área exposta, sem sinais de infecção sistêmica. A proposta é continuar o cuidado local individualizado.\n\nQue modalidade de cicatrização está ocorrendo?",
+      "options": [
+        "Primeira intenção",
+        "Segunda intenção",
+        "Fechamento primário tardio já realizado",
+        "Deiscência fascial comprovada apenas pelo leito aberto"
+      ],
+      "answer": 1,
+      "explanation": "Granulação, contração e epitelização sem aproximação inicial das bordas caracterizam cicatrização por segunda intenção, com velocidade variável segundo as condições locais.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Após avaliação da equipe de cirurgia, uma ferida com perda de tecido é mantida aberta sem aproximação das bordas. No acompanhamento, observa-se tecido de granulação no leito e redução lenta da área exposta, sem sinais de infecção sistêmica. A proposta é continuar o cuidado local individualizado.\n\nQue modalidade de cicatrização está ocorrendo?",
+        "options": [
+          "Primeira intenção",
+          "Segunda intenção",
+          "Fechamento primário tardio já realizado",
+          "Deiscência fascial comprovada apenas pelo leito aberto"
+        ],
+        "answer": 1,
+        "why": [
+          "Na primeira intenção, as bordas são aproximadas no fechamento; esse mecanismo não descreve a evolução de um leito mantido aberto.",
+          "Granulação, contração e epitelização sem aproximação inicial das bordas caracterizam cicatrização por segunda intenção, com velocidade variável segundo as condições locais.",
+          "Fechamento primário tardio pressupõe uma intervenção posterior para aproximar bordas, e a história não descreve que essa etapa tenha sido realizada.",
+          "Uma ferida deixada aberta de propósito não prova ruptura de uma sutura fascial; profundidade e avaliação clínica determinam se há complicação."
+        ],
+        "key": "Classifique a intenção pelo modo de fechamento e não pela aparência do curativo.",
+        "ref": "NICE NG125 — Infecção de sítio cirúrgico: prevenção e tratamento",
+        "url": "https://www.nice.org.uk/guidance/ng125/chapter/Recommendations",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese própria com leitura textual dirigida do acervo e confronto com referências oficiais. Nenhum enunciado ou imagem do acervo foi importado.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "NICE NG125 — Infecção de sítio cirúrgico: prevenção e tratamento",
+        "url": "https://www.nice.org.uk/guidance/ng125/chapter/Recommendations",
+        "scope": "Cuidados pós-operatórios e feridas que cicatrizam por segunda intenção."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Estratégia MED — Cicatrização de Feridas, resumo",
+        "url": "https://drive.google.com/file/d/1Ik7ts1gfBTaIhGouaT95OT5NwcS0jeXt/view",
+        "scope": "Leitura de fases, tipos de cicatrização, fatores que prejudicam a evolução e complicações. Arquivo no grupo “30. Cicatrização de Feridas” da coleção “Cirurgia - Extensivo”; não equivale à leitura integral da pasta.",
+        "driveFileId": "1Ik7ts1gfBTaIhGouaT95OT5NwcS0jeXt",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}

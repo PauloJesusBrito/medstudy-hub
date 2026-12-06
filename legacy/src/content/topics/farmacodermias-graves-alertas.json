@@ -1,0 +1,138 @@
+{
+  "schemaVersion": 1,
+  "id": "farmacodermias-graves-alertas",
+  "legacyIndex": null,
+  "area": "Urgência e Emergência",
+  "specialty": "Dermatologia de Urgência",
+  "title": "Farmacodermias graves: sinais de alerta iniciais",
+  "subtitle": "Reconhecer lesão cutânea dolorosa com mucosite após medicamento",
+  "summary": [
+    [
+      "Atente para dor, mucosa e progressão",
+      "Exantema após medicamento nem sempre é grave. Dor cutânea, bolhas, descamação ou erosões de mucosa, febre e sinais sistêmicos exigem avaliação urgente. Conjuntivite dolorosa ou fotofobia requerem atenção ocular precoce."
+    ],
+    [
+      "Reconstrua a exposição e não espere classificação final",
+      "Revise medicamentos iniciados ou alterados nas semanas anteriores e registre doses, datas e indicação. Se há suspeita de Stevens–Johnson ou necrólise, a equipe deve interromper prontamente medicamentos suspeitos conforme avaliação clínica, evitando reexposição deliberada. Caracterizar extensão e diferenciais não deve atrasar suporte."
+    ],
+    [
+      "Encaminhe para suporte e investigação",
+      "Mantenha prioridade para avaliação respiratória, hemodinâmica, cutânea e mucosa. Manejo especializado pode exigir cuidados intensivos, dermatologia e oftalmologia, conforme gravidade e fluxo local. Registre a suspeita e oriente alerta de farmacovigilância segundo o serviço."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Atente para dor, mucosa e progressão",
+      "html": "<p>Exantema após medicamento nem sempre é grave. Dor cutânea, bolhas, descamação ou erosões de mucosa, febre e sinais sistêmicos exigem avaliação urgente. Conjuntivite dolorosa ou fotofobia requerem atenção ocular precoce.</p>"
+    },
+    {
+      "title": "Reconstrua a exposição e não espere classificação final",
+      "html": "<p>Revise medicamentos iniciados ou alterados nas semanas anteriores e registre doses, datas e indicação. Se há suspeita de Stevens–Johnson ou necrólise, a equipe deve interromper prontamente medicamentos suspeitos conforme avaliação clínica, evitando reexposição deliberada. Caracterizar extensão e diferenciais não deve atrasar suporte.</p>"
+    },
+    {
+      "title": "Encaminhe para suporte e investigação",
+      "html": "<p>Mantenha prioridade para avaliação respiratória, hemodinâmica, cutânea e mucosa. Manejo especializado pode exigir cuidados intensivos, dermatologia e oftalmologia, conforme gravidade e fluxo local. Registre a suspeita e oriente alerta de farmacovigilância segundo o serviço.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "Diretriz S3 de necrólise epidérmica — diagnóstico e manejo inicial",
+      "url": "https://onlinelibrary.wiley.com/doi/10.1111/ddg.15515"
+    },
+    {
+      "title": "Estratégia MED — Farmacodermias, resumo",
+      "url": "https://drive.google.com/file/d/1Mxg_PZPshqoe-le0b1WrTynW9eAiJQOz/view"
+    }
+  ],
+  "case": {
+    "title": "Pele dolorosa e erosões",
+    "presentation": "Paciente que iniciou medicação recente desenvolve febre, dor na pele e erosões orais e oculares.",
+    "question": "Qual prioridade?",
+    "options": [
+      "Avaliação urgente e retirada do possível desencadeante pela equipe",
+      "Aguardar mais dias de exposição",
+      "Tratar como urticária simples",
+      "Reintroduzir o medicamento para confirmar"
+    ],
+    "answer": 0,
+    "explanation": "Dor e mucosite com febre podem anunciar reação grave e não devem ser observadas sem avaliação.",
+    "reference": {
+      "title": "Diretriz S3 de necrólise epidérmica — diagnóstico e manejo inicial",
+      "url": "https://onlinelibrary.wiley.com/doi/10.1111/ddg.15515"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "farmacodermias-graves-alertas:f001",
+      "question": "Mucosite dolorosa após medicamento recente é um sinal de alerta?",
+      "answer": "Sim, especialmente se associada a dor cutânea, bolhas ou manifestações sistêmicas."
+    },
+    {
+      "id": "farmacodermias-graves-alertas:f002",
+      "question": "É adequado reexpor para confirmar uma suspeita de reação grave?",
+      "answer": "Não. A avaliação de causalidade usa história e investigação especializada sem reexposição deliberada."
+    }
+  ],
+  "questions": [
+    {
+      "id": "farmacodermias-graves-alertas:q001",
+      "stem": "Uma mulher iniciou um novo medicamento há duas semanas. Agora apresenta febre, lesões cutâneas dolorosas que se espalham e erosões na boca e nos olhos. A equipe ainda não mediu a extensão do descolamento e discute se precisa esperar a confirmação antes de tomar medidas iniciais.\n\nO que é mais apropriado?",
+      "options": [
+        "Observar em casa até definir a extensão",
+        "Reintroduzir para testar causalidade",
+        "Avaliar com urgência e retirar o medicamento suspeito conforme avaliação da equipe",
+        "Adiar o cuidado ocular até a alta"
+      ],
+      "answer": 2,
+      "explanation": "O reconhecimento de reação grave exige avaliação imediata, retirada orientada do suspeito e suporte e avaliação especializada conforme a gravidade observada.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Uma mulher iniciou um novo medicamento há duas semanas. Agora apresenta febre, lesões cutâneas dolorosas que se espalham e erosões na boca e nos olhos. A equipe ainda não mediu a extensão do descolamento e discute se precisa esperar a confirmação antes de tomar medidas iniciais.\n\nO que é mais apropriado?",
+        "options": [
+          "Observar em casa até definir a extensão",
+          "Reintroduzir para testar causalidade",
+          "Avaliar com urgência e retirar o medicamento suspeito conforme avaliação da equipe",
+          "Adiar o cuidado ocular até a alta"
+        ],
+        "answer": 2,
+        "why": [
+          "Dor cutânea e mucosite com febre indicam reação potencialmente grave e não permitem aguardar em casa a evolução ou a classificação definitiva.",
+          "Reexposição deliberada pode provocar nova reação grave e não é método apropriado para demonstrar causalidade na avaliação desse quadro clínico.",
+          "O reconhecimento de reação grave exige avaliação imediata, retirada orientada do suspeito e suporte e avaliação especializada conforme a gravidade observada.",
+          "O acometimento ocular requer avaliação precoce para evitar complicações; a assistência não deve ser postergada até a alta ou remissão cutânea."
+        ],
+        "key": "Dor, mucosa e repercussão sistêmica mudam urgência e conduta.",
+        "ref": "Diretriz S3 de necrólise epidérmica — diagnóstico e manejo inicial",
+        "url": "https://onlinelibrary.wiley.com/doi/10.1111/ddg.15515",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese própria com leitura textual dirigida do acervo e confronto com referências oficiais. Nenhum enunciado ou imagem do acervo foi importado.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "Diretriz S3 de necrólise epidérmica — diagnóstico e manejo inicial",
+        "url": "https://onlinelibrary.wiley.com/doi/10.1111/ddg.15515",
+        "scope": "Reconhecimento, avaliação de causalidade, retirada de suspeitos e encaminhamento."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Estratégia MED — Farmacodermias, resumo",
+        "url": "https://drive.google.com/file/d/1Mxg_PZPshqoe-le0b1WrTynW9eAiJQOz/view",
+        "scope": "Leitura de Stevens–Johnson, necrólise epidérmica tóxica e sinais de alerta; não cobre o manejo especializado completo. Arquivo no grupo “06. Farmacodermias” da coleção “Dermatologia- Extensivo”; não equivale à leitura integral da pasta.",
+        "driveFileId": "1Mxg_PZPshqoe-le0b1WrTynW9eAiJQOz",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}

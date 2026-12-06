@@ -1,0 +1,138 @@
+{
+  "schemaVersion": 1,
+  "id": "infeccao-de-sitio-cirurgico",
+  "legacyIndex": null,
+  "area": "Cirurgia",
+  "specialty": "Cirurgia Geral",
+  "title": "Infecção de sítio cirúrgico",
+  "subtitle": "Avaliar ferida operatória, profundidade e sinais de urgência",
+  "summary": [
+    [
+      "Compare evolução e extensão",
+      "Dor e inflamação leves podem fazer parte da recuperação inicial; piora progressiva, calor, vermelhidão que se expande e secreção purulenta aumentam a suspeita de infecção. Considere tempo desde a cirurgia, tipo de operação, comorbidades e antibioticoterapia."
+    ],
+    [
+      "Diferencie pele de problema mais profundo",
+      "Sinais superficiais não excluem coleção profunda ou comprometimento de órgão ou espaço. Febre, taquicardia, dor desproporcional ou disfunção orgânica exigem avaliação urgente. Em suspeita de deiscência profunda, procure avaliação cirúrgica imediata em vez de tratar como falha do curativo."
+    ],
+    [
+      "O tratamento depende de foco e gravidade",
+      "Avalie necessidade de coleta, imagem, antimicrobianos e controle do foco conforme equipe e protocolo. Drenagem indicada não é substituída por antimicrobiano isolado. Na alta, informe qual secreção ou piora exige retorno e garanta canal para contato."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Compare evolução e extensão",
+      "html": "<p>Dor e inflamação leves podem fazer parte da recuperação inicial; piora progressiva, calor, vermelhidão que se expande e secreção purulenta aumentam a suspeita de infecção. Considere tempo desde a cirurgia, tipo de operação, comorbidades e antibioticoterapia.</p>"
+    },
+    {
+      "title": "Diferencie pele de problema mais profundo",
+      "html": "<p>Sinais superficiais não excluem coleção profunda ou comprometimento de órgão ou espaço. Febre, taquicardia, dor desproporcional ou disfunção orgânica exigem avaliação urgente. Em suspeita de deiscência profunda, procure avaliação cirúrgica imediata em vez de tratar como falha do curativo.</p>"
+    },
+    {
+      "title": "O tratamento depende de foco e gravidade",
+      "html": "<p>Avalie necessidade de coleta, imagem, antimicrobianos e controle do foco conforme equipe e protocolo. Drenagem indicada não é substituída por antimicrobiano isolado. Na alta, informe qual secreção ou piora exige retorno e garanta canal para contato.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "NICE NG125 — Infecção de sítio cirúrgico: prevenção e tratamento",
+      "url": "https://www.nice.org.uk/guidance/ng125/chapter/Recommendations"
+    },
+    {
+      "title": "Estratégia MED — Complicações Pós-Operatórias, resumo",
+      "url": "https://drive.google.com/file/d/1P2C-j6s8P9cV24VN5cUtfocWCkreCMjT/view"
+    }
+  ],
+  "case": {
+    "title": "Ferida piora com febre",
+    "presentation": "Paciente apresenta secreção purulenta e febre após alta de cirurgia abdominal.",
+    "question": "Qual é a prioridade?",
+    "options": [
+      "Avaliar extensão e sinais sistêmicos com equipe cirúrgica",
+      "Esperar retorno de rotina",
+      "Trocar curativo sem examinar",
+      "Presumir seroma simples"
+    ],
+    "answer": 0,
+    "explanation": "Secreção purulenta associada a febre exige avaliação do foco e da condição geral.",
+    "reference": {
+      "title": "NICE NG125 — Infecção de sítio cirúrgico: prevenção e tratamento",
+      "url": "https://www.nice.org.uk/guidance/ng125/chapter/Recommendations"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "infeccao-de-sitio-cirurgico:f001",
+      "question": "Toda vermelhidão precoce de ferida significa infecção?",
+      "answer": "Não. Considere extensão, progressão, dor, secreção e repercussão sistêmica."
+    },
+    {
+      "id": "infeccao-de-sitio-cirurgico:f002",
+      "question": "Antibiótico isolado resolve todo foco cirúrgico?",
+      "answer": "Não. Coleção ou outra fonte ativa pode demandar controle do foco."
+    }
+  ],
+  "questions": [
+    {
+      "id": "infeccao-de-sitio-cirurgico:q001",
+      "stem": "No quinto dia após uma cirurgia abdominal, um paciente apresenta dor incisional progressiva, secreção purulenta, febre e taquicardia. A equipe da unidade nota que a ferida parece pior do que na avaliação anterior, mas ainda não sabe se há uma coleção profunda associada.\n\nQual é a abordagem mais apropriada?",
+      "options": [
+        "Aguardar consulta de rotina para nova revisão",
+        "Avaliar prontamente gravidade, profundidade e necessidade de controle de foco",
+        "Tratar apenas com limpeza superficial sem avaliar repercussão sistêmica",
+        "Considerar cicatrização habitual pela proximidade da cirurgia"
+      ],
+      "answer": 1,
+      "explanation": "O quadro pede avaliação sistêmica e cirúrgica, com investigação da profundidade e planejamento de antimicrobianos ou controle do foco quando indicado.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "No quinto dia após uma cirurgia abdominal, um paciente apresenta dor incisional progressiva, secreção purulenta, febre e taquicardia. A equipe da unidade nota que a ferida parece pior do que na avaliação anterior, mas ainda não sabe se há uma coleção profunda associada.\n\nQual é a abordagem mais apropriada?",
+        "options": [
+          "Aguardar consulta de rotina para nova revisão",
+          "Avaliar prontamente gravidade, profundidade e necessidade de controle de foco",
+          "Tratar apenas com limpeza superficial sem avaliar repercussão sistêmica",
+          "Considerar cicatrização habitual pela proximidade da cirurgia"
+        ],
+        "answer": 1,
+        "why": [
+          "A presença de sinais sistêmicos e piora local não deve aguardar consulta eletiva, pois pode representar infecção profunda ou complicada.",
+          "O quadro pede avaliação sistêmica e cirúrgica, com investigação da profundidade e planejamento de antimicrobianos ou controle do foco quando indicado.",
+          "Limpeza superficial não é suficiente sem avaliar coleção, necessidade de drenagem e repercussão sistêmica, especialmente quando já existe febre com taquicardia.",
+          "Cicatrização inicial pode causar inflamação discreta, mas dor progressiva, pus e sinais sistêmicos não devem ser presumidos como evolução habitual."
+        ],
+        "key": "O exame deve avaliar o paciente e a profundidade, não somente a superfície da ferida.",
+        "ref": "NICE NG125 — Infecção de sítio cirúrgico: prevenção e tratamento",
+        "url": "https://www.nice.org.uk/guidance/ng125/chapter/Recommendations",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese própria com leitura textual dirigida do acervo e confronto com referências oficiais. Nenhum enunciado ou imagem do acervo foi importado.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "NICE NG125 — Infecção de sítio cirúrgico: prevenção e tratamento",
+        "url": "https://www.nice.org.uk/guidance/ng125/chapter/Recommendations",
+        "scope": "Prevenção, informações de alta e tratamento de infecção."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Estratégia MED — Complicações Pós-Operatórias, resumo",
+        "url": "https://drive.google.com/file/d/1P2C-j6s8P9cV24VN5cUtfocWCkreCMjT/view",
+        "scope": "Leitura direcionada à classificação das infecções e diferenciação de complicações de ferida. Arquivo no grupo “18. Complicações Pós-Operatórias” da coleção “Cirurgia - Extensivo”; não equivale à leitura integral da pasta.",
+        "driveFileId": "1P2C-j6s8P9cV24VN5cUtfocWCkreCMjT",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}
