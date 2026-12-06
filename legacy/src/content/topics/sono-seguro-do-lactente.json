@@ -1,0 +1,135 @@
+{
+  "schemaVersion": 1,
+  "id": "sono-seguro-do-lactente",
+  "legacyIndex": null,
+  "area": "Pediatria",
+  "specialty": "Puericultura",
+  "title": "Sono seguro do lactente",
+  "subtitle": "Posição, superfície e orientação de todos os cuidadores",
+  "summary": [
+    [
+      "Coloque o bebê de barriga para cima para dormir",
+      "A orientação habitual vale para sono noturno e cochilos. Para supervisão acordada ou condições médicas específicas, há contextos diferentes; na dúvida, confirme com a equipe. Não use um refluxo comum como justificativa para inclinar o berço ou adotar posição de bruços."
+    ],
+    [
+      "Separe ambiente seguro de objetos de conforto",
+      "Use superfície própria, firme, plana e sem inclinação, com lençol ajustado e sem travesseiros, protetores, almofadas ou objetos soltos. Compartilhar o quarto pode facilitar cuidado sem compartilhar a cama. Sofá ou poltrona não são ambientes seguros para sono do lactente."
+    ],
+    [
+      "Converse com quem cuida durante o dia e a noite",
+      "Pergunte onde o bebê realmente dorme e o que dificulta cumprir as recomendações. Oriente todos os cuidadores, sem culpabilizar a família, e combine ajustes viáveis. Produtos comerciais e monitores não substituem o ambiente de sono seguro."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Coloque o bebê de barriga para cima para dormir",
+      "html": "<p>A orientação habitual vale para sono noturno e cochilos. Para supervisão acordada ou condições médicas específicas, há contextos diferentes; na dúvida, confirme com a equipe. Não use um refluxo comum como justificativa para inclinar o berço ou adotar posição de bruços.</p>"
+    },
+    {
+      "title": "Separe ambiente seguro de objetos de conforto",
+      "html": "<p>Use superfície própria, firme, plana e sem inclinação, com lençol ajustado e sem travesseiros, protetores, almofadas ou objetos soltos. Compartilhar o quarto pode facilitar cuidado sem compartilhar a cama. Sofá ou poltrona não são ambientes seguros para sono do lactente.</p>"
+    },
+    {
+      "title": "Converse com quem cuida durante o dia e a noite",
+      "html": "<p>Pergunte onde o bebê realmente dorme e o que dificulta cumprir as recomendações. Oriente todos os cuidadores, sem culpabilizar a família, e combine ajustes viáveis. Produtos comerciais e monitores não substituem o ambiente de sono seguro.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "American Academy of Pediatrics — Recomendações atualizadas para um ambiente seguro de sono",
+      "url": "https://publications.aap.org/pediatrics/article/150/1/e2022057990/188304/Sleep-Related-Infant-Deaths-Updated-2022-Recommendations"
+    },
+    {
+      "title": "Ministério da Saúde — Primeira consulta do recém-nascido",
+      "url": "https://linhasdecuidado.saude.gov.br/portal/puericultura/unidade-de-atencao-primaria/recem-nascido/index.php/keris24d"
+    }
+  ],
+  "case": {
+    "title": "Um conselho para a soneca",
+    "presentation": "Familiares perguntam se posição de lado é mais segura no cochilo de um bebê saudável.",
+    "question": "Qual orientação é apropriada?",
+    "options": [
+      "Iniciar cada sono de barriga para cima, em superfície firme e plana",
+      "Colocar de lado com suporte de almofadas",
+      "Inclinar a superfície por rotina",
+      "Usar sofá porque o bebê fica perto do cuidador"
+    ],
+    "answer": 0,
+    "explanation": "A posição supina e um ambiente adequado valem também para o cochilo.",
+    "reference": {
+      "title": "American Academy of Pediatrics — Recomendações atualizadas para um ambiente seguro de sono",
+      "url": "https://publications.aap.org/pediatrics/article/150/1/e2022057990/188304/Sleep-Related-Infant-Deaths-Updated-2022-Recommendations"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "sono-seguro-do-lactente:f001",
+      "question": "A recomendação de posição vale apenas de noite?",
+      "answer": "Não. Vale para todos os sonos, inclusive cochilos."
+    },
+    {
+      "id": "sono-seguro-do-lactente:f002",
+      "question": "Dormir no mesmo quarto exige compartilhar a cama?",
+      "answer": "Não. É possível manter o bebê no mesmo quarto em uma superfície separada e segura."
+    }
+  ],
+  "questions": [
+    {
+      "id": "sono-seguro-do-lactente:q001",
+      "stem": "Em consulta de puericultura, pais de um lactente saudável relatam que o bebê dorme de barriga para cima à noite, mas a avó usa uma almofada para colocá-lo de lado nos cochilos. A equipe quer combinar uma orientação única e viável para todos os cuidadores.\n\nQual é a conduta apropriada?",
+      "options": [
+        "Orientar posição de barriga para cima em todo sono, em superfície firme e plana, sem almofadas",
+        "Permitir posição lateral se houver almofadas de apoio e o sono for curto",
+        "Inclinar o berço para todo bebê antes de dormir",
+        "Usar monitor doméstico como substituto das medidas sobre posição e superfície"
+      ],
+      "answer": 0,
+      "explanation": "As recomendações valem em qualquer sono e combinam posição supina, superfície apropriada e ausência de objetos soltos, inclusive em cochilos supervisionados.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Em consulta de puericultura, pais de um lactente saudável relatam que o bebê dorme de barriga para cima à noite, mas a avó usa uma almofada para colocá-lo de lado nos cochilos. A equipe quer combinar uma orientação única e viável para todos os cuidadores.\n\nQual é a conduta apropriada?",
+        "options": [
+          "Orientar posição de barriga para cima em todo sono, em superfície firme e plana, sem almofadas",
+          "Permitir posição lateral se houver almofadas de apoio e o sono for curto",
+          "Inclinar o berço para todo bebê antes de dormir",
+          "Usar monitor doméstico como substituto das medidas sobre posição e superfície"
+        ],
+        "answer": 0,
+        "why": [
+          "As recomendações valem em qualquer sono e combinam posição supina, superfície apropriada e ausência de objetos soltos, inclusive em cochilos supervisionados.",
+          "Posição lateral e almofadas não fazem parte de um ambiente seguro, e duração curta do cochilo não elimina a necessidade de orientação.",
+          "A inclinação não é medida de rotina para sono seguro e não deve ser introduzida sem indicação individual avaliada pelo serviço.",
+          "Monitores não substituem posição, superfície adequada e redução de objetos no espaço de sono, mesmo quando usados para outras finalidades."
+        ],
+        "key": "Dê a mesma orientação prática a quem cuida do bebê às duas da tarde e às duas da manhã.",
+        "ref": "American Academy of Pediatrics — Recomendações atualizadas para um ambiente seguro de sono",
+        "url": "https://publications.aap.org/pediatrics/article/150/1/e2022057990/188304/Sleep-Related-Infant-Deaths-Updated-2022-Recommendations",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "A apostila candidata não foi adotada como fonte. Síntese baseada em recomendações oficiais, sem atribuir leitura ao grupo.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": false,
+    "externalReview": [
+      {
+        "title": "American Academy of Pediatrics — Recomendações atualizadas para um ambiente seguro de sono",
+        "url": "https://publications.aap.org/pediatrics/article/150/1/e2022057990/188304/Sleep-Related-Infant-Deaths-Updated-2022-Recommendations",
+        "scope": "Posição supina em cada sono, superfície firme e plana e ambiente sem itens soltos."
+      },
+      {
+        "title": "Ministério da Saúde — Primeira consulta do recém-nascido",
+        "url": "https://linhasdecuidado.saude.gov.br/portal/puericultura/unidade-de-atencao-primaria/recem-nascido/index.php/keris24d",
+        "scope": "Orientações de puericultura e posição supina para dormir."
+      }
+    ],
+    "sourceCoverage": []
+  }
+}

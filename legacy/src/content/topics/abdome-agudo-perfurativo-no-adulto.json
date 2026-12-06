@@ -1,0 +1,135 @@
+{
+  "schemaVersion": 1,
+  "id": "abdome-agudo-perfurativo-no-adulto",
+  "legacyIndex": null,
+  "area": "Cirurgia",
+  "specialty": "Cirurgia Geral",
+  "title": "Abdome agudo perfurativo no adulto",
+  "subtitle": "Peritonite, limites da radiografia e avaliação cirúrgica precoce",
+  "summary": [
+    [
+      "Reconhecer o padrão",
+      "A história de dor de início súbito seguida de dor difusa e defesa involuntária eleva a suspeita de perfuração de víscera oca. Úlcera gastroduodenal, diverticulite, isquemia intestinal e complicação iatrogênica são possibilidades clínicas distintas. Examine sinais vitais e perfusão: taquicardia, hipotensão e alteração mental exigem resposta imediata. Apresentações pouco exuberantes não excluem perfuração, sobretudo se ela está contida."
+    ],
+    [
+      "Imagem não substitui a avaliação de gravidade",
+      "Em paciente estável, a tomografia é preferível quando disponível na suspeita de perfuração péptica. Avalie distribuição de ar, líquido e sinais que ajudem a localizar a origem. Se tomografia não estiver prontamente disponível, a radiografia pode detectar ar livre, mas a ausência desse achado não exclui perfuração. Acione a equipe cirúrgica cedo, sem aguardar imagem que atrase cuidados decisivos diante de choque e peritonite."
+    ],
+    [
+      "Tratar a instabilidade e planejar controle do foco",
+      "Comece reanimação, mantenha jejum, obtenha acesso venoso e envolva a cirurgia em paralelo. Na suspeita de perfuração péptica com peritonite, antibiótico intravenoso empírico com cobertura apropriada ao foco intra-abdominal e ao protocolo local faz parte da resposta, mas não substitui controle do foco. Observação não é rotina: exige seleção excepcional, estabilidade, ausência de peritonite ou sepse e evidência de perfuração selada, com monitorização e acesso imediato à intervenção."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Reconhecer o padrão",
+      "html": "<p>A história de dor de início súbito seguida de dor difusa e defesa involuntária eleva a suspeita de perfuração de víscera oca. Úlcera gastroduodenal, diverticulite, isquemia intestinal e complicação iatrogênica são possibilidades clínicas distintas. Examine sinais vitais e perfusão: taquicardia, hipotensão e alteração mental exigem resposta imediata. Apresentações pouco exuberantes não excluem perfuração, sobretudo se ela está contida.</p>"
+    },
+    {
+      "title": "Imagem não substitui a avaliação de gravidade",
+      "html": "<p>Em paciente estável, a tomografia é preferível quando disponível na suspeita de perfuração péptica. Avalie distribuição de ar, líquido e sinais que ajudem a localizar a origem. Se tomografia não estiver prontamente disponível, a radiografia pode detectar ar livre, mas a ausência desse achado não exclui perfuração. Acione a equipe cirúrgica cedo, sem aguardar imagem que atrase cuidados decisivos diante de choque e peritonite.</p>"
+    },
+    {
+      "title": "Tratar a instabilidade e planejar controle do foco",
+      "html": "<p>Comece reanimação, mantenha jejum, obtenha acesso venoso e envolva a cirurgia em paralelo. Na suspeita de perfuração péptica com peritonite, antibiótico intravenoso empírico com cobertura apropriada ao foco intra-abdominal e ao protocolo local faz parte da resposta, mas não substitui controle do foco. Observação não é rotina: exige seleção excepcional, estabilidade, ausência de peritonite ou sepse e evidência de perfuração selada, com monitorização e acesso imediato à intervenção.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "WSES — diretriz sobre úlcera péptica perfurada e hemorrágica",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6947898/"
+    },
+    {
+      "title": "WSES, GAIS, SIS-E e SIS-A — diretriz de controle de foco em cirurgia de emergência",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10362628/"
+    }
+  ],
+  "case": {
+    "title": "Radiografia sem pneumoperitônio",
+    "presentation": "Homem de 53 anos, estável, com dor epigástrica súbita e defesa ao exame. A radiografia não mostra ar livre.",
+    "question": "Como interpretar esse resultado?",
+    "options": [
+      "Exclui perfuração",
+      "Confirma tratamento ambulatorial",
+      "Não exclui perfuração: buscar TC e envolver a cirurgia",
+      "Indica endoscopia ambulatorial como primeiro passo"
+    ],
+    "answer": 2,
+    "explanation": "A radiografia tem sensibilidade limitada. A clínica mantém a suspeita, e tomografia e avaliação cirúrgica são pertinentes no paciente estável.",
+    "reference": {
+      "title": "WSES — diretriz sobre úlcera péptica perfurada e hemorrágica",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6947898/"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "abdome-agudo-perfurativo-no-adulto:f001",
+      "question": "Radiografia sem ar livre afasta perfuração gastroduodenal?",
+      "answer": "Não. Se a suspeita persiste, considere tomografia conforme estabilidade e acesso, com avaliação cirúrgica precoce."
+    },
+    {
+      "id": "abdome-agudo-perfurativo-no-adulto:f002",
+      "question": "Qual o papel do antibiótico na perfuração acompanhada de peritonite?",
+      "answer": "É um componente do manejo inicial e não substitui o controle do foco."
+    }
+  ],
+  "questions": [
+    {
+      "id": "abdome-agudo-perfurativo-no-adulto:q001",
+      "stem": "Uma mulher de 61 anos chega ao pronto atendimento após dor epigástrica abrupta que se tornou difusa. Está sonolenta, taquicárdica, com pressão arterial de 82 por 48 mmHg, extremidades frias e defesa abdominal involuntária generalizada.\n\nQual deve ser a prioridade?",
+      "options": [
+        "Aguardar tomografia para iniciar medidas",
+        "Reanimar e acionar cirurgia em paralelo, com antibiótico e preparo para controle urgente do foco",
+        "Realizar endoscopia digestiva antes da reanimação",
+        "Prescrever antibiótico e observar para verificar se a dor cede"
+      ],
+      "answer": 1,
+      "explanation": "A combinação de choque e peritonite pede reanimação imediata, antibiótico precoce e avaliação cirúrgica paralela para definir o controle do foco.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Uma mulher de 61 anos chega ao pronto atendimento após dor epigástrica abrupta que se tornou difusa. Está sonolenta, taquicárdica, com pressão arterial de 82 por 48 mmHg, extremidades frias e defesa abdominal involuntária generalizada.\n\nQual deve ser a prioridade?",
+        "options": [
+          "Aguardar tomografia para iniciar medidas",
+          "Reanimar e acionar cirurgia em paralelo, com antibiótico e preparo para controle urgente do foco",
+          "Realizar endoscopia digestiva antes da reanimação",
+          "Prescrever antibiótico e observar para verificar se a dor cede"
+        ],
+        "answer": 1,
+        "why": [
+          "Aguardar a tomografia antes de reanimar ignora sinais de choque em uma apresentação com peritonite generalizada e pode atrasar controle do foco.",
+          "A combinação de choque e peritonite pede reanimação imediata, antibiótico precoce e avaliação cirúrgica paralela para definir o controle do foco.",
+          "A endoscopia não é o exame inicial nessa apresentação e não deve preceder a estabilização ou a avaliação de uma possível perfuração.",
+          "Antibiótico é importante, mas observação isolada é inadequada quando há instabilidade e sinais peritoneais, pois não resolve a contaminação em curso."
+        ],
+        "key": "Peritonite com choque exige ações paralelas, não uma fila de exames antes da reanimação.",
+        "ref": "WSES — diretriz sobre úlcera péptica perfurada e hemorrágica",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6947898/",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Apostila indicada no inventário não utilizada para síntese; nenhuma leitura do grupo é creditada neste capítulo.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": false,
+    "externalReview": [
+      {
+        "title": "WSES — diretriz sobre úlcera péptica perfurada e hemorrágica",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6947898/",
+        "scope": "Imagem, reanimação e indicação de controle de foco na perfuração gastroduodenal."
+      },
+      {
+        "title": "WSES, GAIS, SIS-E e SIS-A — diretriz de controle de foco em cirurgia de emergência",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10362628/",
+        "scope": "Princípios e diferenças de controle de foco conforme a causa das infecções intra-abdominais."
+      }
+    ],
+    "sourceCoverage": []
+  }
+}

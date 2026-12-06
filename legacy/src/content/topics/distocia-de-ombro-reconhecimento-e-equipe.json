@@ -1,0 +1,138 @@
+{
+  "schemaVersion": 1,
+  "id": "distocia-de-ombro-reconhecimento-e-equipe",
+  "legacyIndex": null,
+  "area": "Ginecologia e Obstetrícia",
+  "specialty": "Obstetrícia",
+  "title": "Distocia de ombro: reconhecimento e resposta em equipe",
+  "subtitle": "Identificação imediata, acionamento do protocolo e segurança",
+  "summary": [
+    [
+      "Reconheça a dificuldade e declare a emergência",
+      "A dificuldade de desprender os ombros após a saída da cabeça, apesar da assistência habitual, exige reconhecer distocia e chamar ajuda. Fatores de risco não predizem todos os casos. A equipe precisa de comunicação clara e de protocolo treinado."
+    ],
+    [
+      "Evite aumentar a força para vencer a resistência",
+      "Tração excessiva e pressão sobre o fundo uterino não são respostas adequadas. Acione prontamente apoio obstétrico e neonatal e aplique o protocolo institucional com profissionais treinados, sem improvisar manobras fora do contexto assistencial."
+    ],
+    [
+      "Documente e avalie após o nascimento",
+      "Registre o reconhecimento, as condutas realizadas e os desfechos. Avalie a pessoa que pariu e o recém-nascido para identificar complicações e necessidades de cuidado. Explique o ocorrido à família e combine seguimento conforme achados."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Reconheça a dificuldade e declare a emergência",
+      "html": "<p>A dificuldade de desprender os ombros após a saída da cabeça, apesar da assistência habitual, exige reconhecer distocia e chamar ajuda. Fatores de risco não predizem todos os casos. A equipe precisa de comunicação clara e de protocolo treinado.</p>"
+    },
+    {
+      "title": "Evite aumentar a força para vencer a resistência",
+      "html": "<p>Tração excessiva e pressão sobre o fundo uterino não são respostas adequadas. Acione prontamente apoio obstétrico e neonatal e aplique o protocolo institucional com profissionais treinados, sem improvisar manobras fora do contexto assistencial.</p>"
+    },
+    {
+      "title": "Documente e avalie após o nascimento",
+      "html": "<p>Registre o reconhecimento, as condutas realizadas e os desfechos. Avalie a pessoa que pariu e o recém-nascido para identificar complicações e necessidades de cuidado. Explique o ocorrido à família e combine seguimento conforme achados.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "FEBRASGO — Posicionamento sobre manejo da distocia de ombro",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9948238/"
+    },
+    {
+      "title": "Estratégia MED — Mecanismo de Parto e Fases Clínicas do Parto, livro digital",
+      "url": "https://drive.google.com/file/d/1MdFCsitjmLlmgpmJmO8BMpIQq0-rwd-6/view"
+    }
+  ],
+  "case": {
+    "title": "A cabeça nasceu, os ombros não se desprendem",
+    "presentation": "A equipe encontra resistência inesperada ao desprendimento dos ombros.",
+    "question": "Qual deve ser a postura inicial?",
+    "options": [
+      "Declarar a emergência, chamar ajuda e seguir o protocolo treinado",
+      "Aumentar força de tração como única resposta",
+      "Aplicar pressão fúndica por rotina",
+      "Esperar sem chamar a equipe"
+    ],
+    "answer": 0,
+    "explanation": "Reconhecimento e mobilização imediata da equipe permitem resposta organizada, sem força excessiva.",
+    "reference": {
+      "title": "FEBRASGO — Posicionamento sobre manejo da distocia de ombro",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9948238/"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "distocia-de-ombro-reconhecimento-e-equipe:f001",
+      "question": "A ausência de fatores de risco exclui distocia de ombro?",
+      "answer": "Não. A equipe precisa estar preparada mesmo quando a emergência não foi prevista."
+    },
+    {
+      "id": "distocia-de-ombro-reconhecimento-e-equipe:f002",
+      "question": "É apropriado exercer pressão no fundo uterino para resolver a distocia?",
+      "answer": "Não. Acione o protocolo e a equipe treinada, evitando pressão fúndica e tração excessiva."
+    }
+  ],
+  "questions": [
+    {
+      "id": "distocia-de-ombro-reconhecimento-e-equipe:q001",
+      "stem": "Durante um parto vaginal, a cabeça fetal nasce, mas os ombros não se desprendem com a assistência habitual. A sala dispõe de equipe e de um protocolo treinado de distocia de ombro. Uma pessoa sugere aumentar a força de tração porque a dificuldade foi inesperada.\n\nQual é a resposta mais apropriada?",
+      "options": [
+        "Declarar a emergência, chamar ajuda e executar o protocolo, evitando tração excessiva e pressão fúndica",
+        "Aumentar a força de tração antes de alertar os demais profissionais",
+        "Aplicar pressão fúndica como resposta de rotina diante da resistência",
+        "Esperar sem mobilizar apoio porque não havia previsão de distocia"
+      ],
+      "answer": 0,
+      "explanation": "Reconhecimento explícito e acionamento da equipe permitem uma resposta coordenada; pressão fúndica e tração excessiva não fazem parte do manejo seguro.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Durante um parto vaginal, a cabeça fetal nasce, mas os ombros não se desprendem com a assistência habitual. A sala dispõe de equipe e de um protocolo treinado de distocia de ombro. Uma pessoa sugere aumentar a força de tração porque a dificuldade foi inesperada.\n\nQual é a resposta mais apropriada?",
+        "options": [
+          "Declarar a emergência, chamar ajuda e executar o protocolo, evitando tração excessiva e pressão fúndica",
+          "Aumentar a força de tração antes de alertar os demais profissionais",
+          "Aplicar pressão fúndica como resposta de rotina diante da resistência",
+          "Esperar sem mobilizar apoio porque não havia previsão de distocia"
+        ],
+        "answer": 0,
+        "why": [
+          "Reconhecimento explícito e acionamento da equipe permitem uma resposta coordenada; pressão fúndica e tração excessiva não fazem parte do manejo seguro.",
+          "Força excessiva pode agravar lesões e não substitui o protocolo organizado nem o acionamento oportuno de apoio obstétrico e neonatal.",
+          "Pressão sobre o fundo uterino não é recomendada e pode piorar a impactação ou produzir outros prejuízos em uma emergência obstétrica.",
+          "Distocia pode ocorrer sem previsão confiável, portanto a ausência de sinais prévios não é motivo para adiar o anúncio ou a mobilização."
+        ],
+        "key": "Reconheça, chame ajuda e siga o protocolo sem aumentar força de forma improvisada.",
+        "ref": "FEBRASGO — Posicionamento sobre manejo da distocia de ombro",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9948238/",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese própria com leitura textual dirigida do acervo e confronto com referências oficiais. Nenhum enunciado ou imagem do acervo foi importado.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "FEBRASGO — Posicionamento sobre manejo da distocia de ombro",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9948238/",
+        "scope": "Reconhecimento, resposta organizada, medidas a evitar e registro após o nascimento."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Estratégia MED — Mecanismo de Parto e Fases Clínicas do Parto, livro digital",
+        "url": "https://drive.google.com/file/d/1MdFCsitjmLlmgpmJmO8BMpIQq0-rwd-6/view",
+        "scope": "Leitura dirigida ao desprendimento dos ombros e ao reconhecimento da distocia; manejo confrontado com FEBRASGO. Arquivo no grupo “18. Mecanismo de Parto e Fases Clínicas do Parto” da coleção “Obstetrícia - Extensivo 25 (1)”; não equivale à leitura integral da pasta.",
+        "driveFileId": "1MdFCsitjmLlmgpmJmO8BMpIQq0-rwd-6",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}
