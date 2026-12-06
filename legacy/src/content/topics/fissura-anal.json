@@ -1,0 +1,138 @@
+{
+  "schemaVersion": 1,
+  "id": "fissura-anal",
+  "legacyIndex": null,
+  "area": "Cirurgia",
+  "specialty": "Coloproctologia",
+  "title": "Fissura anal",
+  "subtitle": "Reconhecer o quadro típico e os sinais de apresentação atípica",
+  "summary": [
+    [
+      "Dor defecatória e sangue vivo superficial são pistas",
+      "Dor aguda durante ou após evacuar, às vezes com sangue no papel, sugere fissura, especialmente após fezes endurecidas. Inspeção delicada pode mostrar lesão na linha média; evite exame forçado quando a dor for intensa e não presuma que todo sangramento tem a mesma causa."
+    ],
+    [
+      "Localização e evolução ajudam a separar quadros",
+      "Lesões laterais ou múltiplas são atípicas e devem motivar avaliação de causas secundárias. Dor constante com febre ou massa pode indicar abscesso. Sangramento persistente, anemia ou mudança do hábito intestinal justificam avaliação própria."
+    ],
+    [
+      "Comece reduzindo trauma evacuatório",
+      "Para fissura aguda típica, medidas como fibras, regularização da consistência das fezes e banho de assento podem ajudar. Quadros persistentes podem requerer tratamento tópico específico e avaliação coloproctológica. A decisão de procedimento considera refratariedade e risco de incontinência."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Dor defecatória e sangue vivo superficial são pistas",
+      "html": "<p>Dor aguda durante ou após evacuar, às vezes com sangue no papel, sugere fissura, especialmente após fezes endurecidas. Inspeção delicada pode mostrar lesão na linha média; evite exame forçado quando a dor for intensa e não presuma que todo sangramento tem a mesma causa.</p>"
+    },
+    {
+      "title": "Localização e evolução ajudam a separar quadros",
+      "html": "<p>Lesões laterais ou múltiplas são atípicas e devem motivar avaliação de causas secundárias. Dor constante com febre ou massa pode indicar abscesso. Sangramento persistente, anemia ou mudança do hábito intestinal justificam avaliação própria.</p>"
+    },
+    {
+      "title": "Comece reduzindo trauma evacuatório",
+      "html": "<p>Para fissura aguda típica, medidas como fibras, regularização da consistência das fezes e banho de assento podem ajudar. Quadros persistentes podem requerer tratamento tópico específico e avaliação coloproctológica. A decisão de procedimento considera refratariedade e risco de incontinência.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "American Society of Colon and Rectal Surgeons — Diretriz de fissuras anais (2023)",
+      "url": "https://doi.org/10.1097/DCR.0000000000002664"
+    },
+    {
+      "title": "Estratégia MED — Proctologia, resumo",
+      "url": "https://drive.google.com/file/d/1bHgbLLwehjmUvkc4btEtqxWR9feIFOcr/view"
+    }
+  ],
+  "case": {
+    "title": "Fissuras laterais e recorrentes",
+    "presentation": "Pessoa tem múltiplas lesões laterais e queixa intestinal crônica.",
+    "question": "O que deve ser feito?",
+    "options": [
+      "Investigar causas secundárias, sem presumir fissura primária",
+      "Encerrar avaliação pelo achado",
+      "Tratar qualquer sangramento como hemorroida",
+      "Aguardar febre para avaliar"
+    ],
+    "answer": 0,
+    "explanation": "Localização lateral ou múltipla é atípica e pede avaliação dirigida.",
+    "reference": {
+      "title": "American Society of Colon and Rectal Surgeons — Diretriz de fissuras anais (2023)",
+      "url": "https://doi.org/10.1097/DCR.0000000000002664"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "fissura-anal:f001",
+      "question": "Qual padrão de dor favorece fissura típica?",
+      "answer": "Dor intensa durante ou logo após evacuar, às vezes com sangue vivo no papel."
+    },
+    {
+      "id": "fissura-anal:f002",
+      "question": "Qual apresentação muda a investigação?",
+      "answer": "Lesões laterais ou múltiplas, sangramento persistente ou sintomas sistêmicos ou intestinais associados."
+    }
+  ],
+  "questions": [
+    {
+      "id": "fissura-anal:q001",
+      "stem": "Uma pessoa de 29 anos refere dor ao evacuar e pequenas manchas de sangue vivo. A inspeção cuidadosa identifica duas fissuras laterais. Ela relata ainda episódios de diarreia prolongada e perda de peso. Não há sinais de choque, e a equipe discute se deve seguir apenas as orientações usuais.\n\nQual é a melhor estratégia?",
+      "options": [
+        "Investigar causas secundárias e organizar encaminhamento",
+        "Supor fissura primária por haver dor na evacuação",
+        "Ignorar sintomas intestinais e indicar apenas fibra",
+        "Concluir que se trata de hemorroida pelo sangue vivo"
+      ],
+      "answer": 0,
+      "explanation": "Lesões laterais múltiplas e sintomas intestinais sistêmicos justificam avaliação ampliada para causas secundárias, incluindo doença inflamatória, conforme exame e história.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Uma pessoa de 29 anos refere dor ao evacuar e pequenas manchas de sangue vivo. A inspeção cuidadosa identifica duas fissuras laterais. Ela relata ainda episódios de diarreia prolongada e perda de peso. Não há sinais de choque, e a equipe discute se deve seguir apenas as orientações usuais.\n\nQual é a melhor estratégia?",
+        "options": [
+          "Investigar causas secundárias e organizar encaminhamento",
+          "Supor fissura primária por haver dor na evacuação",
+          "Ignorar sintomas intestinais e indicar apenas fibra",
+          "Concluir que se trata de hemorroida pelo sangue vivo"
+        ],
+        "answer": 0,
+        "why": [
+          "Lesões laterais múltiplas e sintomas intestinais sistêmicos justificam avaliação ampliada para causas secundárias, incluindo doença inflamatória, conforme exame e história.",
+          "Dor defecatória sugere fissura, mas não explica o padrão atípico nem autoriza concluir que a condição é primária sem avaliação adicional.",
+          "Fibras podem ajudar em fissura típica, porém não substituem a investigação necessária para perdas ponderais e diarreia persistente com lesões atípicas.",
+          "Sangue vivo pode surgir em causas distintas; o achado de lesões laterais e outros sintomas não é explicado pela cor do sangue."
+        ],
+        "key": "Sangramento pequeno não torna uma fissura atípica automaticamente benigna.",
+        "ref": "American Society of Colon and Rectal Surgeons — Diretriz de fissuras anais (2023)",
+        "url": "https://doi.org/10.1097/DCR.0000000000002664",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese própria com leitura textual dirigida do acervo e confronto com referências oficiais. Nenhum enunciado ou imagem do acervo foi importado.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "American Society of Colon and Rectal Surgeons — Diretriz de fissuras anais (2023)",
+        "url": "https://doi.org/10.1097/DCR.0000000000002664",
+        "scope": "Apresentação, tratamento inicial e critérios de encaminhamento."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Estratégia MED — Proctologia, resumo",
+        "url": "https://drive.google.com/file/d/1bHgbLLwehjmUvkc4btEtqxWR9feIFOcr/view",
+        "scope": "Leitura dirigida à seção de fissura anal, achados, duração e tratamento; não inclui as demais doenças anorretais. Arquivo no grupo “27. Proctologia” da coleção “Cirurgia - Extensivo”; não equivale à leitura integral da pasta.",
+        "driveFileId": "1bHgbLLwehjmUvkc4btEtqxWR9feIFOcr",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}

@@ -1,0 +1,147 @@
+{
+  "schemaVersion": 1,
+  "id": "apneia-obstrutiva-do-sono-na-infancia",
+  "legacyIndex": null,
+  "area": "Pediatria",
+  "specialty": "Otorrinolaringologia Pediátrica",
+  "title": "Apneia obstrutiva do sono na infância",
+  "subtitle": "Ronco habitual, pausas testemunhadas e encaminhamento",
+  "summary": [
+    [
+      "Pergunte o que acontece enquanto a criança dorme",
+      "Ronco habitual, pausas observadas, esforço para respirar e sono agitado sustentam suspeita. Em crianças, alterações de atenção, comportamento, desempenho escolar ou crescimento podem ser mais aparentes que sonolência."
+    ],
+    [
+      "Tamanho das amígdalas não basta",
+      "Hipertrofia adenotonsilar e obesidade são fatores importantes. História e exame não distinguem com segurança ronco primário de apneia em todos os casos. A polissonografia é a referência diagnóstica; fluxos de encaminhamento e critérios pré-operatórios variam com risco e acesso."
+    ],
+    [
+      "Não encerre o cuidado se os sintomas persistirem",
+      "A equipe avalia anatomia, comorbidades e gravidade para decidir abordagem. Após tratamento, reavalie o sono e o impacto funcional. Casos de maior risco ou com sintomas persistentes podem precisar de avaliação objetiva novamente."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Pergunte o que acontece enquanto a criança dorme",
+      "html": "<p>Ronco habitual, pausas observadas, esforço para respirar e sono agitado sustentam suspeita. Em crianças, alterações de atenção, comportamento, desempenho escolar ou crescimento podem ser mais aparentes que sonolência.</p>"
+    },
+    {
+      "title": "Tamanho das amígdalas não basta",
+      "html": "<p>Hipertrofia adenotonsilar e obesidade são fatores importantes. História e exame não distinguem com segurança ronco primário de apneia em todos os casos. A polissonografia é a referência diagnóstica; fluxos de encaminhamento e critérios pré-operatórios variam com risco e acesso.</p>"
+    },
+    {
+      "title": "Não encerre o cuidado se os sintomas persistirem",
+      "html": "<p>A equipe avalia anatomia, comorbidades e gravidade para decidir abordagem. Após tratamento, reavalie o sono e o impacto funcional. Casos de maior risco ou com sintomas persistentes podem precisar de avaliação objetiva novamente.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "American Academy of Pediatrics — Apneia obstrutiva do sono na infância",
+      "url": "https://publications.aap.org/pediatrics/article/130/3/576/30284/Diagnosis-and-Management-of-Childhood-Obstructive"
+    },
+    {
+      "title": "AAO–HNS — Tonsilectomia na infância",
+      "url": "https://www.entnet.org/quality-practice/quality-products/clinical-practice-guidelines/tonsillectomy-in-children-update/"
+    },
+    {
+      "title": "Diógenes Paiva — Laringologia e Apneia do Sono na Infância, resumo",
+      "url": "https://drive.google.com/file/d/1bnuewfBNPyPlcx5wGNB_XpnmUgqBz5Fy/view"
+    }
+  ],
+  "case": {
+    "title": "Ronco e pausas",
+    "presentation": "Criança com ronco frequente e pausas testemunhadas também passou a ter dificuldade de atenção.",
+    "question": "Qual ação é apropriada?",
+    "options": [
+      "Avaliar suspeita e encaminhar para investigação",
+      "Tratar como ronco primário sem avaliação",
+      "Diagnosticar só pelo tamanho das amígdalas",
+      "Aguardar sonolência intensa para investigar"
+    ],
+    "answer": 0,
+    "explanation": "O conjunto noturno e diurno sustenta investigação de obstrução durante o sono.",
+    "reference": {
+      "title": "American Academy of Pediatrics — Apneia obstrutiva do sono na infância",
+      "url": "https://publications.aap.org/pediatrics/article/130/3/576/30284/Diagnosis-and-Management-of-Childhood-Obstructive"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "apneia-obstrutiva-do-sono-na-infancia:f001",
+      "question": "Ronco habitual sempre significa apneia?",
+      "answer": "Não. A avaliação procura pausas, esforço, repercussões e fatores de risco."
+    },
+    {
+      "id": "apneia-obstrutiva-do-sono-na-infancia:f002",
+      "question": "Polissonografia tem qual papel?",
+      "answer": "É exame de referência para documentar eventos respiratórios e gravidade na infância."
+    }
+  ],
+  "questions": [
+    {
+      "id": "apneia-obstrutiva-do-sono-na-infancia:q001",
+      "stem": "Uma criança de seis anos ronca na maioria das noites, tem pausas respiratórias presenciadas e transpira durante o sono. A professora relata piora da atenção, mas os pais não percebem sonolência durante o dia. O exame mostra aumento das amígdalas e o crescimento até agora está preservado.\n\nQual interpretação é mais adequada?",
+      "options": [
+        "A ausência de sonolência exclui apneia",
+        "Diagnosticar e graduar apenas pela aparência das amígdalas",
+        "Investigar apneia pediátrica e considerar polissonografia conforme acesso e risco",
+        "Esperar perda de peso antes de qualquer avaliação"
+      ],
+      "answer": 2,
+      "explanation": "Ronco habitual, pausas observadas e repercussão escolar sustentam avaliação estruturada, com investigação objetiva ou encaminhamento apropriado ao fluxo disponível.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Uma criança de seis anos ronca na maioria das noites, tem pausas respiratórias presenciadas e transpira durante o sono. A professora relata piora da atenção, mas os pais não percebem sonolência durante o dia. O exame mostra aumento das amígdalas e o crescimento até agora está preservado.\n\nQual interpretação é mais adequada?",
+        "options": [
+          "A ausência de sonolência exclui apneia",
+          "Diagnosticar e graduar apenas pela aparência das amígdalas",
+          "Investigar apneia pediátrica e considerar polissonografia conforme acesso e risco",
+          "Esperar perda de peso antes de qualquer avaliação"
+        ],
+        "answer": 2,
+        "why": [
+          "Sonolência não é obrigatória em crianças com apneia; alterações de atenção e comportamento podem representar repercussões diurnas relevantes do sono fragmentado.",
+          "O tamanho das amígdalas ajuda a formular a hipótese, mas não determina sozinho se existe apneia nem a gravidade dos eventos.",
+          "Ronco habitual, pausas observadas e repercussão escolar sustentam avaliação estruturada, com investigação objetiva ou encaminhamento apropriado ao fluxo disponível.",
+          "Crescimento preservado ou ausência de perda de peso não anulam os sinais respiratórios e não justificam postergar a investigação indicada."
+        ],
+        "key": "Pergunte por pausas e repercussão diurna; a criança não precisa estar sonolenta.",
+        "ref": "American Academy of Pediatrics — Apneia obstrutiva do sono na infância",
+        "url": "https://publications.aap.org/pediatrics/article/130/3/576/30284/Diagnosis-and-Management-of-Childhood-Obstructive",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese própria com leitura textual dirigida do acervo e confronto com referências oficiais. Nenhum enunciado ou imagem do acervo foi importado.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "American Academy of Pediatrics — Apneia obstrutiva do sono na infância",
+        "url": "https://publications.aap.org/pediatrics/article/130/3/576/30284/Diagnosis-and-Management-of-Childhood-Obstructive",
+        "scope": "Triagem, investigação por polissonografia e seguimento."
+      },
+      {
+        "title": "AAO–HNS — Tonsilectomia na infância",
+        "url": "https://www.entnet.org/quality-practice/quality-products/clinical-practice-guidelines/tonsillectomy-in-children-update/",
+        "scope": "Uso de polissonografia e critérios de avaliação antes da cirurgia."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Diógenes Paiva — Laringologia e Apneia do Sono na Infância, resumo",
+        "url": "https://drive.google.com/file/d/1bnuewfBNPyPlcx5wGNB_XpnmUgqBz5Fy/view",
+        "scope": "Leitura da seção pediátrica de apneia, sinais noturnos e fatores de risco. Arquivo no grupo “5 - Cirurgia de Cabeça e Pescoço - Laringologia, Apneia do Sono e SRO” da coleção “Otorrinolaringologia e Cirurgia de Cabeça e Pescoço 👂”; não equivale à leitura integral da pasta.",
+        "driveFileId": "1bnuewfBNPyPlcx5wGNB_XpnmUgqBz5Fy",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}

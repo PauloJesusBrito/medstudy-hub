@@ -1,0 +1,147 @@
+{
+  "schemaVersion": 1,
+  "id": "saude-do-trabalhador-na-aps",
+  "legacyIndex": null,
+  "area": "Medicina Preventiva e APS",
+  "specialty": "Saúde do Trabalhador",
+  "title": "Saúde do trabalhador na APS",
+  "subtitle": "História ocupacional, suspeita de nexo e articulação com vigilância",
+  "summary": [
+    [
+      "Faça uma história de tarefas, não só de cargo",
+      "Pergunte o que a pessoa faz na prática, horários, exposições, equipamentos, condições de proteção, empregos prévios e se colegas têm sintomas. Compare a cronologia com turnos, folgas e mudanças de processo. Inclua trabalho informal e doméstico quando relevante."
+    ],
+    [
+      "Suspeita clínica é diferente de decisão previdenciária",
+      "Registre elementos que apoiam ou enfraquecem a relação e conduza cuidado clínico sem esperar perícia. Notificação sanitária, comunicação administrativa e avaliação previdenciária têm finalidades diferentes. Aplique a lista vigente, a definição de caso e o fluxo local."
+    ],
+    [
+      "Acione a rede sem perder a continuidade",
+      "A APS avalia e acompanha, e o CEREST pode apoiar a investigação e a ação sobre o ambiente de trabalho conforme a rede. Se houver risco persistente, combine orientação e medidas preventivas. Registre informações necessárias preservando privacidade e evite concluir nexo apenas pela coincidência temporal."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Faça uma história de tarefas, não só de cargo",
+      "html": "<p>Pergunte o que a pessoa faz na prática, horários, exposições, equipamentos, condições de proteção, empregos prévios e se colegas têm sintomas. Compare a cronologia com turnos, folgas e mudanças de processo. Inclua trabalho informal e doméstico quando relevante.</p>"
+    },
+    {
+      "title": "Suspeita clínica é diferente de decisão previdenciária",
+      "html": "<p>Registre elementos que apoiam ou enfraquecem a relação e conduza cuidado clínico sem esperar perícia. Notificação sanitária, comunicação administrativa e avaliação previdenciária têm finalidades diferentes. Aplique a lista vigente, a definição de caso e o fluxo local.</p>"
+    },
+    {
+      "title": "Acione a rede sem perder a continuidade",
+      "html": "<p>A APS avalia e acompanha, e o CEREST pode apoiar a investigação e a ação sobre o ambiente de trabalho conforme a rede. Se houver risco persistente, combine orientação e medidas preventivas. Registre informações necessárias preservando privacidade e evite concluir nexo apenas pela coincidência temporal.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "Ministério da Saúde — Rede Nacional de Atenção Integral à Saúde do Trabalhador (RENAST)",
+      "url": "https://www.gov.br/saude/pt-br/composicao/svsa/saude-do-trabalhador/renast"
+    },
+    {
+      "title": "Ministério da Saúde — Vigilância Epidemiológica em Saúde do Trabalhador",
+      "url": "https://www.gov.br/saude/pt-br/composicao/svsa/saude-do-trabalhador/renast/vesat"
+    },
+    {
+      "title": "Estratégia MED — Bases de Saúde do Trabalhador, resumo",
+      "url": "https://drive.google.com/file/d/17wITV80CzKgfhemKQw41bo_eV1mfnyx3/view"
+    }
+  ],
+  "case": {
+    "title": "Sintomas respiratórios no trabalho",
+    "presentation": "Pessoa relata tosse durante tarefa com poeira que melhora nas folgas.",
+    "question": "Qual passo agrega mais?",
+    "options": [
+      "Registrar tarefas e exposições e investigar relação temporal",
+      "Esperar perícia para atender",
+      "Concluir nexo por cargo",
+      "Desconsiderar se for informal"
+    ],
+    "answer": 0,
+    "explanation": "A história detalhada sustenta investigação clínica e ações da rede, sem substituir avaliação causal.",
+    "reference": {
+      "title": "Ministério da Saúde — Rede Nacional de Atenção Integral à Saúde do Trabalhador (RENAST)",
+      "url": "https://www.gov.br/saude/pt-br/composicao/svsa/saude-do-trabalhador/renast"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "saude-do-trabalhador-na-aps:f001",
+      "question": "Trabalho informal deve aparecer na história clínica?",
+      "answer": "Sim. A exposição pode ser relevante independentemente do vínculo."
+    },
+    {
+      "id": "saude-do-trabalhador-na-aps:f002",
+      "question": "Notificação sanitária substitui outros registros administrativos?",
+      "answer": "Não. Cada instrumento tem finalidade e fluxo próprios."
+    }
+  ],
+  "questions": [
+    {
+      "id": "saude-do-trabalhador-na-aps:q001",
+      "stem": "Um trabalhador informal relata dermatite nas mãos que apareceu após assumir nova atividade com contato frequente com produtos irritantes. Melhora nos intervalos longos sem trabalho, mas não foi avaliado por perícia. Ele pede atendimento na unidade e quer saber se sua ocupação deve constar do prontuário.\n\nQual é a abordagem inicial mais adequada?",
+      "options": [
+        "Não registrar enquanto não houver perícia",
+        "Registrar tarefas e exposições, cuidar do quadro e avaliar o fluxo de vigilância",
+        "Confirmar nexo apenas porque melhorou nas folgas",
+        "Excluir apoio por não haver vínculo formal"
+      ],
+      "answer": 1,
+      "explanation": "A história detalhada sustenta avaliação clínica e ações de vigilância quando indicadas, sem transformar suspeita em conclusão sem investigar o contexto.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Um trabalhador informal relata dermatite nas mãos que apareceu após assumir nova atividade com contato frequente com produtos irritantes. Melhora nos intervalos longos sem trabalho, mas não foi avaliado por perícia. Ele pede atendimento na unidade e quer saber se sua ocupação deve constar do prontuário.\n\nQual é a abordagem inicial mais adequada?",
+        "options": [
+          "Não registrar enquanto não houver perícia",
+          "Registrar tarefas e exposições, cuidar do quadro e avaliar o fluxo de vigilância",
+          "Confirmar nexo apenas porque melhorou nas folgas",
+          "Excluir apoio por não haver vínculo formal"
+        ],
+        "answer": 1,
+        "why": [
+          "A assistência e o registro de uma suspeita clínica não dependem de uma decisão previdenciária ou pericial prévia para serem feitos.",
+          "A história detalhada sustenta avaliação clínica e ações de vigilância quando indicadas, sem transformar suspeita em conclusão sem investigar o contexto.",
+          "O padrão temporal é uma pista relevante, mas nexo exige considerar exposição, mecanismo, diferenciais e demais informações disponíveis sobre o caso.",
+          "Trabalho informal também pode envolver exposições relevantes e não exclui direito ao cuidado ou avaliação de agravo relacionado ao trabalho."
+        ],
+        "key": "Tarefa e exposição valem mais que o nome do cargo e a existência de contrato.",
+        "ref": "Ministério da Saúde — Rede Nacional de Atenção Integral à Saúde do Trabalhador (RENAST)",
+        "url": "https://www.gov.br/saude/pt-br/composicao/svsa/saude-do-trabalhador/renast",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese própria com leitura textual dirigida do acervo e confronto com referências oficiais. Nenhum enunciado ou imagem do acervo foi importado.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "Ministério da Saúde — Rede Nacional de Atenção Integral à Saúde do Trabalhador (RENAST)",
+        "url": "https://www.gov.br/saude/pt-br/composicao/svsa/saude-do-trabalhador/renast",
+        "scope": "Organização do cuidado, apoio da rede e integração no SUS."
+      },
+      {
+        "title": "Ministério da Saúde — Vigilância Epidemiológica em Saúde do Trabalhador",
+        "url": "https://www.gov.br/saude/pt-br/composicao/svsa/saude-do-trabalhador/renast/vesat",
+        "scope": "Vigilância de agravos, notificação e interpretação de contexto."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Estratégia MED — Bases de Saúde do Trabalhador, resumo",
+        "url": "https://drive.google.com/file/d/17wITV80CzKgfhemKQw41bo_eV1mfnyx3/view",
+        "scope": "Leitura dirigida ao nexo ocupacional, cuidado na rede e notificação; regras específicas não foram transpostas sem checagem. Arquivo no grupo “4 - Bases de Saúde do Trabalhador” da coleção “Medicina Preventiva”; não equivale à leitura integral da pasta.",
+        "driveFileId": "17wITV80CzKgfhemKQw41bo_eV1mfnyx3",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}
