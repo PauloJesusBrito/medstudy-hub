@@ -1,0 +1,147 @@
+{
+  "schemaVersion": 1,
+  "id": "trauma-orbitario-sinais-de-alerta",
+  "legacyIndex": null,
+  "area": "Urgência e Emergência",
+  "specialty": "Emergências Oftalmológicas",
+  "title": "Trauma orbitário: sinais de alerta",
+  "subtitle": "Acuidade visual, diplopia e encaminhamento urgente",
+  "summary": [
+    [
+      "Examine a função, não só a aparência da região",
+      "Após avaliar prioridades gerais, investigue visão borrada, diplopia e dor com movimentos oculares. Se for seguro, registre acuidade visual em cada olho e achados pupilares e de motilidade. Edema pode dificultar o exame; não confunda exame incompleto com exame normal."
+    ],
+    [
+      "Perda visual aguda aumenta urgência",
+      "Alteração pupilar, diminuição da acuidade ou limitação importante de movimento com sintomas novos podem indicar lesão relevante. Se houver suspeita de lesão do globo, evite pressão ou manipulação e organize avaliação imediata. A estabilidade geral não exclui risco à visão."
+    ],
+    [
+      "Imagem e avaliação especializada são complementares",
+      "Equipe deve indicar imagem pela suspeita clínica e pelo protocolo, sem esperar exame eletivo diante de sinais de risco visual. Registre evolução e combine encaminhamento e reavaliação. Uma radiografia simples sem alteração não descarta todas as lesões importantes."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Examine a função, não só a aparência da região",
+      "html": "<p>Após avaliar prioridades gerais, investigue visão borrada, diplopia e dor com movimentos oculares. Se for seguro, registre acuidade visual em cada olho e achados pupilares e de motilidade. Edema pode dificultar o exame; não confunda exame incompleto com exame normal.</p>"
+    },
+    {
+      "title": "Perda visual aguda aumenta urgência",
+      "html": "<p>Alteração pupilar, diminuição da acuidade ou limitação importante de movimento com sintomas novos podem indicar lesão relevante. Se houver suspeita de lesão do globo, evite pressão ou manipulação e organize avaliação imediata. A estabilidade geral não exclui risco à visão.</p>"
+    },
+    {
+      "title": "Imagem e avaliação especializada são complementares",
+      "html": "<p>Equipe deve indicar imagem pela suspeita clínica e pelo protocolo, sem esperar exame eletivo diante de sinais de risco visual. Registre evolução e combine encaminhamento e reavaliação. Uma radiografia simples sem alteração não descarta todas as lesões importantes.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "Agency for Clinical Innovation — Eye Emergency Manual",
+      "url": "https://www.aci.health.nsw.gov.au/__data/assets/pdf_file/0013/155011/ACI-Eye-Emergency-Manual.pdf#page=61"
+    },
+    {
+      "title": "American College of Radiology — Appropriateness Criteria: Vision Loss",
+      "url": "https://acsearch.acr.org/docs/3196640/Narrative"
+    },
+    {
+      "title": "Estratégia MED — Trauma de Face e Cervical, livro digital",
+      "url": "https://drive.google.com/file/d/1A6pC3lbr6j-LcC_UM0PJHRMPA0fvgSfh/view"
+    }
+  ],
+  "case": {
+    "title": "Diplopia após queda",
+    "presentation": "Pessoa tem diplopia e menor acuidade visual de um olho após uma queda, apesar de estar estável.",
+    "question": "Qual é o passo prioritário?",
+    "options": [
+      "Encaminhar para avaliação urgente com atenção à função visual",
+      "Aguardar o edema sumir sem avaliar",
+      "Dar alta porque a pressão arterial está normal",
+      "Considerar que toda diplopia é apenas desconforto transitório"
+    ],
+    "answer": 0,
+    "explanation": "Perda visual nova é alerta e não deve ser atribuída automaticamente ao edema.",
+    "reference": {
+      "title": "Agency for Clinical Innovation — Eye Emergency Manual",
+      "url": "https://www.aci.health.nsw.gov.au/__data/assets/pdf_file/0013/155011/ACI-Eye-Emergency-Manual.pdf#page=61"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "trauma-orbitario-sinais-de-alerta:f001",
+      "question": "Qual informação deve ser registrada sempre que for seguro examinar?",
+      "answer": "Acuidade visual separada de cada olho, além dos achados pupilares e de motilidade pertinentes."
+    },
+    {
+      "id": "trauma-orbitario-sinais-de-alerta:f002",
+      "question": "Pode-se aplicar pressão quando há suspeita de lesão do globo?",
+      "answer": "Não. Evite pressão ou manipulação e encaminhe para avaliação imediata."
+    }
+  ],
+  "questions": [
+    {
+      "id": "trauma-orbitario-sinais-de-alerta:q001",
+      "stem": "Após uma queda, uma pessoa apresenta edema ao redor de um olho, diplopia nova e redução da acuidade visual em relação ao outro lado. Está estável na avaliação geral. A equipe quer decidir se pode apenas observar até o edema desaparecer para realizar a avaliação ocular.\n\nQual é a estratégia mais apropriada?",
+      "options": [
+        "Reconhecer risco visual, documentar o que for seguro e acionar avaliação urgente",
+        "Aguardar resolução completa do edema antes de avaliar o risco",
+        "Dar alta por ausência de instabilidade hemodinâmica",
+        "Concluir que só há lesão superficial se não houver fratura na radiografia simples"
+      ],
+      "answer": 0,
+      "explanation": "Perda visual e diplopia novas justificam avaliação rápida mesmo em pessoa estável, porque o risco localizado não é medido pelos sinais vitais gerais.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Após uma queda, uma pessoa apresenta edema ao redor de um olho, diplopia nova e redução da acuidade visual em relação ao outro lado. Está estável na avaliação geral. A equipe quer decidir se pode apenas observar até o edema desaparecer para realizar a avaliação ocular.\n\nQual é a estratégia mais apropriada?",
+        "options": [
+          "Reconhecer risco visual, documentar o que for seguro e acionar avaliação urgente",
+          "Aguardar resolução completa do edema antes de avaliar o risco",
+          "Dar alta por ausência de instabilidade hemodinâmica",
+          "Concluir que só há lesão superficial se não houver fratura na radiografia simples"
+        ],
+        "answer": 0,
+        "why": [
+          "Perda visual e diplopia novas justificam avaliação rápida mesmo em pessoa estável, porque o risco localizado não é medido pelos sinais vitais gerais.",
+          "O edema pode limitar a observação, mas não torna seguro postergar avaliação em presença de piora visual ou outros sinais relevantes.",
+          "Estabilidade geral é importante, mas não exclui lesões orbitárias ou oculares que ameaçam a função visual e precisam de atenção própria.",
+          "Uma radiografia sem fratura não exclui lesão do globo, do conteúdo orbitário ou de estruturas relacionadas à função visual nesse contexto."
+        ],
+        "key": "A função visual tem prioridade sobre a aparência externa no trauma orbitário.",
+        "ref": "Agency for Clinical Innovation — Eye Emergency Manual",
+        "url": "https://www.aci.health.nsw.gov.au/__data/assets/pdf_file/0013/155011/ACI-Eye-Emergency-Manual.pdf#page=61",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese própria com leitura textual dirigida do acervo e confronto com referências oficiais. Nenhum enunciado ou imagem do acervo foi importado.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "Agency for Clinical Innovation — Eye Emergency Manual",
+        "url": "https://www.aci.health.nsw.gov.au/__data/assets/pdf_file/0013/155011/ACI-Eye-Emergency-Manual.pdf#page=61",
+        "scope": "Avaliação de sintomas visuais, exame inicial e encaminhamento em trauma orbitário."
+      },
+      {
+        "title": "American College of Radiology — Appropriateness Criteria: Vision Loss",
+        "url": "https://acsearch.acr.org/docs/3196640/Narrative",
+        "scope": "Seleção de imagem em perda visual aguda pós-traumática com suspeita orbitária."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Estratégia MED — Trauma de Face e Cervical, livro digital",
+        "url": "https://drive.google.com/file/d/1A6pC3lbr6j-LcC_UM0PJHRMPA0fvgSfh/view",
+        "scope": "Leitura dirigida a diplopia, alteração visual e sinais de acometimento orbitário. Arquivo no grupo “4. Trauma de Face e Cervical” da coleção “Cirurgia - Extensivo”; não equivale à leitura integral da pasta.",
+        "driveFileId": "1A6pC3lbr6j-LcC_UM0PJHRMPA0fvgSfh",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}

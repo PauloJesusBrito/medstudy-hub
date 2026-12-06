@@ -1,0 +1,144 @@
+{
+  "schemaVersion": 1,
+  "id": "anemia-microcitica-ferritina-e-inflamacao",
+  "legacyIndex": null,
+  "area": "Clínica Médica",
+  "specialty": "Hematologia",
+  "title": "Anemia microcítica no adulto: ferritina e inflamação",
+  "subtitle": "Deficiência absoluta, disponibilidade de ferro e investigação da causa",
+  "summary": [
+    [
+      "Comece pelo hemograma",
+      "Volume corpuscular médio baixo descreve a morfologia, mas não a causa. Compare com exames anteriores e considere ferropenia, anemia da inflamação e traço talassêmico entre os diagnósticos diferenciais. Microcitose persistente com estoques aparentemente preservados, depois de considerar o contexto inflamatório, pode justificar investigação dirigida de hemoglobinopatia. A morfologia isolada não indica suplementação."
+    ],
+    [
+      "Leia a ferritina no contexto",
+      "Ferritina baixa é um achado a favor de redução dos estoques. Na presença de inflamação, a ferritina pode subir, de modo que um valor dentro da faixa laboratorial não exclui deficiência concomitante. A diretriz da ASH sugere usar ferritina e saturação de transferrina em conjunto na anemia inflamatória em adultos. Saturação baixa indica pouca disponibilidade de ferro, mas sozinha não distingue depleção de estoques de restrição pelo processo inflamatório."
+    ],
+    [
+      "Confirme e investigue a causa",
+      "Com anemia ferropriva confirmada, procure perdas, baixa ingestão e problemas de absorção conforme a história. Enquadre o sangramento menstrual, doações, medicamentos e condições gastrointestinais no contexto clínico. Em homens e mulheres após a menopausa sem explicação evidente, a avaliação gastrointestinal geralmente inclui endoscopia alta e colonoscopia; repor ferro não substitui investigar a causa."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Comece pelo hemograma",
+      "html": "<p>Volume corpuscular médio baixo descreve a morfologia, mas não a causa. Compare com exames anteriores e considere ferropenia, anemia da inflamação e traço talassêmico entre os diagnósticos diferenciais. Microcitose persistente com estoques aparentemente preservados, depois de considerar o contexto inflamatório, pode justificar investigação dirigida de hemoglobinopatia. A morfologia isolada não indica suplementação.</p>"
+    },
+    {
+      "title": "Leia a ferritina no contexto",
+      "html": "<p>Ferritina baixa é um achado a favor de redução dos estoques. Na presença de inflamação, a ferritina pode subir, de modo que um valor dentro da faixa laboratorial não exclui deficiência concomitante. A diretriz da ASH sugere usar ferritina e saturação de transferrina em conjunto na anemia inflamatória em adultos. Saturação baixa indica pouca disponibilidade de ferro, mas sozinha não distingue depleção de estoques de restrição pelo processo inflamatório.</p>"
+    },
+    {
+      "title": "Confirme e investigue a causa",
+      "html": "<p>Com anemia ferropriva confirmada, procure perdas, baixa ingestão e problemas de absorção conforme a história. Enquadre o sangramento menstrual, doações, medicamentos e condições gastrointestinais no contexto clínico. Em homens e mulheres após a menopausa sem explicação evidente, a avaliação gastrointestinal geralmente inclui endoscopia alta e colonoscopia; repor ferro não substitui investigar a causa.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "American Society of Hematology — diagnóstico de deficiência de ferro, 2026",
+      "url": "https://ashpublications.org/bloodadvances/article/10/21/7353/570502/American-Society-of-Hematology-2026-guidelines-for"
+    },
+    {
+      "title": "Ministério da Saúde — PCDT de anemia por deficiência de ferro",
+      "url": "https://www.gov.br/saude/pt-br/assuntos/pcdt/a/anemia-deficiencia-de-ferro/view"
+    },
+    {
+      "title": "AGA — avaliação gastrointestinal da anemia por deficiência de ferro",
+      "url": "https://gastro.org/clinical-guidance/gastrointestinal-evaluation-of-iron-deficiency-anemia/"
+    }
+  ],
+  "case": {
+    "title": "Ferritina aparentemente normal em doença inflamatória",
+    "presentation": "Uma pessoa adulta com artrite ativa tem hemoglobina baixa, microcitose, proteína C reativa elevada e ferritina dentro do intervalo do laboratório.",
+    "question": "Como avançar na avaliação do ferro?",
+    "options": [
+      "Excluir ferropenia pela ferritina normal",
+      "Integrar a saturação de transferrina, ferritina e atividade inflamatória",
+      "Confirmar talassemia apenas pelo VCM",
+      "Concluir sobrecarga de ferro"
+    ],
+    "answer": 1,
+    "explanation": "A resposta inflamatória pode elevar a ferritina. A saturação de transferrina complementa a avaliação, mas também deve ser interpretada no contexto.",
+    "reference": {
+      "title": "American Society of Hematology — diagnóstico de deficiência de ferro, 2026",
+      "url": "https://ashpublications.org/bloodadvances/article/10/21/7353/570502/American-Society-of-Hematology-2026-guidelines-for"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "anemia-microcitica-ferritina-e-inflamacao:f001",
+      "question": "Microcitose no hemograma confirma anemia ferropriva?",
+      "answer": "Não. É um padrão que pede avaliação de estoques de ferro e, conforme o caso, de inflamação e hemoglobinopatias."
+    },
+    {
+      "id": "anemia-microcitica-ferritina-e-inflamacao:f002",
+      "question": "Por que a ferritina pode parecer normal apesar da falta de ferro?",
+      "answer": "Porque é reagente de fase aguda: a inflamação pode elevá-la mesmo se os estoques estiverem reduzidos."
+    }
+  ],
+  "questions": [
+    {
+      "id": "anemia-microcitica-ferritina-e-inflamacao:q001",
+      "stem": "Um homem de 64 anos procura atendimento ambulatorial por fadiga gradual. O hemograma mostra anemia microcítica, e a investigação confirma deficiência de ferro. Nega doação de sangue, cirurgia bariátrica e sangramento aparente; não há fonte evidente na avaliação inicial.\n\nQual abordagem investiga a causa de modo apropriado?",
+      "options": [
+        "Repor ferro e dispensar investigação se houver resposta",
+        "Atribuir automaticamente o quadro ao envelhecimento",
+        "Priorizar avaliação gastrointestinal, em geral com endoscopia alta e colonoscopia, além da reposição indicada",
+        "Confirmar traço talassêmico pela microcitose e encerrar a avaliação"
+      ],
+      "answer": 2,
+      "explanation": "Em homem adulto sem fonte evidente, a diretriz recomenda endoscopia bidirecional para avaliar perda gastrointestinal oculta, mesmo sem sangramento visível.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Um homem de 64 anos procura atendimento ambulatorial por fadiga gradual. O hemograma mostra anemia microcítica, e a investigação confirma deficiência de ferro. Nega doação de sangue, cirurgia bariátrica e sangramento aparente; não há fonte evidente na avaliação inicial.\n\nQual abordagem investiga a causa de modo apropriado?",
+        "options": [
+          "Repor ferro e dispensar investigação se houver resposta",
+          "Atribuir automaticamente o quadro ao envelhecimento",
+          "Priorizar avaliação gastrointestinal, em geral com endoscopia alta e colonoscopia, além da reposição indicada",
+          "Confirmar traço talassêmico pela microcitose e encerrar a avaliação"
+        ],
+        "answer": 2,
+        "why": [
+          "A melhora após reposição não identifica a origem da deficiência e não exclui perda gastrointestinal oculta em um homem adulto.",
+          "A idade, isoladamente, não explica anemia ferropriva; atribuir o achado ao envelhecimento pode atrasar o diagnóstico de uma causa tratável.",
+          "Em homem adulto sem fonte evidente, a diretriz recomenda endoscopia bidirecional para avaliar perda gastrointestinal oculta, mesmo sem sangramento visível.",
+          "Microcitose não comprova hemoglobinopatia, e o enunciado já confirma deficiência de ferro, cuja causa precisa ser investigada de forma dirigida."
+        ],
+        "key": "Confirmar deficiência de ferro é o começo da investigação da causa, não o fim.",
+        "ref": "American Society of Hematology — diagnóstico de deficiência de ferro, 2026",
+        "url": "https://ashpublications.org/bloodadvances/article/10/21/7353/570502/American-Society-of-Hematology-2026-guidelines-for",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Os dois PDFs candidatos não retornaram texto utilizável; a síntese usa as referências oficiais acima e não soma leitura do grupo.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": false,
+    "externalReview": [
+      {
+        "title": "American Society of Hematology — diagnóstico de deficiência de ferro, 2026",
+        "url": "https://ashpublications.org/bloodadvances/article/10/21/7353/570502/American-Society-of-Hematology-2026-guidelines-for",
+        "scope": "Interpretação conjunta de ferritina e saturação na anemia associada à inflamação."
+      },
+      {
+        "title": "Ministério da Saúde — PCDT de anemia por deficiência de ferro",
+        "url": "https://www.gov.br/saude/pt-br/assuntos/pcdt/a/anemia-deficiencia-de-ferro/view",
+        "scope": "Hemograma e marcadores do metabolismo do ferro."
+      },
+      {
+        "title": "AGA — avaliação gastrointestinal da anemia por deficiência de ferro",
+        "url": "https://gastro.org/clinical-guidance/gastrointestinal-evaluation-of-iron-deficiency-anemia/",
+        "scope": "Investigação de perda gastrointestinal na anemia ferropriva confirmada em adultos."
+      }
+    ],
+    "sourceCoverage": []
+  }
+}
