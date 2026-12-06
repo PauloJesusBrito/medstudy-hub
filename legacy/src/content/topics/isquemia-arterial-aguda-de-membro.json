@@ -1,0 +1,138 @@
+{
+  "schemaVersion": 1,
+  "id": "isquemia-arterial-aguda-de-membro",
+  "legacyIndex": null,
+  "area": "Cirurgia",
+  "specialty": "Cirurgia Vascular",
+  "title": "Isquemia arterial aguda de membro",
+  "subtitle": "Exame neurovascular, viabilidade e acionamento urgente",
+  "summary": [
+    [
+      "Examine o membro e compare os lados",
+      "Dor abrupta, palidez, frialdade, alteração de pulsos e sintomas sensitivos ou motores sugerem perda aguda de fluxo. Registre o momento de início, antecedentes de claudicação, procedimentos, embolia ou fibrilação atrial. Compare pulsos, perfusão, força e sensibilidade, utilizando Doppler quando disponível."
+    ],
+    [
+      "Viabilidade orienta a urgência",
+      "Déficit motor ou perda sensitiva além dos dedos sugere ameaça imediata em cenário compatível. A classificação clínica considera exame sensitivo e motor e sinais Doppler; não dependa só da presença de uma dor intensa. Acione avaliação vascular urgente, priorizando rapidez nos membros ameaçados."
+    ],
+    [
+      "Exames e conduta sem atrasar avaliação vascular",
+      "Imagem pode localizar a obstrução se não retardar o tratamento de membro em risco imediato. A equipe considera anticoagulação inicial quando indicada e sem contraindicação, e decide a modalidade de reperfusão conforme viabilidade, causa e recursos. Após revascularização, vigie distúrbios metabólicos e síndrome compartimental conforme a evolução."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Examine o membro e compare os lados",
+      "html": "<p>Dor abrupta, palidez, frialdade, alteração de pulsos e sintomas sensitivos ou motores sugerem perda aguda de fluxo. Registre o momento de início, antecedentes de claudicação, procedimentos, embolia ou fibrilação atrial. Compare pulsos, perfusão, força e sensibilidade, utilizando Doppler quando disponível.</p>"
+    },
+    {
+      "title": "Viabilidade orienta a urgência",
+      "html": "<p>Déficit motor ou perda sensitiva além dos dedos sugere ameaça imediata em cenário compatível. A classificação clínica considera exame sensitivo e motor e sinais Doppler; não dependa só da presença de uma dor intensa. Acione avaliação vascular urgente, priorizando rapidez nos membros ameaçados.</p>"
+    },
+    {
+      "title": "Exames e conduta sem atrasar avaliação vascular",
+      "html": "<p>Imagem pode localizar a obstrução se não retardar o tratamento de membro em risco imediato. A equipe considera anticoagulação inicial quando indicada e sem contraindicação, e decide a modalidade de reperfusão conforme viabilidade, causa e recursos. Após revascularização, vigie distúrbios metabólicos e síndrome compartimental conforme a evolução.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "ESC — Doenças arteriais periféricas e aórticas (2024)",
+      "url": "https://www.escardio.org/guidelines/clinical-practice-guidelines/all-esc-practice-guidelines/peripheral-arterial-and-aortic-diseases/"
+    },
+    {
+      "title": "Estratégia MED — Cirurgia Vascular, resumo",
+      "url": "https://drive.google.com/file/d/1Fub9-DWBQnnyPe2pwBBUb-vRgBTO7KGN/view"
+    }
+  ],
+  "case": {
+    "title": "Frialdade com fraqueza recém-instalada",
+    "presentation": "Pessoa tem dor abrupta em perna fria, pulso distal ausente e nova fraqueza para mover o pé.",
+    "question": "O que muda a prioridade?",
+    "options": [
+      "Acionamento vascular urgente por ameaça ao membro",
+      "Consulta ambulatorial de rotina",
+      "Analgesia e observação até o dia seguinte",
+      "Repetir apenas avaliação venosa"
+    ],
+    "answer": 0,
+    "explanation": "Déficit motor em membro isquêmico sugere ameaça imediata e não deve aguardar avaliação eletiva.",
+    "reference": {
+      "title": "ESC — Doenças arteriais periféricas e aórticas (2024)",
+      "url": "https://www.escardio.org/guidelines/clinical-practice-guidelines/all-esc-practice-guidelines/peripheral-arterial-and-aortic-diseases/"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "isquemia-arterial-aguda-de-membro:f001",
+      "question": "Qual achado aponta para ameaça imediata ao membro?",
+      "answer": "Perda motora recente em contexto de isquemia, avaliada junto a sensibilidade e sinais Doppler."
+    },
+    {
+      "id": "isquemia-arterial-aguda-de-membro:f002",
+      "question": "Angiotomografia deve atrasar intervenção em um membro ameaçado?",
+      "answer": "Não. A escolha da imagem deve preservar o tempo de reperfusão e ser coordenada com equipe vascular."
+    }
+  ],
+  "questions": [
+    {
+      "id": "isquemia-arterial-aguda-de-membro:q001",
+      "stem": "Um homem de 70 anos com fibrilação atrial chega com dor intensa que começou abruptamente duas horas antes. O pé está frio, pálido, com pulso distal ausente e fraqueza nova na dorsiflexão. A outra perna está bem perfundida e não há relato de trauma.\n\nQual é a prioridade?",
+      "options": [
+        "Encaminhar para avaliação vascular imediata por membro ameaçado",
+        "Agendar Doppler venoso eletivo e liberar",
+        "Aguardar desaparecimento da dor para reavaliar",
+        "Tratar como claudicação intermitente estável"
+      ],
+      "answer": 0,
+      "explanation": "O conjunto de isquemia de início abrupto com déficit motor indica ameaça ao membro e requer avaliação vascular imediata para manejo adequado.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Um homem de 70 anos com fibrilação atrial chega com dor intensa que começou abruptamente duas horas antes. O pé está frio, pálido, com pulso distal ausente e fraqueza nova na dorsiflexão. A outra perna está bem perfundida e não há relato de trauma.\n\nQual é a prioridade?",
+        "options": [
+          "Encaminhar para avaliação vascular imediata por membro ameaçado",
+          "Agendar Doppler venoso eletivo e liberar",
+          "Aguardar desaparecimento da dor para reavaliar",
+          "Tratar como claudicação intermitente estável"
+        ],
+        "answer": 0,
+        "why": [
+          "O conjunto de isquemia de início abrupto com déficit motor indica ameaça ao membro e requer avaliação vascular imediata para manejo adequado.",
+          "O quadro é arterial até esclarecimento, e Doppler venoso eletivo não substitui avaliação urgente de perfusão e viabilidade do membro.",
+          "Melhora ou redução da dor não garante recuperação da perfusão; atraso diante de fraqueza nova aumenta o risco de perda funcional.",
+          "Claudicação estável aparece com esforço e melhora em repouso, não explica frialdade abrupta, perda de pulso e déficit motor recente."
+        ],
+        "key": "Déficit motor em isquemia aguda não é caso de avaliação eletiva.",
+        "ref": "ESC — Doenças arteriais periféricas e aórticas (2024)",
+        "url": "https://www.escardio.org/guidelines/clinical-practice-guidelines/all-esc-practice-guidelines/peripheral-arterial-and-aortic-diseases/",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese própria com leitura textual dirigida do acervo e confronto com referências oficiais. Nenhum enunciado ou imagem do acervo foi importado.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "ESC — Doenças arteriais periféricas e aórticas (2024)",
+        "url": "https://www.escardio.org/guidelines/clinical-practice-guidelines/all-esc-practice-guidelines/peripheral-arterial-and-aortic-diseases/",
+        "scope": "Reconhecimento, classificação do membro e conduta na isquemia aguda."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Estratégia MED — Cirurgia Vascular, resumo",
+        "url": "https://drive.google.com/file/d/1Fub9-DWBQnnyPe2pwBBUb-vRgBTO7KGN/view",
+        "scope": "Leitura dirigida à seção de oclusão arterial aguda, viabilidade do membro e complicações de reperfusão. Arquivo no grupo “20. Cirurgia Vascular” da coleção “Cirurgia - Extensivo”; não equivale à leitura integral da pasta.",
+        "driveFileId": "1Fub9-DWBQnnyPe2pwBBUb-vRgBTO7KGN",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}

@@ -1,0 +1,147 @@
+{
+  "schemaVersion": 1,
+  "id": "reacao-transfusional-imediata",
+  "legacyIndex": null,
+  "area": "Medicina Intensiva",
+  "specialty": "Hemoterapia",
+  "title": "Reação transfusional imediata",
+  "subtitle": "Interrupção segura, diferenciais e hemovigilância",
+  "summary": [
+    [
+      "Reconheça a reação antes de classificá-la",
+      "Febre, calafrios, dispneia, hipotensão, dor lombar ou urticária em associação temporal com uma transfusão exigem avaliação. Interrompa a transfusão em curso, avalie via aérea, respiração e circulação e acione a equipe responsável e o serviço de hemoterapia. Não aguarde confirmação laboratorial para interromper."
+    ],
+    [
+      "Proteja acesso e preserve material para investigação",
+      "Mantenha acesso com solução compatível e equipo próprio conforme protocolo. Confira a identificação da pessoa e da bolsa, não descarte bolsa ou equipo e encaminhe material e amostras quando orientado. Registre início, sintomas, sinais vitais, tipo de componente e medidas adotadas."
+    ],
+    [
+      "Diferencie conforme sinais e contexto",
+      "Febre com dor lombar ou hipotensão aumenta suspeita de hemólise ou contaminação. Dispneia pode refletir sobrecarga circulatória, lesão pulmonar, anafilaxia ou outra causa. Não rotule inicialmente febre como reação benigna antes de excluir situações graves. O tratamento, a investigação e qualquer decisão de reiniciar cabem ao fluxo de hemoterapia."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Reconheça a reação antes de classificá-la",
+      "html": "<p>Febre, calafrios, dispneia, hipotensão, dor lombar ou urticária em associação temporal com uma transfusão exigem avaliação. Interrompa a transfusão em curso, avalie via aérea, respiração e circulação e acione a equipe responsável e o serviço de hemoterapia. Não aguarde confirmação laboratorial para interromper.</p>"
+    },
+    {
+      "title": "Proteja acesso e preserve material para investigação",
+      "html": "<p>Mantenha acesso com solução compatível e equipo próprio conforme protocolo. Confira a identificação da pessoa e da bolsa, não descarte bolsa ou equipo e encaminhe material e amostras quando orientado. Registre início, sintomas, sinais vitais, tipo de componente e medidas adotadas.</p>"
+    },
+    {
+      "title": "Diferencie conforme sinais e contexto",
+      "html": "<p>Febre com dor lombar ou hipotensão aumenta suspeita de hemólise ou contaminação. Dispneia pode refletir sobrecarga circulatória, lesão pulmonar, anafilaxia ou outra causa. Não rotule inicialmente febre como reação benigna antes de excluir situações graves. O tratamento, a investigação e qualquer decisão de reiniciar cabem ao fluxo de hemoterapia.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "Anvisa — Manual para o Sistema Nacional de Hemovigilância",
+      "url": "https://www.gov.br/anvisa/pt-br/assuntos/fiscalizacao-e-monitoramento/hemovigilancia/sistema-nacional/arquivos/manual_de_hemovigilancia__dez22.pdf"
+    },
+    {
+      "title": "Anvisa — Manual técnico de investigação de reações transfusionais",
+      "url": "https://www.gov.br/anvisa/pt-br/centraisdeconteudo/publicacoes/monitoramento/hemovigilancia/manual-tecnico-de-hemovigilancia-investigacao-das-reacoes-transfusionais-imediatas-e-tardias-nao-infecciosas.pdf"
+    },
+    {
+      "title": "Estratégia MED — Medicina Transfusional, apostila",
+      "url": "https://drive.google.com/file/d/1hvHcFLtAGYeuuNjQaRXuQq-TPeIpNii1/view"
+    }
+  ],
+  "case": {
+    "title": "Febre e dor durante concentrado de hemácias",
+    "presentation": "Paciente transfundido apresenta calafrios, dor lombar e queda de pressão pouco depois de iniciar hemácias.",
+    "question": "Qual é a prioridade?",
+    "options": [
+      "Interromper a transfusão e iniciar avaliação urgente",
+      "Reduzir a velocidade e aguardar",
+      "Administrar antitérmico sem interromper",
+      "Descartar a bolsa antes de notificar"
+    ],
+    "answer": 0,
+    "explanation": "A reação pode ser grave. Interromper e avaliar precedem a confirmação laboratorial.",
+    "reference": {
+      "title": "Anvisa — Manual para o Sistema Nacional de Hemovigilância",
+      "url": "https://www.gov.br/anvisa/pt-br/assuntos/fiscalizacao-e-monitoramento/hemovigilancia/sistema-nacional/arquivos/manual_de_hemovigilancia__dez22.pdf"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "reacao-transfusional-imediata:f001",
+      "question": "Por que preservar bolsa e equipo?",
+      "answer": "Podem ser necessários à investigação hemoterápica e não devem ser descartados antes da orientação."
+    },
+    {
+      "id": "reacao-transfusional-imediata:f002",
+      "question": "Toda febre durante transfusão é reação febril não hemolítica?",
+      "answer": "Não. Hemólise, contaminação e outras causas graves precisam ser consideradas."
+    }
+  ],
+  "questions": [
+    {
+      "id": "reacao-transfusional-imediata:q001",
+      "stem": "Um homem internado começa a receber concentrado de hemácias. Vinte minutos depois apresenta febre, calafrios, dor lombar e queda da pressão arterial. O componente ainda está em infusão e a equipe não sabe se há incompatibilidade, contaminação ou outra causa.\n\nQual é a primeira conduta mais apropriada?",
+      "options": [
+        "Reduzir a velocidade mantendo a mesma bolsa",
+        "Interromper a transfusão e acionar avaliação urgente e hemoterapia",
+        "Esperar o teste de compatibilidade antes de agir",
+        "Descartar imediatamente a bolsa e ignorar o ocorrido se a pressão melhorar"
+      ],
+      "answer": 1,
+      "explanation": "Interromper a exposição, avaliar o paciente e acionar hemoterapia são medidas iniciais essenciais mesmo sem diagnóstico etiológico confirmado naquele momento.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Um homem internado começa a receber concentrado de hemácias. Vinte minutos depois apresenta febre, calafrios, dor lombar e queda da pressão arterial. O componente ainda está em infusão e a equipe não sabe se há incompatibilidade, contaminação ou outra causa.\n\nQual é a primeira conduta mais apropriada?",
+        "options": [
+          "Reduzir a velocidade mantendo a mesma bolsa",
+          "Interromper a transfusão e acionar avaliação urgente e hemoterapia",
+          "Esperar o teste de compatibilidade antes de agir",
+          "Descartar imediatamente a bolsa e ignorar o ocorrido se a pressão melhorar"
+        ],
+        "answer": 1,
+        "why": [
+          "Diminuir a velocidade não elimina a exposição ao componente suspeito e posterga o atendimento em um quadro com sinais de gravidade.",
+          "Interromper a exposição, avaliar o paciente e acionar hemoterapia são medidas iniciais essenciais mesmo sem diagnóstico etiológico confirmado naquele momento.",
+          "A investigação laboratorial deve ser organizada em paralelo ao suporte e nunca é pré-requisito para interromper a transfusão já em andamento.",
+          "A bolsa e o equipo podem ser necessários para esclarecer a reação; melhora clínica não dispensa registro, investigação e notificação indicadas."
+        ],
+        "key": "Em suspeita de reação grave, interrompa primeiro e investigue em paralelo.",
+        "ref": "Anvisa — Manual para o Sistema Nacional de Hemovigilância",
+        "url": "https://www.gov.br/anvisa/pt-br/assuntos/fiscalizacao-e-monitoramento/hemovigilancia/sistema-nacional/arquivos/manual_de_hemovigilancia__dez22.pdf",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese própria com leitura textual dirigida do acervo e confronto com referências oficiais. Nenhum enunciado ou imagem do acervo foi importado.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "Anvisa — Manual para o Sistema Nacional de Hemovigilância",
+        "url": "https://www.gov.br/anvisa/pt-br/assuntos/fiscalizacao-e-monitoramento/hemovigilancia/sistema-nacional/arquivos/manual_de_hemovigilancia__dez22.pdf",
+        "scope": "Definição, classificação e fluxo de hemovigilância."
+      },
+      {
+        "title": "Anvisa — Manual técnico de investigação de reações transfusionais",
+        "url": "https://www.gov.br/anvisa/pt-br/centraisdeconteudo/publicacoes/monitoramento/hemovigilancia/manual-tecnico-de-hemovigilancia-investigacao-das-reacoes-transfusionais-imediatas-e-tardias-nao-infecciosas.pdf",
+        "scope": "Primeiras medidas e investigação dirigida."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Estratégia MED — Medicina Transfusional, apostila",
+        "url": "https://drive.google.com/file/d/1hvHcFLtAGYeuuNjQaRXuQq-TPeIpNii1/view",
+        "scope": "Leitura dirigida das seções de reconhecimento, interrupção imediata e diferenciais. O resumo da pasta não forneceu texto utilizável. Arquivo no grupo “11. Medicina Transfusional” da coleção “Hematologia - Extensivo”; não equivale à leitura integral da pasta.",
+        "driveFileId": "1hvHcFLtAGYeuuNjQaRXuQq-TPeIpNii1",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}

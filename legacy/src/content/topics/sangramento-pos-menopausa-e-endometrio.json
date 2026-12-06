@@ -1,0 +1,147 @@
+{
+  "schemaVersion": 1,
+  "id": "sangramento-pos-menopausa-e-endometrio",
+  "legacyIndex": null,
+  "area": "Ginecologia e Obstetrícia",
+  "specialty": "Ginecologia",
+  "title": "Sangramento pós-menopausa e avaliação do endométrio",
+  "subtitle": "Investigação dirigida, limites do ultrassom e acesso à amostragem",
+  "summary": [
+    [
+      "Sangramento após a menopausa é um sintoma, não um diagnóstico",
+      "Confirme origem e história, incluindo uso de hormônios, medicamentos e antecedentes. Examine conforme indicação para identificar fontes vulvares, vaginais ou cervicais, mas não encerre a avaliação quando a origem não estiver clara. Atrofia é frequente, mas neoplasia ou hiperplasia não são excluídas pelos sintomas."
+    ],
+    [
+      "Endométrio fino não é salvo-conduto",
+      "A ACOG atualizou em 2026 a avaliação inicial e recomenda combinar ultrassom transvaginal e amostragem endometrial para a maioria das pacientes. Casos selecionados de episódio único, baixo risco, visualização adequada e acesso confiável a reavaliação podem seguir estratégia inicial sem biópsia se os critérios da diretriz forem satisfeitos. A recomendação é norte-americana; adapte ao acesso e ao fluxo local."
+    ],
+    [
+      "Persistência muda a investigação",
+      "Sangramento persistente ou recorrente requer investigação endometrial mesmo se um ultrassom anterior mostrou endométrio fino. Amostra insuficiente ou suspeita focal pode demandar nova avaliação e histeroscopia conforme a equipe. A decisão não deve ser adiada apenas porque uma imagem inicial pareceu tranquila."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Sangramento após a menopausa é um sintoma, não um diagnóstico",
+      "html": "<p>Confirme origem e história, incluindo uso de hormônios, medicamentos e antecedentes. Examine conforme indicação para identificar fontes vulvares, vaginais ou cervicais, mas não encerre a avaliação quando a origem não estiver clara. Atrofia é frequente, mas neoplasia ou hiperplasia não são excluídas pelos sintomas.</p>"
+    },
+    {
+      "title": "Endométrio fino não é salvo-conduto",
+      "html": "<p>A ACOG atualizou em 2026 a avaliação inicial e recomenda combinar ultrassom transvaginal e amostragem endometrial para a maioria das pacientes. Casos selecionados de episódio único, baixo risco, visualização adequada e acesso confiável a reavaliação podem seguir estratégia inicial sem biópsia se os critérios da diretriz forem satisfeitos. A recomendação é norte-americana; adapte ao acesso e ao fluxo local.</p>"
+    },
+    {
+      "title": "Persistência muda a investigação",
+      "html": "<p>Sangramento persistente ou recorrente requer investigação endometrial mesmo se um ultrassom anterior mostrou endométrio fino. Amostra insuficiente ou suspeita focal pode demandar nova avaliação e histeroscopia conforme a equipe. A decisão não deve ser adiada apenas porque uma imagem inicial pareceu tranquila.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "ACOG — Atualização clínica de avaliação endometrial no sangramento pós-menopausa (2026)",
+      "url": "https://doi.org/10.1097/AOG.0000000000006275"
+    },
+    {
+      "title": "ESGO–ESTRO–ESP — Carcinoma endometrial, atualização de 2025",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40744042/"
+    },
+    {
+      "title": "Estratégia MED — Câncer do Corpo do Útero, resumo",
+      "url": "https://drive.google.com/file/d/1FbUDx_F2ae-MahzOkeE1ulrEaHdN-nWN/view"
+    }
+  ],
+  "case": {
+    "title": "Sangramento que voltou",
+    "presentation": "Paciente tem segundo episódio de sangramento pós-menopausa após ultrassom prévio com endométrio fino.",
+    "question": "Qual prioridade?",
+    "options": [
+      "Avaliação ginecológica com investigação endometrial",
+      "Atribuir a atrofia sem avaliar",
+      "Esperar um terceiro episódio",
+      "Repetir apenas hemograma e encerrar"
+    ],
+    "answer": 0,
+    "explanation": "Recorrência pede investigação adequada mesmo com ultrassom anterior tranquilizador.",
+    "reference": {
+      "title": "ACOG — Atualização clínica de avaliação endometrial no sangramento pós-menopausa (2026)",
+      "url": "https://doi.org/10.1097/AOG.0000000000006275"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "sangramento-pos-menopausa-e-endometrio:f001",
+      "question": "Ultrassom fino exclui câncer em todo sangramento pós-menopausa?",
+      "answer": "Não. Recorrência, risco e qualidade da visualização influenciam a necessidade de amostragem."
+    },
+    {
+      "id": "sangramento-pos-menopausa-e-endometrio:f002",
+      "question": "O que fazer se houver amostra insuficiente e sangramento persistente?",
+      "answer": "Manter investigação e discutir nova amostragem ou histeroscopia conforme o cenário."
+    }
+  ],
+  "questions": [
+    {
+      "id": "sangramento-pos-menopausa-e-endometrio:q001",
+      "stem": "Uma mulher de 61 anos retorna por novo sangramento vaginal seis semanas após um primeiro episódio. Na ocasião, o ultrassom relatou endométrio fino. O exame recente não identifica uma lesão vaginal que explique as perdas, e ela está hemodinamicamente estável, sem investigação histológica prévia.\n\nQual é a conduta mais apropriada?",
+      "options": [
+        "Encerrar por causa do ultrassom inicial",
+        "Aguardar novo episódio antes de decidir",
+        "Prosseguir com avaliação endometrial e organizar amostragem conforme a equipe",
+        "Tratar como atrofia confirmada sem investigação"
+      ],
+      "answer": 2,
+      "explanation": "A recorrência requer avaliação endometrial e possível amostragem mesmo com imagem prévia tranquilizadora, orientada por risco, achados e disponibilidade local.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Uma mulher de 61 anos retorna por novo sangramento vaginal seis semanas após um primeiro episódio. Na ocasião, o ultrassom relatou endométrio fino. O exame recente não identifica uma lesão vaginal que explique as perdas, e ela está hemodinamicamente estável, sem investigação histológica prévia.\n\nQual é a conduta mais apropriada?",
+        "options": [
+          "Encerrar por causa do ultrassom inicial",
+          "Aguardar novo episódio antes de decidir",
+          "Prosseguir com avaliação endometrial e organizar amostragem conforme a equipe",
+          "Tratar como atrofia confirmada sem investigação"
+        ],
+        "answer": 2,
+        "why": [
+          "A espessura endometrial anterior não encerra a investigação quando o sangramento volta, pois algumas lesões clinicamente relevantes podem apresentar endométrio fino.",
+          "Já existe recorrência documentada e adiar novamente pode atrasar o diagnóstico de hiperplasia ou neoplasia, sem benefício demonstrado nessa situação.",
+          "A recorrência requer avaliação endometrial e possível amostragem mesmo com imagem prévia tranquilizadora, orientada por risco, achados e disponibilidade local.",
+          "Atrofia é uma causa frequente, mas não foi confirmada pelo quadro nem deve ser presumida em substituição à investigação endometrial indicada."
+        ],
+        "key": "A recorrência altera a conduta mesmo com um ultrassom prévio de baixo risco.",
+        "ref": "ACOG — Atualização clínica de avaliação endometrial no sangramento pós-menopausa (2026)",
+        "url": "https://doi.org/10.1097/AOG.0000000000006275",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese própria com leitura textual dirigida do acervo e confronto com referências oficiais. Nenhum enunciado ou imagem do acervo foi importado.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "ACOG — Atualização clínica de avaliação endometrial no sangramento pós-menopausa (2026)",
+        "url": "https://doi.org/10.1097/AOG.0000000000006275",
+        "scope": "Ultrassom, amostragem endometrial e exceções em pacientes selecionadas."
+      },
+      {
+        "title": "ESGO–ESTRO–ESP — Carcinoma endometrial, atualização de 2025",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/40744042/",
+        "scope": "Avaliação especializada, função da histologia e planejamento do tratamento."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Estratégia MED — Câncer do Corpo do Útero, resumo",
+        "url": "https://drive.google.com/file/d/1FbUDx_F2ae-MahzOkeE1ulrEaHdN-nWN/view",
+        "scope": "Leitura dirigida de apresentação, fatores de risco e amostragem; os critérios ultrassonográficos foram confrontados com ACOG 2026. Arquivo no grupo “13. Câncer do Corpo do Útero” da coleção “Ginecologia - Extensivo”; não equivale à leitura integral da pasta.",
+        "driveFileId": "1FbUDx_F2ae-MahzOkeE1ulrEaHdN-nWN",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}

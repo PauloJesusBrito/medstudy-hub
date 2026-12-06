@@ -1,0 +1,138 @@
+{
+  "schemaVersion": 1,
+  "id": "hipercalcemia-no-adulto",
+  "legacyIndex": null,
+  "area": "Clínica Médica",
+  "specialty": "Endocrinologia",
+  "title": "Hipercalcemia no adulto",
+  "subtitle": "Confirmar o cálcio, interpretar PTH e reconhecer gravidade",
+  "summary": [
+    [
+      "Confirme a alteração e observe o contexto",
+      "Cálcio total muda com a albumina e correções estimadas podem ser imprecisas. Se houver alteração importante de albumina, distúrbio ácido-base ou discordância clínica, cálcio ionizado é útil. Avalie função renal, medicamentos, suplementos e sintomas."
+    ],
+    [
+      "O PTH divide a investigação",
+      "Na hipercalcemia verdadeira, PTH deveria estar suprimido. PTH elevado ou inapropriadamente normal sugere causa dependente de PTH, como hiperparatireoidismo primário, mas não basta para fechar etiologia. PTH suprimido orienta causas independentes, como malignidade, excesso de vitamina D ou medicamentos, conforme contexto."
+    ],
+    [
+      "Reconheça quem não pode esperar",
+      "Alteração de consciência, desidratação, injúria renal ou arritmia exigem avaliação urgente. Corrija a hipovolemia com monitorização conforme tolerância e investigue a causa em paralelo. Na malignidade, tratamento específico pode envolver antirreabsortivo e, em quadros graves selecionados, calcitonina temporária, com decisão por função renal, riscos e protocolo."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Confirme a alteração e observe o contexto",
+      "html": "<p>Cálcio total muda com a albumina e correções estimadas podem ser imprecisas. Se houver alteração importante de albumina, distúrbio ácido-base ou discordância clínica, cálcio ionizado é útil. Avalie função renal, medicamentos, suplementos e sintomas.</p>"
+    },
+    {
+      "title": "O PTH divide a investigação",
+      "html": "<p>Na hipercalcemia verdadeira, PTH deveria estar suprimido. PTH elevado ou inapropriadamente normal sugere causa dependente de PTH, como hiperparatireoidismo primário, mas não basta para fechar etiologia. PTH suprimido orienta causas independentes, como malignidade, excesso de vitamina D ou medicamentos, conforme contexto.</p>"
+    },
+    {
+      "title": "Reconheça quem não pode esperar",
+      "html": "<p>Alteração de consciência, desidratação, injúria renal ou arritmia exigem avaliação urgente. Corrija a hipovolemia com monitorização conforme tolerância e investigue a causa em paralelo. Na malignidade, tratamento específico pode envolver antirreabsortivo e, em quadros graves selecionados, calcitonina temporária, com decisão por função renal, riscos e protocolo.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "Endocrine Society — Hipercalcemia da malignidade em adultos",
+      "url": "https://www.endocrine.org/clinical-practice-guidelines/hypercalcemia"
+    },
+    {
+      "title": "Camila Moma — Metabolismo Ósseo e Mineral: Hipercalcemia, resumo",
+      "url": "https://drive.google.com/file/d/1mHhIVD7btM25Np47ES2GCwtz6wxFGZ6A/view"
+    }
+  ],
+  "case": {
+    "title": "Confusão e cálcio acentuadamente alto",
+    "presentation": "Pessoa com câncer conhecido tem vômitos, confusão, desidratação e cálcio muito elevado.",
+    "question": "Qual é a prioridade?",
+    "options": [
+      "Avaliação urgente e correção monitorizada",
+      "Aguardar consulta eletiva",
+      "Prescrever cálcio de rotina",
+      "Dar alta sem investigar"
+    ],
+    "answer": 0,
+    "explanation": "Sintomas neurológicos e desidratação com hipercalcemia importante exigem manejo urgente e avaliação de causa.",
+    "reference": {
+      "title": "Endocrine Society — Hipercalcemia da malignidade em adultos",
+      "url": "https://www.endocrine.org/clinical-practice-guidelines/hypercalcemia"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "hipercalcemia-no-adulto:f001",
+      "question": "Qual é a resposta fisiológica esperada do PTH à hipercalcemia?",
+      "answer": "Supressão; um PTH dentro do intervalo de referência pode ser inadequadamente normal."
+    },
+    {
+      "id": "hipercalcemia-no-adulto:f002",
+      "question": "Um cálcio total isolado sempre representa cálcio biologicamente ativo?",
+      "answer": "Não. Albumina e equilíbrio ácido-base podem alterar a interpretação; cálcio ionizado ajuda em situações selecionadas."
+    }
+  ],
+  "questions": [
+    {
+      "id": "hipercalcemia-no-adulto:q001",
+      "stem": "Um homem de 62 anos tem hipercalcemia confirmada em coletas diferentes e está clinicamente estável. A função renal é estável e a equipe avalia que não há interferência importante da albumina. O PTH veio no meio do intervalo de referência, sem a queda fisiológica esperada.\n\nComo interpretar esse padrão?",
+      "options": [
+        "Causa dependente de PTH deve ser investigada",
+        "PTH de referência exclui hiperparatireoidismo",
+        "O resultado prova malignidade secretora de PTHrP",
+        "Investigar apenas desidratação e descartar endocrinopatia"
+      ],
+      "answer": 0,
+      "explanation": "Diante de cálcio persistentemente alto, PTH não suprimido é inadequado e orienta investigar mecanismos dependentes de PTH, sem definir sozinho a causa.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Um homem de 62 anos tem hipercalcemia confirmada em coletas diferentes e está clinicamente estável. A função renal é estável e a equipe avalia que não há interferência importante da albumina. O PTH veio no meio do intervalo de referência, sem a queda fisiológica esperada.\n\nComo interpretar esse padrão?",
+        "options": [
+          "Causa dependente de PTH deve ser investigada",
+          "PTH de referência exclui hiperparatireoidismo",
+          "O resultado prova malignidade secretora de PTHrP",
+          "Investigar apenas desidratação e descartar endocrinopatia"
+        ],
+        "answer": 0,
+        "why": [
+          "Diante de cálcio persistentemente alto, PTH não suprimido é inadequado e orienta investigar mecanismos dependentes de PTH, sem definir sozinho a causa.",
+          "O intervalo do laboratório não substitui interpretação fisiológica; o PTH deveria estar suprimido quando a calcemia permanece elevada dessa forma.",
+          "Hipercalcemia mediada por PTHrP geralmente suprime o PTH intacto, e esses resultados isolados não provam malignidade ou seu mecanismo específico.",
+          "A estabilidade e as coletas repetidas justificam investigar a causa sistematicamente; não permitem atribuir hipercalcemia persistente apenas à hidratação do paciente."
+        ],
+        "key": "Leia cálcio e PTH juntos, não como resultados independentes.",
+        "ref": "Endocrine Society — Hipercalcemia da malignidade em adultos",
+        "url": "https://www.endocrine.org/clinical-practice-guidelines/hypercalcemia",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese própria com leitura textual dirigida do acervo e confronto com referências oficiais. Nenhum enunciado ou imagem do acervo foi importado.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "Endocrine Society — Hipercalcemia da malignidade em adultos",
+        "url": "https://www.endocrine.org/clinical-practice-guidelines/hypercalcemia",
+        "scope": "Avaliação de gravidade e manejo da hipercalcemia associada a câncer."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Camila Moma — Metabolismo Ósseo e Mineral: Hipercalcemia, resumo",
+        "url": "https://drive.google.com/file/d/1mHhIVD7btM25Np47ES2GCwtz6wxFGZ6A/view",
+        "scope": "Leitura de apresentação, confirmação, PTH e diferenciais de causas. Arquivo no grupo “13. Metabolismo Ósseo e Mineral - Hipercalcemia” da coleção “Endocrinologia-extensivo”; não equivale à leitura integral da pasta.",
+        "driveFileId": "1mHhIVD7btM25Np47ES2GCwtz6wxFGZ6A",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}
