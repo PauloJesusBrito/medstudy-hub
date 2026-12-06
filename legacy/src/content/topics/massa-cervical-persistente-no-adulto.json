@@ -1,0 +1,126 @@
+{
+  "schemaVersion": 1,
+  "id": "massa-cervical-persistente-no-adulto",
+  "legacyIndex": null,
+  "area": "Clínica Médica",
+  "specialty": "Otorrinolaringologia",
+  "title": "Massa cervical persistente no adulto",
+  "subtitle": "Sinais de risco e encaminhamento diagnóstico sem atraso",
+  "summary": [
+    [
+      "Duração e contexto influenciam a suspeita",
+      "Avalie quando apareceu, se flutua, sinais de infecção e sintomas associados. Massa persistente sem explicação infecciosa, endurecida, fixa, em crescimento ou de duração incerta merece investigação oportuna. Avalie sinais de comprometimento de via aérea imediatamente."
+    ],
+    [
+      "Evite antibiótico empírico repetido sem indícios de infecção",
+      "Observe história e exame da cabeça e do pescoço e defina um percurso de avaliação. A necessidade de imagem com contraste ou punção aspirativa depende da avaliação de risco e da indicação especializada. A persistência não confirma malignidade, mas não deve ser ignorada."
+    ],
+    [
+      "Garanta retorno e encaminhamento responsável",
+      "Documente achados, prazo e sinais que mudam a urgência. Se houver risco aumentado, organize avaliação especializada e acompanhe a conclusão. Se a avaliação inicial sugerir baixo risco, registre o plano de retorno para verificar resolução."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Duração e contexto influenciam a suspeita",
+      "html": "<p>Avalie quando apareceu, se flutua, sinais de infecção e sintomas associados. Massa persistente sem explicação infecciosa, endurecida, fixa, em crescimento ou de duração incerta merece investigação oportuna. Avalie sinais de comprometimento de via aérea imediatamente.</p>"
+    },
+    {
+      "title": "Evite antibiótico empírico repetido sem indícios de infecção",
+      "html": "<p>Observe história e exame da cabeça e do pescoço e defina um percurso de avaliação. A necessidade de imagem com contraste ou punção aspirativa depende da avaliação de risco e da indicação especializada. A persistência não confirma malignidade, mas não deve ser ignorada.</p>"
+    },
+    {
+      "title": "Garanta retorno e encaminhamento responsável",
+      "html": "<p>Documente achados, prazo e sinais que mudam a urgência. Se houver risco aumentado, organize avaliação especializada e acompanhe a conclusão. Se a avaliação inicial sugerir baixo risco, registre o plano de retorno para verificar resolução.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "American Academy of Otolaryngology–Head and Neck Surgery — Evaluation of the Neck Mass in Adults",
+      "url": "https://www.entnet.org/quality-practice/quality-products/clinical-practice-guidelines/evaluation-of-the-neck-mass-in-adults/"
+    }
+  ],
+  "case": {
+    "title": "Massa sem sintomas infecciosos",
+    "presentation": "Pessoa adulta tem massa cervical há várias semanas, sem foco infeccioso e sem flutuação.",
+    "question": "Qual ação reduz atraso diagnóstico?",
+    "options": [
+      "Encaminhar investigação oportuna sem repetir antibiótico sem indicação",
+      "Confirmar câncer sem investigar",
+      "Prescrever antibióticos sucessivos até resolver",
+      "Ignorar porque não há febre"
+    ],
+    "answer": 0,
+    "explanation": "Persistência sem explicação infecciosa exige avaliação adequada, sem conclusão prematura.",
+    "reference": {
+      "title": "American Academy of Otolaryngology–Head and Neck Surgery — Evaluation of the Neck Mass in Adults",
+      "url": "https://www.entnet.org/quality-practice/quality-products/clinical-practice-guidelines/evaluation-of-the-neck-mass-in-adults/"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "massa-cervical-persistente-no-adulto:f001",
+      "question": "Massa persistente confirma câncer?",
+      "answer": "Não. É um sinal para investigar risco, estabelecer a causa e não perder seguimento."
+    },
+    {
+      "id": "massa-cervical-persistente-no-adulto:f002",
+      "question": "Quando é útil definir prazo de retorno?",
+      "answer": "Mesmo quando o risco parece baixo, para verificar resolução ou mudança do achado."
+    }
+  ],
+  "questions": [
+    {
+      "id": "massa-cervical-persistente-no-adulto:q001",
+      "stem": "Um adulto apresenta massa cervical há quatro semanas, firme e sem flutuação. Não relata febre, dor de garganta ou quadro infeccioso recente. A via aérea está livre e não há instabilidade. A equipe quer escolher o próximo passo sem atrasar o esclarecimento da causa.\n\nQual é a conduta mais adequada?",
+      "options": [
+        "Organizar avaliação diagnóstica e encaminhamento oportuno, sem antibiótico empírico repetido na ausência de sinais infecciosos",
+        "Prescrever um novo antibiótico a cada consulta até que o nódulo desapareça",
+        "Confirmar malignidade só pela duração e dispensar exames",
+        "Dar alta definitiva porque a apresentação é indolor"
+      ],
+      "answer": 0,
+      "explanation": "Persistência sem evidência de infecção e consistência firme aumentam a necessidade de esclarecer a causa sem atrasar o encaminhamento diagnóstico.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Um adulto apresenta massa cervical há quatro semanas, firme e sem flutuação. Não relata febre, dor de garganta ou quadro infeccioso recente. A via aérea está livre e não há instabilidade. A equipe quer escolher o próximo passo sem atrasar o esclarecimento da causa.\n\nQual é a conduta mais adequada?",
+        "options": [
+          "Organizar avaliação diagnóstica e encaminhamento oportuno, sem antibiótico empírico repetido na ausência de sinais infecciosos",
+          "Prescrever um novo antibiótico a cada consulta até que o nódulo desapareça",
+          "Confirmar malignidade só pela duração e dispensar exames",
+          "Dar alta definitiva porque a apresentação é indolor"
+        ],
+        "answer": 0,
+        "why": [
+          "Persistência sem evidência de infecção e consistência firme aumentam a necessidade de esclarecer a causa sem atrasar o encaminhamento diagnóstico.",
+          "Antibióticos sucessivos sem suspeita infecciosa não substituem investigação e podem postergar o reconhecimento de outras causas que exigem avaliação própria.",
+          "A duração informa risco, não confirma etiologia; exames e avaliação clínica adequada continuam necessários para chegar a um diagnóstico fundamentado.",
+          "Ausência de dor não torna a massa benigna e não justifica alta sem investigação ou plano de reavaliação quando há sinais de risco."
+        ],
+        "key": "Massa persistente e inexplicada merece um percurso diagnóstico, não antibiótico sem indicação.",
+        "ref": "American Academy of Otolaryngology–Head and Neck Surgery — Evaluation of the Neck Mass in Adults",
+        "url": "https://www.entnet.org/quality-practice/quality-products/clinical-practice-guidelines/evaluation-of-the-neck-mass-in-adults/",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "O único arquivo textual candidato não forneceu trecho utilizável para este recorte. Síntese baseada na diretriz, sem atribuir leitura ao grupo.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": false,
+    "externalReview": [
+      {
+        "title": "American Academy of Otolaryngology–Head and Neck Surgery — Evaluation of the Neck Mass in Adults",
+        "url": "https://www.entnet.org/quality-practice/quality-products/clinical-practice-guidelines/evaluation-of-the-neck-mass-in-adults/",
+        "scope": "Estratificação pelo contexto, encaminhamento e investigação de massa cervical de risco."
+      }
+    ],
+    "sourceCoverage": []
+  }
+}

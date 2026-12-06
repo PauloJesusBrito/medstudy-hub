@@ -1,0 +1,138 @@
+{
+  "schemaVersion": 1,
+  "id": "ciclo-menstrual-fases-e-eixo",
+  "legacyIndex": null,
+  "area": "Ginecologia e Obstetrícia",
+  "specialty": "Ginecologia",
+  "title": "Ciclo menstrual: eixo hormonal e fases",
+  "subtitle": "Fase folicular, ovulação e fase lútea",
+  "summary": [
+    [
+      "Conte o ciclo a partir do primeiro dia de sangramento",
+      "Na primeira parte do ciclo, estímulo gonadotrófico favorece crescimento folicular. O estradiol acompanha a maturação do folículo e favorece proliferação do endométrio. A duração dessa fase varia, de modo que a ovulação não ocorre sempre no dia 14."
+    ],
+    [
+      "Elevação sustentada de estradiol precede o pico de LH",
+      "Por feedback positivo no período pré-ovulatório, o pico de LH participa do desencadeamento da ovulação. O aumento de LH sinaliza proximidade do evento, mas exames isolados não datam com exatidão todos os ciclos nem substituem avaliação individual."
+    ],
+    [
+      "Progesterona aumenta depois da ovulação",
+      "O corpo lúteo aumenta produção de progesterona e favorece transformação secretora do endométrio. Na ausência de gestação, seu declínio contribui para o sangramento. Desvios persistentes, mudança importante de padrão ou sintomas relevantes justificam avaliação clínica."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Conte o ciclo a partir do primeiro dia de sangramento",
+      "html": "<p>Na primeira parte do ciclo, estímulo gonadotrófico favorece crescimento folicular. O estradiol acompanha a maturação do folículo e favorece proliferação do endométrio. A duração dessa fase varia, de modo que a ovulação não ocorre sempre no dia 14.</p>"
+    },
+    {
+      "title": "Elevação sustentada de estradiol precede o pico de LH",
+      "html": "<p>Por feedback positivo no período pré-ovulatório, o pico de LH participa do desencadeamento da ovulação. O aumento de LH sinaliza proximidade do evento, mas exames isolados não datam com exatidão todos os ciclos nem substituem avaliação individual.</p>"
+    },
+    {
+      "title": "Progesterona aumenta depois da ovulação",
+      "html": "<p>O corpo lúteo aumenta produção de progesterona e favorece transformação secretora do endométrio. Na ausência de gestação, seu declínio contribui para o sangramento. Desvios persistentes, mudança importante de padrão ou sintomas relevantes justificam avaliação clínica.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "Ministério da Saúde — Programa Dignidade Menstrual: fases do ciclo",
+      "url": "https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/cartilhas/2025/programa-dignidade-menstrual-novembro-2025.pdf/%40%40download/file#page=8"
+    },
+    {
+      "title": "Estratégia MED — Ciclo Menstrual, resumo",
+      "url": "https://drive.google.com/file/d/1vFBjWnCsNnFX9daI9t3xB32THcgPhc-q/view"
+    }
+  ],
+  "case": {
+    "title": "Pico hormonal antes da ovulação",
+    "presentation": "Uma estudante revisa qual aumento hormonal participa diretamente do desencadeamento da ovulação.",
+    "question": "Qual hormônio tem o pico pré-ovulatório característico?",
+    "options": [
+      "LH",
+      "Progesterona já em pico antes da fase folicular",
+      "Prolactina como marcador obrigatório de ovulação",
+      "TSH"
+    ],
+    "answer": 0,
+    "explanation": "O pico de LH é característico da transição ovulatória.",
+    "reference": {
+      "title": "Ministério da Saúde — Programa Dignidade Menstrual: fases do ciclo",
+      "url": "https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/cartilhas/2025/programa-dignidade-menstrual-novembro-2025.pdf/%40%40download/file#page=8"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "ciclo-menstrual-fases-e-eixo:f001",
+      "question": "A ovulação acontece obrigatoriamente no dia 14?",
+      "answer": "Não. A duração do ciclo e da fase folicular varia entre pessoas e entre ciclos."
+    },
+    {
+      "id": "ciclo-menstrual-fases-e-eixo:f002",
+      "question": "Qual é a principal fonte de progesterona na fase lútea de um ciclo ovulatório?",
+      "answer": "O corpo lúteo."
+    }
+  ],
+  "questions": [
+    {
+      "id": "ciclo-menstrual-fases-e-eixo:q001",
+      "stem": "No estudo de um ciclo ovulatório, uma aluna observa aumento de estradiol no fim da fase folicular, seguido de uma elevação súbita de LH. Depois, identifica aumento de progesterona. A turma quer relacionar essa sequência ao evento ovariano, sem assumir dia fixo do ciclo.\n\nQual interpretação é mais adequada?",
+      "options": [
+        "O pico de LH antecede e participa do desencadeamento da ovulação; depois o corpo lúteo eleva progesterona",
+        "A elevação de progesterona nessa sequência significa que não ocorreu ovulação em nenhum ciclo",
+        "O LH não se relaciona à ovulação e o evento ocorre sempre no dia 14",
+        "A fase secretora do endométrio corresponde diretamente ao primeiro dia menstrual antes do crescimento folicular"
+      ],
+      "answer": 0,
+      "explanation": "A sequência é compatível com feedback pré-ovulatório, pico de LH e posterior atividade do corpo lúteo na fase lútea de um ciclo ovulatório.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "No estudo de um ciclo ovulatório, uma aluna observa aumento de estradiol no fim da fase folicular, seguido de uma elevação súbita de LH. Depois, identifica aumento de progesterona. A turma quer relacionar essa sequência ao evento ovariano, sem assumir dia fixo do ciclo.\n\nQual interpretação é mais adequada?",
+        "options": [
+          "O pico de LH antecede e participa do desencadeamento da ovulação; depois o corpo lúteo eleva progesterona",
+          "A elevação de progesterona nessa sequência significa que não ocorreu ovulação em nenhum ciclo",
+          "O LH não se relaciona à ovulação e o evento ocorre sempre no dia 14",
+          "A fase secretora do endométrio corresponde diretamente ao primeiro dia menstrual antes do crescimento folicular"
+        ],
+        "answer": 0,
+        "why": [
+          "A sequência é compatível com feedback pré-ovulatório, pico de LH e posterior atividade do corpo lúteo na fase lútea de um ciclo ovulatório.",
+          "Nessa sequência, aumento de progesterona é esperado com a atividade lútea e não indica ausência obrigatória de ovulação em todos os casos.",
+          "O LH tem papel na ovulação, e a variabilidade da duração folicular torna inadequada a suposição de um dia fixo para todas as pessoas.",
+          "A fase secretora é predominantemente pós-ovulatória, sob ação da progesterona, e não corresponde ao começo do sangramento do novo ciclo."
+        ],
+        "key": "Associe pico de LH à transição ovulatória e progesterona à fase lútea.",
+        "ref": "Ministério da Saúde — Programa Dignidade Menstrual: fases do ciclo",
+        "url": "https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/cartilhas/2025/programa-dignidade-menstrual-novembro-2025.pdf/%40%40download/file#page=8",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese própria com leitura textual dirigida do acervo e confronto com referências oficiais. Nenhum enunciado ou imagem do acervo foi importado.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "Ministério da Saúde — Programa Dignidade Menstrual: fases do ciclo",
+        "url": "https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/cartilhas/2025/programa-dignidade-menstrual-novembro-2025.pdf/%40%40download/file#page=8",
+        "scope": "Relação entre fases ovarianas, endométrio e variação hormonal."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Estratégia MED — Ciclo Menstrual, resumo",
+        "url": "https://drive.google.com/file/d/1vFBjWnCsNnFX9daI9t3xB32THcgPhc-q/view",
+        "scope": "Leitura dirigida ao eixo hormonal e ao pico de LH, com cronologia interpretada conforme a variabilidade do ciclo. Arquivo no grupo “01. Ciclo Menstrual” da coleção “Ginecologia - Extensivo”; não equivale à leitura integral da pasta.",
+        "driveFileId": "1vFBjWnCsNnFX9daI9t3xB32THcgPhc-q",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}

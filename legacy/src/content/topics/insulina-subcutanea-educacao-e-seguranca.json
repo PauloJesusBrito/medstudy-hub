@@ -1,0 +1,138 @@
+{
+  "schemaVersion": 1,
+  "id": "insulina-subcutanea-educacao-e-seguranca",
+  "legacyIndex": null,
+  "area": "Clínica Médica",
+  "specialty": "Endocrinologia",
+  "title": "Uso seguro de insulina subcutânea",
+  "subtitle": "Locais de aplicação, lipohipertrofia e revisão da técnica",
+  "summary": [
+    [
+      "Pergunte e observe como a pessoa aplica",
+      "Confira se compreende a prescrição, consegue distinguir os produtos e sabe demonstrar o uso do dispositivo. Avalie barreiras de visão, destreza e rotina. Instrução escrita não substitui uma demonstração com retorno da própria pessoa."
+    ],
+    [
+      "Examine os locais e combine rodízio",
+      "Aplicações repetidas na mesma área podem causar lipohipertrofia. Alterações de sítio ou de técnica podem mudar a absorção, então não ajuste a dose automaticamente sem revisar glicemias e risco. Oriente a inspeção e o uso de locais recomendados pelo plano assistencial."
+    ],
+    [
+      "Prepare uma resposta para glicemia baixa",
+      "Converse sobre sinais, medidas previamente combinadas e quando buscar ajuda. Verifique se há monitoramento adequado e suporte. Não trate oscilações automaticamente como falha de adesão ou motivo para aumentar dose sem investigar técnica, alimentação e outros fatores."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Pergunte e observe como a pessoa aplica",
+      "html": "<p>Confira se compreende a prescrição, consegue distinguir os produtos e sabe demonstrar o uso do dispositivo. Avalie barreiras de visão, destreza e rotina. Instrução escrita não substitui uma demonstração com retorno da própria pessoa.</p>"
+    },
+    {
+      "title": "Examine os locais e combine rodízio",
+      "html": "<p>Aplicações repetidas na mesma área podem causar lipohipertrofia. Alterações de sítio ou de técnica podem mudar a absorção, então não ajuste a dose automaticamente sem revisar glicemias e risco. Oriente a inspeção e o uso de locais recomendados pelo plano assistencial.</p>"
+    },
+    {
+      "title": "Prepare uma resposta para glicemia baixa",
+      "html": "<p>Converse sobre sinais, medidas previamente combinadas e quando buscar ajuda. Verifique se há monitoramento adequado e suporte. Não trate oscilações automaticamente como falha de adesão ou motivo para aumentar dose sem investigar técnica, alimentação e outros fatores.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "American Diabetes Association — Standards of Care in Diabetes 2026: Pharmacologic Approaches",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12690185/"
+    },
+    {
+      "title": "Estratégia MED — Diabetes Mellitus: Insulinoterapia e Cirurgia Metabólica, livro digital",
+      "url": "https://drive.google.com/file/d/1JBnuvymssrrQNgWK9Rn5mWz6kgN5tCB5/view"
+    }
+  ],
+  "case": {
+    "title": "Oscilações e nódulo no local de uso",
+    "presentation": "Pessoa aplica no mesmo ponto e nota área espessada, com glicemias muito variáveis.",
+    "question": "Qual ação inicial é útil?",
+    "options": [
+      "Revisar técnica, examinar os locais e organizar monitoramento",
+      "Aumentar a dose sem avaliar a aplicação",
+      "Indicar aplicar sempre no nódulo",
+      "Dispensar acompanhamento se a pessoa usa o dispositivo há anos"
+    ],
+    "answer": 0,
+    "explanation": "A técnica e os locais podem mudar a absorção e precisam ser revistos antes de ajustes automáticos.",
+    "reference": {
+      "title": "American Diabetes Association — Standards of Care in Diabetes 2026: Pharmacologic Approaches",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12690185/"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "insulina-subcutanea-educacao-e-seguranca:f001",
+      "question": "Por que examinar o local habitual de aplicação?",
+      "answer": "Para identificar alterações como lipohipertrofia que podem interferir na absorção."
+    },
+    {
+      "id": "insulina-subcutanea-educacao-e-seguranca:f002",
+      "question": "Experiência de anos exclui erro técnico?",
+      "answer": "Não. Reavalie a técnica e o dispositivo, especialmente quando há oscilações ou mudanças no cuidado."
+    }
+  ],
+  "questions": [
+    {
+      "id": "insulina-subcutanea-educacao-e-seguranca:q001",
+      "stem": "Uma pessoa em uso de insulina apresenta glicemias que oscilam sem explicação aparente. Na revisão, relata aplicar quase sempre no mesmo ponto do abdome, onde há área espessada. Não há sinais de urgência na consulta, e a equipe quer avaliar antes de mudar a prescrição.\n\nQual é o passo mais apropriado?",
+      "options": [
+        "Revisar a técnica e os sítios de aplicação, com plano de monitoramento e rodízio orientado",
+        "Aumentar automaticamente a dose antes de examinar o paciente",
+        "Orientar continuar aplicando no espessamento porque é mais conveniente",
+        "Interromper todo monitoramento para focar apenas no dispositivo"
+      ],
+      "answer": 0,
+      "explanation": "Avaliar lipohipertrofia, ensinar rodízio e acompanhar glicemias permite lidar com variabilidade da absorção sem presumir que toda oscilação exija ajuste de dose.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Uma pessoa em uso de insulina apresenta glicemias que oscilam sem explicação aparente. Na revisão, relata aplicar quase sempre no mesmo ponto do abdome, onde há área espessada. Não há sinais de urgência na consulta, e a equipe quer avaliar antes de mudar a prescrição.\n\nQual é o passo mais apropriado?",
+        "options": [
+          "Revisar a técnica e os sítios de aplicação, com plano de monitoramento e rodízio orientado",
+          "Aumentar automaticamente a dose antes de examinar o paciente",
+          "Orientar continuar aplicando no espessamento porque é mais conveniente",
+          "Interromper todo monitoramento para focar apenas no dispositivo"
+        ],
+        "answer": 0,
+        "why": [
+          "Avaliar lipohipertrofia, ensinar rodízio e acompanhar glicemias permite lidar com variabilidade da absorção sem presumir que toda oscilação exija ajuste de dose.",
+          "Aumentar dose antes de revisar técnica pode piorar as oscilações, inclusive se a absorção melhorar após troca orientada de área.",
+          "Aplicar repetidamente em tecido alterado pode favorecer absorção irregular, de modo que conveniência não é justificativa suficiente para manter aquele local.",
+          "O monitoramento ajuda a identificar padrões e a detectar hipoglicemia, especialmente quando uma mudança na técnica ou no local altera a absorção."
+        ],
+        "key": "Antes de atribuir oscilações à dose, revise como e onde a insulina é aplicada.",
+        "ref": "American Diabetes Association — Standards of Care in Diabetes 2026: Pharmacologic Approaches",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12690185/",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese própria com leitura textual dirigida do acervo e confronto com referências oficiais. Nenhum enunciado ou imagem do acervo foi importado.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "American Diabetes Association — Standards of Care in Diabetes 2026: Pharmacologic Approaches",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12690185/",
+        "scope": "Educação no uso de insulina, exame dos sítios e prevenção de hipoglicemia."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Estratégia MED — Diabetes Mellitus: Insulinoterapia e Cirurgia Metabólica, livro digital",
+        "url": "https://drive.google.com/file/d/1JBnuvymssrrQNgWK9Rn5mWz6kgN5tCB5/view",
+        "scope": "Leitura dirigida à técnica de aplicação e ao rodízio, sem reproduzir ilustrações nem esquemas de dose. Arquivo no grupo “03. Diabetes Mellitus - Insulinoterapia e Cirurgia Metabólica” da coleção “Endocrinologia-extensivo”; não equivale à leitura integral da pasta.",
+        "driveFileId": "1JBnuvymssrrQNgWK9Rn5mWz6kgN5tCB5",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}

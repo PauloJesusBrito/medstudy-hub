@@ -1,5 +1,5 @@
-Warning: truncated output (original token count: 20509)
-Total output lines: 376
+Warning: truncated output (original token count: 21364)
+Total output lines: 392
 
 # Incorporação do conteúdo do Drive
 
@@ -157,25 +157,7 @@ A edição passa a 145 capítulos. As leituras abaixo são dirigidas, não abran
 | Área | Capítulo | Fonte do Drive | Escopo da leitura |
 |---|---|---|---|
 | Urgência e Emergência | `hemorragia-digestiva-baixa` | [Estratégia MED — Hemorragia Digestiva Baixa, resumo](https://drive.google.com/file/d/11RtO1RyIEbIUGsxjhAmhvLFK0KaQiXkT/view) | Leitura dirigida à apresentação, repercussão hemodinâmica e investigação; a sequência de exames foi confrontada com a diretriz. Arquivo no grupo “03. Hemorragia Digestiva Baixa” da coleção “Gastroenterologia - Extensivo”; não equivale à leitura integral da pasta. |
-| Clínica Médica | `dispepsia-na-pratica` | [Élio Castro — Gastrites, gastroparesia e dispepsia funcional, resumo](https://drive.google.com/file/d/1gFcNvVkqMDgqVlEtX4OmoG5FKB3IqcpY/view) | Leitura d…4509 tokens truncated…Lote de vacinação, puberdade e urgências digestivas: cinco capítulos
-
-A edição passa a 180 capítulos. As leituras abaixo são dirigidas, não abrangem as questões, ilustrações ou o conjunto completo de arquivos dos grupos. Condutas ou gabaritos dos capítulos já revisados não foram alterados.
-
-| Área | Capítulo | Fonte do Drive | Escopo da leitura |
-|---|---|---|---|
-| Urgência e Emergência | `hemorragia-digestiva-alta-varicosa` | [Élio Castro — Hemorragia Digestiva Alta Varicosa, resumo](https://drive.google.com/file/d/1WHAco1Zilw9mWMSsh-UoNhHwLuAqiIav/view) | Leitura dirigida ao reconhecimento, estabilização e abordagem específica de sangramento varicoso. Arquivo no grupo “2 Hemorragia Digestiva Alta Varicosa” da coleção “Gastroenterologia - Extensivo”; não equivale à leitura integral da pasta. |
-| Ginecologia e Obstetrícia | `vulvovaginites-e-corrimento` | [Estratégia MED — Vulvovaginites, resumo](https://drive.google.com/file/d/1HlGKjJd9pvbsRpk7MeeAn786YbDmh8U-/view) | Leitura dirigida a características clínicas, vaginose, candidíase e tricomoníase; manejo confrontado com o PCDT atual. Arquivo no grupo “16. Vulvovaginites” da coleção “Ginecologia - Extensivo”; não equivale à leitura integral da pasta. |
-| Pediatria | `puberdade-precoce` | [Estratégia MED — Puberdade, resumo](https://drive.google.com/file/d/1CKIGRsOrJSA_8JFoPRmoxjh0fmnwJ62t/view) | Leitura dirigida ao início puberal, variantes e puberdade precoce central e periférica. Arquivo no grupo “1. Puberdade” da coleção “Pediatria - Extensivo”; não equivale à leitura integral da pasta. |
-| Medicina Preventiva e APS | `atualizacao-vacinal-da-crianca` | [Estratégia MED — Imunizações em pediatria, resumo](https://drive.google.com/file/d/1CTU-NMt5gw5Gb3dhlewAllVW-tb13Cv_/view) | Leitura dirigida à avaliação de doses, intervalos e situações especiais. As regras e o calendário seguem o PNI vigente, não os quadros antigos do resumo. Arquivo no grupo “20. Imunizações” da coleção “Pediatria - Extensivo”; não equivale à leitura integral da pasta. |
-| Clínica Médica | `acalasia-e-disfagia-motora` | [Élio Castro — Disfagia e distúrbios da motilidade do esôfago, resumo](https://drive.google.com/file/d/1ANLF9qdj4tdJVOhOfpuXXNMLfrQDIJh6/view) | Leitura dirigida à disfagia esofágica, à acalasia e aos papéis de endoscopia, imagem contrastada e manometria. Arquivo no grupo “6. Disfagia, Alterações Estruturais e Distúrbios da Motilidade do Esôfago” da coleção “Gastroenterologia - Extensivo”; não equivale à leitura integral da pasta. |
-
-## Lote de cirurgia, neurologia e APS: cinco capítulos
-
-A edição passa a 185 capítulos. As leituras abaixo são dirigidas, não abrangem as questões, ilustrações ou o conjunto completo de arquivos dos grupos. Condutas ou gabaritos dos capítulos já revisados não foram alterados.
-
-| Área | Capítulo | Fonte do Drive | Escopo da leitura |
-|---|---|---|---|
-| Urgência e Emergência | `isquemia-mesenterica-aguda` | [Estratégia MED — Abdome Agudo Vascular, resumo](https://drive.google.com/file/d/1SU1aRFQuitz6OM2Bh7D6i0euLUdodWJR/view) | Leitura dirigida à isquemia aguda, mecanismos arterial, venoso e não oclusivo e reconhecimento clínico. Arquivo no grupo “13. Abdome Agudo Vascular” da coleção “Cirurgia - Extensivo”; não equivale à leitura integral da pasta. |
+| Clínica Médica | `dispepsia-na-pratica` | [Élio Castro — Gastrites, gastroparesia e dispepsia funcional, resumo](https://drive.google.com/file/d/1gFcNvVkqMDgqVlEtX4OmoG5FKB3IqcpY/view) | Leitura d…5364 tokens truncated…ra integral da pasta. |
 | Medicina Preventiva e APS | `regionalizacao-e-rede-do-sus` | [Camilo Ramos — Descentralização e Regionalização do SUS, resumo](https://drive.google.com/file/d/1Iqjv6q6A4AGeKJe4EIkFOPsflNhiED7Z/view) | Leitura dirigida a redes, território e regionalização; definições conferidas no texto normativo. Arquivo no grupo “12 - Processos de Descentralização e Regionalização do SUS” da coleção “Medicina Preventiva”; não equivale à leitura integral da pasta. |
 | Clínica Médica | `esclerose-multipla-suspeita-clinica` | [Estratégia MED — Doenças Desmielinizantes e Encefalites Autoimunes, resumo](https://drive.google.com/file/d/1jzxe9OpeHeqq0Q9VW-n1shDDPP9b_kTW/view) | Leitura dirigida à esclerose múltipla, manifestações típicas, surtos e investigação, sem cobrir outras doenças do grupo. Arquivo no grupo “11. Doenças Desmielinizantes e Encefalites Autoimunes” da coleção “Neurologia-Extensivo”; não equivale à leitura integral da pasta. |
 | Psiquiatria | `transtorno-personalidade-borderline` | [Estratégia MED — Transtornos de Personalidade, resumo](https://drive.google.com/file/d/1hdA486pyG1DdTVkHRlcwIWyNrJLzU2_i/view) | Leitura dirigida à seção de borderline, padrões longitudinais e diferenciação; opções de manejo confrontadas com diretrizes oficiais. Arquivo no grupo “07. Transtornos de Personalidade” da coleção “Psiquiatria - Extensivo”; não equivale à leitura integral da pasta. |
@@ -300,3 +282,19 @@ A edição passa a 235 capítulos. As leituras abaixo são dirigidas, não abran
 | Fundamentos e habilidades médicas | `espirometria-cvf-baixa-e-restricao` | [Estratégia MED — Introdução à Pneumologia, livro digital](https://drive.google.com/file/d/1mneY9JC79Tmw0Sv6ViWB7X0VMN7iSlaA/view) | Leitura dirigida à relação VEF1/CVF e volumes pulmonares, com critérios revistos no padrão técnico. Arquivo no grupo “4 Introdução à Pneumologia” da coleção “Pneumologia 🫁”; não equivale à leitura integral da pasta. |
 | Psiquiatria | `alucinacao-ilusao-e-delirio-na-entrevista` | [Estratégia MED — Psicopatologia, livro digital](https://drive.google.com/file/d/1ae1NtpwUAZjI9U5L35VzqtVWYG33qMtS/view) | Leitura da seção de sensopercepção e distinção de fenômenos perceptivos e conteúdo do pensamento. Arquivo no grupo “10. Psicopatologia” da coleção “Psiquiatria - Extensivo”; não equivale à leitura integral da pasta. |
 | Urgência e Emergência | `suspeita-de-meningite-aguda-no-adulto` | [Estratégia MED — Infecções do Sistema Nervoso Central: Meningites, livro digital](https://drive.google.com/file/d/1PyDOo_ZcYkbjBCvVlY9-c8MyTWzbSqdV/view) | Leitura dirigida ao reconhecimento inicial de meningite e à relação entre investigação e início do tratamento. Arquivo no grupo “01. Meningites (Infecções do Sistema Nervoso Central)” da coleção “Infectologia - Extensivo”; não equivale à leitura integral da pasta. |
+
+## Lote de segurança, endocrinologia, infectologia e semiologia: cinco capítulos
+
+A edição passa a 240 capítulos. As leituras abaixo são dirigidas, não abrangem as questões, ilustrações ou o conjunto completo de arquivos dos grupos. Condutas ou gabaritos dos capítulos já revisados não foram alterados.
+
+| Área | Capítulo | Fonte do Drive | Escopo da leitura |
+|---|---|---|---|
+| Medicina Preventiva e APS | `nr32-exposicao-ocupacional-a-material-biologico` | [Estratégia MED — Normas Regulamentadoras, apostila](https://drive.google.com/file/d/1bJubtW_14RONbJqsjwThkhxka1yacA41/view) | Leitura dirigida à NR-32, prevenção e comunicação de acidentes com perfurocortantes. Arquivo no grupo “5 - Normas Regulamentadoras” da coleção “Medicina Preventiva”; não equivale à leitura integral da pasta. |
+| Clínica Médica | `insulina-subcutanea-educacao-e-seguranca` | [Estratégia MED — Diabetes Mellitus: Insulinoterapia e Cirurgia Metabólica, livro digital](https://drive.google.com/file/d/1JBnuvymssrrQNgWK9Rn5mWz6kgN5tCB5/view) | Leitura dirigida à técnica de aplicação e ao rodízio, sem reproduzir ilustrações nem esquemas de dose. Arquivo no grupo “03. Diabetes Mellitus - Insulinoterapia e Cirurgia Metabólica” da coleção “Endocrinologia-extensivo”; não equivale à leitura integral da pasta. |
+| Clínica Médica | `leishmaniose-visceral-suspeita-clinica` | [Estratégia MED — Hepatoesplenomegalias Infecciosas, livro digital](https://drive.google.com/file/d/10YZ-Ugh4l68P3oDVmucSEj6SHO1DFika/view) | Leitura dirigida ao quadro clínico de leishmaniose visceral e às alterações hematológicas. Arquivo no grupo “16. Leishmaniose” da coleção “Infectologia - Extensivo”; não equivale à leitura integral da pasta. |
+| Ginecologia e Obstetrícia | `ciclo-menstrual-fases-e-eixo` | [Estratégia MED — Ciclo Menstrual, resumo](https://drive.google.com/file/d/1vFBjWnCsNnFX9daI9t3xB32THcgPhc-q/view) | Leitura dirigida ao eixo hormonal e ao pico de LH, com cronologia interpretada conforme a variabilidade do ciclo. Arquivo no grupo “01. Ciclo Menstrual” da coleção “Ginecologia - Extensivo”; não equivale à leitura integral da pasta. |
+| Clínica Médica | `massa-cervical-persistente-no-adulto` | Sem leitura textual: Otorrinolaringologia e Cirurgia de Cabeça e Pescoço: 7 - Neoplasias Benignas e Malignas, Doenças Congênitas Cervicofaciais | O único arquivo textual candidato não forneceu trecho utilizável para este recorte. Síntese baseada na diretriz, sem atribuir leitura ao grupo. |
+
+### Derrame pleural: grupos com PDFs de texto equivalente
+
+Os grupos “1 Derrame Pleural” (Pneumologia 🫁) e “9. Derrame pleural” (Pneumologia-extensivo) têm seis pares de PDFs cujo texto extraído é idêntico após normalizar Unicode e espaços: Aula Resumo, Flashcards, Livro Estratégico, Mapa Mental, Resumos Estratégicos e Slides. A comparação declara equivalência textual dos pares, não identidade binária, equivalência das imagens ou revisão clínica integral. O capítulo [Derrame pleural](/biblioteca/derrame-pleural) continua como referência única; manter “9. Derrame pleural” como grupo de referência já associado às leituras registradas. Os três vídeos adicionais desse grupo não foram examinados nem contam como lidos. Nenhuma questão, vídeo ou arquivo original foi movido ou copiado.

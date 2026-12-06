@@ -1,0 +1,138 @@
+{
+  "schemaVersion": 1,
+  "id": "leishmaniose-visceral-suspeita-clinica",
+  "legacyIndex": null,
+  "area": "Clínica Médica",
+  "specialty": "Infectologia",
+  "title": "Leishmaniose visceral: reconhecer a suspeita",
+  "subtitle": "Febre prolongada, aumento do baço e alterações do hemograma",
+  "summary": [
+    [
+      "A combinação de sinais orienta suspeita, não confirma",
+      "Febre prolongada, perda de peso, palidez e aumento do baço podem compor o quadro. Alterações em várias linhagens no hemograma aumentam a necessidade de investigação. Integre história e contexto epidemiológico sem usar apenas o local de residência como critério diagnóstico."
+    ],
+    [
+      "Considere outras causas de febre e esplenomegalia",
+      "Doenças infecciosas, hematológicas e outras condições podem produzir apresentação semelhante. Use o fluxo local para confirmar a hipótese e avalie repercussão clínica. Não adie encaminhamento necessário apenas porque o diagnóstico etiológico ainda é incerto."
+    ],
+    [
+      "Reconheça sinais que exigem prioridade",
+      "Sangramento, instabilidade, prostração importante, suspeita de infecção associada ou piora progressiva pedem avaliação oportuna. Organize seguimento para resultados e avaliação especializada conforme a rede. Atendimento clínico e vigilância devem respeitar os protocolos locais."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "A combinação de sinais orienta suspeita, não confirma",
+      "html": "<p>Febre prolongada, perda de peso, palidez e aumento do baço podem compor o quadro. Alterações em várias linhagens no hemograma aumentam a necessidade de investigação. Integre história e contexto epidemiológico sem usar apenas o local de residência como critério diagnóstico.</p>"
+    },
+    {
+      "title": "Considere outras causas de febre e esplenomegalia",
+      "html": "<p>Doenças infecciosas, hematológicas e outras condições podem produzir apresentação semelhante. Use o fluxo local para confirmar a hipótese e avalie repercussão clínica. Não adie encaminhamento necessário apenas porque o diagnóstico etiológico ainda é incerto.</p>"
+    },
+    {
+      "title": "Reconheça sinais que exigem prioridade",
+      "html": "<p>Sangramento, instabilidade, prostração importante, suspeita de infecção associada ou piora progressiva pedem avaliação oportuna. Organize seguimento para resultados e avaliação especializada conforme a rede. Atendimento clínico e vigilância devem respeitar os protocolos locais.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "Ministério da Saúde — Leishmaniose Visceral",
+      "url": "https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/l/leishmaniose-visceral"
+    },
+    {
+      "title": "Estratégia MED — Hepatoesplenomegalias Infecciosas, livro digital",
+      "url": "https://drive.google.com/file/d/10YZ-Ugh4l68P3oDVmucSEj6SHO1DFika/view"
+    }
+  ],
+  "case": {
+    "title": "Febre por semanas e baço aumentado",
+    "presentation": "Paciente apresenta febre prolongada, perda de peso e esplenomegalia; hemograma mostra alterações em mais de uma linhagem.",
+    "question": "Como interpretar essa combinação?",
+    "options": [
+      "Inclui leishmaniose visceral no diferencial, sem confirmar apenas pela clínica",
+      "Confirma leishmaniose visceral sem exames nem avaliação",
+      "Exclui doença infecciosa",
+      "Torna desnecessária avaliação clínica oportuna"
+    ],
+    "answer": 0,
+    "explanation": "O conjunto sustenta suspeita relevante, mas precisa ser distinguido de causas semelhantes.",
+    "reference": {
+      "title": "Ministério da Saúde — Leishmaniose Visceral",
+      "url": "https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/l/leishmaniose-visceral"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "leishmaniose-visceral-suspeita-clinica:f001",
+      "question": "Febre prolongada e esplenomegalia bastam para confirmar leishmaniose visceral?",
+      "answer": "Não. São pistas clínicas que precisam ser integradas à avaliação e aos exames apropriados."
+    },
+    {
+      "id": "leishmaniose-visceral-suspeita-clinica:f002",
+      "question": "O que pode mudar a urgência do atendimento?",
+      "answer": "Instabilidade, sangramento, prostração importante ou outros sinais de complicação."
+    }
+  ],
+  "questions": [
+    {
+      "id": "leishmaniose-visceral-suspeita-clinica:q001",
+      "stem": "Uma pessoa procura atendimento por febre há semanas, perda ponderal e aumento importante do baço ao exame. O hemograma mostra anemia e plaquetopenia. A equipe considera leishmaniose visceral, mas ainda não tem resultados que confirmem a etiologia nem excluam hipóteses hematológicas.\n\nQual é a abordagem inicial mais apropriada?",
+      "options": [
+        "Incluir leishmaniose no diagnóstico diferencial, avaliar gravidade e encaminhar investigação conforme protocolo",
+        "Fechar diagnóstico apenas pelo aumento do baço",
+        "Esperar desaparecimento da febre antes de investigar alterações hematológicas",
+        "Excluir leishmaniose porque a apresentação não é exclusiva da doença"
+      ],
+      "answer": 0,
+      "explanation": "A combinação clínica justifica suspeita e avaliação oportuna, sem dispensar confirmação e consideração dos diagnósticos alternativos que podem produzir o mesmo quadro.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Uma pessoa procura atendimento por febre há semanas, perda ponderal e aumento importante do baço ao exame. O hemograma mostra anemia e plaquetopenia. A equipe considera leishmaniose visceral, mas ainda não tem resultados que confirmem a etiologia nem excluam hipóteses hematológicas.\n\nQual é a abordagem inicial mais apropriada?",
+        "options": [
+          "Incluir leishmaniose no diagnóstico diferencial, avaliar gravidade e encaminhar investigação conforme protocolo",
+          "Fechar diagnóstico apenas pelo aumento do baço",
+          "Esperar desaparecimento da febre antes de investigar alterações hematológicas",
+          "Excluir leishmaniose porque a apresentação não é exclusiva da doença"
+        ],
+        "answer": 0,
+        "why": [
+          "A combinação clínica justifica suspeita e avaliação oportuna, sem dispensar confirmação e consideração dos diagnósticos alternativos que podem produzir o mesmo quadro.",
+          "Esplenomegalia é um achado compartilhado por diversas doenças, portanto não é suficiente por si só para confirmar uma etiologia infecciosa específica.",
+          "Febre prolongada e alterações simultâneas no hemograma merecem avaliação no presente; aguardar melhora espontânea pode atrasar o reconhecimento de complicações.",
+          "Uma apresentação não precisa ser exclusiva de uma doença para justificá-la no diagnóstico diferencial, desde que se planeje confirmação apropriada."
+        ],
+        "key": "Reconheça o padrão de suspeita e avalie gravidade sem concluir a etiologia por um achado isolado.",
+        "ref": "Ministério da Saúde — Leishmaniose Visceral",
+        "url": "https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/l/leishmaniose-visceral",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese própria com leitura textual dirigida do acervo e confronto com referências oficiais. Nenhum enunciado ou imagem do acervo foi importado.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "Ministério da Saúde — Leishmaniose Visceral",
+        "url": "https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/l/leishmaniose-visceral",
+        "scope": "Apresentação clínica, avaliação de suspeita e orientação para o cuidado no SUS."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Estratégia MED — Hepatoesplenomegalias Infecciosas, livro digital",
+        "url": "https://drive.google.com/file/d/10YZ-Ugh4l68P3oDVmucSEj6SHO1DFika/view",
+        "scope": "Leitura dirigida ao quadro clínico de leishmaniose visceral e às alterações hematológicas. Arquivo no grupo “16. Leishmaniose” da coleção “Infectologia - Extensivo”; não equivale à leitura integral da pasta.",
+        "driveFileId": "10YZ-Ugh4l68P3oDVmucSEj6SHO1DFika",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}

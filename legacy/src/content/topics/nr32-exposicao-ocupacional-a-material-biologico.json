@@ -1,0 +1,147 @@
+{
+  "schemaVersion": 1,
+  "id": "nr32-exposicao-ocupacional-a-material-biologico",
+  "legacyIndex": null,
+  "area": "Medicina Preventiva e APS",
+  "specialty": "Saúde do Trabalhador",
+  "title": "NR-32: exposição ocupacional a material biológico",
+  "subtitle": "Prevenção de perfurocortantes, notificação e avaliação imediata",
+  "summary": [
+    [
+      "O descarte seguro começa antes do procedimento",
+      "Organize acesso ao recipiente apropriado e use os dispositivos e a proteção disponibilizados conforme o risco. A NR-32 proíbe reencapar agulhas e desconectá-las manualmente. A capacitação reduz dependência de improviso e não é responsabilidade apenas da pessoa exposta."
+    ],
+    [
+      "Acidente exige resposta imediata e coordenada",
+      "Faça os cuidados locais conforme protocolo e comunique prontamente o responsável e o serviço de saúde ocupacional. Procure avaliação clínica com urgência. Não espere o fim do plantão ou o resultado da pessoa-fonte para procurar o serviço, pois decisões de profilaxia podem depender do tempo."
+    ],
+    [
+      "Conduta depende do risco, não é igual em toda exposição",
+      "Tipo de material, via de exposição, documentação vacinal e contexto orientam exame, profilaxia e seguimento. Preserve sigilo e registre no fluxo institucional. Retorno combinado e medidas preventivas são parte do cuidado."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "O descarte seguro começa antes do procedimento",
+      "html": "<p>Organize acesso ao recipiente apropriado e use os dispositivos e a proteção disponibilizados conforme o risco. A NR-32 proíbe reencapar agulhas e desconectá-las manualmente. A capacitação reduz dependência de improviso e não é responsabilidade apenas da pessoa exposta.</p>"
+    },
+    {
+      "title": "Acidente exige resposta imediata e coordenada",
+      "html": "<p>Faça os cuidados locais conforme protocolo e comunique prontamente o responsável e o serviço de saúde ocupacional. Procure avaliação clínica com urgência. Não espere o fim do plantão ou o resultado da pessoa-fonte para procurar o serviço, pois decisões de profilaxia podem depender do tempo.</p>"
+    },
+    {
+      "title": "Conduta depende do risco, não é igual em toda exposição",
+      "html": "<p>Tipo de material, via de exposição, documentação vacinal e contexto orientam exame, profilaxia e seguimento. Preserve sigilo e registre no fluxo institucional. Retorno combinado e medidas preventivas são parte do cuidado.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "Ministério do Trabalho e Emprego — Norma Regulamentadora nº 32",
+      "url": "https://www.gov.br/trabalho-e-emprego/pt-br/acesso-a-informacao/participacao-social/conselhos-e-orgaos-colegiados/comissao-tripartite-partitaria-permanente/arquivos/normas-regulamentadoras/nr-32-atualizada-2022-2.pdf#page=5"
+    },
+    {
+      "title": "Ministério da Saúde — PCDT de profilaxia pós-exposição ao HIV, IST e hepatites virais",
+      "url": "https://www.gov.br/saude/pt-br/assuntos/pcdt/p/profilaxia-pos-exposicao-de-risco-pep-a-infeccao-pelo-hiv/view"
+    },
+    {
+      "title": "Estratégia MED — Normas Regulamentadoras, apostila",
+      "url": "https://drive.google.com/file/d/1bJubtW_14RONbJqsjwThkhxka1yacA41/view"
+    }
+  ],
+  "case": {
+    "title": "Acidente durante o descarte",
+    "presentation": "Profissional tem exposição percutânea durante descarte de material usado.",
+    "question": "Qual é a prioridade prática?",
+    "options": [
+      "Comunicar imediatamente e procurar avaliação conforme o protocolo",
+      "Esperar até a próxima consulta de rotina",
+      "Reencapar a agulha antes de avisar",
+      "Adiar avaliação até ter todos os resultados da fonte"
+    ],
+    "answer": 0,
+    "explanation": "A avaliação de risco é urgente e não deve ser adiada pela espera de dados complementares.",
+    "reference": {
+      "title": "Ministério do Trabalho e Emprego — Norma Regulamentadora nº 32",
+      "url": "https://www.gov.br/trabalho-e-emprego/pt-br/acesso-a-informacao/participacao-social/conselhos-e-orgaos-colegiados/comissao-tripartite-partitaria-permanente/arquivos/normas-regulamentadoras/nr-32-atualizada-2022-2.pdf#page=5"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "nr32-exposicao-ocupacional-a-material-biologico:f001",
+      "question": "É permitido reencapar agulhas para facilitar o transporte?",
+      "answer": "Não. A NR-32 veda o reencape e orienta prevenção e descarte seguro."
+    },
+    {
+      "id": "nr32-exposicao-ocupacional-a-material-biologico:f002",
+      "question": "É preciso esperar saber todos os detalhes da fonte antes de buscar avaliação?",
+      "answer": "Não. Procure avaliação imediatamente; informações adicionais podem orientar a equipe depois."
+    }
+  ],
+  "questions": [
+    {
+      "id": "nr32-exposicao-ocupacional-a-material-biologico:q001",
+      "stem": "Um técnico de enfermagem sofre acidente percutâneo com uma agulha usada. Neste momento, não tem todas as informações clínicas da pessoa-fonte. O trabalho é em um serviço com fluxo de notificação e atendimento ocupacional. Ele pergunta se deve esperar esses dados antes de buscar ajuda.\n\nQual é a conduta inicial mais apropriada?",
+      "options": [
+        "Realizar cuidados locais, comunicar imediatamente e procurar avaliação urgente conforme o protocolo",
+        "Esperar o fim do plantão porque falta informação sobre a fonte",
+        "Reencapar e transportar a agulha para identificação manual antes de comunicar",
+        "Decidir que não houve risco sem levar o caso à avaliação especializada"
+      ],
+      "answer": 0,
+      "explanation": "A comunicação e a avaliação imediatas permitem classificar a exposição e decidir medidas que podem depender do tempo, mesmo com dados incompletos.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Um técnico de enfermagem sofre acidente percutâneo com uma agulha usada. Neste momento, não tem todas as informações clínicas da pessoa-fonte. O trabalho é em um serviço com fluxo de notificação e atendimento ocupacional. Ele pergunta se deve esperar esses dados antes de buscar ajuda.\n\nQual é a conduta inicial mais apropriada?",
+        "options": [
+          "Realizar cuidados locais, comunicar imediatamente e procurar avaliação urgente conforme o protocolo",
+          "Esperar o fim do plantão porque falta informação sobre a fonte",
+          "Reencapar e transportar a agulha para identificação manual antes de comunicar",
+          "Decidir que não houve risco sem levar o caso à avaliação especializada"
+        ],
+        "answer": 0,
+        "why": [
+          "A comunicação e a avaliação imediatas permitem classificar a exposição e decidir medidas que podem depender do tempo, mesmo com dados incompletos.",
+          "Aguardar o fim do plantão pode atrasar cuidados e decisões de profilaxia que não devem depender da disponibilidade imediata de todos os exames.",
+          "O reencape é vedado e pode gerar nova exposição; a resposta deve seguir o fluxo institucional, sem manipulação adicional da agulha.",
+          "O risco depende de características da exposição e de outros dados; ausência de informação não permite dispensar a avaliação indicada pelo protocolo."
+        ],
+        "key": "Acione o fluxo ocupacional prontamente, sem improvisar com o perfurocortante.",
+        "ref": "Ministério do Trabalho e Emprego — Norma Regulamentadora nº 32",
+        "url": "https://www.gov.br/trabalho-e-emprego/pt-br/acesso-a-informacao/participacao-social/conselhos-e-orgaos-colegiados/comissao-tripartite-partitaria-permanente/arquivos/normas-regulamentadoras/nr-32-atualizada-2022-2.pdf#page=5",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese própria com leitura textual dirigida do acervo e confronto com referências oficiais. Nenhum enunciado ou imagem do acervo foi importado.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "Ministério do Trabalho e Emprego — Norma Regulamentadora nº 32",
+        "url": "https://www.gov.br/trabalho-e-emprego/pt-br/acesso-a-informacao/participacao-social/conselhos-e-orgaos-colegiados/comissao-tripartite-partitaria-permanente/arquivos/normas-regulamentadoras/nr-32-atualizada-2022-2.pdf#page=5",
+        "scope": "Comunicação de acidentes, proibição de reencape e prevenção de perfurocortantes."
+      },
+      {
+        "title": "Ministério da Saúde — PCDT de profilaxia pós-exposição ao HIV, IST e hepatites virais",
+        "url": "https://www.gov.br/saude/pt-br/assuntos/pcdt/p/profilaxia-pos-exposicao-de-risco-pep-a-infeccao-pelo-hiv/view",
+        "scope": "Avaliação imediata do tipo de exposição e conduta conforme risco."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Estratégia MED — Normas Regulamentadoras, apostila",
+        "url": "https://drive.google.com/file/d/1bJubtW_14RONbJqsjwThkhxka1yacA41/view",
+        "scope": "Leitura dirigida à NR-32, prevenção e comunicação de acidentes com perfurocortantes. Arquivo no grupo “5 - Normas Regulamentadoras” da coleção “Medicina Preventiva”; não equivale à leitura integral da pasta.",
+        "driveFileId": "1bJubtW_14RONbJqsjwThkhxka1yacA41",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}
