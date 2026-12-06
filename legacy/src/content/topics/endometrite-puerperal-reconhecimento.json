@@ -1,0 +1,135 @@
+{
+  "schemaVersion": 1,
+  "id": "endometrite-puerperal-reconhecimento",
+  "legacyIndex": null,
+  "area": "Ginecologia e Obstetrícia",
+  "specialty": "Puerpério",
+  "title": "Endometrite puerperal: reconhecimento e avaliação de gravidade",
+  "subtitle": "Febre pós-parto, foco uterino provável e sinais de sepse",
+  "summary": [
+    [
+      "Reconheça a combinação, não um sintoma isolado",
+      "Febre, dor em baixo ventre ou sensibilidade uterina e lóquios purulentos podem sugerir endometrite, sobretudo após cesariana. A ausência de um desses achados não exclui infecção. Investigue também outros focos, como ferida operatória, trato urinário e mama."
+    ],
+    [
+      "Cheque sinais de gravidade já no primeiro contato",
+      "Hipotensão, taquipneia, alteração do estado mental, oligúria e deterioração rápida podem indicar disfunção orgânica. Se houver suspeita de sepse materna, acione a avaliação e o cuidado de emergência sem esperar completar critérios de vigilância ou obter todos os exames."
+    ],
+    [
+      "Use exames para responder perguntas clínicas",
+      "A avaliação obstétrica orienta necessidade de exames, culturas, antimicrobianos e busca de foco que exija intervenção. Persistência de febre ou piora apesar de manejo apropriado pede reavaliação de diagnóstico e complicações; não interprete ultrassom isolado como prova de ausência de infecção."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Reconheça a combinação, não um sintoma isolado",
+      "html": "<p>Febre, dor em baixo ventre ou sensibilidade uterina e lóquios purulentos podem sugerir endometrite, sobretudo após cesariana. A ausência de um desses achados não exclui infecção. Investigue também outros focos, como ferida operatória, trato urinário e mama.</p>"
+    },
+    {
+      "title": "Cheque sinais de gravidade já no primeiro contato",
+      "html": "<p>Hipotensão, taquipneia, alteração do estado mental, oligúria e deterioração rápida podem indicar disfunção orgânica. Se houver suspeita de sepse materna, acione a avaliação e o cuidado de emergência sem esperar completar critérios de vigilância ou obter todos os exames.</p>"
+    },
+    {
+      "title": "Use exames para responder perguntas clínicas",
+      "html": "<p>A avaliação obstétrica orienta necessidade de exames, culturas, antimicrobianos e busca de foco que exija intervenção. Persistência de febre ou piora apesar de manejo apropriado pede reavaliação de diagnóstico e complicações; não interprete ultrassom isolado como prova de ausência de infecção.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "Ministério da Saúde — Manual de Gestação de Alto Risco",
+      "url": "https://bvsms.saude.gov.br/bvs/publicacoes/manual_gestacao_alto_risco.pdf.pdf#page=399"
+    },
+    {
+      "title": "Anvisa — critérios diagnósticos e prevenção de infecções puerperais",
+      "url": "https://www.gov.br/anvisa/pt-br/centraisdeconteudo/publicacoes/servicosdesaude/publicacoes/publicacoes/caderno-8-medidas-de-prevencao-e-criterios-diagnosticos-de-infeccoes-puerperais-em-parto-vaginal-e-cirurgia-cesariana.pdf/view"
+    }
+  ],
+  "case": {
+    "title": "Febre e dor uterina após cesariana",
+    "presentation": "No terceiro dia pós-cesariana, uma mulher tem febre, sensibilidade uterina, lóquios purulentos e hipotensão.",
+    "question": "O que deve ser priorizado?",
+    "options": [
+      "Alta com orientação de aferir temperatura amanhã",
+      "Aguardar ultrassom antes de tomar providências",
+      "Avaliação imediata de provável foco uterino e possível sepse",
+      "Presumir que a febre seja efeito do aleitamento"
+    ],
+    "answer": 2,
+    "explanation": "Foco uterino provável com hipotensão requer avaliação imediata de sepse materna.",
+    "reference": {
+      "title": "Ministério da Saúde — Manual de Gestação de Alto Risco",
+      "url": "https://bvsms.saude.gov.br/bvs/publicacoes/manual_gestacao_alto_risco.pdf.pdf#page=399"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "endometrite-puerperal-reconhecimento:f001",
+      "question": "Lóquios sem odor anormal excluem endometrite?",
+      "answer": "Não. Analise o quadro completo, incluindo febre, sensibilidade uterina, risco de infecção e outros diagnósticos."
+    },
+    {
+      "id": "endometrite-puerperal-reconhecimento:f002",
+      "question": "Critérios de vigilância são exigência para começar a avaliar uma puérpera instável?",
+      "answer": "Não. Suspeita clínica de infecção com deterioração requer ação imediata."
+    }
+  ],
+  "questions": [
+    {
+      "id": "endometrite-puerperal-reconhecimento:q001",
+      "stem": "Uma mulher de 28 anos retorna três dias após cesariana com febre de 39 graus, dor em baixo ventre e lóquios purulentos. Na avaliação tem pressão arterial de 88 por 54 mmHg, frequência respiratória de 26 e está mais sonolenta do que de costume. A ferida não apresenta secreção.\n\nQual é a melhor interpretação inicial?",
+      "options": [
+        "Provável febre fisiológica do puerpério, sem sinais de alerta",
+        "Suspeita de infecção uterina com possível sepse materna, exigindo avaliação imediata",
+        "Solicitar ultrassom e aguardar o resultado em casa",
+        "Excluir foco obstétrico porque a ferida está sem secreção"
+      ],
+      "answer": 1,
+      "explanation": "A combinação é compatível com foco uterino provável e disfunção orgânica possível; a prioridade é acionar avaliação de emergência sem atrasos.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Uma mulher de 28 anos retorna três dias após cesariana com febre de 39 graus, dor em baixo ventre e lóquios purulentos. Na avaliação tem pressão arterial de 88 por 54 mmHg, frequência respiratória de 26 e está mais sonolenta do que de costume. A ferida não apresenta secreção.\n\nQual é a melhor interpretação inicial?",
+        "options": [
+          "Provável febre fisiológica do puerpério, sem sinais de alerta",
+          "Suspeita de infecção uterina com possível sepse materna, exigindo avaliação imediata",
+          "Solicitar ultrassom e aguardar o resultado em casa",
+          "Excluir foco obstétrico porque a ferida está sem secreção"
+        ],
+        "answer": 1,
+        "why": [
+          "Febre alta com sinais de foco uterino, hipotensão e alteração do nível de consciência não corresponde a uma adaptação fisiológica tranquilizadora.",
+          "A combinação é compatível com foco uterino provável e disfunção orgânica possível; a prioridade é acionar avaliação de emergência sem atrasos.",
+          "Ultrassom pode ser útil em perguntas selecionadas, mas não deve adiar cuidado de uma pessoa com sinais de instabilidade e infecção.",
+          "Ferida operatória sem secreção não exclui infecção endometrial ou outros focos, que exigem avaliação obstétrica e diagnóstico diferencial apropriado."
+        ],
+        "key": "Em febre puerperal, instabilidade muda a prioridade para suspeita de sepse.",
+        "ref": "Ministério da Saúde — Manual de Gestação de Alto Risco",
+        "url": "https://bvsms.saude.gov.br/bvs/publicacoes/manual_gestacao_alto_risco.pdf.pdf#page=399",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "O resumo encontrado tem marcas explícitas de republicação não autorizada e não foi usado. Síntese original a partir das referências oficiais.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": false,
+    "externalReview": [
+      {
+        "title": "Ministério da Saúde — Manual de Gestação de Alto Risco",
+        "url": "https://bvsms.saude.gov.br/bvs/publicacoes/manual_gestacao_alto_risco.pdf.pdf#page=399",
+        "scope": "Sinais de infecção na gestação e no puerpério, avaliação de gravidade e disfunção orgânica."
+      },
+      {
+        "title": "Anvisa — critérios diagnósticos e prevenção de infecções puerperais",
+        "url": "https://www.gov.br/anvisa/pt-br/centraisdeconteudo/publicacoes/servicosdesaude/publicacoes/publicacoes/caderno-8-medidas-de-prevencao-e-criterios-diagnosticos-de-infeccoes-puerperais-em-parto-vaginal-e-cirurgia-cesariana.pdf/view",
+        "scope": "Achados compatíveis com infecção puerperal e critérios de vigilância, sem substituir avaliação individual."
+      }
+    ],
+    "sourceCoverage": []
+  }
+}

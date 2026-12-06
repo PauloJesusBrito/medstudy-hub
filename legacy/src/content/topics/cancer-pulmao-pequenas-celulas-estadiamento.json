@@ -1,0 +1,138 @@
+{
+  "schemaVersion": 1,
+  "id": "cancer-pulmao-pequenas-celulas-estadiamento",
+  "legacyIndex": null,
+  "area": "Clínica Médica",
+  "specialty": "Pneumologia e oncologia",
+  "title": "Câncer de pulmão de pequenas células: doença limitada ou extensa?",
+  "subtitle": "Confirmação histológica, extensão anatômica e impacto no planejamento",
+  "summary": [
+    [
+      "Confirme o tipo histológico antes de aplicar o esquema",
+      "Uma massa central e o histórico de tabagismo podem levantar suspeita, mas não definem o tipo do tumor. O material patológico estabelece carcinoma de pequenas células; a imagem em seguida caracteriza extensão e ajuda a equipe a escolher o plano."
+    ],
+    [
+      "Doença limitada não é sinônimo de tumor pequeno",
+      "A classificação clínica de doença limitada em geral descreve tumor e linfonodos que podem ser abrangidos em um campo tolerável de radioterapia. O TNM fornece descrição anatômica mais detalhada. Uma metástase distante confirmada caracteriza doença extensa, mesmo que o tumor torácico não seja grande."
+    ],
+    [
+      "O estágio muda a conversa com a equipe oncológica",
+      "Na doença limitada, costuma-se considerar tratamento sistêmico associado à radioterapia torácica conforme o caso. Na extensa, a base do tratamento geralmente é sistêmica, e a radioterapia pode ter papel em situações selecionadas. A avaliação especializada considera condição funcional, extensão, sintomas e preferências."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Confirme o tipo histológico antes de aplicar o esquema",
+      "html": "<p>Uma massa central e o histórico de tabagismo podem levantar suspeita, mas não definem o tipo do tumor. O material patológico estabelece carcinoma de pequenas células; a imagem em seguida caracteriza extensão e ajuda a equipe a escolher o plano.</p>"
+    },
+    {
+      "title": "Doença limitada não é sinônimo de tumor pequeno",
+      "html": "<p>A classificação clínica de doença limitada em geral descreve tumor e linfonodos que podem ser abrangidos em um campo tolerável de radioterapia. O TNM fornece descrição anatômica mais detalhada. Uma metástase distante confirmada caracteriza doença extensa, mesmo que o tumor torácico não seja grande.</p>"
+    },
+    {
+      "title": "O estágio muda a conversa com a equipe oncológica",
+      "html": "<p>Na doença limitada, costuma-se considerar tratamento sistêmico associado à radioterapia torácica conforme o caso. Na extensa, a base do tratamento geralmente é sistêmica, e a radioterapia pode ter papel em situações selecionadas. A avaliação especializada considera condição funcional, extensão, sintomas e preferências.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "National Cancer Institute — PDQ para profissionais: câncer de pulmão de pequenas células",
+      "url": "https://www.cancer.gov/types/lung/hp/small-cell-lung-treatment-pdq"
+    },
+    {
+      "title": "Neoplasias pulmonares — mapa mental",
+      "url": "https://drive.google.com/file/d/18vI1vMS2AkUcY6gQ0ngybKt2wTH6StLh/view"
+    }
+  ],
+  "case": {
+    "title": "Tumor torácico com disseminação hepática",
+    "presentation": "Pessoa com carcinoma de pequenas células confirmado tem lesão hepática comprovadamente metastática.",
+    "question": "Qual é a classificação clínica geral?",
+    "options": [
+      "Doença extensa",
+      "Doença limitada, se a massa do pulmão for pequena",
+      "Doença limitada, se não houver metástase cerebral",
+      "Impossível classificar mesmo com metástase comprovada"
+    ],
+    "answer": 0,
+    "explanation": "Uma metástase distante estabelece doença extensa independentemente do diâmetro da massa torácica.",
+    "reference": {
+      "title": "National Cancer Institute — PDQ para profissionais: câncer de pulmão de pequenas células",
+      "url": "https://www.cancer.gov/types/lung/hp/small-cell-lung-treatment-pdq"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "cancer-pulmao-pequenas-celulas-estadiamento:f001",
+      "question": "Pequeno no nome descreve o tamanho da massa pulmonar?",
+      "answer": "Não. Refere-se ao tipo histológico."
+    },
+    {
+      "id": "cancer-pulmao-pequenas-celulas-estadiamento:f002",
+      "question": "Metástase hepática confirmada é compatível com doença limitada?",
+      "answer": "Não. Metástase distante confirma doença extensa na classificação clínica."
+    }
+  ],
+  "questions": [
+    {
+      "id": "cancer-pulmao-pequenas-celulas-estadiamento:q001",
+      "stem": "Um homem de 62 anos recebe diagnóstico histológico de câncer de pulmão de pequenas células. A massa torácica é pequena e os linfonodos estão restritos ao mediastino. A ressonância cerebral está sem lesões, mas a biópsia de uma lesão hepática identificada no estadiamento confirma metástase do mesmo tumor.\n\nQual é a interpretação mais apropriada?",
+      "options": [
+        "A doença é limitada porque há apenas uma metástase",
+        "A doença é extensa pela metástase hepática confirmada",
+        "A doença é limitada porque a ressonância cerebral foi normal",
+        "A extensão só pode ser definida após resposta ao tratamento"
+      ],
+      "answer": 1,
+      "explanation": "A metástase hepática define doença extensa independentemente das dimensões torácicas ou do resultado do estadiamento cerebral no caso proposto.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Um homem de 62 anos recebe diagnóstico histológico de câncer de pulmão de pequenas células. A massa torácica é pequena e os linfonodos estão restritos ao mediastino. A ressonância cerebral está sem lesões, mas a biópsia de uma lesão hepática identificada no estadiamento confirma metástase do mesmo tumor.\n\nQual é a interpretação mais apropriada?",
+        "options": [
+          "A doença é limitada porque há apenas uma metástase",
+          "A doença é extensa pela metástase hepática confirmada",
+          "A doença é limitada porque a ressonância cerebral foi normal",
+          "A extensão só pode ser definida após resposta ao tratamento"
+        ],
+        "answer": 1,
+        "why": [
+          "O número de metástases não torna limitada uma doença que já tem disseminação distante comprovada em um sítio como o fígado.",
+          "A metástase hepática define doença extensa independentemente das dimensões torácicas ou do resultado do estadiamento cerebral no caso proposto.",
+          "Ausência de lesão no cérebro não muda a existência de metástase fora do tórax em outro órgão, já comprovada patologicamente.",
+          "A caracterização da extensão é feita antes do tratamento para orientar a estratégia, não apenas depois de observar se houve resposta."
+        ],
+        "key": "Neste esquema, uma metástase distante confirmada basta para classificar a doença como extensa.",
+        "ref": "National Cancer Institute — PDQ para profissionais: câncer de pulmão de pequenas células",
+        "url": "https://www.cancer.gov/types/lung/hp/small-cell-lung-treatment-pdq",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese própria com leitura textual dirigida do acervo e confronto com referências oficiais. Nenhum enunciado ou imagem do acervo foi importado.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "National Cancer Institute — PDQ para profissionais: câncer de pulmão de pequenas células",
+        "url": "https://www.cancer.gov/types/lung/hp/small-cell-lung-treatment-pdq",
+        "scope": "Definição clínica de doença limitada e extensa, relação com TNM e opções de tratamento por estágio."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Neoplasias pulmonares — mapa mental",
+        "url": "https://drive.google.com/file/d/18vI1vMS2AkUcY6gQ0ngybKt2wTH6StLh/view",
+        "scope": "Leitura dirigida dos blocos de tipos histológicos, carcinoma de pequenas células e associação com tabagismo. Critérios de estadiamento e implicações terapêuticas foram confrontados no NCI. Arquivo no grupo “8 Neoplasias Pulmonares” da coleção “Pneumologia 🫁”; não equivale à leitura integral da pasta.",
+        "driveFileId": "18vI1vMS2AkUcY6gQ0ngybKt2wTH6StLh",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}

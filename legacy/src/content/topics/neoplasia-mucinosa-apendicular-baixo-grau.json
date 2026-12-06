@@ -1,0 +1,126 @@
+{
+  "schemaVersion": 1,
+  "id": "neoplasia-mucinosa-apendicular-baixo-grau",
+  "legacyIndex": null,
+  "area": "Cirurgia",
+  "specialty": "Coloproctologia",
+  "title": "Neoplasia mucinosa apendicular de baixo grau: como ler o laudo",
+  "subtitle": "Margens, perfuração e extensão peritoneal definem a próxima decisão",
+  "summary": [
+    [
+      "O diagnóstico precisa do tipo histológico, não só do aspecto",
+      "Apêndice distendido por mucina não define sozinho comportamento biológico. O anatomopatológico diferencia a neoplasia mucinosa de baixo grau, ou LAMN, de lesões de alto grau e de adenocarcinoma invasivo. Revise a descrição cirúrgica junto com o laudo."
+    ],
+    [
+      "Na LAMN confinada, apendicectomia pode bastar",
+      "Se a LAMN está limitada ao apêndice, com margem negativa, sem perfuração e sem evidência de comprometimento peritoneal, a ASCRS considera suficiente a apendicectomia como tratamento cirúrgico. Revise também a avaliação colônica pertinente e o plano de acompanhamento, que não são equivalentes a indicar nova ressecção."
+    ],
+    [
+      "Doença extra-apendicular pede avaliação especializada",
+      "Perfuração, mucina extra-apendicular, comprometimento peritoneal, margem duvidosa ou suspeita de invasão exigem caracterização adicional e discussão especializada. Não extrapole a conduta da LAMN confinada para adenocarcinoma ou outra histologia."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "O diagnóstico precisa do tipo histológico, não só do aspecto",
+      "html": "<p>Apêndice distendido por mucina não define sozinho comportamento biológico. O anatomopatológico diferencia a neoplasia mucinosa de baixo grau, ou LAMN, de lesões de alto grau e de adenocarcinoma invasivo. Revise a descrição cirúrgica junto com o laudo.</p>"
+    },
+    {
+      "title": "Na LAMN confinada, apendicectomia pode bastar",
+      "html": "<p>Se a LAMN está limitada ao apêndice, com margem negativa, sem perfuração e sem evidência de comprometimento peritoneal, a ASCRS considera suficiente a apendicectomia como tratamento cirúrgico. Revise também a avaliação colônica pertinente e o plano de acompanhamento, que não são equivalentes a indicar nova ressecção.</p>"
+    },
+    {
+      "title": "Doença extra-apendicular pede avaliação especializada",
+      "html": "<p>Perfuração, mucina extra-apendicular, comprometimento peritoneal, margem duvidosa ou suspeita de invasão exigem caracterização adicional e discussão especializada. Não extrapole a conduta da LAMN confinada para adenocarcinoma ou outra histologia.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "ASCRS — diretriz de manejo de neoplasias apendiculares de 2025",
+      "url": "https://www.ascrsu.com/ascrs/view/ASCRS-Toolkit/2851107/all/Management_of_Appendiceal_Neoplasms__2025_?q=Local+Management+Recurrences+of"
+    }
+  ],
+  "case": {
+    "title": "Achado inesperado após apendicectomia",
+    "presentation": "Laudo de apendicectomia mostra LAMN confinada, margem negativa e ausência de perfuração. Não havia comprometimento peritoneal descrito.",
+    "question": "Qual é a leitura cirúrgica inicial do laudo?",
+    "options": [
+      "Hemicolectomia direita obrigatória",
+      "Apendicectomia pode ser suficiente",
+      "Tratar presumindo carcinoma invasivo",
+      "Toda LAMN indica tratamento intraperitoneal"
+    ],
+    "answer": 1,
+    "explanation": "Para a apresentação localizada que cumpre esses critérios, não se indica ampliar a cirurgia apenas pelo diagnóstico de LAMN.",
+    "reference": {
+      "title": "ASCRS — diretriz de manejo de neoplasias apendiculares de 2025",
+      "url": "https://www.ascrsu.com/ascrs/view/ASCRS-Toolkit/2851107/all/Management_of_Appendiceal_Neoplasms__2025_?q=Local+Management+Recurrences+of"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "neoplasia-mucinosa-apendicular-baixo-grau:f001",
+      "question": "Que informações são críticas depois de identificar LAMN?",
+      "answer": "Tipo histológico, margens, perfuração e sinais de doença fora do apêndice."
+    },
+    {
+      "id": "neoplasia-mucinosa-apendicular-baixo-grau:f002",
+      "question": "LAMN localizada e adenocarcinoma invasivo têm a mesma indicação de ressecção?",
+      "answer": "Não. São entidades distintas e exigem decisões conforme histologia e extensão."
+    }
+  ],
+  "questions": [
+    {
+      "id": "neoplasia-mucinosa-apendicular-baixo-grau:q001",
+      "stem": "Uma mulher de 54 anos fez apendicectomia por suspeita clínica de apendicite. O laudo definitivo identifica neoplasia mucinosa apendicular de baixo grau, confinada ao órgão, com margem negativa e sem perfuração. O relatório operatório não descreve mucina fora do apêndice, implantes ou outros sinais de acometimento peritoneal.\n\nQual conclusão sobre nova cirurgia é mais apropriada?",
+      "options": [
+        "Indicar hemicolectomia direita por todo diagnóstico de LAMN",
+        "Considerar apendicectomia suficiente como tratamento cirúrgico nessa apresentação e seguir avaliação indicada",
+        "Indicar tratamento intraperitoneal sistemático apesar da ausência de doença peritoneal",
+        "Tratar como adenocarcinoma invasivo independentemente da histologia"
+      ],
+      "answer": 1,
+      "explanation": "O conjunto de histologia, margem, integridade do apêndice e ausência de extensão permite considerar a apendicectomia suficiente conforme a diretriz.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Uma mulher de 54 anos fez apendicectomia por suspeita clínica de apendicite. O laudo definitivo identifica neoplasia mucinosa apendicular de baixo grau, confinada ao órgão, com margem negativa e sem perfuração. O relatório operatório não descreve mucina fora do apêndice, implantes ou outros sinais de acometimento peritoneal.\n\nQual conclusão sobre nova cirurgia é mais apropriada?",
+        "options": [
+          "Indicar hemicolectomia direita por todo diagnóstico de LAMN",
+          "Considerar apendicectomia suficiente como tratamento cirúrgico nessa apresentação e seguir avaliação indicada",
+          "Indicar tratamento intraperitoneal sistemático apesar da ausência de doença peritoneal",
+          "Tratar como adenocarcinoma invasivo independentemente da histologia"
+        ],
+        "answer": 1,
+        "why": [
+          "Hemicolectomia não é indicada apenas pelo rótulo de LAMN quando a lesão está confinada, com margem livre e sem perfuração.",
+          "O conjunto de histologia, margem, integridade do apêndice e ausência de extensão permite considerar a apendicectomia suficiente conforme a diretriz.",
+          "Tratamentos peritoneais são decisões especializadas em cenários apropriados de disseminação e não são automáticos no quadro localizado da vinheta.",
+          "LAMN e adenocarcinoma invasivo não são termos intercambiáveis; a conduta deve respeitar a histologia e a extensão realmente documentadas."
+        ],
+        "key": "A definição de doença localizada depende de histologia, margem, perfuração e ausência de extensão peritoneal.",
+        "ref": "ASCRS — diretriz de manejo de neoplasias apendiculares de 2025",
+        "url": "https://www.ascrsu.com/ascrs/view/ASCRS-Toolkit/2851107/all/Management_of_Appendiceal_Neoplasms__2025_?q=Local+Management+Recurrences+of",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "O único candidato textual do grupo tem marca de republicação não autorizada e não foi usado. Síntese original a partir da diretriz da ASCRS.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": false,
+    "externalReview": [
+      {
+        "title": "ASCRS — diretriz de manejo de neoplasias apendiculares de 2025",
+        "url": "https://www.ascrsu.com/ascrs/view/ASCRS-Toolkit/2851107/all/Management_of_Appendiceal_Neoplasms__2025_?q=Local+Management+Recurrences+of",
+        "scope": "Tratamento de LAMN confinada e papel da margem, da perfuração e do envolvimento peritoneal."
+      }
+    ],
+    "sourceCoverage": []
+  }
+}

@@ -1,0 +1,126 @@
+{
+  "schemaVersion": 1,
+  "id": "avaliacao-cardiovascular-antes-cirurgia-nao-cardiaca",
+  "legacyIndex": null,
+  "area": "Cirurgia",
+  "specialty": "Perioperatório",
+  "title": "Avaliação cardiovascular antes de cirurgia não cardíaca",
+  "subtitle": "Quando estimar risco, usar a capacidade funcional e pedir teste de isquemia",
+  "summary": [
+    [
+      "Primeiro diferencie urgência, risco e condições instáveis",
+      "Pergunte se o procedimento é eletivo, tempo-sensível ou urgente. Em cirurgia eletiva, sintomas sugestivos de síndrome coronariana aguda, insuficiência cardíaca descompensada ou arritmia instável exigem avaliação antes de prosseguir. Em uma emergência, a equipe adapta a avaliação ao tempo disponível e ao risco de atraso."
+    ],
+    [
+      "Use a capacidade funcional junto com o risco da cirurgia",
+      "Ferramentas como RCRI ou NSQIP ajudam a estimar risco quando apropriado. Em cirurgia de maior risco, uma avaliação estruturada da capacidade funcional, como o DASI, pode ser útil. Capacidade reduzida por limitações ortopédicas não significa automaticamente isquemia miocárdica."
+    ],
+    [
+      "Não peça teste de estresse como rotina",
+      "Não se indica teste de estresse de rotina se a cirurgia é de baixo risco, o risco clínico é baixo ou a capacidade funcional é adequada e os sintomas são estáveis. Em pessoa selecionada de risco elevado e capacidade pobre ou desconhecida, considere o teste apenas se o resultado puder mudar a decisão ou a estratégia."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Primeiro diferencie urgência, risco e condições instáveis",
+      "html": "<p>Pergunte se o procedimento é eletivo, tempo-sensível ou urgente. Em cirurgia eletiva, sintomas sugestivos de síndrome coronariana aguda, insuficiência cardíaca descompensada ou arritmia instável exigem avaliação antes de prosseguir. Em uma emergência, a equipe adapta a avaliação ao tempo disponível e ao risco de atraso.</p>"
+    },
+    {
+      "title": "Use a capacidade funcional junto com o risco da cirurgia",
+      "html": "<p>Ferramentas como RCRI ou NSQIP ajudam a estimar risco quando apropriado. Em cirurgia de maior risco, uma avaliação estruturada da capacidade funcional, como o DASI, pode ser útil. Capacidade reduzida por limitações ortopédicas não significa automaticamente isquemia miocárdica.</p>"
+    },
+    {
+      "title": "Não peça teste de estresse como rotina",
+      "html": "<p>Não se indica teste de estresse de rotina se a cirurgia é de baixo risco, o risco clínico é baixo ou a capacidade funcional é adequada e os sintomas são estáveis. Em pessoa selecionada de risco elevado e capacidade pobre ou desconhecida, considere o teste apenas se o resultado puder mudar a decisão ou a estratégia.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "AHA/ACC — diretriz multissocietária de avaliação perioperatória",
+      "url": "https://www.jacc.org/doi/full/10.1016/j.jacc.2024.06.013"
+    }
+  ],
+  "case": {
+    "title": "Cirurgia de baixo risco em pessoa assintomática",
+    "presentation": "Pessoa clinicamente estável, com hipertensão controlada e sem sintomas cardíacos, vai realizar cirurgia de catarata.",
+    "question": "Qual é a estratégia cardiovascular mais apropriada?",
+    "options": [
+      "Solicitar teste ergométrico para liberar o procedimento",
+      "Solicitar coronariografia antes da cirurgia",
+      "Não pedir teste de isquemia de rotina",
+      "Adiar o procedimento até calcular a fração de ejeção"
+    ],
+    "answer": 2,
+    "explanation": "O baixo risco e a ausência de sintomas não justificam teste de isquemia de rotina.",
+    "reference": {
+      "title": "AHA/ACC — diretriz multissocietária de avaliação perioperatória",
+      "url": "https://www.jacc.org/doi/full/10.1016/j.jacc.2024.06.013"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "avaliacao-cardiovascular-antes-cirurgia-nao-cardiaca:f001",
+      "question": "Capacidade funcional reduzida é indicação isolada de teste de isquemia?",
+      "answer": "Não. O risco estimado, a natureza do procedimento e o impacto do resultado na conduta também importam."
+    },
+    {
+      "id": "avaliacao-cardiovascular-antes-cirurgia-nao-cardiaca:f002",
+      "question": "Quais modelos podem ajudar a estimar risco cardiovascular perioperatório?",
+      "answer": "RCRI e calculadoras do NSQIP são exemplos de ferramentas validadas."
+    }
+  ],
+  "questions": [
+    {
+      "id": "avaliacao-cardiovascular-antes-cirurgia-nao-cardiaca:q001",
+      "stem": "Uma mulher de 70 anos tem hipertensão controlada e limitação para caminhar por artrose de joelho, mas não refere dor torácica, dispneia em repouso ou síncope. A equipe programa operação eletiva de catarata. O cirurgião pergunta se a dificuldade para subir escadas exige teste de estresse antes da cirurgia.\n\nQual é a resposta mais apropriada?",
+      "options": [
+        "Não pedir teste de estresse cardíaco de rotina para essa cirurgia de baixo risco",
+        "Solicitar teste de estresse farmacológico sempre que houver limitação ortopédica",
+        "Pedir coronariografia para medir o risco da cirurgia",
+        "Classificar a limitação ortopédica como equivalente anginoso até prova em contrário"
+      ],
+      "answer": 0,
+      "explanation": "O baixo risco do procedimento e a ausência de novos sintomas relevantes não sustentam um teste de estresse cardiovascular de rotina.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Uma mulher de 70 anos tem hipertensão controlada e limitação para caminhar por artrose de joelho, mas não refere dor torácica, dispneia em repouso ou síncope. A equipe programa operação eletiva de catarata. O cirurgião pergunta se a dificuldade para subir escadas exige teste de estresse antes da cirurgia.\n\nQual é a resposta mais apropriada?",
+        "options": [
+          "Não pedir teste de estresse cardíaco de rotina para essa cirurgia de baixo risco",
+          "Solicitar teste de estresse farmacológico sempre que houver limitação ortopédica",
+          "Pedir coronariografia para medir o risco da cirurgia",
+          "Classificar a limitação ortopédica como equivalente anginoso até prova em contrário"
+        ],
+        "answer": 0,
+        "why": [
+          "O baixo risco do procedimento e a ausência de novos sintomas relevantes não sustentam um teste de estresse cardiovascular de rotina.",
+          "Capacidade limitada por artrose não estabelece isquemia e não torna o teste obrigatório, especialmente antes de procedimento de baixo risco.",
+          "Coronariografia invasiva requer indicação clínica própria e não é ferramenta de rotina para liberar procedimento eletivo de baixo risco.",
+          "A causa e características da limitação importam; inferir isquemia por artrose sem sintomas compatíveis leva a exames desnecessários e possíveis atrasos."
+        ],
+        "key": "Teste antes da cirurgia precisa responder a uma pergunta que mude a conduta.",
+        "ref": "AHA/ACC — diretriz multissocietária de avaliação perioperatória",
+        "url": "https://www.jacc.org/doi/full/10.1016/j.jacc.2024.06.013",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "A apostila e o resumo encontrados exibem marcas de republicação não autorizada e não foram usados. A síntese é independente e baseada em diretriz oficial.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": false,
+    "externalReview": [
+      {
+        "title": "AHA/ACC — diretriz multissocietária de avaliação perioperatória",
+        "url": "https://www.jacc.org/doi/full/10.1016/j.jacc.2024.06.013",
+        "scope": "Abordagem escalonada, ferramentas validadas, capacidade funcional e indicações seletivas de teste de estresse."
+      }
+    ],
+    "sourceCoverage": []
+  }
+}
