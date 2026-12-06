@@ -1,0 +1,138 @@
+{
+  "schemaVersion": 1,
+  "id": "sarcopenia-na-pessoa-idosa-avaliacao",
+  "legacyIndex": null,
+  "area": "Medicina Preventiva e APS",
+  "specialty": "Saúde da pessoa idosa",
+  "title": "Sarcopenia na pessoa idosa: da suspeita à avaliação",
+  "subtitle": "Força muscular, confirmação e desempenho físico",
+  "summary": [
+    [
+      "Comece pelas dificuldades que a pessoa percebe",
+      "Pergunte sobre levantar da cadeira, subir escadas, carregar compras, caminhar e quedas recentes. Questionários como o SARC-F ajudam a localizar pessoas que precisam ser avaliadas, mas não confirmam diagnóstico. Dor, condição articular e sequelas neurológicas também podem limitar o movimento."
+    ],
+    [
+      "Força baixa orienta a próxima etapa",
+      "O consenso EWGSOP2 considera força reduzida como marcador de sarcopenia provável. Força de preensão ou teste de levantar da cadeira podem ser úteis se realizados de forma apropriada e segura. Avaliação de quantidade ou qualidade muscular pode confirmar o diagnóstico, conforme método disponível e orientação clínica."
+    ],
+    [
+      "Avalie desempenho e fatores modificáveis",
+      "Desempenho físico baixo ajuda a identificar apresentações mais graves. Investigue condições que contribuam para perda de força, como baixa ingestão, inatividade, doença aguda ou medicamentos, e articule cuidado individualizado com avaliação nutricional, exercício orientado ou fisioterapia conforme a pessoa."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Comece pelas dificuldades que a pessoa percebe",
+      "html": "<p>Pergunte sobre levantar da cadeira, subir escadas, carregar compras, caminhar e quedas recentes. Questionários como o SARC-F ajudam a localizar pessoas que precisam ser avaliadas, mas não confirmam diagnóstico. Dor, condição articular e sequelas neurológicas também podem limitar o movimento.</p>"
+    },
+    {
+      "title": "Força baixa orienta a próxima etapa",
+      "html": "<p>O consenso EWGSOP2 considera força reduzida como marcador de sarcopenia provável. Força de preensão ou teste de levantar da cadeira podem ser úteis se realizados de forma apropriada e segura. Avaliação de quantidade ou qualidade muscular pode confirmar o diagnóstico, conforme método disponível e orientação clínica.</p>"
+    },
+    {
+      "title": "Avalie desempenho e fatores modificáveis",
+      "html": "<p>Desempenho físico baixo ajuda a identificar apresentações mais graves. Investigue condições que contribuam para perda de força, como baixa ingestão, inatividade, doença aguda ou medicamentos, e articule cuidado individualizado com avaliação nutricional, exercício orientado ou fisioterapia conforme a pessoa.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "EWGSOP2 — consenso europeu revisto sobre sarcopenia",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6322506/"
+    },
+    {
+      "title": "Saúde do idoso — slides",
+      "url": "https://drive.google.com/file/d/1u9-8s7zwiYIj7mn4VDbH4nvpyCcqR8rB/view"
+    }
+  ],
+  "case": {
+    "title": "Dificuldade de levantar sem perda de peso evidente",
+    "presentation": "Pessoa idosa tem dificuldade para se levantar da cadeira e relata menos força para carregar objetos.",
+    "question": "Qual passo ajuda na investigação?",
+    "options": [
+      "Afastar sarcopenia porque não há emagrecimento",
+      "Avaliar força e função e considerar confirmação objetiva conforme o caso",
+      "Confirmar diagnóstico apenas pela idade",
+      "Classificar qualquer queda como prova de sarcopenia"
+    ],
+    "answer": 1,
+    "explanation": "Força e desempenho ajudam a avaliar a hipótese; peso e idade isolados não são suficientes.",
+    "reference": {
+      "title": "EWGSOP2 — consenso europeu revisto sobre sarcopenia",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6322506/"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "sarcopenia-na-pessoa-idosa-avaliacao:f001",
+      "question": "Qual achado sugere sarcopenia provável no EWGSOP2?",
+      "answer": "Força muscular baixa."
+    },
+    {
+      "id": "sarcopenia-na-pessoa-idosa-avaliacao:f002",
+      "question": "Um questionário isolado confirma sarcopenia?",
+      "answer": "Não. Ele auxilia a encontrar pessoas que devem passar por avaliação objetiva."
+    }
+  ],
+  "questions": [
+    {
+      "id": "sarcopenia-na-pessoa-idosa-avaliacao:q001",
+      "stem": "Um homem de 76 anos procura a UBS porque demora mais para se levantar da cadeira e já não consegue carregar suas compras como antes. Seu peso está aparentemente estável. A equipe suspeita de sarcopenia, mas não realizou medidas de força ou de desempenho.\n\nQual estratégia inicial é mais apropriada?",
+      "options": [
+        "Afastar sarcopenia pela ausência de perda de peso",
+        "Confirmar pelo relato sem fazer avaliação funcional",
+        "Avaliar objetivamente força e desempenho e complementar a investigação conforme os achados",
+        "Solicitar exame de massa muscular e dispensar avaliação funcional"
+      ],
+      "answer": 2,
+      "explanation": "Avaliar força e desempenho ajuda a estimar a hipótese e a repercussão, e o passo confirmatório pode considerar quantidade ou qualidade muscular.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Um homem de 76 anos procura a UBS porque demora mais para se levantar da cadeira e já não consegue carregar suas compras como antes. Seu peso está aparentemente estável. A equipe suspeita de sarcopenia, mas não realizou medidas de força ou de desempenho.\n\nQual estratégia inicial é mais apropriada?",
+        "options": [
+          "Afastar sarcopenia pela ausência de perda de peso",
+          "Confirmar pelo relato sem fazer avaliação funcional",
+          "Avaliar objetivamente força e desempenho e complementar a investigação conforme os achados",
+          "Solicitar exame de massa muscular e dispensar avaliação funcional"
+        ],
+        "answer": 2,
+        "why": [
+          "Peso estável não exclui perda de força, função ou massa muscular, porque composição corporal e desempenho podem mudar sem variação clara de peso.",
+          "As queixas orientam a suspeita, mas não substituem medidas de força e avaliação de outras causas possíveis de dificuldade funcional na pessoa idosa.",
+          "Avaliar força e desempenho ajuda a estimar a hipótese e a repercussão, e o passo confirmatório pode considerar quantidade ou qualidade muscular.",
+          "A avaliação da massa é útil quando indicada, mas não substitui medidas funcionais, que orientam suspeita, gravidade e o plano de cuidado."
+        ],
+        "key": "A investigação começa pela função que mudou, não apenas por peso ou idade.",
+        "ref": "EWGSOP2 — consenso europeu revisto sobre sarcopenia",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6322506/",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese própria com leitura textual dirigida do acervo e confronto com referências oficiais. Nenhum enunciado ou imagem do acervo foi importado.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "EWGSOP2 — consenso europeu revisto sobre sarcopenia",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6322506/",
+        "scope": "Identificação ativa, papel da força, confirmação e gravidade."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Saúde do idoso — slides",
+        "url": "https://drive.google.com/file/d/1u9-8s7zwiYIj7mn4VDbH4nvpyCcqR8rB/view",
+        "scope": "Leitura dirigida dos trechos sobre mudanças musculares, sarcopenia e função. A sequência operacional vem do EWGSOP2. Arquivo no grupo “19 - Saúde do idoso” da coleção “Medicina Preventiva”; não equivale à leitura integral da pasta.",
+        "driveFileId": "1u9-8s7zwiYIj7mn4VDbH4nvpyCcqR8rB",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}

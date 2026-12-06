@@ -1,0 +1,126 @@
+{
+  "schemaVersion": 1,
+  "id": "apneia-obstrutiva-do-sono-no-adulto-testagem",
+  "legacyIndex": null,
+  "area": "Clínica Médica",
+  "specialty": "Medicina do sono",
+  "title": "Apneia obstrutiva do sono no adulto: qual exame escolher?",
+  "subtitle": "Polissonografia, teste domiciliar e interpretação de um resultado negativo",
+  "summary": [
+    [
+      "O questionário orienta o risco, não confirma",
+      "Ronco habitual, pausas observadas, engasgos noturnos e sonolência justificam avaliação dirigida. Questionários podem ajudar na triagem, mas não substituem polissonografia ou teste domiciliar tecnicamente adequado em pessoa selecionada."
+    ],
+    [
+      "Selecione o teste conforme comorbidades e quadro",
+      "O teste domiciliar pode ser opção em adultos sem complicações relevantes e com risco aumentado de apneia moderada a grave. Prefira polissonografia quando houver doença cardiorrespiratória significativa, suspeita de hipoventilação, uso crônico de opioides, antecedente de AVC, insônia grave ou possível fraqueza respiratória neuromuscular."
+    ],
+    [
+      "Não encerre investigação com teste domiciliar negativo",
+      "Se o teste domiciliar for negativo, inconclusivo ou tecnicamente inadequado, a recomendação é fazer polissonografia quando se investiga a hipótese. Resultados precisam ser interpretados em conjunto com sintomas e demais condições de sono."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "O questionário orienta o risco, não confirma",
+      "html": "<p>Ronco habitual, pausas observadas, engasgos noturnos e sonolência justificam avaliação dirigida. Questionários podem ajudar na triagem, mas não substituem polissonografia ou teste domiciliar tecnicamente adequado em pessoa selecionada.</p>"
+    },
+    {
+      "title": "Selecione o teste conforme comorbidades e quadro",
+      "html": "<p>O teste domiciliar pode ser opção em adultos sem complicações relevantes e com risco aumentado de apneia moderada a grave. Prefira polissonografia quando houver doença cardiorrespiratória significativa, suspeita de hipoventilação, uso crônico de opioides, antecedente de AVC, insônia grave ou possível fraqueza respiratória neuromuscular.</p>"
+    },
+    {
+      "title": "Não encerre investigação com teste domiciliar negativo",
+      "html": "<p>Se o teste domiciliar for negativo, inconclusivo ou tecnicamente inadequado, a recomendação é fazer polissonografia quando se investiga a hipótese. Resultados precisam ser interpretados em conjunto com sintomas e demais condições de sono.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "AASM — diretriz diagnóstica de apneia obstrutiva do sono em adultos",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5337595/"
+    }
+  ],
+  "case": {
+    "title": "Teste domiciliar negativo em adulto sintomático",
+    "presentation": "Adulto com ronco, pausas observadas e sonolência diurna fez teste domiciliar que não confirmou apneia.",
+    "question": "Qual exame ajuda no próximo passo?",
+    "options": [
+      "Nenhum, porque o teste excluiu apneia",
+      "Oximetria clínica isolada",
+      "Polissonografia",
+      "Questionário aplicado pela segunda vez"
+    ],
+    "answer": 2,
+    "explanation": "Resultado domiciliar negativo não encerra a investigação quando a hipótese motivou o exame.",
+    "reference": {
+      "title": "AASM — diretriz diagnóstica de apneia obstrutiva do sono em adultos",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5337595/"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "apneia-obstrutiva-do-sono-no-adulto-testagem:f001",
+      "question": "Triagem por questionário confirma apneia obstrutiva?",
+      "answer": "Não. O diagnóstico precisa de investigação objetiva apropriada."
+    },
+    {
+      "id": "apneia-obstrutiva-do-sono-no-adulto-testagem:f002",
+      "question": "Qual passo após teste domiciliar negativo, inconclusivo ou inadequado?",
+      "answer": "Polissonografia, conforme a recomendação diagnóstica da AASM."
+    }
+  ],
+  "questions": [
+    {
+      "id": "apneia-obstrutiva-do-sono-no-adulto-testagem:q001",
+      "stem": "Um motorista de 49 anos relata sonolência diurna progressiva, ronco frequente e despertares com sensação de engasgo. A parceira observa pausas respiratórias. Não há uso de opioides nem doença cardiorrespiratória significativa. Um teste domiciliar tecnicamente adequado veio negativo, e os sintomas persistem.\n\nQual é a conduta diagnóstica mais apropriada?",
+      "options": [
+        "Encerrar a avaliação porque o teste foi tecnicamente adequado",
+        "Solicitar polissonografia",
+        "Confirmar apneia pelo questionário, sem exame adicional",
+        "Substituir o teste por uma medida isolada de saturação durante a consulta"
+      ],
+      "answer": 1,
+      "explanation": "A AASM indica polissonografia depois de teste domiciliar negativo, inconclusivo ou inadequado na investigação diagnóstica de apneia obstrutiva do sono.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Um motorista de 49 anos relata sonolência diurna progressiva, ronco frequente e despertares com sensação de engasgo. A parceira observa pausas respiratórias. Não há uso de opioides nem doença cardiorrespiratória significativa. Um teste domiciliar tecnicamente adequado veio negativo, e os sintomas persistem.\n\nQual é a conduta diagnóstica mais apropriada?",
+        "options": [
+          "Encerrar a avaliação porque o teste foi tecnicamente adequado",
+          "Solicitar polissonografia",
+          "Confirmar apneia pelo questionário, sem exame adicional",
+          "Substituir o teste por uma medida isolada de saturação durante a consulta"
+        ],
+        "answer": 1,
+        "why": [
+          "O teste domiciliar pode perder casos mesmo quando a gravação é adequada; persistir com pesquisa objetiva é importante diante de sintomas compatíveis.",
+          "A AASM indica polissonografia depois de teste domiciliar negativo, inconclusivo ou inadequado na investigação diagnóstica de apneia obstrutiva do sono.",
+          "Questionários estimam risco para direcionar a investigação, mas não estabelecem diagnóstico nem substituem a documentação objetiva de eventos do sono.",
+          "Saturação acordado não avalia eventos respiratórios durante o sono e não pode confirmar ou afastar apneia obstrutiva no contexto descrito."
+        ],
+        "key": "Não use resultado domiciliar negativo para encerrar a investigação de apneia.",
+        "ref": "AASM — diretriz diagnóstica de apneia obstrutiva do sono em adultos",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5337595/",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "O slide encontrado no grupo foi descartado por conter marca de republicação não autorizada. Os materiais oficiais encontrados na outra pasta são direcionados à pediatria. Este capítulo sobre adultos usa a diretriz diagnóstica oficial.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": false,
+    "externalReview": [
+      {
+        "title": "AASM — diretriz diagnóstica de apneia obstrutiva do sono em adultos",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5337595/",
+        "scope": "Seleção para teste domiciliar, indicações de polissonografia e manejo de resultado domiciliar negativo ou inadequado."
+      }
+    ],
+    "sourceCoverage": []
+  }
+}
