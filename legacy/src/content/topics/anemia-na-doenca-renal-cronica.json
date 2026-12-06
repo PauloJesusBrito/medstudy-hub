@@ -1,0 +1,138 @@
+{
+  "schemaVersion": 1,
+  "id": "anemia-na-doenca-renal-cronica",
+  "legacyIndex": null,
+  "area": "Clínica Médica",
+  "specialty": "Nefrologia",
+  "title": "Anemia na doença renal crônica",
+  "subtitle": "Investigação inicial, deficiência de ferro e causas alternativas",
+  "summary": [
+    [
+      "A doença renal pode contribuir, mas não explica toda anemia",
+      "Menor estímulo à eritropoiese, restrição de ferro e inflamação podem coexistir. Sangramento, deficiências nutricionais, hemólise ou outra doença precisam entrar no raciocínio conforme apresentação. Queda rápida de hemoglobina exige reconsiderar a causa, mesmo em DRC conhecida."
+    ],
+    [
+      "Combine hemograma, reticulócitos e marcadores de ferro",
+      "Ferritina e saturação de transferrina ajudam a avaliar disponibilidade de ferro; inflamação pode elevar ferritina e dificultar interpretação isolada. VCM e reticulócitos acrescentam informação. Avalie perda de sangue quando a deficiência é importante ou o quadro sugere outra etiologia."
+    ],
+    [
+      "Manejo depende do estágio e da causa",
+      "Necessidade e via de reposição e uso de agente estimulador da eritropoiese dependem de sintomas, perfil de ferro, diálise e riscos. Não inicie agente apenas pela presença de DRC sem considerar fatores corrigíveis. Articule seguimento e encaminhamento quando necessário."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "A doença renal pode contribuir, mas não explica toda anemia",
+      "html": "<p>Menor estímulo à eritropoiese, restrição de ferro e inflamação podem coexistir. Sangramento, deficiências nutricionais, hemólise ou outra doença precisam entrar no raciocínio conforme apresentação. Queda rápida de hemoglobina exige reconsiderar a causa, mesmo em DRC conhecida.</p>"
+    },
+    {
+      "title": "Combine hemograma, reticulócitos e marcadores de ferro",
+      "html": "<p>Ferritina e saturação de transferrina ajudam a avaliar disponibilidade de ferro; inflamação pode elevar ferritina e dificultar interpretação isolada. VCM e reticulócitos acrescentam informação. Avalie perda de sangue quando a deficiência é importante ou o quadro sugere outra etiologia.</p>"
+    },
+    {
+      "title": "Manejo depende do estágio e da causa",
+      "html": "<p>Necessidade e via de reposição e uso de agente estimulador da eritropoiese dependem de sintomas, perfil de ferro, diálise e riscos. Não inicie agente apenas pela presença de DRC sem considerar fatores corrigíveis. Articule seguimento e encaminhamento quando necessário.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "KDIGO — Diretriz de manejo da anemia na doença renal crônica, 2026",
+      "url": "https://kdigo.org/guidelines/anemia-in-ckd/"
+    },
+    {
+      "title": "Estratégia MED — Doença Renal Crônica, Parte 2, livro digital",
+      "url": "https://drive.google.com/file/d/11tbE_D40F-_lwN-RUP2j8UBkSrkiClsY/view"
+    }
+  ],
+  "case": {
+    "title": "Hemoglobina cai na DRC",
+    "presentation": "Paciente com DRC conhecida apresenta queda nova de hemoglobina e ainda não tem investigação do perfil de ferro.",
+    "question": "Qual é o próximo passo mais útil?",
+    "options": [
+      "Hemograma, reticulócitos, ferritina e saturação de transferrina, com avaliação clínica",
+      "Confirmar falta de eritropoietina apenas pela creatinina",
+      "Transfundir toda pessoa com DRC e anemia",
+      "Ignorar até iniciar diálise"
+    ],
+    "answer": 0,
+    "explanation": "Identificar deficiência de ferro e outras causas tratáveis antecede escolher terapia específica.",
+    "reference": {
+      "title": "KDIGO — Diretriz de manejo da anemia na doença renal crônica, 2026",
+      "url": "https://kdigo.org/guidelines/anemia-in-ckd/"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "anemia-na-doenca-renal-cronica:f001",
+      "question": "Ferritina normal ou alta exclui restrição de ferro na DRC?",
+      "answer": "Não. Inflamação pode elevar ferritina; combine com saturação de transferrina e contexto."
+    },
+    {
+      "id": "anemia-na-doenca-renal-cronica:f002",
+      "question": "A DRC explica automaticamente toda anemia?",
+      "answer": "Não. Outras causas e perdas de sangue ainda precisam ser consideradas."
+    }
+  ],
+  "questions": [
+    {
+      "id": "anemia-na-doenca-renal-cronica:q001",
+      "stem": "Um homem de 64 anos, em acompanhamento por doença renal crônica sem diálise, refere cansaço novo. O hemograma mostra queda gradual de hemoglobina em relação ao basal, sem instabilidade. A equipe ainda não conhece reticulócitos nem perfil de ferro e não identificou a causa.\n\nQual avaliação é apropriada antes de atribuir tudo à doença renal?",
+      "options": [
+        "Medir apenas creatinina e considerar anemia renal confirmada",
+        "Solicitar reticulócitos, ferritina e saturação de transferrina e investigar outras causas conforme achados",
+        "Iniciar um estimulador da eritropoiese apenas por estar abaixo da hemoglobina anterior",
+        "Considerar qualquer ferritina normal suficiente para descartar deficiência"
+      ],
+      "answer": 1,
+      "explanation": "A avaliação combina hemograma, reticulócitos e marcadores de ferro, além de procurar sangramento ou outras causas quando o contexto indicar.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Um homem de 64 anos, em acompanhamento por doença renal crônica sem diálise, refere cansaço novo. O hemograma mostra queda gradual de hemoglobina em relação ao basal, sem instabilidade. A equipe ainda não conhece reticulócitos nem perfil de ferro e não identificou a causa.\n\nQual avaliação é apropriada antes de atribuir tudo à doença renal?",
+        "options": [
+          "Medir apenas creatinina e considerar anemia renal confirmada",
+          "Solicitar reticulócitos, ferritina e saturação de transferrina e investigar outras causas conforme achados",
+          "Iniciar um estimulador da eritropoiese apenas por estar abaixo da hemoglobina anterior",
+          "Considerar qualquer ferritina normal suficiente para descartar deficiência"
+        ],
+        "answer": 1,
+        "why": [
+          "A creatinina ajuda a avaliar função renal, mas não define o mecanismo de uma anemia nova nem descarta deficiências corrigíveis.",
+          "A avaliação combina hemograma, reticulócitos e marcadores de ferro, além de procurar sangramento ou outras causas quando o contexto indicar.",
+          "O uso de estimuladores é individualizado e pressupõe examinar causas tratáveis e riscos, em vez de reagir apenas à queda da hemoglobina.",
+          "A ferritina pode ser influenciada por inflamação e não deve ser interpretada isoladamente quando se suspeita de ferro pouco disponível."
+        ],
+        "key": "Antes de tratar o rótulo de anemia renal, investigue causas corrigíveis.",
+        "ref": "KDIGO — Diretriz de manejo da anemia na doença renal crônica, 2026",
+        "url": "https://kdigo.org/guidelines/anemia-in-ckd/",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese própria com leitura textual dirigida do acervo e confronto com referências oficiais. Nenhum enunciado ou imagem do acervo foi importado.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "KDIGO — Diretriz de manejo da anemia na doença renal crônica, 2026",
+        "url": "https://kdigo.org/guidelines/anemia-in-ckd/",
+        "scope": "Avaliação da anemia, estudos de ferro e investigação de causas tratáveis."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Estratégia MED — Doença Renal Crônica, Parte 2, livro digital",
+        "url": "https://drive.google.com/file/d/11tbE_D40F-_lwN-RUP2j8UBkSrkiClsY/view",
+        "scope": "Leitura dirigida a mecanismos de anemia e interpretação de ferro, sem importar metas de tratamento da apostila. Arquivo no grupo “04. Doença Renal Crônica (DRC) - Parte II” da coleção “Nefrologia - Extensivo 9”; não equivale à leitura integral da pasta.",
+        "driveFileId": "11tbE_D40F-_lwN-RUP2j8UBkSrkiClsY",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}

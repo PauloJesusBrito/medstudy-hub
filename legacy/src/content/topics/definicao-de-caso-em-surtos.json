@@ -1,0 +1,138 @@
+{
+  "schemaVersion": 1,
+  "id": "definicao-de-caso-em-surtos",
+  "legacyIndex": null,
+  "area": "Medicina Preventiva e APS",
+  "specialty": "Vigilância em Saúde",
+  "title": "Definição de caso na investigação de surtos",
+  "subtitle": "Critérios operacionais, registro e interpretação do excesso de casos",
+  "summary": [
+    [
+      "Um agrupamento incomum é um sinal para verificar",
+      "Avalie se o número observado excede o habitual no grupo, local e período. Mudança na testagem, notificação ou duplicação pode alterar números. A investigação descritiva inicial não substitui assistência a quem apresenta sinais de gravidade."
+    ],
+    [
+      "Escreva critérios consistentes antes de contar",
+      "Uma definição operacional explicita características clínicas ou laboratoriais pertinentes, além do recorte de pessoa, lugar e tempo. Diferencie suspeitos de confirmados conforme protocolo e documente revisões do critério. Assim, equipes distintas conseguem contar casos de forma comparável."
+    ],
+    [
+      "Descrição inicial não é prova de causa",
+      "Registre o início dos sintomas e a localização, proteja dados identificáveis e comunique a vigilância conforme o fluxo aplicado. Observações de tempo, lugar e pessoa orientam hipóteses e medidas de proteção, sem declarar causa comprovada só por perceber um agrupamento."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Um agrupamento incomum é um sinal para verificar",
+      "html": "<p>Avalie se o número observado excede o habitual no grupo, local e período. Mudança na testagem, notificação ou duplicação pode alterar números. A investigação descritiva inicial não substitui assistência a quem apresenta sinais de gravidade.</p>"
+    },
+    {
+      "title": "Escreva critérios consistentes antes de contar",
+      "html": "<p>Uma definição operacional explicita características clínicas ou laboratoriais pertinentes, além do recorte de pessoa, lugar e tempo. Diferencie suspeitos de confirmados conforme protocolo e documente revisões do critério. Assim, equipes distintas conseguem contar casos de forma comparável.</p>"
+    },
+    {
+      "title": "Descrição inicial não é prova de causa",
+      "html": "<p>Registre o início dos sintomas e a localização, proteja dados identificáveis e comunique a vigilância conforme o fluxo aplicado. Observações de tempo, lugar e pessoa orientam hipóteses e medidas de proteção, sem declarar causa comprovada só por perceber um agrupamento.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "Ministério da Saúde — EpiSUS, Introdução à investigação de surtos",
+      "url": "https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/svsa/episus/formacao-de-tutores-em-epidemiologia-de-campo-modulo-1-introducao-a-investigacao-de-surtos/%40%40download/file"
+    },
+    {
+      "title": "Estratégia MED — Processos Epidêmicos e Epidemiologia das Doenças Infecciosas, apostila",
+      "url": "https://drive.google.com/file/d/1m9brkSjhcOBWbjfaqADgwptck-WjCM7X/view"
+    }
+  ],
+  "case": {
+    "title": "Mais fichas do que o esperado",
+    "presentation": "Em uma unidade, aparecem registros possivelmente duplicados e um aumento de atendimentos com queixas semelhantes.",
+    "question": "Qual é um primeiro passo de vigilância útil?",
+    "options": [
+      "Verificar registros e aplicar definição operacional explícita",
+      "Concluir causa apenas pelo número bruto",
+      "Excluir todos os casos sem laboratório antes de qualquer verificação",
+      "Usar critérios diferentes por examinador"
+    ],
+    "answer": 0,
+    "explanation": "A investigação começa com registros comparáveis e critério comum.",
+    "reference": {
+      "title": "Ministério da Saúde — EpiSUS, Introdução à investigação de surtos",
+      "url": "https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/svsa/episus/formacao-de-tutores-em-epidemiologia-de-campo-modulo-1-introducao-a-investigacao-de-surtos/%40%40download/file"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "definicao-de-caso-em-surtos:f001",
+      "question": "Qual a função de uma definição operacional de caso?",
+      "answer": "Padronizar a classificação dos registros para uma investigação específica."
+    },
+    {
+      "id": "definicao-de-caso-em-surtos:f002",
+      "question": "Uma curva descritiva confirma sozinha a causa do surto?",
+      "answer": "Não. Ela organiza a cronologia e ajuda a formular hipóteses que precisam ser verificadas."
+    }
+  ],
+  "questions": [
+    {
+      "id": "definicao-de-caso-em-surtos:q001",
+      "stem": "Em um serviço de saúde, surge aumento inesperado de registros de pessoas com sintomas parecidos durante uma semana. Algumas fichas podem estar duplicadas, e a equipe ainda não comprovou a causa. O grupo quer começar uma investigação descritiva sem perder comparabilidade entre profissionais.\n\nQual é a melhor medida inicial para organizar a contagem?",
+      "options": [
+        "Contar todas as fichas como casos confirmados",
+        "Definir critérios clínicos, população, lugar e período e verificar duplicidades",
+        "Registrar somente os casos que cada profissional julgar mais típicos",
+        "Aguardar uma causa comprovada antes de organizar a vigilância"
+      ],
+      "answer": 1,
+      "explanation": "Critérios explícitos e deduplicação permitem classificar casos de modo consistente, comparável e ajustável conforme a investigação avance e novos dados apareçam.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Em um serviço de saúde, surge aumento inesperado de registros de pessoas com sintomas parecidos durante uma semana. Algumas fichas podem estar duplicadas, e a equipe ainda não comprovou a causa. O grupo quer começar uma investigação descritiva sem perder comparabilidade entre profissionais.\n\nQual é a melhor medida inicial para organizar a contagem?",
+        "options": [
+          "Contar todas as fichas como casos confirmados",
+          "Definir critérios clínicos, população, lugar e período e verificar duplicidades",
+          "Registrar somente os casos que cada profissional julgar mais típicos",
+          "Aguardar uma causa comprovada antes de organizar a vigilância"
+        ],
+        "answer": 1,
+        "why": [
+          "Fichas brutas podem duplicar pessoas e incluir quadros diferentes; contar tudo como confirmação introduz erro antes mesmo de definir o evento.",
+          "Critérios explícitos e deduplicação permitem classificar casos de modo consistente, comparável e ajustável conforme a investigação avance e novos dados apareçam.",
+          "Critérios implícitos de cada pessoa reduzem comparabilidade entre registros e podem distorcer a frequência observada sem que a equipe perceba.",
+          "Organizar a vigilância ajuda a caracterizar o evento e não precisa esperar prova definitiva da causa, desde que categorias permaneçam claras."
+        ],
+        "key": "Defina o que conta antes de interpretar quantos casos ocorreram.",
+        "ref": "Ministério da Saúde — EpiSUS, Introdução à investigação de surtos",
+        "url": "https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/svsa/episus/formacao-de-tutores-em-epidemiologia-de-campo-modulo-1-introducao-a-investigacao-de-surtos/%40%40download/file",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese própria com leitura textual dirigida do acervo e confronto com referências oficiais. Nenhum enunciado ou imagem do acervo foi importado.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "Ministério da Saúde — EpiSUS, Introdução à investigação de surtos",
+        "url": "https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/svsa/episus/formacao-de-tutores-em-epidemiologia-de-campo-modulo-1-introducao-a-investigacao-de-surtos/%40%40download/file",
+        "scope": "Reconhecimento, organização dos registros e epidemiologia descritiva para vigilância."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Estratégia MED — Processos Epidêmicos e Epidemiologia das Doenças Infecciosas, apostila",
+        "url": "https://drive.google.com/file/d/1m9brkSjhcOBWbjfaqADgwptck-WjCM7X/view",
+        "scope": "Leitura dirigida ao conceito de surto e à descrição de casos no tempo, sem tratar o grupo como integralmente revisado. Arquivo no grupo “7 - Processos Epidêmicos e Epidemiologia das Doenças Infecciosas” da coleção “Medicina Preventiva”; não equivale à leitura integral da pasta.",
+        "driveFileId": "1m9brkSjhcOBWbjfaqADgwptck-WjCM7X",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}
