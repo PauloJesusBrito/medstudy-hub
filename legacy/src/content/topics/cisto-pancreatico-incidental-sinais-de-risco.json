@@ -1,0 +1,135 @@
+{
+  "schemaVersion": 1,
+  "id": "cisto-pancreatico-incidental-sinais-de-risco",
+  "legacyIndex": null,
+  "area": "Clínica Médica",
+  "specialty": "Gastroenterologia",
+  "title": "Cisto pancreático incidental: sinais que mudam a avaliação",
+  "subtitle": "Diferenciar descrição inespecífica, hipótese de IPMN e avaliação de risco",
+  "summary": [
+    [
+      "Não presuma um subtipo pela palavra cisto",
+      "Uma lesão cística encontrada incidentalmente pode ter origens diferentes. Considere história de pancreatite, sintomas e comunicação com os ductos, além de componentes sólidos e da qualidade da imagem. Ressonância com estudo dos ductos pode ajudar na caracterização conforme o caso."
+    ],
+    [
+      "Separe sinais de maior risco de achados que pedem aprofundar a avaliação",
+      "Nas recomendações de Kyoto para suspeita de IPMN, icterícia obstrutiva associada a lesão na cabeça do pâncreas, componente sólido ou nódulo mural com realce relevante e dilatação importante do ducto principal aumentam a prioridade. Outros achados podem justificar ecoendoscopia ou revisão especializada, sem confirmar câncer por si sós."
+    ],
+    [
+      "O plano depende também da pessoa",
+      "Escolha caracterização, vigilância ou encaminhamento conforme o tipo provável, o risco radiológico, a condição clínica e a possibilidade de tratamento. Uma lesão pequena sem sinais de risco não deve receber automaticamente o mesmo plano de uma lesão com icterícia. Tampouco se deve reclassificar todo cisto como benigno antes de caracterizá-lo."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Não presuma um subtipo pela palavra cisto",
+      "html": "<p>Uma lesão cística encontrada incidentalmente pode ter origens diferentes. Considere história de pancreatite, sintomas e comunicação com os ductos, além de componentes sólidos e da qualidade da imagem. Ressonância com estudo dos ductos pode ajudar na caracterização conforme o caso.</p>"
+    },
+    {
+      "title": "Separe sinais de maior risco de achados que pedem aprofundar a avaliação",
+      "html": "<p>Nas recomendações de Kyoto para suspeita de IPMN, icterícia obstrutiva associada a lesão na cabeça do pâncreas, componente sólido ou nódulo mural com realce relevante e dilatação importante do ducto principal aumentam a prioridade. Outros achados podem justificar ecoendoscopia ou revisão especializada, sem confirmar câncer por si sós.</p>"
+    },
+    {
+      "title": "O plano depende também da pessoa",
+      "html": "<p>Escolha caracterização, vigilância ou encaminhamento conforme o tipo provável, o risco radiológico, a condição clínica e a possibilidade de tratamento. Uma lesão pequena sem sinais de risco não deve receber automaticamente o mesmo plano de uma lesão com icterícia. Tampouco se deve reclassificar todo cisto como benigno antes de caracterizá-lo.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "Consenso internacional de Kyoto — neoplasia papilífera mucinosa intraductal do pâncreas, 2024",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38182527/"
+    },
+    {
+      "title": "International Hepato-Pancreato-Biliary Association — versão integral das recomendações de Kyoto",
+      "url": "https://www.ahpba.org/wp-content/uploads/2025/02/Kyoto-IPMN-Guidelines-2024.pdf"
+    }
+  ],
+  "case": {
+    "title": "Icterícia com cisto na cabeça pancreática",
+    "presentation": "Pessoa com icterícia obstrutiva nova tem lesão cística na cabeça do pâncreas ainda não caracterizada.",
+    "question": "Como agir?",
+    "options": [
+      "Acompanhar como achado sem sintomas",
+      "Organizar avaliação especializada prioritária e caracterização",
+      "Pressupor pseudocisto sem verificar história",
+      "Diagnosticar câncer invasor apenas pela palavra cisto"
+    ],
+    "answer": 1,
+    "explanation": "Icterícia associada ao achado muda a prioridade e precisa de avaliação dirigida; a causa não é estabelecida só pelo nome.",
+    "reference": {
+      "title": "Consenso internacional de Kyoto — neoplasia papilífera mucinosa intraductal do pâncreas, 2024",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38182527/"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "cisto-pancreatico-incidental-sinais-de-risco:f001",
+      "question": "Todo cisto incidental é IPMN?",
+      "answer": "Não. Há diferentes origens, e a relação com ductos, os componentes e a história ajudam a definir a hipótese."
+    },
+    {
+      "id": "cisto-pancreatico-incidental-sinais-de-risco:f002",
+      "question": "Achado preocupante na imagem confirma malignidade?",
+      "answer": "Não. Pode elevar a prioridade de investigação e orientar avaliação especializada, sem determinar sozinho o diagnóstico."
+    }
+  ],
+  "questions": [
+    {
+      "id": "cisto-pancreatico-incidental-sinais-de-risco:q001",
+      "stem": "Um adulto passa por tomografia por outro motivo. O exame descreve lesão cística pancreática e não informa se há comunicação ductal nem caracteriza uma área mural suspeita. Ele está estável, mas a equipe ainda não consegue distinguir os subtipos possíveis.\n\nQual caminho é mais apropriado?",
+      "options": [
+        "Considerar todo cisto benigno pela descoberta incidental",
+        "Indicar cirurgia imediata sem caracterizar a lesão",
+        "Organizar caracterização apropriada e definir o seguimento conforme subtipo provável, achados e perfil clínico",
+        "Usar apenas o diâmetro para declarar um subtipo definitivo"
+      ],
+      "answer": 2,
+      "explanation": "Uma estratégia de imagem e avaliação dirigida esclarece relação ductal e características de risco, permitindo escolher seguimento ou encaminhamento conforme o caso.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Um adulto passa por tomografia por outro motivo. O exame descreve lesão cística pancreática e não informa se há comunicação ductal nem caracteriza uma área mural suspeita. Ele está estável, mas a equipe ainda não consegue distinguir os subtipos possíveis.\n\nQual caminho é mais apropriado?",
+        "options": [
+          "Considerar todo cisto benigno pela descoberta incidental",
+          "Indicar cirurgia imediata sem caracterizar a lesão",
+          "Organizar caracterização apropriada e definir o seguimento conforme subtipo provável, achados e perfil clínico",
+          "Usar apenas o diâmetro para declarar um subtipo definitivo"
+        ],
+        "answer": 2,
+        "why": [
+          "O modo como a lesão foi encontrada não define sua composição ou risco, sobretudo quando a imagem inicial deixou uma área mural sem caracterização.",
+          "O achado merece avaliação, mas a decisão de cirurgia depende de diagnóstico provável, sinais de risco, condição clínica e discussão com a equipe.",
+          "Uma estratégia de imagem e avaliação dirigida esclarece relação ductal e características de risco, permitindo escolher seguimento ou encaminhamento conforme o caso.",
+          "Diâmetro é um dado importante, mas não distingue sozinho as diferentes lesões císticas nem substitui a avaliação dos componentes e dos ductos."
+        ],
+        "key": "Caracterize a lesão primeiro; a periodicidade ou intervenção vêm depois, de acordo com o risco.",
+        "ref": "Consenso internacional de Kyoto — neoplasia papilífera mucinosa intraductal do pâncreas, 2024",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/38182527/",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "O resumo encontrado não foi utilizado; as orientações apoiam-se no consenso publicado.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": false,
+    "externalReview": [
+      {
+        "title": "Consenso internacional de Kyoto — neoplasia papilífera mucinosa intraductal do pâncreas, 2024",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/38182527/",
+        "scope": "Estratificação de risco de IPMN, achados de preocupação e vigilância individualizada."
+      },
+      {
+        "title": "International Hepato-Pancreato-Biliary Association — versão integral das recomendações de Kyoto",
+        "url": "https://www.ahpba.org/wp-content/uploads/2025/02/Kyoto-IPMN-Guidelines-2024.pdf",
+        "scope": "Definições dos achados de alto risco e da investigação especializada."
+      }
+    ],
+    "sourceCoverage": []
+  }
+}

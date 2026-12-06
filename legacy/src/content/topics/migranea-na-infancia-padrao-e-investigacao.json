@@ -1,0 +1,147 @@
+{
+  "schemaVersion": 1,
+  "id": "migranea-na-infancia-padrao-e-investigacao",
+  "legacyIndex": null,
+  "area": "Pediatria",
+  "specialty": "Neurologia Pediátrica",
+  "title": "Migrânea na infância: padrão e necessidade de investigação",
+  "subtitle": "História funcional, exame neurológico e sinais que mudam o plano",
+  "summary": [
+    [
+      "A apresentação pediátrica não precisa imitar a do adulto",
+      "Em crianças, a dor da migrânea pode ser bilateral. Crises sem tratamento podem durar de duas a 72 horas em menores de 18 anos. Fotofobia e fonofobia podem ser percebidas pelo comportamento, como procurar escuro e silêncio. Pergunte sobre náusea, atividade interrompida e retorno ao estado habitual entre episódios."
+    ],
+    [
+      "Identifique quando a cefaleia não parece primária",
+      "Examine o sistema neurológico e avalie se há piora progressiva ou mudança do padrão, déficit novo, crise convulsiva ou sinais de hipertensão intracraniana. Cefaleia súbita muito intensa ou alteração aguda neurológica muda a prioridade. Não aplique um diagnóstico antigo a um episódio com características novas sem avaliar."
+    ],
+    [
+      "Use imagem e seguimento de forma dirigida",
+      "Em cefaleia primária típica, recorrente e com exame neurológico normal, imagem não é rotineira. Utilize diário de crises quando útil, converse sobre impacto escolar e combine reavaliação. Se houver sinais não compatíveis com cefaleia primária, decida o exame conforme hipótese e urgência."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "A apresentação pediátrica não precisa imitar a do adulto",
+      "html": "<p>Em crianças, a dor da migrânea pode ser bilateral. Crises sem tratamento podem durar de duas a 72 horas em menores de 18 anos. Fotofobia e fonofobia podem ser percebidas pelo comportamento, como procurar escuro e silêncio. Pergunte sobre náusea, atividade interrompida e retorno ao estado habitual entre episódios.</p>"
+    },
+    {
+      "title": "Identifique quando a cefaleia não parece primária",
+      "html": "<p>Examine o sistema neurológico e avalie se há piora progressiva ou mudança do padrão, déficit novo, crise convulsiva ou sinais de hipertensão intracraniana. Cefaleia súbita muito intensa ou alteração aguda neurológica muda a prioridade. Não aplique um diagnóstico antigo a um episódio com características novas sem avaliar.</p>"
+    },
+    {
+      "title": "Use imagem e seguimento de forma dirigida",
+      "html": "<p>Em cefaleia primária típica, recorrente e com exame neurológico normal, imagem não é rotineira. Utilize diário de crises quando útil, converse sobre impacto escolar e combine reavaliação. Se houver sinais não compatíveis com cefaleia primária, decida o exame conforme hipótese e urgência.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "International Headache Society — ICHD-3, migrânea sem aura",
+      "url": "https://ichd-3.org/1-migraine/1-1-migraine-without-aura/"
+    },
+    {
+      "title": "American College of Radiology — critérios para cefaleia pediátrica",
+      "url": "https://acsearch.acr.org/docs/69439/Narrative"
+    },
+    {
+      "title": "Livro Estratégico — Cefaleias",
+      "url": "https://drive.google.com/file/d/1nhU6xhpJPVaUUoSqYP_-xxw3YJO3UTx1/view"
+    }
+  ],
+  "case": {
+    "title": "Dor bilateral não exclui",
+    "presentation": "Uma criança tem crises estereotipadas de cefaleia bilateral com náusea e procura escuro durante os episódios. Entre crises retorna ao normal.",
+    "question": "Qual afirmação é adequada?",
+    "options": [
+      "Dor bilateral exclui migrânea",
+      "Migrânea continua possível; interprete história e exame pediátrico",
+      "Toda dor bilateral confirma hipertensão intracraniana",
+      "Imagem urgente é obrigatória apenas pela lateralidade"
+    ],
+    "answer": 1,
+    "explanation": "A dor bilateral é compatível com migrânea pediátrica e deve ser avaliada com os sintomas associados e o exame.",
+    "reference": {
+      "title": "International Headache Society — ICHD-3, migrânea sem aura",
+      "url": "https://ichd-3.org/1-migraine/1-1-migraine-without-aura/"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "migranea-na-infancia-padrao-e-investigacao:f001",
+      "question": "Como pode aparecer fotofobia em criança que não descreve bem os sintomas?",
+      "answer": "Pelo comportamento, como evitar luz ou buscar um quarto escuro durante a crise."
+    },
+    {
+      "id": "migranea-na-infancia-padrao-e-investigacao:f002",
+      "question": "Cefaleia primária típica com exame neurológico normal exige imagem de rotina?",
+      "answer": "Não. Indique imagem quando os achados ou a evolução sugerirem outra causa."
+    }
+  ],
+  "questions": [
+    {
+      "id": "migranea-na-infancia-padrao-e-investigacao:q001",
+      "stem": "Uma criança de 10 anos tem episódios semelhantes de cefaleia bilateral há meses, com náusea e preferência por ambiente escuro. Fica bem nos intervalos, não houve piora progressiva e o exame neurológico está normal. Não há outro achado preocupante na avaliação.\n\nQual conduta é mais apropriada?",
+      "options": [
+        "Excluir migrânea só porque a cefaleia não é unilateral",
+        "Considerar cefaleia primária compatível, orientar seguimento e evitar imagem de rotina sem sinais de alerta",
+        "Pedir tomografia em toda crise pediátrica",
+        "Confirmar crise epiléptica apenas pela preferência por escuro"
+      ],
+      "answer": 1,
+      "explanation": "História recorrente estável e exame normal apoiam abordagem clínica com reavaliação, reservando imagem quando existirem sinais que sugiram cefaleia secundária.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Uma criança de 10 anos tem episódios semelhantes de cefaleia bilateral há meses, com náusea e preferência por ambiente escuro. Fica bem nos intervalos, não houve piora progressiva e o exame neurológico está normal. Não há outro achado preocupante na avaliação.\n\nQual conduta é mais apropriada?",
+        "options": [
+          "Excluir migrânea só porque a cefaleia não é unilateral",
+          "Considerar cefaleia primária compatível, orientar seguimento e evitar imagem de rotina sem sinais de alerta",
+          "Pedir tomografia em toda crise pediátrica",
+          "Confirmar crise epiléptica apenas pela preferência por escuro"
+        ],
+        "answer": 1,
+        "why": [
+          "A migrânea na infância pode ser bilateral; lateralidade isolada não invalida o padrão episódico com sintomas associados descrito na avaliação clínica.",
+          "História recorrente estável e exame normal apoiam abordagem clínica com reavaliação, reservando imagem quando existirem sinais que sugiram cefaleia secundária.",
+          "Imagem em toda crise não é recomendada na apresentação primária típica e deve ser orientada pela hipótese clínica e sinais de alerta.",
+          "Busca por um ambiente escuro pode refletir fotofobia e não demonstra perda de consciência, atividade epiléptica ou outro achado indispensável para essa conclusão."
+        ],
+        "key": "Escute o padrão, examine o sistema neurológico e combine o que deve motivar reavaliação.",
+        "ref": "International Headache Society — ICHD-3, migrânea sem aura",
+        "url": "https://ichd-3.org/1-migraine/1-1-migraine-without-aura/",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese própria com leitura textual dirigida do acervo e confronto com referências oficiais. Nenhum enunciado ou imagem do acervo foi importado.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "International Headache Society — ICHD-3, migrânea sem aura",
+        "url": "https://ichd-3.org/1-migraine/1-1-migraine-without-aura/",
+        "scope": "Duração, lateralidade e sintomas associados na infância."
+      },
+      {
+        "title": "American College of Radiology — critérios para cefaleia pediátrica",
+        "url": "https://acsearch.acr.org/docs/69439/Narrative",
+        "scope": "Diferença entre suspeita de cefaleia primária e apresentações com indicação de investigação por imagem."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Livro Estratégico — Cefaleias",
+        "url": "https://drive.google.com/file/d/1nhU6xhpJPVaUUoSqYP_-xxw3YJO3UTx1/view",
+        "scope": "Leitura dirigida do trecho explicativo sobre manifestações e alívio de migrânea pediátrica, sem uso de questões. Critérios de imagem e duração confirmados nas referências externas. Arquivo no grupo “3. Cefaleias” da coleção “Neurologia-Extensivo”; não equivale à leitura integral da pasta.",
+        "driveFileId": "1nhU6xhpJPVaUUoSqYP_-xxw3YJO3UTx1",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}
