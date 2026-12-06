@@ -1,0 +1,147 @@
+{
+  "schemaVersion": 1,
+  "id": "esclerose-sistemica",
+  "legacyIndex": null,
+  "area": "Clínica Médica",
+  "specialty": "Reumatologia",
+  "title": "Esclerose sistêmica",
+  "subtitle": "Raynaud, manifestações viscerais e reconhecimento de crise renal",
+  "summary": [
+    [
+      "O que torna Raynaud mais preocupante",
+      "Raynaud isolado pode ser primário. Dedos edemaciados, espessamento cutâneo, telangiectasias, lesões digitais ou sinais viscerais mudam a suspeita. Avalie padrão de pele e outros achados e encaminhe para investigação com autoanticorpos e capilaroscopia quando indicados."
+    ],
+    [
+      "Rastreie pulmão e órgão-alvo mesmo sem quadro exuberante",
+      "Dispneia pode refletir doença intersticial, hipertensão pulmonar ou causas cardíacas. O rastreio especializado pode incluir função pulmonar, tomografia e ecocardiograma conforme contexto e protocolo. O padrão cutâneo limitado ou difuso informa risco, mas não substitui avaliação de órgãos."
+    ],
+    [
+      "Hipertensão nova e lesão renal são alerta",
+      "Elevação abrupta da pressão e rápida deterioração renal devem levantar suspeita de crise renal esclerodérmica e motivar avaliação hospitalar imediata. Inibidor da ECA é parte central do manejo da crise sob supervisão; não é profilaxia universal. Revise exposição a glicocorticoides e não os inicie empiricamente em dose alta como resposta isolada a esse quadro."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "O que torna Raynaud mais preocupante",
+      "html": "<p>Raynaud isolado pode ser primário. Dedos edemaciados, espessamento cutâneo, telangiectasias, lesões digitais ou sinais viscerais mudam a suspeita. Avalie padrão de pele e outros achados e encaminhe para investigação com autoanticorpos e capilaroscopia quando indicados.</p>"
+    },
+    {
+      "title": "Rastreie pulmão e órgão-alvo mesmo sem quadro exuberante",
+      "html": "<p>Dispneia pode refletir doença intersticial, hipertensão pulmonar ou causas cardíacas. O rastreio especializado pode incluir função pulmonar, tomografia e ecocardiograma conforme contexto e protocolo. O padrão cutâneo limitado ou difuso informa risco, mas não substitui avaliação de órgãos.</p>"
+    },
+    {
+      "title": "Hipertensão nova e lesão renal são alerta",
+      "html": "<p>Elevação abrupta da pressão e rápida deterioração renal devem levantar suspeita de crise renal esclerodérmica e motivar avaliação hospitalar imediata. Inibidor da ECA é parte central do manejo da crise sob supervisão; não é profilaxia universal. Revise exposição a glicocorticoides e não os inicie empiricamente em dose alta como resposta isolada a esse quadro.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "Ministério da Saúde — PCDT da Esclerose Sistêmica",
+      "url": "https://www.gov.br/saude/pt-br/assuntos/pcdt/e/esclerose-sistemica/view"
+    },
+    {
+      "title": "EULAR — Recomendações para esclerose sistêmica, atualização de 2023",
+      "url": "https://ard.bmj.com/content/early/2024/10/10/ard-2024-226430"
+    },
+    {
+      "title": "Dilson Marreiros — Doenças Inflamatórias do Tecido Conjuntivo, Parte I (2024)",
+      "url": "https://drive.google.com/file/d/11GaV6oW2pCaddPlkw6Mk3-AOeU3Zbl1E/view"
+    }
+  ],
+  "case": {
+    "title": "Pressão sobe com piora renal",
+    "presentation": "Paciente com esclerose sistêmica difusa evolui em poucos dias com hipertensão acentuada e creatinina crescente.",
+    "question": "Qual hipótese priorizar?",
+    "options": [
+      "Crise renal esclerodérmica",
+      "Hipertensão habitual sem dano",
+      "Nefrolitíase sem investigação",
+      "Acometimento de pele isolado"
+    ],
+    "answer": 0,
+    "explanation": "Hipertensão nova com perda rápida da função renal pode ser crise renal e exige abordagem urgente.",
+    "reference": {
+      "title": "Ministério da Saúde — PCDT da Esclerose Sistêmica",
+      "url": "https://www.gov.br/saude/pt-br/assuntos/pcdt/e/esclerose-sistemica/view"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "esclerose-sistemica:f001",
+      "question": "A forma limitada elimina o risco visceral?",
+      "answer": "Não. Embora o perfil de risco seja diferente, a avaliação dos órgãos continua necessária."
+    },
+    {
+      "id": "esclerose-sistemica:f002",
+      "question": "IECA deve ser usado preventivamente por qualquer paciente com esclerose sistêmica?",
+      "answer": "Não como profilaxia universal. Na crise renal, é tratamento central sob monitorização."
+    }
+  ],
+  "questions": [
+    {
+      "id": "esclerose-sistemica:q001",
+      "stem": "Uma mulher de 48 anos com esclerose sistêmica cutânea difusa, até então normotensa, apresenta cefaleia nova, pressão de 184 por 108 mmHg e creatinina que dobrou em poucos dias. Ela não tem história de hipertensão crônica e estava em avaliação ambulatorial de rotina.\n\nQual prioridade é mais adequada?",
+      "options": [
+        "Aguardar nova consulta porque a pele não piorou",
+        "Investigar e tratar urgentemente possível crise renal esclerodérmica",
+        "Entender como hipertensão essencial sem relação com a doença",
+        "Usar corticoide em dose alta como única abordagem"
+      ],
+      "answer": 1,
+      "explanation": "A elevação aguda da pressão mais piora renal rápida justificam atendimento urgente para confirmar e tratar possível crise renal sob monitorização.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Uma mulher de 48 anos com esclerose sistêmica cutânea difusa, até então normotensa, apresenta cefaleia nova, pressão de 184 por 108 mmHg e creatinina que dobrou em poucos dias. Ela não tem história de hipertensão crônica e estava em avaliação ambulatorial de rotina.\n\nQual prioridade é mais adequada?",
+        "options": [
+          "Aguardar nova consulta porque a pele não piorou",
+          "Investigar e tratar urgentemente possível crise renal esclerodérmica",
+          "Entender como hipertensão essencial sem relação com a doença",
+          "Usar corticoide em dose alta como única abordagem"
+        ],
+        "answer": 1,
+        "why": [
+          "O acometimento renal agudo pode surgir sem piora cutânea perceptível e o quadro não é adequado para aguardar retorno ambulatorial.",
+          "A elevação aguda da pressão mais piora renal rápida justificam atendimento urgente para confirmar e tratar possível crise renal sob monitorização.",
+          "A rapidez da alteração e a esclerose sistêmica aumentam a suspeita de crise renal, não permitindo presumir hipertensão essencial sem avaliação.",
+          "Corticoide em dose alta isolado não trata crise renal e pode aumentar risco; não deve substituir a estratégia monitorizada específica."
+        ],
+        "key": "Mudança rápida de pressão e função renal é emergência no contexto de esclerose sistêmica.",
+        "ref": "Ministério da Saúde — PCDT da Esclerose Sistêmica",
+        "url": "https://www.gov.br/saude/pt-br/assuntos/pcdt/e/esclerose-sistemica/view",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese própria com leitura textual dirigida do acervo e confronto com referências oficiais. Nenhum enunciado ou imagem do acervo foi importado.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "Ministério da Saúde — PCDT da Esclerose Sistêmica",
+        "url": "https://www.gov.br/saude/pt-br/assuntos/pcdt/e/esclerose-sistemica/view",
+        "scope": "Classificação, rastreio de acometimento e manejo."
+      },
+      {
+        "title": "EULAR — Recomendações para esclerose sistêmica, atualização de 2023",
+        "url": "https://ard.bmj.com/content/early/2024/10/10/ard-2024-226430",
+        "scope": "Tratamento por manifestação, com IECA para crise renal estabelecida."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Dilson Marreiros — Doenças Inflamatórias do Tecido Conjuntivo, Parte I (2024)",
+        "url": "https://drive.google.com/file/d/11GaV6oW2pCaddPlkw6Mk3-AOeU3Zbl1E/view",
+        "scope": "Trechos da seção de esclerose sistêmica: classificação cutânea, manifestações vasculares, pulmonares e renais; não inclui as outras doenças. Arquivo no grupo “Doenças inflamatórias do tecido conjuntivo I” da coleção “Reumatologia”; não equivale à leitura integral da pasta.",
+        "driveFileId": "11GaV6oW2pCaddPlkw6Mk3-AOeU3Zbl1E",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}

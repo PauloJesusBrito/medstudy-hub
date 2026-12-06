@@ -1,0 +1,147 @@
+{
+  "schemaVersion": 1,
+  "id": "glaucoma-e-fechamento-angular",
+  "legacyIndex": null,
+  "area": "Clínica Médica",
+  "specialty": "Oftalmologia",
+  "title": "Glaucoma e fechamento angular agudo",
+  "subtitle": "Diferenciar perda silenciosa do campo visual da emergência ocular",
+  "summary": [
+    [
+      "Glaucoma não se define pela pressão isolada",
+      "A neuropatia óptica glaucomatosa pode produzir defeitos característicos no campo visual. Pressão intraocular elevada é importante fator de risco, mas pode haver hipertensão ocular sem dano e glaucoma com pressão dentro da faixa usual. Avaliação especializada integra ângulo, disco óptico, campo visual e outros exames."
+    ],
+    [
+      "O ângulo aberto costuma ser silencioso",
+      "A perda visual pode passar despercebida por muito tempo; não use ausência de dor como motivo para ignorar achados de risco. A decisão de acompanhamento ou tratamento é individualizada segundo dano, pressão, progressão e risco. Reforce adesão e explique que controle protege visão remanescente, não recupera a já perdida."
+    ],
+    [
+      "Reconheça o fechamento agudo",
+      "Dor ocular intensa com olho vermelho, turvação, halos, náusea ou vômitos é uma emergência, especialmente se há córnea turva ou pupila pouco reativa. Não trate como conjuntivite sem avaliar esses sinais. Encaminhe imediatamente para controle da pressão e tratamento específico, sem atrasar por exames eletivos."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Glaucoma não se define pela pressão isolada",
+      "html": "<p>A neuropatia óptica glaucomatosa pode produzir defeitos característicos no campo visual. Pressão intraocular elevada é importante fator de risco, mas pode haver hipertensão ocular sem dano e glaucoma com pressão dentro da faixa usual. Avaliação especializada integra ângulo, disco óptico, campo visual e outros exames.</p>"
+    },
+    {
+      "title": "O ângulo aberto costuma ser silencioso",
+      "html": "<p>A perda visual pode passar despercebida por muito tempo; não use ausência de dor como motivo para ignorar achados de risco. A decisão de acompanhamento ou tratamento é individualizada segundo dano, pressão, progressão e risco. Reforce adesão e explique que controle protege visão remanescente, não recupera a já perdida.</p>"
+    },
+    {
+      "title": "Reconheça o fechamento agudo",
+      "html": "<p>Dor ocular intensa com olho vermelho, turvação, halos, náusea ou vômitos é uma emergência, especialmente se há córnea turva ou pupila pouco reativa. Não trate como conjuntivite sem avaliar esses sinais. Encaminhe imediatamente para controle da pressão e tratamento específico, sem atrasar por exames eletivos.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "Ministério da Saúde — PCDT do Glaucoma",
+      "url": "https://www.gov.br/saude/pt-br/assuntos/pcdt/g/glaucoma/view"
+    },
+    {
+      "title": "American Academy of Ophthalmology — Primary Angle-Closure Disease PPP (2025)",
+      "url": "https://aao.org/education/preferred-practice-pattern/primary-angle-closure-disease-ppp"
+    },
+    {
+      "title": "Evelyn Ciuffo — Glaucoma, resumo",
+      "url": "https://drive.google.com/file/d/1dbJW94BvqatfG5YS4hkc3NQsJYfHzxbu/view"
+    }
+  ],
+  "case": {
+    "title": "Olho vermelho com náusea",
+    "presentation": "Uma mulher com dor ocular intensa, visão turva e náuseas apresenta córnea opaca e pupila pouco reativa.",
+    "question": "Qual é a prioridade?",
+    "options": [
+      "Avaliação oftalmológica emergencial",
+      "Colírio lubrificante e retorno eletivo",
+      "Antibiótico tópico isolado",
+      "Aguardar perimetria ambulatorial"
+    ],
+    "answer": 0,
+    "explanation": "O padrão pode indicar fechamento angular agudo, que ameaça a visão e exige atendimento imediato.",
+    "reference": {
+      "title": "Ministério da Saúde — PCDT do Glaucoma",
+      "url": "https://www.gov.br/saude/pt-br/assuntos/pcdt/g/glaucoma/view"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "glaucoma-e-fechamento-angular:f001",
+      "question": "Pressão intraocular elevada isolada confirma glaucoma?",
+      "answer": "Não. É necessário avaliar dano estrutural, função e ângulo, entre outros elementos."
+    },
+    {
+      "id": "glaucoma-e-fechamento-angular:f002",
+      "question": "Qual quadro sugere fechamento agudo em vez de glaucoma de ângulo aberto crônico?",
+      "answer": "Dor intensa, olho vermelho, redução da visão e sintomas como halos e náusea."
+    }
+  ],
+  "questions": [
+    {
+      "id": "glaucoma-e-fechamento-angular:q001",
+      "stem": "Uma mulher de 64 anos apresenta súbita dor ocular unilateral com visão turva, halos ao redor de luzes e vômitos. O olho está vermelho, com córnea turva e pupila pouco reativa. Ela nunca foi diagnosticada com glaucoma e estava enxergando normalmente antes do episódio.\n\nQual é a melhor próxima decisão?",
+      "options": [
+        "Tratar como conjuntivite e agendar retorno",
+        "Encaminhar imediatamente por suspeita de fechamento angular agudo",
+        "Aguardar medida eletiva de campo visual",
+        "Excluir glaucoma pela ausência de história anterior"
+      ],
+      "answer": 1,
+      "explanation": "A associação de dor, visão alterada, sinais pupilares e sintomas autonômicos sustenta suspeita de fechamento angular, que exige tratamento urgente.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Uma mulher de 64 anos apresenta súbita dor ocular unilateral com visão turva, halos ao redor de luzes e vômitos. O olho está vermelho, com córnea turva e pupila pouco reativa. Ela nunca foi diagnosticada com glaucoma e estava enxergando normalmente antes do episódio.\n\nQual é a melhor próxima decisão?",
+        "options": [
+          "Tratar como conjuntivite e agendar retorno",
+          "Encaminhar imediatamente por suspeita de fechamento angular agudo",
+          "Aguardar medida eletiva de campo visual",
+          "Excluir glaucoma pela ausência de história anterior"
+        ],
+        "answer": 1,
+        "why": [
+          "Conjuntivite não explica adequadamente dor intensa, sintomas sistêmicos e redução visual aguda simultâneos; uma emergência ocular deve ser investigada sem demora.",
+          "A associação de dor, visão alterada, sinais pupilares e sintomas autonômicos sustenta suspeita de fechamento angular, que exige tratamento urgente.",
+          "A perimetria tem papel no seguimento do glaucoma, mas aguardar exame eletivo diante desse padrão aumenta o risco de lesão visual.",
+          "O fechamento angular pode ser a primeira apresentação; ausência de diagnóstico anterior não retira a urgência dos achados atuais."
+        ],
+        "key": "Olho vermelho doloroso com redução visual aguda deve acender alerta.",
+        "ref": "Ministério da Saúde — PCDT do Glaucoma",
+        "url": "https://www.gov.br/saude/pt-br/assuntos/pcdt/g/glaucoma/view",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese própria com leitura textual dirigida do acervo e confronto com referências oficiais. Nenhum enunciado ou imagem do acervo foi importado.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "Ministério da Saúde — PCDT do Glaucoma",
+        "url": "https://www.gov.br/saude/pt-br/assuntos/pcdt/g/glaucoma/view",
+        "scope": "Diagnóstico, exame oftalmológico e tratamento no SUS."
+      },
+      {
+        "title": "American Academy of Ophthalmology — Primary Angle-Closure Disease PPP (2025)",
+        "url": "https://aao.org/education/preferred-practice-pattern/primary-angle-closure-disease-ppp",
+        "scope": "Quadro clínico e urgência do fechamento angular agudo."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Evelyn Ciuffo — Glaucoma, resumo",
+        "url": "https://drive.google.com/file/d/1dbJW94BvqatfG5YS4hkc3NQsJYfHzxbu/view",
+        "scope": "Trechos de pressão intraocular, neuropatia óptica e apresentação do fechamento angular; sem copiar imagens. Arquivo no grupo “3. Glaucoma” da coleção “Oftalmologia - Extensivo”; não equivale à leitura integral da pasta.",
+        "driveFileId": "1dbJW94BvqatfG5YS4hkc3NQsJYfHzxbu",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}
