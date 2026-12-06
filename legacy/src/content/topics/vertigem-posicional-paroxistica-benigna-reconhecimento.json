@@ -1,0 +1,135 @@
+{
+  "schemaVersion": 1,
+  "id": "vertigem-posicional-paroxistica-benigna-reconhecimento",
+  "legacyIndex": null,
+  "area": "Clínica Médica",
+  "specialty": "Otorrinolaringologia",
+  "title": "Vertigem posicional paroxística benigna",
+  "subtitle": "Reconhecer o padrão episódico e distinguir sinais de alerta",
+  "summary": [
+    [
+      "Duração e gatilho organizam o diferencial",
+      "Na VPPB, episódios breves são desencadeados por virar na cama, olhar para cima ou mudar a posição da cabeça. Pergunte se a sensação é realmente episódica ou se há vertigem contínua que piora ao se mover. Vertigem contínua com dificuldade de marcha ou sinais neurológicos não deve ser tratada como VPPB típica."
+    ],
+    [
+      "Confirme o padrão em ambiente apropriado",
+      "Quando a história é compatível e não há contraindicação, a avaliação clínica com Dix-Hallpike pesquisa VPPB do canal posterior. A reprodução de vertigem com nistagmo típico apoia o diagnóstico. Se a resposta não for típica, reavalie a hipótese ou considere outro canal e avaliação especializada."
+    ],
+    [
+      "Reposicionamento é o tratamento direcionado",
+      "Na VPPB de canal posterior confirmada, ofereça ou encaminhe para manobra de reposicionamento. Não use rotineiramente exames de imagem ou supressores vestibulares em apresentações típicas sem sinais inconsistentes. Diplopia, fraqueza focal, alteração importante da marcha ou perda auditiva nova pedem avaliação de causa alternativa conforme a urgência."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Duração e gatilho organizam o diferencial",
+      "html": "<p>Na VPPB, episódios breves são desencadeados por virar na cama, olhar para cima ou mudar a posição da cabeça. Pergunte se a sensação é realmente episódica ou se há vertigem contínua que piora ao se mover. Vertigem contínua com dificuldade de marcha ou sinais neurológicos não deve ser tratada como VPPB típica.</p>"
+    },
+    {
+      "title": "Confirme o padrão em ambiente apropriado",
+      "html": "<p>Quando a história é compatível e não há contraindicação, a avaliação clínica com Dix-Hallpike pesquisa VPPB do canal posterior. A reprodução de vertigem com nistagmo típico apoia o diagnóstico. Se a resposta não for típica, reavalie a hipótese ou considere outro canal e avaliação especializada.</p>"
+    },
+    {
+      "title": "Reposicionamento é o tratamento direcionado",
+      "html": "<p>Na VPPB de canal posterior confirmada, ofereça ou encaminhe para manobra de reposicionamento. Não use rotineiramente exames de imagem ou supressores vestibulares em apresentações típicas sem sinais inconsistentes. Diplopia, fraqueza focal, alteração importante da marcha ou perda auditiva nova pedem avaliação de causa alternativa conforme a urgência.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "AAO-HNSF — avaliação e reposicionamento na VPPB",
+      "url": "https://www.entnet.org/resource/aao35-benign-positional-paroxysmal-vertigo-bppv-dix-hallpike-and-canalith-repositioning-3/"
+    },
+    {
+      "title": "AAO-HNSF — manejo padrão da VPPB, medida 2026",
+      "url": "https://www.entnet.org/resource/aao32-2026/"
+    }
+  ],
+  "case": {
+    "title": "Virar na cama desencadeia segundos de vertigem",
+    "presentation": "Pessoa sem sintomas entre os episódios relata vertigem curta ao virar para um lado na cama, sem sinais neurológicos.",
+    "question": "Qual avaliação é mais pertinente para VPPB posterior?",
+    "options": [
+      "Avaliação posicional com Dix-Hallpike quando segura",
+      "Tomografia de rotina como primeiro teste",
+      "Sedação antes do exame para evitar sintomas",
+      "Diagnóstico confirmado só pelo relato, sem possibilidade de reavaliação"
+    ],
+    "answer": 0,
+    "explanation": "O padrão é sugestivo; a manobra e o nistagmo característico ajudam a confirmar o canal posterior.",
+    "reference": {
+      "title": "AAO-HNSF — avaliação e reposicionamento na VPPB",
+      "url": "https://www.entnet.org/resource/aao35-benign-positional-paroxysmal-vertigo-bppv-dix-hallpike-and-canalith-repositioning-3/"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "vertigem-posicional-paroxistica-benigna-reconhecimento:f001",
+      "question": "Vertigem contínua que piora ao movimentar a cabeça equivale a crises posicionais breves?",
+      "answer": "Não. Duração contínua muda o diagnóstico diferencial e o tipo de avaliação necessária."
+    },
+    {
+      "id": "vertigem-posicional-paroxistica-benigna-reconhecimento:f002",
+      "question": "Qual tratamento é dirigido à VPPB de canal posterior confirmada?",
+      "answer": "Manobra de reposicionamento por equipe habilitada ou encaminhamento para realizá-la."
+    }
+  ],
+  "questions": [
+    {
+      "id": "vertigem-posicional-paroxistica-benigna-reconhecimento:q001",
+      "stem": "Uma mulher de 60 anos tem episódios de vertigem de poucos segundos ao se deitar ou virar na cama. Entre as crises está bem, sem perda auditiva nem sintomas neurológicos. Na avaliação clínica, Dix-Hallpike reproduz vertigem com nistagmo típico do canal posterior.\n\nQual plano é mais adequado?",
+      "options": [
+        "Solicitar tomografia de rotina antes de qualquer intervenção",
+        "Prescrever supressor vestibular prolongado como tratamento principal",
+        "Oferecer ou encaminhar para reposicionamento e orientar retorno se surgirem sintomas atípicos",
+        "Recomendar ignorar sintomas futuros, mesmo que a vertigem se torne contínua"
+      ],
+      "answer": 2,
+      "explanation": "Reposicionamento trata o distúrbio do canal identificado, e orientar sinais de alerta ajuda a reconhecer quando o quadro deixa de ter o padrão inicial.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Uma mulher de 60 anos tem episódios de vertigem de poucos segundos ao se deitar ou virar na cama. Entre as crises está bem, sem perda auditiva nem sintomas neurológicos. Na avaliação clínica, Dix-Hallpike reproduz vertigem com nistagmo típico do canal posterior.\n\nQual plano é mais adequado?",
+        "options": [
+          "Solicitar tomografia de rotina antes de qualquer intervenção",
+          "Prescrever supressor vestibular prolongado como tratamento principal",
+          "Oferecer ou encaminhar para reposicionamento e orientar retorno se surgirem sintomas atípicos",
+          "Recomendar ignorar sintomas futuros, mesmo que a vertigem se torne contínua"
+        ],
+        "answer": 2,
+        "why": [
+          "A apresentação e a resposta posicional típicas sem sinais inconsistentes não exigem imagem de rotina antes da abordagem direcionada ao canal posterior.",
+          "Supressores vestibulares não corrigem o mecanismo posicional e não são recomendados de rotina como tratamento primário em um caso típico confirmado.",
+          "Reposicionamento trata o distúrbio do canal identificado, e orientar sinais de alerta ajuda a reconhecer quando o quadro deixa de ter o padrão inicial.",
+          "Vertigem que se torna contínua ou surge com sinais neurológicos merece nova avaliação, pois não corresponde ao mesmo padrão benigno de episódios breves."
+        ],
+        "key": "Teste posicional típico orienta reposicionamento; mudança de padrão exige reavaliar.",
+        "ref": "AAO-HNSF — avaliação e reposicionamento na VPPB",
+        "url": "https://www.entnet.org/resource/aao35-benign-positional-paroxysmal-vertigo-bppv-dix-hallpike-and-canalith-repositioning-3/",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Não foi identificado grupo textual dedicado na coleção; nenhuma leitura atribuída.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": false,
+    "externalReview": [
+      {
+        "title": "AAO-HNSF — avaliação e reposicionamento na VPPB",
+        "url": "https://www.entnet.org/resource/aao35-benign-positional-paroxysmal-vertigo-bppv-dix-hallpike-and-canalith-repositioning-3/",
+        "scope": "Manobra diagnóstica e reposicionamento na VPPB de canal posterior."
+      },
+      {
+        "title": "AAO-HNSF — manejo padrão da VPPB, medida 2026",
+        "url": "https://www.entnet.org/resource/aao32-2026/",
+        "scope": "Evitar exames e supressores vestibulares de rotina na apresentação típica; exceções."
+      }
+    ],
+    "sourceCoverage": []
+  }
+}

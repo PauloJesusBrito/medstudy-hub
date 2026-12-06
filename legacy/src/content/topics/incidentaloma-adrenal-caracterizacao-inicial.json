@@ -1,0 +1,138 @@
+{
+  "schemaVersion": 1,
+  "id": "incidentaloma-adrenal-caracterizacao-inicial",
+  "legacyIndex": null,
+  "area": "Clínica Médica",
+  "specialty": "Endocrinologia",
+  "title": "Incidentaloma adrenal: caracterização inicial",
+  "subtitle": "Separar o aspecto da imagem da avaliação de excesso hormonal",
+  "summary": [
+    [
+      "Faça duas perguntas separadas",
+      "Um achado adrenal incidental pede distinguir potencial de malignidade de produção hormonal. Revise a indicação da imagem e o contexto clínico, inclusive antecedente de câncer. Homogeneidade e atenuação na tomografia sem contraste orientam o risco; valores de exame após contraste não substituem o dado sem contraste."
+    ],
+    [
+      "Uma imagem típica benigna não responde à pergunta hormonal",
+      "Na população da diretriz, massa homogênea com até 10 unidades Hounsfield na tomografia sem contraste dispensa imagem adicional quando o padrão é inequívoco. A investigação clínica e hormonal continua pertinente. A ESE recomenda em geral teste de supressão com dexametasona para secreção de cortisol, com exceções individualizadas, e orienta metanefrinas se a lesão não tiver aparência típica de adenoma benigno. Na presença de hipertensão ou hipopotassemia inexplicada, considere relação aldosterona-renina."
+    ],
+    [
+      "Lesões indeterminadas exigem avaliação individualizada",
+      "Heterogeneidade, alta atenuação ou contexto de câncer mudam a avaliação e podem demandar discussão multidisciplinar, imagem adicional ou cirurgia. Tamanho isolado não é o único critério. Antes de procedimentos sobre uma lesão suspeita, a equipe precisa considerar feocromocitoma conforme o contexto."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Faça duas perguntas separadas",
+      "html": "<p>Um achado adrenal incidental pede distinguir potencial de malignidade de produção hormonal. Revise a indicação da imagem e o contexto clínico, inclusive antecedente de câncer. Homogeneidade e atenuação na tomografia sem contraste orientam o risco; valores de exame após contraste não substituem o dado sem contraste.</p>"
+    },
+    {
+      "title": "Uma imagem típica benigna não responde à pergunta hormonal",
+      "html": "<p>Na população da diretriz, massa homogênea com até 10 unidades Hounsfield na tomografia sem contraste dispensa imagem adicional quando o padrão é inequívoco. A investigação clínica e hormonal continua pertinente. A ESE recomenda em geral teste de supressão com dexametasona para secreção de cortisol, com exceções individualizadas, e orienta metanefrinas se a lesão não tiver aparência típica de adenoma benigno. Na presença de hipertensão ou hipopotassemia inexplicada, considere relação aldosterona-renina.</p>"
+    },
+    {
+      "title": "Lesões indeterminadas exigem avaliação individualizada",
+      "html": "<p>Heterogeneidade, alta atenuação ou contexto de câncer mudam a avaliação e podem demandar discussão multidisciplinar, imagem adicional ou cirurgia. Tamanho isolado não é o único critério. Antes de procedimentos sobre uma lesão suspeita, a equipe precisa considerar feocromocitoma conforme o contexto.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "European Society of Endocrinology e ENSAT — diretriz de incidentaloma adrenal",
+      "url": "https://academic.oup.com/ejendo/article/189/1/G1/7198474"
+    },
+    {
+      "title": "Livro Estratégico — Morfofisiologia Adrenal",
+      "url": "https://drive.google.com/file/d/1HZSC0o3meC7Bk-UINMcg0y4MnKDCdkZB/view"
+    }
+  ],
+  "case": {
+    "title": "Imagem benigna, função não avaliada",
+    "presentation": "Pessoa sem câncer conhecido tem massa adrenal homogênea de 8 unidades Hounsfield na tomografia sem contraste, mas não fez avaliação hormonal.",
+    "question": "Qual interpretação é adequada?",
+    "options": [
+      "Imagem típica favorece benignidade; avaliação hormonal é uma questão separada",
+      "Imagem normaliza automaticamente todos os hormônios adrenais",
+      "A massa precisa ser biopsiada para saber se funciona",
+      "Todo incidentaloma deve ser operado de imediato"
+    ],
+    "answer": 0,
+    "explanation": "A atenuação e a homogeneidade ajudam a estimar risco de malignidade, não a concluir se há secreção hormonal.",
+    "reference": {
+      "title": "European Society of Endocrinology e ENSAT — diretriz de incidentaloma adrenal",
+      "url": "https://academic.oup.com/ejendo/article/189/1/G1/7198474"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "incidentaloma-adrenal-caracterizacao-inicial:f001",
+      "question": "Que característica de imagem favorece adenoma benigno típico na diretriz ESE?",
+      "answer": "Massa homogênea com até 10 unidades Hounsfield na tomografia sem contraste, no contexto clínico aplicável."
+    },
+    {
+      "id": "incidentaloma-adrenal-caracterizacao-inicial:f002",
+      "question": "Quando pensar em relação aldosterona-renina?",
+      "answer": "Na presença de hipertensão ou hipopotassemia inexplicada em quem tem incidentaloma adrenal."
+    }
+  ],
+  "questions": [
+    {
+      "id": "incidentaloma-adrenal-caracterizacao-inicial:q001",
+      "stem": "Uma mulher de 58 anos realiza tomografia por dor abdominal e recebe laudo de nódulo adrenal homogêneo, medindo 9 unidades Hounsfield na série sem contraste. Não tem câncer conhecido. Os exames não incluíram investigação hormonal, e o serviço precisa decidir o próximo passo.\n\nQual plano melhor distingue as decisões necessárias?",
+      "options": [
+        "Repetir tomografias indefinidamente apesar do padrão benigno inequívoco",
+        "Planejar cirurgia com base apenas no achado incidental",
+        "Não pedir novas imagens só por esse padrão típico e considerar a avaliação hormonal apropriada",
+        "Encerrar toda avaliação, pois a tomografia mede função hormonal"
+      ],
+      "answer": 2,
+      "explanation": "A diretriz separa benignidade radiológica de funcionalidade; o padrão típico afasta necessidade de imagem adicional, mas não substitui a avaliação hormonal apropriada.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Uma mulher de 58 anos realiza tomografia por dor abdominal e recebe laudo de nódulo adrenal homogêneo, medindo 9 unidades Hounsfield na série sem contraste. Não tem câncer conhecido. Os exames não incluíram investigação hormonal, e o serviço precisa decidir o próximo passo.\n\nQual plano melhor distingue as decisões necessárias?",
+        "options": [
+          "Repetir tomografias indefinidamente apesar do padrão benigno inequívoco",
+          "Planejar cirurgia com base apenas no achado incidental",
+          "Não pedir novas imagens só por esse padrão típico e considerar a avaliação hormonal apropriada",
+          "Encerrar toda avaliação, pois a tomografia mede função hormonal"
+        ],
+        "answer": 2,
+        "why": [
+          "Uma lesão homogênea e de baixa atenuação em estudo sem contraste, no contexto descrito, não justifica repetir imagem de rotina indefinidamente.",
+          "A simples descoberta não indica cirurgia: a decisão depende do risco da imagem, da avaliação de secreção e de fatores clínicos individuais.",
+          "A diretriz separa benignidade radiológica de funcionalidade; o padrão típico afasta necessidade de imagem adicional, mas não substitui a avaliação hormonal apropriada.",
+          "Tomografia descreve características anatômicas e radiológicas. Produção hormonal requer avaliação clínica e testes pertinentes, independentemente do aspecto aparentemente benigno da lesão."
+        ],
+        "key": "Uma resposta de imagem não equivale à resposta sobre secreção hormonal.",
+        "ref": "European Society of Endocrinology e ENSAT — diretriz de incidentaloma adrenal",
+        "url": "https://academic.oup.com/ejendo/article/189/1/G1/7198474",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese própria com leitura textual dirigida do acervo e confronto com referências oficiais. Nenhum enunciado ou imagem do acervo foi importado.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "European Society of Endocrinology e ENSAT — diretriz de incidentaloma adrenal",
+        "url": "https://academic.oup.com/ejendo/article/189/1/G1/7198474",
+        "scope": "Caracterização na tomografia sem contraste, avaliação hormonal e critérios de encaminhamento."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Livro Estratégico — Morfofisiologia Adrenal",
+        "url": "https://drive.google.com/file/d/1HZSC0o3meC7Bk-UINMcg0y4MnKDCdkZB/view",
+        "scope": "Leitura dirigida das zonas da adrenal e seus hormônios, como base fisiológica. Critérios do incidentaloma vêm da ESE; a pasta rotulada como incidentaloma contém um livro de insuficiência adrenal, não creditado neste recorte. Arquivo no grupo “19. Adrenal - Morfofisiologia Adrenal” da coleção “Endocrinologia-extensivo”; não equivale à leitura integral da pasta.",
+        "driveFileId": "1HZSC0o3meC7Bk-UINMcg0y4MnKDCdkZB",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}
