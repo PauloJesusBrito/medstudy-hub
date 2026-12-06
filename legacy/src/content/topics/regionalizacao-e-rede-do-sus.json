@@ -1,0 +1,138 @@
+{
+  "schemaVersion": 1,
+  "id": "regionalizacao-e-rede-do-sus",
+  "legacyIndex": null,
+  "area": "Medicina Preventiva e APS",
+  "specialty": "Políticas de Saúde",
+  "title": "Regionalização e redes de atenção no SUS",
+  "subtitle": "Região de Saúde, portas de entrada e continuidade do cuidado",
+  "summary": [
+    [
+      "Região de Saúde integra serviços e planejamento",
+      "A articulação entre municípios contíguos em um território definido busca organizar ações, referências e fluxos de atenção. Nem todos os municípios precisam oferecer todos os serviços no próprio território, mas a rede deve organizar acesso e continuidade conforme necessidades e pactuação."
+    ],
+    [
+      "A APS coordena, mas não é a única porta de entrada",
+      "O Decreto prevê atenção primária, urgência e emergência, atenção psicossocial e serviços especiais de acesso aberto. O acesso inicial e o encaminhamento dependem das necessidades e do fluxo. Emergência não deve aguardar referência eletiva para começar a ser atendida."
+    ],
+    [
+      "Encaminhar não encerra a responsabilidade pelo seguimento",
+      "Referência organiza acesso ao ponto adequado; contrarreferência devolve informações para continuidade. Regulação, transporte quando pertinente e pactuação entre gestores podem reduzir barreiras. Confirme que a pessoa entendeu o destino e que há plano de retorno."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Região de Saúde integra serviços e planejamento",
+      "html": "<p>A articulação entre municípios contíguos em um território definido busca organizar ações, referências e fluxos de atenção. Nem todos os municípios precisam oferecer todos os serviços no próprio território, mas a rede deve organizar acesso e continuidade conforme necessidades e pactuação.</p>"
+    },
+    {
+      "title": "A APS coordena, mas não é a única porta de entrada",
+      "html": "<p>O Decreto prevê atenção primária, urgência e emergência, atenção psicossocial e serviços especiais de acesso aberto. O acesso inicial e o encaminhamento dependem das necessidades e do fluxo. Emergência não deve aguardar referência eletiva para começar a ser atendida.</p>"
+    },
+    {
+      "title": "Encaminhar não encerra a responsabilidade pelo seguimento",
+      "html": "<p>Referência organiza acesso ao ponto adequado; contrarreferência devolve informações para continuidade. Regulação, transporte quando pertinente e pactuação entre gestores podem reduzir barreiras. Confirme que a pessoa entendeu o destino e que há plano de retorno.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "Brasil — Decreto nº 7.508, de 28 de junho de 2011",
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2011/decreto/d7508.htm"
+    },
+    {
+      "title": "Camilo Ramos — Descentralização e Regionalização do SUS, resumo",
+      "url": "https://drive.google.com/file/d/1Iqjv6q6A4AGeKJe4EIkFOPsflNhiED7Z/view"
+    }
+  ],
+  "case": {
+    "title": "Especialista em município de referência",
+    "presentation": "Uma unidade precisa encaminhar pessoa a serviço inexistente no município de residência.",
+    "question": "Qual solução é coerente?",
+    "options": [
+      "Usar a referência regional e manter continuidade na APS",
+      "Negar acesso pelo endereço",
+      "Encaminhar sem registrar nem acompanhar",
+      "Exigir que toda especialidade opere em cada município"
+    ],
+    "answer": 0,
+    "explanation": "A organização regional permite acesso integrado com acompanhamento no território.",
+    "reference": {
+      "title": "Brasil — Decreto nº 7.508, de 28 de junho de 2011",
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2011/decreto/d7508.htm"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "regionalizacao-e-rede-do-sus:f001",
+      "question": "A atenção primária é a única porta de entrada do SUS?",
+      "answer": "Não. O Decreto prevê outras portas conforme necessidade e modalidade de serviço."
+    },
+    {
+      "id": "regionalizacao-e-rede-do-sus:f002",
+      "question": "O que a contrarreferência acrescenta?",
+      "answer": "Permite que resultados e condutas retornem à equipe que acompanha a pessoa, protegendo continuidade."
+    }
+  ],
+  "questions": [
+    {
+      "id": "regionalizacao-e-rede-do-sus:q001",
+      "stem": "Uma unidade de saúde acompanha um paciente que necessita de exame especializado indisponível localmente. Existe referência assistencial pactuada em um município vizinho da mesma Região de Saúde. A equipe quer organizar o acesso sem perder o seguimento e precisa explicar por que o cuidado pode ocorrer em mais de um município.\n\nQual proposta se alinha à regionalização?",
+      "options": [
+        "Negar atendimento por ausência do exame no município",
+        "Usar a referência pactuada e acompanhar a contrarreferência e o retorno",
+        "Transferir definitivamente a responsabilidade após preencher o encaminhamento",
+        "Pressupor que todo atendimento especializado deve ser ofertado em cada município"
+      ],
+      "answer": 1,
+      "explanation": "Referência e contrarreferência organizam acesso e continuidade, permitindo que a APS mantenha acompanhamento e integre resultados e decisões ao plano de cuidado.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Uma unidade de saúde acompanha um paciente que necessita de exame especializado indisponível localmente. Existe referência assistencial pactuada em um município vizinho da mesma Região de Saúde. A equipe quer organizar o acesso sem perder o seguimento e precisa explicar por que o cuidado pode ocorrer em mais de um município.\n\nQual proposta se alinha à regionalização?",
+        "options": [
+          "Negar atendimento por ausência do exame no município",
+          "Usar a referência pactuada e acompanhar a contrarreferência e o retorno",
+          "Transferir definitivamente a responsabilidade após preencher o encaminhamento",
+          "Pressupor que todo atendimento especializado deve ser ofertado em cada município"
+        ],
+        "answer": 1,
+        "why": [
+          "Regionalização busca justamente articular acesso entre municípios da região quando a estrutura do município de residência não reúne todos os pontos de cuidado.",
+          "Referência e contrarreferência organizam acesso e continuidade, permitindo que a APS mantenha acompanhamento e integre resultados e decisões ao plano de cuidado.",
+          "Transferir responsabilidade sem retorno de informações quebra a continuidade, e encaminhar não encerra o vínculo da pessoa com a equipe de referência.",
+          "Uma rede regional organiza recursos e responsabilidades entre gestores; não pressupõe duplicar todos os serviços especializados em todos os municípios participantes."
+        ],
+        "key": "Regionalizar é conectar serviços mantendo responsabilidade pelo percurso da pessoa.",
+        "ref": "Brasil — Decreto nº 7.508, de 28 de junho de 2011",
+        "url": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2011/decreto/d7508.htm",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese própria com leitura textual dirigida do acervo e confronto com referências oficiais. Nenhum enunciado ou imagem do acervo foi importado.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "Brasil — Decreto nº 7.508, de 28 de junho de 2011",
+        "url": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2011/decreto/d7508.htm",
+        "scope": "Regiões de Saúde, portas de entrada, acesso ordenado e articulação interfederativa."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Camilo Ramos — Descentralização e Regionalização do SUS, resumo",
+        "url": "https://drive.google.com/file/d/1Iqjv6q6A4AGeKJe4EIkFOPsflNhiED7Z/view",
+        "scope": "Leitura dirigida a redes, território e regionalização; definições conferidas no texto normativo. Arquivo no grupo “12 - Processos de Descentralização e Regionalização do SUS” da coleção “Medicina Preventiva”; não equivale à leitura integral da pasta.",
+        "driveFileId": "1Iqjv6q6A4AGeKJe4EIkFOPsflNhiED7Z",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}

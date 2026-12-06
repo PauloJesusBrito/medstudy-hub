@@ -1,0 +1,147 @@
+{
+  "schemaVersion": 1,
+  "id": "esclerose-multipla-suspeita-clinica",
+  "legacyIndex": null,
+  "area": "Clínica Médica",
+  "specialty": "Neurologia",
+  "title": "Esclerose múltipla: reconhecimento e avaliação inicial",
+  "subtitle": "Eventos desmielinizantes, critérios e exclusão de diagnósticos alternativos",
+  "summary": [
+    [
+      "Comece pelo padrão de sintomas",
+      "Perda visual dolorosa unilateral, síndrome medular parcial ou sintomas de tronco encefálico podem representar evento desmielinizante. Curso, duração, exame e topografia precisam ser compatíveis. Lesões inespecíficas num laudo não equivalem a esclerose múltipla."
+    ],
+    [
+      "Integre clínica, ressonância e exames selecionados",
+      "A avaliação especializada considera a distribuição e evolução dos eventos, padrões de lesão, líquor e ausência de explicação melhor. Critérios internacionais foram atualizados; não misture versões nem aplique critérios diagnósticos a qualquer achado em ressonância sem contexto clínico."
+    ],
+    [
+      "Distinga surto de piora por outro motivo",
+      "Infecção, calor e distúrbios metabólicos podem agravar temporariamente sintomas antigos, sem provar nova inflamação. Sintoma focal abrupto ou grave exige avaliação proporcional à urgência e seus diferenciais. Tratamento de surto e manejo de longo prazo dependem da confirmação e do contexto especializado."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Comece pelo padrão de sintomas",
+      "html": "<p>Perda visual dolorosa unilateral, síndrome medular parcial ou sintomas de tronco encefálico podem representar evento desmielinizante. Curso, duração, exame e topografia precisam ser compatíveis. Lesões inespecíficas num laudo não equivalem a esclerose múltipla.</p>"
+    },
+    {
+      "title": "Integre clínica, ressonância e exames selecionados",
+      "html": "<p>A avaliação especializada considera a distribuição e evolução dos eventos, padrões de lesão, líquor e ausência de explicação melhor. Critérios internacionais foram atualizados; não misture versões nem aplique critérios diagnósticos a qualquer achado em ressonância sem contexto clínico.</p>"
+    },
+    {
+      "title": "Distinga surto de piora por outro motivo",
+      "html": "<p>Infecção, calor e distúrbios metabólicos podem agravar temporariamente sintomas antigos, sem provar nova inflamação. Sintoma focal abrupto ou grave exige avaliação proporcional à urgência e seus diferenciais. Tratamento de surto e manejo de longo prazo dependem da confirmação e do contexto especializado.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "Ministério da Saúde — PCDT da Esclerose Múltipla",
+      "url": "https://www.gov.br/saude/pt-br/assuntos/pcdt/e/esclerose-multipla/view"
+    },
+    {
+      "title": "Revisões de 2024 dos critérios de McDonald, publicadas em 2025",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40975101/"
+    },
+    {
+      "title": "Estratégia MED — Doenças Desmielinizantes e Encefalites Autoimunes, resumo",
+      "url": "https://drive.google.com/file/d/1jzxe9OpeHeqq0Q9VW-n1shDDPP9b_kTW/view"
+    }
+  ],
+  "case": {
+    "title": "Visão dolorosa e lesões inespecíficas",
+    "presentation": "Paciente com perda visual subaguda tem laudo com pequenas hiperintensidades inespecíficas.",
+    "question": "Qual interpretação?",
+    "options": [
+      "Integrar topografia clínica, imagem apropriada e diferenciais",
+      "Confirmar esclerose múltipla pelo laudo sozinho",
+      "Descartar investigação pela idade",
+      "Iniciar tratamento crônico sem confirmar hipótese"
+    ],
+    "answer": 0,
+    "explanation": "Sintomas e imagem precisam ser interpretados juntos; outra causa pode explicar o evento ou as hiperintensidades.",
+    "reference": {
+      "title": "Ministério da Saúde — PCDT da Esclerose Múltipla",
+      "url": "https://www.gov.br/saude/pt-br/assuntos/pcdt/e/esclerose-multipla/view"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "esclerose-multipla-suspeita-clinica:f001",
+      "question": "Lesões inespecíficas na ressonância estabelecem esclerose múltipla?",
+      "answer": "Não. Diagnóstico exige contexto clínico e critérios aplicados de forma apropriada."
+    },
+    {
+      "id": "esclerose-multipla-suspeita-clinica:f002",
+      "question": "Qual diferença ajuda a pensar em pseudossurto?",
+      "answer": "Piora de sintomas prévios na vigência de calor, infecção ou outro fator, sem necessariamente haver novo evento inflamatório."
+    }
+  ],
+  "questions": [
+    {
+      "id": "esclerose-multipla-suspeita-clinica:q001",
+      "stem": "Uma mulher de 32 anos relata perda visual unilateral dolorosa que progrediu ao longo de dias. Uma ressonância prévia feita por cefaleia já mencionava focos inespecíficos, mas nunca houve avaliação neurológica dirigida. A equipe considera um evento desmielinizante e ainda explora diagnósticos alternativos.\n\nQual abordagem é mais apropriada?",
+      "options": [
+        "Diagnosticar esclerose múltipla pelo laudo prévio",
+        "Caracterizar o evento e integrar exame, imagem e diferenciais na avaliação especializada",
+        "Ignorar a perda visual porque a imagem foi feita por outro motivo",
+        "Escolher tratamento crônico apenas pela idade"
+      ],
+      "answer": 1,
+      "explanation": "O padrão visual pode ser desmielinizante, mas é necessário caracterizar o evento, avaliar achados adicionais e excluir explicações melhores antes de definir o diagnóstico.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Uma mulher de 32 anos relata perda visual unilateral dolorosa que progrediu ao longo de dias. Uma ressonância prévia feita por cefaleia já mencionava focos inespecíficos, mas nunca houve avaliação neurológica dirigida. A equipe considera um evento desmielinizante e ainda explora diagnósticos alternativos.\n\nQual abordagem é mais apropriada?",
+        "options": [
+          "Diagnosticar esclerose múltipla pelo laudo prévio",
+          "Caracterizar o evento e integrar exame, imagem e diferenciais na avaliação especializada",
+          "Ignorar a perda visual porque a imagem foi feita por outro motivo",
+          "Escolher tratamento crônico apenas pela idade"
+        ],
+        "answer": 1,
+        "why": [
+          "Focos inespecíficos não estabelecem o diagnóstico e não devem ser interpretados como lesões típicas sem relação clínica e avaliação por critérios apropriados.",
+          "O padrão visual pode ser desmielinizante, mas é necessário caracterizar o evento, avaliar achados adicionais e excluir explicações melhores antes de definir o diagnóstico.",
+          "A perda visual é uma queixa nova e relevante que merece avaliação própria; a indicação do exame anterior não reduz a necessidade de investigação.",
+          "Idade compatível muda probabilidade, mas não confirma doença nem orienta por si só a escolha de tratamento modificador de longo prazo."
+        ],
+        "key": "Exame de imagem de apoio não substitui a avaliação de um evento clínico típico e seus diferenciais.",
+        "ref": "Ministério da Saúde — PCDT da Esclerose Múltipla",
+        "url": "https://www.gov.br/saude/pt-br/assuntos/pcdt/e/esclerose-multipla/view",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese própria com leitura textual dirigida do acervo e confronto com referências oficiais. Nenhum enunciado ou imagem do acervo foi importado.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "Ministério da Saúde — PCDT da Esclerose Múltipla",
+        "url": "https://www.gov.br/saude/pt-br/assuntos/pcdt/e/esclerose-multipla/view",
+        "scope": "Avaliação diagnóstica e seguimento na rede SUS."
+      },
+      {
+        "title": "Revisões de 2024 dos critérios de McDonald, publicadas em 2025",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/40975101/",
+        "scope": "Atualização internacional dos critérios; aplicação depende do contexto, sem assumir incorporação automática ao SUS."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Estratégia MED — Doenças Desmielinizantes e Encefalites Autoimunes, resumo",
+        "url": "https://drive.google.com/file/d/1jzxe9OpeHeqq0Q9VW-n1shDDPP9b_kTW/view",
+        "scope": "Leitura dirigida à esclerose múltipla, manifestações típicas, surtos e investigação, sem cobrir outras doenças do grupo. Arquivo no grupo “11. Doenças Desmielinizantes e Encefalites Autoimunes” da coleção “Neurologia-Extensivo”; não equivale à leitura integral da pasta.",
+        "driveFileId": "1jzxe9OpeHeqq0Q9VW-n1shDDPP9b_kTW",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}

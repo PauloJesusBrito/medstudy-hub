@@ -1,0 +1,147 @@
+{
+  "schemaVersion": 1,
+  "id": "transtorno-personalidade-borderline",
+  "legacyIndex": null,
+  "area": "Psiquiatria",
+  "specialty": "Transtornos da Personalidade",
+  "title": "Transtorno de personalidade borderline",
+  "subtitle": "Avaliação longitudinal, segurança e tratamento psicológico estruturado",
+  "summary": [
+    [
+      "Um episódio isolado não define personalidade",
+      "Avalie padrão persistente de instabilidade em relações, autoimagem e emoções, com impulsividade e prejuízo. Explore como os sintomas mudam no tempo e em diferentes contextos. Investigue transtornos do humor, traumas, uso de substâncias e outras causas sem rotular alguém apenas por estar em crise."
+    ],
+    [
+      "Na crise, avalie segurança e necessidades imediatas",
+      "Escute sem minimizar e faça avaliação individual de risco de autoagressão, comorbidades e suporte. A gravidade atual e o acesso a seguimento orientam o destino. Planeje passos concretos de segurança e retorno quando indicado; não desconsidere risco pela existência de um diagnóstico prévio."
+    ],
+    [
+      "Psicoterapia estruturada é o núcleo do cuidado",
+      "Combine objetivos e opções com a pessoa, mantendo seguimento. Medicamentos não substituem tratamento psicoterápico dirigido ao transtorno; se usados para sintomas específicos ou comorbidades, devem ter alvo, revisão e avaliação de benefício e risco."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Um episódio isolado não define personalidade",
+      "html": "<p>Avalie padrão persistente de instabilidade em relações, autoimagem e emoções, com impulsividade e prejuízo. Explore como os sintomas mudam no tempo e em diferentes contextos. Investigue transtornos do humor, traumas, uso de substâncias e outras causas sem rotular alguém apenas por estar em crise.</p>"
+    },
+    {
+      "title": "Na crise, avalie segurança e necessidades imediatas",
+      "html": "<p>Escute sem minimizar e faça avaliação individual de risco de autoagressão, comorbidades e suporte. A gravidade atual e o acesso a seguimento orientam o destino. Planeje passos concretos de segurança e retorno quando indicado; não desconsidere risco pela existência de um diagnóstico prévio.</p>"
+    },
+    {
+      "title": "Psicoterapia estruturada é o núcleo do cuidado",
+      "html": "<p>Combine objetivos e opções com a pessoa, mantendo seguimento. Medicamentos não substituem tratamento psicoterápico dirigido ao transtorno; se usados para sintomas específicos ou comorbidades, devem ter alvo, revisão e avaliação de benefício e risco.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "American Psychiatric Association — Diretriz de tratamento do transtorno de personalidade borderline (2024)",
+      "url": "https://doi.org/10.1176/appi.ajp.24181010"
+    },
+    {
+      "title": "NICE CG78 — Reconhecimento e manejo do transtorno borderline",
+      "url": "https://www.nice.org.uk/guidance/cg78/chapter/Recommendations"
+    },
+    {
+      "title": "Estratégia MED — Transtornos de Personalidade, resumo",
+      "url": "https://drive.google.com/file/d/1hdA486pyG1DdTVkHRlcwIWyNrJLzU2_i/view"
+    }
+  ],
+  "case": {
+    "title": "Crise interpessoal na primeira consulta",
+    "presentation": "Pessoa procura atendimento após conflito intenso, com ansiedade e prejuízo atual, mas sem avaliação longitudinal.",
+    "question": "Qual é a prioridade inicial?",
+    "options": [
+      "Avaliar segurança e contexto antes de concluir diagnóstico",
+      "Diagnosticar pela crise isolada",
+      "Minimizar sofrimento",
+      "Prescrever automaticamente vários medicamentos"
+    ],
+    "answer": 0,
+    "explanation": "Uma crise não estabelece padrão de personalidade; primeiro avalie risco e necessidades imediatas.",
+    "reference": {
+      "title": "American Psychiatric Association — Diretriz de tratamento do transtorno de personalidade borderline (2024)",
+      "url": "https://doi.org/10.1176/appi.ajp.24181010"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "transtorno-personalidade-borderline:f001",
+      "question": "Uma crise isolada confirma transtorno de personalidade borderline?",
+      "answer": "Não. O diagnóstico requer padrão longitudinal e avaliação de diferenciais."
+    },
+    {
+      "id": "transtorno-personalidade-borderline:f002",
+      "question": "Qual é a base do tratamento continuado?",
+      "answer": "Psicoterapia estruturada com objetivos e seguimento, além de cuidado para comorbidades e segurança."
+    }
+  ],
+  "questions": [
+    {
+      "id": "transtorno-personalidade-borderline:q001",
+      "stem": "Uma mulher com padrão persistente de instabilidade afetiva e relações intensas já passou por avaliação diagnóstica. Está fora de crise aguda e quer um plano para reduzir prejuízos no trabalho e nos relacionamentos. A equipe considera como oferecer tratamento de longo prazo sem depender de medicações como única estratégia.\n\nQual proposta se alinha às diretrizes?",
+      "options": [
+        "Oferecer psicoterapia estruturada e acompanhar objetivos",
+        "Substituir psicoterapia por medicação múltipla de rotina",
+        "Encerrar acompanhamento se não há crise hoje",
+        "Definir o cuidado exclusivamente pela última discussão familiar"
+      ],
+      "answer": 0,
+      "explanation": "A psicoterapia estruturada é central e permite acompanhar metas funcionais, segurança e comorbidades ao longo do tempo em decisão compartilhada com a pessoa.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Uma mulher com padrão persistente de instabilidade afetiva e relações intensas já passou por avaliação diagnóstica. Está fora de crise aguda e quer um plano para reduzir prejuízos no trabalho e nos relacionamentos. A equipe considera como oferecer tratamento de longo prazo sem depender de medicações como única estratégia.\n\nQual proposta se alinha às diretrizes?",
+        "options": [
+          "Oferecer psicoterapia estruturada e acompanhar objetivos",
+          "Substituir psicoterapia por medicação múltipla de rotina",
+          "Encerrar acompanhamento se não há crise hoje",
+          "Definir o cuidado exclusivamente pela última discussão familiar"
+        ],
+        "answer": 0,
+        "why": [
+          "A psicoterapia estruturada é central e permite acompanhar metas funcionais, segurança e comorbidades ao longo do tempo em decisão compartilhada com a pessoa.",
+          "Medicamentos podem ter indicações delimitadas, mas polifarmácia de rotina não substitui psicoterapia nem resolve isoladamente o padrão longitudinal de funcionamento e sofrimento.",
+          "Estar fora de uma crise permite planejar tratamento continuado e não implica que o prejuízo tenha desaparecido ou que o acompanhamento seja desnecessário.",
+          "Um conflito recente ajuda a contextualizar, mas o plano de longo prazo deve considerar história, risco, preferências e impacto em diferentes áreas da vida."
+        ],
+        "key": "Cuide da pessoa e da trajetória, não só da crise mais recente.",
+        "ref": "American Psychiatric Association — Diretriz de tratamento do transtorno de personalidade borderline (2024)",
+        "url": "https://doi.org/10.1176/appi.ajp.24181010",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese própria com leitura textual dirigida do acervo e confronto com referências oficiais. Nenhum enunciado ou imagem do acervo foi importado.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "American Psychiatric Association — Diretriz de tratamento do transtorno de personalidade borderline (2024)",
+        "url": "https://doi.org/10.1176/appi.ajp.24181010",
+        "scope": "Avaliação, psicoterapia, uso limitado e dirigido de medicamentos."
+      },
+      {
+        "title": "NICE CG78 — Reconhecimento e manejo do transtorno borderline",
+        "url": "https://www.nice.org.uk/guidance/cg78/chapter/Recommendations",
+        "scope": "Avaliação clínica, manejo de crise e planejamento terapêutico."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Estratégia MED — Transtornos de Personalidade, resumo",
+        "url": "https://drive.google.com/file/d/1hdA486pyG1DdTVkHRlcwIWyNrJLzU2_i/view",
+        "scope": "Leitura dirigida à seção de borderline, padrões longitudinais e diferenciação; opções de manejo confrontadas com diretrizes oficiais. Arquivo no grupo “07. Transtornos de Personalidade” da coleção “Psiquiatria - Extensivo”; não equivale à leitura integral da pasta.",
+        "driveFileId": "1hdA486pyG1DdTVkHRlcwIWyNrJLzU2_i",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}
