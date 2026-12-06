@@ -1,0 +1,138 @@
+{
+  "schemaVersion": 1,
+  "id": "dispepsia-na-pratica",
+  "legacyIndex": null,
+  "area": "Clínica Médica",
+  "specialty": "Gastroenterologia",
+  "title": "Dispepsia: investigação inicial e dispepsia funcional",
+  "subtitle": "Sintomas epigástricos, decisão de investigar e acompanhamento",
+  "summary": [
+    [
+      "Identifique o sintoma que predomina",
+      "Dor ou queimação epigástrica, plenitude depois de comer e saciedade precoce caracterizam a apresentação dispéptica. Regurgitação predominante, dor biliar típica ou vômito persistente sugerem trajetórias próprias; pergunte por anti-inflamatórios e outros medicamentos."
+    ],
+    [
+      "Decida pela combinação de risco, idade e evolução",
+      "Perda de peso, sangramento, anemia, vômitos persistentes ou disfagia exigem avaliação individualizada. Diretrizes e serviços usam limites etários e fluxos diferentes para endoscopia; não aplique um corte estrangeiro de forma automática. No adulto jovem de menor risco, testar H. pylori e tratar se positivo é uma estratégia comum."
+    ],
+    [
+      "Reavalie resposta e novos sinais",
+      "Depois de avaliação apropriada sem causa estrutural que explique os sintomas, considere dispepsia funcional. Discuta objetivos realistas, impacto alimentar e opções de manejo selecionadas; evite repetir exames pouco úteis quando o padrão permanece estável, mas reavalie piora ou sinais novos."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Identifique o sintoma que predomina",
+      "html": "<p>Dor ou queimação epigástrica, plenitude depois de comer e saciedade precoce caracterizam a apresentação dispéptica. Regurgitação predominante, dor biliar típica ou vômito persistente sugerem trajetórias próprias; pergunte por anti-inflamatórios e outros medicamentos.</p>"
+    },
+    {
+      "title": "Decida pela combinação de risco, idade e evolução",
+      "html": "<p>Perda de peso, sangramento, anemia, vômitos persistentes ou disfagia exigem avaliação individualizada. Diretrizes e serviços usam limites etários e fluxos diferentes para endoscopia; não aplique um corte estrangeiro de forma automática. No adulto jovem de menor risco, testar H. pylori e tratar se positivo é uma estratégia comum.</p>"
+    },
+    {
+      "title": "Reavalie resposta e novos sinais",
+      "html": "<p>Depois de avaliação apropriada sem causa estrutural que explique os sintomas, considere dispepsia funcional. Discuta objetivos realistas, impacto alimentar e opções de manejo selecionadas; evite repetir exames pouco úteis quando o padrão permanece estável, mas reavalie piora ou sinais novos.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "ACG e CAG — Diretriz de manejo da dispepsia",
+      "url": "https://gi.org/guideline/management-of-dyspepsia/"
+    },
+    {
+      "title": "Élio Castro — Gastrites, gastroparesia e dispepsia funcional, resumo",
+      "url": "https://drive.google.com/file/d/1gFcNvVkqMDgqVlEtX4OmoG5FKB3IqcpY/view"
+    }
+  ],
+  "case": {
+    "title": "Plenitude e saciedade precoce",
+    "presentation": "Uma pessoa relata desconforto epigástrico e saciedade logo no início das refeições, sem regurgitação predominante.",
+    "question": "Qual síndrome descreve melhor a apresentação?",
+    "options": [
+      "Dispepsia",
+      "Hematêmese",
+      "Disfagia esofágica obrigatória",
+      "Cólica renal"
+    ],
+    "answer": 0,
+    "explanation": "Plenitude e saciedade precoce podem compor um quadro de dispepsia, sem determinar por si só a causa.",
+    "reference": {
+      "title": "ACG e CAG — Diretriz de manejo da dispepsia",
+      "url": "https://gi.org/guideline/management-of-dyspepsia/"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "dispepsia-na-pratica:f001",
+      "question": "A dispepsia é sempre refluxo?",
+      "answer": "Não. Localização, relação com refeições e sintomas acompanhantes ajudam a separar os quadros."
+    },
+    {
+      "id": "dispepsia-na-pratica:f002",
+      "question": "Pode concluir dispepsia funcional apenas pela idade jovem?",
+      "answer": "Não. Depende de avaliação adequada, contexto e ausência de explicação orgânica quando investigada."
+    }
+  ],
+  "questions": [
+    {
+      "id": "dispepsia-na-pratica:q001",
+      "stem": "Um homem de 30 anos tem plenitude após refeições e dor epigástrica intermitente, sem disfagia, sangramento, emagrecimento ou antecedentes familiares relevantes. O exame físico não mostra sinais de gravidade, e a unidade tem acesso a teste não invasivo de infecção ativa por H. pylori.\n\nQual estratégia inicial é defensável?",
+      "options": [
+        "Endoscopia urgente para todos esses casos",
+        "Considerar teste para H. pylori e tratar se positivo, com seguimento",
+        "Confirmar refluxo apenas pela presença de desconforto",
+        "Dispensar retorno mesmo em caso de piora"
+      ],
+      "answer": 1,
+      "explanation": "Teste e tratamento de H. pylori podem ser adequados no cenário de menor risco, com reavaliação da evolução e dos critérios para investigação adicional.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Um homem de 30 anos tem plenitude após refeições e dor epigástrica intermitente, sem disfagia, sangramento, emagrecimento ou antecedentes familiares relevantes. O exame físico não mostra sinais de gravidade, e a unidade tem acesso a teste não invasivo de infecção ativa por H. pylori.\n\nQual estratégia inicial é defensável?",
+        "options": [
+          "Endoscopia urgente para todos esses casos",
+          "Considerar teste para H. pylori e tratar se positivo, com seguimento",
+          "Confirmar refluxo apenas pela presença de desconforto",
+          "Dispensar retorno mesmo em caso de piora"
+        ],
+        "answer": 1,
+        "why": [
+          "Endoscopia imediata não é universal em uma pessoa jovem sem sinais de alarme ou risco aumentado, embora possa ser indicada se o cenário mudar.",
+          "Teste e tratamento de H. pylori podem ser adequados no cenário de menor risco, com reavaliação da evolução e dos critérios para investigação adicional.",
+          "Desconforto epigástrico com plenitude não confirma refluxo, pois o padrão apresentado é mais dispéptico e exige interpretação clínica de acordo com os sintomas.",
+          "O seguimento permite identificar falta de resposta ou sinais de alarme novos, que justificam revisar a estratégia e a indicação de exames."
+        ],
+        "key": "Investigue pelo risco e pelo padrão dos sintomas, não por um rótulo automático.",
+        "ref": "ACG e CAG — Diretriz de manejo da dispepsia",
+        "url": "https://gi.org/guideline/management-of-dyspepsia/",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese própria com leitura textual dirigida do acervo e confronto com referências oficiais. Nenhum enunciado ou imagem do acervo foi importado.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "ACG e CAG — Diretriz de manejo da dispepsia",
+        "url": "https://gi.org/guideline/management-of-dyspepsia/",
+        "scope": "Avaliação inicial, seleção de endoscopia e teste de H. pylori."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Élio Castro — Gastrites, gastroparesia e dispepsia funcional, resumo",
+        "url": "https://drive.google.com/file/d/1gFcNvVkqMDgqVlEtX4OmoG5FKB3IqcpY/view",
+        "scope": "Leitura da seção de dispepsia e dos diferenciais com doença gástrica; não cobre a totalidade do material. Arquivo no grupo “6. Anatomofisiologia Gástrica Gastrites Gastroparesia e Dispepsia Funcional” da coleção “Gastroenterologia - Extensivo”; não equivale à leitura integral da pasta.",
+        "driveFileId": "1gFcNvVkqMDgqVlEtX4OmoG5FKB3IqcpY",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}

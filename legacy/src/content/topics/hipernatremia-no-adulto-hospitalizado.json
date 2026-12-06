@@ -1,0 +1,147 @@
+{
+  "schemaVersion": 1,
+  "id": "hipernatremia-no-adulto-hospitalizado",
+  "legacyIndex": null,
+  "area": "Medicina Intensiva",
+  "specialty": "Distúrbios Hidroeletrolíticos",
+  "title": "Hipernatremia no adulto hospitalizado",
+  "subtitle": "Volume circulante, balanço de água e monitorização seriada",
+  "summary": [
+    [
+      "Entenda concentração e volume como perguntas distintas",
+      "Sódio elevado geralmente representa água insuficiente em relação ao sódio corporal, mas o volume circulante pode estar reduzido, preservado ou elevado. Revise acesso à água, perdas digestivas, diurese, osmolaridade urinária e administração de soluções. Déficit de água e perdas em curso precisam ser reavaliados."
+    ],
+    [
+      "Estabilize perfusão quando houver choque",
+      "Em hipovolemia com instabilidade, a prioridade inicial é recuperar perfusão e tratar a causa. Reposição de água livre e manejo do distúrbio seguem depois ou em paralelo conforme supervisão e contexto. Na poliúria com urina muito diluída, considere deficiência ou resistência à vasopressina, sem concluir mecanismo por um valor isolado."
+    ],
+    [
+      "Escolha a correção com dados seriados",
+      "Cronologia, magnitude, sintomas, estado volêmico e função renal orientam estratégia. A evidência observacional em adultos não define um ritmo universal; não extrapole dados de uma causa para outra. Monitore sódio, balanço, diurese e estado neurológico e ajuste o plano pela evolução."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Entenda concentração e volume como perguntas distintas",
+      "html": "<p>Sódio elevado geralmente representa água insuficiente em relação ao sódio corporal, mas o volume circulante pode estar reduzido, preservado ou elevado. Revise acesso à água, perdas digestivas, diurese, osmolaridade urinária e administração de soluções. Déficit de água e perdas em curso precisam ser reavaliados.</p>"
+    },
+    {
+      "title": "Estabilize perfusão quando houver choque",
+      "html": "<p>Em hipovolemia com instabilidade, a prioridade inicial é recuperar perfusão e tratar a causa. Reposição de água livre e manejo do distúrbio seguem depois ou em paralelo conforme supervisão e contexto. Na poliúria com urina muito diluída, considere deficiência ou resistência à vasopressina, sem concluir mecanismo por um valor isolado.</p>"
+    },
+    {
+      "title": "Escolha a correção com dados seriados",
+      "html": "<p>Cronologia, magnitude, sintomas, estado volêmico e função renal orientam estratégia. A evidência observacional em adultos não define um ritmo universal; não extrapole dados de uma causa para outra. Monitore sódio, balanço, diurese e estado neurológico e ajuste o plano pela evolução.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "Society for Endocrinology — Deficiência de vasopressina no hospital",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6013691/"
+    },
+    {
+      "title": "Feigin e colaboradores — Coorte de correção da hipernatremia grave (2023)",
+      "url": "https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2809955"
+    },
+    {
+      "title": "Estratégia MED — Distúrbios do Sódio: Disnatremias, resumo",
+      "url": "https://drive.google.com/file/d/1ynfx9MPasRefZp7EmAoDHgEcdBu7v7Jw/view"
+    }
+  ],
+  "case": {
+    "title": "Perdas e hipoperfusão",
+    "presentation": "Paciente com perdas digestivas apresenta sódio alto e sinais de choque hipovolêmico.",
+    "question": "Qual é a prioridade inicial?",
+    "options": [
+      "Recuperar perfusão e tratar a causa com monitorização",
+      "Corrigir o número antes da perfusão",
+      "Ignorar hipernatremia após estabilização",
+      "Administrar esquema fixo sem controlar sódio"
+    ],
+    "answer": 0,
+    "explanation": "Hipernatremia não exclui choque; a restauração da perfusão tem prioridade inicial.",
+    "reference": {
+      "title": "Society for Endocrinology — Deficiência de vasopressina no hospital",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6013691/"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "hipernatremia-no-adulto-hospitalizado:f001",
+      "question": "Hipernatremia sempre indica excesso de volume?",
+      "answer": "Não. Frequentemente resulta de déficit hídrico relativo e pode ocorrer em hipovolemia."
+    },
+    {
+      "id": "hipernatremia-no-adulto-hospitalizado:f002",
+      "question": "Por que acompanhar sódio de forma seriada?",
+      "answer": "A resposta depende de perdas, fluidos, função renal e cronologia, e pode exigir ajuste da estratégia."
+    }
+  ],
+  "questions": [
+    {
+      "id": "hipernatremia-no-adulto-hospitalizado:q001",
+      "stem": "Uma pessoa hospitalizada evolui com diarreia abundante, incapacidade de beber e sódio de 160 mmol/L. No exame está confusa, com pressão muito baixa, extremidades frias e enchimento capilar prolongado. A equipe está definindo como abordar a hipernatremia e a alteração de perfusão nos primeiros minutos.\n\nQual é a prioridade inicial mais apropriada?",
+      "options": [
+        "Priorizar recuperação da perfusão e planejar correção hídrica monitorizada",
+        "Aguardar normalização do sódio para tratar a hipoperfusão",
+        "Dar água por via oral como única medida apesar da confusão",
+        "Aplicar o mesmo ritmo de correção em toda hipernatremia"
+      ],
+      "answer": 0,
+      "explanation": "A hipoperfusão exige estabilização inicial e tratamento da causa, enquanto a reposição hídrica subsequente é ajustada com dados clínicos e laboratoriais seriados.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Uma pessoa hospitalizada evolui com diarreia abundante, incapacidade de beber e sódio de 160 mmol/L. No exame está confusa, com pressão muito baixa, extremidades frias e enchimento capilar prolongado. A equipe está definindo como abordar a hipernatremia e a alteração de perfusão nos primeiros minutos.\n\nQual é a prioridade inicial mais apropriada?",
+        "options": [
+          "Priorizar recuperação da perfusão e planejar correção hídrica monitorizada",
+          "Aguardar normalização do sódio para tratar a hipoperfusão",
+          "Dar água por via oral como única medida apesar da confusão",
+          "Aplicar o mesmo ritmo de correção em toda hipernatremia"
+        ],
+        "answer": 0,
+        "why": [
+          "A hipoperfusão exige estabilização inicial e tratamento da causa, enquanto a reposição hídrica subsequente é ajustada com dados clínicos e laboratoriais seriados.",
+          "Esperar normalização do sódio para tratar choque expõe a deterioração orgânica, e a necessidade de recuperar circulação não depende desse limiar.",
+          "Confusão e sinais de choque não permitem depender de ingestão oral isolada, que é inadequada para atender as necessidades imediatas nesse cenário.",
+          "O ritmo deve considerar temporalidade, causa, volume e monitorização; uma regra única não é sustentada para adultos com apresentações e riscos diferentes."
+        ],
+        "key": "Só o valor do sódio não substitui a avaliação da perfusão e das perdas em curso.",
+        "ref": "Society for Endocrinology — Deficiência de vasopressina no hospital",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6013691/",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese própria com leitura textual dirigida do acervo e confronto com referências oficiais. Nenhum enunciado ou imagem do acervo foi importado.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "Society for Endocrinology — Deficiência de vasopressina no hospital",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6013691/",
+        "scope": "Orientação específica para hipernatremia e hipovolemia em diabetes insipidus central."
+      },
+      {
+        "title": "Feigin e colaboradores — Coorte de correção da hipernatremia grave (2023)",
+        "url": "https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2809955",
+        "scope": "Dados observacionais em adultos hospitalizados; não constitui ritmo universal de correção."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Estratégia MED — Distúrbios do Sódio: Disnatremias, resumo",
+        "url": "https://drive.google.com/file/d/1ynfx9MPasRefZp7EmAoDHgEcdBu7v7Jw/view",
+        "scope": "Leitura da seção de hipernatremia: perda de água, classificação volêmica e interpretação de diurese. Arquivo no grupo “7 Distúrbios do Sódio - Disnatremias” da coleção “Nefrologia - Extensivo 9”; não equivale à leitura integral da pasta.",
+        "driveFileId": "1ynfx9MPasRefZp7EmAoDHgEcdBu7v7Jw",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}

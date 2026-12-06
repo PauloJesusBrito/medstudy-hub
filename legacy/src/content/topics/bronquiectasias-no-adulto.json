@@ -1,0 +1,138 @@
+{
+  "schemaVersion": 1,
+  "id": "bronquiectasias-no-adulto",
+  "legacyIndex": null,
+  "area": "Clínica Médica",
+  "specialty": "Pneumologia",
+  "title": "Bronquiectasias no adulto",
+  "subtitle": "Confirmar na tomografia, investigar causas e prevenir exacerbações",
+  "summary": [
+    [
+      "Pense no diagnóstico diante de tosse produtiva persistente",
+      "Escarro habitual, infecções recorrentes e hemoptise podem justificar investigação. A tomografia de tórax demonstra alterações brônquicas características na situação clínica adequada. Diferencie achado radiológico isolado de síndrome clínica que precisa de seguimento."
+    ],
+    [
+      "Não encerre a avaliação na imagem",
+      "Investigue causa, infecções prévias, imunodeficiência e fatores adicionais em conjunto com a equipe. Cultura de escarro, função pulmonar e revisão da frequência de exacerbações ajudam a caracterizar risco. Hemoptise relevante, queda da oxigenação ou sinais sistêmicos exigem avaliação proporcional à gravidade."
+    ],
+    [
+      "Desobstrução e seguimento são parte do tratamento",
+      "Técnicas de desobstrução de vias aéreas individualizadas e orientadas por profissional são centrais em quem produz escarro. Antibióticos e prevenção de exacerbações dependem de gravidade, cultura, frequência, segurança e critérios especializados. Não use corticoide inalatório de rotina sem uma indicação própria, como asma associada."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Pense no diagnóstico diante de tosse produtiva persistente",
+      "html": "<p>Escarro habitual, infecções recorrentes e hemoptise podem justificar investigação. A tomografia de tórax demonstra alterações brônquicas características na situação clínica adequada. Diferencie achado radiológico isolado de síndrome clínica que precisa de seguimento.</p>"
+    },
+    {
+      "title": "Não encerre a avaliação na imagem",
+      "html": "<p>Investigue causa, infecções prévias, imunodeficiência e fatores adicionais em conjunto com a equipe. Cultura de escarro, função pulmonar e revisão da frequência de exacerbações ajudam a caracterizar risco. Hemoptise relevante, queda da oxigenação ou sinais sistêmicos exigem avaliação proporcional à gravidade.</p>"
+    },
+    {
+      "title": "Desobstrução e seguimento são parte do tratamento",
+      "html": "<p>Técnicas de desobstrução de vias aéreas individualizadas e orientadas por profissional são centrais em quem produz escarro. Antibióticos e prevenção de exacerbações dependem de gravidade, cultura, frequência, segurança e critérios especializados. Não use corticoide inalatório de rotina sem uma indicação própria, como asma associada.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "European Respiratory Society — Manejo das bronquiectasias no adulto (2025)",
+      "url": "https://doi.org/10.1183/13993003.01126-2025"
+    },
+    {
+      "title": "Estratégia MED — Interstício, Bronquiectasias, Hipertensão Pulmonar e Pneumotórax, resumo",
+      "url": "https://drive.google.com/file/d/1pXg7bUgwIGRfs7g21f14IFMnv0SMKFuP/view"
+    }
+  ],
+  "case": {
+    "title": "Tosse produtiva e infecções repetidas",
+    "presentation": "Paciente tem tosse produtiva crônica e duas exacerbações, com tomografia compatível.",
+    "question": "Qual cuidado contínuo tem papel central?",
+    "options": [
+      "Técnicas de desobstrução individualizadas e avaliação da causa",
+      "Antibiótico indefinido para todo caso",
+      "Apenas observar a imagem",
+      "Corticoide inalatório obrigatório"
+    ],
+    "answer": 0,
+    "explanation": "O cuidado clínico inclui remoção de secreções e avaliação etiológica e microbiológica conforme contexto.",
+    "reference": {
+      "title": "European Respiratory Society — Manejo das bronquiectasias no adulto (2025)",
+      "url": "https://doi.org/10.1183/13993003.01126-2025"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "bronquiectasias-no-adulto:f001",
+      "question": "Radiografia normal exclui bronquiectasia?",
+      "answer": "Não. Tomografia é necessária quando a investigação clínica indica."
+    },
+    {
+      "id": "bronquiectasias-no-adulto:f002",
+      "question": "Corticoide inalatório é rotina em todas as bronquiectasias?",
+      "answer": "Não. Pode ser indicado por uma condição coexistente, mas não automaticamente pelo rótulo."
+    }
+  ],
+  "questions": [
+    {
+      "id": "bronquiectasias-no-adulto:q001",
+      "stem": "Uma mulher de 57 anos apresenta tosse produtiva diária e infecções respiratórias recorrentes. A tomografia mostra bronquiectasias compatíveis, e a avaliação não demonstrou asma. Ela está estável no ambulatório e pergunta como reduzir o impacto das secreções e evitar pioras enquanto completa a investigação etiológica.\n\nQual medida deve compor o plano?",
+      "options": [
+        "Prescrever corticoide inalatório universalmente",
+        "Oferecer técnicas de desobstrução individualizadas e planejar seguimento",
+        "Ignorar cultura e recorrências se a imagem já confirmou",
+        "Dar antibiótico contínuo a toda paciente"
+      ],
+      "answer": 1,
+      "explanation": "Técnicas orientadas de desobstrução e acompanhamento do padrão de exacerbações integram o tratamento e podem ajudar no controle do escarro e dos sintomas.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Uma mulher de 57 anos apresenta tosse produtiva diária e infecções respiratórias recorrentes. A tomografia mostra bronquiectasias compatíveis, e a avaliação não demonstrou asma. Ela está estável no ambulatório e pergunta como reduzir o impacto das secreções e evitar pioras enquanto completa a investigação etiológica.\n\nQual medida deve compor o plano?",
+        "options": [
+          "Prescrever corticoide inalatório universalmente",
+          "Oferecer técnicas de desobstrução individualizadas e planejar seguimento",
+          "Ignorar cultura e recorrências se a imagem já confirmou",
+          "Dar antibiótico contínuo a toda paciente"
+        ],
+        "answer": 1,
+        "why": [
+          "Corticoide inalatório não é indicado automaticamente; a decisão depende de condição associada ou outra indicação clínica demonstrada na avaliação individual.",
+          "Técnicas orientadas de desobstrução e acompanhamento do padrão de exacerbações integram o tratamento e podem ajudar no controle do escarro e dos sintomas.",
+          "Culturas e história de exacerbações ajudam a estimar risco e orientar intervenções, mesmo com diagnóstico radiológico já compatível com a apresentação clínica.",
+          "Antibiótico contínuo é estratégia selecionada para contextos de risco e exige avaliar critérios, microorganismos, segurança, benefícios e acompanhamento do tratamento."
+        ],
+        "key": "A imagem confirma o padrão; o manejo depende de sintomas, causa, secreções e exacerbações.",
+        "ref": "European Respiratory Society — Manejo das bronquiectasias no adulto (2025)",
+        "url": "https://doi.org/10.1183/13993003.01126-2025",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese própria com leitura textual dirigida do acervo e confronto com referências oficiais. Nenhum enunciado ou imagem do acervo foi importado.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "European Respiratory Society — Manejo das bronquiectasias no adulto (2025)",
+        "url": "https://doi.org/10.1183/13993003.01126-2025",
+        "scope": "Diagnóstico, investigação de causas, higiene brônquica e manejo de exacerbações."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Estratégia MED — Interstício, Bronquiectasias, Hipertensão Pulmonar e Pneumotórax, resumo",
+        "url": "https://drive.google.com/file/d/1pXg7bUgwIGRfs7g21f14IFMnv0SMKFuP/view",
+        "scope": "Leitura adicional da seção de bronquiectasias. O mesmo arquivo já foi lido parcialmente para pneumotórax; não é um novo arquivo consultado. Arquivo no grupo “7. Miscelânea (Interstício Bronquiectasias Hipertensão Pulmonar e Pneumotórax)” da coleção “Pneumologia-extensivo”; não equivale à leitura integral da pasta.",
+        "driveFileId": "1pXg7bUgwIGRfs7g21f14IFMnv0SMKFuP",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}

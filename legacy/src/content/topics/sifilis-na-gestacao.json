@@ -1,0 +1,147 @@
+{
+  "schemaVersion": 1,
+  "id": "sifilis-na-gestacao",
+  "legacyIndex": null,
+  "area": "Ginecologia e Obstetrícia",
+  "specialty": "Obstetrícia",
+  "title": "Sífilis na gestação",
+  "subtitle": "Diagnóstico oportuno, prevenção da transmissão vertical e registro",
+  "summary": [
+    [
+      "Teste cedo e não perca oportunidade de cuidado",
+      "O pré-natal inclui testagem e retestagem conforme o calendário do Ministério da Saúde, e a rede também testa em situações obstétricas indicadas. Teste treponêmico e não treponêmico têm papéis diferentes. Registre resultados, títulos e histórico confiável de tratamento prévio para interpretar o conjunto."
+    ],
+    [
+      "Gestação muda a tolerância à espera",
+      "Na gestante com teste reagente sem documentação de tratamento adequado, o protocolo brasileiro orienta tratamento imediato conforme avaliação, sem atrasar por aguardar o segundo teste quando indicado. Penicilina benzatina é a opção comprovada para prevenção da transmissão vertical, com esquema por estágio e acompanhamento pela equipe. Se houver alergia confirmada, organize manejo especializado, sem substituir por esquema não equivalente."
+    ],
+    [
+      "A prevenção depende também de seguimento",
+      "Registre datas, esquema completado, resultados e ações de acompanhamento para evitar perda de informação até o parto. Use testes não treponêmicos para seguimento conforme calendário, dê orientações sobre reinfecção e avalie parcerias pelo protocolo. A equipe neonatal usa os dados maternos e do recém-nascido para definir o atendimento da criança exposta."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Teste cedo e não perca oportunidade de cuidado",
+      "html": "<p>O pré-natal inclui testagem e retestagem conforme o calendário do Ministério da Saúde, e a rede também testa em situações obstétricas indicadas. Teste treponêmico e não treponêmico têm papéis diferentes. Registre resultados, títulos e histórico confiável de tratamento prévio para interpretar o conjunto.</p>"
+    },
+    {
+      "title": "Gestação muda a tolerância à espera",
+      "html": "<p>Na gestante com teste reagente sem documentação de tratamento adequado, o protocolo brasileiro orienta tratamento imediato conforme avaliação, sem atrasar por aguardar o segundo teste quando indicado. Penicilina benzatina é a opção comprovada para prevenção da transmissão vertical, com esquema por estágio e acompanhamento pela equipe. Se houver alergia confirmada, organize manejo especializado, sem substituir por esquema não equivalente.</p>"
+    },
+    {
+      "title": "A prevenção depende também de seguimento",
+      "html": "<p>Registre datas, esquema completado, resultados e ações de acompanhamento para evitar perda de informação até o parto. Use testes não treponêmicos para seguimento conforme calendário, dê orientações sobre reinfecção e avalie parcerias pelo protocolo. A equipe neonatal usa os dados maternos e do recém-nascido para definir o atendimento da criança exposta.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "Ministério da Saúde — PCDT para Prevenção da Transmissão Vertical do HIV, Sífilis e Hepatites Virais",
+      "url": "https://www.gov.br/saude/pt-br/assuntos/pcdt/p/prevencao-da-transmissao-vertical-do-hiv-sifilis-e-hepatites-virais/view"
+    },
+    {
+      "title": "Ministério da Saúde — Sífilis em gestantes",
+      "url": "https://www.gov.br/saude/pt-br/assuntos/saude-de-a-z/s/sifilis/gestantes/gestantes/"
+    },
+    {
+      "title": "Natália Carvalho e Helena Schetinger — Sífilis na Gestação e Sífilis Congênita, resumo",
+      "url": "https://drive.google.com/file/d/101TvZHol4I6SOQs_uRyVX7NJjE62pXnO/view"
+    }
+  ],
+  "case": {
+    "title": "Primeiro teste reagente sem documentação",
+    "presentation": "Na primeira consulta pré-natal, gestante tem teste rápido reagente e não relata tratamento prévio.",
+    "question": "Qual ação previne atrasos?",
+    "options": [
+      "Iniciar fluxo e tratamento oportuno conforme protocolo brasileiro",
+      "Aguardar o parto para repetir",
+      "Adiar sempre até dois testes de laboratórios diferentes",
+      "Acompanhar só sintomas"
+    ],
+    "answer": 0,
+    "explanation": "Na gestação, o protocolo prioriza tratamento oportuno e investigação complementar em paralelo.",
+    "reference": {
+      "title": "Ministério da Saúde — PCDT para Prevenção da Transmissão Vertical do HIV, Sífilis e Hepatites Virais",
+      "url": "https://www.gov.br/saude/pt-br/assuntos/pcdt/p/prevencao-da-transmissao-vertical-do-hiv-sifilis-e-hepatites-virais/view"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "sifilis-na-gestacao:f001",
+      "question": "Um teste treponêmico reagente sempre diferencia infecção antiga de ativa?",
+      "answer": "Não. Histórico de tratamento e testes não treponêmicos ajudam a interpretar o quadro."
+    },
+    {
+      "id": "sifilis-na-gestacao:f002",
+      "question": "Por que registrar as datas e o esquema materno?",
+      "answer": "A documentação orienta o seguimento, a avaliação de reinfecção e o atendimento da criança exposta."
+    }
+  ],
+  "questions": [
+    {
+      "id": "sifilis-na-gestacao:q001",
+      "stem": "Durante a primeira consulta de pré-natal, uma gestante tem teste rápido para sífilis reagente. Nega tratamento prévio e não há documentação de esquema adequado. O serviço pode colher teste não treponêmico, mas o resultado não fica pronto no dia, e a paciente tem dificuldade para retornar rapidamente.\n\nQual abordagem se alinha ao protocolo brasileiro?",
+      "options": [
+        "Aguardar o segundo resultado antes de iniciar qualquer cuidado",
+        "Organizar tratamento oportuno e colher exames de seguimento sem atraso indevido",
+        "Considerar que ausência de sintomas exclui sífilis",
+        "Adiar o tratamento para depois do parto"
+      ],
+      "answer": 1,
+      "explanation": "Teste reagente sem tratamento documentado exige ação oportuna conforme o protocolo, com investigação complementar, registro e seguimento clínico e laboratorial.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Durante a primeira consulta de pré-natal, uma gestante tem teste rápido para sífilis reagente. Nega tratamento prévio e não há documentação de esquema adequado. O serviço pode colher teste não treponêmico, mas o resultado não fica pronto no dia, e a paciente tem dificuldade para retornar rapidamente.\n\nQual abordagem se alinha ao protocolo brasileiro?",
+        "options": [
+          "Aguardar o segundo resultado antes de iniciar qualquer cuidado",
+          "Organizar tratamento oportuno e colher exames de seguimento sem atraso indevido",
+          "Considerar que ausência de sintomas exclui sífilis",
+          "Adiar o tratamento para depois do parto"
+        ],
+        "answer": 1,
+        "why": [
+          "Na gestação, o atraso favorece transmissão vertical; o protocolo prevê tratar oportunamente nessa situação e organizar os testes complementares sem postergar o cuidado.",
+          "Teste reagente sem tratamento documentado exige ação oportuna conforme o protocolo, com investigação complementar, registro e seguimento clínico e laboratorial.",
+          "Gestantes podem ter sífilis assintomática; ausência de lesões ou sintomas não anula o teste nem dispensa avaliação e conduta conforme o protocolo.",
+          "Tratar somente depois do parto perde a oportunidade de prevenir transmissão vertical e complicações, ainda que o atendimento neonatal também seja necessário."
+        ],
+        "key": "Na gestação, prevenção depende de testagem, tratamento oportuno e documentação.",
+        "ref": "Ministério da Saúde — PCDT para Prevenção da Transmissão Vertical do HIV, Sífilis e Hepatites Virais",
+        "url": "https://www.gov.br/saude/pt-br/assuntos/pcdt/p/prevencao-da-transmissao-vertical-do-hiv-sifilis-e-hepatites-virais/view",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese própria com leitura textual dirigida do acervo e confronto com referências oficiais. Nenhum enunciado ou imagem do acervo foi importado.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "Ministério da Saúde — PCDT para Prevenção da Transmissão Vertical do HIV, Sífilis e Hepatites Virais",
+        "url": "https://www.gov.br/saude/pt-br/assuntos/pcdt/p/prevencao-da-transmissao-vertical-do-hiv-sifilis-e-hepatites-virais/view",
+        "scope": "Testagem no pré-natal, tratamento da gestante, acompanhamento e fluxo da criança exposta."
+      },
+      {
+        "title": "Ministério da Saúde — Sífilis em gestantes",
+        "url": "https://www.gov.br/saude/pt-br/assuntos/saude-de-a-z/s/sifilis/gestantes/gestantes/",
+        "scope": "Diagnóstico e tratamento oportuno no SUS."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Natália Carvalho e Helena Schetinger — Sífilis na Gestação e Sífilis Congênita, resumo",
+        "url": "https://drive.google.com/file/d/101TvZHol4I6SOQs_uRyVX7NJjE62pXnO/view",
+        "scope": "Leitura dirigida à testagem na gestação, tratamento materno e prevenção; não é síntese integral do seguimento neonatal. Arquivo no grupo “08. Sífilis na Gestação e Sífilis Congênitas” da coleção “Obstetrícia - Extensivo 25 (1)”; não equivale à leitura integral da pasta.",
+        "driveFileId": "101TvZHol4I6SOQs_uRyVX7NJjE62pXnO",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}
