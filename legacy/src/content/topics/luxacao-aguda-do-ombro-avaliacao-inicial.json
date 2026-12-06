@@ -1,0 +1,147 @@
+{
+  "schemaVersion": 1,
+  "id": "luxacao-aguda-do-ombro-avaliacao-inicial",
+  "legacyIndex": null,
+  "area": "Cirurgia",
+  "specialty": "Ortopedia e Traumatologia",
+  "title": "Luxação aguda do ombro: avaliação inicial",
+  "subtitle": "Exame neurovascular, imagem e reavaliação depois da redução",
+  "summary": [
+    [
+      "Examine e documente antes de intervir quando possível",
+      "Dor e deformidade após trauma levantam suspeita de luxação; algumas lesões não produzem deformidade evidente. Registre perfusão, pulsos, sensibilidade e função motora, incluindo a distribuição do nervo axilar. Um déficit inicial deve ser documentado e comunicado antes e depois de uma intervenção."
+    ],
+    [
+      "Use imagem segundo o contexto e os sinais de urgência",
+      "Radiografia é o exame inicial habitual para confirmar alinhamento e buscar fraturas associadas. Projeções apropriadas ajudam a evitar lesões despercebidas. Sinais de comprometimento vascular ou neurológico demandam avaliação presencial e tratamento urgente por equipe habilitada; não substitua esse fluxo por instruções de manobra fora do serviço."
+    ],
+    [
+      "Reavalie alinhamento, perfusão e sintomas após o tratamento",
+      "Alívio da dor não prova que não houve lesão associada. Repita o exame neurovascular e confirme o alinhamento conforme o protocolo. Déficit novo ou persistente muda o encaminhamento; combine proteção, seguimento e orientações de retorno."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Examine e documente antes de intervir quando possível",
+      "html": "<p>Dor e deformidade após trauma levantam suspeita de luxação; algumas lesões não produzem deformidade evidente. Registre perfusão, pulsos, sensibilidade e função motora, incluindo a distribuição do nervo axilar. Um déficit inicial deve ser documentado e comunicado antes e depois de uma intervenção.</p>"
+    },
+    {
+      "title": "Use imagem segundo o contexto e os sinais de urgência",
+      "html": "<p>Radiografia é o exame inicial habitual para confirmar alinhamento e buscar fraturas associadas. Projeções apropriadas ajudam a evitar lesões despercebidas. Sinais de comprometimento vascular ou neurológico demandam avaliação presencial e tratamento urgente por equipe habilitada; não substitua esse fluxo por instruções de manobra fora do serviço.</p>"
+    },
+    {
+      "title": "Reavalie alinhamento, perfusão e sintomas após o tratamento",
+      "html": "<p>Alívio da dor não prova que não houve lesão associada. Repita o exame neurovascular e confirme o alinhamento conforme o protocolo. Déficit novo ou persistente muda o encaminhamento; combine proteção, seguimento e orientações de retorno.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "American College of Radiology — dor aguda no ombro, atualização 2024",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40409888/"
+    },
+    {
+      "title": "British Orthopaedic Association — padrão de avaliação da lesão de nervo periférico",
+      "url": "https://www.boa.ac.uk/resource/boast-peripheral-nerve-injury.html"
+    },
+    {
+      "title": "Livro Estratégico — Trauma Vascular de Extremidades e Musculoesquelético",
+      "url": "https://drive.google.com/file/d/1bMJ3ywsSvStPSlpcAlsQRKyxg54lhKWN/view"
+    }
+  ],
+  "case": {
+    "title": "Parestesia antes da abordagem",
+    "presentation": "Pessoa com suspeita de luxação do ombro após queda relata dormência no braço. A avaliação inicial ainda não foi registrada.",
+    "question": "Qual medida é pertinente?",
+    "options": [
+      "Documentar exame neurovascular e comunicar o achado à equipe",
+      "Ignorar dormência se houver dor no ombro",
+      "Presumir exame normal porque a mão está quente",
+      "Registrar apenas a intensidade da dor depois do tratamento"
+    ],
+    "answer": 0,
+    "explanation": "A função sensitiva e motora e a perfusão são achados relevantes; compare antes e depois do tratamento.",
+    "reference": {
+      "title": "American College of Radiology — dor aguda no ombro, atualização 2024",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40409888/"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "luxacao-aguda-do-ombro-avaliacao-inicial:f001",
+      "question": "O alívio da dor confirma alinhamento e segurança neurovascular?",
+      "answer": "Não. Reavalie estado neurovascular e alinhamento segundo o protocolo do serviço."
+    },
+    {
+      "id": "luxacao-aguda-do-ombro-avaliacao-inicial:f002",
+      "question": "Qual exame inicial costuma avaliar alinhamento e fraturas que acompanham luxação traumática?",
+      "answer": "Radiografia com projeções apropriadas, conforme o quadro."
+    }
+  ],
+  "questions": [
+    {
+      "id": "luxacao-aguda-do-ombro-avaliacao-inicial:q001",
+      "stem": "Um adulto chega ao pronto atendimento com dor e suspeita de luxação do ombro após uma queda. O examinador percebe alteração sensitiva na face lateral do braço e pulso distal palpável. Ainda não há exame anterior registrado nem confirmação por imagem.\n\nQual abordagem é mais adequada?",
+      "options": [
+        "Dispensar exame neurológico porque o pulso está presente",
+        "Registrar a alteração e a perfusão, conduzir avaliação e tratamento urgentes e repetir o exame após a intervenção",
+        "Orientar autorredução em casa",
+        "Encerrar investigação assim que a dor diminuir"
+      ],
+      "answer": 1,
+      "explanation": "Documentação e reavaliação distinguem achados presentes desde o trauma de mudanças após a intervenção, permitindo encaminhar déficits novos ou persistentes com prioridade.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Um adulto chega ao pronto atendimento com dor e suspeita de luxação do ombro após uma queda. O examinador percebe alteração sensitiva na face lateral do braço e pulso distal palpável. Ainda não há exame anterior registrado nem confirmação por imagem.\n\nQual abordagem é mais adequada?",
+        "options": [
+          "Dispensar exame neurológico porque o pulso está presente",
+          "Registrar a alteração e a perfusão, conduzir avaliação e tratamento urgentes e repetir o exame após a intervenção",
+          "Orientar autorredução em casa",
+          "Encerrar investigação assim que a dor diminuir"
+        ],
+        "answer": 1,
+        "why": [
+          "O pulso distal não exclui déficit de nervo periférico, e a alteração sensitiva inicial pode ajudar a orientar a abordagem e o seguimento.",
+          "Documentação e reavaliação distinguem achados presentes desde o trauma de mudanças após a intervenção, permitindo encaminhar déficits novos ou persistentes com prioridade.",
+          "Uma suspeita de luxação traumática com alteração sensitiva necessita atendimento por equipe habilitada, não tentativa de tratamento sem avaliação ou monitorização.",
+          "A melhora da dor não demonstra alinhamento adequado nem exclui fratura, instabilidade ou déficit neurovascular que mereça nova avaliação clínica."
+        ],
+        "key": "Documente antes, reavalie depois e dê prioridade aos déficits novos.",
+        "ref": "American College of Radiology — dor aguda no ombro, atualização 2024",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/40409888/",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese própria com leitura textual dirigida do acervo e confronto com referências oficiais. Nenhum enunciado ou imagem do acervo foi importado.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "American College of Radiology — dor aguda no ombro, atualização 2024",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/40409888/",
+        "scope": "Radiografia inicial e avaliação das lesões associadas na suspeita de luxação."
+      },
+      {
+        "title": "British Orthopaedic Association — padrão de avaliação da lesão de nervo periférico",
+        "url": "https://www.boa.ac.uk/resource/boast-peripheral-nerve-injury.html",
+        "scope": "Documentação antes de intervenções e reavaliação neurovascular após a redução."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Livro Estratégico — Trauma Vascular de Extremidades e Musculoesquelético",
+        "url": "https://drive.google.com/file/d/1bMJ3ywsSvStPSlpcAlsQRKyxg54lhKWN/view",
+        "scope": "Leitura dirigida do quadro de sinais neurovasculares em trauma próximo a articulação. O fluxo específico de imagem do ombro vem das referências oficiais. Arquivo no grupo “5. Trauma Vascular de Extremidades e Musculoesquelético” da coleção “Cirurgia - Extensivo”; não equivale à leitura integral da pasta.",
+        "driveFileId": "1bMJ3ywsSvStPSlpcAlsQRKyxg54lhKWN",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}

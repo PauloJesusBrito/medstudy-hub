@@ -1,0 +1,138 @@
+{
+  "schemaVersion": 1,
+  "id": "hemangioma-hepatico-achado-incidental",
+  "legacyIndex": null,
+  "area": "Clínica Médica",
+  "specialty": "Hepatologia",
+  "title": "Hemangioma hepático como achado incidental",
+  "subtitle": "Padrão vascular típico e situações que pedem caracterização adicional",
+  "summary": [
+    [
+      "Avalie o risco antes de atribuir o nódulo a um achado benigno",
+      "Na investigação de lesão hepática incidental, considere hepatopatia crônica, história de câncer, sintomas e qualidade da imagem. Um exame não conclusivo não deve ser rotulado como benigno só porque hemangiomas são comuns. A caracterização é orientada pelo contexto e pelos achados."
+    ],
+    [
+      "Reconheça o padrão típico em estudo multifásico",
+      "Realce nodular periférico descontínuo seguido de preenchimento centrípeto progressivo é o padrão clássico em tomografia ou ressonância contrastada. Interprete o conjunto das fases, não uma imagem isolada. Lesões atípicas ou sem caracterização suficiente podem demandar avaliação adicional."
+    ],
+    [
+      "Diagnóstico de baixo risco pode evitar exames desnecessários",
+      "Uma vez confirmado o padrão típico em pessoa sem hepatopatia ou risco relevante, em geral não são necessárias imagens seriadas específicas para o hemangioma. Cirrose, risco de carcinoma hepatocelular, achados discordantes ou sintomas importantes mudam a avaliação e exigem plano individualizado."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Avalie o risco antes de atribuir o nódulo a um achado benigno",
+      "html": "<p>Na investigação de lesão hepática incidental, considere hepatopatia crônica, história de câncer, sintomas e qualidade da imagem. Um exame não conclusivo não deve ser rotulado como benigno só porque hemangiomas são comuns. A caracterização é orientada pelo contexto e pelos achados.</p>"
+    },
+    {
+      "title": "Reconheça o padrão típico em estudo multifásico",
+      "html": "<p>Realce nodular periférico descontínuo seguido de preenchimento centrípeto progressivo é o padrão clássico em tomografia ou ressonância contrastada. Interprete o conjunto das fases, não uma imagem isolada. Lesões atípicas ou sem caracterização suficiente podem demandar avaliação adicional.</p>"
+    },
+    {
+      "title": "Diagnóstico de baixo risco pode evitar exames desnecessários",
+      "html": "<p>Uma vez confirmado o padrão típico em pessoa sem hepatopatia ou risco relevante, em geral não são necessárias imagens seriadas específicas para o hemangioma. Cirrose, risco de carcinoma hepatocelular, achados discordantes ou sintomas importantes mudam a avaliação e exigem plano individualizado.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "American College of Gastroenterology — diretriz sobre lesões hepáticas focais, 2024",
+      "url": "https://doi.org/10.14309/ajg.0000000000002857"
+    },
+    {
+      "title": "Atlas de Radiologia — Estratégia MED",
+      "url": "https://drive.google.com/file/d/1d0DPGiplPTw74d4yz_nHM4SmskWfqsUz/view"
+    }
+  ],
+  "case": {
+    "title": "Achado típico em pessoa de baixo risco",
+    "presentation": "Pessoa assintomática, sem hepatopatia conhecida, tem lesão com padrão típico de hemangioma em exame multifásico bem caracterizado.",
+    "question": "Qual interpretação é mais adequada?",
+    "options": [
+      "Programar biópsia de rotina para qualquer lesão",
+      "Reconhecer o padrão benigno e evitar seguimento de imagem desnecessário quando a equipe confirma o diagnóstico",
+      "Presumir câncer porque existe um nódulo",
+      "Indicar cirurgia independentemente dos sintomas"
+    ],
+    "answer": 1,
+    "explanation": "Um hemangioma típico bem caracterizado em pessoa de baixo risco geralmente não precisa de imagem seriada de rotina.",
+    "reference": {
+      "title": "American College of Gastroenterology — diretriz sobre lesões hepáticas focais, 2024",
+      "url": "https://doi.org/10.14309/ajg.0000000000002857"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "hemangioma-hepatico-achado-incidental:f001",
+      "question": "Qual é o padrão de realce típico?",
+      "answer": "Realce nodular periférico descontínuo com preenchimento centrípeto progressivo."
+    },
+    {
+      "id": "hemangioma-hepatico-achado-incidental:f002",
+      "question": "Essa regra permite dispensar vigilância de carcinoma em pessoa cirrótica?",
+      "answer": "Não. O contexto de cirrose e o risco de carcinoma precisam de avaliação e protocolos próprios."
+    }
+  ],
+  "questions": [
+    {
+      "id": "hemangioma-hepatico-achado-incidental:q001",
+      "stem": "Uma pessoa de 42 anos realizou ressonância por outro motivo. O laudo descreve um nódulo com realce nodular periférico e preenchimento centrípeto progressivo, com características típicas de hemangioma. Ela não tem hepatopatia conhecida, câncer prévio nem sintomas atribuíveis ao achado.\n\nQual orientação é mais apropriada?",
+      "options": [
+        "Solicitar biópsia de rotina apesar da caracterização típica",
+        "Realizar tomografias trimestrais em toda pessoa nessa situação",
+        "Confirmar o baixo risco clínico e evitar seguimento de imagem de rotina para hemangioma típico",
+        "Encaminhar para tratamento oncológico só pela presença de lesão focal"
+      ],
+      "answer": 2,
+      "explanation": "O padrão típico com história de baixo risco favorece dispensar seguimento específico, sem estender essa regra aos casos com cirrose ou dúvida diagnóstica.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Uma pessoa de 42 anos realizou ressonância por outro motivo. O laudo descreve um nódulo com realce nodular periférico e preenchimento centrípeto progressivo, com características típicas de hemangioma. Ela não tem hepatopatia conhecida, câncer prévio nem sintomas atribuíveis ao achado.\n\nQual orientação é mais apropriada?",
+        "options": [
+          "Solicitar biópsia de rotina apesar da caracterização típica",
+          "Realizar tomografias trimestrais em toda pessoa nessa situação",
+          "Confirmar o baixo risco clínico e evitar seguimento de imagem de rotina para hemangioma típico",
+          "Encaminhar para tratamento oncológico só pela presença de lesão focal"
+        ],
+        "answer": 2,
+        "why": [
+          "Em lesão típica bem caracterizada, biópsia de rotina não acrescenta benefício e pode expor a pessoa a riscos de um procedimento desnecessário.",
+          "Exames seriados frequentes não são recomendados para hemangioma típico confirmado nesse contexto e podem gerar mais investigação por achados sem relevância clínica.",
+          "O padrão típico com história de baixo risco favorece dispensar seguimento específico, sem estender essa regra aos casos com cirrose ou dúvida diagnóstica.",
+          "Lesão focal não equivale a câncer, e a combinação das características radiológicas com o contexto clínico é que orienta os próximos passos."
+        ],
+        "key": "Use o padrão de imagem junto do risco clínico para evitar tanto excesso de exames quanto falsa tranquilidade.",
+        "ref": "American College of Gastroenterology — diretriz sobre lesões hepáticas focais, 2024",
+        "url": "https://doi.org/10.14309/ajg.0000000000002857",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese própria com leitura textual dirigida do acervo e confronto com referências oficiais. Nenhum enunciado ou imagem do acervo foi importado.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "American College of Gastroenterology — diretriz sobre lesões hepáticas focais, 2024",
+        "url": "https://doi.org/10.14309/ajg.0000000000002857",
+        "scope": "Caracterização por imagem, achado típico e diferenciação em pacientes com fatores de risco."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Atlas de Radiologia — Estratégia MED",
+        "url": "https://drive.google.com/file/d/1d0DPGiplPTw74d4yz_nHM4SmskWfqsUz/view",
+        "scope": "Leitura dirigida da seção 3.10 sobre padrão de realce do hemangioma hepático; sem reprodução de imagens. Arquivo no grupo “(raiz da coleção)” da coleção “Radiologia”; não equivale à leitura integral da pasta.",
+        "driveFileId": "1d0DPGiplPTw74d4yz_nHM4SmskWfqsUz",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}

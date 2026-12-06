@@ -1,0 +1,135 @@
+{
+  "schemaVersion": 1,
+  "id": "crianca-que-manca-sinais-de-urgencia",
+  "legacyIndex": null,
+  "area": "Pediatria",
+  "specialty": "Ortopedia Pediátrica",
+  "title": "Criança que manca: reconhecer sinais de urgência",
+  "subtitle": "Apoio, febre e mobilidade na avaliação inicial",
+  "summary": [
+    [
+      "Localize e avalie a capacidade de apoiar",
+      "Pergunte quando a alteração começou, se houve trauma, febre ou sintomas gerais. Compare marcha e apoio quando for seguro, e examine articulações acima e abaixo do local relatado. Dor no joelho pode ser referida do quadril."
+    ],
+    [
+      "Febre e recusa de apoio mudam a prioridade",
+      "Incapacidade aguda de apoiar peso é sinal de alerta. Febre, dor localizada e grande limitação ao movimento passivo fazem considerar artrite séptica ou outra infecção osteoarticular. Não presuma sinovite transitória apenas pela idade ou por infecção viral recente."
+    ],
+    [
+      "Imagem normal não encerra uma suspeita clínica importante",
+      "Escolha a investigação conforme idade, localização e hipótese. Ultrassonografia pode identificar derrame no quadril, mas não diferencia sozinha derrame séptico de não séptico. Se houver suspeita importante, encaminhe com urgência. Em quadro de baixo risco, combine prazo e sinais para reavaliação."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Localize e avalie a capacidade de apoiar",
+      "html": "<p>Pergunte quando a alteração começou, se houve trauma, febre ou sintomas gerais. Compare marcha e apoio quando for seguro, e examine articulações acima e abaixo do local relatado. Dor no joelho pode ser referida do quadril.</p>"
+    },
+    {
+      "title": "Febre e recusa de apoio mudam a prioridade",
+      "html": "<p>Incapacidade aguda de apoiar peso é sinal de alerta. Febre, dor localizada e grande limitação ao movimento passivo fazem considerar artrite séptica ou outra infecção osteoarticular. Não presuma sinovite transitória apenas pela idade ou por infecção viral recente.</p>"
+    },
+    {
+      "title": "Imagem normal não encerra uma suspeita clínica importante",
+      "html": "<p>Escolha a investigação conforme idade, localização e hipótese. Ultrassonografia pode identificar derrame no quadril, mas não diferencia sozinha derrame séptico de não séptico. Se houver suspeita importante, encaminhe com urgência. Em quadro de baixo risco, combine prazo e sinais para reavaliação.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "Royal Children’s Hospital — criança que manca ou não apoia o peso",
+      "url": "https://www.rch.org.au/clinicalguide/guideline_index/The_limping_or_non-weight_bearing_child/"
+    },
+    {
+      "title": "American College of Radiology — claudicação aguda até cinco anos",
+      "url": "https://acsearch.acr.org/docs/69361/Narrative/"
+    }
+  ],
+  "case": {
+    "title": "Febre e recusa de caminhar",
+    "presentation": "Uma criança com febre e dor de quadril recusa ficar em pé e apresenta limitação marcada ao exame.",
+    "question": "Qual é a prioridade?",
+    "options": [
+      "Tratar como dor de crescimento",
+      "Avaliar de urgência por possível infecção articular",
+      "Aguardar uma semana sem reavaliação",
+      "Usar apenas a idade para presumir sinovite transitória"
+    ],
+    "answer": 1,
+    "explanation": "A combinação de febre, recusa de apoio e limitação dolorosa exige investigar artrite séptica ou outras causas urgentes.",
+    "reference": {
+      "title": "Royal Children’s Hospital — criança que manca ou não apoia o peso",
+      "url": "https://www.rch.org.au/clinicalguide/guideline_index/The_limping_or_non-weight_bearing_child/"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "crianca-que-manca-sinais-de-urgencia:f001",
+      "question": "Dor no joelho sempre localiza o problema no joelho?",
+      "answer": "Não. Examine também o quadril e outras articulações próximas."
+    },
+    {
+      "id": "crianca-que-manca-sinais-de-urgencia:f002",
+      "question": "Derrame no ultrassom distingue sinovite transitória de artrite séptica sozinho?",
+      "answer": "Não. A interpretação depende dos sinais clínicos e da investigação dirigida."
+    }
+  ],
+  "questions": [
+    {
+      "id": "crianca-que-manca-sinais-de-urgencia:q001",
+      "stem": "Uma criança de quatro anos chega com febre, claudicação aguda e recusa de apoiar a perna. O movimento passivo do quadril causa dor intensa. A radiografia inicial não identificou fratura e a família relata um resfriado recente.\n\nQual é a atitude mais apropriada?",
+      "options": [
+        "Concluir sinovite transitória pelo resfriado",
+        "Dar alta porque a radiografia está normal",
+        "Considerar artrite séptica e encaminhar para investigação urgente",
+        "Aguardar resposta a repouso por vários dias antes de reavaliar"
+      ],
+      "answer": 2,
+      "explanation": "A combinação é preocupante e pede avaliação urgente para definir origem e tratamento, sem pressupor que derrame ou dor tenham causa transitória.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Uma criança de quatro anos chega com febre, claudicação aguda e recusa de apoiar a perna. O movimento passivo do quadril causa dor intensa. A radiografia inicial não identificou fratura e a família relata um resfriado recente.\n\nQual é a atitude mais apropriada?",
+        "options": [
+          "Concluir sinovite transitória pelo resfriado",
+          "Dar alta porque a radiografia está normal",
+          "Considerar artrite séptica e encaminhar para investigação urgente",
+          "Aguardar resposta a repouso por vários dias antes de reavaliar"
+        ],
+        "answer": 2,
+        "why": [
+          "Uma infecção viral anterior pode coexistir com o quadro, mas não invalida os sinais de alerta de possível infecção articular aguda descritos.",
+          "Radiografia sem fratura não exclui infecção osteoarticular e não deve anular febre, recusa de apoio e limitação passiva intensa no exame.",
+          "A combinação é preocupante e pede avaliação urgente para definir origem e tratamento, sem pressupor que derrame ou dor tenham causa transitória.",
+          "Esperar vários dias diante de febre e dor significativa ao movimento passivo pode atrasar o diagnóstico de uma urgência ortopédica em evolução."
+        ],
+        "key": "Examine o quadril e nunca use um resfriado recente para ignorar sinais de alerta.",
+        "ref": "Royal Children’s Hospital — criança que manca ou não apoia o peso",
+        "url": "https://www.rch.org.au/clinicalguide/guideline_index/The_limping_or_non-weight_bearing_child/",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "O candidato de slides não foi usado; a abordagem foi construída com referências públicas.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": false,
+    "externalReview": [
+      {
+        "title": "Royal Children’s Hospital — criança que manca ou não apoia o peso",
+        "url": "https://www.rch.org.au/clinicalguide/guideline_index/The_limping_or_non-weight_bearing_child/",
+        "scope": "Sinais de alerta, diagnósticos por idade, avaliação e encaminhamento."
+      },
+      {
+        "title": "American College of Radiology — claudicação aguda até cinco anos",
+        "url": "https://acsearch.acr.org/docs/69361/Narrative/",
+        "scope": "Escolha de imagem conforme localização e suspeita de infecção."
+      }
+    ],
+    "sourceCoverage": []
+  }
+}

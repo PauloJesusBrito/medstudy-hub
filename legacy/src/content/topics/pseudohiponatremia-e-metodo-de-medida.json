@@ -1,0 +1,138 @@
+{
+  "schemaVersion": 1,
+  "id": "pseudohiponatremia-e-metodo-de-medida",
+  "legacyIndex": null,
+  "area": "Clínica Médica",
+  "specialty": "Nefrologia",
+  "title": "Pseudohiponatremia e método de medida do sódio",
+  "subtitle": "Distinguir artefato laboratorial de hiponatremia hipotônica e hipertônica",
+  "summary": [
+    [
+      "O primeiro passo é distinguir concentração medida de tonicidade",
+      "Sódio baixo no laudo pede interpretação com clínica, glicemia e osmolalidade. Hiperglicemia pode causar queda real da concentração de sódio por deslocamento de água, em meio hipertônico; isso não é o mesmo que erro de medida."
+    ],
+    [
+      "Saiba quando suspeitar de interferência do método",
+      "Hiperlipidemia ou hiperproteinemia marcantes podem produzir resultado falsamente baixo quando o laboratório usa eletrodo indireto, com diluição da amostra. Compare com osmolalidade e, se pertinente, confirme com método direto após discussão com o laboratório. Discordância entre métodos precisa ser entendida, não simplesmente descartada."
+    ],
+    [
+      "Não trate um artefato como distúrbio hipotônico",
+      "Quando o resultado não combina com o quadro, valide o dado antes de corrigir. Se houver sintomas neurológicos ou instabilidade, avalie a urgência e outras causas em paralelo. A distinção evita intervenções potencialmente inadequadas, como corrigir o sódio de uma pseudohiponatremia confirmada."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "O primeiro passo é distinguir concentração medida de tonicidade",
+      "html": "<p>Sódio baixo no laudo pede interpretação com clínica, glicemia e osmolalidade. Hiperglicemia pode causar queda real da concentração de sódio por deslocamento de água, em meio hipertônico; isso não é o mesmo que erro de medida.</p>"
+    },
+    {
+      "title": "Saiba quando suspeitar de interferência do método",
+      "html": "<p>Hiperlipidemia ou hiperproteinemia marcantes podem produzir resultado falsamente baixo quando o laboratório usa eletrodo indireto, com diluição da amostra. Compare com osmolalidade e, se pertinente, confirme com método direto após discussão com o laboratório. Discordância entre métodos precisa ser entendida, não simplesmente descartada.</p>"
+    },
+    {
+      "title": "Não trate um artefato como distúrbio hipotônico",
+      "html": "<p>Quando o resultado não combina com o quadro, valide o dado antes de corrigir. Se houver sintomas neurológicos ou instabilidade, avalie a urgência e outras causas em paralelo. A distinção evita intervenções potencialmente inadequadas, como corrigir o sódio de uma pseudohiponatremia confirmada.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "ESE, ESICM e ERA — diretriz de diagnóstico e tratamento da hiponatremia",
+      "url": "https://academic.oup.com/ejendo/article/170/3/G1/6668028"
+    },
+    {
+      "title": "Livro Estratégico — Distúrbios do Sódio",
+      "url": "https://drive.google.com/file/d/1viNxveXsTxwMSjMnl-tOviesw1TPE5Lr/view"
+    }
+  ],
+  "case": {
+    "title": "Soro muito lipêmico",
+    "presentation": "Pessoa estável tem sódio baixo por método indireto em amostra muito lipêmica, com glicemia e osmolalidade medidas dentro da referência.",
+    "question": "Qual é o próximo passo útil?",
+    "options": [
+      "Considerar artefato e conferir por método direto",
+      "Assumir hiponatremia hipotônica grave sem confirmar",
+      "Desconsiderar completamente o resultado sem explicar a discrepância",
+      "Concluir que se trata de hiperglicemia"
+    ],
+    "answer": 0,
+    "explanation": "O cenário sugere pseudohiponatremia por interferência no método indireto; a comparação com método direto pode esclarecer.",
+    "reference": {
+      "title": "ESE, ESICM e ERA — diretriz de diagnóstico e tratamento da hiponatremia",
+      "url": "https://academic.oup.com/ejendo/article/170/3/G1/6668028"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "pseudohiponatremia-e-metodo-de-medida:f001",
+      "question": "Hiperglicemia com queda de sódio é sinônimo de pseudohiponatremia?",
+      "answer": "Não. A hiperglicemia pode reduzir a concentração de sódio por deslocamento de água em solução hipertônica."
+    },
+    {
+      "id": "pseudohiponatremia-e-metodo-de-medida:f002",
+      "question": "Qual método ajuda quando se suspeita de artefato por lipídios ou proteínas?",
+      "answer": "Medição por eletrodo direto, interpretada com osmolalidade, glicemia e o contexto."
+    }
+  ],
+  "questions": [
+    {
+      "id": "pseudohiponatremia-e-metodo-de-medida:q001",
+      "stem": "Um adulto clinicamente estável apresenta sódio de 125 mmol/L na química sérica pelo método indireto. A amostra é muito lipêmica, a glicemia está normal e a osmolalidade medida não sugere hipotonicidade. A equipe quer confirmar se o resultado reflete uma alteração real da água corporal.\n\nQual é a abordagem mais apropriada?",
+      "options": [
+        "Tratar imediatamente como hiponatremia hipotônica sem avaliar o método",
+        "Presumir que toda hiperlipidemia produz hiponatremia verdadeira",
+        "Investigar discrepância analítica e comparar com medida direta de sódio antes de corrigir um possível artefato",
+        "Diagnosticar hiponatremia relacionada à glicose apesar da glicemia normal"
+      ],
+      "answer": 2,
+      "explanation": "Osmolalidade e método de medida ajudam a distinguir artefato de distúrbio real; confirmar por eletrodo direto é útil no contexto clínico informado.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Um adulto clinicamente estável apresenta sódio de 125 mmol/L na química sérica pelo método indireto. A amostra é muito lipêmica, a glicemia está normal e a osmolalidade medida não sugere hipotonicidade. A equipe quer confirmar se o resultado reflete uma alteração real da água corporal.\n\nQual é a abordagem mais apropriada?",
+        "options": [
+          "Tratar imediatamente como hiponatremia hipotônica sem avaliar o método",
+          "Presumir que toda hiperlipidemia produz hiponatremia verdadeira",
+          "Investigar discrepância analítica e comparar com medida direta de sódio antes de corrigir um possível artefato",
+          "Diagnosticar hiponatremia relacionada à glicose apesar da glicemia normal"
+        ],
+        "answer": 2,
+        "why": [
+          "O conjunto não é típico de hiponatremia hipotônica, e iniciar correção sem confirmar o mecanismo pode expor a pessoa a intervenção indevida.",
+          "Lipídios muito elevados podem interferir no método indireto; esse achado não demonstra por si só que exista excesso de água em relação ao sódio.",
+          "Osmolalidade e método de medida ajudam a distinguir artefato de distúrbio real; confirmar por eletrodo direto é útil no contexto clínico informado.",
+          "A glicemia normal não sustenta o mecanismo de deslocamento de água por hiperglicemia, e a lipemia orienta considerar interferência da medida."
+        ],
+        "key": "Quando a clínica e o laudo não combinam, confira tonicidade e método antes de tratar.",
+        "ref": "ESE, ESICM e ERA — diretriz de diagnóstico e tratamento da hiponatremia",
+        "url": "https://academic.oup.com/ejendo/article/170/3/G1/6668028",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese própria com leitura textual dirigida do acervo e confronto com referências oficiais. Nenhum enunciado ou imagem do acervo foi importado.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "ESE, ESICM e ERA — diretriz de diagnóstico e tratamento da hiponatremia",
+        "url": "https://academic.oup.com/ejendo/article/170/3/G1/6668028",
+        "scope": "Diferença entre hiponatremia hipotônica, não hipotônica e pseudohiponatremia por método de medida."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Livro Estratégico — Distúrbios do Sódio",
+        "url": "https://drive.google.com/file/d/1viNxveXsTxwMSjMnl-tOviesw1TPE5Lr/view",
+        "scope": "Leitura dirigida à distinção entre hiponatremias e interferência por lipídios ou proteínas; arquivo já registrado para outros recortes. Arquivo no grupo “7 Distúrbios do Sódio - Disnatremias” da coleção “Nefrologia - Extensivo 9”; não equivale à leitura integral da pasta.",
+        "driveFileId": "1viNxveXsTxwMSjMnl-tOviesw1TPE5Lr",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}

@@ -1,0 +1,135 @@
+{
+  "schemaVersion": 1,
+  "id": "hiperferritinemia-e-suspeita-de-sobrecarga-de-ferro",
+  "legacyIndex": null,
+  "area": "Clínica Médica",
+  "specialty": "Hematologia",
+  "title": "Ferritina elevada e suspeita de sobrecarga de ferro",
+  "subtitle": "Distinguir marcador inflamatório de acúmulo de ferro",
+  "summary": [
+    [
+      "Ferritina isolada não prova sobrecarga",
+      "Ferritina pode se elevar por inflamação, infecção, doença hepática e condições metabólicas, além de refletir estoque de ferro. Verifique o contexto da coleta e a persistência do achado. Não indique tratamento para remover ferro com base em um único valor isolado."
+    ],
+    [
+      "Saturação de transferrina e história orientam a investigação",
+      "Ferritina e saturação de transferrina devem ser avaliadas em conjunto. Saturação persistentemente elevada reforça a necessidade de investigar sobrecarga, e histórico de transfusões ou doença hematológica dirige a avaliação de causas secundárias. Saturação sem elevação não exclui todas as apresentações; o contexto muda o caminho."
+    ],
+    [
+      "Confirme causa e repercussão antes de tratar",
+      "Conforme o padrão, a equipe pode avaliar perfil hepático, testes genéticos indicados ou quantificação de ferro por métodos apropriados. Diferencie suspeita de sobrecarga, confirmação e eventual lesão orgânica, pois o manejo varia conforme a causa."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Ferritina isolada não prova sobrecarga",
+      "html": "<p>Ferritina pode se elevar por inflamação, infecção, doença hepática e condições metabólicas, além de refletir estoque de ferro. Verifique o contexto da coleta e a persistência do achado. Não indique tratamento para remover ferro com base em um único valor isolado.</p>"
+    },
+    {
+      "title": "Saturação de transferrina e história orientam a investigação",
+      "html": "<p>Ferritina e saturação de transferrina devem ser avaliadas em conjunto. Saturação persistentemente elevada reforça a necessidade de investigar sobrecarga, e histórico de transfusões ou doença hematológica dirige a avaliação de causas secundárias. Saturação sem elevação não exclui todas as apresentações; o contexto muda o caminho.</p>"
+    },
+    {
+      "title": "Confirme causa e repercussão antes de tratar",
+      "html": "<p>Conforme o padrão, a equipe pode avaliar perfil hepático, testes genéticos indicados ou quantificação de ferro por métodos apropriados. Diferencie suspeita de sobrecarga, confirmação e eventual lesão orgânica, pois o manejo varia conforme a causa.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "Ministério da Saúde — PCDT de sobrecarga de ferro, 2026",
+      "url": "https://www.gov.br/saude/pt-br/assuntos/pcdt/s/sobrecarga-de-ferro/view"
+    },
+    {
+      "title": "Ministério da Saúde — resumo do PCDT de sobrecarga de ferro",
+      "url": "https://www.gov.br/conitec/pt-br/midias/protocolos/2026/pcdt-resumido/pcdt-sobrecarga-de-ferro"
+    }
+  ],
+  "case": {
+    "title": "Ferritina elevada durante infecção",
+    "presentation": "Pessoa em recuperação de infecção apresenta ferritina alta, sem medidas prévias de saturação de transferrina.",
+    "question": "Qual interpretação cabe?",
+    "options": [
+      "Confirmar hemocromatose pela ferritina isolada",
+      "Interpretar no contexto inflamatório e completar a avaliação conforme persistência e risco",
+      "Indicar remoção de ferro imediatamente em todos os casos",
+      "Concluir que a alteração não merece acompanhamento"
+    ],
+    "answer": 1,
+    "explanation": "Ferritina pode aumentar na inflamação. A avaliação conjunta evita concluir acúmulo de ferro sem outras evidências.",
+    "reference": {
+      "title": "Ministério da Saúde — PCDT de sobrecarga de ferro, 2026",
+      "url": "https://www.gov.br/saude/pt-br/assuntos/pcdt/s/sobrecarga-de-ferro/view"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "hiperferritinemia-e-suspeita-de-sobrecarga-de-ferro:f001",
+      "question": "Que exame costuma complementar a ferritina na suspeita de sobrecarga?",
+      "answer": "Saturação de transferrina, interpretada com a história e demais resultados."
+    },
+    {
+      "id": "hiperferritinemia-e-suspeita-de-sobrecarga-de-ferro:f002",
+      "question": "Por que perguntar sobre transfusões recorrentes?",
+      "answer": "Porque podem contribuir para sobrecarga secundária e mudar os exames e o seguimento necessários."
+    }
+  ],
+  "questions": [
+    {
+      "id": "hiperferritinemia-e-suspeita-de-sobrecarga-de-ferro:q001",
+      "stem": "Um adulto com doença hematológica e histórico de transfusões repetidas apresenta ferritina persistentemente elevada. Não há avaliação recente de saturação de transferrina, função hepática ou repercussão de ferro. A equipe considera se o achado merece investigação específica.\n\nQual abordagem é mais apropriada?",
+      "options": [
+        "Diagnosticar hemocromatose hereditária só pelo valor",
+        "Tratar todo aumento de ferritina como mero efeito inflamatório",
+        "Integrar história transfusional, exames do ferro e avaliação dirigida de sobrecarga e repercussão",
+        "Afastar acúmulo de ferro porque há doença hematológica"
+      ],
+      "answer": 2,
+      "explanation": "O conjunto de exposição a transfusões, parâmetros do ferro e exames dirigidos conforme o risco é mais informativo do que qualquer valor isolado.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Um adulto com doença hematológica e histórico de transfusões repetidas apresenta ferritina persistentemente elevada. Não há avaliação recente de saturação de transferrina, função hepática ou repercussão de ferro. A equipe considera se o achado merece investigação específica.\n\nQual abordagem é mais apropriada?",
+        "options": [
+          "Diagnosticar hemocromatose hereditária só pelo valor",
+          "Tratar todo aumento de ferritina como mero efeito inflamatório",
+          "Integrar história transfusional, exames do ferro e avaliação dirigida de sobrecarga e repercussão",
+          "Afastar acúmulo de ferro porque há doença hematológica"
+        ],
+        "answer": 2,
+        "why": [
+          "Ferritina isolada não diferencia sobrecarga primária, secundária e elevação inflamatória; a história transfusional torna especialmente importante avaliar a causa antes de rotular.",
+          "Inflamação é uma possibilidade, mas desconsiderar transfusões repetidas pode atrasar o reconhecimento de uma causa relevante de acúmulo de ferro e lesão orgânica.",
+          "O conjunto de exposição a transfusões, parâmetros do ferro e exames dirigidos conforme o risco é mais informativo do que qualquer valor isolado.",
+          "A própria doença e o tratamento transfusional podem aumentar risco de sobrecarga, por isso a presença de diagnóstico hematológico não afasta a hipótese."
+        ],
+        "key": "Ferritina é uma peça da avaliação, não uma medida suficiente da causa e do dano.",
+        "ref": "Ministério da Saúde — PCDT de sobrecarga de ferro, 2026",
+        "url": "https://www.gov.br/saude/pt-br/assuntos/pcdt/s/sobrecarga-de-ferro/view",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "A síntese usa o protocolo público; nenhuma leitura textual da pasta é atribuída neste capítulo.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": false,
+    "externalReview": [
+      {
+        "title": "Ministério da Saúde — PCDT de sobrecarga de ferro, 2026",
+        "url": "https://www.gov.br/saude/pt-br/assuntos/pcdt/s/sobrecarga-de-ferro/view",
+        "scope": "Avaliação conjunta de ferritina, saturação de transferrina e causas de sobrecarga."
+      },
+      {
+        "title": "Ministério da Saúde — resumo do PCDT de sobrecarga de ferro",
+        "url": "https://www.gov.br/conitec/pt-br/midias/protocolos/2026/pcdt-resumido/pcdt-sobrecarga-de-ferro",
+        "scope": "Condições de risco, confirmação e seguimento na rede SUS."
+      }
+    ],
+    "sourceCoverage": []
+  }
+}
