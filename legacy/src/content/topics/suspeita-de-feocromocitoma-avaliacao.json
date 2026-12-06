@@ -1,0 +1,147 @@
+{
+  "schemaVersion": 1,
+  "id": "suspeita-de-feocromocitoma-avaliacao",
+  "legacyIndex": null,
+  "area": "Clínica Médica",
+  "specialty": "Endocrinologia",
+  "title": "Suspeita de feocromocitoma: avaliação inicial",
+  "subtitle": "Metanefrinas, incidentaloma atípico e cuidado antes de procedimentos",
+  "summary": [
+    [
+      "Suspeite pelo contexto, não por uma tríade obrigatória",
+      "Crises de palpitação, cefaleia, sudorese ou elevação da pressão podem levantar a hipótese, mas não são específicas. Um nódulo adrenal sem padrão típico de adenoma benigno também pode indicar investigação, mesmo que não haja relato claro de crises."
+    ],
+    [
+      "Organize avaliação bioquímica adequada",
+      "Metanefrinas plasmáticas livres ou urinárias fracionadas são exames usados na investigação, conforme disponibilidade e protocolo. Medicamentos, estresse agudo e condições da coleta podem interferir na interpretação. Resultado limítrofe deve ser discutido no contexto clínico, sem presunção diagnóstica."
+    ],
+    [
+      "Não pule para biópsia por causa da imagem",
+      "Se a lesão for compatível com a hipótese, a avaliação para excluir excesso catecolaminérgico vem antes de uma eventual discussão de biópsia ou procedimento. A definição de localização, risco e tratamento é especializada. Instabilidade cardiovascular ou sintomas intensos requerem avaliação urgente."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Suspeite pelo contexto, não por uma tríade obrigatória",
+      "html": "<p>Crises de palpitação, cefaleia, sudorese ou elevação da pressão podem levantar a hipótese, mas não são específicas. Um nódulo adrenal sem padrão típico de adenoma benigno também pode indicar investigação, mesmo que não haja relato claro de crises.</p>"
+    },
+    {
+      "title": "Organize avaliação bioquímica adequada",
+      "html": "<p>Metanefrinas plasmáticas livres ou urinárias fracionadas são exames usados na investigação, conforme disponibilidade e protocolo. Medicamentos, estresse agudo e condições da coleta podem interferir na interpretação. Resultado limítrofe deve ser discutido no contexto clínico, sem presunção diagnóstica.</p>"
+    },
+    {
+      "title": "Não pule para biópsia por causa da imagem",
+      "html": "<p>Se a lesão for compatível com a hipótese, a avaliação para excluir excesso catecolaminérgico vem antes de uma eventual discussão de biópsia ou procedimento. A definição de localização, risco e tratamento é especializada. Instabilidade cardiovascular ou sintomas intensos requerem avaliação urgente.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "Japan Endocrine Society — diretriz de feocromocitoma e paraganglioma, 2025",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12819074/"
+    },
+    {
+      "title": "European Society of Endocrinology — avaliação de incidentalomas adrenais",
+      "url": "https://academic.oup.com/ejendo/article/189/1/G1/7198474"
+    },
+    {
+      "title": "Atlas de Radiologia — Estratégia MED",
+      "url": "https://drive.google.com/file/d/1d0DPGiplPTw74d4yz_nHM4SmskWfqsUz/view"
+    }
+  ],
+  "case": {
+    "title": "Nódulo adrenal indeterminado",
+    "presentation": "Uma lesão adrenal heterogênea leva à proposta de biópsia antes de avaliação hormonal.",
+    "question": "Qual precaução é apropriada?",
+    "options": [
+      "Proceder diretamente, pois imagem determina função hormonal",
+      "Avaliar a possibilidade de feocromocitoma antes de considerar biópsia",
+      "Dispensar investigação se não houver cefaleia",
+      "Confirmar carcinoma apenas pela heterogeneidade"
+    ],
+    "answer": 1,
+    "explanation": "Biópsia não é o próximo passo rotineiro; feocromocitoma deve ser avaliado para reduzir risco relacionado a procedimentos.",
+    "reference": {
+      "title": "Japan Endocrine Society — diretriz de feocromocitoma e paraganglioma, 2025",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12819074/"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "suspeita-de-feocromocitoma-avaliacao:f001",
+      "question": "A tríade clássica sempre está presente?",
+      "answer": "Não. A suspeita pode surgir pelos sintomas, pelos antecedentes ou por achado adrenal que demande avaliação."
+    },
+    {
+      "id": "suspeita-de-feocromocitoma-avaliacao:f002",
+      "question": "Que exames são usados na investigação bioquímica?",
+      "answer": "Metanefrinas plasmáticas livres ou metanefrinas urinárias fracionadas, interpretadas segundo o contexto e a coleta."
+    }
+  ],
+  "questions": [
+    {
+      "id": "suspeita-de-feocromocitoma-avaliacao:q001",
+      "stem": "Um adulto tem episódios recorrentes de palpitação, sudorese e pressão elevada. Uma tomografia feita por outro motivo descreve massa adrenal heterogênea que não tem o padrão inequívoco de adenoma benigno. A equipe considera obter tecido antes de discutir a função da lesão.\n\nQual caminho é mais apropriado?",
+      "options": [
+        "Usar a imagem como confirmação definitiva de carcinoma",
+        "Fazer biópsia imediatamente sem considerar risco hormonal",
+        "Avaliar metanefrinas e encaminhar para investigação especializada antes de discutir procedimento",
+        "Afastar feocromocitoma porque os sintomas são intermitentes"
+      ],
+      "answer": 2,
+      "explanation": "Metanefrinas e avaliação especializada ajudam a esclarecer a hipótese e a definir a segurança e a necessidade de procedimentos diagnósticos ou terapêuticos.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Um adulto tem episódios recorrentes de palpitação, sudorese e pressão elevada. Uma tomografia feita por outro motivo descreve massa adrenal heterogênea que não tem o padrão inequívoco de adenoma benigno. A equipe considera obter tecido antes de discutir a função da lesão.\n\nQual caminho é mais apropriado?",
+        "options": [
+          "Usar a imagem como confirmação definitiva de carcinoma",
+          "Fazer biópsia imediatamente sem considerar risco hormonal",
+          "Avaliar metanefrinas e encaminhar para investigação especializada antes de discutir procedimento",
+          "Afastar feocromocitoma porque os sintomas são intermitentes"
+        ],
+        "answer": 2,
+        "why": [
+          "Heterogeneidade não comprova carcinoma e não substitui a avaliação hormonal, particularmente quando existem episódios clínicos compatíveis com excesso de catecolaminas no caso.",
+          "Proceder antes de investigar feocromocitoma pode expor a pessoa a complicações e não é o fluxo habitual para uma massa adrenal indeterminada.",
+          "Metanefrinas e avaliação especializada ajudam a esclarecer a hipótese e a definir a segurança e a necessidade de procedimentos diagnósticos ou terapêuticos.",
+          "Sintomas podem ocorrer em episódios, e a intermitência não exclui a hipótese nem torna desnecessária a avaliação prévia da massa adrenal."
+        ],
+        "key": "Imagem descreve a massa; a avaliação bioquímica informa sua função.",
+        "ref": "Japan Endocrine Society — diretriz de feocromocitoma e paraganglioma, 2025",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12819074/",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese própria com leitura textual dirigida do acervo e confronto com referências oficiais. Nenhum enunciado ou imagem do acervo foi importado.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "Japan Endocrine Society — diretriz de feocromocitoma e paraganglioma, 2025",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12819074/",
+        "scope": "Avaliação clínica e bioquímica e risco de procedimentos quando não se excluiu a hipótese."
+      },
+      {
+        "title": "European Society of Endocrinology — avaliação de incidentalomas adrenais",
+        "url": "https://academic.oup.com/ejendo/article/189/1/G1/7198474",
+        "scope": "Investigação bioquímica de lesão adrenal atípica e cautela com biópsia."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Atlas de Radiologia — Estratégia MED",
+        "url": "https://drive.google.com/file/d/1d0DPGiplPTw74d4yz_nHM4SmskWfqsUz/view",
+        "scope": "Leitura dirigida da seção 3.21 como exemplo de lesão adrenal heterogênea. A imagem não estabelece o diagnóstico funcional. Arquivo no grupo “(raiz da coleção)” da coleção “Radiologia”; não equivale à leitura integral da pasta.",
+        "driveFileId": "1d0DPGiplPTw74d4yz_nHM4SmskWfqsUz",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}

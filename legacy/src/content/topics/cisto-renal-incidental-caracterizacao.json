@@ -1,0 +1,138 @@
+{
+  "schemaVersion": 1,
+  "id": "cisto-renal-incidental-caracterizacao",
+  "legacyIndex": null,
+  "area": "Clínica Médica",
+  "specialty": "Urologia",
+  "title": "Cisto renal incidental: simples ou indeterminado?",
+  "subtitle": "Quando não seguir e quando pedir caracterização adicional",
+  "summary": [
+    [
+      "Recupere a descrição do exame, não apenas a palavra cisto",
+      "Lesão simples tem aspecto líquido homogêneo e não tem componentes sólidos nem realce suspeito. Se o exame foi limitado, o termo cisto pode não esclarecer totalmente o risco. História pessoal, sintomas e qualidade técnica orientam a necessidade de caracterização."
+    ],
+    [
+      "Achado complexo não equivale a câncer confirmado",
+      "Se houver septos complexos, espessamento, nódulo mural ou realce, organize imagem adequada e avaliação conforme a classificação radiológica. A categoria depende de características e técnica, não só do maior diâmetro. Não atribua uma categoria que o estudo disponível não permite avaliar."
+    ],
+    [
+      "Evite seguimento desnecessário em cisto típico",
+      "Pela diretriz da CUA, Bosniak I e II bem caracterizados não pedem imagem de rotina. Categoria IIF ou acima muda o plano e merece orientação conforme a categoria e a pessoa. Sintomas, dúvida diagnóstica ou lesão sólida seguem um raciocínio próprio."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Recupere a descrição do exame, não apenas a palavra cisto",
+      "html": "<p>Lesão simples tem aspecto líquido homogêneo e não tem componentes sólidos nem realce suspeito. Se o exame foi limitado, o termo cisto pode não esclarecer totalmente o risco. História pessoal, sintomas e qualidade técnica orientam a necessidade de caracterização.</p>"
+    },
+    {
+      "title": "Achado complexo não equivale a câncer confirmado",
+      "html": "<p>Se houver septos complexos, espessamento, nódulo mural ou realce, organize imagem adequada e avaliação conforme a classificação radiológica. A categoria depende de características e técnica, não só do maior diâmetro. Não atribua uma categoria que o estudo disponível não permite avaliar.</p>"
+    },
+    {
+      "title": "Evite seguimento desnecessário em cisto típico",
+      "html": "<p>Pela diretriz da CUA, Bosniak I e II bem caracterizados não pedem imagem de rotina. Categoria IIF ou acima muda o plano e merece orientação conforme a categoria e a pessoa. Sintomas, dúvida diagnóstica ou lesão sólida seguem um raciocínio próprio.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "Canadian Urological Association — atualização de lesões renais císticas",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10263289/"
+    },
+    {
+      "title": "Atlas de Radiologia — Estratégia MED",
+      "url": "https://drive.google.com/file/d/1d0DPGiplPTw74d4yz_nHM4SmskWfqsUz/view"
+    }
+  ],
+  "case": {
+    "title": "Cisto simples incidental",
+    "presentation": "Pessoa assintomática tem laudo conclusivo de cisto renal simples, classificação Bosniak I.",
+    "question": "Qual plano é coerente?",
+    "options": [
+      "Tomografia trimestral de rotina",
+      "Sem seguimento de imagem específico de rotina",
+      "Biópsia sistemática",
+      "Presumir carcinoma"
+    ],
+    "answer": 1,
+    "explanation": "Cisto simples bem caracterizado não exige imagem de seguimento rotineiro no contexto descrito.",
+    "reference": {
+      "title": "Canadian Urological Association — atualização de lesões renais císticas",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10263289/"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "cisto-renal-incidental-caracterizacao:f001",
+      "question": "Tamanho sozinho define categoria Bosniak?",
+      "answer": "Não. A classificação considera parede, septos, nódulos e realce, entre outros achados."
+    },
+    {
+      "id": "cisto-renal-incidental-caracterizacao:f002",
+      "question": "Como lidar com um laudo que não consegue caracterizar uma lesão complexa?",
+      "answer": "Organizar caracterização adequada, sem atribuir categoria ou benignidade antes de um exame que permita avaliá-la."
+    }
+  ],
+  "questions": [
+    {
+      "id": "cisto-renal-incidental-caracterizacao:q001",
+      "stem": "Uma mulher assintomática tem lesão renal identificada incidentalmente. A ultrassonografia não consegue avaliar bem se há componente sólido e descreve irregularidade da parede. Não há exame anterior que esclareça o achado nem categoria radiológica definida no laudo.\n\nQual abordagem é mais apropriada?",
+      "options": [
+        "Tratá-la como cisto simples só por ser incidental",
+        "Diagnosticar câncer com base na irregularidade isolada",
+        "Solicitar avaliação e caracterização pela imagem adequada antes de definir seguimento",
+        "Definir o plano só pelo maior diâmetro"
+      ],
+      "answer": 2,
+      "explanation": "A caracterização por imagem permite avaliar realce e componentes, orientar a categoria e planejar observação ou investigação conforme a condição clínica.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Uma mulher assintomática tem lesão renal identificada incidentalmente. A ultrassonografia não consegue avaliar bem se há componente sólido e descreve irregularidade da parede. Não há exame anterior que esclareça o achado nem categoria radiológica definida no laudo.\n\nQual abordagem é mais apropriada?",
+        "options": [
+          "Tratá-la como cisto simples só por ser incidental",
+          "Diagnosticar câncer com base na irregularidade isolada",
+          "Solicitar avaliação e caracterização pela imagem adequada antes de definir seguimento",
+          "Definir o plano só pelo maior diâmetro"
+        ],
+        "answer": 2,
+        "why": [
+          "Achado incidental pode ser benigno ou indeterminado, e a insuficiência da caracterização impede aplicar recomendações reservadas a cistos simples bem avaliados.",
+          "Uma parede irregular exige esclarecimento, mas não demonstra malignidade sozinha nem determina qual tratamento será adequado para a pessoa nesse contexto.",
+          "A caracterização por imagem permite avaliar realce e componentes, orientar a categoria e planejar observação ou investigação conforme a condição clínica.",
+          "O tamanho pode influenciar o manejo posterior, mas não substitui as características estruturais e de realce que ajudam a classificar a lesão."
+        ],
+        "key": "Cisto simples confirmado e lesão cística indeterminada não devem receber o mesmo plano.",
+        "ref": "Canadian Urological Association — atualização de lesões renais císticas",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10263289/",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese própria com leitura textual dirigida do acervo e confronto com referências oficiais. Nenhum enunciado ou imagem do acervo foi importado.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "Canadian Urological Association — atualização de lesões renais císticas",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10263289/",
+        "scope": "Classificação de Bosniak v2019, caracterização e seguimento por categoria."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Atlas de Radiologia — Estratégia MED",
+        "url": "https://drive.google.com/file/d/1d0DPGiplPTw74d4yz_nHM4SmskWfqsUz/view",
+        "scope": "Leitura dirigida da seção 3.20 sobre diferença entre cisto simples e massa sólida. O seguimento por categorias vem da diretriz. Arquivo no grupo “(raiz da coleção)” da coleção “Radiologia”; não equivale à leitura integral da pasta.",
+        "driveFileId": "1d0DPGiplPTw74d4yz_nHM4SmskWfqsUz",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}

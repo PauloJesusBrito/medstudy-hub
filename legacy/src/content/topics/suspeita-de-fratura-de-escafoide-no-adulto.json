@@ -1,0 +1,135 @@
+{
+  "schemaVersion": 1,
+  "id": "suspeita-de-fratura-de-escafoide-no-adulto",
+  "legacyIndex": null,
+  "area": "Cirurgia",
+  "specialty": "Ortopedia e Traumatologia",
+  "title": "Suspeita de fratura de escafoide no adulto",
+  "subtitle": "Dor radial no punho e limites da radiografia inicial",
+  "summary": [
+    [
+      "Localize a dor e examine o punho traumatizado",
+      "Queda sobre a mão estendida pode provocar lesões do punho, com ou sem deformidade. Dor na região do escafoide, incluindo a tabaqueira anatômica, sustenta suspeita, mas não confirma fratura. Procure também outras áreas dolorosas, edema e alterações neurovasculares."
+    ],
+    [
+      "Uma imagem inicial normal pode não mostrar a fratura",
+      "Se a história e o exame mantêm suspeita, não dê alta sem proteção e plano de reavaliação. NICE considera ressonância após avaliação clínica apropriada. O ACR admite ressonância sem contraste, tomografia sem contraste ou repetição radiográfica em 10 a 14 dias após radiografias negativas ou inconclusivas, conforme o cenário."
+    ],
+    [
+      "Defina um retorno concreto",
+      "Estabilize ou proteja o punho segundo o fluxo local enquanto a hipótese permanece relevante. Planeje prazo e local de avaliação e informe sinais que exigem retorno mais rápido, como piora importante, alteração sensitiva ou sinais de perfusão comprometida. Não prescreva retorno apenas se a pessoa lembrar de agendar."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Localize a dor e examine o punho traumatizado",
+      "html": "<p>Queda sobre a mão estendida pode provocar lesões do punho, com ou sem deformidade. Dor na região do escafoide, incluindo a tabaqueira anatômica, sustenta suspeita, mas não confirma fratura. Procure também outras áreas dolorosas, edema e alterações neurovasculares.</p>"
+    },
+    {
+      "title": "Uma imagem inicial normal pode não mostrar a fratura",
+      "html": "<p>Se a história e o exame mantêm suspeita, não dê alta sem proteção e plano de reavaliação. NICE considera ressonância após avaliação clínica apropriada. O ACR admite ressonância sem contraste, tomografia sem contraste ou repetição radiográfica em 10 a 14 dias após radiografias negativas ou inconclusivas, conforme o cenário.</p>"
+    },
+    {
+      "title": "Defina um retorno concreto",
+      "html": "<p>Estabilize ou proteja o punho segundo o fluxo local enquanto a hipótese permanece relevante. Planeje prazo e local de avaliação e informe sinais que exigem retorno mais rápido, como piora importante, alteração sensitiva ou sinais de perfusão comprometida. Não prescreva retorno apenas se a pessoa lembrar de agendar.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "NICE NG38 — avaliação de fraturas não complexas",
+      "url": "https://www.nice.org.uk/guidance/ng38/chapter/recommendations"
+    },
+    {
+      "title": "American College of Radiology — trauma agudo de mão ou punho",
+      "url": "https://acsearch.acr.org/docs/69418/Narrative/"
+    }
+  ],
+  "case": {
+    "title": "Dor focal apesar da radiografia negativa",
+    "presentation": "Adulto tem dor na tabaqueira anatômica após queda; a primeira radiografia não mostra fratura.",
+    "question": "Qual atitude é adequada?",
+    "options": [
+      "Excluir fratura sem considerar o exame físico",
+      "Manter a suspeita, proteger o punho e planejar reavaliação e imagem complementar",
+      "Liberar esforço intenso imediatamente",
+      "Confirmar fratura deslocada apenas pela dor"
+    ],
+    "answer": 1,
+    "explanation": "A radiografia inicial pode não mostrar uma fratura. A combinação de exame físico e evolução orienta a necessidade de reavaliação.",
+    "reference": {
+      "title": "NICE NG38 — avaliação de fraturas não complexas",
+      "url": "https://www.nice.org.uk/guidance/ng38/chapter/recommendations"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "suspeita-de-fratura-de-escafoide-no-adulto:f001",
+      "question": "Uma radiografia inicialmente normal encerra toda suspeita de escafoide?",
+      "answer": "Não. Se a suspeita clínica permanece, a pessoa precisa de proteção e plano de avaliação complementar."
+    },
+    {
+      "id": "suspeita-de-fratura-de-escafoide-no-adulto:f002",
+      "question": "Que modalidade pode avaliar fratura oculta sem contraste?",
+      "answer": "Ressonância magnética; a seleção do exame depende da avaliação e da disponibilidade."
+    }
+  ],
+  "questions": [
+    {
+      "id": "suspeita-de-fratura-de-escafoide-no-adulto:q001",
+      "stem": "Uma pessoa adulta cai sobre a mão estendida e apresenta dor focal radial no punho e sensibilidade na tabaqueira anatômica. A radiografia inicial foi negativa, mas a equipe considera a suspeita clínica persistente. A perfusão e a sensibilidade distal estão preservadas.\n\nQual plano é mais apropriado?",
+      "options": [
+        "Dar alta sem proteção ou retorno porque a radiografia está normal",
+        "Proteger o punho e organizar reavaliação com exame complementar conforme o protocolo local",
+        "Confirmar entorse simples pela ausência de deformidade",
+        "Permitir esforço completo e repetir imagem só após meses"
+      ],
+      "answer": 1,
+      "explanation": "Proteção temporária e avaliação complementar em prazo definido ajudam a evitar perda de seguimento quando a suspeita clínica permanece relevante apesar da radiografia.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Uma pessoa adulta cai sobre a mão estendida e apresenta dor focal radial no punho e sensibilidade na tabaqueira anatômica. A radiografia inicial foi negativa, mas a equipe considera a suspeita clínica persistente. A perfusão e a sensibilidade distal estão preservadas.\n\nQual plano é mais apropriado?",
+        "options": [
+          "Dar alta sem proteção ou retorno porque a radiografia está normal",
+          "Proteger o punho e organizar reavaliação com exame complementar conforme o protocolo local",
+          "Confirmar entorse simples pela ausência de deformidade",
+          "Permitir esforço completo e repetir imagem só após meses"
+        ],
+        "answer": 1,
+        "why": [
+          "Imagem inicial negativa não exclui lesão oculta diante de sensibilidade focal, e a falta de plano pode atrasar reconhecimento e tratamento adequados.",
+          "Proteção temporária e avaliação complementar em prazo definido ajudam a evitar perda de seguimento quando a suspeita clínica permanece relevante apesar da radiografia.",
+          "Ausência de deformidade é compatível com algumas fraturas sem desvio, de modo que esse achado não permite concluir que há apenas entorse.",
+          "Adiar por meses ou permitir carga indiscriminada ignora a hipótese de fratura oculta e não constitui acompanhamento apropriado na fase inicial."
+        ],
+        "key": "Plano de reavaliação é parte do cuidado, não um substituto opcional da radiografia.",
+        "ref": "NICE NG38 — avaliação de fraturas não complexas",
+        "url": "https://www.nice.org.uk/guidance/ng38/chapter/recommendations",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Os slides localizados não foram usados; a avaliação segue orientações clínicas e de radiologia.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": false,
+    "externalReview": [
+      {
+        "title": "NICE NG38 — avaliação de fraturas não complexas",
+        "url": "https://www.nice.org.uk/guidance/ng38/chapter/recommendations",
+        "scope": "Considerar ressonância após exame clínico cuidadoso se houver suspeita de fratura de escafoide."
+      },
+      {
+        "title": "American College of Radiology — trauma agudo de mão ou punho",
+        "url": "https://acsearch.acr.org/docs/69418/Narrative/",
+        "scope": "Opções de imagem quando radiografias iniciais são negativas ou inconclusivas."
+      }
+    ],
+    "sourceCoverage": []
+  }
+}
