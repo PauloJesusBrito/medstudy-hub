@@ -1,0 +1,147 @@
+{
+  "schemaVersion": 1,
+  "id": "tosse-cronica-no-adulto-avaliacao-inicial",
+  "legacyIndex": null,
+  "area": "Clínica Médica",
+  "specialty": "Pneumologia",
+  "title": "Tosse crônica no adulto: avaliação inicial",
+  "subtitle": "História dirigida, exames iniciais e limites de tratamentos empíricos",
+  "summary": [
+    [
+      "Organize a história pela duração e pelos sinais de alerta",
+      "Tosse por mais de oito semanas no adulto costuma ser classificada como crônica. Pergunte por hemoptise, febre persistente, emagrecimento, dispneia, tabagismo, exposições e uso de medicamentos. Achados preocupantes mudam a urgência e não devem ser mascarados por tentativas sucessivas de tratamento sintomático."
+    ],
+    [
+      "Radiografia e espirometria ajudam a decidir o próximo passo",
+      "No cenário habitual, comece com avaliação clínica, radiografia de tórax recente e espirometria. Analise pistas de doença de vias aéreas, alterações de vias aéreas superiores, refluxo ou tosse ligada a inibidor da ECA. Tomografia não é rotina se exame e radiografia não apontam para outra causa."
+    ],
+    [
+      "Conduza testes e tratamentos dirigidos",
+      "Revise medicamentos com a equipe que os prescreveu. Não use inibidor de bomba de prótons indiscriminadamente se faltam sintomas ou evidências que apontem para refluxo ácido. Se a tosse persistir apesar da avaliação inicial, reavalie o diagnóstico, a qualidade dos exames e a necessidade de encaminhamento."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Organize a história pela duração e pelos sinais de alerta",
+      "html": "<p>Tosse por mais de oito semanas no adulto costuma ser classificada como crônica. Pergunte por hemoptise, febre persistente, emagrecimento, dispneia, tabagismo, exposições e uso de medicamentos. Achados preocupantes mudam a urgência e não devem ser mascarados por tentativas sucessivas de tratamento sintomático.</p>"
+    },
+    {
+      "title": "Radiografia e espirometria ajudam a decidir o próximo passo",
+      "html": "<p>No cenário habitual, comece com avaliação clínica, radiografia de tórax recente e espirometria. Analise pistas de doença de vias aéreas, alterações de vias aéreas superiores, refluxo ou tosse ligada a inibidor da ECA. Tomografia não é rotina se exame e radiografia não apontam para outra causa.</p>"
+    },
+    {
+      "title": "Conduza testes e tratamentos dirigidos",
+      "html": "<p>Revise medicamentos com a equipe que os prescreveu. Não use inibidor de bomba de prótons indiscriminadamente se faltam sintomas ou evidências que apontem para refluxo ácido. Se a tosse persistir apesar da avaliação inicial, reavalie o diagnóstico, a qualidade dos exames e a necessidade de encaminhamento.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "European Respiratory Society — diretriz de tosse crônica",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6942543/"
+    },
+    {
+      "title": "British Thoracic Society — orientação clínica para tosse crônica no adulto",
+      "url": "https://www.brit-thoracic.org.uk/clinical-resources/clinical-statements/cough-adults/"
+    },
+    {
+      "title": "Livro Estratégico — Introdução à Pneumologia",
+      "url": "https://drive.google.com/file/d/1mneY9JC79Tmw0Sv6ViWB7X0VMN7iSlaA/view"
+    }
+  ],
+  "case": {
+    "title": "Tosse persistente sem dados de refluxo",
+    "presentation": "Adulto com tosse há três meses não relata azia. Ainda não fez radiografia nem espirometria.",
+    "question": "Qual estratégia inicial é mais adequada?",
+    "options": [
+      "Tratar refluxo indefinidamente sem avaliação",
+      "Caracterizar a tosse, revisar medicamentos e realizar exames iniciais apropriados",
+      "Solicitar tomografia de rotina em qualquer quadro",
+      "Ignorar porque tosse é sempre autolimitada"
+    ],
+    "answer": 1,
+    "explanation": "História dirigida, radiografia e espirometria orientam o raciocínio; tratamento empírico universal para refluxo não é recomendado.",
+    "reference": {
+      "title": "European Respiratory Society — diretriz de tosse crônica",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6942543/"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "tosse-cronica-no-adulto-avaliacao-inicial:f001",
+      "question": "Quais exames de imagem e função são usuais na avaliação inicial?",
+      "answer": "Radiografia de tórax e espirometria, além de outros definidos pelo quadro."
+    },
+    {
+      "id": "tosse-cronica-no-adulto-avaliacao-inicial:f002",
+      "question": "O uso de inibidor da ECA é relevante mesmo sem relação temporal evidente?",
+      "answer": "Sim. Pode contribuir para tosse e merece revisão apropriada do tratamento."
+    }
+  ],
+  "questions": [
+    {
+      "id": "tosse-cronica-no-adulto-avaliacao-inicial:q001",
+      "stem": "Uma mulher adulta procura a UBS por tosse seca há dez semanas. Não tem hemoptise nem perda ponderal, desconhece o resultado de exames respiratórios recentes e usa um inibidor da ECA. Quer iniciar um medicamento para refluxo apesar de não ter sintomas sugestivos.\n\nQual é a orientação mais apropriada?",
+      "options": [
+        "Começar tratamento indefinido para refluxo sem reavaliar",
+        "Revisar o medicamento com a equipe e organizar radiografia e espirometria conforme a avaliação clínica",
+        "Solicitar tomografia como único exame inicial para toda tosse",
+        "Suspender todas as medicações e não investigar outras causas"
+      ],
+      "answer": 1,
+      "explanation": "A revisão de um medicamento associado à tosse, junto com avaliação respiratória básica, orienta investigar causas prováveis sem apostar em uma explicação não demonstrada.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Uma mulher adulta procura a UBS por tosse seca há dez semanas. Não tem hemoptise nem perda ponderal, desconhece o resultado de exames respiratórios recentes e usa um inibidor da ECA. Quer iniciar um medicamento para refluxo apesar de não ter sintomas sugestivos.\n\nQual é a orientação mais apropriada?",
+        "options": [
+          "Começar tratamento indefinido para refluxo sem reavaliar",
+          "Revisar o medicamento com a equipe e organizar radiografia e espirometria conforme a avaliação clínica",
+          "Solicitar tomografia como único exame inicial para toda tosse",
+          "Suspender todas as medicações e não investigar outras causas"
+        ],
+        "answer": 1,
+        "why": [
+          "Refluxo não deve ser presumido em todo adulto com tosse crônica, principalmente sem sinais correspondentes e antes da avaliação de causas concorrentes.",
+          "A revisão de um medicamento associado à tosse, junto com avaliação respiratória básica, orienta investigar causas prováveis sem apostar em uma explicação não demonstrada.",
+          "Tomografia não é o único exame inicial nem rotina em uma apresentação sem sinais preocupantes; a indicação depende dos achados da avaliação inicial.",
+          "Suspensão indiscriminada traz riscos e não permite interpretar adequadamente a contribuição de cada fator nem avaliar a necessidade de seguir investigando."
+        ],
+        "key": "Revise causas tratáveis e use exames básicos antes de recorrer a testes ou tratamentos mais amplos.",
+        "ref": "European Respiratory Society — diretriz de tosse crônica",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6942543/",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese própria com leitura textual dirigida do acervo e confronto com referências oficiais. Nenhum enunciado ou imagem do acervo foi importado.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "European Respiratory Society — diretriz de tosse crônica",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6942543/",
+        "scope": "Exame inicial, uso não rotineiro de tomografia e escolha de tratamentos dirigidos."
+      },
+      {
+        "title": "British Thoracic Society — orientação clínica para tosse crônica no adulto",
+        "url": "https://www.brit-thoracic.org.uk/clinical-resources/clinical-statements/cough-adults/",
+        "scope": "História, sinais de alerta, medicamentos e exames básicos."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Livro Estratégico — Introdução à Pneumologia",
+        "url": "https://drive.google.com/file/d/1mneY9JC79Tmw0Sv6ViWB7X0VMN7iSlaA/view",
+        "scope": "Leitura dirigida sobre tosse crônica e possíveis causas comuns; estratégia inicial confirmada em ERS e BTS. Arquivo no grupo “4 Introdução à Pneumologia” da coleção “Pneumologia 🫁”; não equivale à leitura integral da pasta.",
+        "driveFileId": "1mneY9JC79Tmw0Sv6ViWB7X0VMN7iSlaA",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}

@@ -1,0 +1,138 @@
+{
+  "schemaVersion": 1,
+  "id": "dlco-baixa-interpretacao",
+  "legacyIndex": null,
+  "area": "Clínica Médica",
+  "specialty": "Pneumologia",
+  "title": "DLCO baixa: interpretação com volumes e hemoglobina",
+  "subtitle": "Como combinar qualidade técnica, VA, KCO e o padrão funcional",
+  "summary": [
+    [
+      "Verifique qualidade e hemoglobina antes de concluir",
+      "A DLCO ajuda a caracterizar a transferência de gás, mas não identifica uma doença sozinha. Confira se a manobra foi aceitável, se a hemoglobina foi considerada na interpretação e se o resultado está abaixo do limite inferior da normalidade para a referência utilizada."
+    ],
+    [
+      "Leia VA e KCO juntos, sem chamar KCO de correção",
+      "O volume alveolar medido na manobra (VA) não é sinônimo de capacidade pulmonar total. KCO normal não corrige DLCO baixa quando VA está reduzido. Um VA baixo pode resultar de inspiração incompleta ou de distribuição desigual de gás, além de redução verdadeira de volume."
+    ],
+    [
+      "Cruze com espirometria, volumes e contexto clínico",
+      "Com VA preservado, anemia, alterações vasculares pulmonares ou enfisema podem participar do diferencial de DLCO baixa. Se VA está baixo, observe KCO e compare VA com os volumes medidos por outra técnica, quando disponíveis. Nenhuma dessas combinações substitui história e exames dirigidos."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Verifique qualidade e hemoglobina antes de concluir",
+      "html": "<p>A DLCO ajuda a caracterizar a transferência de gás, mas não identifica uma doença sozinha. Confira se a manobra foi aceitável, se a hemoglobina foi considerada na interpretação e se o resultado está abaixo do limite inferior da normalidade para a referência utilizada.</p>"
+    },
+    {
+      "title": "Leia VA e KCO juntos, sem chamar KCO de correção",
+      "html": "<p>O volume alveolar medido na manobra (VA) não é sinônimo de capacidade pulmonar total. KCO normal não corrige DLCO baixa quando VA está reduzido. Um VA baixo pode resultar de inspiração incompleta ou de distribuição desigual de gás, além de redução verdadeira de volume.</p>"
+    },
+    {
+      "title": "Cruze com espirometria, volumes e contexto clínico",
+      "html": "<p>Com VA preservado, anemia, alterações vasculares pulmonares ou enfisema podem participar do diferencial de DLCO baixa. Se VA está baixo, observe KCO e compare VA com os volumes medidos por outra técnica, quando disponíveis. Nenhuma dessas combinações substitui história e exames dirigidos.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "ERS/ATS — interpretação de testes de função pulmonar",
+      "url": "https://publications.ersnet.org/content/erj/60/1/2101499"
+    },
+    {
+      "title": "Fisiologia e função respiratória — material do acervo",
+      "url": "https://drive.google.com/file/d/1mneY9JC79Tmw0Sv6ViWB7X0VMN7iSlaA/view"
+    }
+  ],
+  "case": {
+    "title": "Dispneia com anemia e espirometria sem obstrução",
+    "presentation": "Uma pessoa com dispneia tem DLCO abaixo do limite inferior, VA preservado e anemia registrada no hemograma. O laudo não informa ajuste para hemoglobina.",
+    "question": "Qual dado precisa ser considerado antes da conclusão etiológica?",
+    "options": [
+      "Somente a relação VEF1/CVF",
+      "Somente o valor da saturação de repouso",
+      "Hemoglobina e qualidade da manobra, além do contexto",
+      "Apenas se o KCO está acima do previsto"
+    ],
+    "answer": 2,
+    "explanation": "A anemia pode reduzir a DLCO medida. É preciso verificar se a referência foi ajustada para hemoglobina e interpretar o achado no conjunto.",
+    "reference": {
+      "title": "ERS/ATS — interpretação de testes de função pulmonar",
+      "url": "https://publications.ersnet.org/content/erj/60/1/2101499"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "dlco-baixa-interpretacao:f001",
+      "question": "KCO normal exclui alteração da troca gasosa com VA baixo?",
+      "answer": "Não. Ele não corrige automaticamente uma DLCO baixa em volume alveolar reduzido."
+    },
+    {
+      "id": "dlco-baixa-interpretacao:f002",
+      "question": "VA e capacidade pulmonar total são sempre intercambiáveis?",
+      "answer": "Não. O VA da manobra depende de comunicação com as regiões ventiladas e da qualidade da inspiração."
+    }
+  ],
+  "questions": [
+    {
+      "id": "dlco-baixa-interpretacao:q001",
+      "stem": "Uma mulher de 55 anos investiga dispneia aos esforços. A DLCO está abaixo do limite inferior da normalidade, o volume alveolar está preservado e não há defeito ventilatório na espirometria. O hemograma recente mostra anemia e o laudo não registra ajuste de referência para hemoglobina.\n\nQual é a leitura inicial mais apropriada?",
+      "options": [
+        "Concluir doença vascular pulmonar a partir da DLCO",
+        "Verificar qualidade e a interpretação com referência ajustada para a hemoglobina",
+        "Excluir causas pulmonares porque a espirometria é normal",
+        "Solicitar tratamento de doença intersticial sem exames complementares"
+      ],
+      "answer": 1,
+      "explanation": "Conferir aceitabilidade e hemoglobina evita atribuir prematuramente o resultado ao pulmão; se a alteração persistir, a investigação é dirigida pelo contexto.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Uma mulher de 55 anos investiga dispneia aos esforços. A DLCO está abaixo do limite inferior da normalidade, o volume alveolar está preservado e não há defeito ventilatório na espirometria. O hemograma recente mostra anemia e o laudo não registra ajuste de referência para hemoglobina.\n\nQual é a leitura inicial mais apropriada?",
+        "options": [
+          "Concluir doença vascular pulmonar a partir da DLCO",
+          "Verificar qualidade e a interpretação com referência ajustada para a hemoglobina",
+          "Excluir causas pulmonares porque a espirometria é normal",
+          "Solicitar tratamento de doença intersticial sem exames complementares"
+        ],
+        "answer": 1,
+        "why": [
+          "A doença vascular entra no diferencial, mas o padrão não é específico e a anemia pode contribuir para a alteração observada.",
+          "Conferir aceitabilidade e hemoglobina evita atribuir prematuramente o resultado ao pulmão; se a alteração persistir, a investigação é dirigida pelo contexto.",
+          "Uma espirometria normal não exclui alterações de difusão, doença vascular pulmonar ou outras causas respiratórias que ainda precisam ser consideradas.",
+          "DLCO isolada não confirma doença intersticial e não justifica iniciar tratamento sem avaliação clínica, imagem e investigação apropriadas para o caso."
+        ],
+        "key": "Um resultado de DLCO começa a ser interpretado pela qualidade da manobra e pelo contexto, inclusive hemoglobina.",
+        "ref": "ERS/ATS — interpretação de testes de função pulmonar",
+        "url": "https://publications.ersnet.org/content/erj/60/1/2101499",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese própria com leitura textual dirigida do acervo e confronto com referências oficiais. Nenhum enunciado ou imagem do acervo foi importado.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "ERS/ATS — interpretação de testes de função pulmonar",
+        "url": "https://publications.ersnet.org/content/erj/60/1/2101499",
+        "scope": "Interpretação de DLCO, VA e KCO, ajuste da referência para hemoglobina e figuras de padrões funcionais."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Fisiologia e função respiratória — material do acervo",
+        "url": "https://drive.google.com/file/d/1mneY9JC79Tmw0Sv6ViWB7X0VMN7iSlaA/view",
+        "scope": "Leitura dirigida do trecho sobre difusão pulmonar e DLCO; a sequência interpretativa vem da norma ERS/ATS. Arquivo no grupo “4 Introdução à Pneumologia” da coleção “Pneumologia 🫁”; não equivale à leitura integral da pasta.",
+        "driveFileId": "1mneY9JC79Tmw0Sv6ViWB7X0VMN7iSlaA",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}

@@ -1,0 +1,135 @@
+{
+  "schemaVersion": 1,
+  "id": "constipacao-cronica-no-adulto-investigacao",
+  "legacyIndex": null,
+  "area": "Clínica Médica",
+  "specialty": "Gastroenterologia",
+  "title": "Constipação crônica no adulto: quando investigar além do básico",
+  "subtitle": "Sinais de alarme, disfunção evacuatória e avaliação de trânsito",
+  "summary": [
+    [
+      "História não é só frequência de evacuações",
+      "Pergunte sobre consistência das fezes, esforço, sensação de bloqueio ou esvaziamento incompleto, manobras digitais e medicamentos. Considere causas secundárias, incluindo fármacos constipantes e doenças associadas, e realize exame abdominal e anorretal conforme a situação."
+    ],
+    [
+      "Reconheça quando é preciso investigar lesão estrutural",
+      "Sangramento, anemia ou perda involuntária de peso exigem avaliação dirigida. Sem sinais de alarme e com rastreamento colorretal apropriado em dia, colonoscopia não é de rotina apenas por constipação; a necessidade muda com antecedentes e achados clínicos."
+    ],
+    [
+      "Suspeita de disfunção evacuatória muda o próximo exame",
+      "Em sintomas persistentes apesar de medidas iniciais e laxativos apropriados, especialmente com bloqueio ou manobras digitais, considere avaliação anorretal com manometria e expulsão do balão. Se houver distúrbio evacuatório, avalie biofeedback. Estudo de trânsito ganha utilidade quando os exames anorretais não demonstram disfunção ou os sintomas persistem após tratar a identificada."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "História não é só frequência de evacuações",
+      "html": "<p>Pergunte sobre consistência das fezes, esforço, sensação de bloqueio ou esvaziamento incompleto, manobras digitais e medicamentos. Considere causas secundárias, incluindo fármacos constipantes e doenças associadas, e realize exame abdominal e anorretal conforme a situação.</p>"
+    },
+    {
+      "title": "Reconheça quando é preciso investigar lesão estrutural",
+      "html": "<p>Sangramento, anemia ou perda involuntária de peso exigem avaliação dirigida. Sem sinais de alarme e com rastreamento colorretal apropriado em dia, colonoscopia não é de rotina apenas por constipação; a necessidade muda com antecedentes e achados clínicos.</p>"
+    },
+    {
+      "title": "Suspeita de disfunção evacuatória muda o próximo exame",
+      "html": "<p>Em sintomas persistentes apesar de medidas iniciais e laxativos apropriados, especialmente com bloqueio ou manobras digitais, considere avaliação anorretal com manometria e expulsão do balão. Se houver distúrbio evacuatório, avalie biofeedback. Estudo de trânsito ganha utilidade quando os exames anorretais não demonstram disfunção ou os sintomas persistem após tratar a identificada.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "AGA — atualização clínica sobre constipação refratária",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41504675/"
+    },
+    {
+      "title": "AGA — avaliação e manejo da constipação",
+      "url": "https://gastro.org/clinical-guidance/evaluation-and-management-of-constipation/"
+    }
+  ],
+  "case": {
+    "title": "Sensação de bloqueio apesar de fezes amolecidas",
+    "presentation": "Pessoa de 50 anos usa laxativo, com fezes mais macias, mas ainda recorre a manobras digitais e refere sensação de obstrução.",
+    "question": "Qual tipo de investigação ajuda a esclarecer o mecanismo?",
+    "options": [
+      "Avaliação da função anorretal",
+      "Endoscopia digestiva alta de rotina",
+      "Exame de trânsito como primeiro passo em todos os casos",
+      "Nenhum exame, porque fezes macias excluem problema funcional"
+    ],
+    "answer": 0,
+    "explanation": "A dificuldade de expulsão apesar de amolecimento favorece procurar disfunção evacuatória.",
+    "reference": {
+      "title": "AGA — atualização clínica sobre constipação refratária",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41504675/"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "constipacao-cronica-no-adulto-investigacao:f001",
+      "question": "Constipação sem alarme sempre exige colonoscopia?",
+      "answer": "Não. Considere sinais de alarme, antecedentes e se o rastreamento indicado está em dia."
+    },
+    {
+      "id": "constipacao-cronica-no-adulto-investigacao:f002",
+      "question": "Quais testes ajudam a avaliar saída evacuatória?",
+      "answer": "Manometria anorretal e teste de expulsão do balão, interpretados no contexto."
+    }
+  ],
+  "questions": [
+    {
+      "id": "constipacao-cronica-no-adulto-investigacao:q001",
+      "stem": "Um homem de 53 anos relata esforço evacuatório, sensação de bloqueio e manobras digitais quase diárias há oito meses. Com medidas iniciais e laxativo osmótico passou a eliminar fezes mais macias, mas a dificuldade de expulsão continua. Nega sangramento, perda de peso ou anemia e o rastreamento colorretal está em dia.\n\nQual é o próximo passo mais útil para investigar o mecanismo?",
+      "options": [
+        "Colonoscopia obrigatória por tempo de sintomas",
+        "Avaliação anorretal com manometria e teste de expulsão do balão",
+        "Diagnosticar trânsito lento e encaminhar diretamente à cirurgia",
+        "Afastar disfunção evacuatória porque a consistência melhorou"
+      ],
+      "answer": 1,
+      "explanation": "A persistência de sintomas de saída após medidas iniciais orienta avaliação anorretal objetiva, que pode identificar um mecanismo tratável com biofeedback.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Um homem de 53 anos relata esforço evacuatório, sensação de bloqueio e manobras digitais quase diárias há oito meses. Com medidas iniciais e laxativo osmótico passou a eliminar fezes mais macias, mas a dificuldade de expulsão continua. Nega sangramento, perda de peso ou anemia e o rastreamento colorretal está em dia.\n\nQual é o próximo passo mais útil para investigar o mecanismo?",
+        "options": [
+          "Colonoscopia obrigatória por tempo de sintomas",
+          "Avaliação anorretal com manometria e teste de expulsão do balão",
+          "Diagnosticar trânsito lento e encaminhar diretamente à cirurgia",
+          "Afastar disfunção evacuatória porque a consistência melhorou"
+        ],
+        "answer": 1,
+        "why": [
+          "O quadro isolado, sem sinais de alarme e com rastreamento em dia, não determina colonoscopia; pode haver outras indicações individuais.",
+          "A persistência de sintomas de saída após medidas iniciais orienta avaliação anorretal objetiva, que pode identificar um mecanismo tratável com biofeedback.",
+          "Trânsito lento não é comprovado pelos sintomas, e antes de consideração cirúrgica é necessário investigar mecanismos e excluir disfunção evacuatória.",
+          "Consistência mais macia pode aliviar parte dos sintomas, mas não exclui dificuldade de coordenação ou de expulsão do conteúdo retal."
+        ],
+        "key": "Sintomas de saída persistentes após medidas iniciais merecem avaliação da função anorretal.",
+        "ref": "AGA — atualização clínica sobre constipação refratária",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41504675/",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "A busca no inventário encontrou capítulos de constipação principalmente na coleção de Pediatria e no banco de questões; não foram usados como fonte textual para este capítulo de adultos.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": false,
+    "externalReview": [
+      {
+        "title": "AGA — atualização clínica sobre constipação refratária",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41504675/",
+        "scope": "Causas secundárias, avaliação anorretal, indicação de biofeedback e papel do trânsito na refratariedade."
+      },
+      {
+        "title": "AGA — avaliação e manejo da constipação",
+        "url": "https://gastro.org/clinical-guidance/evaluation-and-management-of-constipation/",
+        "scope": "Sinais de alarme, indicação de colonoscopia e sequência de exames fisiológicos."
+      }
+    ],
+    "sourceCoverage": []
+  }
+}
