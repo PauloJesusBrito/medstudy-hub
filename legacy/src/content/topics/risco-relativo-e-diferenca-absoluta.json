@@ -1,0 +1,138 @@
+{
+  "schemaVersion": 1,
+  "id": "risco-relativo-e-diferenca-absoluta",
+  "legacyIndex": null,
+  "area": "Medicina Preventiva e APS",
+  "specialty": "Epidemiologia",
+  "title": "Risco relativo e diferença absoluta de risco",
+  "subtitle": "Como ler efeitos de uma exposição sem confundir razão e excesso de casos",
+  "summary": [
+    [
+      "Calcule o risco com o denominador correto",
+      "Em dois grupos acompanhados por um intervalo comparável, divida o número de episódios novos pelo total de pessoas inicialmente sob risco no respectivo grupo. A razão de riscos divide o risco de um grupo pelo risco do outro. Uma razão de 2 significa risco duas vezes maior no primeiro grupo, não aumento de dois pontos percentuais."
+    ],
+    [
+      "A diferença absoluta informa o excesso de casos",
+      "Para riscos de 9% e 3%, respectivamente, a razão é 3, mas a diferença é 6 pontos percentuais, ou seis casos adicionais por 100 pessoas observadas no período. A mesma razão pode corresponder a diferenças absolutas muito distintas se o risco de referência mudar."
+    ],
+    [
+      "Não trate toda associação como causa",
+      "A diferença de riscos observada é uma comparação descritiva. Afirmar que a exposição causou o excesso pede desenho e análise compatíveis, considerando confundimento, seleção e erros de mensuração. Comunique o período de acompanhamento e, quando disponível, a incerteza da estimativa."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Calcule o risco com o denominador correto",
+      "html": "<p>Em dois grupos acompanhados por um intervalo comparável, divida o número de episódios novos pelo total de pessoas inicialmente sob risco no respectivo grupo. A razão de riscos divide o risco de um grupo pelo risco do outro. Uma razão de 2 significa risco duas vezes maior no primeiro grupo, não aumento de dois pontos percentuais.</p>"
+    },
+    {
+      "title": "A diferença absoluta informa o excesso de casos",
+      "html": "<p>Para riscos de 9% e 3%, respectivamente, a razão é 3, mas a diferença é 6 pontos percentuais, ou seis casos adicionais por 100 pessoas observadas no período. A mesma razão pode corresponder a diferenças absolutas muito distintas se o risco de referência mudar.</p>"
+    },
+    {
+      "title": "Não trate toda associação como causa",
+      "html": "<p>A diferença de riscos observada é uma comparação descritiva. Afirmar que a exposição causou o excesso pede desenho e análise compatíveis, considerando confundimento, seleção e erros de mensuração. Comunique o período de acompanhamento e, quando disponível, a incerteza da estimativa.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "CDC — Field Epidemiology Manual: analisar e interpretar dados",
+      "url": "https://www.cdc.gov/field-epi-manual/php/chapters/analyze-interpret-data.html"
+    },
+    {
+      "title": "Pesquisa Epidemiológica e Medidas de Associação — slides",
+      "url": "https://drive.google.com/file/d/1q884RtbQIGZoGWD_E_sQuyiMnq_alxFd/view"
+    }
+  ],
+  "case": {
+    "title": "Igual razão, impacto diferente",
+    "presentation": "Dois levantamentos fictícios estimaram riscos de 12% contra 6% e 2% contra 1% no mesmo período.",
+    "question": "Como se comparam os resultados?",
+    "options": [
+      "Razão igual e diferenças absolutas distintas",
+      "Diferenças iguais e razões distintas",
+      "Razão e diferença iguais",
+      "Nenhuma medida pode ser calculada"
+    ],
+    "answer": 0,
+    "explanation": "Cada razão é 2, mas as diferenças são 6 e 1 ponto percentual, respectivamente.",
+    "reference": {
+      "title": "CDC — Field Epidemiology Manual: analisar e interpretar dados",
+      "url": "https://www.cdc.gov/field-epi-manual/php/chapters/analyze-interpret-data.html"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "risco-relativo-e-diferenca-absoluta:f001",
+      "question": "Como calcular a razão de riscos?",
+      "answer": "Divida o risco no grupo de interesse pelo risco no grupo de referência."
+    },
+    {
+      "id": "risco-relativo-e-diferenca-absoluta:f002",
+      "question": "Como expressar 8% menos 5%?",
+      "answer": "Três pontos percentuais, equivalentes a três casos adicionais por 100 pessoas no período observado."
+    }
+  ],
+  "questions": [
+    {
+      "id": "risco-relativo-e-diferenca-absoluta:q001",
+      "stem": "Uma equipe acompanha dois grupos sem o desfecho no início. Em doze meses, há 30 casos entre 250 pessoas expostas e 10 casos entre 250 pessoas não expostas. O levantamento ainda não foi ajustado para possíveis confundidores.\n\nQual é a interpretação correta?",
+      "options": [
+        "O risco relativo é 8 e a diferença é 3 pontos percentuais",
+        "O risco relativo é 3, a diferença é 8 pontos percentuais e os números não confirmam causalidade sozinhos",
+        "O risco relativo é 3 e a diferença é 200 pontos percentuais",
+        "A exposição causou exatamente 20 casos, ainda que existam confundidores"
+      ],
+      "answer": 1,
+      "explanation": "Dividir 12% por 4% dá 3 e subtrair dá 8 pontos percentuais; a comparação bruta não elimina confundimento nem prova causa.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Uma equipe acompanha dois grupos sem o desfecho no início. Em doze meses, há 30 casos entre 250 pessoas expostas e 10 casos entre 250 pessoas não expostas. O levantamento ainda não foi ajustado para possíveis confundidores.\n\nQual é a interpretação correta?",
+        "options": [
+          "O risco relativo é 8 e a diferença é 3 pontos percentuais",
+          "O risco relativo é 3, a diferença é 8 pontos percentuais e os números não confirmam causalidade sozinhos",
+          "O risco relativo é 3 e a diferença é 200 pontos percentuais",
+          "A exposição causou exatamente 20 casos, ainda que existam confundidores"
+        ],
+        "answer": 1,
+        "why": [
+          "Os riscos são 12% e 4%; dividir e subtrair esses valores revela que a alternativa trocou a razão pela diferença absoluta.",
+          "Dividir 12% por 4% dá 3 e subtrair dá 8 pontos percentuais; a comparação bruta não elimina confundimento nem prova causa.",
+          "Duzentos por cento corresponde ao aumento relativo em relação a 4%, e não a uma diferença absoluta de 200 pontos percentuais.",
+          "A diferença bruta de contagem em grupos de tamanho igual não demonstra que a exposição tenha causado cada um dos casos excedentes."
+        ],
+        "key": "Informe razão e diferença juntas, com os denominadores e o período.",
+        "ref": "CDC — Field Epidemiology Manual: analisar e interpretar dados",
+        "url": "https://www.cdc.gov/field-epi-manual/php/chapters/analyze-interpret-data.html",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese própria com leitura textual dirigida do acervo e confronto com referências oficiais. Nenhum enunciado ou imagem do acervo foi importado.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "CDC — Field Epidemiology Manual: analisar e interpretar dados",
+        "url": "https://www.cdc.gov/field-epi-manual/php/chapters/analyze-interpret-data.html",
+        "scope": "Comparação de riscos, medidas de associação e limites da atribuição causal."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Pesquisa Epidemiológica e Medidas de Associação — slides",
+        "url": "https://drive.google.com/file/d/1q884RtbQIGZoGWD_E_sQuyiMnq_alxFd/view",
+        "scope": "Leitura dirigida das seções sobre risco relativo, diferença de riscos e risco atribuível proporcional. Números dos casos são inéditos. Arquivo no grupo “10 - Pesquisa Epidemiológica e Medidas de Associação” da coleção “Medicina Preventiva”; não equivale à leitura integral da pasta.",
+        "driveFileId": "1q884RtbQIGZoGWD_E_sQuyiMnq_alxFd",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}

@@ -1,0 +1,135 @@
+{
+  "schemaVersion": 1,
+  "id": "miastenia-gravis-fatigabilidade-e-alerta",
+  "legacyIndex": null,
+  "area": "Clínica Médica",
+  "specialty": "Neurologia",
+  "title": "Miastenia gravis: fatigabilidade e sinais de crise",
+  "subtitle": "Reconhecimento clínico, investigação dirigida e proteção respiratória",
+  "summary": [
+    [
+      "O padrão é flutuação com fadiga",
+      "Fraqueza que se agrava com esforço repetido e melhora com repouso pode sugerir miastenia gravis. Pergunte se a ptose ou diplopia aumenta ao longo do dia, e se a mastigação, a sustentação da cabeça ou a fala pioram com o uso prolongado. O potencial envolvimento bulbar ou respiratório muda a prioridade da avaliação."
+    ],
+    [
+      "Investigação em contexto estável",
+      "A confirmação combina o quadro clínico com testes pertinentes, como anticorpos contra o receptor de acetilcolina ou MuSK e estudos neurofisiológicos. Resultado negativo de um único anticorpo não exclui todos os casos. O diagnóstico diferencial deve considerar outras causas neurológicas e oftalmológicas, sobretudo quando houver sinais atípicos."
+    ],
+    [
+      "Não espere falência respiratória evidente",
+      "Dispneia nova, tosse muito fraca, incapacidade de lidar com secreções ou disfagia rapidamente progressiva demandam avaliação hospitalar urgente. Em ambiente monitorado, avalie ventilação e proteção de via aérea de forma seriada. Uma saturação inicial normal não deve ser usada isoladamente para tranquilizar diante de fraqueza progressiva."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "O padrão é flutuação com fadiga",
+      "html": "<p>Fraqueza que se agrava com esforço repetido e melhora com repouso pode sugerir miastenia gravis. Pergunte se a ptose ou diplopia aumenta ao longo do dia, e se a mastigação, a sustentação da cabeça ou a fala pioram com o uso prolongado. O potencial envolvimento bulbar ou respiratório muda a prioridade da avaliação.</p>"
+    },
+    {
+      "title": "Investigação em contexto estável",
+      "html": "<p>A confirmação combina o quadro clínico com testes pertinentes, como anticorpos contra o receptor de acetilcolina ou MuSK e estudos neurofisiológicos. Resultado negativo de um único anticorpo não exclui todos os casos. O diagnóstico diferencial deve considerar outras causas neurológicas e oftalmológicas, sobretudo quando houver sinais atípicos.</p>"
+    },
+    {
+      "title": "Não espere falência respiratória evidente",
+      "html": "<p>Dispneia nova, tosse muito fraca, incapacidade de lidar com secreções ou disfagia rapidamente progressiva demandam avaliação hospitalar urgente. Em ambiente monitorado, avalie ventilação e proteção de via aérea de forma seriada. Uma saturação inicial normal não deve ser usada isoladamente para tranquilizar diante de fraqueza progressiva.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "Ministério da Saúde — PCDT de miastenia gravis",
+      "url": "https://www.gov.br/saude/pt-br/assuntos/pcdt/m/miastenia-gravis/view"
+    },
+    {
+      "title": "MGFA — consenso internacional de manejo da miastenia gravis",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4977114/"
+    }
+  ],
+  "case": {
+    "title": "Ptose que piora com o uso",
+    "presentation": "Uma pessoa adulta nota visão dupla ao dirigir no fim da tarde e ptose depois de esforço visual prolongado; os sintomas melhoram após repouso.",
+    "question": "Que característica favorece miastenia no diferencial?",
+    "options": [
+      "Perda visual permanente",
+      "Fatigabilidade com melhora após repouso",
+      "Anestesia facial fixa",
+      "Fotofobia isolada"
+    ],
+    "answer": 1,
+    "explanation": "O padrão temporal e de uso orienta a suspeita de disfunção da junção neuromuscular, sem confirmar sozinho o diagnóstico.",
+    "reference": {
+      "title": "Ministério da Saúde — PCDT de miastenia gravis",
+      "url": "https://www.gov.br/saude/pt-br/assuntos/pcdt/m/miastenia-gravis/view"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "miastenia-gravis-fatigabilidade-e-alerta:f001",
+      "question": "Um anticorpo anti-receptor de acetilcolina negativo exclui toda miastenia?",
+      "answer": "Não. A investigação depende da apresentação e pode exigir outros anticorpos e exames neurofisiológicos."
+    },
+    {
+      "id": "miastenia-gravis-fatigabilidade-e-alerta:f002",
+      "question": "Que sinais em miastenia pedem avaliação imediata?",
+      "answer": "Dispneia nova, tosse fraca, disfagia rapidamente progressiva ou dificuldade para proteger a via aérea e manejar secreções."
+    }
+  ],
+  "questions": [
+    {
+      "id": "miastenia-gravis-fatigabilidade-e-alerta:q001",
+      "stem": "Uma mulher de 46 anos com miastenia gravis conhecida teve piora em poucas horas da deglutição, voz pouco audível e dificuldade para tossir e eliminar secreções. No acolhimento, a primeira medida de saturação em ar ambiente ainda está normal.\n\nQual é a abordagem mais adequada?",
+      "options": [
+        "Alta porque a saturação está normal",
+        "Solicitar anticorpos e aguardar o resultado em casa",
+        "Avaliar e monitorar ventilação e via aérea com urgência em ambiente hospitalar",
+        "Apenas agendar ajuste ambulatorial para a semana seguinte"
+      ],
+      "answer": 2,
+      "explanation": "A disfagia progressiva, a tosse fraca e a retenção de secreções exigem avaliação respiratória e da via aérea com retaguarda imediata.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Uma mulher de 46 anos com miastenia gravis conhecida teve piora em poucas horas da deglutição, voz pouco audível e dificuldade para tossir e eliminar secreções. No acolhimento, a primeira medida de saturação em ar ambiente ainda está normal.\n\nQual é a abordagem mais adequada?",
+        "options": [
+          "Alta porque a saturação está normal",
+          "Solicitar anticorpos e aguardar o resultado em casa",
+          "Avaliar e monitorar ventilação e via aérea com urgência em ambiente hospitalar",
+          "Apenas agendar ajuste ambulatorial para a semana seguinte"
+        ],
+        "answer": 2,
+        "why": [
+          "A saturação normal inicialmente não mede a capacidade de proteger a via aérea nem exclui deterioração ventilatória por fraqueza neuromuscular.",
+          "Anticorpos não resolvem o risco imediato e sua investigação não deve atrasar monitorização hospitalar na presença de sintomas bulbares que progridem.",
+          "A disfagia progressiva, a tosse fraca e a retenção de secreções exigem avaliação respiratória e da via aérea com retaguarda imediata.",
+          "Aguardar atendimento eletivo deixa a paciente exposta à deterioração da ventilação e à aspiração, que podem exigir intervenção urgente."
+        ],
+        "key": "Na suspeita de crise, o risco bulbar e respiratório é mais importante que um valor de saturação isolado.",
+        "ref": "Ministério da Saúde — PCDT de miastenia gravis",
+        "url": "https://www.gov.br/saude/pt-br/assuntos/pcdt/m/miastenia-gravis/view",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Não foi utilizada a cópia de slides localizada no grupo; a síntese se apoia nas referências oficiais e não soma leitura.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": false,
+    "externalReview": [
+      {
+        "title": "Ministério da Saúde — PCDT de miastenia gravis",
+        "url": "https://www.gov.br/saude/pt-br/assuntos/pcdt/m/miastenia-gravis/view",
+        "scope": "Padrão clínico, investigação e sinais de comprometimento respiratório ou bulbar."
+      },
+      {
+        "title": "MGFA — consenso internacional de manejo da miastenia gravis",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4977114/",
+        "scope": "Reconhecimento da crise iminente, hospitalização e terapias especializadas."
+      }
+    ],
+    "sourceCoverage": []
+  }
+}
