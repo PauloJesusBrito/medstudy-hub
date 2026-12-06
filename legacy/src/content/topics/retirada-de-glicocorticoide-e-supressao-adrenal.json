@@ -1,0 +1,138 @@
+{
+  "schemaVersion": 1,
+  "id": "retirada-de-glicocorticoide-e-supressao-adrenal",
+  "legacyIndex": null,
+  "area": "Clínica Médica",
+  "specialty": "Endocrinologia",
+  "title": "Retirada de glicocorticoide e risco de supressão adrenal",
+  "subtitle": "Duração da exposição, desmame supervisionado e sinais de alerta",
+  "summary": [
+    [
+      "Confira a indicação e a exposição acumulada",
+      "Antes de falar em retirada, confirme se a doença de base está controlada e se o glicocorticoide deixou de ser necessário. Cursos sistêmicos breves e exposições prolongadas têm riscos diferentes. Em geral, a diretriz não indica desmame por risco adrenal após curso inferior a três ou quatro semanas; avalie exposições repetidas, outras vias e o quadro clínico."
+    ],
+    [
+      "Redução não é igual em todas as fases",
+      "Em tratamento prolongado, coordene a redução com a equipe que trata a doença de base. Perto de doses fisiológicas, a avaliação costuma ser mais cautelosa. Cortisol matinal pode ajudar na avaliação de recuperação quando indicado, mas sintomas durante a redução também podem refletir a doença de base ou síndrome de retirada."
+    ],
+    [
+      "Antecipe situações de risco",
+      "Oriente quando buscar atendimento se houver vômitos persistentes, hipotensão, piora acentuada ou impossibilidade de tomar a medicação. Não recomende interrupção abrupta de exposição prolongada sem orientação, nem uma tabela universal de desmame. A necessidade de ajustes na doença intercorrente deve estar em plano individualizado."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Confira a indicação e a exposição acumulada",
+      "html": "<p>Antes de falar em retirada, confirme se a doença de base está controlada e se o glicocorticoide deixou de ser necessário. Cursos sistêmicos breves e exposições prolongadas têm riscos diferentes. Em geral, a diretriz não indica desmame por risco adrenal após curso inferior a três ou quatro semanas; avalie exposições repetidas, outras vias e o quadro clínico.</p>"
+    },
+    {
+      "title": "Redução não é igual em todas as fases",
+      "html": "<p>Em tratamento prolongado, coordene a redução com a equipe que trata a doença de base. Perto de doses fisiológicas, a avaliação costuma ser mais cautelosa. Cortisol matinal pode ajudar na avaliação de recuperação quando indicado, mas sintomas durante a redução também podem refletir a doença de base ou síndrome de retirada.</p>"
+    },
+    {
+      "title": "Antecipe situações de risco",
+      "html": "<p>Oriente quando buscar atendimento se houver vômitos persistentes, hipotensão, piora acentuada ou impossibilidade de tomar a medicação. Não recomende interrupção abrupta de exposição prolongada sem orientação, nem uma tabela universal de desmame. A necessidade de ajustes na doença intercorrente deve estar em plano individualizado.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "Endocrine Society e ESE — insuficiência adrenal induzida por glicocorticoides",
+      "url": "https://www.endocrine.org/clinical-practice-guidelines/glucocorticoid-induced-adrenal-insufficiency"
+    },
+    {
+      "title": "Livro Estratégico — Insuficiência Adrenal",
+      "url": "https://drive.google.com/file/d/1jEsHE5YSm6OORbDEa6j0GMR3O7FhF-t8/view"
+    }
+  ],
+  "case": {
+    "title": "Indicação da prednisona ainda está ativa",
+    "presentation": "Pessoa usa glicocorticoide sistêmico há meses e pergunta se pode suspender para evitar efeitos adversos, mas sua doença não está controlada.",
+    "question": "Qual é a abordagem inicial?",
+    "options": [
+      "Suspender de imediato",
+      "Reavaliar a indicação e organizar plano com a equipe responsável",
+      "Definir desmame fixo sem conhecer a doença",
+      "Aguardar sintomas de crise para só depois discutir"
+    ],
+    "answer": 1,
+    "explanation": "O plano precisa equilibrar a doença de base e o risco de supressão adrenal após exposição prolongada.",
+    "reference": {
+      "title": "Endocrine Society e ESE — insuficiência adrenal induzida por glicocorticoides",
+      "url": "https://www.endocrine.org/clinical-practice-guidelines/glucocorticoid-induced-adrenal-insufficiency"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "retirada-de-glicocorticoide-e-supressao-adrenal:f001",
+      "question": "O que deve ser verificado antes de começar o desmame em tratamento prolongado?",
+      "answer": "Se a doença de base está controlada e se o glicocorticoide deixou de ser necessário."
+    },
+    {
+      "id": "retirada-de-glicocorticoide-e-supressao-adrenal:f002",
+      "question": "Cansaço durante redução sempre comprova insuficiência adrenal?",
+      "answer": "Não. Pode refletir retirada, recorrência da doença de base ou outras causas; o contexto orienta avaliação."
+    }
+  ],
+  "questions": [
+    {
+      "id": "retirada-de-glicocorticoide-e-supressao-adrenal:q001",
+      "stem": "Uma pessoa tratada por meses com glicocorticoide sistêmico apresenta melhora da condição que motivou a prescrição. Não existe plano de retirada e ela cogita parar a medicação neste fim de semana. A equipe precisa orientar a avaliação antes de alterar o tratamento.\n\nQual opção é mais apropriada?",
+      "options": [
+        "Orientar parada abrupta de todo curso prolongado",
+        "Impor o mesmo esquema de retirada utilizado em outra doença",
+        "Confirmar necessidade atual, discutir redução supervisionada e orientar sintomas que exigem atendimento",
+        "Garantir recuperação adrenal apenas porque a doença de base melhorou"
+      ],
+      "answer": 2,
+      "explanation": "A retirada deve considerar controle da indicação, risco de supressão e evolução sob supervisão, com plano para reconhecer intercorrências e buscar avaliação.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Uma pessoa tratada por meses com glicocorticoide sistêmico apresenta melhora da condição que motivou a prescrição. Não existe plano de retirada e ela cogita parar a medicação neste fim de semana. A equipe precisa orientar a avaliação antes de alterar o tratamento.\n\nQual opção é mais apropriada?",
+        "options": [
+          "Orientar parada abrupta de todo curso prolongado",
+          "Impor o mesmo esquema de retirada utilizado em outra doença",
+          "Confirmar necessidade atual, discutir redução supervisionada e orientar sintomas que exigem atendimento",
+          "Garantir recuperação adrenal apenas porque a doença de base melhorou"
+        ],
+        "answer": 2,
+        "why": [
+          "Exposição prolongada pode suprimir a função adrenal, e parar sem avaliação pode revelar insuficiência ou piorar a doença para a qual a medicação foi indicada.",
+          "Um esquema fixo ignora dose, duração, indicação, sinais clínicos e a fase da redução; essas diferenças podem mudar tanto o ritmo quanto o acompanhamento.",
+          "A retirada deve considerar controle da indicação, risco de supressão e evolução sob supervisão, com plano para reconhecer intercorrências e buscar avaliação.",
+          "A melhora da doença de base não comprova que o eixo hormonal se recuperou e, sozinha, não autoriza interromper o tratamento crônico."
+        ],
+        "key": "A retirada precisa responder a duas perguntas: a doença ainda precisa do fármaco e a pessoa consegue reduzi-lo com segurança?",
+        "ref": "Endocrine Society e ESE — insuficiência adrenal induzida por glicocorticoides",
+        "url": "https://www.endocrine.org/clinical-practice-guidelines/glucocorticoid-induced-adrenal-insufficiency",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese própria com leitura textual dirigida do acervo e confronto com referências oficiais. Nenhum enunciado ou imagem do acervo foi importado.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "Endocrine Society e ESE — insuficiência adrenal induzida por glicocorticoides",
+        "url": "https://www.endocrine.org/clinical-practice-guidelines/glucocorticoid-induced-adrenal-insufficiency",
+        "scope": "Quando iniciar redução, quando não é necessário desmame e avaliação de recuperação do eixo."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Livro Estratégico — Insuficiência Adrenal",
+        "url": "https://drive.google.com/file/d/1jEsHE5YSm6OORbDEa6j0GMR3O7FhF-t8/view",
+        "scope": "Leitura dirigida de supressão após uso prolongado. O arquivo está em pasta cujo título sugere incidentaloma/hiperaldosteronismo, mas aborda insuficiência adrenal. Critérios de retirada vieram da diretriz. Arquivo no grupo “22. Adrenal - Feocromocitoma Hiperaldosteronismo e Incidentaloma Adrenal” da coleção “Endocrinologia-extensivo”; não equivale à leitura integral da pasta.",
+        "driveFileId": "1jEsHE5YSm6OORbDEa6j0GMR3O7FhF-t8",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}

@@ -1,0 +1,138 @@
+{
+  "schemaVersion": 1,
+  "id": "apendagite-epiploica-reconhecimento",
+  "legacyIndex": null,
+  "area": "Cirurgia",
+  "specialty": "Cirurgia Geral",
+  "title": "Apendagite epiploica: reconhecimento no abdome agudo",
+  "subtitle": "Dor focal, confirmação por tomografia e manejo conservador quando apropriado",
+  "summary": [
+    [
+      "Dor focal pode imitar outras causas",
+      "A inflamação de um apêndice epiploico pode causar dor abdominal bastante localizada. Conforme a região, a apresentação lembra diverticulite ou apendicite. História e exame isolados não confirmam a causa; procure instabilidade, febre importante, dor difusa ou sinais peritoneais que mudam a prioridade."
+    ],
+    [
+      "Leia a tomografia no contexto",
+      "A descrição típica inclui pequena lesão oval de densidade gordurosa justacólica, com inflamação adjacente e possível halo periférico. O laudo e o contexto clínico ajudam a distingui-la de inflamação do apêndice vermiforme, da parede do cólon e de outras causas. Não extrapole para uma pessoa com sinais que a imagem não explica."
+    ],
+    [
+      "A forma primária não complicada geralmente não exige operação",
+      "Quando o diagnóstico é seguro, a pessoa está estável e não há complicação ou outra condição urgente, costuma-se optar por cuidado sintomático e orientação de retorno. Piora, sintomas sistêmicos ou persistência fora do esperado motivam reavaliação. O fato de o nome lembrar apendicite não indica apendicectomia."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Dor focal pode imitar outras causas",
+      "html": "<p>A inflamação de um apêndice epiploico pode causar dor abdominal bastante localizada. Conforme a região, a apresentação lembra diverticulite ou apendicite. História e exame isolados não confirmam a causa; procure instabilidade, febre importante, dor difusa ou sinais peritoneais que mudam a prioridade.</p>"
+    },
+    {
+      "title": "Leia a tomografia no contexto",
+      "html": "<p>A descrição típica inclui pequena lesão oval de densidade gordurosa justacólica, com inflamação adjacente e possível halo periférico. O laudo e o contexto clínico ajudam a distingui-la de inflamação do apêndice vermiforme, da parede do cólon e de outras causas. Não extrapole para uma pessoa com sinais que a imagem não explica.</p>"
+    },
+    {
+      "title": "A forma primária não complicada geralmente não exige operação",
+      "html": "<p>Quando o diagnóstico é seguro, a pessoa está estável e não há complicação ou outra condição urgente, costuma-se optar por cuidado sintomático e orientação de retorno. Piora, sintomas sistêmicos ou persistência fora do esperado motivam reavaliação. O fato de o nome lembrar apendicite não indica apendicectomia.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "Doğan e colaboradores — achados tomográficos na apendagite epiploica primária",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35049020/"
+    },
+    {
+      "title": "Livro Estratégico — Abdome Agudo Inflamatório: Apendicite Aguda",
+      "url": "https://drive.google.com/file/d/1ozw2ESe6kQphQEqaa2-LziYDhYkjvfkt/view"
+    }
+  ],
+  "case": {
+    "title": "Nome parecido, órgão diferente",
+    "presentation": "Adulto estável tem tomografia compatível com apendagite epiploica primária e apêndice vermiforme sem sinais inflamatórios.",
+    "question": "Qual interpretação é adequada?",
+    "options": [
+      "É sinônimo de apendicite e exige apendicectomia",
+      "O quadro confirmado e sem complicação costuma permitir manejo conservador",
+      "A tomografia confirma diverticulite complicada por definição",
+      "Qualquer persistência deve ser ignorada"
+    ],
+    "answer": 1,
+    "explanation": "A inflamação é de um apêndice epiploico, não do apêndice vermiforme. Em caso típico e não complicado, pode ser manejada sem operação.",
+    "reference": {
+      "title": "Doğan e colaboradores — achados tomográficos na apendagite epiploica primária",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35049020/"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "apendagite-epiploica-reconhecimento:f001",
+      "question": "Qual é o padrão tomográfico sugestivo?",
+      "answer": "Pequena lesão gordurosa oval junto ao cólon, com inflamação adjacente, interpretada com a clínica."
+    },
+    {
+      "id": "apendagite-epiploica-reconhecimento:f002",
+      "question": "Quando reavaliar um quadro considerado não complicado?",
+      "answer": "Se houver piora, sintomas sistêmicos, novos sinais de alerta ou sintomas persistentes fora do esperado."
+    }
+  ],
+  "questions": [
+    {
+      "id": "apendagite-epiploica-reconhecimento:q001",
+      "stem": "Um adulto estável apresenta dor focal no quadrante inferior esquerdo, sem sinais sistêmicos importantes. A tomografia descreve uma pequena lesão oval gordurosa junto ao cólon, com alteração inflamatória adjacente, sem coleção e sem achados que sugiram inflamação do apêndice vermiforme.\n\nQual abordagem é mais apropriada quando o conjunto confirma apendagite epiploica primária não complicada?",
+      "options": [
+        "Indicar apendicectomia pela semelhança do nome",
+        "Realizar drenagem de coleção mesmo sem coleção identificada",
+        "Organizar tratamento conservador e orientar reavaliação diante de piora ou sinais novos",
+        "Garantir que qualquer febre futura seja irrelevante"
+      ],
+      "answer": 2,
+      "explanation": "Na apresentação típica e sem complicação, o cuidado conservador é adequado, com orientação de retorno para rever a hipótese caso a evolução não seja esperada.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Um adulto estável apresenta dor focal no quadrante inferior esquerdo, sem sinais sistêmicos importantes. A tomografia descreve uma pequena lesão oval gordurosa junto ao cólon, com alteração inflamatória adjacente, sem coleção e sem achados que sugiram inflamação do apêndice vermiforme.\n\nQual abordagem é mais apropriada quando o conjunto confirma apendagite epiploica primária não complicada?",
+        "options": [
+          "Indicar apendicectomia pela semelhança do nome",
+          "Realizar drenagem de coleção mesmo sem coleção identificada",
+          "Organizar tratamento conservador e orientar reavaliação diante de piora ou sinais novos",
+          "Garantir que qualquer febre futura seja irrelevante"
+        ],
+        "answer": 2,
+        "why": [
+          "Apendagite envolve uma estrutura gordurosa justacólica e não corresponde à inflamação do apêndice vermiforme; a semelhança do nome não justifica cirurgia.",
+          "Não há coleção no caso, e o diagnóstico de apendagite epiploica primária não cria indicação para um procedimento de drenagem por si só.",
+          "Na apresentação típica e sem complicação, o cuidado conservador é adequado, com orientação de retorno para rever a hipótese caso a evolução não seja esperada.",
+          "Uma febre nova ou deterioração pode alterar a interpretação clínica e não deve ser descartada sem reavaliar a pessoa e as causas possíveis."
+        ],
+        "key": "O diagnóstico específico pode evitar uma operação, desde que continue compatível com a evolução clínica.",
+        "ref": "Doğan e colaboradores — achados tomográficos na apendagite epiploica primária",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/35049020/",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese própria com leitura textual dirigida do acervo e confronto com referências oficiais. Nenhum enunciado ou imagem do acervo foi importado.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "Doğan e colaboradores — achados tomográficos na apendagite epiploica primária",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/35049020/",
+        "scope": "Série clínica de diagnóstico diferencial por tomografia em pessoas com dor abdominal aguda."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Livro Estratégico — Abdome Agudo Inflamatório: Apendicite Aguda",
+        "url": "https://drive.google.com/file/d/1ozw2ESe6kQphQEqaa2-LziYDhYkjvfkt/view",
+        "scope": "Leitura do comentário explicativo que diferencia apendagite epiploica de apendicite e descreve o manejo não operatório; enunciados não usados. Arquivo no grupo “10. Abdome Agudo Inflamatório - Apendicite Aguda” da coleção “Cirurgia - Extensivo”; não equivale à leitura integral da pasta.",
+        "driveFileId": "1ozw2ESe6kQphQEqaa2-LziYDhYkjvfkt",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}

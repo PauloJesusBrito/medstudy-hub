@@ -1,0 +1,138 @@
+{
+  "schemaVersion": 1,
+  "id": "trombose-portal-na-cirrose-avaliacao-inicial",
+  "legacyIndex": null,
+  "area": "Clínica Médica",
+  "specialty": "Hepatologia",
+  "title": "Trombose portal na cirrose: avaliação inicial",
+  "subtitle": "Confirmar extensão e cronicidade e identificar sinais de urgência",
+  "summary": [
+    [
+      "Confirme e descreva o achado",
+      "Quando ultrassonografia sugere trombose portal em pessoa com cirrose, imagem seccional contrastada pode confirmar e avaliar extensão, grau de oclusão e cronicidade. A avaliação também procura possibilidade de trombo tumoral quando o contexto sugere malignidade. Não tome decisão só pelo rótulo genérico de trombose."
+    ],
+    [
+      "Procure sinais de isquemia e emergência",
+      "Dor abdominal acentuada ou em progressão, deterioração clínica ou sinais de isquemia intestinal exigem avaliação urgente com as equipes pertinentes. Não organize apenas seguimento eletivo quando há essa preocupação. Documente se a veia mesentérica também está envolvida."
+    ],
+    [
+      "A decisão de anticoagular não é uniforme",
+      "Na ausência de isquemia, o plano pode variar entre vigilância com nova imagem e anticoagulação, conforme idade do trombo, extensão, grau de oclusão, fatores de sangramento e situação de transplante. Articule hepatologia e outras equipes conforme o perfil; um pequeno trombo recente e uma oclusão extensa não são o mesmo problema."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Confirme e descreva o achado",
+      "html": "<p>Quando ultrassonografia sugere trombose portal em pessoa com cirrose, imagem seccional contrastada pode confirmar e avaliar extensão, grau de oclusão e cronicidade. A avaliação também procura possibilidade de trombo tumoral quando o contexto sugere malignidade. Não tome decisão só pelo rótulo genérico de trombose.</p>"
+    },
+    {
+      "title": "Procure sinais de isquemia e emergência",
+      "html": "<p>Dor abdominal acentuada ou em progressão, deterioração clínica ou sinais de isquemia intestinal exigem avaliação urgente com as equipes pertinentes. Não organize apenas seguimento eletivo quando há essa preocupação. Documente se a veia mesentérica também está envolvida.</p>"
+    },
+    {
+      "title": "A decisão de anticoagular não é uniforme",
+      "html": "<p>Na ausência de isquemia, o plano pode variar entre vigilância com nova imagem e anticoagulação, conforme idade do trombo, extensão, grau de oclusão, fatores de sangramento e situação de transplante. Articule hepatologia e outras equipes conforme o perfil; um pequeno trombo recente e uma oclusão extensa não são o mesmo problema.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "American Gastroenterological Association — orientação para trombose portal na cirrose",
+      "url": "https://doi.org/10.1053/j.gastro.2024.10.038"
+    },
+    {
+      "title": "Atlas de Radiologia — Estratégia MED",
+      "url": "https://drive.google.com/file/d/1d0DPGiplPTw74d4yz_nHM4SmskWfqsUz/view"
+    }
+  ],
+  "case": {
+    "title": "Achado incidental no Doppler",
+    "presentation": "Pessoa estável com cirrose tem suspeita de trombo portal em ultrassonografia, sem caracterização da extensão.",
+    "question": "Qual etapa ajuda a decidir a conduta?",
+    "options": [
+      "Ignorar o exame por ser incidental",
+      "Confirmar e caracterizar extensão e cronicidade com imagem apropriada",
+      "Iniciar o mesmo tratamento em toda trombose",
+      "Diagnosticar isquemia intestinal só pelo laudo de Doppler"
+    ],
+    "answer": 1,
+    "explanation": "A extensão e a cronicidade ajudam a estratificar a trombose e orientar o manejo no contexto clínico.",
+    "reference": {
+      "title": "American Gastroenterological Association — orientação para trombose portal na cirrose",
+      "url": "https://doi.org/10.1053/j.gastro.2024.10.038"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "trombose-portal-na-cirrose-avaliacao-inicial:f001",
+      "question": "Dor abdominal que piora em possível trombose portal deve sempre aguardar a consulta eletiva?",
+      "answer": "Não. Se houver preocupação com isquemia ou deterioração, a avaliação é urgente."
+    },
+    {
+      "id": "trombose-portal-na-cirrose-avaliacao-inicial:f002",
+      "question": "Que características do trombo orientam o plano?",
+      "answer": "Tempo estimado, localização, grau de oclusão, extensão mesentérica e possibilidade de trombo tumoral."
+    }
+  ],
+  "questions": [
+    {
+      "id": "trombose-portal-na-cirrose-avaliacao-inicial:q001",
+      "stem": "Um adulto com cirrose tem trombose de veia porta recém-identificada. Inicialmente estável, desenvolve dor abdominal intensa e piora clínica, e o primeiro laudo sugere que o trombo pode se estender à veia mesentérica. Ainda não há avaliação conclusiva sobre a viabilidade intestinal.\n\nQual é a prioridade?",
+      "options": [
+        "Esperar exame eletivo de controle após três meses",
+        "Avaliação urgente com atenção a extensão e isquemia intestinal",
+        "Considerar a dor irrelevante porque a trombose já foi identificada",
+        "Usar a mesma conduta programada para todo trombo incidental pequeno"
+      ],
+      "answer": 1,
+      "explanation": "Dor intensa, piora e possível extensão mesentérica levantam preocupação de isquemia intestinal e exigem avaliar gravidade e tratamento com urgência.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Um adulto com cirrose tem trombose de veia porta recém-identificada. Inicialmente estável, desenvolve dor abdominal intensa e piora clínica, e o primeiro laudo sugere que o trombo pode se estender à veia mesentérica. Ainda não há avaliação conclusiva sobre a viabilidade intestinal.\n\nQual é a prioridade?",
+        "options": [
+          "Esperar exame eletivo de controle após três meses",
+          "Avaliação urgente com atenção a extensão e isquemia intestinal",
+          "Considerar a dor irrelevante porque a trombose já foi identificada",
+          "Usar a mesma conduta programada para todo trombo incidental pequeno"
+        ],
+        "answer": 1,
+        "why": [
+          "Controle em meses é contemplado apenas em situações selecionadas e estáveis, sem preocupação de isquemia; não atende à deterioração descrita no caso.",
+          "Dor intensa, piora e possível extensão mesentérica levantam preocupação de isquemia intestinal e exigem avaliar gravidade e tratamento com urgência.",
+          "Identificar o trombo explica a necessidade de investigar complicações, não torna a mudança do quadro menos importante nem reduz a prioridade da avaliação.",
+          "Trombo extenso com sintomas diferentes não equivale à descoberta incidental pequena, e o manejo depende de extensão, risco clínico e evolução."
+        ],
+        "key": "Caracterize o trombo e não deixe sinais de isquemia esperar por acompanhamento de rotina.",
+        "ref": "American Gastroenterological Association — orientação para trombose portal na cirrose",
+        "url": "https://doi.org/10.1053/j.gastro.2024.10.038",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese própria com leitura textual dirigida do acervo e confronto com referências oficiais. Nenhum enunciado ou imagem do acervo foi importado.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "American Gastroenterological Association — orientação para trombose portal na cirrose",
+        "url": "https://doi.org/10.1053/j.gastro.2024.10.038",
+        "scope": "Confirmação por imagem e manejo individualizado conforme extensão, tempo e presença de isquemia."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Atlas de Radiologia — Estratégia MED",
+        "url": "https://drive.google.com/file/d/1d0DPGiplPTw74d4yz_nHM4SmskWfqsUz/view",
+        "scope": "Leitura dirigida da seção 3.9 sobre identificação de trombo na veia porta e mesentérica em tomografia; estratégia clínica segundo a AGA. Arquivo no grupo “(raiz da coleção)” da coleção “Radiologia”; não equivale à leitura integral da pasta.",
+        "driveFileId": "1d0DPGiplPTw74d4yz_nHM4SmskWfqsUz",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}

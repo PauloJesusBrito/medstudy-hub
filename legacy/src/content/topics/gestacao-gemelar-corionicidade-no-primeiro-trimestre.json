@@ -1,0 +1,138 @@
+{
+  "schemaVersion": 1,
+  "id": "gestacao-gemelar-corionicidade-no-primeiro-trimestre",
+  "legacyIndex": null,
+  "area": "Ginecologia e Obstetrícia",
+  "specialty": "Obstetrícia",
+  "title": "Gestação gemelar: corionicidade no primeiro trimestre",
+  "subtitle": "Avaliação ultrassonográfica precoce e organização do seguimento",
+  "summary": [
+    [
+      "Identifique o que os fetos compartilham",
+      "Corionicidade se refere ao número de córions; amnionicidade, às cavidades amnióticas. Na gestação gemelar, esses aspectos orientam o seguimento e o risco de complicações relacionadas ao compartilhamento placentário. Não use sexo fetal ou aparência isolada de uma massa placentária como substituto da avaliação do conjunto."
+    ],
+    [
+      "Documente cedo e não preencha lacunas com suposição",
+      "A ISUOG recomenda definir a corionicidade antes de 13 semanas e 6 dias, usando vários achados ultrassonográficos: inserção da membrana interfetal, sua espessura e massas placentárias. Sinais lambda e T ajudam na classificação no contexto apropriado. Identifique os gêmeos de modo consistente e documente o achado ou a incerteza."
+    ],
+    [
+      "A classificação muda a vigilância",
+      "Gestações monocoriônicas têm riscos associados ao compartilhamento placentário, como síndrome de transfusão feto-fetal, e necessitam seguimento especializado mais frequente. Se não for possível definir a corionicidade, encaminhe para avaliação especializada cedo e não trate a incerteza como confirmação de gestação dicoriônica."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Identifique o que os fetos compartilham",
+      "html": "<p>Corionicidade se refere ao número de córions; amnionicidade, às cavidades amnióticas. Na gestação gemelar, esses aspectos orientam o seguimento e o risco de complicações relacionadas ao compartilhamento placentário. Não use sexo fetal ou aparência isolada de uma massa placentária como substituto da avaliação do conjunto.</p>"
+    },
+    {
+      "title": "Documente cedo e não preencha lacunas com suposição",
+      "html": "<p>A ISUOG recomenda definir a corionicidade antes de 13 semanas e 6 dias, usando vários achados ultrassonográficos: inserção da membrana interfetal, sua espessura e massas placentárias. Sinais lambda e T ajudam na classificação no contexto apropriado. Identifique os gêmeos de modo consistente e documente o achado ou a incerteza.</p>"
+    },
+    {
+      "title": "A classificação muda a vigilância",
+      "html": "<p>Gestações monocoriônicas têm riscos associados ao compartilhamento placentário, como síndrome de transfusão feto-fetal, e necessitam seguimento especializado mais frequente. Se não for possível definir a corionicidade, encaminhe para avaliação especializada cedo e não trate a incerteza como confirmação de gestação dicoriônica.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "ISUOG — diretriz atualizada sobre ultrassonografia na gestação gemelar, 2025",
+      "url": "https://doi.org/10.1002/UOG.29166"
+    },
+    {
+      "title": "Slides de aula-resumo de pré-natal",
+      "url": "https://drive.google.com/file/d/14rvfvxlGY4pG3SK3zvcv2O3LwgQrQGi2/view"
+    }
+  ],
+  "case": {
+    "title": "Laudo só informa dois embriões",
+    "presentation": "Gestante com 11 semanas tem laudo confirmando dois embriões, sem descrição de corionicidade.",
+    "question": "Qual o próximo passo útil?",
+    "options": [
+      "Organizar avaliação ultrassonográfica direcionada à corionicidade e amnionicidade",
+      "Aguardar o terceiro trimestre",
+      "Inferir corionicidade pelo sexo fetal ainda desconhecido",
+      "Usar o mesmo seguimento de uma gestação única"
+    ],
+    "answer": 0,
+    "explanation": "A definição precoce de corionicidade e amnionicidade orienta o plano de acompanhamento.",
+    "reference": {
+      "title": "ISUOG — diretriz atualizada sobre ultrassonografia na gestação gemelar, 2025",
+      "url": "https://doi.org/10.1002/UOG.29166"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "gestacao-gemelar-corionicidade-no-primeiro-trimestre:f001",
+      "question": "O que deve constar além do número de fetos?",
+      "answer": "Corionicidade, amnionicidade e identificação consistente dos fetos conforme a avaliação."
+    },
+    {
+      "id": "gestacao-gemelar-corionicidade-no-primeiro-trimestre:f002",
+      "question": "Que complicação está relacionada ao compartilhamento placentário?",
+      "answer": "Síndrome de transfusão feto-fetal é uma complicação a considerar no acompanhamento de gestações monocoriônicas."
+    }
+  ],
+  "questions": [
+    {
+      "id": "gestacao-gemelar-corionicidade-no-primeiro-trimestre:q001",
+      "stem": "Uma gestante assintomática com 12 semanas retorna à UBS após ultrassonografia que identificou dois fetos vivos. A descrição não esclarece se há placenta compartilhada ou quantas cavidades amnióticas são visíveis. A equipe precisa organizar o seguimento antes que o trimestre termine.\n\nQual ação é mais adequada?",
+      "options": [
+        "Supor gestação dicoriônica por haver dois fetos vivos",
+        "Aguardar o terceiro trimestre para conferir o achado",
+        "Organizar definição ultrassonográfica de corionicidade e amnionicidade e referenciar conforme o resultado",
+        "Oferecer acompanhamento idêntico ao de uma gestação única"
+      ],
+      "answer": 2,
+      "explanation": "A classificação precoce orienta frequência, local e objetivos do seguimento, sem presumir que a ausência de descrição signifique ausência de risco.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Uma gestante assintomática com 12 semanas retorna à UBS após ultrassonografia que identificou dois fetos vivos. A descrição não esclarece se há placenta compartilhada ou quantas cavidades amnióticas são visíveis. A equipe precisa organizar o seguimento antes que o trimestre termine.\n\nQual ação é mais adequada?",
+        "options": [
+          "Supor gestação dicoriônica por haver dois fetos vivos",
+          "Aguardar o terceiro trimestre para conferir o achado",
+          "Organizar definição ultrassonográfica de corionicidade e amnionicidade e referenciar conforme o resultado",
+          "Oferecer acompanhamento idêntico ao de uma gestação única"
+        ],
+        "answer": 2,
+        "why": [
+          "Número de fetos não define compartilhamento placentário, por isso a corionicidade deve ser estabelecida pela avaliação ultrassonográfica em tempo oportuno.",
+          "Adiar a investigação perde uma janela em que a definição é mais útil e pode atrasar a vigilância de complicações próprias da monocorionicidade.",
+          "A classificação precoce orienta frequência, local e objetivos do seguimento, sem presumir que a ausência de descrição signifique ausência de risco.",
+          "Gestações gemelares exigem planejamento próprio, e o risco varia com a corionicidade e a amnionicidade, que ainda não foram estabelecidas no caso."
+        ],
+        "key": "O número de fetos é o começo do laudo, não a classificação completa da gestação.",
+        "ref": "ISUOG — diretriz atualizada sobre ultrassonografia na gestação gemelar, 2025",
+        "url": "https://doi.org/10.1002/UOG.29166",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese própria com leitura textual dirigida do acervo e confronto com referências oficiais. Nenhum enunciado ou imagem do acervo foi importado.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "ISUOG — diretriz atualizada sobre ultrassonografia na gestação gemelar, 2025",
+        "url": "https://doi.org/10.1002/UOG.29166",
+        "scope": "Pesquisa da corionicidade e amnionicidade, marcadores ultrassonográficos e seguimento."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Slides de aula-resumo de pré-natal",
+        "url": "https://drive.google.com/file/d/14rvfvxlGY4pG3SK3zvcv2O3LwgQrQGi2/view",
+        "scope": "Leitura dirigida do quadro de indicações do ultrassom do primeiro trimestre: número de fetos, datação e corionicidade. Arquivo no grupo “Pré-Natal” da coleção “Obstetrícia - Extensivo 25 (1)”; não equivale à leitura integral da pasta.",
+        "driveFileId": "14rvfvxlGY4pG3SK3zvcv2O3LwgQrQGi2",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}
