@@ -1,0 +1,138 @@
+{
+  "schemaVersion": 1,
+  "id": "leucemias-agudas-reconhecimento",
+  "legacyIndex": null,
+  "area": "Clínica Médica",
+  "specialty": "Hematologia",
+  "title": "Leucemias agudas: reconhecimento e urgências",
+  "subtitle": "Citopenias, blastos e prioridade diante de sangramento ou infecção",
+  "summary": [
+    [
+      "O hemograma pode mostrar falência medular de várias formas",
+      "Palidez e fadiga, febre ou infecções e sangramento podem refletir anemia, neutropenia e plaquetopenia. A contagem global de leucócitos pode estar aumentada, normal ou baixa. Esfregaço com blastos é sinal de alerta, mas o subtipo exige investigação hematológica própria."
+    ],
+    [
+      "Separe suspeita de classificação definitiva",
+      "Hemograma, lâmina, testes de coagulação e avaliação metabólica ajudam a reconhecer gravidade. Investigação especializada com medula, imunofenotipagem e exames genéticos define a classificação conforme o caso. Não espere a classificação para atender febre, hipoxemia, alterações neurológicas ou sangramento importante."
+    ],
+    [
+      "Promielocítica com coagulopatia é emergência",
+      "Sangramento com trombocitopenia, alteração de coagulação e morfologia sugestiva deve levar à avaliação hematológica imediata. Quando a suspeita é forte, a diretriz ELN recomenda que a equipe inicie tratamento específico e suporte da coagulopatia sem aguardar o resultado genético confirmatório."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "O hemograma pode mostrar falência medular de várias formas",
+      "html": "<p>Palidez e fadiga, febre ou infecções e sangramento podem refletir anemia, neutropenia e plaquetopenia. A contagem global de leucócitos pode estar aumentada, normal ou baixa. Esfregaço com blastos é sinal de alerta, mas o subtipo exige investigação hematológica própria.</p>"
+    },
+    {
+      "title": "Separe suspeita de classificação definitiva",
+      "html": "<p>Hemograma, lâmina, testes de coagulação e avaliação metabólica ajudam a reconhecer gravidade. Investigação especializada com medula, imunofenotipagem e exames genéticos define a classificação conforme o caso. Não espere a classificação para atender febre, hipoxemia, alterações neurológicas ou sangramento importante.</p>"
+    },
+    {
+      "title": "Promielocítica com coagulopatia é emergência",
+      "html": "<p>Sangramento com trombocitopenia, alteração de coagulação e morfologia sugestiva deve levar à avaliação hematológica imediata. Quando a suspeita é forte, a diretriz ELN recomenda que a equipe inicie tratamento específico e suporte da coagulopatia sem aguardar o resultado genético confirmatório.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "European LeukemiaNet — Manejo da leucemia promielocítica aguda",
+      "url": "https://doi.org/10.1182/BLOOD-2019-01-894980"
+    },
+    {
+      "title": "Estratégia MED — Leucemias Agudas, resumo",
+      "url": "https://drive.google.com/file/d/1JN0276lYzQNdAYdDPpj-O-j-FonFyv0j/view"
+    }
+  ],
+  "case": {
+    "title": "Blastos e sangramento gengival",
+    "presentation": "Pessoa apresenta hematomas, sangramento e blastos em hemograma de urgência, com coagulopatia.",
+    "question": "Qual destino?",
+    "options": [
+      "Avaliação hematológica imediata e suporte",
+      "Aguardar consulta de rotina",
+      "Excluir leucemia pelo número global normal",
+      "Tratar como anemia isolada"
+    ],
+    "answer": 0,
+    "explanation": "O risco de sangramento e o padrão hematológico exigem atendimento urgente.",
+    "reference": {
+      "title": "European LeukemiaNet — Manejo da leucemia promielocítica aguda",
+      "url": "https://doi.org/10.1182/BLOOD-2019-01-894980"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "leucemias-agudas-reconhecimento:f001",
+      "question": "Leucócitos normais descartam leucemia aguda?",
+      "answer": "Não. Citopenias e achados de lâmina podem ser pistas mesmo sem leucocitose."
+    },
+    {
+      "id": "leucemias-agudas-reconhecimento:f002",
+      "question": "Suspeita forte de promielocítica com coagulopatia deve esperar confirmação genética para começar o cuidado?",
+      "answer": "Não. É situação de urgência hematológica; suporte e terapia indicada pela equipe não devem aguardar."
+    }
+  ],
+  "questions": [
+    {
+      "id": "leucemias-agudas-reconhecimento:q001",
+      "stem": "Uma mulher tem sangramento gengival, equimoses novas e fadiga. O hemograma revela anemia e plaquetopenia, e a lâmina sugere promielócitos anormais. O fibrinogênio está reduzido e a investigação genética foi encaminhada, mas não retornará de imediato. A equipe discute se é seguro aguardar o laudo.\n\nQual é a prioridade?",
+      "options": [
+        "Tratar a suspeita como emergência hematológica e abordar a coagulopatia",
+        "Aguardar confirmação genética sem medidas específicas",
+        "Descartar leucemia se os leucócitos não estiverem elevados",
+        "Atribuir o quadro a carência de ferro isolada"
+      ],
+      "answer": 0,
+      "explanation": "A combinação indica suspeita de leucemia promielocítica com risco hemorrágico; acione tratamento especializado imediato e suporte da coagulação sem retardar pelo laudo.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Uma mulher tem sangramento gengival, equimoses novas e fadiga. O hemograma revela anemia e plaquetopenia, e a lâmina sugere promielócitos anormais. O fibrinogênio está reduzido e a investigação genética foi encaminhada, mas não retornará de imediato. A equipe discute se é seguro aguardar o laudo.\n\nQual é a prioridade?",
+        "options": [
+          "Tratar a suspeita como emergência hematológica e abordar a coagulopatia",
+          "Aguardar confirmação genética sem medidas específicas",
+          "Descartar leucemia se os leucócitos não estiverem elevados",
+          "Atribuir o quadro a carência de ferro isolada"
+        ],
+        "answer": 0,
+        "why": [
+          "A combinação indica suspeita de leucemia promielocítica com risco hemorrágico; acione tratamento especializado imediato e suporte da coagulação sem retardar pelo laudo.",
+          "Confirmação genética é importante, mas a espera sem manejo adequado pode aumentar o risco de hemorragia em um quadro compatível e grave.",
+          "A contagem global de leucócitos não exclui leucemia aguda, e a morfologia, plaquetopenia e coagulopatia têm relevância na decisão imediata.",
+          "Carência de ferro não oferece explicação suficiente para promielócitos anormais e coagulopatia importante associada a sangramento; a situação exige avaliação urgente."
+        ],
+        "key": "Suspeita de promielocítica com coagulopatia deve acelerar o encaminhamento e o suporte.",
+        "ref": "European LeukemiaNet — Manejo da leucemia promielocítica aguda",
+        "url": "https://doi.org/10.1182/BLOOD-2019-01-894980",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese própria com leitura textual dirigida do acervo e confronto com referências oficiais. Nenhum enunciado ou imagem do acervo foi importado.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "European LeukemiaNet — Manejo da leucemia promielocítica aguda",
+        "url": "https://doi.org/10.1182/BLOOD-2019-01-894980",
+        "scope": "Reconhecimento da suspeita, coagulopatia e tratamento especializado sem atraso."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Estratégia MED — Leucemias Agudas, resumo",
+        "url": "https://drive.google.com/file/d/1JN0276lYzQNdAYdDPpj-O-j-FonFyv0j/view",
+        "scope": "Leitura dirigida às manifestações de falência medular, blastos, leucemias mieloides e promielocítica. Arquivo no grupo “6. Leucemias Agudas” da coleção “Hematologia - Extensivo”; não equivale à leitura integral da pasta.",
+        "driveFileId": "1JN0276lYzQNdAYdDPpj-O-j-FonFyv0j",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}

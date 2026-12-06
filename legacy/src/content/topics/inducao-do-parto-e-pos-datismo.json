@@ -1,0 +1,147 @@
+{
+  "schemaVersion": 1,
+  "id": "inducao-do-parto-e-pos-datismo",
+  "legacyIndex": null,
+  "area": "Ginecologia e Obstetrícia",
+  "specialty": "Obstetrícia",
+  "title": "Indução do parto e gestação prolongada",
+  "subtitle": "Datação, indicação e escolha do método com segurança",
+  "summary": [
+    [
+      "Confiabilidade da datação muda a decisão",
+      "Confirme a melhor estimativa da idade gestacional com os registros do pré-natal. A OMS recomenda indução quando uma gestação não complicada alcança 41 semanas com datação segura. Condições maternas ou fetais podem justificar manejo diferente, e a decisão deve integrar o protocolo assistencial e a preferência informada."
+    ],
+    [
+      "Avalie se parto vaginal é apropriado",
+      "Apresentação fetal, vitalidade, condições placentárias, história de cirurgia uterina e contraindicações à via vaginal precisam ser verificadas antes de induzir. Condições cervicais ajudam a planejar amadurecimento e método; não substituem avaliação do risco."
+    ],
+    [
+      "Monitore e reavalie a resposta",
+      "Indução deve ocorrer em fluxo com monitorização e possibilidade de manejo de complicações. Defina o que se espera de cada estágio, explique que pode levar tempo e reavalie atividade uterina, evolução cervical e bem-estar fetal."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Confiabilidade da datação muda a decisão",
+      "html": "<p>Confirme a melhor estimativa da idade gestacional com os registros do pré-natal. A OMS recomenda indução quando uma gestação não complicada alcança 41 semanas com datação segura. Condições maternas ou fetais podem justificar manejo diferente, e a decisão deve integrar o protocolo assistencial e a preferência informada.</p>"
+    },
+    {
+      "title": "Avalie se parto vaginal é apropriado",
+      "html": "<p>Apresentação fetal, vitalidade, condições placentárias, história de cirurgia uterina e contraindicações à via vaginal precisam ser verificadas antes de induzir. Condições cervicais ajudam a planejar amadurecimento e método; não substituem avaliação do risco.</p>"
+    },
+    {
+      "title": "Monitore e reavalie a resposta",
+      "html": "<p>Indução deve ocorrer em fluxo com monitorização e possibilidade de manejo de complicações. Defina o que se espera de cada estágio, explique que pode levar tempo e reavalie atividade uterina, evolução cervical e bem-estar fetal.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "OMS — Recomendações sobre indução do trabalho de parto no termo ou após termo",
+      "url": "https://www.who.int/publications/i/item/9789240052796"
+    },
+    {
+      "title": "OMS — Métodos mecânicos para indução do parto",
+      "url": "https://www.who.int/publications-detail-redirect/9789240055780"
+    },
+    {
+      "title": "Natália Carvalho — Indução do Parto e Pós-datismo, resumo",
+      "url": "https://drive.google.com/file/d/1QpyLDzV5tLjH4pav2qhy6rTALZZNn505/view"
+    }
+  ],
+  "case": {
+    "title": "Quarenta e uma semanas confirmadas",
+    "presentation": "Gestante de baixo risco tem 41 semanas bem datadas e avaliação fetal inicial tranquilizadora.",
+    "question": "Qual etapa de planejamento é apropriada?",
+    "options": [
+      "Discutir indução e avaliar método e contraindicações",
+      "Programar espera indefinida",
+      "Escolher método sem avaliar colo ou antecedentes",
+      "Presumir que só cabe cesariana"
+    ],
+    "answer": 0,
+    "explanation": "A indicação e as opções devem ser discutidas com datação confiável e avaliação obstétrica.",
+    "reference": {
+      "title": "OMS — Recomendações sobre indução do trabalho de parto no termo ou após termo",
+      "url": "https://www.who.int/publications/i/item/9789240052796"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "inducao-do-parto-e-pos-datismo:f001",
+      "question": "O índice de Bishop define sozinho se uma indução é segura?",
+      "answer": "Não. O colo orienta o método, mas história uterina, via de parto e vitalidade também precisam ser avaliadas."
+    },
+    {
+      "id": "inducao-do-parto-e-pos-datismo:f002",
+      "question": "Por que confirmar a idade gestacional antes de discutir indução por pós-datismo?",
+      "answer": "Para não atribuir gestação prolongada a erro de datação e para aplicar a indicação adequada."
+    }
+  ],
+  "questions": [
+    {
+      "id": "inducao-do-parto-e-pos-datismo:q001",
+      "stem": "Uma gestante de baixo risco chega a 41 semanas, confirmadas pela melhor datação do pré-natal. Não iniciou trabalho de parto e a avaliação fetal inicial é tranquilizadora. Ela pergunta se há uma indicação para conversar sobre indução e o que a equipe precisa verificar primeiro.\n\nQual resposta é mais coerente?",
+      "options": [
+        "Não há motivo para planejar nada até surgir uma complicação",
+        "Discutir indução e avaliar elegibilidade, colo e preferências",
+        "Escolher método pelo Bishop sem avaliar história uterina",
+        "Indicar cesariana de rotina pela idade gestacional isolada"
+      ],
+      "answer": 1,
+      "explanation": "A orientação da OMS favorece discutir indução nesse estágio, com avaliação de via de parto, história gestacional e condições cervicais antes de escolher método.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Uma gestante de baixo risco chega a 41 semanas, confirmadas pela melhor datação do pré-natal. Não iniciou trabalho de parto e a avaliação fetal inicial é tranquilizadora. Ela pergunta se há uma indicação para conversar sobre indução e o que a equipe precisa verificar primeiro.\n\nQual resposta é mais coerente?",
+        "options": [
+          "Não há motivo para planejar nada até surgir uma complicação",
+          "Discutir indução e avaliar elegibilidade, colo e preferências",
+          "Escolher método pelo Bishop sem avaliar história uterina",
+          "Indicar cesariana de rotina pela idade gestacional isolada"
+        ],
+        "answer": 1,
+        "why": [
+          "Em gestação não complicada bem datada, atingir 41 semanas já é motivo para planejar a conduta sem esperar uma complicação materna ou fetal.",
+          "A orientação da OMS favorece discutir indução nesse estágio, com avaliação de via de parto, história gestacional e condições cervicais antes de escolher método.",
+          "O Bishop ajuda a caracterizar favorabilidade cervical, mas não determina sozinho segurança, especialmente sem saber história uterina e eventuais contraindicações ao parto vaginal.",
+          "Idade gestacional de 41 semanas, sozinha, não significa cesariana obrigatória; alternativas e preferências são avaliadas com técnica e monitorização adequadas."
+        ],
+        "key": "Faça triagem de elegibilidade e escolha compartilhada, não uma decisão por semana gestacional isolada.",
+        "ref": "OMS — Recomendações sobre indução do trabalho de parto no termo ou após termo",
+        "url": "https://www.who.int/publications/i/item/9789240052796",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese própria com leitura textual dirigida do acervo e confronto com referências oficiais. Nenhum enunciado ou imagem do acervo foi importado.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "OMS — Recomendações sobre indução do trabalho de parto no termo ou após termo",
+        "url": "https://www.who.int/publications/i/item/9789240052796",
+        "scope": "Indução a partir de 41 semanas em gestação não complicada, com idade gestacional estabelecida."
+      },
+      {
+        "title": "OMS — Métodos mecânicos para indução do parto",
+        "url": "https://www.who.int/publications-detail-redirect/9789240055780",
+        "scope": "Escolha de método e segurança obstétrica."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Natália Carvalho — Indução do Parto e Pós-datismo, resumo",
+        "url": "https://drive.google.com/file/d/1QpyLDzV5tLjH4pav2qhy6rTALZZNn505/view",
+        "scope": "Leitura dirigida à indicação por idade gestacional, Bishop e seleção de método. Arquivo no grupo “19. Indução do Parto e Pós-Datismo (1)” da coleção “Obstetrícia - Extensivo 25 (1)”; não equivale à leitura integral da pasta.",
+        "driveFileId": "1QpyLDzV5tLjH4pav2qhy6rTALZZNn505",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}

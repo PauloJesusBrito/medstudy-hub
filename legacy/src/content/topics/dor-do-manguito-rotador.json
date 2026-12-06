@@ -1,0 +1,138 @@
+{
+  "schemaVersion": 1,
+  "id": "dor-do-manguito-rotador",
+  "legacyIndex": null,
+  "area": "Ortopedia e Traumatologia",
+  "specialty": "Ombro",
+  "title": "Dor do manguito rotador",
+  "subtitle": "Reconhecer o padrão, examinar mobilidade e escolher exames",
+  "summary": [
+    [
+      "Compare mobilidade ativa e passiva",
+      "Dor ao elevar o braço, dor noturna e fraqueza podem ocorrer em problemas do manguito. Perda de movimento ativo com amplitude passiva preservada sugere mecanismo diferente de uma limitação importante nas duas amplitudes. Examine pescoço, ombro contralateral e função do membro."
+    ],
+    [
+      "Um único teste não fecha o diagnóstico",
+      "Combine história de trauma ou sobrecarga, padrões de dor, força e testes clínicos quando apropriados. Trauma com fraqueza nova importante requer avaliação oportuna. Imagem é complemento quando esclarece diagnóstico ou muda manejo, não é motivada por cada manobra dolorosa isolada."
+    ],
+    [
+      "O tratamento depende de função e trajetória",
+      "Quadros atraumáticos selecionados podem iniciar manejo conservador e reabilitação graduada, com controle de sintomas e retorno. Avalie persistência, exigência funcional, sinais de rotura importante e necessidade de encaminhamento. Controle de dor não substitui avaliar perda de força persistente."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Compare mobilidade ativa e passiva",
+      "html": "<p>Dor ao elevar o braço, dor noturna e fraqueza podem ocorrer em problemas do manguito. Perda de movimento ativo com amplitude passiva preservada sugere mecanismo diferente de uma limitação importante nas duas amplitudes. Examine pescoço, ombro contralateral e função do membro.</p>"
+    },
+    {
+      "title": "Um único teste não fecha o diagnóstico",
+      "html": "<p>Combine história de trauma ou sobrecarga, padrões de dor, força e testes clínicos quando apropriados. Trauma com fraqueza nova importante requer avaliação oportuna. Imagem é complemento quando esclarece diagnóstico ou muda manejo, não é motivada por cada manobra dolorosa isolada.</p>"
+    },
+    {
+      "title": "O tratamento depende de função e trajetória",
+      "html": "<p>Quadros atraumáticos selecionados podem iniciar manejo conservador e reabilitação graduada, com controle de sintomas e retorno. Avalie persistência, exigência funcional, sinais de rotura importante e necessidade de encaminhamento. Controle de dor não substitui avaliar perda de força persistente.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "American Academy of Orthopaedic Surgeons — Diretriz de lesões do manguito rotador (2025)",
+      "url": "https://new.aaos.org/quality/quality-programs/rotator-cuff/"
+    },
+    {
+      "title": "David Nordon — Doenças do Ombro e Cotovelo, resumo",
+      "url": "https://drive.google.com/file/d/1V20d39sNXovaXpuQVHuZFAp4CXgqUveg/view"
+    }
+  ],
+  "case": {
+    "title": "Trauma com fraqueza",
+    "presentation": "Pessoa caiu e passou a ter dificuldade nova e marcante para elevar ativamente o braço, com rotações passivas relativamente preservadas.",
+    "question": "Qual decisão?",
+    "options": [
+      "Avaliar oportunamente lesão traumática e fraqueza",
+      "Ignorar porque move passivamente",
+      "Considerar que um teste isolado prova a extensão",
+      "Aguardar meses para reexaminar"
+    ],
+    "answer": 0,
+    "explanation": "Fraqueza nova após trauma precisa de avaliação dirigida, mesmo com movimento passivo preservado.",
+    "reference": {
+      "title": "American Academy of Orthopaedic Surgeons — Diretriz de lesões do manguito rotador (2025)",
+      "url": "https://new.aaos.org/quality/quality-programs/rotator-cuff/"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "dor-do-manguito-rotador:f001",
+      "question": "Movimento passivo preservado exclui lesão do manguito?",
+      "answer": "Não. Amplitude passiva pode estar relativamente preservada com perda de força ativa."
+    },
+    {
+      "id": "dor-do-manguito-rotador:f002",
+      "question": "Uma manobra dolorosa isolada define o diagnóstico?",
+      "answer": "Não. Interprete junto de história, mobilidade ativa e passiva e avaliação de força."
+    }
+  ],
+  "questions": [
+    {
+      "id": "dor-do-manguito-rotador:q001",
+      "stem": "Uma mulher de 50 anos relata dor no ombro ao levantar o braço para alcançar uma prateleira. Não houve trauma. A amplitude passiva está preservada, a força precisa ser avaliada com mais detalhe e uma manobra isolada provocou dor. Ela pergunta se o teste já confirma rotura completa.\n\nQual resposta é a mais adequada?",
+      "options": [
+        "O teste doloroso confirma rotura completa",
+        "Fundamente a hipótese com história e exame combinados e escolha imagem se mudar a conduta",
+        "Movimento passivo preservado exclui lesão do manguito",
+        "Qualquer dor ao elevar o braço é apenas cervical"
+      ],
+      "answer": 1,
+      "explanation": "A combinação de história, mobilidade, força e testes orienta a probabilidade, e exames de imagem são selecionados quando acrescentam informação útil.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Uma mulher de 50 anos relata dor no ombro ao levantar o braço para alcançar uma prateleira. Não houve trauma. A amplitude passiva está preservada, a força precisa ser avaliada com mais detalhe e uma manobra isolada provocou dor. Ela pergunta se o teste já confirma rotura completa.\n\nQual resposta é a mais adequada?",
+        "options": [
+          "O teste doloroso confirma rotura completa",
+          "Fundamente a hipótese com história e exame combinados e escolha imagem se mudar a conduta",
+          "Movimento passivo preservado exclui lesão do manguito",
+          "Qualquer dor ao elevar o braço é apenas cervical"
+        ],
+        "answer": 1,
+        "why": [
+          "Uma manobra dolorosa isolada tem limitações e não determina sozinha a presença ou extensão de uma lesão no manguito rotador.",
+          "A combinação de história, mobilidade, força e testes orienta a probabilidade, e exames de imagem são selecionados quando acrescentam informação útil.",
+          "Rotura pode reduzir força ou amplitude ativa sem impedir movimento passivo, de modo que esse achado não exclui lesão do manguito.",
+          "Dor ao elevar o braço pode ter origem local ou referida, e a avaliação não deve atribuí-la automaticamente à coluna cervical."
+        ],
+        "key": "Compare função ativa, passiva e força antes de rotular a lesão.",
+        "ref": "American Academy of Orthopaedic Surgeons — Diretriz de lesões do manguito rotador (2025)",
+        "url": "https://new.aaos.org/quality/quality-programs/rotator-cuff/",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese própria com leitura textual dirigida do acervo e confronto com referências oficiais. Nenhum enunciado ou imagem do acervo foi importado.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "American Academy of Orthopaedic Surgeons — Diretriz de lesões do manguito rotador (2025)",
+        "url": "https://new.aaos.org/quality/quality-programs/rotator-cuff/",
+        "scope": "Avaliação, uso complementar de imagem e opções conservadoras e cirúrgicas."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "David Nordon — Doenças do Ombro e Cotovelo, resumo",
+        "url": "https://drive.google.com/file/d/1V20d39sNXovaXpuQVHuZFAp4CXgqUveg/view",
+        "scope": "Leitura dirigida à anatomia funcional, quadro do manguito e exame; não abrange as condições do cotovelo. Arquivo no grupo “13. Doenças do Ombro e Cotovelo” da coleção “Ortopedia - Extensivo”; não equivale à leitura integral da pasta.",
+        "driveFileId": "1V20d39sNXovaXpuQVHuZFAp4CXgqUveg",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}

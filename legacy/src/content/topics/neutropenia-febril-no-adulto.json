@@ -1,0 +1,138 @@
+{
+  "schemaVersion": 1,
+  "id": "neutropenia-febril-no-adulto",
+  "legacyIndex": null,
+  "area": "Urgência e Emergência",
+  "specialty": "Emergências Oncológicas",
+  "title": "Neutropenia febril no adulto em tratamento oncológico",
+  "subtitle": "Prioridade da primeira dose, investigação e decisão de destino",
+  "summary": [
+    [
+      "Febre pode ser o único aviso",
+      "Em tratamento oncológico recente com risco de neutropenia, febre deve gerar avaliação imediata. Pode não haver pus, leucocitose ou sintomas focais evidentes. Pergunte por data e tipo de tratamento e revise sinais vitais, foco clínico, cateter, mucosas e comorbidades."
+    ],
+    [
+      "Não espere o resultado para proteger o paciente",
+      "Colha exames e culturas conforme fluxo quando não atrasarem início do antibiótico. A diretriz ASCO/IDSA orienta primeira dose de antibiótico empírico em até uma hora da triagem. A seleção depende de estabilidade, foco, alergias, profilaxia, resistência local e protocolo oncológico. Instabilidade segue também a abordagem de sepse."
+    ],
+    [
+      "Tratamento fora do hospital é seletivo",
+      "Estratificação clínica identifica risco e deve considerar duração esperada da neutropenia, comorbidades, gravidade, distância, acesso e capacidade de reavaliação. Um escore isolado não autoriza alta na presença de preocupações clínicas ou logísticas. Reavalie o paciente e ajuste terapia conforme microbiologia e evolução."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Febre pode ser o único aviso",
+      "html": "<p>Em tratamento oncológico recente com risco de neutropenia, febre deve gerar avaliação imediata. Pode não haver pus, leucocitose ou sintomas focais evidentes. Pergunte por data e tipo de tratamento e revise sinais vitais, foco clínico, cateter, mucosas e comorbidades.</p>"
+    },
+    {
+      "title": "Não espere o resultado para proteger o paciente",
+      "html": "<p>Colha exames e culturas conforme fluxo quando não atrasarem início do antibiótico. A diretriz ASCO/IDSA orienta primeira dose de antibiótico empírico em até uma hora da triagem. A seleção depende de estabilidade, foco, alergias, profilaxia, resistência local e protocolo oncológico. Instabilidade segue também a abordagem de sepse.</p>"
+    },
+    {
+      "title": "Tratamento fora do hospital é seletivo",
+      "html": "<p>Estratificação clínica identifica risco e deve considerar duração esperada da neutropenia, comorbidades, gravidade, distância, acesso e capacidade de reavaliação. Um escore isolado não autoriza alta na presença de preocupações clínicas ou logísticas. Reavalie o paciente e ajuste terapia conforme microbiologia e evolução.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "ASCO e IDSA — Avaliação e manejo ambulatorial de febre e neutropenia em adultos com câncer",
+      "url": "https://www.idsociety.org/practice-guideline/fever-and-neutropenia-in-adults-with-cancer/"
+    },
+    {
+      "title": "Bruno Buzo — Neutropenia Febril e Febre de Origem Indeterminada, resumo",
+      "url": "https://drive.google.com/file/d/1ExAWhH-ZG_xn-9hEcixlfPV8cpZsGCyw/view"
+    }
+  ],
+  "case": {
+    "title": "Febre após quimioterapia",
+    "presentation": "Paciente após quimioterapia tem febre e neutropenia conhecida, sem um foco óbvio.",
+    "question": "Qual prioridade inicial?",
+    "options": [
+      "Avaliar imediatamente e iniciar antibiótico empírico no tempo indicado",
+      "Aguardar cultura pronta",
+      "Observar em casa sem avaliação",
+      "Dar somente antitérmico"
+    ],
+    "answer": 0,
+    "explanation": "Ausência de foco não elimina o risco de infecção grave em neutropenia.",
+    "reference": {
+      "title": "ASCO e IDSA — Avaliação e manejo ambulatorial de febre e neutropenia em adultos com câncer",
+      "url": "https://www.idsociety.org/practice-guideline/fever-and-neutropenia-in-adults-with-cancer/"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "neutropenia-febril-no-adulto:f001",
+      "question": "Por que não esperar cultura antes de tratar?",
+      "answer": "A confirmação leva tempo e o atraso pode ser perigoso; colha em paralelo quando não atrasar o antibiótico."
+    },
+    {
+      "id": "neutropenia-febril-no-adulto:f002",
+      "question": "Escore de baixo risco garante alta?",
+      "answer": "Não. Estabilidade, condições clínicas, logística e reavaliação também são necessárias."
+    }
+  ],
+  "questions": [
+    {
+      "id": "neutropenia-febril-no-adulto:q001",
+      "stem": "Um adulto apresenta febre de 38,5 °C sete dias depois de quimioterapia. O hemograma mostra neutropenia importante, e não há tosse ou sintomas urinários. Está estável na avaliação inicial e tem acesso venoso no serviço, que iniciou a avaliação e pode colher culturas rapidamente.\n\nQual estratégia inicial é a mais apropriada?",
+      "options": [
+        "Esperar a cultura antes de escolher qualquer antibiótico",
+        "Iniciar antibiótico empírico oportunamente e investigar foco em paralelo",
+        "Dar alta sem tratamento porque não há foco",
+        "Usar um escore como único critério de alta imediata"
+      ],
+      "answer": 1,
+      "explanation": "Neutropenia importante com febre exige antimicrobiano empírico prontamente, e culturas e avaliação clínica devem ocorrer em paralelo sem atrasar essa medida.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Um adulto apresenta febre de 38,5 °C sete dias depois de quimioterapia. O hemograma mostra neutropenia importante, e não há tosse ou sintomas urinários. Está estável na avaliação inicial e tem acesso venoso no serviço, que iniciou a avaliação e pode colher culturas rapidamente.\n\nQual estratégia inicial é a mais apropriada?",
+        "options": [
+          "Esperar a cultura antes de escolher qualquer antibiótico",
+          "Iniciar antibiótico empírico oportunamente e investigar foco em paralelo",
+          "Dar alta sem tratamento porque não há foco",
+          "Usar um escore como único critério de alta imediata"
+        ],
+        "answer": 1,
+        "why": [
+          "Culturas orientam o ajuste posterior, mas o atraso até um resultado em neutropenia febril pode permitir progressão de infecção clinicamente grave.",
+          "Neutropenia importante com febre exige antimicrobiano empírico prontamente, e culturas e avaliação clínica devem ocorrer em paralelo sem atrasar essa medida.",
+          "Ausência de foco identificável não exclui infecção, pois a apresentação da inflamação pode ser discreta em quem tem neutropenia importante.",
+          "Escores apoiam estratificação, mas não substituem avaliação clínica, acesso a reavaliação e critérios de tratamento e disposição do protocolo local."
+        ],
+        "key": "Trate no tempo certo antes de saber o foco ou o resultado das culturas.",
+        "ref": "ASCO e IDSA — Avaliação e manejo ambulatorial de febre e neutropenia em adultos com câncer",
+        "url": "https://www.idsociety.org/practice-guideline/fever-and-neutropenia-in-adults-with-cancer/",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese própria com leitura textual dirigida do acervo e confronto com referências oficiais. Nenhum enunciado ou imagem do acervo foi importado.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "ASCO e IDSA — Avaliação e manejo ambulatorial de febre e neutropenia em adultos com câncer",
+        "url": "https://www.idsociety.org/practice-guideline/fever-and-neutropenia-in-adults-with-cancer/",
+        "scope": "Antibiótico empírico oportuno, avaliação de baixo risco e critérios de destino."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Bruno Buzo — Neutropenia Febril e Febre de Origem Indeterminada, resumo",
+        "url": "https://drive.google.com/file/d/1ExAWhH-ZG_xn-9hEcixlfPV8cpZsGCyw/view",
+        "scope": "Leitura dirigida à definição, à prioridade do antibiótico e à estratificação; não inclui febre de origem indeterminada. Arquivo no grupo “13. Neutropenia Febril e Febre de Origem Indeterminada” da coleção “Infectologia - Extensivo”; não equivale à leitura integral da pasta.",
+        "driveFileId": "1ExAWhH-ZG_xn-9hEcixlfPV8cpZsGCyw",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}
