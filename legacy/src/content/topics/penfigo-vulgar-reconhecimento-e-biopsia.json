@@ -1,0 +1,138 @@
+{
+  "schemaVersion": 1,
+  "id": "penfigo-vulgar-reconhecimento-e-biopsia",
+  "legacyIndex": null,
+  "area": "Clínica Médica",
+  "specialty": "Dermatologia",
+  "title": "Pênfigo vulgar: reconhecer e confirmar",
+  "subtitle": "Erosões mucosas, biópsias complementares e avaliação de gravidade",
+  "summary": [
+    [
+      "Erosões orais podem preceder o quadro cutâneo",
+      "Pênfigo vulgar pode causar erosões dolorosas de mucosa e bolhas frágeis que se rompem. Bolhas tensas, prurido predominante ou ausência de mucosite podem favorecer outras hipóteses, sem excluir por si só. Investigue duração, medicamento novo e outras localizações mucosas."
+    ],
+    [
+      "As duas amostras respondem a perguntas diferentes",
+      "Histologia costuma ser obtida de lesão recente com epitélio preservado. Para imunofluorescência direta, escolha tecido perilesional adequadamente preservado e use o meio de transporte orientado pelo laboratório, não a base ulcerada. Depósitos intercelulares apoiam o diagnóstico quando interpretados com clínica e histologia."
+    ],
+    [
+      "Não espere piora alimentar para encaminhar",
+      "Extensão das erosões, dor, dificuldade de ingerir líquidos e sinais de infecção orientam prioridade do atendimento. Organize avaliação dermatológica e manejo de suporte. Resultado isolado não substitui integração dos testes e diferenciais de doenças bolhosas."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Erosões orais podem preceder o quadro cutâneo",
+      "html": "<p>Pênfigo vulgar pode causar erosões dolorosas de mucosa e bolhas frágeis que se rompem. Bolhas tensas, prurido predominante ou ausência de mucosite podem favorecer outras hipóteses, sem excluir por si só. Investigue duração, medicamento novo e outras localizações mucosas.</p>"
+    },
+    {
+      "title": "As duas amostras respondem a perguntas diferentes",
+      "html": "<p>Histologia costuma ser obtida de lesão recente com epitélio preservado. Para imunofluorescência direta, escolha tecido perilesional adequadamente preservado e use o meio de transporte orientado pelo laboratório, não a base ulcerada. Depósitos intercelulares apoiam o diagnóstico quando interpretados com clínica e histologia.</p>"
+    },
+    {
+      "title": "Não espere piora alimentar para encaminhar",
+      "html": "<p>Extensão das erosões, dor, dificuldade de ingerir líquidos e sinais de infecção orientam prioridade do atendimento. Organize avaliação dermatológica e manejo de suporte. Resultado isolado não substitui integração dos testes e diferenciais de doenças bolhosas.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "Painel Internacional de Especialistas — Recomendações para diagnóstico e manejo do pênfigo",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7313440/"
+    },
+    {
+      "title": "Estratégia MED — Dermatoses vesicobolhosas, livro digital",
+      "url": "https://drive.google.com/file/d/19OcQQZM6Cjy3rFC19Hd2gjmYXXtC_yfs/view"
+    }
+  ],
+  "case": {
+    "title": "Erosões orais e bolhas flácidas",
+    "presentation": "Paciente tem feridas orais dolorosas há semanas e bolhas frágeis recentes no tronco.",
+    "question": "Qual amostra é preferida para imunofluorescência direta?",
+    "options": [
+      "Tecido perilesional preservado, conforme orientação do laboratório",
+      "Fundo da maior úlcera",
+      "Qualquer tecido antigo conservado em formol",
+      "Somente swab superficial"
+    ],
+    "answer": 0,
+    "explanation": "A seleção e o meio de transporte da amostra interferem na interpretação da imunofluorescência.",
+    "reference": {
+      "title": "Painel Internacional de Especialistas — Recomendações para diagnóstico e manejo do pênfigo",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7313440/"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "penfigo-vulgar-reconhecimento-e-biopsia:f001",
+      "question": "Quais amostras costumam ser complementares?",
+      "answer": "Lesão recente adequada para histologia e tecido perilesional para imunofluorescência direta."
+    },
+    {
+      "id": "penfigo-vulgar-reconhecimento-e-biopsia:f002",
+      "question": "Há manifestações sem bolhas cutâneas íntegras?",
+      "answer": "Sim. Erosões orais e lesões após ruptura das bolhas podem predominar."
+    }
+  ],
+  "questions": [
+    {
+      "id": "penfigo-vulgar-reconhecimento-e-biopsia:q001",
+      "stem": "Uma mulher de 53 anos apresenta erosões orais dolorosas recorrentes e novas bolhas flácidas no tronco. Suspeita-se de pênfigo vulgar. A equipe vai colher material para histologia e precisa escolher uma segunda amostra para imunofluorescência direta, seguindo as orientações de transporte do laboratório.\n\nQual é a amostra mais adequada para imunofluorescência direta?",
+      "options": [
+        "Superfície do fundo de erosão antiga",
+        "Tecido perilesional preservado próximo de lesão recente",
+        "Escamas secas colhidas sem tecido",
+        "A mesma amostra mantida em formol após o exame histológico"
+      ],
+      "answer": 1,
+      "explanation": "O tecido perilesional preservado e transportado no meio apropriado permite avaliar depósitos em estruturas cutâneas sem depender da base ulcerada.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Uma mulher de 53 anos apresenta erosões orais dolorosas recorrentes e novas bolhas flácidas no tronco. Suspeita-se de pênfigo vulgar. A equipe vai colher material para histologia e precisa escolher uma segunda amostra para imunofluorescência direta, seguindo as orientações de transporte do laboratório.\n\nQual é a amostra mais adequada para imunofluorescência direta?",
+        "options": [
+          "Superfície do fundo de erosão antiga",
+          "Tecido perilesional preservado próximo de lesão recente",
+          "Escamas secas colhidas sem tecido",
+          "A mesma amostra mantida em formol após o exame histológico"
+        ],
+        "answer": 1,
+        "why": [
+          "A erosão antiga pode ter comprometimento ou perda de epitélio e reduzir a utilidade diagnóstica da avaliação de depósitos intercelulares.",
+          "O tecido perilesional preservado e transportado no meio apropriado permite avaliar depósitos em estruturas cutâneas sem depender da base ulcerada.",
+          "Escamas superficiais não preservam adequadamente o tecido necessário para observar a localização dos depósitos por imunofluorescência direta nessa hipótese.",
+          "Histologia e imunofluorescência requerem estratégias e meios de conservação diferentes; o formol de rotina é inadequado para esse exame direto."
+        ],
+        "key": "Planeje as duas coletas em conjunto, mas escolha locais e meios conforme cada exame.",
+        "ref": "Painel Internacional de Especialistas — Recomendações para diagnóstico e manejo do pênfigo",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7313440/",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese própria com leitura textual dirigida do acervo e confronto com referências oficiais. Nenhum enunciado ou imagem do acervo foi importado.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "Painel Internacional de Especialistas — Recomendações para diagnóstico e manejo do pênfigo",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7313440/",
+        "scope": "Seleção do local e da técnica de biópsia e uso de imunofluorescência."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Estratégia MED — Dermatoses vesicobolhosas, livro digital",
+        "url": "https://drive.google.com/file/d/19OcQQZM6Cjy3rFC19Hd2gjmYXXtC_yfs/view",
+        "scope": "Leitura dirigida às características do pênfigo vulgar e ao padrão de imunofluorescência, sem abranger todas as dermatoses. Arquivo no grupo “08. Dermatoses Vesicobolhosas” da coleção “Dermatologia- Extensivo”; não equivale à leitura integral da pasta.",
+        "driveFileId": "19OcQQZM6Cjy3rFC19Hd2gjmYXXtC_yfs",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}

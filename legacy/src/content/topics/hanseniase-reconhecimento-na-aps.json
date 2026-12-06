@@ -1,0 +1,138 @@
+{
+  "schemaVersion": 1,
+  "id": "hanseniase-reconhecimento-na-aps",
+  "legacyIndex": null,
+  "area": "Clínica Médica",
+  "specialty": "Dermatologia",
+  "title": "Hanseníase: reconhecer na atenção primária",
+  "subtitle": "Exame cutâneo e neurológico, sinais cardinais e encaminhamento",
+  "summary": [
+    [
+      "Teste sensibilidade, não apenas cor e borda",
+      "Uma lesão cutânea persistente com perda objetiva de sensibilidade térmica, dolorosa ou tátil é um sinal cardinal. Compare com pele de sensibilidade preservada e registre distribuição. A cor isolada não estabelece diagnóstico e lesão única não exclui a doença."
+    ],
+    [
+      "Avalie nervos e funções",
+      "Espessamento de nervo periférico associado a alteração sensitiva, motora ou autonômica é outro sinal cardinal. O exame ajuda a identificar perda funcional a tempo de prevenir sequelas. Resultado baciloscópico positivo pode apoiar o diagnóstico; resultado negativo não exclui todas as formas."
+    ],
+    [
+      "Confirme o percurso de avaliação e seguimento",
+      "Se houver dúvida diagnóstica ou déficit recente, organize avaliação na rede conforme protocolo. Registre alterações e não deixe piora de força ou sensibilidade sem atenção. Trate o assunto com confidencialidade e oriente o seguimento sem estigmatizar a pessoa."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Teste sensibilidade, não apenas cor e borda",
+      "html": "<p>Uma lesão cutânea persistente com perda objetiva de sensibilidade térmica, dolorosa ou tátil é um sinal cardinal. Compare com pele de sensibilidade preservada e registre distribuição. A cor isolada não estabelece diagnóstico e lesão única não exclui a doença.</p>"
+    },
+    {
+      "title": "Avalie nervos e funções",
+      "html": "<p>Espessamento de nervo periférico associado a alteração sensitiva, motora ou autonômica é outro sinal cardinal. O exame ajuda a identificar perda funcional a tempo de prevenir sequelas. Resultado baciloscópico positivo pode apoiar o diagnóstico; resultado negativo não exclui todas as formas.</p>"
+    },
+    {
+      "title": "Confirme o percurso de avaliação e seguimento",
+      "html": "<p>Se houver dúvida diagnóstica ou déficit recente, organize avaliação na rede conforme protocolo. Registre alterações e não deixe piora de força ou sensibilidade sem atenção. Trate o assunto com confidencialidade e oriente o seguimento sem estigmatizar a pessoa.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "Ministério da Saúde — Protocolo Clínico e Diretrizes Terapêuticas da Hanseníase",
+      "url": "https://www.gov.br/saude/pt-br/assuntos/pcdt/h/hanseniase/view"
+    },
+    {
+      "title": "Estratégia MED — Hanseníase, livro digital",
+      "url": "https://drive.google.com/file/d/1mf2CbC4r5OlENQd_vDt4S9DHEgRby11M/view"
+    }
+  ],
+  "case": {
+    "title": "Mancha com sensibilidade reduzida",
+    "presentation": "Adulto tem placa persistente e diferencia mal estímulo térmico na área afetada, em comparação com a pele vizinha.",
+    "question": "Qual achado muda a investigação?",
+    "options": [
+      "Alteração objetiva da sensibilidade na lesão",
+      "Cor clara isolada",
+      "Ser uma única placa",
+      "Ausência de febre"
+    ],
+    "answer": 0,
+    "explanation": "O déficit sensitivo objetivo é sinal cardinal e deve ser integrado ao exame.",
+    "reference": {
+      "title": "Ministério da Saúde — Protocolo Clínico e Diretrizes Terapêuticas da Hanseníase",
+      "url": "https://www.gov.br/saude/pt-br/assuntos/pcdt/h/hanseniase/view"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "hanseniase-reconhecimento-na-aps:f001",
+      "question": "Uma baciloscopia negativa exclui hanseníase?",
+      "answer": "Não. A investigação integra sinais cardinais, contexto e avaliação clínica."
+    },
+    {
+      "id": "hanseniase-reconhecimento-na-aps:f002",
+      "question": "A inspeção da pele sem teste sensitivo é suficiente?",
+      "answer": "Não. Avalie sensibilidade cutânea e funções dos nervos periféricos."
+    }
+  ],
+  "questions": [
+    {
+      "id": "hanseniase-reconhecimento-na-aps:q001",
+      "stem": "Uma mulher de 37 anos procura a unidade por placa hipocrômica persistente no antebraço. A equipe testa sensibilidade em pele normal e na lesão, com técnica adequada, e confirma perda térmica e dolorosa na placa. Não há febre ou lesões em outras regiões no exame inicial.\n\nQual é a interpretação mais apropriada?",
+      "options": [
+        "A alteração sensitiva objetiva é cardinal para hanseníase e orienta avaliação clínica e neurológica",
+        "A presença de uma só placa exclui hanseníase",
+        "A cor clara confirma micose mesmo diante da alteração sensitiva",
+        "Somente uma baciloscopia positiva pode justificar investigar hanseníase"
+      ],
+      "answer": 0,
+      "explanation": "A alteração térmica ou dolorosa objetiva em área cutânea afetada é um sinal cardinal, mesmo sem múltiplas lesões ou febre.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Uma mulher de 37 anos procura a unidade por placa hipocrômica persistente no antebraço. A equipe testa sensibilidade em pele normal e na lesão, com técnica adequada, e confirma perda térmica e dolorosa na placa. Não há febre ou lesões em outras regiões no exame inicial.\n\nQual é a interpretação mais apropriada?",
+        "options": [
+          "A alteração sensitiva objetiva é cardinal para hanseníase e orienta avaliação clínica e neurológica",
+          "A presença de uma só placa exclui hanseníase",
+          "A cor clara confirma micose mesmo diante da alteração sensitiva",
+          "Somente uma baciloscopia positiva pode justificar investigar hanseníase"
+        ],
+        "answer": 0,
+        "why": [
+          "A alteração térmica ou dolorosa objetiva em área cutânea afetada é um sinal cardinal, mesmo sem múltiplas lesões ou febre.",
+          "A hanseníase pode manifestar lesão única; o número de placas não afasta o diagnóstico quando um sinal cardinal já está presente.",
+          "A cor não confirma micose e o déficit objetivo exige hipótese que explique alteração de sensibilidade, além do aspecto da pele.",
+          "Baciloscopia positiva é outro sinal cardinal, mas a suspeita e a definição de caso podem se apoiar no exame clínico conforme o PCDT."
+        ],
+        "key": "Em mancha persistente, o teste de sensibilidade pode mudar o rumo da consulta.",
+        "ref": "Ministério da Saúde — Protocolo Clínico e Diretrizes Terapêuticas da Hanseníase",
+        "url": "https://www.gov.br/saude/pt-br/assuntos/pcdt/h/hanseniase/view",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese própria com leitura textual dirigida do acervo e confronto com referências oficiais. Nenhum enunciado ou imagem do acervo foi importado.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "Ministério da Saúde — Protocolo Clínico e Diretrizes Terapêuticas da Hanseníase",
+        "url": "https://www.gov.br/saude/pt-br/assuntos/pcdt/h/hanseniase/view",
+        "scope": "Definição clínica, exame sensitivo e de nervos periféricos e seguimento."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Estratégia MED — Hanseníase, livro digital",
+        "url": "https://drive.google.com/file/d/1mf2CbC4r5OlENQd_vDt4S9DHEgRby11M/view",
+        "scope": "Leitura da seção de definição de caso e dos sinais cardinais, confrontada com o PCDT. Arquivo no grupo “02. Hanseníase” da coleção “Dermatologia- Extensivo”; não equivale à leitura integral da pasta.",
+        "driveFileId": "1mf2CbC4r5OlENQd_vDt4S9DHEgRby11M",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}

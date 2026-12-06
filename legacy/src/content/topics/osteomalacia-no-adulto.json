@@ -1,0 +1,147 @@
+{
+  "schemaVersion": 1,
+  "id": "osteomalacia-no-adulto",
+  "legacyIndex": null,
+  "area": "Clínica Médica",
+  "specialty": "Endocrinologia",
+  "title": "Osteomalácia no adulto",
+  "subtitle": "Defeito de mineralização, quadro clínico e investigação da causa",
+  "summary": [
+    [
+      "Dor óssea e fraqueza proximal são pistas",
+      "Osteomalácia é defeito de mineralização do osso adulto. Pode causar dor difusa, dificuldade de levantar ou subir escadas e fraturas após trauma pequeno. Densitometria baixa pode coexistir, mas sozinha não permite distinguir osteomalácia de osteoporose."
+    ],
+    [
+      "Investigue mais de uma via causal",
+      "Vitamina D baixa, má absorção, alterações de fosfato e outras doenças podem contribuir. Exames podem incluir cálcio, fosfato, fosfatase alcalina, PTH, 25-OH-vitamina D e função renal conforme o contexto. A fosfatase alcalina frequentemente sobe em alguns mecanismos, mas o padrão não é universal."
+    ],
+    [
+      "A causa determina o manejo",
+      "Reposição, quando necessária, deve considerar dieta, absorção, função renal e resultados. Suspeita de fratura ou perda funcional importante merece avaliação oportuna. Não trate redução na densitometria como diagnóstico definitivo antes de investigar a possibilidade de defeito de mineralização."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Dor óssea e fraqueza proximal são pistas",
+      "html": "<p>Osteomalácia é defeito de mineralização do osso adulto. Pode causar dor difusa, dificuldade de levantar ou subir escadas e fraturas após trauma pequeno. Densitometria baixa pode coexistir, mas sozinha não permite distinguir osteomalácia de osteoporose.</p>"
+    },
+    {
+      "title": "Investigue mais de uma via causal",
+      "html": "<p>Vitamina D baixa, má absorção, alterações de fosfato e outras doenças podem contribuir. Exames podem incluir cálcio, fosfato, fosfatase alcalina, PTH, 25-OH-vitamina D e função renal conforme o contexto. A fosfatase alcalina frequentemente sobe em alguns mecanismos, mas o padrão não é universal.</p>"
+    },
+    {
+      "title": "A causa determina o manejo",
+      "html": "<p>Reposição, quando necessária, deve considerar dieta, absorção, função renal e resultados. Suspeita de fratura ou perda funcional importante merece avaliação oportuna. Não trate redução na densitometria como diagnóstico definitivo antes de investigar a possibilidade de defeito de mineralização.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "National Health Service — Rickets and osteomalacia",
+      "url": "https://www.nhs.uk/conditions/rickets-and-osteomalacia/"
+    },
+    {
+      "title": "MedlinePlus, National Library of Medicine — Osteomalacia",
+      "url": "https://medlineplus.gov/ency/article/000376.htm"
+    },
+    {
+      "title": "Estratégia MED — Vitamina D e Osteomalácia, livro digital",
+      "url": "https://drive.google.com/file/d/1uU0sPoJSmplF_x7gyq5aqwwU_V139aFq/view"
+    }
+  ],
+  "case": {
+    "title": "Dor óssea após cirurgia bariátrica",
+    "presentation": "Pessoa com dor difusa e fraqueza proximal apresenta redução na densitometria e suspeita de má absorção.",
+    "question": "Qual hipótese não deve ser esquecida?",
+    "options": [
+      "Osteomalácia por possível defeito de mineralização",
+      "Osteoporose necessariamente isolada",
+      "Miopatia excluída por densitometria",
+      "Ausência de doença óssea pela dor difusa"
+    ],
+    "answer": 0,
+    "explanation": "O padrão clínico justifica investigar mineralização e possíveis deficiências.",
+    "reference": {
+      "title": "National Health Service — Rickets and osteomalacia",
+      "url": "https://www.nhs.uk/conditions/rickets-and-osteomalacia/"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "osteomalacia-no-adulto:f001",
+      "question": "Densitometria baixa diferencia osteoporose de osteomalácia?",
+      "answer": "Não. Ela mede densidade, e o mecanismo precisa de avaliação clínica e laboratorial."
+    },
+    {
+      "id": "osteomalacia-no-adulto:f002",
+      "question": "Vitamina D baixa é a única causa possível?",
+      "answer": "Não. Alterações de fosfato e outras causas também podem comprometer a mineralização."
+    }
+  ],
+  "questions": [
+    {
+      "id": "osteomalacia-no-adulto:q001",
+      "stem": "Uma mulher de 57 anos, submetida a cirurgia bariátrica anos atrás, relata dor óssea difusa e dificuldade progressiva para levantar da cadeira. A densitometria está reduzida, mas ainda não houve avaliação de metabolismo mineral. Ela não tem diagnóstico prévio de osteoporose e não usa medicação específica.\n\nQual é a melhor conduta diagnóstica inicial?",
+      "options": [
+        "Assumir osteoporose porque a densitometria está reduzida",
+        "Investigar osteomalácia e causas de má mineralização com exames direcionados",
+        "Excluir osteomalácia na ausência de deformidades nas pernas",
+        "Atribuir todo o quadro ao envelhecimento e não investigar"
+      ],
+      "answer": 1,
+      "explanation": "Dor óssea, fraqueza proximal e risco de má absorção apoiam avaliação dirigida de vitamina D e outros parâmetros do metabolismo mineral.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Uma mulher de 57 anos, submetida a cirurgia bariátrica anos atrás, relata dor óssea difusa e dificuldade progressiva para levantar da cadeira. A densitometria está reduzida, mas ainda não houve avaliação de metabolismo mineral. Ela não tem diagnóstico prévio de osteoporose e não usa medicação específica.\n\nQual é a melhor conduta diagnóstica inicial?",
+        "options": [
+          "Assumir osteoporose porque a densitometria está reduzida",
+          "Investigar osteomalácia e causas de má mineralização com exames direcionados",
+          "Excluir osteomalácia na ausência de deformidades nas pernas",
+          "Atribuir todo o quadro ao envelhecimento e não investigar"
+        ],
+        "answer": 1,
+        "why": [
+          "Densitometria reduzida não identifica por si só o mecanismo e pode coexistir com deficiência de mineralização em pessoas com má absorção.",
+          "Dor óssea, fraqueza proximal e risco de má absorção apoiam avaliação dirigida de vitamina D e outros parâmetros do metabolismo mineral.",
+          "Deformidades típicas do raquitismo infantil não são necessárias para haver deficiência da mineralização do osso em uma pessoa adulta sintomática.",
+          "A combinação de perda funcional e história de cirurgia bariátrica é uma pista clínica e não deve ser reduzida a envelhecimento normal."
+        ],
+        "key": "Interprete densitometria junto de sintomas e causas que podem comprometer a mineralização.",
+        "ref": "National Health Service — Rickets and osteomalacia",
+        "url": "https://www.nhs.uk/conditions/rickets-and-osteomalacia/",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese própria com leitura textual dirigida do acervo e confronto com referências oficiais. Nenhum enunciado ou imagem do acervo foi importado.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "National Health Service — Rickets and osteomalacia",
+        "url": "https://www.nhs.uk/conditions/rickets-and-osteomalacia/",
+        "scope": "Sintomas, necessidade de avaliação e investigação dirigida da causa."
+      },
+      {
+        "title": "MedlinePlus, National Library of Medicine — Osteomalacia",
+        "url": "https://medlineplus.gov/ency/article/000376.htm",
+        "scope": "Exames laboratoriais e de imagem, causas e abordagem individualizada."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Estratégia MED — Vitamina D e Osteomalácia, livro digital",
+        "url": "https://drive.google.com/file/d/1uU0sPoJSmplF_x7gyq5aqwwU_V139aFq/view",
+        "scope": "Leitura da seção de osteomalácia, com atenção à mineralização e a causas não relacionadas apenas a vitamina D. Arquivo no grupo “16. Metabolismo Ósseo e Mineral - Vitamina D e Osteomalácia” da coleção “Endocrinologia-extensivo”; não equivale à leitura integral da pasta.",
+        "driveFileId": "1uU0sPoJSmplF_x7gyq5aqwwU_V139aFq",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}

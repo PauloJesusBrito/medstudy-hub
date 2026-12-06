@@ -1,0 +1,138 @@
+{
+  "schemaVersion": 1,
+  "id": "sigilo-medico-e-compartilhamento",
+  "legacyIndex": null,
+  "area": "Medicina Preventiva e APS",
+  "specialty": "Ética e Prática Profissional",
+  "title": "Sigilo médico e compartilhamento de informações",
+  "subtitle": "Proteção do prontuário, exceções e mínimo necessário",
+  "summary": [
+    [
+      "Confidencialidade é a regra",
+      "Informação conhecida na prática médica não fica disponível só porque alguém é familiar, empregador ou colega. Verifique identidade, finalidade e legitimidade de quem pede. Em adulto capaz, solicitação informal de familiar não substitui o consentimento da pessoa."
+    ],
+    [
+      "Exceções exigem fundamento e registro",
+      "O código prevê motivo justo, dever legal ou consentimento escrito do paciente. Não transforme a exceção em autorização genérica. Registre o fundamento, limite o conteúdo ao necessário e utilize canal institucional adequado; em dúvida, recorra à orientação ética e jurídica da instituição."
+    ],
+    [
+      "Compartilhar para cuidar não significa divulgar",
+      "A equipe envolvida deve acessar apenas o necessário ao cuidado. Plantão, apresentação didática ou reunião de equipe não justificam acesso de estranhos ao caso ou divulgação em canal aberto. Prefira material anonimizado para ensino, sem presumir que retirar um nome seja suficiente se outros dados identificarem a pessoa."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Confidencialidade é a regra",
+      "html": "<p>Informação conhecida na prática médica não fica disponível só porque alguém é familiar, empregador ou colega. Verifique identidade, finalidade e legitimidade de quem pede. Em adulto capaz, solicitação informal de familiar não substitui o consentimento da pessoa.</p>"
+    },
+    {
+      "title": "Exceções exigem fundamento e registro",
+      "html": "<p>O código prevê motivo justo, dever legal ou consentimento escrito do paciente. Não transforme a exceção em autorização genérica. Registre o fundamento, limite o conteúdo ao necessário e utilize canal institucional adequado; em dúvida, recorra à orientação ética e jurídica da instituição.</p>"
+    },
+    {
+      "title": "Compartilhar para cuidar não significa divulgar",
+      "html": "<p>A equipe envolvida deve acessar apenas o necessário ao cuidado. Plantão, apresentação didática ou reunião de equipe não justificam acesso de estranhos ao caso ou divulgação em canal aberto. Prefira material anonimizado para ensino, sem presumir que retirar um nome seja suficiente se outros dados identificarem a pessoa.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "Conselho Federal de Medicina — Código de Ética Médica, Resolução CFM nº 2.217/2018",
+      "url": "https://portal.cfm.org.br/images/PDF/cem2019.pdf#page=37"
+    },
+    {
+      "title": "Estratégia MED — Ética Médica, apostila",
+      "url": "https://drive.google.com/file/d/1JHPU33dr9Ba1vzpAbnARTKPDP35Zf1oS/view"
+    }
+  ],
+  "case": {
+    "title": "Pedido de relatório por telefone",
+    "presentation": "Um terceiro telefona pedindo relatório de adulto capaz e não apresenta fundamento ou consentimento.",
+    "question": "Qual conduta protege o sigilo?",
+    "options": [
+      "Não revelar dados; verificar autorização ou fundamento pelo canal institucional",
+      "Enviar prontuário integral por transparência",
+      "Confirmar diagnóstico por educação",
+      "Compartilhar em mensagem pessoal por ser familiar"
+    ],
+    "answer": 0,
+    "explanation": "Vínculo alegado e conveniência não constituem autorização para revelar informações clínicas.",
+    "reference": {
+      "title": "Conselho Federal de Medicina — Código de Ética Médica, Resolução CFM nº 2.217/2018",
+      "url": "https://portal.cfm.org.br/images/PDF/cem2019.pdf#page=37"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "sigilo-medico-e-compartilhamento:f001",
+      "question": "Quais exceções gerais o artigo 73 prevê?",
+      "answer": "Motivo justo, dever legal ou consentimento escrito do paciente."
+    },
+    {
+      "id": "sigilo-medico-e-compartilhamento:f002",
+      "question": "Remover o nome garante anonimato?",
+      "answer": "Não. A combinação de datas, local ou história também pode identificar a pessoa."
+    }
+  ],
+  "questions": [
+    {
+      "id": "sigilo-medico-e-compartilhamento:q001",
+      "stem": "Um empregador procura a equipe de atenção primária e pede por mensagem informal o diagnóstico e o prontuário de um trabalhador adulto capaz. O pedido não apresenta fundamento legal, consentimento escrito ou situação de risco. O trabalhador não autorizou comunicação com a empresa.\n\nQual é a resposta mais adequada?",
+      "options": [
+        "Enviar o prontuário se a empresa repetir o pedido",
+        "Informar o diagnóstico sem anexar o prontuário",
+        "Manter o sigilo e orientar uso do canal apropriado se existir fundamento",
+        "Enviar a informação por mensagem privada para reduzir a exposição"
+      ],
+      "answer": 2,
+      "explanation": "A proteção do sigilo exige não revelar dados nesse contexto; eventual exceção precisa de fundamento verificável e canal institucional adequado.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Um empregador procura a equipe de atenção primária e pede por mensagem informal o diagnóstico e o prontuário de um trabalhador adulto capaz. O pedido não apresenta fundamento legal, consentimento escrito ou situação de risco. O trabalhador não autorizou comunicação com a empresa.\n\nQual é a resposta mais adequada?",
+        "options": [
+          "Enviar o prontuário se a empresa repetir o pedido",
+          "Informar o diagnóstico sem anexar o prontuário",
+          "Manter o sigilo e orientar uso do canal apropriado se existir fundamento",
+          "Enviar a informação por mensagem privada para reduzir a exposição"
+        ],
+        "answer": 2,
+        "why": [
+          "A repetição do pedido não acrescenta fundamento nem autoriza o acesso de um terceiro a informações que continuam protegidas por sigilo.",
+          "Confirmar apenas o diagnóstico ainda revela informação obtida no exercício profissional, e a solicitação não se enquadra em exceção demonstrada.",
+          "A proteção do sigilo exige não revelar dados nesse contexto; eventual exceção precisa de fundamento verificável e canal institucional adequado.",
+          "Canal privado não cria legitimidade por si só; primeiro é preciso demonstrar que o compartilhamento é permitido para aquela finalidade."
+        ],
+        "key": "Antes de divulgar, verifique fundamento, destinatário e escopo necessário.",
+        "ref": "Conselho Federal de Medicina — Código de Ética Médica, Resolução CFM nº 2.217/2018",
+        "url": "https://portal.cfm.org.br/images/PDF/cem2019.pdf#page=37",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese própria com leitura textual dirigida do acervo e confronto com referências oficiais. Nenhum enunciado ou imagem do acervo foi importado.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "Conselho Federal de Medicina — Código de Ética Médica, Resolução CFM nº 2.217/2018",
+        "url": "https://portal.cfm.org.br/images/PDF/cem2019.pdf#page=37",
+        "scope": "Capítulo IX, sigilo profissional, especialmente o artigo 73."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Estratégia MED — Ética Médica, apostila",
+        "url": "https://drive.google.com/file/d/1JHPU33dr9Ba1vzpAbnARTKPDP35Zf1oS/view",
+        "scope": "Leitura dirigida aos artigos sobre sigilo e à discussão de solicitações de informação; interpretação conferida no CFM. Arquivo no grupo “17 - Ética Médica” da coleção “Medicina Preventiva”; não equivale à leitura integral da pasta.",
+        "driveFileId": "1JHPU33dr9Ba1vzpAbnARTKPDP35Zf1oS",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}
