@@ -1,0 +1,147 @@
+{
+  "schemaVersion": 1,
+  "id": "acidente-ofidico-primeiro-atendimento",
+  "legacyIndex": null,
+  "area": "Urgência e Emergência",
+  "specialty": "Emergências Clínicas",
+  "title": "Acidente ofídico: primeiro atendimento",
+  "subtitle": "Busca imediata de cuidado e prevenção de medidas prejudiciais",
+  "summary": [
+    [
+      "Não espere sinais importantes para buscar ajuda",
+      "Em suspeita de picada de serpente, procure imediatamente atendimento de saúde e mantenha a pessoa em repouso enquanto organiza transporte seguro. Não volte ao local nem tente capturar ou manusear o animal. Confirme quando ocorreu a picada para informar à equipe."
+    ],
+    [
+      "Evite medidas que aumentam lesão ou atrasam o atendimento",
+      "Não faça torniquete, cortes ou sucção e não aplique substâncias caseiras. A higiene simples não deve atrasar o encaminhamento. Mesmo quando os sintomas iniciais são discretos, não se deve presumir ausência de risco no local."
+    ],
+    [
+      "O serviço avalia evolução e define tratamento",
+      "A equipe avalia sinais locais e sistêmicos, necessidade de suporte e indicações de tratamento específico conforme o protocolo. A decisão não depende de a vítima levar o animal. Registre e comunique sintomas novos ou piora durante o deslocamento."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Não espere sinais importantes para buscar ajuda",
+      "html": "<p>Em suspeita de picada de serpente, procure imediatamente atendimento de saúde e mantenha a pessoa em repouso enquanto organiza transporte seguro. Não volte ao local nem tente capturar ou manusear o animal. Confirme quando ocorreu a picada para informar à equipe.</p>"
+    },
+    {
+      "title": "Evite medidas que aumentam lesão ou atrasam o atendimento",
+      "html": "<p>Não faça torniquete, cortes ou sucção e não aplique substâncias caseiras. A higiene simples não deve atrasar o encaminhamento. Mesmo quando os sintomas iniciais são discretos, não se deve presumir ausência de risco no local.</p>"
+    },
+    {
+      "title": "O serviço avalia evolução e define tratamento",
+      "html": "<p>A equipe avalia sinais locais e sistêmicos, necessidade de suporte e indicações de tratamento específico conforme o protocolo. A decisão não depende de a vítima levar o animal. Registre e comunique sintomas novos ou piora durante o deslocamento.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "Ministério da Saúde — PCDT de Acidentes Ofídicos",
+      "url": "https://bvsms.saude.gov.br/bvs/publicacoes/protocolo_clinico_diretrizes_acidentes_ofidicos.pdf"
+    },
+    {
+      "title": "Ministério da Saúde — Tratamento de acidentes ofídicos",
+      "url": "https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/a/animais-peconhentos/acidentes-ofidicos/tratamento"
+    },
+    {
+      "title": "Estratégia MED — Animais Peçonhentos, livro digital",
+      "url": "https://drive.google.com/file/d/1CGuJzqsgX-LQmcekWxOgabNOl6BxOGSb/view"
+    }
+  ],
+  "case": {
+    "title": "Picada com poucos sintomas",
+    "presentation": "Uma pessoa relata picada recente de serpente e apresenta pequeno desconforto local, sem outros sinais imediatos.",
+    "question": "Qual orientação reduz risco?",
+    "options": [
+      "Encaminhar imediatamente para avaliação, sem torniquete ou manipulação",
+      "Aguardar alteração importante do membro",
+      "Cortar a região da picada",
+      "Tentar capturar a serpente antes de sair"
+    ],
+    "answer": 0,
+    "explanation": "Os sinais iniciais não determinam sozinhos o risco e o atendimento não deve ser adiado.",
+    "reference": {
+      "title": "Ministério da Saúde — PCDT de Acidentes Ofídicos",
+      "url": "https://bvsms.saude.gov.br/bvs/publicacoes/protocolo_clinico_diretrizes_acidentes_ofidicos.pdf"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "acidente-ofidico-primeiro-atendimento:f001",
+      "question": "É recomendado usar torniquete após picada de serpente?",
+      "answer": "Não. Pode piorar lesão e não substitui avaliação profissional."
+    },
+    {
+      "id": "acidente-ofidico-primeiro-atendimento:f002",
+      "question": "A vítima precisa identificar ou capturar a serpente para ser tratada?",
+      "answer": "Não. Priorize segurança e atendimento; não capture nem manuseie."
+    }
+  ],
+  "questions": [
+    {
+      "id": "acidente-ofidico-primeiro-atendimento:q001",
+      "stem": "Uma pessoa foi picada por uma serpente há pouco tempo e ainda está alerta, com dor leve no tornozelo. Um acompanhante pretende fazer um garrote, enquanto outro sugere aguardar a piora antes de procurar atendimento. Há transporte seguro disponível para um serviço de saúde.\n\nQual é a melhor orientação inicial?",
+      "options": [
+        "Encaminhar imediatamente para avaliação, manter repouso e evitar garrote ou cortes",
+        "Aguardar sinais sistêmicos para decidir se o atendimento é necessário",
+        "Fazer garrote apertado e manter até completar o trajeto",
+        "Tentar localizar e capturar o animal antes de iniciar o deslocamento"
+      ],
+      "answer": 0,
+      "explanation": "A avaliação deve ocorrer rapidamente mesmo com sinais discretos, e repouso com transporte seguro evita medidas locais desnecessárias e potencialmente lesivas.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Uma pessoa foi picada por uma serpente há pouco tempo e ainda está alerta, com dor leve no tornozelo. Um acompanhante pretende fazer um garrote, enquanto outro sugere aguardar a piora antes de procurar atendimento. Há transporte seguro disponível para um serviço de saúde.\n\nQual é a melhor orientação inicial?",
+        "options": [
+          "Encaminhar imediatamente para avaliação, manter repouso e evitar garrote ou cortes",
+          "Aguardar sinais sistêmicos para decidir se o atendimento é necessário",
+          "Fazer garrote apertado e manter até completar o trajeto",
+          "Tentar localizar e capturar o animal antes de iniciar o deslocamento"
+        ],
+        "answer": 0,
+        "why": [
+          "A avaliação deve ocorrer rapidamente mesmo com sinais discretos, e repouso com transporte seguro evita medidas locais desnecessárias e potencialmente lesivas.",
+          "A falta de sinais sistêmicos iniciais não autoriza adiar o atendimento, já que o quadro e a necessidade de cuidados podem evoluir.",
+          "O garrote não é recomendado e pode agravar lesão local, além de desviar a atenção do encaminhamento que realmente deve ser priorizado.",
+          "Capturar o animal expõe outras pessoas e atrasa o atendimento; a equipe pode avaliar a síndrome sem receber o animal envolvido."
+        ],
+        "key": "No primeiro atendimento, o passo mais importante é chegar logo ao serviço sem intervenções prejudiciais.",
+        "ref": "Ministério da Saúde — PCDT de Acidentes Ofídicos",
+        "url": "https://bvsms.saude.gov.br/bvs/publicacoes/protocolo_clinico_diretrizes_acidentes_ofidicos.pdf",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese própria com leitura textual dirigida do acervo e confronto com referências oficiais. Nenhum enunciado ou imagem do acervo foi importado.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "Ministério da Saúde — PCDT de Acidentes Ofídicos",
+        "url": "https://bvsms.saude.gov.br/bvs/publicacoes/protocolo_clinico_diretrizes_acidentes_ofidicos.pdf",
+        "scope": "Cuidados iniciais, avaliação da gravidade e organização da assistência."
+      },
+      {
+        "title": "Ministério da Saúde — Tratamento de acidentes ofídicos",
+        "url": "https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/a/animais-peconhentos/acidentes-ofidicos/tratamento",
+        "scope": "Procura imediata de orientação e atendimento e cuidados pré-hospitalares."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Estratégia MED — Animais Peçonhentos, livro digital",
+        "url": "https://drive.google.com/file/d/1CGuJzqsgX-LQmcekWxOgabNOl6BxOGSb/view",
+        "scope": "Leitura dirigida a orientações iniciais após picada de serpente; recomendações práticas confrontadas com o PCDT. Arquivo no grupo “4. Animais Peçonhentos” da coleção “Infectologia - Extensivo”; não equivale à leitura integral da pasta.",
+        "driveFileId": "1CGuJzqsgX-LQmcekWxOgabNOl6BxOGSb",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}

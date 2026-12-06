@@ -1,0 +1,126 @@
+{
+  "schemaVersion": 1,
+  "id": "teste-do-coracaozinho-triagem",
+  "legacyIndex": null,
+  "area": "Pediatria",
+  "specialty": "Neonatologia",
+  "title": "Teste do coraçãozinho: triagem neonatal",
+  "subtitle": "Oximetria, seguimento de resultado alterado e limites do teste",
+  "summary": [
+    [
+      "É uma triagem complementar ao exame clínico",
+      "O teste usa oximetria de pulso em recém-nascidos aparentemente saudáveis elegíveis, segundo a rotina neonatal. A orientação do SUS prevê realização usual entre 24 e 48 horas antes da alta nos elegíveis. Recém-nascido sintomático precisa de avaliação clínica sem aguardar a triagem."
+    ],
+    [
+      "A técnica e a idade influenciam a interpretação",
+      "Use sensor neonatal e siga o protocolo para obter medidas pré e pós-ductais, de forma estável. Valores alterados justificam repetição ou avaliação adicional conforme o fluxo. Oximetria isolada não identifica a causa da hipoxemia."
+    ],
+    [
+      "Resultado normal não exclui toda cardiopatia",
+      "Mantenha o exame clínico, avalie sinais novos e explique a finalidade do teste. Achado alterado não confirma cardiopatia por si só e não deve ser ignorado. Registre o desfecho da triagem e garanta a avaliação indicada antes de liberar o caso."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "É uma triagem complementar ao exame clínico",
+      "html": "<p>O teste usa oximetria de pulso em recém-nascidos aparentemente saudáveis elegíveis, segundo a rotina neonatal. A orientação do SUS prevê realização usual entre 24 e 48 horas antes da alta nos elegíveis. Recém-nascido sintomático precisa de avaliação clínica sem aguardar a triagem.</p>"
+    },
+    {
+      "title": "A técnica e a idade influenciam a interpretação",
+      "html": "<p>Use sensor neonatal e siga o protocolo para obter medidas pré e pós-ductais, de forma estável. Valores alterados justificam repetição ou avaliação adicional conforme o fluxo. Oximetria isolada não identifica a causa da hipoxemia.</p>"
+    },
+    {
+      "title": "Resultado normal não exclui toda cardiopatia",
+      "html": "<p>Mantenha o exame clínico, avalie sinais novos e explique a finalidade do teste. Achado alterado não confirma cardiopatia por si só e não deve ser ignorado. Registre o desfecho da triagem e garanta a avaliação indicada antes de liberar o caso.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "Ministério da Saúde — Nota Técnica nº 18/2021: Triagem Neonatal para Cardiopatia Congênita Crítica",
+      "url": "https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/notas-tecnicas/2021/nota-tecnica-no-18-2021.pdf/view"
+    }
+  ],
+  "case": {
+    "title": "O bebê tem dificuldade respiratória",
+    "presentation": "Recém-nascido com sinais respiratórios é avaliado antes da janela habitual de triagem.",
+    "question": "Qual é o passo adequado?",
+    "options": [
+      "Avaliar clinicamente sem esperar o horário do teste de triagem",
+      "Aguardar triagem antes de avaliar o bebê sintomático",
+      "Afirmar que é cardiopatia só pela saturação baixa",
+      "Ignorar sintomas se o exame inicial foi normal"
+    ],
+    "answer": 0,
+    "explanation": "A triagem se destina a recém-nascidos aparentemente saudáveis e não substitui avaliação de sintomas.",
+    "reference": {
+      "title": "Ministério da Saúde — Nota Técnica nº 18/2021: Triagem Neonatal para Cardiopatia Congênita Crítica",
+      "url": "https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/notas-tecnicas/2021/nota-tecnica-no-18-2021.pdf/view"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "teste-do-coracaozinho-triagem:f001",
+      "question": "Teste do coraçãozinho normal exclui toda cardiopatia congênita?",
+      "answer": "Não. O teste rastreia principalmente cardiopatias críticas e complementa a avaliação clínica."
+    },
+    {
+      "id": "teste-do-coracaozinho-triagem:f002",
+      "question": "Para que servem as medidas em dois locais?",
+      "answer": "Para avaliar saturações pré e pós-ductais e interpretá-las pelo protocolo de triagem."
+    }
+  ],
+  "questions": [
+    {
+      "id": "teste-do-coracaozinho-triagem:q001",
+      "stem": "Um recém-nascido a termo, aparentemente saudável, realizou a triagem por oximetria na maternidade e o resultado foi normal. Antes da alta, os familiares perguntam se isso exclui qualquer cardiopatia congênita e se seria preciso procurar atendimento caso o bebê apresentasse sinais novos.\n\nQual orientação é mais apropriada?",
+      "options": [
+        "Dizer que a triagem normal exclui todas as cardiopatias",
+        "Explicar que o teste tem limites e que sinais novos requerem avaliação",
+        "Afirmar que exame clínico nunca acrescenta informação após a oximetria",
+        "Considerar que apenas triagem alterada pode justificar avaliar o recém-nascido"
+      ],
+      "answer": 1,
+      "explanation": "O resultado tranquiliza dentro do objetivo da triagem, mas não substitui exame, seguimento e avaliação de sinais novos conforme o quadro.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Um recém-nascido a termo, aparentemente saudável, realizou a triagem por oximetria na maternidade e o resultado foi normal. Antes da alta, os familiares perguntam se isso exclui qualquer cardiopatia congênita e se seria preciso procurar atendimento caso o bebê apresentasse sinais novos.\n\nQual orientação é mais apropriada?",
+        "options": [
+          "Dizer que a triagem normal exclui todas as cardiopatias",
+          "Explicar que o teste tem limites e que sinais novos requerem avaliação",
+          "Afirmar que exame clínico nunca acrescenta informação após a oximetria",
+          "Considerar que apenas triagem alterada pode justificar avaliar o recém-nascido"
+        ],
+        "answer": 1,
+        "why": [
+          "A triagem ajuda a identificar condições críticas, mas não detecta necessariamente todas as cardiopatias e não oferece exclusão completa de doença.",
+          "O resultado tranquiliza dentro do objetivo da triagem, mas não substitui exame, seguimento e avaliação de sinais novos conforme o quadro.",
+          "O exame clínico continua relevante para achados que a oximetria não avalia diretamente, como certos sinais de perfusão ou alterações de ausculta.",
+          "Uma alteração clínica pode modificar o risco mesmo com triagem normal, então o cuidado não deve depender exclusivamente de resultado positivo."
+        ],
+        "key": "Triagem normal não substitui avaliação clínica nem garante exclusão de toda cardiopatia.",
+        "ref": "Ministério da Saúde — Nota Técnica nº 18/2021: Triagem Neonatal para Cardiopatia Congênita Crítica",
+        "url": "https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/notas-tecnicas/2021/nota-tecnica-no-18-2021.pdf/view",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "A apostila candidata não foi adotada como referência. Síntese elaborada com a orientação oficial do SUS, sem contar leitura do grupo.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": false,
+    "externalReview": [
+      {
+        "title": "Ministério da Saúde — Nota Técnica nº 18/2021: Triagem Neonatal para Cardiopatia Congênita Crítica",
+        "url": "https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/notas-tecnicas/2021/nota-tecnica-no-18-2021.pdf/view",
+        "scope": "População elegível, momento, locais de medida e fluxo de avaliação."
+      }
+    ],
+    "sourceCoverage": []
+  }
+}
