@@ -1,0 +1,144 @@
+{
+  "schemaVersion": 1,
+  "id": "rastreamento-de-cancer-de-pulmao-grupo-de-risco",
+  "legacyIndex": null,
+  "area": "Medicina Preventiva e APS",
+  "specialty": "Rastreamento",
+  "title": "Rastreamento de câncer de pulmão em grupo de risco",
+  "subtitle": "Tomografia de baixa dose, elegibilidade e decisão compartilhada",
+  "summary": [
+    [
+      "Rastreamento não é para toda a população",
+      "Rastreamento se aplica a pessoas sem sintomas selecionadas pelo risco. Recomendações de sociedades brasileiras e da USPSTF incluem pessoas de 50 a 80 anos com exposição de pelo menos 20 anos-maço que fumam ou pararam nos últimos 15 anos. Use a recomendação e o programa aplicáveis; elegibilidade não significa que exista oferta universal na rede."
+    ],
+    [
+      "Discuta benefícios, danos e possibilidade de seguimento",
+      "O método é tomografia de baixa dose, e não radiografia simples. Converse sobre falsos positivos, achados incidentais, exposição à radiação e necessidade de seguimento. Antes de iniciar, avalie se a pessoa poderia e gostaria de realizar investigação e tratamento se um câncer fosse encontrado. Ofereça apoio para cessação do tabagismo quando pertinente."
+    ],
+    [
+      "Sintoma atual muda a pergunta",
+      "Hemoptise, perda involuntária de peso ou outros sinais suspeitos pedem avaliação diagnóstica, não inclusão em fila de rastreamento. Um nódulo encontrado em exame de rastreamento segue o protocolo do programa; não aplique automaticamente regras destinadas a achados incidentais."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Rastreamento não é para toda a população",
+      "html": "<p>Rastreamento se aplica a pessoas sem sintomas selecionadas pelo risco. Recomendações de sociedades brasileiras e da USPSTF incluem pessoas de 50 a 80 anos com exposição de pelo menos 20 anos-maço que fumam ou pararam nos últimos 15 anos. Use a recomendação e o programa aplicáveis; elegibilidade não significa que exista oferta universal na rede.</p>"
+    },
+    {
+      "title": "Discuta benefícios, danos e possibilidade de seguimento",
+      "html": "<p>O método é tomografia de baixa dose, e não radiografia simples. Converse sobre falsos positivos, achados incidentais, exposição à radiação e necessidade de seguimento. Antes de iniciar, avalie se a pessoa poderia e gostaria de realizar investigação e tratamento se um câncer fosse encontrado. Ofereça apoio para cessação do tabagismo quando pertinente.</p>"
+    },
+    {
+      "title": "Sintoma atual muda a pergunta",
+      "html": "<p>Hemoptise, perda involuntária de peso ou outros sinais suspeitos pedem avaliação diagnóstica, não inclusão em fila de rastreamento. Um nódulo encontrado em exame de rastreamento segue o protocolo do programa; não aplique automaticamente regras destinadas a achados incidentais.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "INCA — câncer de pulmão, versão para profissionais de saúde",
+      "url": "https://www.gov.br/inca/pt-br/assuntos/cancer/tipos/pulmao/versao-para-profissionais-de-saude"
+    },
+    {
+      "title": "SBCT, SBPT e CBR — recomendações para rastreamento de câncer de pulmão no Brasil",
+      "url": "https://www.scielo.br/j/jbpneu/a/HnjpJqTxKc5Fbyh7KCYq7hN/?ilang=pt_BR&lang=pt"
+    },
+    {
+      "title": "USPSTF — rastreamento de câncer de pulmão",
+      "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/lung-cancer-screening"
+    }
+  ],
+  "case": {
+    "title": "Candidato em avaliação compartilhada",
+    "presentation": "Adulto de 60 anos, assintomático, fuma atualmente e tem 30 anos-maço de exposição.",
+    "question": "Qual a conversa apropriada?",
+    "options": [
+      "Discutir elegibilidade para tomografia de baixa dose, benefícios, danos, seguimento e cessação do tabagismo",
+      "Solicitar radiografia anual como exame equivalente",
+      "Indicar rastreamento para todos os familiares sem estimar risco",
+      "Prometer que qualquer nódulo será câncer tratável"
+    ],
+    "answer": 0,
+    "explanation": "As características são compatíveis com critérios de alto risco citados. A decisão deve considerar o programa, a preferência e a possibilidade de acompanhamento.",
+    "reference": {
+      "title": "INCA — câncer de pulmão, versão para profissionais de saúde",
+      "url": "https://www.gov.br/inca/pt-br/assuntos/cancer/tipos/pulmao/versao-para-profissionais-de-saude"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "rastreamento-de-cancer-de-pulmao-grupo-de-risco:f001",
+      "question": "O que significa 20 anos-maço?",
+      "answer": "Carga equivalente a fumar um maço por dia durante 20 anos, calculada por maços por dia multiplicados pelos anos de exposição."
+    },
+    {
+      "id": "rastreamento-de-cancer-de-pulmao-grupo-de-risco:f002",
+      "question": "Pessoa com hemoptise deve entrar no fluxo de rastreamento para assintomáticos?",
+      "answer": "Não. O sintoma requer avaliação diagnóstica conforme a gravidade e a hipótese clínica."
+    }
+  ],
+  "questions": [
+    {
+      "id": "rastreamento-de-cancer-de-pulmao-grupo-de-risco:q001",
+      "stem": "Uma pessoa de 58 anos, com 25 anos-maço e tabagismo atual, procura a unidade após notar sangue no escarro repetidas vezes. Lembra de ter ouvido sobre tomografia de baixa dose para fumantes e pergunta se deve aguardar o próximo rastreamento organizado.\n\nQual é a orientação mais apropriada?",
+      "options": [
+        "Aguardar rastreamento anual, pois os critérios de risco já foram preenchidos",
+        "Solicitar imagem de rastreamento na mesma fila dos assintomáticos e postergar avaliação do sintoma",
+        "Acolher e investigar a hemoptise pelo fluxo diagnóstico, com prioridade definida pela gravidade",
+        "Excluir câncer de pulmão porque não houve diagnóstico anterior de nódulo"
+      ],
+      "answer": 2,
+      "explanation": "A prioridade depende do quadro clínico, mas a hemoptise deve ser avaliada como sintoma e não como demanda eletiva de rastreamento para assintomáticos.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Uma pessoa de 58 anos, com 25 anos-maço e tabagismo atual, procura a unidade após notar sangue no escarro repetidas vezes. Lembra de ter ouvido sobre tomografia de baixa dose para fumantes e pergunta se deve aguardar o próximo rastreamento organizado.\n\nQual é a orientação mais apropriada?",
+        "options": [
+          "Aguardar rastreamento anual, pois os critérios de risco já foram preenchidos",
+          "Solicitar imagem de rastreamento na mesma fila dos assintomáticos e postergar avaliação do sintoma",
+          "Acolher e investigar a hemoptise pelo fluxo diagnóstico, com prioridade definida pela gravidade",
+          "Excluir câncer de pulmão porque não houve diagnóstico anterior de nódulo"
+        ],
+        "answer": 2,
+        "why": [
+          "Mesmo que a idade e a carga tabágica indiquem risco, a presença de hemoptise muda a finalidade do atendimento e exige avaliação diagnóstica.",
+          "O rastreamento atende pessoas sem sintomas; usar essa fila como substituto pode atrasar a investigação de um sinal de alerta já presente.",
+          "A prioridade depende do quadro clínico, mas a hemoptise deve ser avaliada como sintoma e não como demanda eletiva de rastreamento para assintomáticos.",
+          "A falta de nódulo conhecido não exclui doença atual nem torna irrelevante investigar sangue no escarro em uma pessoa sob risco."
+        ],
+        "key": "Risco pode indicar rastrear quem está bem; sintoma indica investigar o que está acontecendo.",
+        "ref": "INCA — câncer de pulmão, versão para profissionais de saúde",
+        "url": "https://www.gov.br/inca/pt-br/assuntos/cancer/tipos/pulmao/versao-para-profissionais-de-saude",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "O recorte de rastreamento foi elaborado com recomendações públicas, sem atribuir leitura a um grupo do acervo.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": false,
+    "externalReview": [
+      {
+        "title": "INCA — câncer de pulmão, versão para profissionais de saúde",
+        "url": "https://www.gov.br/inca/pt-br/assuntos/cancer/tipos/pulmao/versao-para-profissionais-de-saude",
+        "scope": "Diferença entre diagnóstico precoce e rastreamento e ausência de indicação na população geral."
+      },
+      {
+        "title": "SBCT, SBPT e CBR — recomendações para rastreamento de câncer de pulmão no Brasil",
+        "url": "https://www.scielo.br/j/jbpneu/a/HnjpJqTxKc5Fbyh7KCYq7hN/?ilang=pt_BR&lang=pt",
+        "scope": "Critérios de seleção, tomografia de baixa dose e importância de um programa com seguimento."
+      },
+      {
+        "title": "USPSTF — rastreamento de câncer de pulmão",
+        "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/lung-cancer-screening",
+        "scope": "Recomendação anual em grupo assintomático definido por idade e exposição tabágica."
+      }
+    ],
+    "sourceCoverage": []
+  }
+}

@@ -1,0 +1,147 @@
+{
+  "schemaVersion": 1,
+  "id": "deficiencia-de-alfa-1-antitripsina-investigacao",
+  "legacyIndex": null,
+  "area": "Clínica Médica",
+  "specialty": "Pneumologia",
+  "title": "Deficiência de alfa-1 antitripsina: investigação",
+  "subtitle": "Indicação de testar, influência da inflamação e avaliação de familiares",
+  "summary": [
+    [
+      "Não restrinja a investigação a quem nunca fumou",
+      "A GOLD recomenda testar a deficiência ao menos uma vez em pessoas com DPOC. Enfisema precoce ou desproporcional às exposições, história familiar e hepatopatia sem explicação aumentam a suspeita, mas não são pré-requisitos para testar em quem já tem DPOC."
+    ],
+    [
+      "Leia a dosagem sérica no estado clínico da pessoa",
+      "A alfa-1 antitripsina é uma proteína de fase aguda; a concentração pode subir durante infecção ou outra inflamação. Um resultado aparentemente normal durante doença aguda pode precisar ser reavaliado em fase estável quando a suspeita permanece. Resultado baixo ou discordante deve ser interpretado com a equipe e pode exigir investigação confirmatória."
+    ],
+    [
+      "A confirmação orienta seguimento pulmonar, hepático e familiar",
+      "Caracterize a DPOC, a função pulmonar e a saúde do fígado no contexto da pessoa. Em deficiência confirmada, encaminhe conforme necessidade clínica e discuta avaliação de familiares com aconselhamento. Não suponha que um familiar esteja doente apenas por parentesco."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Não restrinja a investigação a quem nunca fumou",
+      "html": "<p>A GOLD recomenda testar a deficiência ao menos uma vez em pessoas com DPOC. Enfisema precoce ou desproporcional às exposições, história familiar e hepatopatia sem explicação aumentam a suspeita, mas não são pré-requisitos para testar em quem já tem DPOC.</p>"
+    },
+    {
+      "title": "Leia a dosagem sérica no estado clínico da pessoa",
+      "html": "<p>A alfa-1 antitripsina é uma proteína de fase aguda; a concentração pode subir durante infecção ou outra inflamação. Um resultado aparentemente normal durante doença aguda pode precisar ser reavaliado em fase estável quando a suspeita permanece. Resultado baixo ou discordante deve ser interpretado com a equipe e pode exigir investigação confirmatória.</p>"
+    },
+    {
+      "title": "A confirmação orienta seguimento pulmonar, hepático e familiar",
+      "html": "<p>Caracterize a DPOC, a função pulmonar e a saúde do fígado no contexto da pessoa. Em deficiência confirmada, encaminhe conforme necessidade clínica e discuta avaliação de familiares com aconselhamento. Não suponha que um familiar esteja doente apenas por parentesco.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "GOLD 2027 — relatório de estratégia sobre DPOC",
+      "url": "https://goldcopd.org/2027-gold-report-and-pocket-guide/"
+    },
+    {
+      "title": "Jornal Brasileiro de Pneumologia — recomendações de diagnóstico e tratamento",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11601085/"
+    },
+    {
+      "title": "Livro Estratégico — DPOC",
+      "url": "https://drive.google.com/file/d/1pjjLPcbuH66m6S5YHSGgURsxaq8wRiu_/view"
+    }
+  ],
+  "case": {
+    "title": "Dosagem feita durante infecção",
+    "presentation": "Pessoa com DPOC tem dosagem de alfa-1 antitripsina dentro da referência colhida durante infecção importante.",
+    "question": "Qual interpretação é adequada?",
+    "options": [
+      "A inflamação pode aumentar o valor; considere rever a dosagem em fase estável conforme a suspeita",
+      "Infecção elimina a possibilidade de deficiência",
+      "O exame confirma o diagnóstico genético",
+      "O resultado define sozinho o rastreamento familiar"
+    ],
+    "answer": 0,
+    "explanation": "O comportamento de fase aguda pode mascarar valores baixos; considere o contexto e a necessidade de repetir.",
+    "reference": {
+      "title": "GOLD 2027 — relatório de estratégia sobre DPOC",
+      "url": "https://goldcopd.org/2027-gold-report-and-pocket-guide/"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "deficiencia-de-alfa-1-antitripsina-investigacao:f001",
+      "question": "A indicação de testar depende de a pessoa nunca ter fumado?",
+      "answer": "Não. A GOLD recomenda testar pessoas com DPOC independentemente de tabagismo."
+    },
+    {
+      "id": "deficiencia-de-alfa-1-antitripsina-investigacao:f002",
+      "question": "Por que um valor perto do normal durante inflamação merece cautela?",
+      "answer": "Porque a proteína pode subir na fase aguda e ocultar uma concentração basal menor."
+    }
+  ],
+  "questions": [
+    {
+      "id": "deficiencia-de-alfa-1-antitripsina-investigacao:q001",
+      "stem": "Um homem de 48 anos com DPOC e história familiar de enfisema tem dosagem de alfa-1 antitripsina pouco acima do limite inferior. O exame foi colhido na internação por pneumonia, com marcadores inflamatórios elevados. Seu médico precisa decidir se a deficiência foi realmente afastada.\n\nQual interpretação é mais apropriada?",
+      "options": [
+        "Afastar deficiência pelo valor acima do limite",
+        "Confirmar deficiência somente pela história familiar",
+        "Considerar a influência inflamatória, reavaliar em fase estável e discutir confirmação se houver discordância",
+        "Diagnosticar todos os familiares sem testes"
+      ],
+      "answer": 2,
+      "explanation": "A reavaliação após estabilização ajuda a reduzir a interferência da fase aguda, e resultados discordantes podem justificar investigação confirmatória com a equipe.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Um homem de 48 anos com DPOC e história familiar de enfisema tem dosagem de alfa-1 antitripsina pouco acima do limite inferior. O exame foi colhido na internação por pneumonia, com marcadores inflamatórios elevados. Seu médico precisa decidir se a deficiência foi realmente afastada.\n\nQual interpretação é mais apropriada?",
+        "options": [
+          "Afastar deficiência pelo valor acima do limite",
+          "Confirmar deficiência somente pela história familiar",
+          "Considerar a influência inflamatória, reavaliar em fase estável e discutir confirmação se houver discordância",
+          "Diagnosticar todos os familiares sem testes"
+        ],
+        "answer": 2,
+        "why": [
+          "A inflamação pode elevar a concentração sérica e mascarar deficiência, então esse valor não é suficiente para afastar a hipótese no contexto descrito.",
+          "História familiar aumenta a suspeita, mas não confirma deficiência nem substitui a avaliação laboratorial apropriada e a interpretação do resultado no contexto clínico.",
+          "A reavaliação após estabilização ajuda a reduzir a interferência da fase aguda, e resultados discordantes podem justificar investigação confirmatória com a equipe.",
+          "O risco familiar indica oferecer avaliação e aconselhamento quando apropriado, mas parentesco não é diagnóstico e não permite presumir a condição em ninguém."
+        ],
+        "key": "Teste uma vez quando indicado e interprete o resultado no estado inflamatório correto.",
+        "ref": "GOLD 2027 — relatório de estratégia sobre DPOC",
+        "url": "https://goldcopd.org/2027-gold-report-and-pocket-guide/",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese própria com leitura textual dirigida do acervo e confronto com referências oficiais. Nenhum enunciado ou imagem do acervo foi importado.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "GOLD 2027 — relatório de estratégia sobre DPOC",
+        "url": "https://goldcopd.org/2027-gold-report-and-pocket-guide/",
+        "scope": "Recomendação de testar deficiência de alfa-1 antitripsina em pessoas com DPOC."
+      },
+      {
+        "title": "Jornal Brasileiro de Pneumologia — recomendações de diagnóstico e tratamento",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11601085/",
+        "scope": "Interpretação da concentração sérica, reagente de fase aguda e avaliação confirmatória."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Livro Estratégico — DPOC",
+        "url": "https://drive.google.com/file/d/1pjjLPcbuH66m6S5YHSGgURsxaq8wRiu_/view",
+        "scope": "Leitura dirigida da seção 8.6.1 sobre a indicação de dosagem e encaminhamento de familiares. Interpretação em inflamação conferida na recomendação brasileira. Arquivo no grupo “2. DPOC” da coleção “Pneumologia-extensivo”; não equivale à leitura integral da pasta.",
+        "driveFileId": "1pjjLPcbuH66m6S5YHSGgURsxaq8wRiu_",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}

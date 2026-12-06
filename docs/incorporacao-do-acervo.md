@@ -546,3 +546,15 @@ A edição passa a 305 capítulos. As leituras abaixo são dirigidas, não abran
 | Medicina Preventiva e APS | `suspeita-de-violencia-contra-crianca-na-saude` | Sem leitura textual: Ortopedia - Extensivo / 5. Maus Tratos | O candidato de resumo não foi utilizado; o capítulo segue fontes públicas de cuidado e proteção. |
 | Clínica Médica | `insuficiencia-pancreatica-exocrina-elastase` | Sem leitura textual: Gastroenterologia - Extensivo / 11. Síndromes Disabsortivas | O resumo localizado não foi utilizado. As orientações vêm das diretrizes públicas acima. |
 | Clínica Médica | `artrite-psoriasica-reconhecimento-periferico` | [Livro Estratégico — Espondiloartrites](https://drive.google.com/file/d/1LQykP5FfyKK0NJPq7nsLJftmQqYu0O_v/view) | Leitura dirigida do quadro de diferenciação da artrite psoriásica periférica. Mesmo arquivo já registrado para artrite reativa. Arquivo no grupo “4. Espondiloartrite” da coleção “Reumatologia”; não equivale à leitura integral da pasta. |
+
+## Lote de seguimento pediátrico, pneumologia, hepatologia e cardiologia: cinco capítulos
+
+A edição passa a 310 capítulos. As leituras abaixo são dirigidas, não abrangem as questões, ilustrações ou o conjunto completo de arquivos dos grupos. Condutas ou gabaritos dos capítulos já revisados não foram alterados.
+
+| Área | Capítulo | Fonte do Drive | Escopo da leitura |
+|---|---|---|---|
+| Pediatria | `trissomia-21-acompanhamento-no-primeiro-ano` | Sem leitura textual: Pediatria - Extensivo / 13. Síndromes Genéticas e Erros Inatos do Metabolismo | Os slides encontrados não foram utilizados. A orientação segue diretrizes públicas. |
+| Clínica Médica | `deficiencia-de-alfa-1-antitripsina-investigacao` | [Livro Estratégico — DPOC](https://drive.google.com/file/d/1pjjLPcbuH66m6S5YHSGgURsxaq8wRiu_/view) | Leitura dirigida da seção 8.6.1 sobre a indicação de dosagem e encaminhamento de familiares. Interpretação em inflamação conferida na recomendação brasileira. Arquivo no grupo “2. DPOC” da coleção “Pneumologia-extensivo”; não equivale à leitura integral da pasta. |
+| Clínica Médica | `doenca-de-wilson-investigacao-clinica` | Sem leitura textual: Hepatologia - Extensivo / 4. Outras Hepatopatias | Os slides candidatos não cederam texto utilizável nesta rodada; o capítulo não atribui leitura do grupo. |
+| Clínica Médica | `doenca-de-chagas-cronica-avaliacao-cardiaca` | [Livro Estratégico — Cardiomiopatias](https://drive.google.com/file/d/14QWUGL5tWwtVBbrKoxAHVpkD9qZ-TeLB/view) | Leitura dirigida da investigação cardíaca na cardiomiopatia chagásica. Documento previamente registrado para outros recortes. Arquivo no grupo “20 - Cardiomiopatias” da coleção “Cardiologia - Extensivo”; não equivale à leitura integral da pasta. |
+| Medicina Preventiva e APS | `rastreamento-de-cancer-de-pulmao-grupo-de-risco` | Sem leitura textual: Pneumologia-extensivo — lacuna de rastreamento de câncer de pulmão | O recorte de rastreamento foi elaborado com recomendações públicas, sem atribuir leitura a um grupo do acervo. |
