@@ -1,0 +1,147 @@
+{
+  "schemaVersion": 1,
+  "id": "artrite-psoriasica-reconhecimento-periferico",
+  "legacyIndex": null,
+  "area": "Clínica Médica",
+  "specialty": "Reumatologia",
+  "title": "Artrite psoriásica periférica: reconhecimento",
+  "subtitle": "Pele, unhas, articulações e encaminhamento sem atraso",
+  "summary": [
+    [
+      "Investigue inflamação, não apenas dor",
+      "Rigidez após repouso, edema articular persistente e limitação funcional chamam atenção para inflamação. Em quem tem psoríase, pergunte também sobre dedo inteiro inchado, dor em inserções tendíneas e alterações das unhas. A distribuição articular é variável e pode ser assimétrica."
+    ],
+    [
+      "Examine pele e unhas com consentimento",
+      "Lesões de psoríase podem ser discretas ou estar em áreas pouco visíveis. Alterações ungueais ajudam a compor a suspeita, mas não são exclusivas. Dactilite é edema de todo o dedo; diferencie de inchaço restrito a uma articulação e considere outras causas se houver sinais atípicos."
+    ],
+    [
+      "Encaminhe a suspeita persistente e registre domínios",
+      "Documente articulações, dactilite, pele, unhas, entesite e impacto funcional para facilitar avaliação reumatológica e dermatológica. Um marcador de inflamação normal ou um autoanticorpo negativo não encerra a avaliação. Uma articulação muito dolorosa, quente e com sinais sistêmicos exige considerar causas urgentes."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Investigue inflamação, não apenas dor",
+      "html": "<p>Rigidez após repouso, edema articular persistente e limitação funcional chamam atenção para inflamação. Em quem tem psoríase, pergunte também sobre dedo inteiro inchado, dor em inserções tendíneas e alterações das unhas. A distribuição articular é variável e pode ser assimétrica.</p>"
+    },
+    {
+      "title": "Examine pele e unhas com consentimento",
+      "html": "<p>Lesões de psoríase podem ser discretas ou estar em áreas pouco visíveis. Alterações ungueais ajudam a compor a suspeita, mas não são exclusivas. Dactilite é edema de todo o dedo; diferencie de inchaço restrito a uma articulação e considere outras causas se houver sinais atípicos.</p>"
+    },
+    {
+      "title": "Encaminhe a suspeita persistente e registre domínios",
+      "html": "<p>Documente articulações, dactilite, pele, unhas, entesite e impacto funcional para facilitar avaliação reumatológica e dermatológica. Um marcador de inflamação normal ou um autoanticorpo negativo não encerra a avaliação. Uma articulação muito dolorosa, quente e com sinais sistêmicos exige considerar causas urgentes.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "Ministério da Saúde — PCDT de artrite psoriásica, 2026",
+      "url": "https://www.gov.br/saude/pt-br/assuntos/pcdt/a/artrite-psoriasica/view"
+    },
+    {
+      "title": "EULAR — recomendações atualizadas para artrite psoriásica",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11103320/"
+    },
+    {
+      "title": "Livro Estratégico — Espondiloartrites",
+      "url": "https://drive.google.com/file/d/1LQykP5FfyKK0NJPq7nsLJftmQqYu0O_v/view"
+    }
+  ],
+  "case": {
+    "title": "Dor de calcanhar e dedo difusamente inchado",
+    "presentation": "Pessoa com psoríase ungueal refere rigidez matinal e edema difuso de um dedo.",
+    "question": "Qual possibilidade merece avaliação?",
+    "options": [
+      "Somente dor mecânica sem investigar",
+      "Artrite psoriásica com possível dactilite",
+      "Trombose venosa profunda como única hipótese",
+      "Psoríase que não pode se associar a artrite"
+    ],
+    "answer": 1,
+    "explanation": "O contexto cutâneo-ungueal e o edema difuso favorecem a suspeita de artrite psoriásica e pedem avaliação dirigida.",
+    "reference": {
+      "title": "Ministério da Saúde — PCDT de artrite psoriásica, 2026",
+      "url": "https://www.gov.br/saude/pt-br/assuntos/pcdt/a/artrite-psoriasica/view"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "artrite-psoriasica-reconhecimento-periferico:f001",
+      "question": "O que é dactilite?",
+      "answer": "Edema inflamatório que acomete um dedo como um todo, não só uma articulação."
+    },
+    {
+      "id": "artrite-psoriasica-reconhecimento-periferico:f002",
+      "question": "Quais domínios vale registrar no encaminhamento?",
+      "answer": "Articulações, dactilite, enteses, pele, unhas, sintomas axiais quando presentes e impacto funcional."
+    }
+  ],
+  "questions": [
+    {
+      "id": "artrite-psoriasica-reconhecimento-periferico:q001",
+      "stem": "Uma mulher com placas de psoríase há anos relata rigidez ao acordar e dor em algumas articulações dos pés. Apresenta depressões nas unhas e um dedo inteiro inchado de forma persistente. O exame inicial não sugere infecção aguda.\n\nQual encaminhamento é apropriado?",
+      "options": [
+        "Aguardar erosões em radiografia antes de avaliar inflamação",
+        "Considerar artrite psoriásica e encaminhar com descrição dos domínios acometidos",
+        "Atribuir todos os sintomas à psoríase cutânea sem examinar as articulações",
+        "Excluir artrite psoriásica se o fator reumatoide estiver negativo"
+      ],
+      "answer": 1,
+      "explanation": "Pele, unha, rigidez e possível dactilite sustentam investigação de artrite psoriásica. Relatar esses domínios ajuda a equipe a definir avaliação e tratamento.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Uma mulher com placas de psoríase há anos relata rigidez ao acordar e dor em algumas articulações dos pés. Apresenta depressões nas unhas e um dedo inteiro inchado de forma persistente. O exame inicial não sugere infecção aguda.\n\nQual encaminhamento é apropriado?",
+        "options": [
+          "Aguardar erosões em radiografia antes de avaliar inflamação",
+          "Considerar artrite psoriásica e encaminhar com descrição dos domínios acometidos",
+          "Atribuir todos os sintomas à psoríase cutânea sem examinar as articulações",
+          "Excluir artrite psoriásica se o fator reumatoide estiver negativo"
+        ],
+        "answer": 1,
+        "why": [
+          "A suspeita clínica não precisa aguardar dano estrutural demonstrável; atraso pode prolongar limitação e postergar o tratamento de uma inflamação articular persistente.",
+          "Pele, unha, rigidez e possível dactilite sustentam investigação de artrite psoriásica. Relatar esses domínios ajuda a equipe a definir avaliação e tratamento.",
+          "A doença cutânea não explica sozinha sinais articulares e digitais; examinar esses domínios orienta diagnóstico, gravidade e prioridade de encaminhamento.",
+          "Fator reumatoide negativo não exclui artrite psoriásica; a avaliação depende principalmente dos padrões clínicos e dos diagnósticos diferenciais pertinentes ao caso."
+        ],
+        "key": "Em psoríase, pergunte sobre articulações e examine unhas e dedos quando houver sintomas inflamatórios.",
+        "ref": "Ministério da Saúde — PCDT de artrite psoriásica, 2026",
+        "url": "https://www.gov.br/saude/pt-br/assuntos/pcdt/a/artrite-psoriasica/view",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese própria com leitura textual dirigida do acervo e confronto com referências oficiais. Nenhum enunciado ou imagem do acervo foi importado.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "Ministério da Saúde — PCDT de artrite psoriásica, 2026",
+        "url": "https://www.gov.br/saude/pt-br/assuntos/pcdt/a/artrite-psoriasica/view",
+        "scope": "Reconhecimento, avaliação dos domínios e cuidado especializado no SUS."
+      },
+      {
+        "title": "EULAR — recomendações atualizadas para artrite psoriásica",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11103320/",
+        "scope": "Avaliação multidimensional de atividade e relevância de dactilite e acometimento ungueal."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Livro Estratégico — Espondiloartrites",
+        "url": "https://drive.google.com/file/d/1LQykP5FfyKK0NJPq7nsLJftmQqYu0O_v/view",
+        "scope": "Leitura dirigida do quadro de diferenciação da artrite psoriásica periférica. Mesmo arquivo já registrado para artrite reativa. Arquivo no grupo “4. Espondiloartrite” da coleção “Reumatologia”; não equivale à leitura integral da pasta.",
+        "driveFileId": "1LQykP5FfyKK0NJPq7nsLJftmQqYu0O_v",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}

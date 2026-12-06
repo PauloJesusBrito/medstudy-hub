@@ -534,3 +534,15 @@ A edição passa a 300 capítulos. As leituras abaixo são dirigidas, não abran
 | Urgência e Emergência | `suspeita-de-hemorragia-subaracnoidea-espontanea` | [Atlas de Radiologia — Estratégia MED](https://drive.google.com/file/d/1d0DPGiplPTw74d4yz_nHM4SmskWfqsUz/view) | Leitura dirigida da seção 1.8 sobre reconhecimento de sangue no espaço subaracnoideo. Algoritmo diagnóstico verificado na diretriz; não foi reproduzida imagem. Arquivo no grupo “(raiz da coleção)” da coleção “Radiologia”; não equivale à leitura integral da pasta. |
 | Clínica Médica | `artrite-por-pirofosfato-de-calcio` | [Livro Estratégico — Artrites Microcristalinas](https://drive.google.com/file/d/1_hqkfMN1cRHacy48rXOyfKmSSw2Y8d9y/view) | Leitura dirigida da seção 2 sobre deposição de pirofosfato e apresentações articulares. Arquivo no grupo “2.Artrites Miocristalinas” da coleção “Reumatologia”; não equivale à leitura integral da pasta. |
 | Clínica Médica | `artrite-reativa-no-adulto-reconhecimento` | [Livro Estratégico — Espondiloartrites](https://drive.google.com/file/d/1LQykP5FfyKK0NJPq7nsLJftmQqYu0O_v/view) | Leitura dirigida da seção 5 sobre artrite reativa, padrão clínico e relação temporal com doença extra-articular. Arquivo no grupo “4. Espondiloartrite” da coleção “Reumatologia”; não equivale à leitura integral da pasta. |
+
+## Lote de primeiros socorros, proteção da criança, ortopedia, gastroenterologia e reumatologia: cinco capítulos
+
+A edição passa a 305 capítulos. As leituras abaixo são dirigidas, não abrangem as questões, ilustrações ou o conjunto completo de arquivos dos grupos. Condutas ou gabaritos dos capítulos já revisados não foram alterados.
+
+| Área | Capítulo | Fonte do Drive | Escopo da leitura |
+|---|---|---|---|
+| Pediatria | `engasgo-no-lactente-reconhecimento-e-resposta` | Sem leitura textual: Pediatria - Extensivo / 43. Emergências Pediátricas | Os slides localizados não foram usados; a abordagem segue o protocolo público AHA/AAP de 2025. |
+| Cirurgia | `trauma-de-tornozelo-regras-de-ottawa` | Sem leitura textual: Ortopedia - Extensivo / 10. Conceitos Básicos do Trauma Ortopédico | Não foi atribuída leitura dessa pasta à regra de Ottawa; foram consultadas as fontes clínicas e o estudo original. |
+| Medicina Preventiva e APS | `suspeita-de-violencia-contra-crianca-na-saude` | Sem leitura textual: Ortopedia - Extensivo / 5. Maus Tratos | O candidato de resumo não foi utilizado; o capítulo segue fontes públicas de cuidado e proteção. |
+| Clínica Médica | `insuficiencia-pancreatica-exocrina-elastase` | Sem leitura textual: Gastroenterologia - Extensivo / 11. Síndromes Disabsortivas | O resumo localizado não foi utilizado. As orientações vêm das diretrizes públicas acima. |
+| Clínica Médica | `artrite-psoriasica-reconhecimento-periferico` | [Livro Estratégico — Espondiloartrites](https://drive.google.com/file/d/1LQykP5FfyKK0NJPq7nsLJftmQqYu0O_v/view) | Leitura dirigida do quadro de diferenciação da artrite psoriásica periférica. Mesmo arquivo já registrado para artrite reativa. Arquivo no grupo “4. Espondiloartrite” da coleção “Reumatologia”; não equivale à leitura integral da pasta. |

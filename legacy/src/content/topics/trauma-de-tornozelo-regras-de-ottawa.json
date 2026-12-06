@@ -1,0 +1,144 @@
+{
+  "schemaVersion": 1,
+  "id": "trauma-de-tornozelo-regras-de-ottawa",
+  "legacyIndex": null,
+  "area": "Cirurgia",
+  "specialty": "Ortopedia e Traumatologia",
+  "title": "Trauma agudo do tornozelo: regras de Ottawa",
+  "subtitle": "Selecionar radiografia sem confundir regra de imagem com diagnóstico",
+  "summary": [
+    [
+      "Avalie a região dolorosa e o apoio",
+      "Em trauma agudo com dor na região maleolar, sensibilidade óssea na borda posterior ou na ponta de um maléolo favorece radiografia. Incapacidade de apoiar logo após a lesão e de caminhar quatro passos na avaliação também é critério clássico. Identifique se a dor é no tornozelo, no mediopé ou fora da área da regra."
+    ],
+    [
+      "No mediopé, os pontos mudam",
+      "Dor mediotársica com sensibilidade óssea no navicular ou na base do quinto metatarso orienta radiografia do pé no contexto da regra. Não use um resultado negativo para descartar lesões em regiões não cobertas. Deformidade evidente, ferida, alterações neurovasculares ou exame não confiável exigem avaliação própria."
+    ],
+    [
+      "A regra decide imagem, não cuidado completo",
+      "Resultado positivo indica necessidade de radiografia, não prova fratura. Resultado negativo em pessoa elegível pode evitar exame inicial, mas não substitui orientações e reavaliação se dor, incapacidade de apoio ou outros sinais persistirem ou piorarem."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Avalie a região dolorosa e o apoio",
+      "html": "<p>Em trauma agudo com dor na região maleolar, sensibilidade óssea na borda posterior ou na ponta de um maléolo favorece radiografia. Incapacidade de apoiar logo após a lesão e de caminhar quatro passos na avaliação também é critério clássico. Identifique se a dor é no tornozelo, no mediopé ou fora da área da regra.</p>"
+    },
+    {
+      "title": "No mediopé, os pontos mudam",
+      "html": "<p>Dor mediotársica com sensibilidade óssea no navicular ou na base do quinto metatarso orienta radiografia do pé no contexto da regra. Não use um resultado negativo para descartar lesões em regiões não cobertas. Deformidade evidente, ferida, alterações neurovasculares ou exame não confiável exigem avaliação própria.</p>"
+    },
+    {
+      "title": "A regra decide imagem, não cuidado completo",
+      "html": "<p>Resultado positivo indica necessidade de radiografia, não prova fratura. Resultado negativo em pessoa elegível pode evitar exame inicial, mas não substitui orientações e reavaliação se dor, incapacidade de apoio ou outros sinais persistirem ou piorarem.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "ACR Appropriateness Criteria — trauma agudo do tornozelo",
+      "url": "https://acsearch.acr.org/docs/69436/Narrative/"
+    },
+    {
+      "title": "Stiell e colaboradores — validação prospectiva das regras de Ottawa",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8433468/"
+    },
+    {
+      "title": "American College of Radiology — trauma agudo do pé",
+      "url": "https://acsearch.acr.org/docs/70546/Narrative/"
+    }
+  ],
+  "case": {
+    "title": "Dor localizada no maléolo",
+    "presentation": "Adulto torceu o tornozelo e tem sensibilidade óssea na ponta do maléolo lateral. Ainda consegue caminhar.",
+    "question": "Que interpretação é adequada?",
+    "options": [
+      "A capacidade de andar anula o achado ósseo",
+      "A sensibilidade em ponto da regra favorece radiografia inicial",
+      "O exame confirma fratura sem radiografia",
+      "É necessário pedir ressonância em toda entorse"
+    ],
+    "answer": 1,
+    "explanation": "A dor óssea localizada em ponto relevante pode tornar a regra positiva mesmo se a pessoa consegue dar passos.",
+    "reference": {
+      "title": "ACR Appropriateness Criteria — trauma agudo do tornozelo",
+      "url": "https://acsearch.acr.org/docs/69436/Narrative/"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "trauma-de-tornozelo-regras-de-ottawa:f001",
+      "question": "Regra de Ottawa positiva confirma fratura?",
+      "answer": "Não. É um critério para indicar radiografia inicial."
+    },
+    {
+      "id": "trauma-de-tornozelo-regras-de-ottawa:f002",
+      "question": "Quais pontos ósseos importam quando a dor é no mediopé?",
+      "answer": "Navicular e base do quinto metatarso, além da avaliação de capacidade de apoio conforme a regra."
+    }
+  ],
+  "questions": [
+    {
+      "id": "trauma-de-tornozelo-regras-de-ottawa:q001",
+      "stem": "Após entorse durante esporte, uma pessoa adulta tem dor na região maleolar e sensibilidade óssea nítida na borda posterior do maléolo medial. Consegue dar quatro passos e não apresenta ferida aberta, deformidade evidente nem alteração neurovascular no exame.\n\nQual é o próximo passo mais apropriado?",
+      "options": [
+        "Não solicitar radiografia porque ela consegue caminhar",
+        "Confirmar fratura apenas pela palpação",
+        "Solicitar radiografia do tornozelo pela dor óssea em ponto relevante da regra",
+        "Solicitar tomografia em todo trauma com dor maleolar"
+      ],
+      "answer": 2,
+      "explanation": "A dor óssea posterior no maléolo em trauma elegível torna a regra positiva e favorece radiografia simples inicial, sem assumir que já há fratura.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Após entorse durante esporte, uma pessoa adulta tem dor na região maleolar e sensibilidade óssea nítida na borda posterior do maléolo medial. Consegue dar quatro passos e não apresenta ferida aberta, deformidade evidente nem alteração neurovascular no exame.\n\nQual é o próximo passo mais apropriado?",
+        "options": [
+          "Não solicitar radiografia porque ela consegue caminhar",
+          "Confirmar fratura apenas pela palpação",
+          "Solicitar radiografia do tornozelo pela dor óssea em ponto relevante da regra",
+          "Solicitar tomografia em todo trauma com dor maleolar"
+        ],
+        "answer": 2,
+        "why": [
+          "Caminhar não anula um critério ósseo positivo quando a sensibilidade está localizada na borda posterior ou ponta de um maléolo no quadro descrito.",
+          "A palpação orienta a necessidade de investigação, mas não confirma sozinha uma fratura nem caracteriza sua localização, extensão ou desvio com segurança.",
+          "A dor óssea posterior no maléolo em trauma elegível torna a regra positiva e favorece radiografia simples inicial, sem assumir que já há fratura.",
+          "Tomografia não é o primeiro exame de rotina nesse cenário; a radiografia é a escolha inicial com regra positiva no trauma de tornozelo."
+        ],
+        "key": "Dor óssea em ponto-chave e capacidade de apoio são dados complementares, não critérios que se anulam.",
+        "ref": "ACR Appropriateness Criteria — trauma agudo do tornozelo",
+        "url": "https://acsearch.acr.org/docs/69436/Narrative/",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Não foi atribuída leitura dessa pasta à regra de Ottawa; foram consultadas as fontes clínicas e o estudo original.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": false,
+    "externalReview": [
+      {
+        "title": "ACR Appropriateness Criteria — trauma agudo do tornozelo",
+        "url": "https://acsearch.acr.org/docs/69436/Narrative/",
+        "scope": "Escolha do exame inicial conforme critérios clínicos e aplicabilidade da regra."
+      },
+      {
+        "title": "Stiell e colaboradores — validação prospectiva das regras de Ottawa",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/8433468/",
+        "scope": "Validação da regra para seleção de radiografia em trauma agudo."
+      },
+      {
+        "title": "American College of Radiology — trauma agudo do pé",
+        "url": "https://acsearch.acr.org/docs/70546/Narrative/",
+        "scope": "Uso de critérios para mediopé e limites para lesões fora da área avaliada."
+      }
+    ],
+    "sourceCoverage": []
+  }
+}

@@ -1,0 +1,126 @@
+{
+  "schemaVersion": 1,
+  "id": "engasgo-no-lactente-reconhecimento-e-resposta",
+  "legacyIndex": null,
+  "area": "Pediatria",
+  "specialty": "Emergências Pediátricas",
+  "title": "Engasgo no lactente: distinguir obstrução leve e grave",
+  "subtitle": "Resposta inicial pelo suporte básico de vida pediátrico, fora da sala de parto",
+  "summary": [
+    [
+      "Tosse eficaz e incapacidade de tossir pedem respostas diferentes",
+      "No lactente que consegue tossir com força, chorar e respirar, permita a tosse e observe de perto. Tosse fraca ou ausente, incapacidade de chorar, alteração da cor ou deterioração da resposta sugerem obstrução grave. Acione o serviço de emergência imediatamente diante de obstrução grave."
+    ],
+    [
+      "No lactente responsivo com obstrução grave, use a sequência da faixa etária",
+      "A AHA/AAP recomenda ciclos de cinco golpes nas costas alternados com cinco compressões torácicas de desobstrução, até expulsão do corpo estranho ou perda de resposta. Não use compressões abdominais no lactente e não introduza os dedos às cegas na boca. O treinamento prático é importante para executar a técnica corretamente."
+    ],
+    [
+      "Perda de resposta muda o algoritmo",
+      "Se o lactente não responder e não respirar normalmente, acione a emergência se isso ainda não foi feito e inicie reanimação conforme o suporte básico de vida, começando por compressões torácicas. Ao abrir a via aérea, remova o objeto somente se estiver visível. Não interrompa o atendimento para procurar às cegas."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Tosse eficaz e incapacidade de tossir pedem respostas diferentes",
+      "html": "<p>No lactente que consegue tossir com força, chorar e respirar, permita a tosse e observe de perto. Tosse fraca ou ausente, incapacidade de chorar, alteração da cor ou deterioração da resposta sugerem obstrução grave. Acione o serviço de emergência imediatamente diante de obstrução grave.</p>"
+    },
+    {
+      "title": "No lactente responsivo com obstrução grave, use a sequência da faixa etária",
+      "html": "<p>A AHA/AAP recomenda ciclos de cinco golpes nas costas alternados com cinco compressões torácicas de desobstrução, até expulsão do corpo estranho ou perda de resposta. Não use compressões abdominais no lactente e não introduza os dedos às cegas na boca. O treinamento prático é importante para executar a técnica corretamente.</p>"
+    },
+    {
+      "title": "Perda de resposta muda o algoritmo",
+      "html": "<p>Se o lactente não responder e não respirar normalmente, acione a emergência se isso ainda não foi feito e inicie reanimação conforme o suporte básico de vida, começando por compressões torácicas. Ao abrir a via aérea, remova o objeto somente se estiver visível. Não interrompa o atendimento para procurar às cegas.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "AHA e AAP — suporte básico de vida pediátrico, 2025",
+      "url": "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/pediatric-basic-life-support"
+    }
+  ],
+  "case": {
+    "title": "Choro forte e tosse eficaz",
+    "presentation": "Um lactente tosse com força e ainda consegue chorar após engasgar. Permanece responsivo e respirando.",
+    "question": "Qual a resposta inicial?",
+    "options": [
+      "Aplicar compressões abdominais em todo engasgo",
+      "Permitir tossir e observar de perto se houver deterioração",
+      "Introduzir os dedos às cegas para buscar alimento",
+      "Iniciar compressões de reanimação enquanto a tosse é eficaz"
+    ],
+    "answer": 1,
+    "explanation": "Tosse efetiva e choro indicam passagem de ar; observe de perto e mude a abordagem se surgirem sinais de obstrução grave.",
+    "reference": {
+      "title": "AHA e AAP — suporte básico de vida pediátrico, 2025",
+      "url": "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/pediatric-basic-life-support"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "engasgo-no-lactente-reconhecimento-e-resposta:f001",
+      "question": "Qual sequência é indicada no lactente responsivo com obstrução grave?",
+      "answer": "Cinco golpes nas costas alternados com cinco compressões torácicas de desobstrução, com acionamento da emergência."
+    },
+    {
+      "id": "engasgo-no-lactente-reconhecimento-e-resposta:f002",
+      "question": "Quando se pode tentar retirar o corpo estranho pela boca?",
+      "answer": "Somente quando o objeto estiver visível. Não se deve fazer varredura às cegas."
+    }
+  ],
+  "questions": [
+    {
+      "id": "engasgo-no-lactente-reconhecimento-e-resposta:q001",
+      "stem": "Um lactente de oito meses engasga enquanto come. Deixa de conseguir chorar, a tosse torna-se muito fraca, há pouca entrada de ar, mas ele ainda responde. Uma segunda pessoa está presente e pode acionar ajuda imediatamente.\n\nQual é a resposta inicial mais apropriada?",
+      "options": [
+        "Acionar a emergência e alternar cinco golpes nas costas com cinco compressões torácicas de desobstrução",
+        "Usar compressões abdominais porque a obstrução é grave",
+        "Esperar sem intervir, pois ele ainda está consciente",
+        "Colocar os dedos na boca para procurar o alimento sem vê-lo"
+      ],
+      "answer": 0,
+      "explanation": "Os sinais indicam obstrução grave no lactente responsivo e exigem ajuda imediata e sequência de golpes dorsais e compressões torácicas de desobstrução.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Um lactente de oito meses engasga enquanto come. Deixa de conseguir chorar, a tosse torna-se muito fraca, há pouca entrada de ar, mas ele ainda responde. Uma segunda pessoa está presente e pode acionar ajuda imediatamente.\n\nQual é a resposta inicial mais apropriada?",
+        "options": [
+          "Acionar a emergência e alternar cinco golpes nas costas com cinco compressões torácicas de desobstrução",
+          "Usar compressões abdominais porque a obstrução é grave",
+          "Esperar sem intervir, pois ele ainda está consciente",
+          "Colocar os dedos na boca para procurar o alimento sem vê-lo"
+        ],
+        "answer": 0,
+        "why": [
+          "Os sinais indicam obstrução grave no lactente responsivo e exigem ajuda imediata e sequência de golpes dorsais e compressões torácicas de desobstrução.",
+          "Compressões abdominais não são a técnica indicada para o lactente e não devem ser escolhidas só porque o quadro respiratório é grave.",
+          "Consciência preservada não significa que a passagem de ar seja suficiente; tosse muito fraca e incapacidade de chorar indicam agir imediatamente.",
+          "A varredura às cegas pode deslocar o objeto na via aérea e não integra o protocolo de desobstrução recomendado para lactentes."
+        ],
+        "key": "Na obstrução grave, a faixa etária e a responsividade determinam a sequência.",
+        "ref": "AHA e AAP — suporte básico de vida pediátrico, 2025",
+        "url": "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/pediatric-basic-life-support",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Os slides localizados não foram usados; a abordagem segue o protocolo público AHA/AAP de 2025.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": false,
+    "externalReview": [
+      {
+        "title": "AHA e AAP — suporte básico de vida pediátrico, 2025",
+        "url": "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/pediatric-basic-life-support",
+        "scope": "Classificação de obstrução por corpo estranho, manobras por faixa etária e resposta à perda de consciência."
+      }
+    ],
+    "sourceCoverage": []
+  }
+}
