@@ -1,0 +1,126 @@
+{
+  "schemaVersion": 1,
+  "id": "nefropatia-iga-quando-considerar-biopsia",
+  "legacyIndex": null,
+  "area": "Clínica Médica",
+  "specialty": "Nefrologia",
+  "title": "Nefropatia por IgA: o que sustenta a suspeita e quando considerar biópsia",
+  "subtitle": "Hematúria glomerular, quantificação de proteinúria e avaliação nefrológica",
+  "summary": [
+    [
+      "Hematúria glomerular orienta a hipótese, mas não a confirma",
+      "Hematúria persistente, especialmente com proteinúria ou sedimento compatível com origem glomerular, exige avaliar função renal, pressão arterial e diagnósticos diferenciais. A associação temporal da hematúria a infecção de vias aéreas pode sugerir nefropatia por IgA, mas não é teste diagnóstico."
+    ],
+    [
+      "Quantifique a proteinúria e avalie indicação de biópsia",
+      "A confirmação de nefropatia por IgA depende de biópsia renal. Em adulto com possibilidade clínica de IgAN e proteinúria de ao menos 0,5 g/dia ou equivalente, a KDIGO orienta considerar biópsia renal, ponderando contraindicações e avaliação especializada. Creatinina normal isoladamente não torna a proteinúria irrelevante."
+    ],
+    [
+      "Não confunda risco ao longo do tempo com um exame isolado",
+      "Função renal, pressão arterial e trajetória da proteinúria ajudam a estimar risco e organizar seguimento. Deterioração rápida da função renal, hipertensão grave ou quadro sistêmico importante mudam a urgência e exigem avaliação pronta para outras glomerulopatias e complicações."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Hematúria glomerular orienta a hipótese, mas não a confirma",
+      "html": "<p>Hematúria persistente, especialmente com proteinúria ou sedimento compatível com origem glomerular, exige avaliar função renal, pressão arterial e diagnósticos diferenciais. A associação temporal da hematúria a infecção de vias aéreas pode sugerir nefropatia por IgA, mas não é teste diagnóstico.</p>"
+    },
+    {
+      "title": "Quantifique a proteinúria e avalie indicação de biópsia",
+      "html": "<p>A confirmação de nefropatia por IgA depende de biópsia renal. Em adulto com possibilidade clínica de IgAN e proteinúria de ao menos 0,5 g/dia ou equivalente, a KDIGO orienta considerar biópsia renal, ponderando contraindicações e avaliação especializada. Creatinina normal isoladamente não torna a proteinúria irrelevante.</p>"
+    },
+    {
+      "title": "Não confunda risco ao longo do tempo com um exame isolado",
+      "html": "<p>Função renal, pressão arterial e trajetória da proteinúria ajudam a estimar risco e organizar seguimento. Deterioração rápida da função renal, hipertensão grave ou quadro sistêmico importante mudam a urgência e exigem avaliação pronta para outras glomerulopatias e complicações.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "KDIGO — diretriz de nefropatia e vasculite por IgA de 2025",
+      "url": "https://kdigo.org/wp-content/uploads/2025/09/KDIGO-2025-IgAN-IgAV-Guideline.pdf"
+    }
+  ],
+  "case": {
+    "title": "Hematúria recorrente e proteinúria quantificada",
+    "presentation": "Adulto com suspeita de origem glomerular apresenta hematúria persistente e proteinúria de 0,8 g/dia, apesar de creatinina preservada.",
+    "question": "Qual é o próximo passo apropriado?",
+    "options": [
+      "Dar alta pelo valor normal da creatinina",
+      "Considerar biópsia com avaliação nefrológica",
+      "Confirmar nefropatia por IgA sem estudo histológico",
+      "Solicitar somente IgA sérica e encerrar a investigação"
+    ],
+    "answer": 1,
+    "explanation": "A associação de suspeita clínica e proteinúria nesse patamar sustenta avaliação nefrológica e consideração de biópsia.",
+    "reference": {
+      "title": "KDIGO — diretriz de nefropatia e vasculite por IgA de 2025",
+      "url": "https://kdigo.org/wp-content/uploads/2025/09/KDIGO-2025-IgAN-IgAV-Guideline.pdf"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "nefropatia-iga-quando-considerar-biopsia:f001",
+      "question": "IgA sérica elevada confirma nefropatia por IgA?",
+      "answer": "Não. A confirmação diagnóstica exige correlação com biópsia renal."
+    },
+    {
+      "id": "nefropatia-iga-quando-considerar-biopsia:f002",
+      "question": "Creatinina normal exclui relevância da proteinúria?",
+      "answer": "Não. Proteinúria persistente orienta avaliação diagnóstica e de risco mesmo com função preservada."
+    }
+  ],
+  "questions": [
+    {
+      "id": "nefropatia-iga-quando-considerar-biopsia:q001",
+      "stem": "Uma mulher de 30 anos apresenta episódios de urina escurecida próximos a infecções de vias aéreas e mantém hematúria microscópica entre os episódios. O sedimento sugere origem glomerular, a proteinúria é de 0,9 g ao dia e a creatinina está preservada. Não há púrpura ou outros sintomas sistêmicos relevantes.\n\nQual plano é mais apropriado?",
+      "options": [
+        "Confirmar nefropatia por IgA pela cronologia dos sintomas, sem biópsia",
+        "Considerar biópsia dentro de avaliação nefrológica e manter investigação clínica",
+        "Dispensar seguimento porque a creatinina está normal",
+        "Pedir IgA sérica isoladamente como exame definitivo para a hipótese"
+      ],
+      "answer": 1,
+      "explanation": "A KDIGO considera biópsia em adultos com suspeita clínica e proteinúria nesse patamar, com decisão individualizada conforme riscos e achados.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Uma mulher de 30 anos apresenta episódios de urina escurecida próximos a infecções de vias aéreas e mantém hematúria microscópica entre os episódios. O sedimento sugere origem glomerular, a proteinúria é de 0,9 g ao dia e a creatinina está preservada. Não há púrpura ou outros sintomas sistêmicos relevantes.\n\nQual plano é mais apropriado?",
+        "options": [
+          "Confirmar nefropatia por IgA pela cronologia dos sintomas, sem biópsia",
+          "Considerar biópsia dentro de avaliação nefrológica e manter investigação clínica",
+          "Dispensar seguimento porque a creatinina está normal",
+          "Pedir IgA sérica isoladamente como exame definitivo para a hipótese"
+        ],
+        "answer": 1,
+        "why": [
+          "A cronologia ajuda a formular a hipótese, mas o diagnóstico não é estabelecido pela associação entre hematúria e uma infecção respiratória.",
+          "A KDIGO considera biópsia em adultos com suspeita clínica e proteinúria nesse patamar, com decisão individualizada conforme riscos e achados.",
+          "A perda urinária de proteína e o sedimento anormal continuam importantes, mesmo quando a taxa de filtração está preservada nesta avaliação.",
+          "Uma dosagem sérica isolada não estabelece o padrão de depósitos em tecido renal e não substitui a avaliação nefrológica adequada."
+        ],
+        "key": "O risco não se resume à creatinina; quantifique proteinúria e avalie a indicação de biópsia.",
+        "ref": "KDIGO — diretriz de nefropatia e vasculite por IgA de 2025",
+        "url": "https://kdigo.org/wp-content/uploads/2025/09/KDIGO-2025-IgAN-IgAV-Guideline.pdf",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Sem candidato textual na pasta do inventário. Diretriz KDIGO usada como alternativa sem crédito de leitura no Drive.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": false,
+    "externalReview": [
+      {
+        "title": "KDIGO — diretriz de nefropatia e vasculite por IgA de 2025",
+        "url": "https://kdigo.org/wp-content/uploads/2025/09/KDIGO-2025-IgAN-IgAV-Guideline.pdf",
+        "scope": "Diagnóstico histológico, limiar de proteinúria para considerar biópsia em adultos e avaliação de risco."
+      }
+    ],
+    "sourceCoverage": []
+  }
+}

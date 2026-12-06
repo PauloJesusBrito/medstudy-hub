@@ -1,0 +1,135 @@
+{
+  "schemaVersion": 1,
+  "id": "kawasaki-seguimento-coronario",
+  "legacyIndex": null,
+  "area": "Pediatria",
+  "specialty": "Cardiologia pediátrica",
+  "title": "Kawasaki após a fase aguda: como pensar o seguimento coronariano",
+  "subtitle": "Por que um ecocardiograma inicial normal não encerra o acompanhamento",
+  "summary": [
+    [
+      "O risco coronariano pode mudar após o diagnóstico",
+      "Um ecocardiograma inicial normal não exclui alterações posteriores. O acompanhamento deve ser planejado na alta conforme evolução clínica, qualidade das imagens e risco, com revisão cardiológica e reavaliação de imagem quando indicada."
+    ],
+    [
+      "Compare o tamanho coronariano em relação ao tamanho corporal",
+      "Escores Z ajudam a interpretar dimensões das coronárias em crianças. O maior acometimento documentado e a dimensão atual são relevantes para estratificar o risco. Melhora de uma dilatação ou aneurisma não deve apagar o registro da alteração anterior."
+    ],
+    [
+      "Individualize a intensidade do seguimento",
+      "A criança sem acometimento após avaliações apropriadas não tem o mesmo plano daquela com aneurisma persistente ou previamente significativo. Frequência de exames, tratamento antitrombótico e aconselhamento sobre atividade devem ser definidos pela equipe conforme a categoria de risco."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "O risco coronariano pode mudar após o diagnóstico",
+      "html": "<p>Um ecocardiograma inicial normal não exclui alterações posteriores. O acompanhamento deve ser planejado na alta conforme evolução clínica, qualidade das imagens e risco, com revisão cardiológica e reavaliação de imagem quando indicada.</p>"
+    },
+    {
+      "title": "Compare o tamanho coronariano em relação ao tamanho corporal",
+      "html": "<p>Escores Z ajudam a interpretar dimensões das coronárias em crianças. O maior acometimento documentado e a dimensão atual são relevantes para estratificar o risco. Melhora de uma dilatação ou aneurisma não deve apagar o registro da alteração anterior.</p>"
+    },
+    {
+      "title": "Individualize a intensidade do seguimento",
+      "html": "<p>A criança sem acometimento após avaliações apropriadas não tem o mesmo plano daquela com aneurisma persistente ou previamente significativo. Frequência de exames, tratamento antitrombótico e aconselhamento sobre atividade devem ser definidos pela equipe conforme a categoria de risco.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "American Heart Association — atualização sobre doença de Kawasaki de 2024",
+      "url": "https://professional.heart.org/en/science-news/update-on-diagnosis-and-management-of-kawasaki-disease/top-things-to-know"
+    },
+    {
+      "title": "AHA — declaração científica completa sobre Kawasaki",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39534969/"
+    }
+  ],
+  "case": {
+    "title": "Ecocardiograma normal ao diagnóstico",
+    "presentation": "Criança tratada por Kawasaki teve ecocardiograma inicial normal e está bem para alta.",
+    "question": "Qual mensagem deve acompanhar a alta?",
+    "options": [
+      "Hoje normal significa que não precisa de novo acompanhamento",
+      "Organizar reavaliação clínica e coronariana conforme o plano da equipe",
+      "Presumir aneurisma grave sem documentação",
+      "Fazer cateterismo invasivo de rotina em toda criança"
+    ],
+    "answer": 1,
+    "explanation": "O exame basal normal não dispensa a avaliação subsequente prevista porque o acometimento pode se tornar visível ao longo da evolução.",
+    "reference": {
+      "title": "American Heart Association — atualização sobre doença de Kawasaki de 2024",
+      "url": "https://professional.heart.org/en/science-news/update-on-diagnosis-and-management-of-kawasaki-disease/top-things-to-know"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "kawasaki-seguimento-coronario:f001",
+      "question": "Um ecocardiograma inicial normal encerra o acompanhamento?",
+      "answer": "Não. O risco é avaliado em série conforme a fase da doença, a qualidade da imagem e a orientação da equipe."
+    },
+    {
+      "id": "kawasaki-seguimento-coronario:f002",
+      "question": "Para que é usado o escore Z coronariano?",
+      "answer": "Para interpretar o diâmetro em relação ao tamanho corporal e ajudar na estratificação de risco."
+    }
+  ],
+  "questions": [
+    {
+      "id": "kawasaki-seguimento-coronario:q001",
+      "stem": "Uma menina de quatro anos tratada durante a fase aguda da doença de Kawasaki está sem febre na alta. O primeiro ecocardiograma não mostrou alterações coronarianas. A família pergunta se esse resultado elimina a necessidade de retorno porque o tratamento ocorreu cedo e a criança parece recuperada.\n\nQual resposta é mais apropriada?",
+      "options": [
+        "Sim, porque ausência de febre exclui complicação das coronárias",
+        "Não; o ecocardiograma inicial normal não dispensa o acompanhamento clínico e de imagem indicado",
+        "Sim, porque a resposta ao tratamento elimina completamente qualquer risco",
+        "Não; toda criança precisa de coronariografia invasiva imediata mesmo sem alterações"
+      ],
+      "answer": 1,
+      "explanation": "A avaliação coronariana é feita de forma seriada conforme risco e orientação especializada, inclusive quando o exame inicial não mostra alterações.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Uma menina de quatro anos tratada durante a fase aguda da doença de Kawasaki está sem febre na alta. O primeiro ecocardiograma não mostrou alterações coronarianas. A família pergunta se esse resultado elimina a necessidade de retorno porque o tratamento ocorreu cedo e a criança parece recuperada.\n\nQual resposta é mais apropriada?",
+        "options": [
+          "Sim, porque ausência de febre exclui complicação das coronárias",
+          "Não; o ecocardiograma inicial normal não dispensa o acompanhamento clínico e de imagem indicado",
+          "Sim, porque a resposta ao tratamento elimina completamente qualquer risco",
+          "Não; toda criança precisa de coronariografia invasiva imediata mesmo sem alterações"
+        ],
+        "answer": 1,
+        "why": [
+          "O desaparecimento da febre indica melhora clínica, mas não informa sozinho se alterações anatômicas poderão surgir ou foram adequadamente visualizadas.",
+          "A avaliação coronariana é feita de forma seriada conforme risco e orientação especializada, inclusive quando o exame inicial não mostra alterações.",
+          "O tratamento precoce diminui risco, mas não o elimina e não substitui a vigilância planejada para a evolução coronariana da criança.",
+          "A estratégia usual começa com acompanhamento clínico e ecocardiográfico ajustado ao risco, não com exame invasivo obrigatório em todas as crianças."
+        ],
+        "key": "Depois da fase aguda, siga o plano de vigilância mesmo quando o primeiro ecocardiograma foi normal.",
+        "ref": "American Heart Association — atualização sobre doença de Kawasaki de 2024",
+        "url": "https://professional.heart.org/en/science-news/update-on-diagnosis-and-management-of-kawasaki-disease/top-things-to-know",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Não há candidato textual no grupo do inventário. A declaração oficial serve de fonte alternativa sem atribuir leitura à pasta.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": false,
+    "externalReview": [
+      {
+        "title": "American Heart Association — atualização sobre doença de Kawasaki de 2024",
+        "url": "https://professional.heart.org/en/science-news/update-on-diagnosis-and-management-of-kawasaki-disease/top-things-to-know",
+        "scope": "Papel do ecocardiograma, estratificação pelo acometimento coronariano e seguimento especializado."
+      },
+      {
+        "title": "AHA — declaração científica completa sobre Kawasaki",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/39534969/",
+        "scope": "Cuidados após fase aguda e vigilância individualizada de alterações coronarianas."
+      }
+    ],
+    "sourceCoverage": []
+  }
+}
