@@ -1,0 +1,147 @@
+{
+  "schemaVersion": 1,
+  "id": "doenca-de-chagas-cronica-avaliacao-cardiaca",
+  "legacyIndex": null,
+  "area": "Clínica Médica",
+  "specialty": "Cardiologia",
+  "title": "Doença de Chagas crônica: avaliação cardíaca inicial",
+  "subtitle": "Confirmação sorológica, ECG e seguimento conforme a forma clínica",
+  "summary": [
+    [
+      "Separe confirmação da infecção e caracterização do órgão afetado",
+      "Na fase crônica, a confirmação sorológica em geral exige dois testes com métodos ou preparações antigênicas diferentes. Se discordantes, siga o fluxo local de complementação. Depois de confirmar a infecção, avalie sintomas cardíacos e digestivos sem presumir cardiomiopatia apenas pela sorologia."
+    ],
+    [
+      "O eletrocardiograma é parte da avaliação inicial",
+      "Pergunte sobre palpitações, síncope, falta de ar e limitação funcional. Em pessoa com diagnóstico confirmado, o ECG ajuda a identificar alterações de condução e ritmo e a orientar a necessidade de ecocardiografia, monitorização ou encaminhamento. Um achado inespecífico no ECG não confirma a etiologia sem o contexto adequado."
+    ],
+    [
+      "Seguimento depende de sintomas e resultados",
+      "Com exame clínico e ECG sem alterações e sem sintomas, mantenha acompanhamento e oriente retorno se houver manifestações novas. Síncope, palpitações importantes ou sinais de insuficiência cardíaca exigem avaliação proporcional à gravidade. A decisão sobre tratamento específico e prevenção de complicações deve seguir a forma clínica e a rede de referência."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Separe confirmação da infecção e caracterização do órgão afetado",
+      "html": "<p>Na fase crônica, a confirmação sorológica em geral exige dois testes com métodos ou preparações antigênicas diferentes. Se discordantes, siga o fluxo local de complementação. Depois de confirmar a infecção, avalie sintomas cardíacos e digestivos sem presumir cardiomiopatia apenas pela sorologia.</p>"
+    },
+    {
+      "title": "O eletrocardiograma é parte da avaliação inicial",
+      "html": "<p>Pergunte sobre palpitações, síncope, falta de ar e limitação funcional. Em pessoa com diagnóstico confirmado, o ECG ajuda a identificar alterações de condução e ritmo e a orientar a necessidade de ecocardiografia, monitorização ou encaminhamento. Um achado inespecífico no ECG não confirma a etiologia sem o contexto adequado.</p>"
+    },
+    {
+      "title": "Seguimento depende de sintomas e resultados",
+      "html": "<p>Com exame clínico e ECG sem alterações e sem sintomas, mantenha acompanhamento e oriente retorno se houver manifestações novas. Síncope, palpitações importantes ou sinais de insuficiência cardíaca exigem avaliação proporcional à gravidade. A decisão sobre tratamento específico e prevenção de complicações deve seguir a forma clínica e a rede de referência.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "Sociedade Brasileira de Cardiologia — cardiomiopatia da doença de Chagas",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10344417/"
+    },
+    {
+      "title": "Ministério da Saúde — PCDT de doença de Chagas",
+      "url": "https://www.gov.br/conitec/pt-br/midias/protocolos/pcdt_doenca_de_chagas.pdf"
+    },
+    {
+      "title": "Livro Estratégico — Cardiomiopatias",
+      "url": "https://drive.google.com/file/d/14QWUGL5tWwtVBbrKoxAHVpkD9qZ-TeLB/view"
+    }
+  ],
+  "case": {
+    "title": "Duas sorologias concordantes, sem queixa cardíaca",
+    "presentation": "Adulto com diagnóstico confirmado de doença de Chagas crônica nega sintomas cardíacos e não tem ECG recente.",
+    "question": "O que cabe na avaliação inicial?",
+    "options": [
+      "ECG e avaliação clínica dirigida",
+      "Presumir insuficiência cardíaca só pela sorologia",
+      "Dispensar todo seguimento por estar assintomático",
+      "Usar ECG para confirmar a infecção sem sorologia"
+    ],
+    "answer": 0,
+    "explanation": "O ECG é parte da avaliação inicial mesmo sem sintomas, mas não substitui a confirmação sorológica.",
+    "reference": {
+      "title": "Sociedade Brasileira de Cardiologia — cardiomiopatia da doença de Chagas",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10344417/"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "doenca-de-chagas-cronica-avaliacao-cardiaca:f001",
+      "question": "Um teste sorológico positivo isolado estabelece o diagnóstico crônico em todos os casos?",
+      "answer": "Não. O fluxo preconiza dois testes distintos e avaliação complementar se discordarem."
+    },
+    {
+      "id": "doenca-de-chagas-cronica-avaliacao-cardiaca:f002",
+      "question": "Que sintomas novos merecem atenção no acompanhamento?",
+      "answer": "Síncope, palpitações persistentes, dispneia e perda de capacidade funcional, considerando a gravidade."
+    }
+  ],
+  "questions": [
+    {
+      "id": "doenca-de-chagas-cronica-avaliacao-cardiaca:q001",
+      "stem": "Uma pessoa adulta com duas sorologias positivas por métodos distintos está em avaliação inicial. Refere palpitações recorrentes e um episódio de perda breve de consciência. Ainda não fez eletrocardiograma e não há avaliação prévia documentada da função cardíaca.\n\nQual conduta é mais apropriada?",
+      "options": [
+        "Dar seguimento eletivo distante apenas porque a sorologia já está definida",
+        "Investigar prontamente o comprometimento cardíaco, começando por ECG e avaliação conforme a gravidade",
+        "Atribuir a perda de consciência à infecção aguda sem examinar",
+        "Solicitar apenas repetição anual das sorologias e não avaliar os sintomas"
+      ],
+      "answer": 1,
+      "explanation": "ECG e avaliação de gravidade ajudam a reconhecer alterações de ritmo e condução e orientar exames adicionais ou encaminhamento em tempo oportuno.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Uma pessoa adulta com duas sorologias positivas por métodos distintos está em avaliação inicial. Refere palpitações recorrentes e um episódio de perda breve de consciência. Ainda não fez eletrocardiograma e não há avaliação prévia documentada da função cardíaca.\n\nQual conduta é mais apropriada?",
+        "options": [
+          "Dar seguimento eletivo distante apenas porque a sorologia já está definida",
+          "Investigar prontamente o comprometimento cardíaco, começando por ECG e avaliação conforme a gravidade",
+          "Atribuir a perda de consciência à infecção aguda sem examinar",
+          "Solicitar apenas repetição anual das sorologias e não avaliar os sintomas"
+        ],
+        "answer": 1,
+        "why": [
+          "O diagnóstico da infecção não resolve o risco associado a síncope e palpitações, que merecem avaliação cardíaca mais rápida conforme a apresentação.",
+          "ECG e avaliação de gravidade ajudam a reconhecer alterações de ritmo e condução e orientar exames adicionais ou encaminhamento em tempo oportuno.",
+          "A perda de consciência tem múltiplas causas e não estabelece fase aguda; deve ser investigada diante de possível comprometimento cardíaco da doença crônica.",
+          "Repetir sorologia não esclarece arritmia ou função ventricular e não substitui o exame clínico e eletrocardiográfico na presença de sintomas de alerta."
+        ],
+        "key": "Depois de confirmar a infecção, avalie comprometimento de órgãos, sobretudo quando existem sintomas cardiovasculares.",
+        "ref": "Sociedade Brasileira de Cardiologia — cardiomiopatia da doença de Chagas",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10344417/",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese própria com leitura textual dirigida do acervo e confronto com referências oficiais. Nenhum enunciado ou imagem do acervo foi importado.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "Sociedade Brasileira de Cardiologia — cardiomiopatia da doença de Chagas",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10344417/",
+        "scope": "Avaliação clínica, papel do ECG e investigação complementar conforme achados."
+      },
+      {
+        "title": "Ministério da Saúde — PCDT de doença de Chagas",
+        "url": "https://www.gov.br/conitec/pt-br/midias/protocolos/pcdt_doenca_de_chagas.pdf",
+        "scope": "Diagnóstico da fase crônica e interpretação de testes concordantes ou discordantes."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Livro Estratégico — Cardiomiopatias",
+        "url": "https://drive.google.com/file/d/14QWUGL5tWwtVBbrKoxAHVpkD9qZ-TeLB/view",
+        "scope": "Leitura dirigida da investigação cardíaca na cardiomiopatia chagásica. Documento previamente registrado para outros recortes. Arquivo no grupo “20 - Cardiomiopatias” da coleção “Cardiologia - Extensivo”; não equivale à leitura integral da pasta.",
+        "driveFileId": "14QWUGL5tWwtVBbrKoxAHVpkD9qZ-TeLB",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}

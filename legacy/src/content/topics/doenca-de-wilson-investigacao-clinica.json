@@ -1,0 +1,135 @@
+{
+  "schemaVersion": 1,
+  "id": "doenca-de-wilson-investigacao-clinica",
+  "legacyIndex": null,
+  "area": "Clínica Médica",
+  "specialty": "Hepatologia",
+  "title": "Doença de Wilson: suspeita e investigação",
+  "subtitle": "Apresentações hepáticas e neurológicas e interpretação conjunta dos testes",
+  "summary": [
+    [
+      "Suspeite quando a hepatopatia não tem explicação ou se associa a sinais neurológicos",
+      "A doença de Wilson decorre de alteração no metabolismo do cobre. Pode se apresentar com alterações hepáticas, sintomas neurológicos e psiquiátricos ou combinações dessas manifestações. Em pessoa jovem com hepatopatia inexplicada, tremor, alteração de fala ou história familiar ajudam a levantar a hipótese, mas não são obrigatórios."
+    ],
+    [
+      "Nenhum teste isolado resolve todos os casos",
+      "Ceruloplasmina, cobre urinário de 24 horas e exame oftalmológico para anéis de Kayser-Fleischer contribuem para a avaliação. Ceruloplasmina baixa pode ocorrer em outras condições e sua interpretação depende do contexto. A equipe especializada pode integrar resultados em um escore e indicar testes adicionais ou análise genética quando pertinente."
+    ],
+    [
+      "Reconheça apresentações que não podem esperar",
+      "Icterícia de progressão rápida, coagulopatia, alteração de consciência ou suspeita de hemólise em hepatopatia aguda exigem avaliação hospitalar urgente. Quando a doença é confirmada, organize seguimento especializado e aconselhamento para avaliação de familiares conforme a rede."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Suspeite quando a hepatopatia não tem explicação ou se associa a sinais neurológicos",
+      "html": "<p>A doença de Wilson decorre de alteração no metabolismo do cobre. Pode se apresentar com alterações hepáticas, sintomas neurológicos e psiquiátricos ou combinações dessas manifestações. Em pessoa jovem com hepatopatia inexplicada, tremor, alteração de fala ou história familiar ajudam a levantar a hipótese, mas não são obrigatórios.</p>"
+    },
+    {
+      "title": "Nenhum teste isolado resolve todos os casos",
+      "html": "<p>Ceruloplasmina, cobre urinário de 24 horas e exame oftalmológico para anéis de Kayser-Fleischer contribuem para a avaliação. Ceruloplasmina baixa pode ocorrer em outras condições e sua interpretação depende do contexto. A equipe especializada pode integrar resultados em um escore e indicar testes adicionais ou análise genética quando pertinente.</p>"
+    },
+    {
+      "title": "Reconheça apresentações que não podem esperar",
+      "html": "<p>Icterícia de progressão rápida, coagulopatia, alteração de consciência ou suspeita de hemólise em hepatopatia aguda exigem avaliação hospitalar urgente. Quando a doença é confirmada, organize seguimento especializado e aconselhamento para avaliação de familiares conforme a rede.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "Ministério da Saúde — PCDT da doença de Wilson",
+      "url": "https://www.gov.br/saude/pt-br/assuntos/pcdt/d/doenca-de-wilson/view"
+    },
+    {
+      "title": "EASL/ERN — diretriz clínica sobre doença de Wilson, 2025",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40089450/"
+    }
+  ],
+  "case": {
+    "title": "Ceruloplasmina baixa isolada",
+    "presentation": "Pessoa com enzimas hepáticas alteradas tem ceruloplasmina baixa em um único exame.",
+    "question": "Como interpretar?",
+    "options": [
+      "É uma pista a integrar com outros dados diagnósticos",
+      "É confirmação definitiva sem depender da história",
+      "Exclui doença de Wilson",
+      "Estabelece automaticamente indicação de transplante"
+    ],
+    "answer": 0,
+    "explanation": "A ceruloplasmina contribui para o raciocínio, mas uma medida isolada não prova a causa da hepatopatia.",
+    "reference": {
+      "title": "Ministério da Saúde — PCDT da doença de Wilson",
+      "url": "https://www.gov.br/saude/pt-br/assuntos/pcdt/d/doenca-de-wilson/view"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "doenca-de-wilson-investigacao-clinica:f001",
+      "question": "A falta de sintomas neurológicos exclui doença de Wilson?",
+      "answer": "Não. Pode haver apresentação predominantemente hepática."
+    },
+    {
+      "id": "doenca-de-wilson-investigacao-clinica:f002",
+      "question": "Qual é a lógica da confirmação?",
+      "answer": "Combinar história, sinais, exames de metabolismo do cobre e, quando indicado, testes complementares em avaliação especializada."
+    }
+  ],
+  "questions": [
+    {
+      "id": "doenca-de-wilson-investigacao-clinica:q001",
+      "stem": "Uma pessoa de 21 anos apresenta alteração persistente das enzimas hepáticas sem causa definida e tremor recente. Um primeiro exame mostra ceruloplasmina baixa. Está estável e não tem diagnóstico confirmado nem história familiar conhecida de hepatopatia.\n\nQual abordagem é mais apropriada?",
+      "options": [
+        "Encerrar a investigação após um único exame baixo",
+        "Atribuir todos os sintomas à ansiedade porque não há história familiar",
+        "Investigar doença de Wilson com integração clínica e bioquímica e encaminhamento especializado",
+        "Excluir doença de Wilson se não houver anel de Kayser-Fleischer já documentado"
+      ],
+      "answer": 2,
+      "explanation": "A hipótese merece avaliação dirigida com exames complementares e integração dos achados, sem concluir apenas pela idade ou por um marcador laboratorial isolado.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Uma pessoa de 21 anos apresenta alteração persistente das enzimas hepáticas sem causa definida e tremor recente. Um primeiro exame mostra ceruloplasmina baixa. Está estável e não tem diagnóstico confirmado nem história familiar conhecida de hepatopatia.\n\nQual abordagem é mais apropriada?",
+        "options": [
+          "Encerrar a investigação após um único exame baixo",
+          "Atribuir todos os sintomas à ansiedade porque não há história familiar",
+          "Investigar doença de Wilson com integração clínica e bioquímica e encaminhamento especializado",
+          "Excluir doença de Wilson se não houver anel de Kayser-Fleischer já documentado"
+        ],
+        "answer": 2,
+        "why": [
+          "Ceruloplasmina baixa é uma pista, mas não encerra o diagnóstico sem outros dados do metabolismo do cobre e avaliação do quadro hepático.",
+          "História familiar negativa não afasta uma doença recessiva, e a associação de sinais hepáticos e neurológicos merece investigação em vez de atribuição automática à ansiedade.",
+          "A hipótese merece avaliação dirigida com exames complementares e integração dos achados, sem concluir apenas pela idade ou por um marcador laboratorial isolado.",
+          "A falta de um anel documentado não exclui a doença; sua presença varia com a apresentação e a qualidade da avaliação oftalmológica."
+        ],
+        "key": "Considere Wilson em hepatopatia jovem inexplicada e procure concordância entre os achados.",
+        "ref": "Ministério da Saúde — PCDT da doença de Wilson",
+        "url": "https://www.gov.br/saude/pt-br/assuntos/pcdt/d/doenca-de-wilson/view",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Os slides candidatos não cederam texto utilizável nesta rodada; o capítulo não atribui leitura do grupo.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": false,
+    "externalReview": [
+      {
+        "title": "Ministério da Saúde — PCDT da doença de Wilson",
+        "url": "https://www.gov.br/saude/pt-br/assuntos/pcdt/d/doenca-de-wilson/view",
+        "scope": "Critérios nacionais, investigação e cuidado especializado no SUS."
+      },
+      {
+        "title": "EASL/ERN — diretriz clínica sobre doença de Wilson, 2025",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/40089450/",
+        "scope": "Estratégia diagnóstica, combinação de achados e avaliação familiar."
+      }
+    ],
+    "sourceCoverage": []
+  }
+}

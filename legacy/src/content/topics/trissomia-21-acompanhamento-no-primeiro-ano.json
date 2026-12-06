@@ -1,0 +1,135 @@
+{
+  "schemaVersion": 1,
+  "id": "trissomia-21-acompanhamento-no-primeiro-ano",
+  "legacyIndex": null,
+  "area": "Pediatria",
+  "specialty": "Puericultura",
+  "title": "Trissomia 21: acompanhamento no primeiro ano",
+  "subtitle": "Coordenação do cuidado, avaliação cardíaca, audição e função tireoidiana",
+  "summary": [
+    [
+      "A primeira consulta deve combinar informação e cuidado",
+      "Converse com a família sem reduzir a criança ao diagnóstico. Confirme ou encaminhe a confirmação diagnóstica apropriada e organize acompanhamento longitudinal na APS com a rede. Avalie crescimento, alimentação, respiração e oportunidades de apoio ao desenvolvimento, sem interpretar dificuldades de sucção ou ganho de peso como inevitáveis."
+    ],
+    [
+      "Planeje avaliações mesmo sem queixas evidentes",
+      "A avaliação cardíaca no período neonatal é importante; a AAP recomenda ecocardiograma pós-natal, mesmo se houve estudo fetal. Registre avaliação auditiva, visual e tireoidiana conforme o seguimento e o protocolo. Uma triagem neonatal inicial não encerra o acompanhamento da audição ou da função tireoidiana."
+    ],
+    [
+      "Queixas na alimentação merecem avaliação dirigida",
+      "Alimentação muito lenta, engasgos repetidos, dessaturação e ganho ponderal insuficiente justificam avaliação clínica e da deglutição conforme achados. Apoie a amamentação quando viável e identifique a forma mais segura de nutrir a criança. Combine retornos e responsabilidades com a família e os serviços que acompanham."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "A primeira consulta deve combinar informação e cuidado",
+      "html": "<p>Converse com a família sem reduzir a criança ao diagnóstico. Confirme ou encaminhe a confirmação diagnóstica apropriada e organize acompanhamento longitudinal na APS com a rede. Avalie crescimento, alimentação, respiração e oportunidades de apoio ao desenvolvimento, sem interpretar dificuldades de sucção ou ganho de peso como inevitáveis.</p>"
+    },
+    {
+      "title": "Planeje avaliações mesmo sem queixas evidentes",
+      "html": "<p>A avaliação cardíaca no período neonatal é importante; a AAP recomenda ecocardiograma pós-natal, mesmo se houve estudo fetal. Registre avaliação auditiva, visual e tireoidiana conforme o seguimento e o protocolo. Uma triagem neonatal inicial não encerra o acompanhamento da audição ou da função tireoidiana.</p>"
+    },
+    {
+      "title": "Queixas na alimentação merecem avaliação dirigida",
+      "html": "<p>Alimentação muito lenta, engasgos repetidos, dessaturação e ganho ponderal insuficiente justificam avaliação clínica e da deglutição conforme achados. Apoie a amamentação quando viável e identifique a forma mais segura de nutrir a criança. Combine retornos e responsabilidades com a família e os serviços que acompanham.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "Ministério da Saúde — diretrizes de atenção à pessoa com síndrome de Down",
+      "url": "https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/s/saude-da-pessoa-com-deficiencia/publicacoes/diretrizes-de-atencao-a-pessoa-com-sindrome-de-down.pdf/view"
+    },
+    {
+      "title": "American Academy of Pediatrics — supervisão de saúde da criança e do adolescente com síndrome de Down",
+      "url": "https://publications.aap.org/pediatrics/article/149/5/e2022057010/186778/Health-Supervision-for-Children-and-Adolescents"
+    }
+  ],
+  "case": {
+    "title": "Ecocardiograma fetal sem alteração",
+    "presentation": "Recém-nascido com trissomia 21 tem exame fetal cardíaco sem anormalidade descrita e está estável.",
+    "question": "Qual conduta de seguimento é apropriada?",
+    "options": [
+      "Dispensar avaliação cardíaca pós-natal",
+      "Organizar ecocardiograma pós-natal de acordo com a orientação clínica",
+      "Aguardar sintomas graves para avaliar",
+      "Concluir cardiopatia sem exames"
+    ],
+    "answer": 1,
+    "explanation": "O resultado fetal não substitui o ecocardiograma pós-natal no acompanhamento recomendado.",
+    "reference": {
+      "title": "Ministério da Saúde — diretrizes de atenção à pessoa com síndrome de Down",
+      "url": "https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/s/saude-da-pessoa-com-deficiencia/publicacoes/diretrizes-de-atencao-a-pessoa-com-sindrome-de-down.pdf/view"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "trissomia-21-acompanhamento-no-primeiro-ano:f001",
+      "question": "Uma triagem auditiva inicial normal encerra o seguimento?",
+      "answer": "Não. A audição deve continuar sendo acompanhada conforme o protocolo e os achados clínicos."
+    },
+    {
+      "id": "trissomia-21-acompanhamento-no-primeiro-ano:f002",
+      "question": "Que sinais durante a alimentação motivam avaliação mais rápida?",
+      "answer": "Engasgos recorrentes, dessaturação, alimentação muito lenta ou dificuldade de ganhar peso."
+    }
+  ],
+  "questions": [
+    {
+      "id": "trissomia-21-acompanhamento-no-primeiro-ano:q001",
+      "stem": "Em consulta de puericultura, a família de um lactente com trissomia 21 relata engasgos durante mamadas, alimentação demorada e ganho ponderal aquém do esperado. A criança está estável na consulta, mas os sintomas se repetem há semanas e preocupam os cuidadores.\n\nQual abordagem é mais adequada?",
+      "options": [
+        "Atribuir os sintomas à síndrome sem investigar",
+        "Recomendar retirar as mamadas sem avaliar alternativas",
+        "Avaliar prontamente alimentação e deglutição e coordenar apoio nutricional e seguimento",
+        "Aguardar até a criança começar a falar para saber se há dificuldade"
+      ],
+      "answer": 2,
+      "explanation": "O conjunto exige avaliar deglutição e segurança alimentar, garantir suporte nutricional e organizar acompanhamento conforme a gravidade e as necessidades observadas na consulta.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Em consulta de puericultura, a família de um lactente com trissomia 21 relata engasgos durante mamadas, alimentação demorada e ganho ponderal aquém do esperado. A criança está estável na consulta, mas os sintomas se repetem há semanas e preocupam os cuidadores.\n\nQual abordagem é mais adequada?",
+        "options": [
+          "Atribuir os sintomas à síndrome sem investigar",
+          "Recomendar retirar as mamadas sem avaliar alternativas",
+          "Avaliar prontamente alimentação e deglutição e coordenar apoio nutricional e seguimento",
+          "Aguardar até a criança começar a falar para saber se há dificuldade"
+        ],
+        "answer": 2,
+        "why": [
+          "A frequência de dificuldades nessa população não torna engasgos repetidos ou ganho insuficiente esperados a ponto de dispensar investigação e apoio clínico.",
+          "Retirada abrupta sem avaliação não estabelece a causa nem define uma forma segura e adequada de manter a nutrição do lactente.",
+          "O conjunto exige avaliar deglutição e segurança alimentar, garantir suporte nutricional e organizar acompanhamento conforme a gravidade e as necessidades observadas na consulta.",
+          "A alimentação e o ganho de peso precisam ser avaliados agora, independentemente dos marcos de fala e de outras etapas futuras de desenvolvimento."
+        ],
+        "key": "Sintomas nas mamadas merecem avaliação, mesmo quando a criança parece estável entre elas.",
+        "ref": "Ministério da Saúde — diretrizes de atenção à pessoa com síndrome de Down",
+        "url": "https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/s/saude-da-pessoa-com-deficiencia/publicacoes/diretrizes-de-atencao-a-pessoa-com-sindrome-de-down.pdf/view",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Os slides encontrados não foram utilizados. A orientação segue diretrizes públicas.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": false,
+    "externalReview": [
+      {
+        "title": "Ministério da Saúde — diretrizes de atenção à pessoa com síndrome de Down",
+        "url": "https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/s/saude-da-pessoa-com-deficiencia/publicacoes/diretrizes-de-atencao-a-pessoa-com-sindrome-de-down.pdf/view",
+        "scope": "Cuidado multiprofissional e planejamento de avaliações ao longo do primeiro ano."
+      },
+      {
+        "title": "American Academy of Pediatrics — supervisão de saúde da criança e do adolescente com síndrome de Down",
+        "url": "https://publications.aap.org/pediatrics/article/149/5/e2022057010/186778/Health-Supervision-for-Children-and-Adolescents",
+        "scope": "Avaliação cardíaca neonatal, acompanhamento auditivo e tireoidiano, e suporte à alimentação."
+      }
+    ],
+    "sourceCoverage": []
+  }
+}
