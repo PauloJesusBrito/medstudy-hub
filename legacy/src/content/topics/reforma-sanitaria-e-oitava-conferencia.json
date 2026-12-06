@@ -1,0 +1,165 @@
+{
+  "schemaVersion": 1,
+  "id": "reforma-sanitaria-e-oitava-conferencia",
+  "legacyIndex": null,
+  "area": "Medicina Preventiva e APS",
+  "specialty": "Políticas de Saúde",
+  "title": "Reforma Sanitária, 8ª Conferência e formação do SUS",
+  "subtitle": "Diferenças entre mobilização social, Constituição e regulamentação",
+  "summary": [
+    [
+      "A Reforma Sanitária foi um movimento, não uma única lei",
+      "A formação do SUS envolveu mobilização de profissionais, pesquisadores, trabalhadores e movimentos sociais pela ampliação do acesso e pelo reconhecimento da saúde como direito. Isso contrariava uma lógica de cobertura assistencial fortemente vinculada à previdência, sem significar que inexistissem ações públicas anteriores."
+    ],
+    [
+      "A Conferência de 1986 formulou propostas",
+      "A 8ª Conferência Nacional de Saúde ampliou a participação social e produziu propostas que subsidiaram o debate constituinte. Ela não promulgou a Constituição nem regulamentou conselhos e transferências; sua contribuição foi política e programática."
+    ],
+    [
+      "A Constituição criou o marco jurídico, e as leis detalharam o sistema",
+      "Na Constituição de 1988, os artigos 196 e 198 definiram o direito à saúde e a organização da rede pública de ações e serviços. Em 1990, a Lei nº 8.080 disciplinou o funcionamento do sistema e a Lei nº 8.142 tratou da participação comunitária e das transferências intergovernamentais."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "A Reforma Sanitária foi um movimento, não uma única lei",
+      "html": "<p>A formação do SUS envolveu mobilização de profissionais, pesquisadores, trabalhadores e movimentos sociais pela ampliação do acesso e pelo reconhecimento da saúde como direito. Isso contrariava uma lógica de cobertura assistencial fortemente vinculada à previdência, sem significar que inexistissem ações públicas anteriores.</p>"
+    },
+    {
+      "title": "A Conferência de 1986 formulou propostas",
+      "html": "<p>A 8ª Conferência Nacional de Saúde ampliou a participação social e produziu propostas que subsidiaram o debate constituinte. Ela não promulgou a Constituição nem regulamentou conselhos e transferências; sua contribuição foi política e programática.</p>"
+    },
+    {
+      "title": "A Constituição criou o marco jurídico, e as leis detalharam o sistema",
+      "html": "<p>Na Constituição de 1988, os artigos 196 e 198 definiram o direito à saúde e a organização da rede pública de ações e serviços. Em 1990, a Lei nº 8.080 disciplinou o funcionamento do sistema e a Lei nº 8.142 tratou da participação comunitária e das transferências intergovernamentais.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "Conselho Nacional de Saúde — histórico",
+      "url": "https://www.gov.br/conselho-nacional-de-saude/pt-br/acesso-a-informacao/sobre-o-conselho/historico"
+    },
+    {
+      "title": "Constituição Federal, arts. 196 e 198",
+      "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm"
+    },
+    {
+      "title": "Lei nº 8.080/1990",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/l8080.htm"
+    },
+    {
+      "title": "Lei nº 8.142/1990",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/l8142.htm"
+    },
+    {
+      "title": "História do SUS — slides",
+      "url": "https://drive.google.com/file/d/1tOXUImVaG24K2iK8drZ9zr4bhCV2NDkm/view"
+    }
+  ],
+  "case": {
+    "title": "Como organizar a cronologia",
+    "presentation": "Uma turma precisa separar a 8ª Conferência, a Constituição e as leis orgânicas da saúde em uma linha do tempo.",
+    "question": "Qual é a ordem?",
+    "options": [
+      "Constituição, leis, Conferência",
+      "Leis, Conferência, Constituição",
+      "Conferência, Constituição, leis",
+      "Conferência, leis, Constituição"
+    ],
+    "answer": 2,
+    "explanation": "A Conferência ocorreu em 1986, a Constituição foi promulgada em 1988 e as duas leis são de 1990.",
+    "reference": {
+      "title": "Conselho Nacional de Saúde — histórico",
+      "url": "https://www.gov.br/conselho-nacional-de-saude/pt-br/acesso-a-informacao/sobre-o-conselho/historico"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "reforma-sanitaria-e-oitava-conferencia:f001",
+      "question": "A 8ª Conferência de 1986 criou juridicamente o SUS?",
+      "answer": "Não. O relatório subsidiou o debate constituinte e a consolidação de propostas da Reforma Sanitária."
+    },
+    {
+      "id": "reforma-sanitaria-e-oitava-conferencia:f002",
+      "question": "Qual lei trata especificamente da participação comunitária e de transferências entre esferas de governo?",
+      "answer": "A Lei nº 8.142, de 1990."
+    }
+  ],
+  "questions": [
+    {
+      "id": "reforma-sanitaria-e-oitava-conferencia:q001",
+      "stem": "Durante uma atividade de educação permanente, um profissional atribui à conferência de 1986 o ato de promulgar a regra constitucional de acesso universal e também a disciplina legal dos conselhos. A equipe precisa reformular a explicação em linguagem simples para a comunidade.\n\nQual explicação distingue os marcos corretamente?",
+      "options": [
+        "A Conferência apresentou propostas; a Constituição estabeleceu o direito, e leis posteriores regulamentaram o sistema e a participação",
+        "A Conferência promulgou a Constituição e aprovou todas as leis do SUS em 1986",
+        "As leis de 1990 vieram primeiro e motivaram a Conferência de 1986",
+        "A Constituição vinculou o direito à contribuição previdenciária e a Conferência manteve a mesma lógica"
+      ],
+      "answer": 0,
+      "explanation": "A distinção correta separa a contribuição política da conferência, o marco constitucional de 1988 e os atos legais que detalharam o sistema depois.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Durante uma atividade de educação permanente, um profissional atribui à conferência de 1986 o ato de promulgar a regra constitucional de acesso universal e também a disciplina legal dos conselhos. A equipe precisa reformular a explicação em linguagem simples para a comunidade.\n\nQual explicação distingue os marcos corretamente?",
+        "options": [
+          "A Conferência apresentou propostas; a Constituição estabeleceu o direito, e leis posteriores regulamentaram o sistema e a participação",
+          "A Conferência promulgou a Constituição e aprovou todas as leis do SUS em 1986",
+          "As leis de 1990 vieram primeiro e motivaram a Conferência de 1986",
+          "A Constituição vinculou o direito à contribuição previdenciária e a Conferência manteve a mesma lógica"
+        ],
+        "answer": 0,
+        "why": [
+          "A distinção correta separa a contribuição política da conferência, o marco constitucional de 1988 e os atos legais que detalharam o sistema depois.",
+          "Uma conferência não promulga a Constituição nem substitui o processo legislativo; a alternativa também mistura datas e funções que devem ser separadas.",
+          "As leis orgânicas são de 1990, portanto não podem ter antecedido nem provocado um evento ocorrido em 1986 na sequência histórica.",
+          "O direito previsto em 1988 é universal e não depende de contribuição previdenciária, exatamente uma mudança central em relação à lógica anterior."
+        ],
+        "key": "Use a sequência propostas públicas, marco constitucional e regulamentação em leis.",
+        "ref": "Conselho Nacional de Saúde — histórico",
+        "url": "https://www.gov.br/conselho-nacional-de-saude/pt-br/acesso-a-informacao/sobre-o-conselho/historico",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese própria com leitura textual dirigida do acervo e confronto com referências oficiais. Nenhum enunciado ou imagem do acervo foi importado.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "Conselho Nacional de Saúde — histórico",
+        "url": "https://www.gov.br/conselho-nacional-de-saude/pt-br/acesso-a-informacao/sobre-o-conselho/historico",
+        "scope": "Relação entre a Conferência de 1986 e a Assembleia Constituinte."
+      },
+      {
+        "title": "Constituição Federal, arts. 196 e 198",
+        "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+        "scope": "Direito à saúde e organização das ações e serviços públicos em rede."
+      },
+      {
+        "title": "Lei nº 8.080/1990",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/l8080.htm",
+        "scope": "Organização e funcionamento do SUS."
+      },
+      {
+        "title": "Lei nº 8.142/1990",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/l8142.htm",
+        "scope": "Participação da comunidade e transferências intergovernamentais."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "História do SUS — slides",
+        "url": "https://drive.google.com/file/d/1tOXUImVaG24K2iK8drZ9zr4bhCV2NDkm/view",
+        "scope": "Leitura dirigida das seções sobre Reforma Sanitária e 8ª Conferência; sem uso das questões. Arquivo no grupo “13 - História do SUS” da coleção “Medicina Preventiva”; não equivale à leitura integral da pasta.",
+        "driveFileId": "1tOXUImVaG24K2iK8drZ9zr4bhCV2NDkm",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}

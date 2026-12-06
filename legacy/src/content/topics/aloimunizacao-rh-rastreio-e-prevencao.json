@@ -1,0 +1,135 @@
+{
+  "schemaVersion": 1,
+  "id": "aloimunizacao-rh-rastreio-e-prevencao",
+  "legacyIndex": null,
+  "area": "Ginecologia e Obstetrícia",
+  "specialty": "Obstetrícia",
+  "title": "Aloimunização RhD: rastreio e prevenção",
+  "subtitle": "Diferenciar gestante não sensibilizada de anticorpo já estabelecido",
+  "summary": [
+    [
+      "Tipagem e pesquisa de anticorpos respondem perguntas diferentes",
+      "Tipagem ABO/RhD identifica o grupo sanguíneo, enquanto o teste de antiglobulina indireto pesquisa anticorpos circulantes. Uma gestante RhD negativa sem evidência de sensibilização pode ser candidata à profilaxia anti-D. Em teste positivo, identifique o anticorpo e confira o histórico de imunoglobulina, pois anti-D passivo após profilaxia não é o mesmo que aloimunização."
+    ],
+    [
+      "Profilaxia previne, não trata anticorpo imune estabelecido",
+      "Imunoglobulina anti-D é usada em gestantes RhD negativas não sensibilizadas nas situações previstas pelo protocolo, como na rotina antenatal indicada, após eventos sensibilizantes conforme o contexto e após parto com recém-nascido RhD positivo. A decisão deve seguir a rede assistencial e considerar o evento, a idade gestacional e a confirmação laboratorial disponível."
+    ],
+    [
+      "Anticorpo clinicamente relevante exige estratificar risco fetal",
+      "Quando a aloimunização é estabelecida, avalie o anticorpo identificado, gestações anteriores afetadas e demais dados para encaminhar ao pré-natal de alto risco. A equipe especializada define vigilância de anemia fetal, que pode incluir o pico de velocidade sistólica da artéria cerebral média por Doppler. Não confunda esse acompanhamento com a profilaxia da gestante não sensibilizada."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Tipagem e pesquisa de anticorpos respondem perguntas diferentes",
+      "html": "<p>Tipagem ABO/RhD identifica o grupo sanguíneo, enquanto o teste de antiglobulina indireto pesquisa anticorpos circulantes. Uma gestante RhD negativa sem evidência de sensibilização pode ser candidata à profilaxia anti-D. Em teste positivo, identifique o anticorpo e confira o histórico de imunoglobulina, pois anti-D passivo após profilaxia não é o mesmo que aloimunização.</p>"
+    },
+    {
+      "title": "Profilaxia previne, não trata anticorpo imune estabelecido",
+      "html": "<p>Imunoglobulina anti-D é usada em gestantes RhD negativas não sensibilizadas nas situações previstas pelo protocolo, como na rotina antenatal indicada, após eventos sensibilizantes conforme o contexto e após parto com recém-nascido RhD positivo. A decisão deve seguir a rede assistencial e considerar o evento, a idade gestacional e a confirmação laboratorial disponível.</p>"
+    },
+    {
+      "title": "Anticorpo clinicamente relevante exige estratificar risco fetal",
+      "html": "<p>Quando a aloimunização é estabelecida, avalie o anticorpo identificado, gestações anteriores afetadas e demais dados para encaminhar ao pré-natal de alto risco. A equipe especializada define vigilância de anemia fetal, que pode incluir o pico de velocidade sistólica da artéria cerebral média por Doppler. Não confunda esse acompanhamento com a profilaxia da gestante não sensibilizada.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "FEBRASGO — fluxograma de isoimunização",
+      "url": "https://www.febrasgo.org.br/fluxopdf/assets/pdf/Isoimunizacao.pdf"
+    },
+    {
+      "title": "Ministério da Saúde — Manual de Gestação de Alto Risco",
+      "url": "https://bvsms.saude.gov.br/bvs/publicacoes/manual_gestacao_alto_risco.pdf.pdf"
+    }
+  ],
+  "case": {
+    "title": "Anticorpo anti-D imune confirmado",
+    "presentation": "Uma gestante RhD negativa tem anti-D imune identificado e antecedente de gestação afetada.",
+    "question": "Qual prioridade?",
+    "options": [
+      "Dar anti-D para remover o anticorpo existente",
+      "Encaminhar para avaliação de alto risco e vigilância fetal individualizada",
+      "Aguardar a tipagem do recém-nascido sem seguimento",
+      "Concluir que o feto necessariamente já está anêmico"
+    ],
+    "answer": 1,
+    "explanation": "A profilaxia não desfaz sensibilização. A história de gestação afetada exige estratificação e acompanhamento fetal especializados.",
+    "reference": {
+      "title": "FEBRASGO — fluxograma de isoimunização",
+      "url": "https://www.febrasgo.org.br/fluxopdf/assets/pdf/Isoimunizacao.pdf"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "aloimunizacao-rh-rastreio-e-prevencao:f001",
+      "question": "Que exame pesquisa anticorpos maternos circulantes?",
+      "answer": "O teste de antiglobulina indireto, também conhecido como Coombs indireto."
+    },
+    {
+      "id": "aloimunizacao-rh-rastreio-e-prevencao:f002",
+      "question": "Imunoglobulina anti-D trata aloimunização anti-D estabelecida?",
+      "answer": "Não. Seu papel é prevenir sensibilização nas situações indicadas."
+    }
+  ],
+  "questions": [
+    {
+      "id": "aloimunizacao-rh-rastreio-e-prevencao:q001",
+      "stem": "Uma gestante RhD negativa teve pesquisa de anticorpos positiva no pré-natal. A investigação identificou anti-D imune, sem administração recente de imunoglobulina, e a gestante relata que um filho anterior recebeu tratamento hospitalar por doença hemolítica perinatal.\n\nQual conduta melhor responde ao risco atual?",
+      "options": [
+        "Aplicar anti-D profilático como tratamento do anticorpo imune",
+        "Repetir apenas a tipagem materna no fim da gravidez",
+        "Encaminhar ao alto risco para identificar o risco fetal e definir vigilância de anemia",
+        "Presumir que o feto está saudável porque a gestante não tem sintomas"
+      ],
+      "answer": 2,
+      "explanation": "A identificação de anticorpo relevante com antecedente de doença fetal justifica avaliação especializada, com vigilância adaptada ao risco desta gestação.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Uma gestante RhD negativa teve pesquisa de anticorpos positiva no pré-natal. A investigação identificou anti-D imune, sem administração recente de imunoglobulina, e a gestante relata que um filho anterior recebeu tratamento hospitalar por doença hemolítica perinatal.\n\nQual conduta melhor responde ao risco atual?",
+        "options": [
+          "Aplicar anti-D profilático como tratamento do anticorpo imune",
+          "Repetir apenas a tipagem materna no fim da gravidez",
+          "Encaminhar ao alto risco para identificar o risco fetal e definir vigilância de anemia",
+          "Presumir que o feto está saudável porque a gestante não tem sintomas"
+        ],
+        "answer": 2,
+        "why": [
+          "Imunoglobulina profilática previne sensibilização em quem não está sensibilizada e não substitui vigilância fetal quando o anti-D imune já está estabelecido.",
+          "A tipagem não avalia impacto fetal nem esclarece o risco trazido pelo anticorpo imune e pela história de gestação afetada.",
+          "A identificação de anticorpo relevante com antecedente de doença fetal justifica avaliação especializada, com vigilância adaptada ao risco desta gestação.",
+          "A ausência de sintomas maternos não exclui hemólise fetal e não justifica dispensar investigação específica diante da história e dos achados laboratoriais."
+        ],
+        "key": "Primeiro distinga ausência de sensibilização, anticorpo passivo e aloimunização verdadeira; cada situação muda o cuidado.",
+        "ref": "FEBRASGO — fluxograma de isoimunização",
+        "url": "https://www.febrasgo.org.br/fluxopdf/assets/pdf/Isoimunizacao.pdf",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Os slides localizados não foram utilizados; não foi creditada leitura da pasta.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": false,
+    "externalReview": [
+      {
+        "title": "FEBRASGO — fluxograma de isoimunização",
+        "url": "https://www.febrasgo.org.br/fluxopdf/assets/pdf/Isoimunizacao.pdf",
+        "scope": "Rastreio, profilaxia anti-D e encaminhamento para avaliação fetal."
+      },
+      {
+        "title": "Ministério da Saúde — Manual de Gestação de Alto Risco",
+        "url": "https://bvsms.saude.gov.br/bvs/publicacoes/manual_gestacao_alto_risco.pdf.pdf",
+        "scope": "Identificação de anticorpos irregulares e acompanhamento da doença hemolítica perinatal."
+      }
+    ],
+    "sourceCoverage": []
+  }
+}

@@ -1,0 +1,138 @@
+{
+  "schemaVersion": 1,
+  "id": "cardiomiopatia-dilatada-investigacao-e-familia",
+  "legacyIndex": null,
+  "area": "Clínica Médica",
+  "specialty": "Cardiologia",
+  "title": "Cardiomiopatia dilatada: investigação e avaliação familiar",
+  "subtitle": "Fenótipo ventricular, causas alternativas e rastreio dos parentes",
+  "summary": [
+    [
+      "Fenótipo não é sinônimo de causa",
+      "Dilatação ventricular esquerda e disfunção sistólica não explicadas apenas por alterações de carga ou doença coronária suficiente para justificar o quadro definem o fenótipo de cardiomiopatia dilatada. Ecocardiograma e ECG ajudam na avaliação inicial. Investigue se hipertensão, valvopatia ou coronariopatia explicam a magnitude e o padrão da disfunção."
+    ],
+    [
+      "Procure pistas pessoais e familiares",
+      "Revise história de álcool, medicamentos potencialmente cardiotóxicos, taquiarritmias persistentes e doenças sistêmicas. Na história familiar, pergunte sobre insuficiência cardíaca de causa desconhecida, transplantes, dispositivos cardíacos e mortes prematuras. Ausência de história familiar conhecida não exclui predisposição genética."
+    ],
+    [
+      "Oriente avaliação em cascata quando indicada",
+      "Após caracterizar uma cardiomiopatia, ofereça avaliação clínica a parentes de primeiro grau com ECG e imagem cardíaca. Teste genético em cascata pode ser indicado se for encontrada variante patogênica ou provavelmente patogênica na pessoa índice, com aconselhamento. Uma variante de significado incerto não confirma causa por si só."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Fenótipo não é sinônimo de causa",
+      "html": "<p>Dilatação ventricular esquerda e disfunção sistólica não explicadas apenas por alterações de carga ou doença coronária suficiente para justificar o quadro definem o fenótipo de cardiomiopatia dilatada. Ecocardiograma e ECG ajudam na avaliação inicial. Investigue se hipertensão, valvopatia ou coronariopatia explicam a magnitude e o padrão da disfunção.</p>"
+    },
+    {
+      "title": "Procure pistas pessoais e familiares",
+      "html": "<p>Revise história de álcool, medicamentos potencialmente cardiotóxicos, taquiarritmias persistentes e doenças sistêmicas. Na história familiar, pergunte sobre insuficiência cardíaca de causa desconhecida, transplantes, dispositivos cardíacos e mortes prematuras. Ausência de história familiar conhecida não exclui predisposição genética.</p>"
+    },
+    {
+      "title": "Oriente avaliação em cascata quando indicada",
+      "html": "<p>Após caracterizar uma cardiomiopatia, ofereça avaliação clínica a parentes de primeiro grau com ECG e imagem cardíaca. Teste genético em cascata pode ser indicado se for encontrada variante patogênica ou provavelmente patogênica na pessoa índice, com aconselhamento. Uma variante de significado incerto não confirma causa por si só.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "European Society of Cardiology — diretriz de cardiomiopatias",
+      "url": "https://academic.oup.com/eurheartj/article/44/37/3503/7246608"
+    },
+    {
+      "title": "Livro Estratégico — Cardiomiopatias",
+      "url": "https://drive.google.com/file/d/14QWUGL5tWwtVBbrKoxAHVpkD9qZ-TeLB/view"
+    }
+  ],
+  "case": {
+    "title": "História familiar em disfunção ventricular",
+    "presentation": "Pessoa de 39 anos com fenótipo de cardiomiopatia dilatada tem pai que recebeu transplante cardíaco sem causa conhecida.",
+    "question": "O que esse relato acrescenta?",
+    "options": [
+      "Torna desnecessária a avaliação isquêmica",
+      "Reforça a avaliação etiológica e familiar dirigida",
+      "Confirma uma variante genética sem teste",
+      "Exclui causas adquiridas"
+    ],
+    "answer": 1,
+    "explanation": "A história sugere possível agregação familiar, sem dispensar a investigação de causas alternativas.",
+    "reference": {
+      "title": "European Society of Cardiology — diretriz de cardiomiopatias",
+      "url": "https://academic.oup.com/eurheartj/article/44/37/3503/7246608"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "cardiomiopatia-dilatada-investigacao-e-familia:f001",
+      "question": "Qual combinação define o fenótipo dilatado clássico?",
+      "answer": "Dilatação ventricular esquerda e disfunção sistólica que não se explicam apenas por doença coronária ou condições anormais de carga."
+    },
+    {
+      "id": "cardiomiopatia-dilatada-investigacao-e-familia:f002",
+      "question": "Quais exames de triagem clínica podem ser oferecidos aos parentes de primeiro grau?",
+      "answer": "ECG e imagem cardíaca, habitualmente ecocardiograma, com complementação conforme avaliação especializada."
+    }
+  ],
+  "questions": [
+    {
+      "id": "cardiomiopatia-dilatada-investigacao-e-familia:q001",
+      "stem": "Uma mulher de 44 anos apresenta insuficiência cardíaca com dilatação e disfunção sistólica do ventrículo esquerdo. A avaliação inicial não encontrou valvopatia ou doença coronária suficiente para explicar o quadro. Sua irmã pergunta se deve fazer alguma avaliação, embora esteja sem sintomas.\n\nQual é a orientação mais apropriada?",
+      "options": [
+        "Aguardar sintomas, pois parentes assintomáticos não precisam de avaliação",
+        "Pedir apenas teste genético comercial sem aconselhamento",
+        "Oferecer avaliação clínica com ECG e imagem cardíaca, discutindo a necessidade de genética especializada",
+        "Afirmar que toda disfunção ventricular é transmissível e iniciar tratamento na irmã"
+      ],
+      "answer": 2,
+      "explanation": "A triagem clínica com ECG e imagem é apropriada nesse grau de parentesco, e a avaliação genética deve ser encaminhada conforme a investigação.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Uma mulher de 44 anos apresenta insuficiência cardíaca com dilatação e disfunção sistólica do ventrículo esquerdo. A avaliação inicial não encontrou valvopatia ou doença coronária suficiente para explicar o quadro. Sua irmã pergunta se deve fazer alguma avaliação, embora esteja sem sintomas.\n\nQual é a orientação mais apropriada?",
+        "options": [
+          "Aguardar sintomas, pois parentes assintomáticos não precisam de avaliação",
+          "Pedir apenas teste genético comercial sem aconselhamento",
+          "Oferecer avaliação clínica com ECG e imagem cardíaca, discutindo a necessidade de genética especializada",
+          "Afirmar que toda disfunção ventricular é transmissível e iniciar tratamento na irmã"
+        ],
+        "answer": 2,
+        "why": [
+          "Parentes de primeiro grau podem ter sinais ainda sem sintomas; esperar aparecerem manifestações não é a estratégia de rastreio recomendada pela diretriz.",
+          "Teste genético isolado não substitui avaliação cardíaca nem aconselhamento, e sua indicação depende do contexto e dos achados no caso índice.",
+          "A triagem clínica com ECG e imagem é apropriada nesse grau de parentesco, e a avaliação genética deve ser encaminhada conforme a investigação.",
+          "O fenótipo não confirma herança nem doença na irmã; a conduta depende da avaliação, não de tratamento presumido em todos os parentes."
+        ],
+        "key": "Identificar a causa e avaliar parentes são passos complementares após reconhecer o fenótipo.",
+        "ref": "European Society of Cardiology — diretriz de cardiomiopatias",
+        "url": "https://academic.oup.com/eurheartj/article/44/37/3503/7246608",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese própria com leitura textual dirigida do acervo e confronto com referências oficiais. Nenhum enunciado ou imagem do acervo foi importado.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "European Society of Cardiology — diretriz de cardiomiopatias",
+        "url": "https://academic.oup.com/eurheartj/article/44/37/3503/7246608",
+        "scope": "Definição fenotípica, investigação etiológica, história familiar e rastreio de parentes de primeiro grau."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Livro Estratégico — Cardiomiopatias",
+        "url": "https://drive.google.com/file/d/14QWUGL5tWwtVBbrKoxAHVpkD9qZ-TeLB/view",
+        "scope": "Leitura dirigida do trecho de cardiomiopatia dilatada e reconhecimento do fenótipo. Arquivo previamente vinculado a outro recorte. Arquivo no grupo “20 - Cardiomiopatias” da coleção “Cardiologia - Extensivo”; não equivale à leitura integral da pasta.",
+        "driveFileId": "14QWUGL5tWwtVBbrKoxAHVpkD9qZ-TeLB",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}
