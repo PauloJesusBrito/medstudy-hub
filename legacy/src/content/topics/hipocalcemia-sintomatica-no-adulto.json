@@ -1,0 +1,138 @@
+{
+  "schemaVersion": 1,
+  "id": "hipocalcemia-sintomatica-no-adulto",
+  "legacyIndex": null,
+  "area": "Urgência e Emergência",
+  "specialty": "Emergências Metabólicas",
+  "title": "Hipocalcemia sintomática no adulto",
+  "subtitle": "Confirmar cálcio ativo e reconhecer tetania, convulsão e risco elétrico",
+  "summary": [
+    [
+      "Procure manifestações de gravidade",
+      "Parestesias periorais, cãibras, espasmos, tetania e convulsões podem decorrer de hipocalcemia. Laringoespasmo e alterações no ECG, como prolongamento do QT, aumentam a preocupação. Estabilize e obtenha avaliação urgente quando houver sintomas importantes."
+    ],
+    [
+      "Cálcio total e ionizado não são intercambiáveis",
+      "Hipoalbuminemia pode reduzir cálcio total sem reduzir a fração ativa. Em situações críticas ou discordantes, o ionizado pode esclarecer. Contextualize com magnésio, fosfato, função renal, PTH e histórico de cirurgia cervical; hipomagnesemia pode perpetuar o distúrbio."
+    ],
+    [
+      "Hipocalcemia aguda grave pede reposição conforme protocolo",
+      "Sintomas importantes ou repercussão elétrica justificam manejo monitorizado e reposição pela equipe assistencial, com via e preparação definidas pelo protocolo. Corrija magnésio se indicado, investigue a causa em paralelo e monitore o cálcio durante o tratamento."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Procure manifestações de gravidade",
+      "html": "<p>Parestesias periorais, cãibras, espasmos, tetania e convulsões podem decorrer de hipocalcemia. Laringoespasmo e alterações no ECG, como prolongamento do QT, aumentam a preocupação. Estabilize e obtenha avaliação urgente quando houver sintomas importantes.</p>"
+    },
+    {
+      "title": "Cálcio total e ionizado não são intercambiáveis",
+      "html": "<p>Hipoalbuminemia pode reduzir cálcio total sem reduzir a fração ativa. Em situações críticas ou discordantes, o ionizado pode esclarecer. Contextualize com magnésio, fosfato, função renal, PTH e histórico de cirurgia cervical; hipomagnesemia pode perpetuar o distúrbio.</p>"
+    },
+    {
+      "title": "Hipocalcemia aguda grave pede reposição conforme protocolo",
+      "html": "<p>Sintomas importantes ou repercussão elétrica justificam manejo monitorizado e reposição pela equipe assistencial, com via e preparação definidas pelo protocolo. Corrija magnésio se indicado, investigue a causa em paralelo e monitore o cálcio durante o tratamento.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "Society for Endocrinology — Manejo emergencial da hipocalcemia aguda em adultos",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8117371/"
+    },
+    {
+      "title": "Estratégia MED — Hipocalcemia, resumo",
+      "url": "https://drive.google.com/file/d/1xDfVIu_K5zjbnqdkPPiMzb8BA2bG2anx/view"
+    }
+  ],
+  "case": {
+    "title": "Tetania após cirurgia cervical",
+    "presentation": "Pessoa apresenta espasmos e parestesia perioral após tireoidectomia, com cálcio ionizado baixo.",
+    "question": "Qual é a prioridade?",
+    "options": [
+      "Avaliar e tratar sintoma importante com monitorização",
+      "Aguardar retorno eletivo",
+      "Reter reposição até terminar toda investigação",
+      "Prescrever alta sem avaliar ECG"
+    ],
+    "answer": 0,
+    "explanation": "Hipocalcemia sintomática após cirurgia cervical exige atenção imediata e avaliação do mecanismo em paralelo.",
+    "reference": {
+      "title": "Society for Endocrinology — Manejo emergencial da hipocalcemia aguda em adultos",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8117371/"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "hipocalcemia-sintomatica-no-adulto:f001",
+      "question": "Por que dosar magnésio?",
+      "answer": "A deficiência pode alterar secreção ou ação do PTH e dificultar a correção do cálcio."
+    },
+    {
+      "id": "hipocalcemia-sintomatica-no-adulto:f002",
+      "question": "Cálcio total baixo em hipoalbuminemia sempre significa hipocalcemia biologicamente ativa?",
+      "answer": "Não. O ionizado pode esclarecer quando o contexto é discordante."
+    }
+  ],
+  "questions": [
+    {
+      "id": "hipocalcemia-sintomatica-no-adulto:q001",
+      "stem": "Uma mulher apresenta parestesia perioral, espasmo carpopedal e QT prolongado no dia seguinte à cirurgia da tireoide. O cálcio ionizado está reduzido. A origem exata ainda está em investigação, e a equipe discute se deve esperar o resultado de PTH antes de tratar os sintomas.\n\nQual conduta é mais apropriada?",
+      "options": [
+        "Aguardar PTH antes de qualquer suporte",
+        "Tratar a hipocalcemia sintomática com monitorização e investigar a causa em paralelo",
+        "Dar alta com orientação dietética isolada",
+        "Considerar insignificante porque não houve convulsão"
+      ],
+      "answer": 1,
+      "explanation": "Tetania, alteração de ECG e cálcio ionizado baixo requerem manejo monitorizado e reposição conforme protocolo, enquanto se investigam PTH, magnésio e antecedentes.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Uma mulher apresenta parestesia perioral, espasmo carpopedal e QT prolongado no dia seguinte à cirurgia da tireoide. O cálcio ionizado está reduzido. A origem exata ainda está em investigação, e a equipe discute se deve esperar o resultado de PTH antes de tratar os sintomas.\n\nQual conduta é mais apropriada?",
+        "options": [
+          "Aguardar PTH antes de qualquer suporte",
+          "Tratar a hipocalcemia sintomática com monitorização e investigar a causa em paralelo",
+          "Dar alta com orientação dietética isolada",
+          "Considerar insignificante porque não houve convulsão"
+        ],
+        "answer": 1,
+        "why": [
+          "Investigar PTH ajuda a determinar a causa, mas aguardar o resultado atrasa a abordagem de uma alteração sintomática com possível risco elétrico.",
+          "Tetania, alteração de ECG e cálcio ionizado baixo requerem manejo monitorizado e reposição conforme protocolo, enquanto se investigam PTH, magnésio e antecedentes.",
+          "Orientação dietética isolada não substitui atendimento urgente diante de manifestações neuromusculares e alteração elétrica documentada no atendimento após cirurgia cervical.",
+          "Ausência de convulsão não torna benignos espasmo carpopedal e QT prolongado, que já indicam repercussão clínica relevante do distúrbio eletrolítico."
+        ],
+        "key": "Gravidade clínica e ECG orientam urgência, sem esperar confirmação da etiologia.",
+        "ref": "Society for Endocrinology — Manejo emergencial da hipocalcemia aguda em adultos",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8117371/",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese própria com leitura textual dirigida do acervo e confronto com referências oficiais. Nenhum enunciado ou imagem do acervo foi importado.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "Society for Endocrinology — Manejo emergencial da hipocalcemia aguda em adultos",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8117371/",
+        "scope": "Sinais de gravidade, avaliação e reposição monitorizada."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Estratégia MED — Hipocalcemia, resumo",
+        "url": "https://drive.google.com/file/d/1xDfVIu_K5zjbnqdkPPiMzb8BA2bG2anx/view",
+        "scope": "Leitura dirigida a sintomas neuromusculares, avaliação etiológica e relação com magnésio. Arquivo no grupo “14. Hipocalcemia” da coleção “Endocrinologia-extensivo”; não equivale à leitura integral da pasta.",
+        "driveFileId": "1xDfVIu_K5zjbnqdkPPiMzb8BA2bG2anx",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}

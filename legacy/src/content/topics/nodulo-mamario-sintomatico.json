@@ -1,0 +1,147 @@
+{
+  "schemaVersion": 1,
+  "id": "nodulo-mamario-sintomatico",
+  "legacyIndex": null,
+  "area": "Ginecologia e Obstetrícia",
+  "specialty": "Mastologia",
+  "title": "Nódulo mamário sintomático: avaliação inicial",
+  "subtitle": "Diferenciar rastreamento de investigação e garantir seguimento dos achados suspeitos",
+  "summary": [
+    [
+      "Sintoma novo exige investigação diagnóstica",
+      "Nódulo persistente, retração, alteração unilateral da pele, secreção espontânea sanguinolenta ou linfonodo suspeito merecem avaliação clínica dirigida. A idade do rastreamento não define se um nódulo palpável deve ser investigado."
+    ],
+    [
+      "Integre história, exame e imagem",
+      "O exame de imagem depende de idade, gestação, característica clínica e protocolo local. Quando houver achado suspeito, a confirmação requer avaliação especializada e coleta histológica orientada. Imagem inicialmente tranquilizadora não encerra avaliação de achado palpável persistente ou discordante."
+    ],
+    [
+      "Acompanhe o encaminhamento",
+      "Registre lado, localização, duração e achados do exame. Organize retorno para rever resultado e acesso à rede. Diferencie achado benigno concordante de investigação inconclusiva, em vez de tratar a ausência de um laudo suspeito como conclusão universal."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Sintoma novo exige investigação diagnóstica",
+      "html": "<p>Nódulo persistente, retração, alteração unilateral da pele, secreção espontânea sanguinolenta ou linfonodo suspeito merecem avaliação clínica dirigida. A idade do rastreamento não define se um nódulo palpável deve ser investigado.</p>"
+    },
+    {
+      "title": "Integre história, exame e imagem",
+      "html": "<p>O exame de imagem depende de idade, gestação, característica clínica e protocolo local. Quando houver achado suspeito, a confirmação requer avaliação especializada e coleta histológica orientada. Imagem inicialmente tranquilizadora não encerra avaliação de achado palpável persistente ou discordante.</p>"
+    },
+    {
+      "title": "Acompanhe o encaminhamento",
+      "html": "<p>Registre lado, localização, duração e achados do exame. Organize retorno para rever resultado e acesso à rede. Diferencie achado benigno concordante de investigação inconclusiva, em vez de tratar a ausência de um laudo suspeito como conclusão universal.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "INCA — Detecção precoce do câncer de mama para profissionais de saúde",
+      "url": "https://www.gov.br/inca/pt-br/assuntos/cancer/tipos/mama/versao-para-profissionais-de-saude/deteccao-precoce"
+    },
+    {
+      "title": "INCA — Sinais e sintomas de câncer de mama",
+      "url": "https://www.gov.br/inca/pt-br/assuntos/cancer/tipos/mama/versao-para-profissionais-de-saude/sinais-e-sintomas"
+    },
+    {
+      "title": "Estratégia MED — Câncer de Mama, livro",
+      "url": "https://drive.google.com/file/d/1FoJFRvq2Tv2si10U0-Q2XrtQGSg-N24a/view"
+    }
+  ],
+  "case": {
+    "title": "Nódulo novo fora da faixa de rastreamento",
+    "presentation": "Mulher de 39 anos nota massa persistente há mais de um mês, sem mamografia de rastreamento recente.",
+    "question": "Qual é a ação?",
+    "options": [
+      "Investigar o sintoma pela via diagnóstica",
+      "Esperar a idade de rastreamento",
+      "Pedir mamografia de rastreio e não acompanhar",
+      "Rotular como benigno só pela idade"
+    ],
+    "answer": 0,
+    "explanation": "A presença de sintoma muda o fluxo, independentemente da idade de rastreamento.",
+    "reference": {
+      "title": "INCA — Detecção precoce do câncer de mama para profissionais de saúde",
+      "url": "https://www.gov.br/inca/pt-br/assuntos/cancer/tipos/mama/versao-para-profissionais-de-saude/deteccao-precoce"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "nodulo-mamario-sintomatico:f001",
+      "question": "O acompanhamento de nódulo palpável é rastreamento?",
+      "answer": "Não. É avaliação diagnóstica de um sintoma."
+    },
+    {
+      "id": "nodulo-mamario-sintomatico:f002",
+      "question": "Uma imagem normal encerra toda avaliação de nódulo clínico persistente?",
+      "answer": "Não. Persistência ou discordância deve ser revisada no contexto clínico."
+    }
+  ],
+  "questions": [
+    {
+      "id": "nodulo-mamario-sintomatico:q001",
+      "stem": "Uma mulher de 42 anos tem um nódulo firme na mama percebido há seis semanas, com pequena retração nova da pele sobre a área. Ela ainda não está na faixa de idade do rastreamento adotada pelo serviço e pergunta se deve aguardar até se enquadrar no programa.\n\nQual medida é mais apropriada?",
+      "options": [
+        "Aguardar inclusão no programa de rastreamento",
+        "Iniciar investigação diagnóstica e acompanhar encaminhamento",
+        "Indicar somente observação anual por causa da idade",
+        "Concluir diagnóstico oncológico sem imagem ou biópsia"
+      ],
+      "answer": 1,
+      "explanation": "Nódulo com retração cutânea precisa de avaliação e imagem diagnóstica adequadas, com seguimento ativo para confirmar a causa e encaminhar quando indicado.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Uma mulher de 42 anos tem um nódulo firme na mama percebido há seis semanas, com pequena retração nova da pele sobre a área. Ela ainda não está na faixa de idade do rastreamento adotada pelo serviço e pergunta se deve aguardar até se enquadrar no programa.\n\nQual medida é mais apropriada?",
+        "options": [
+          "Aguardar inclusão no programa de rastreamento",
+          "Iniciar investigação diagnóstica e acompanhar encaminhamento",
+          "Indicar somente observação anual por causa da idade",
+          "Concluir diagnóstico oncológico sem imagem ou biópsia"
+        ],
+        "answer": 1,
+        "why": [
+          "A faixa de rastreamento vale para pessoas assintomáticas, enquanto nódulo persistente com alteração da pele exige avaliação clínica e diagnóstica oportuna.",
+          "Nódulo com retração cutânea precisa de avaliação e imagem diagnóstica adequadas, com seguimento ativo para confirmar a causa e encaminhar quando indicado.",
+          "Idade não exclui doença relevante e não justifica observação anual sem investigação quando há achados clínicos novos e persistentes na mama.",
+          "O exame clínico orienta grau de suspeita, mas não confirma câncer isoladamente; imagem e, se indicada, confirmação histológica completam a avaliação."
+        ],
+        "key": "Sintoma mamário segue a via diagnóstica, qualquer que seja a idade de rastreamento.",
+        "ref": "INCA — Detecção precoce do câncer de mama para profissionais de saúde",
+        "url": "https://www.gov.br/inca/pt-br/assuntos/cancer/tipos/mama/versao-para-profissionais-de-saude/deteccao-precoce",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese própria com leitura textual dirigida do acervo e confronto com referências oficiais. Nenhum enunciado ou imagem do acervo foi importado.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "INCA — Detecção precoce do câncer de mama para profissionais de saúde",
+        "url": "https://www.gov.br/inca/pt-br/assuntos/cancer/tipos/mama/versao-para-profissionais-de-saude/deteccao-precoce",
+        "scope": "Separação entre rastreamento e diagnóstico precoce; sinais de referência."
+      },
+      {
+        "title": "INCA — Sinais e sintomas de câncer de mama",
+        "url": "https://www.gov.br/inca/pt-br/assuntos/cancer/tipos/mama/versao-para-profissionais-de-saude/sinais-e-sintomas",
+        "scope": "Achados clínicos preocupantes e fluxo diagnóstico."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Estratégia MED — Câncer de Mama, livro",
+        "url": "https://drive.google.com/file/d/1FoJFRvq2Tv2si10U0-Q2XrtQGSg-N24a/view",
+        "scope": "Leitura dirigida à avaliação clínica, imagem e confirmação histológica; não inclui os esquemas oncológicos terapêuticos. Arquivo no grupo “12. Câncer de Mama” da coleção “Ginecologia - Extensivo”; não equivale à leitura integral da pasta.",
+        "driveFileId": "1FoJFRvq2Tv2si10U0-Q2XrtQGSg-N24a",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}

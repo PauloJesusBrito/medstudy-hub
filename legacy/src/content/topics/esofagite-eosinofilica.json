@@ -1,0 +1,138 @@
+{
+  "schemaVersion": 1,
+  "id": "esofagite-eosinofilica",
+  "legacyIndex": null,
+  "area": "Clínica Médica",
+  "specialty": "Gastroenterologia",
+  "title": "Esofagite eosinofílica",
+  "subtitle": "Disfagia, impactação alimentar e confirmação com biópsias",
+  "summary": [
+    [
+      "Procure sinais de disfunção esofágica",
+      "Disfagia para sólidos e episódios de impactação em adulto jovem, especialmente com atopia, aumentam a suspeita. Pergunte se a pessoa mastiga demoradamente, evita certos alimentos ou precisa beber entre as mordidas. Atopia ajuda a contextualizar, mas não é requisito nem confirma o diagnóstico."
+    ],
+    [
+      "As biópsias são parte da confirmação",
+      "A diretriz ACG usa sintomas de disfunção esofágica e pelo menos 15 eosinófilos por campo de grande aumento em biópsias, após considerar outras causas. Colha amostras de mais de um nível conforme protocolo; endoscopia sem alterações marcantes não exclui doença. O teste prévio com IBP não é requisito diagnóstico universal."
+    ],
+    [
+      "Diferencie emergência de plano crônico",
+      "Incapacidade de engolir saliva após uma impactação requer avaliação imediata para desobstrução. No plano de longo prazo, a equipe discute IBP, corticoide tópico deglutido, dieta de exclusão selecionada ou outras terapias, e usa avaliação clínica, endoscópica e histológica conforme estratégia."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Procure sinais de disfunção esofágica",
+      "html": "<p>Disfagia para sólidos e episódios de impactação em adulto jovem, especialmente com atopia, aumentam a suspeita. Pergunte se a pessoa mastiga demoradamente, evita certos alimentos ou precisa beber entre as mordidas. Atopia ajuda a contextualizar, mas não é requisito nem confirma o diagnóstico.</p>"
+    },
+    {
+      "title": "As biópsias são parte da confirmação",
+      "html": "<p>A diretriz ACG usa sintomas de disfunção esofágica e pelo menos 15 eosinófilos por campo de grande aumento em biópsias, após considerar outras causas. Colha amostras de mais de um nível conforme protocolo; endoscopia sem alterações marcantes não exclui doença. O teste prévio com IBP não é requisito diagnóstico universal.</p>"
+    },
+    {
+      "title": "Diferencie emergência de plano crônico",
+      "html": "<p>Incapacidade de engolir saliva após uma impactação requer avaliação imediata para desobstrução. No plano de longo prazo, a equipe discute IBP, corticoide tópico deglutido, dieta de exclusão selecionada ou outras terapias, e usa avaliação clínica, endoscópica e histológica conforme estratégia.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "American College of Gastroenterology — Diretriz de esofagite eosinofílica (2025)",
+      "url": "https://doi.org/10.14309/ajg.0000000000003194"
+    },
+    {
+      "title": "Estratégia MED — DRGE, esofagites e corpo estranho, resumo",
+      "url": "https://drive.google.com/file/d/1A7Ep4gi24tQNU0-crHZlkFL8fx8-GWOK/view"
+    }
+  ],
+  "case": {
+    "title": "Impactações recorrentes com atopia",
+    "presentation": "Adulto com rinite apresenta disfagia para sólidos e já precisou remover alimento impactado.",
+    "question": "Qual exame pode confirmar a hipótese?",
+    "options": [
+      "Endoscopia com biópsias esofágicas em níveis distintos",
+      "Dosagem isolada de IgE",
+      "Radiografia isolada mesmo fora da impactação",
+      "Apenas teste terapêutico sem investigação"
+    ],
+    "answer": 0,
+    "explanation": "O diagnóstico requer avaliação clínica e histológica; imagem ou alergia isolada não confirmam.",
+    "reference": {
+      "title": "American College of Gastroenterology — Diretriz de esofagite eosinofílica (2025)",
+      "url": "https://doi.org/10.14309/ajg.0000000000003194"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "esofagite-eosinofilica:f001",
+      "question": "Endoscopia de aparência normal exclui esofagite eosinofílica?",
+      "answer": "Não. Biópsias apropriadas continuam importantes quando a suspeita é relevante."
+    },
+    {
+      "id": "esofagite-eosinofilica:f002",
+      "question": "Incapacidade de engolir saliva após impactação deve aguardar retorno eletivo?",
+      "answer": "Não. Pode representar obstrução que precisa de atendimento imediato."
+    }
+  ],
+  "questions": [
+    {
+      "id": "esofagite-eosinofilica:q001",
+      "stem": "Um adulto de 27 anos com dermatite atópica relata dificuldade recorrente para engolir sólidos e dois episódios de alimento parado no peito. Hoje consegue engolir normalmente e está estável. Não há investigação prévia, e a equipe quer escolher um exame que permita avaliar tanto causas estruturais quanto esofagite eosinofílica.\n\nQual estratégia é apropriada?",
+      "options": [
+        "Solicitar apenas dosagem de IgE",
+        "Realizar endoscopia com biópsias esofágicas mesmo se a mucosa parecer pouco alterada",
+        "Descartar doença se a radiografia simples for normal",
+        "Confirmar a suspeita apenas pelos antecedentes de atopia"
+      ],
+      "answer": 1,
+      "explanation": "A endoscopia permite avaliação estrutural e coleta de biópsias em níveis distintos, inclusive quando a aparência macroscópica não é claramente anormal.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Um adulto de 27 anos com dermatite atópica relata dificuldade recorrente para engolir sólidos e dois episódios de alimento parado no peito. Hoje consegue engolir normalmente e está estável. Não há investigação prévia, e a equipe quer escolher um exame que permita avaliar tanto causas estruturais quanto esofagite eosinofílica.\n\nQual estratégia é apropriada?",
+        "options": [
+          "Solicitar apenas dosagem de IgE",
+          "Realizar endoscopia com biópsias esofágicas mesmo se a mucosa parecer pouco alterada",
+          "Descartar doença se a radiografia simples for normal",
+          "Confirmar a suspeita apenas pelos antecedentes de atopia"
+        ],
+        "answer": 1,
+        "why": [
+          "Atopia e IgE podem ajudar a contextualizar, mas não demonstram eosinofilia esofágica nem investigam adequadamente outras causas de disfagia nessa situação.",
+          "A endoscopia permite avaliação estrutural e coleta de biópsias em níveis distintos, inclusive quando a aparência macroscópica não é claramente anormal.",
+          "Radiografia simples não exclui doença de mucosa ou outras causas de disfagia, e a confirmação da hipótese depende de avaliação endoscópica e histológica.",
+          "O antecedente atópico é uma pista clínica, mas não confirma sozinho a causa da disfagia ou estabelece a presença de inflamação esofágica."
+        ],
+        "key": "Pense em esofagite eosinofílica diante de disfagia para sólidos e confirme com biópsias.",
+        "ref": "American College of Gastroenterology — Diretriz de esofagite eosinofílica (2025)",
+        "url": "https://doi.org/10.14309/ajg.0000000000003194",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese própria com leitura textual dirigida do acervo e confronto com referências oficiais. Nenhum enunciado ou imagem do acervo foi importado.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "American College of Gastroenterology — Diretriz de esofagite eosinofílica (2025)",
+        "url": "https://doi.org/10.14309/ajg.0000000000003194",
+        "scope": "Diagnóstico clínico-histológico, protocolo de biópsias e seguimento."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Estratégia MED — DRGE, esofagites e corpo estranho, resumo",
+        "url": "https://drive.google.com/file/d/1A7Ep4gi24tQNU0-crHZlkFL8fx8-GWOK/view",
+        "scope": "Leitura adicional da seção de esofagite eosinofílica, disfagia e impactação; o mesmo arquivo já foi usado para DRGE. Arquivo no grupo “4. Doença do Refluxo Gastroesofágico Esofagites Não-Pépticas e Ingestão de Corpo Estranho” da coleção “Gastroenterologia - Extensivo”; não equivale à leitura integral da pasta.",
+        "driveFileId": "1A7Ep4gi24tQNU0-crHZlkFL8fx8-GWOK",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}
