@@ -1,0 +1,147 @@
+{
+  "schemaVersion": 1,
+  "id": "rastreamento-colorretal-na-aps",
+  "legacyIndex": null,
+  "area": "Medicina Preventiva e APS",
+  "specialty": "Oncologia Preventiva",
+  "title": "Rastreamento do câncer colorretal na APS",
+  "subtitle": "FIT no SUS, população-alvo e investigação após resultado positivo",
+  "summary": [
+    [
+      "Separe rastreamento de investigação clínica",
+      "Rastreamento é feito em assintomáticos. Sangue visível nas fezes, anemia ferropriva inexplicada, perda ponderal ou mudança persistente do hábito intestinal exigem avaliação diagnóstica proporcional ao risco e não devem ser tratados como um convite para rastreamento de rotina."
+    ],
+    [
+      "A orientação brasileira de 2026 tem população-alvo",
+      "A nota do Ministério da Saúde recomenda FIT a cada dois anos em pessoas assintomáticas entre 50 e 75 anos, de risco padrão. A oferta depende da implantação na rede local. Histórico de síndrome hereditária, doença inflamatória intestinal ou história familiar relevante pode exigir avaliação por outro fluxo."
+    ],
+    [
+      "Sem seguimento após positivo, o rastreamento fica incompleto",
+      "O FIT detecta sangue oculto, mas não confirma câncer. Um resultado positivo requer encaminhamento para colonoscopia pelo fluxo definido; repetir o FIT para anular um positivo não resolve a investigação. Registre a solicitação e acompanhe o acesso ao exame."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Separe rastreamento de investigação clínica",
+      "html": "<p>Rastreamento é feito em assintomáticos. Sangue visível nas fezes, anemia ferropriva inexplicada, perda ponderal ou mudança persistente do hábito intestinal exigem avaliação diagnóstica proporcional ao risco e não devem ser tratados como um convite para rastreamento de rotina.</p>"
+    },
+    {
+      "title": "A orientação brasileira de 2026 tem população-alvo",
+      "html": "<p>A nota do Ministério da Saúde recomenda FIT a cada dois anos em pessoas assintomáticas entre 50 e 75 anos, de risco padrão. A oferta depende da implantação na rede local. Histórico de síndrome hereditária, doença inflamatória intestinal ou história familiar relevante pode exigir avaliação por outro fluxo.</p>"
+    },
+    {
+      "title": "Sem seguimento após positivo, o rastreamento fica incompleto",
+      "html": "<p>O FIT detecta sangue oculto, mas não confirma câncer. Um resultado positivo requer encaminhamento para colonoscopia pelo fluxo definido; repetir o FIT para anular um positivo não resolve a investigação. Registre a solicitação e acompanhe o acesso ao exame.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "Ministério da Saúde — Nota Técnica Conjunta nº 399/2026",
+      "url": "https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/notas-tecnicas/2026/nota-tecnica-conjunta-no-399-2026-depros-saps-decan-saes-ms.pdf/view"
+    },
+    {
+      "title": "INCA — Detecção precoce do câncer de intestino",
+      "url": "https://www.gov.br/inca/pt-br/assuntos/cancer/tipos/intestino/versao-para-populacao/deteccao-precoce"
+    },
+    {
+      "title": "Estratégia MED — Polipose Intestinal e Câncer Colorretal, resumo",
+      "url": "https://drive.google.com/file/d/19vc0kg12hNvlbjs6RCHiU0BpIDWRUUQW/view"
+    }
+  ],
+  "case": {
+    "title": "FIT positivo em pessoa sem sintomas",
+    "presentation": "Pessoa de 59 anos, convidada para rastreamento, apresenta FIT positivo e segue assintomática.",
+    "question": "Qual é a próxima medida?",
+    "options": [
+      "Organizar colonoscopia diagnóstica pelo fluxo da rede",
+      "Repetir FIT até negativar",
+      "Confirmar câncer só pelo FIT",
+      "Esperar sintomas para investigar"
+    ],
+    "answer": 0,
+    "explanation": "O FIT positivo exige avaliação diagnóstica, mas não estabelece câncer sozinho.",
+    "reference": {
+      "title": "Ministério da Saúde — Nota Técnica Conjunta nº 399/2026",
+      "url": "https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/notas-tecnicas/2026/nota-tecnica-conjunta-no-399-2026-depros-saps-decan-saes-ms.pdf/view"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "rastreamento-colorretal-na-aps:f001",
+      "question": "Qual população é contemplada pela recomendação brasileira de 2026 para FIT bienal?",
+      "answer": "Pessoas assintomáticas de 50 a 75 anos e com risco padrão, observando o fluxo local."
+    },
+    {
+      "id": "rastreamento-colorretal-na-aps:f002",
+      "question": "Sangramento visível deve ser manejado como rastreamento de rotina?",
+      "answer": "Não. É sintoma e pede investigação clínica conforme gravidade e risco."
+    }
+  ],
+  "questions": [
+    {
+      "id": "rastreamento-colorretal-na-aps:q001",
+      "stem": "Uma mulher de 61 anos, assintomática e classificada como de risco padrão, realizou o teste imunoquímico fecal no programa local. O resultado foi positivo. Ela não nota sangue nas fezes e pergunta se deve apenas repetir o teste antes de decidir se precisa de outro exame.\n\nQual conduta é mais apropriada?",
+      "options": [
+        "Repetir FIT e dispensar investigação se o segundo vier negativo",
+        "Organizar colonoscopia diagnóstica e acompanhar o encaminhamento",
+        "Concluir diagnóstico de câncer sem exame confirmatório",
+        "Aguardar a próxima rodada bienal para retestar"
+      ],
+      "answer": 1,
+      "explanation": "Após FIT positivo, o fluxo deve garantir colonoscopia diagnóstica e acompanhamento, mesmo na ausência de sangue visível ou de outros sintomas.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Uma mulher de 61 anos, assintomática e classificada como de risco padrão, realizou o teste imunoquímico fecal no programa local. O resultado foi positivo. Ela não nota sangue nas fezes e pergunta se deve apenas repetir o teste antes de decidir se precisa de outro exame.\n\nQual conduta é mais apropriada?",
+        "options": [
+          "Repetir FIT e dispensar investigação se o segundo vier negativo",
+          "Organizar colonoscopia diagnóstica e acompanhar o encaminhamento",
+          "Concluir diagnóstico de câncer sem exame confirmatório",
+          "Aguardar a próxima rodada bienal para retestar"
+        ],
+        "answer": 1,
+        "why": [
+          "Um novo FIT negativo não explica nem anula o resultado positivo inicial, cuja investigação é parte indispensável de um programa organizado.",
+          "Após FIT positivo, o fluxo deve garantir colonoscopia diagnóstica e acompanhamento, mesmo na ausência de sangue visível ou de outros sintomas.",
+          "O FIT indica sangue oculto, não distingue pólipo, câncer e outras causas; diagnóstico exige avaliação apropriada e confirmação conforme os achados.",
+          "O intervalo bienal é para nova rodada em condições apropriadas e não deve adiar a investigação de um resultado positivo já obtido."
+        ],
+        "key": "O rastreamento só se completa com a investigação dos resultados positivos.",
+        "ref": "Ministério da Saúde — Nota Técnica Conjunta nº 399/2026",
+        "url": "https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/notas-tecnicas/2026/nota-tecnica-conjunta-no-399-2026-depros-saps-decan-saes-ms.pdf/view",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese própria com leitura textual dirigida do acervo e confronto com referências oficiais. Nenhum enunciado ou imagem do acervo foi importado.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "Ministério da Saúde — Nota Técnica Conjunta nº 399/2026",
+        "url": "https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/notas-tecnicas/2026/nota-tecnica-conjunta-no-399-2026-depros-saps-decan-saes-ms.pdf/view",
+        "scope": "Rastreamento bienal por FIT para população assintomática de risco padrão e organização do fluxo."
+      },
+      {
+        "title": "INCA — Detecção precoce do câncer de intestino",
+        "url": "https://www.gov.br/inca/pt-br/assuntos/cancer/tipos/intestino/versao-para-populacao/deteccao-precoce",
+        "scope": "Diferença entre rastreamento e diagnóstico precoce."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Estratégia MED — Polipose Intestinal e Câncer Colorretal, resumo",
+        "url": "https://drive.google.com/file/d/19vc0kg12hNvlbjs6RCHiU0BpIDWRUUQW/view",
+        "scope": "Leitura dirigida à relação adenoma-câncer, rastreamento e distinção de síndromes hereditárias; a orientação brasileira foi atualizada com a nota de 2026. Arquivo no grupo “13. Polipose Intestinal e Câncer Colorretal” da coleção “Gastroenterologia - Extensivo”; não equivale à leitura integral da pasta.",
+        "driveFileId": "19vc0kg12hNvlbjs6RCHiU0BpIDWRUUQW",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}

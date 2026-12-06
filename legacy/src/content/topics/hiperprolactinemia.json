@@ -1,0 +1,138 @@
+{
+  "schemaVersion": 1,
+  "id": "hiperprolactinemia",
+  "legacyIndex": null,
+  "area": "Clínica Médica",
+  "specialty": "Endocrinologia",
+  "title": "Hiperprolactinemia: investigação inicial",
+  "subtitle": "Confirmar elevação, revisar causas secundárias e selecionar imagem",
+  "summary": [
+    [
+      "O valor deve ser lido com a clínica",
+      "Amenorreia, infertilidade, galactorreia, redução de libido e hipogonadismo sugerem repercussão. Uma elevação discreta isolada pode exigir repetição em condições adequadas; estresse de coleta e outros fatores podem influir. Macroprolactina pode explicar resultado elevado com poucos sintomas."
+    ],
+    [
+      "Busque causas comuns antes de rotular adenoma",
+      "Considere gestação, hipotireoidismo, medicamentos que interferem na dopamina, doença renal e outras condições. Não oriente suspensão abrupta de medicamentos essenciais; alinhe com quem os prescreveu. Ressonância da hipófise é indicada em elevação confirmada e sem causa explicativa, ou quando sinais de massa exigem investigação."
+    ],
+    [
+      "Estabeleça a urgência pelo quadro",
+      "Cefaleia intensa de início súbito, alteração visual ou sinais neurológicos exigem atendimento imediato. Fora da emergência, o tratamento depende de causa, sintomas, plano reprodutivo e características da lesão. Prolactinoma confirmado não deve ter manejo definido apenas pelo número da prolactina."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "O valor deve ser lido com a clínica",
+      "html": "<p>Amenorreia, infertilidade, galactorreia, redução de libido e hipogonadismo sugerem repercussão. Uma elevação discreta isolada pode exigir repetição em condições adequadas; estresse de coleta e outros fatores podem influir. Macroprolactina pode explicar resultado elevado com poucos sintomas.</p>"
+    },
+    {
+      "title": "Busque causas comuns antes de rotular adenoma",
+      "html": "<p>Considere gestação, hipotireoidismo, medicamentos que interferem na dopamina, doença renal e outras condições. Não oriente suspensão abrupta de medicamentos essenciais; alinhe com quem os prescreveu. Ressonância da hipófise é indicada em elevação confirmada e sem causa explicativa, ou quando sinais de massa exigem investigação.</p>"
+    },
+    {
+      "title": "Estabeleça a urgência pelo quadro",
+      "html": "<p>Cefaleia intensa de início súbito, alteração visual ou sinais neurológicos exigem atendimento imediato. Fora da emergência, o tratamento depende de causa, sintomas, plano reprodutivo e características da lesão. Prolactinoma confirmado não deve ter manejo definido apenas pelo número da prolactina.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "Pituitary Society — Consenso internacional sobre adenomas secretores de prolactina (2023)",
+      "url": "https://www.nature.com/articles/s41574-023-00886-5"
+    },
+    {
+      "title": "Estratégia MED — Hiperprolactinemia, resumo",
+      "url": "https://drive.google.com/file/d/15fDC7hQam37CNJGZwuaFZc1hVMJzKmzn/view"
+    }
+  ],
+  "case": {
+    "title": "Elevação discreta sem sintomas",
+    "presentation": "Paciente com prolactina pouco elevada usa antagonista dopaminérgico e não tem sintomas neurológicos.",
+    "question": "Qual é o primeiro passo plausível?",
+    "options": [
+      "Revisar contexto, medicação e confirmar o achado",
+      "Confirmar prolactinoma pelo valor isolado",
+      "Suspender abruptamente a medicação",
+      "Indicar cirurgia sem avaliação"
+    ],
+    "answer": 0,
+    "explanation": "Medicações e elevações transitórias precisam ser consideradas antes de atribuir a alteração a adenoma.",
+    "reference": {
+      "title": "Pituitary Society — Consenso internacional sobre adenomas secretores de prolactina (2023)",
+      "url": "https://www.nature.com/articles/s41574-023-00886-5"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "hiperprolactinemia:f001",
+      "question": "O que pode elevar prolactina sem prolactinoma?",
+      "answer": "Gestação, hipotireoidismo, estresse, certos medicamentos e doença renal, entre outros."
+    },
+    {
+      "id": "hiperprolactinemia:f002",
+      "question": "Quando investigar a hipófise por imagem?",
+      "answer": "Quando a elevação é confirmada e não explicada ou há indícios de efeito de massa."
+    }
+  ],
+  "questions": [
+    {
+      "id": "hiperprolactinemia:q001",
+      "stem": "Uma mulher de 34 anos tem prolactina discretamente aumentada em um único exame. Não há perda de visão ou cefaleia súbita. Ela usa um medicamento com ação antidopaminérgica e ainda não foi investigada para gestação ou alteração da tireoide. A equipe considera solicitar ressonância antes de rever esses dados.\n\nQual é o próximo passo mais adequado?",
+      "options": [
+        "Diagnosticar prolactinoma imediatamente",
+        "Confirmar a elevação e revisar causas secundárias, sem suspender tratamento por conta própria",
+        "Interromper toda a medicação sem orientação",
+        "Excluir a necessidade de retorno porque o valor é discreto"
+      ],
+      "answer": 1,
+      "explanation": "Repetição em condições adequadas e investigação de gestação, tireoide e medicamentos ajudam a decidir se a imagem é necessária e com qual urgência.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Uma mulher de 34 anos tem prolactina discretamente aumentada em um único exame. Não há perda de visão ou cefaleia súbita. Ela usa um medicamento com ação antidopaminérgica e ainda não foi investigada para gestação ou alteração da tireoide. A equipe considera solicitar ressonância antes de rever esses dados.\n\nQual é o próximo passo mais adequado?",
+        "options": [
+          "Diagnosticar prolactinoma imediatamente",
+          "Confirmar a elevação e revisar causas secundárias, sem suspender tratamento por conta própria",
+          "Interromper toda a medicação sem orientação",
+          "Excluir a necessidade de retorno porque o valor é discreto"
+        ],
+        "answer": 1,
+        "why": [
+          "Uma elevação pequena e isolada não estabelece prolactinoma, especialmente na presença de medicamentos e de causas secundárias que ainda não foram avaliadas.",
+          "Repetição em condições adequadas e investigação de gestação, tireoide e medicamentos ajudam a decidir se a imagem é necessária e com qual urgência.",
+          "Suspensão abrupta pode trazer risco dependendo da indicação, e uma eventual mudança deve ser combinada com a equipe que acompanha a paciente.",
+          "Um achado discreto pede interpretação e confirmação, não abandono do seguimento se houver persistência, sintomas associados ou mudança do quadro clínico."
+        ],
+        "key": "Antes de atribuir a elevação à hipófise, confirme que é persistente e investigue explicações frequentes.",
+        "ref": "Pituitary Society — Consenso internacional sobre adenomas secretores de prolactina (2023)",
+        "url": "https://www.nature.com/articles/s41574-023-00886-5",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese própria com leitura textual dirigida do acervo e confronto com referências oficiais. Nenhum enunciado ou imagem do acervo foi importado.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "Pituitary Society — Consenso internacional sobre adenomas secretores de prolactina (2023)",
+        "url": "https://www.nature.com/articles/s41574-023-00886-5",
+        "scope": "Confirmação, macroprolactina, revisão de medicamentos e indicação de ressonância."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Estratégia MED — Hiperprolactinemia, resumo",
+        "url": "https://drive.google.com/file/d/15fDC7hQam37CNJGZwuaFZc1hVMJzKmzn/view",
+        "scope": "Leitura dirigida à apresentação, macroprolactina e avaliação das causas de elevação. Arquivo no grupo “26. Hipófise - Hiperprolactinemia” da coleção “Endocrinologia-extensivo”; não equivale à leitura integral da pasta.",
+        "driveFileId": "15fDC7hQam37CNJGZwuaFZc1hVMJzKmzn",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}
