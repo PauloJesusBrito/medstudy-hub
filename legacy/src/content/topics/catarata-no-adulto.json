@@ -1,0 +1,138 @@
+{
+  "schemaVersion": 1,
+  "id": "catarata-no-adulto",
+  "legacyIndex": null,
+  "area": "Clínica Médica",
+  "specialty": "Oftalmologia",
+  "title": "Catarata no adulto",
+  "subtitle": "Perda visual gradual, impacto funcional e encaminhamento",
+  "summary": [
+    [
+      "Procure o padrão de perda visual gradual",
+      "Opacificação do cristalino pode causar redução visual progressiva e indolor, sensibilidade ao brilho e dificuldade para dirigir à noite. Instalação súbita, dor ou olho vermelho exigem avaliação para outra causa e não devem ser atribuídos automaticamente à catarata."
+    ],
+    [
+      "Examine a função além da acuidade",
+      "História, acuidade, refração e exame oftalmológico ajudam a identificar quanto a catarata explica os sintomas. Procure comorbidades corneanas, retinianas ou do nervo óptico. Pergunte por leitura, mobilidade, trabalho e dirigir, pois o número da tabela não resume a limitação."
+    ],
+    [
+      "Encaminhamento deve ser decisão compartilhada",
+      "Cirurgia é opção quando a catarata tem impacto relevante e o balanço entre benefício e risco é favorável. Discuta expectativas e condições associadas. Não restrinja encaminhamento por um limiar isolado de acuidade sem considerar prejuízo, segurança e preferências."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Procure o padrão de perda visual gradual",
+      "html": "<p>Opacificação do cristalino pode causar redução visual progressiva e indolor, sensibilidade ao brilho e dificuldade para dirigir à noite. Instalação súbita, dor ou olho vermelho exigem avaliação para outra causa e não devem ser atribuídos automaticamente à catarata.</p>"
+    },
+    {
+      "title": "Examine a função além da acuidade",
+      "html": "<p>História, acuidade, refração e exame oftalmológico ajudam a identificar quanto a catarata explica os sintomas. Procure comorbidades corneanas, retinianas ou do nervo óptico. Pergunte por leitura, mobilidade, trabalho e dirigir, pois o número da tabela não resume a limitação.</p>"
+    },
+    {
+      "title": "Encaminhamento deve ser decisão compartilhada",
+      "html": "<p>Cirurgia é opção quando a catarata tem impacto relevante e o balanço entre benefício e risco é favorável. Discuta expectativas e condições associadas. Não restrinja encaminhamento por um limiar isolado de acuidade sem considerar prejuízo, segurança e preferências.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "NICE NG77 — Manejo da catarata em adultos",
+      "url": "https://www.nice.org.uk/guidance/ng77/chapter/Recommendations"
+    },
+    {
+      "title": "Evelyn Ciuffo — Córnea e Cristalino, resumo",
+      "url": "https://drive.google.com/file/d/1lZ4FlinCGUsHOjv3_-FkJs_s9TxT9fCo/view"
+    }
+  ],
+  "case": {
+    "title": "Acuidade aceitável, brilho incapacitante",
+    "presentation": "Pessoa com catarata relata que o ofuscamento já impede dirigir à noite, embora leia várias linhas da tabela.",
+    "question": "O que fazer?",
+    "options": [
+      "Considerar impacto funcional na decisão de encaminhar",
+      "Excluir indicação apenas pela tabela",
+      "Tratar olho vermelho que não existe",
+      "Aguardar perda completa da visão"
+    ],
+    "answer": 0,
+    "explanation": "A decisão considera sintomas e objetivos, e não apenas a medida de acuidade.",
+    "reference": {
+      "title": "NICE NG77 — Manejo da catarata em adultos",
+      "url": "https://www.nice.org.uk/guidance/ng77/chapter/Recommendations"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "catarata-no-adulto:f001",
+      "question": "Catarata comum costuma causar dor aguda e olho vermelho?",
+      "answer": "Não. Esse padrão pede avaliação de outras causas."
+    },
+    {
+      "id": "catarata-no-adulto:f002",
+      "question": "Um corte único de acuidade deve determinar encaminhamento para cirurgia?",
+      "answer": "Não. Impacto funcional, preferências, riscos e exame complementam a acuidade."
+    }
+  ],
+  "questions": [
+    {
+      "id": "catarata-no-adulto:q001",
+      "stem": "Uma mulher de 67 anos com catarata confirmada tem perda visual gradual e ofuscamento ao atravessar ruas ou dirigir à noite. A acuidade no consultório não parece tão ruim quanto a limitação relatada, e ela deseja discutir as opções com a equipe oftalmológica. Não houve perda visual súbita ou dor.\n\nQual abordagem é mais adequada?",
+      "options": [
+        "Aguardar ficar abaixo de um único corte de acuidade",
+        "Levar em conta impacto funcional e discutir encaminhamento",
+        "Atribuir o quadro a uma emergência dolorosa",
+        "Excluir catarata como causa porque ainda lê no consultório"
+      ],
+      "answer": 1,
+      "explanation": "A decisão deve integrar impacto real, avaliação oftalmológica e preferências, discutindo riscos e benefícios e a possibilidade de encaminhamento para tratamento.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Uma mulher de 67 anos com catarata confirmada tem perda visual gradual e ofuscamento ao atravessar ruas ou dirigir à noite. A acuidade no consultório não parece tão ruim quanto a limitação relatada, e ela deseja discutir as opções com a equipe oftalmológica. Não houve perda visual súbita ou dor.\n\nQual abordagem é mais adequada?",
+        "options": [
+          "Aguardar ficar abaixo de um único corte de acuidade",
+          "Levar em conta impacto funcional e discutir encaminhamento",
+          "Atribuir o quadro a uma emergência dolorosa",
+          "Excluir catarata como causa porque ainda lê no consultório"
+        ],
+        "answer": 1,
+        "why": [
+          "A acuidade isolada não representa todo o prejuízo visual, especialmente quando ofuscamento ou redução de contraste alteram tarefas importantes no cotidiano.",
+          "A decisão deve integrar impacto real, avaliação oftalmológica e preferências, discutindo riscos e benefícios e a possibilidade de encaminhamento para tratamento.",
+          "Perda gradual sem dor sustenta o quadro descrito, e não há sinal fornecido que imponha tratá-lo como emergência ocular súbita e dolorosa.",
+          "Alguma capacidade de leitura não exclui sintomas relevantes de catarata, porque iluminação e contraste das tarefas podem diferir do teste do consultório."
+        ],
+        "key": "O que a pessoa deixou de fazer ajuda tanto quanto a tabela de letras.",
+        "ref": "NICE NG77 — Manejo da catarata em adultos",
+        "url": "https://www.nice.org.uk/guidance/ng77/chapter/Recommendations",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese própria com leitura textual dirigida do acervo e confronto com referências oficiais. Nenhum enunciado ou imagem do acervo foi importado.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "NICE NG77 — Manejo da catarata em adultos",
+        "url": "https://www.nice.org.uk/guidance/ng77/chapter/Recommendations",
+        "scope": "Avaliação de impacto, encaminhamento e informação para decisão compartilhada."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Evelyn Ciuffo — Córnea e Cristalino, resumo",
+        "url": "https://drive.google.com/file/d/1lZ4FlinCGUsHOjv3_-FkJs_s9TxT9fCo/view",
+        "scope": "Leitura dirigida ao cristalino e à catarata, com focos em sintomas, exame e tratamento. Arquivo no grupo “2. Córnea e Cristalino” da coleção “Oftalmologia - Extensivo”; não equivale à leitura integral da pasta.",
+        "driveFileId": "1lZ4FlinCGUsHOjv3_-FkJs_s9TxT9fCo",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}
