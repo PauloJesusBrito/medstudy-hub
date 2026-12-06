@@ -1,0 +1,138 @@
+{
+  "schemaVersion": 1,
+  "id": "sindrome-do-tunel-do-carpo",
+  "legacyIndex": null,
+  "area": "Ortopedia e Traumatologia",
+  "specialty": "Mão",
+  "title": "Síndrome do túnel do carpo",
+  "subtitle": "Distribuição sensitiva, diagnóstico clínico e escalonamento",
+  "summary": [
+    [
+      "Localize a sensação antes de rotular",
+      "Parestesias noturnas em polegar, indicador, dedo médio e lado radial do anular são típicas. Sintomas podem piorar em posições de punho mantidas. Predomínio em dedo mínimo ou dor irradiada desde o pescoço sugere outra localização, especialmente com achados discordantes."
+    ],
+    [
+      "Use o conjunto do exame",
+      "Investigue força tenar, sensibilidade e história. Testes provocativos ajudam em combinação com os demais achados; isoladamente têm limitações. Um perfil clínico típico pode dispensar exames de rotina conforme a diretriz; dúvidas diagnósticas ou apresentações atípicas podem justificar exame complementar."
+    ],
+    [
+      "Escalone se houver perda motora ou sintomas persistentes",
+      "Orientações e órtese noturna em posição neutra podem ser consideradas em quadros leves. Fraqueza, atrofia tenar ou persistência apesar de manejo conservador pedem avaliação especializada. Ajuste recomendações às demandas da pessoa e à evolução."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Localize a sensação antes de rotular",
+      "html": "<p>Parestesias noturnas em polegar, indicador, dedo médio e lado radial do anular são típicas. Sintomas podem piorar em posições de punho mantidas. Predomínio em dedo mínimo ou dor irradiada desde o pescoço sugere outra localização, especialmente com achados discordantes.</p>"
+    },
+    {
+      "title": "Use o conjunto do exame",
+      "html": "<p>Investigue força tenar, sensibilidade e história. Testes provocativos ajudam em combinação com os demais achados; isoladamente têm limitações. Um perfil clínico típico pode dispensar exames de rotina conforme a diretriz; dúvidas diagnósticas ou apresentações atípicas podem justificar exame complementar.</p>"
+    },
+    {
+      "title": "Escalone se houver perda motora ou sintomas persistentes",
+      "html": "<p>Orientações e órtese noturna em posição neutra podem ser consideradas em quadros leves. Fraqueza, atrofia tenar ou persistência apesar de manejo conservador pedem avaliação especializada. Ajuste recomendações às demandas da pessoa e à evolução.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "American Academy of Orthopaedic Surgeons — Diretriz de síndrome do túnel do carpo (2024)",
+      "url": "https://www.aaos.org/quality/quality-programs/carpal-tunnel-syndrome/"
+    },
+    {
+      "title": "Estratégia MED — Doenças da Mão e Síndromes Compressivas, resumo",
+      "url": "https://drive.google.com/file/d/1BCKDlSE6RzVSOiJLX6txWDidlpe__6Je/view"
+    }
+  ],
+  "case": {
+    "title": "Dormência noturna nos dedos radiais",
+    "presentation": "Pessoa acorda com dormência no polegar, indicador e dedo médio que melhora ao sacudir a mão.",
+    "question": "Qual nervo está mais relacionado?",
+    "options": [
+      "Mediano",
+      "Ulnar",
+      "Radial superficial como regra",
+      "Axilar"
+    ],
+    "answer": 0,
+    "explanation": "A distribuição e a ocorrência noturna favorecem compressão do mediano no punho.",
+    "reference": {
+      "title": "American Academy of Orthopaedic Surgeons — Diretriz de síndrome do túnel do carpo (2024)",
+      "url": "https://www.aaos.org/quality/quality-programs/carpal-tunnel-syndrome/"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "sindrome-do-tunel-do-carpo:f001",
+      "question": "Teste de Phalen isolado confirma o diagnóstico?",
+      "answer": "Não. História, distribuição e exame juntos orientam a probabilidade."
+    },
+    {
+      "id": "sindrome-do-tunel-do-carpo:f002",
+      "question": "Qual achado pede escalonamento?",
+      "answer": "Fraqueza ou atrofia tenar, ou sintomas persistentes que comprometem função."
+    }
+  ],
+  "questions": [
+    {
+      "id": "sindrome-do-tunel-do-carpo:q001",
+      "stem": "Uma costureira de 46 anos relata dormência noturna no polegar, indicador e dedo médio, sem sintomas no dedo mínimo. Há piora após manter o punho flexionado e melhora ao sacudir a mão. No exame não se observa atrofia tenar nem dor que se irradie do pescoço.\n\nQual hipótese é a mais provável para essa distribuição?",
+      "options": [
+        "Compressão do nervo mediano no túnel do carpo",
+        "Neuropatia ulnar isolada no cotovelo",
+        "Lesão puramente motora do nervo axilar",
+        "Radiculopatia confirmada apenas pela ocorrência noturna"
+      ],
+      "answer": 0,
+      "explanation": "Os dedos radiais, a piora com posição do punho e o padrão noturno sustentam compressão do mediano no túnel do carpo.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Uma costureira de 46 anos relata dormência noturna no polegar, indicador e dedo médio, sem sintomas no dedo mínimo. Há piora após manter o punho flexionado e melhora ao sacudir a mão. No exame não se observa atrofia tenar nem dor que se irradie do pescoço.\n\nQual hipótese é a mais provável para essa distribuição?",
+        "options": [
+          "Compressão do nervo mediano no túnel do carpo",
+          "Neuropatia ulnar isolada no cotovelo",
+          "Lesão puramente motora do nervo axilar",
+          "Radiculopatia confirmada apenas pela ocorrência noturna"
+        ],
+        "answer": 0,
+        "why": [
+          "Os dedos radiais, a piora com posição do punho e o padrão noturno sustentam compressão do mediano no túnel do carpo.",
+          "Neuropatia ulnar costuma afetar o dedo mínimo e o lado ulnar do anular, diferente da distribuição sensitiva descrita pela paciente.",
+          "O nervo axilar não explica parestesias nos dedos radiais, pois sua inervação sensitiva típica não é nessa região da mão.",
+          "Sintomas noturnos não confirmam radiculopatia, especialmente quando a posição do punho e a distribuição favorecem um mecanismo compressivo periférico mais provável."
+        ],
+        "key": "A distribuição dos dedos e o gatilho no punho ajudam a localizar a lesão.",
+        "ref": "American Academy of Orthopaedic Surgeons — Diretriz de síndrome do túnel do carpo (2024)",
+        "url": "https://www.aaos.org/quality/quality-programs/carpal-tunnel-syndrome/",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese própria com leitura textual dirigida do acervo e confronto com referências oficiais. Nenhum enunciado ou imagem do acervo foi importado.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "American Academy of Orthopaedic Surgeons — Diretriz de síndrome do túnel do carpo (2024)",
+        "url": "https://www.aaos.org/quality/quality-programs/carpal-tunnel-syndrome/",
+        "scope": "Diagnóstico clínico estruturado e opções de tratamento."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Estratégia MED — Doenças da Mão e Síndromes Compressivas, resumo",
+        "url": "https://drive.google.com/file/d/1BCKDlSE6RzVSOiJLX6txWDidlpe__6Je/view",
+        "scope": "Leitura da seção de compressão do mediano, distribuição sensitiva e exame; não inclui todas as doenças da mão. Arquivo no grupo “14. Doenças da Mão e Síndromes Compressivas” da coleção “Ortopedia - Extensivo”; não equivale à leitura integral da pasta.",
+        "driveFileId": "1BCKDlSE6RzVSOiJLX6txWDidlpe__6Je",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}

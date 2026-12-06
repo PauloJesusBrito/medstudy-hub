@@ -1,0 +1,147 @@
+{
+  "schemaVersion": 1,
+  "id": "doenca-inflamatoria-intestinal",
+  "legacyIndex": null,
+  "area": "Clínica Médica",
+  "specialty": "Gastroenterologia",
+  "title": "Doença inflamatória intestinal: Crohn e retocolite",
+  "subtitle": "Apresentação, investigação e reconhecimento de quadros graves",
+  "summary": [
+    [
+      "Distribuição orienta, mas não substitui a confirmação",
+      "Retocolite tipicamente começa no reto e se estende de modo contínuo no cólon. Crohn pode comprometer vários segmentos, de forma descontínua e transmural, com estenose, fístula ou doença perianal. Há apresentações atípicas e nenhum sintoma isolado confirma o subtipo."
+    ],
+    [
+      "Exclua causas infecciosas e documente inflamação",
+      "História, exames de fezes conforme exposição, hemograma e marcadores orientam avaliação. Calprotectina elevada indica inflamação intestinal, mas não identifica sozinha a etiologia. Endoscopia com biópsias e imagem quando indicada ajudam a confirmar extensão e complicações."
+    ],
+    [
+      "Reconheça a descompensação",
+      "Diarreia sanguinolenta intensa com febre, taquicardia, anemia, desidratação ou distensão importante exige avaliação urgente. Em doença grave, o procedimento endoscópico e sua extensão são decididos pela equipe; não agende colonoscopia completa de rotina antes de avaliar risco."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Distribuição orienta, mas não substitui a confirmação",
+      "html": "<p>Retocolite tipicamente começa no reto e se estende de modo contínuo no cólon. Crohn pode comprometer vários segmentos, de forma descontínua e transmural, com estenose, fístula ou doença perianal. Há apresentações atípicas e nenhum sintoma isolado confirma o subtipo.</p>"
+    },
+    {
+      "title": "Exclua causas infecciosas e documente inflamação",
+      "html": "<p>História, exames de fezes conforme exposição, hemograma e marcadores orientam avaliação. Calprotectina elevada indica inflamação intestinal, mas não identifica sozinha a etiologia. Endoscopia com biópsias e imagem quando indicada ajudam a confirmar extensão e complicações.</p>"
+    },
+    {
+      "title": "Reconheça a descompensação",
+      "html": "<p>Diarreia sanguinolenta intensa com febre, taquicardia, anemia, desidratação ou distensão importante exige avaliação urgente. Em doença grave, o procedimento endoscópico e sua extensão são decididos pela equipe; não agende colonoscopia completa de rotina antes de avaliar risco.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "Ministério da Saúde — PCDT da Retocolite Ulcerativa",
+      "url": "https://www.gov.br/saude/pt-br/assuntos/pcdt/r/retocolite-ulcerativa/view"
+    },
+    {
+      "title": "Ministério da Saúde — PCDT da Doença de Crohn",
+      "url": "https://www.gov.br/saude/pt-br/assuntos/pcdt/d/doenca-de-crohn/view"
+    },
+    {
+      "title": "Estratégia MED — Doença Inflamatória Intestinal, resumo",
+      "url": "https://drive.google.com/file/d/1nFtjR2l3Stf183SA28UhtyvEH79A7UAq/view"
+    }
+  ],
+  "case": {
+    "title": "Diarreia sanguinolenta com repercussão",
+    "presentation": "Paciente com retocolite tem evacuações sanguinolentas frequentes, febre e taquicardia.",
+    "question": "Qual decisão inicial?",
+    "options": [
+      "Avaliar gravidade em urgência",
+      "Apenas aguardar consulta de rotina",
+      "Tratar como intestino irritável",
+      "Descartar infecção sem coleta"
+    ],
+    "answer": 0,
+    "explanation": "Sinais sistêmicos e sangramento frequente exigem avaliação urgente e investigação de complicações.",
+    "reference": {
+      "title": "Ministério da Saúde — PCDT da Retocolite Ulcerativa",
+      "url": "https://www.gov.br/saude/pt-br/assuntos/pcdt/r/retocolite-ulcerativa/view"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "doenca-inflamatoria-intestinal:f001",
+      "question": "Calprotectina elevada fecha diagnóstico de Crohn?",
+      "answer": "Não. Identifica inflamação e precisa de interpretação clínica e exames apropriados."
+    },
+    {
+      "id": "doenca-inflamatoria-intestinal:f002",
+      "question": "Que pista favorece Crohn em comparação com retocolite típica?",
+      "answer": "Doença perianal fistulizante, estenoses e acometimento descontínuo em diferentes segmentos."
+    }
+  ],
+  "questions": [
+    {
+      "id": "doenca-inflamatoria-intestinal:q001",
+      "stem": "Uma pessoa com suspeita de doença inflamatória intestinal apresenta diarreia há dois meses, perda de peso e calprotectina elevada. A equipe ainda não avaliou infecções entéricas, não realizou endoscopia e não sabe se há inflamação contínua do cólon ou alterações em outros segmentos.\n\nQual leitura do exame é mais adequada?",
+      "options": [
+        "Confirma retocolite ulcerativa",
+        "Prova Crohn transmural",
+        "Sugere inflamação, mas é preciso investigar etiologia e extensão",
+        "Descarta infecção entérica"
+      ],
+      "answer": 2,
+      "explanation": "O resultado eleva a suspeita de processo inflamatório, mas requer investigação de diferenciais, extensão e etiologia com exames dirigidos ao quadro.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Uma pessoa com suspeita de doença inflamatória intestinal apresenta diarreia há dois meses, perda de peso e calprotectina elevada. A equipe ainda não avaliou infecções entéricas, não realizou endoscopia e não sabe se há inflamação contínua do cólon ou alterações em outros segmentos.\n\nQual leitura do exame é mais adequada?",
+        "options": [
+          "Confirma retocolite ulcerativa",
+          "Prova Crohn transmural",
+          "Sugere inflamação, mas é preciso investigar etiologia e extensão",
+          "Descarta infecção entérica"
+        ],
+        "answer": 2,
+        "why": [
+          "Calprotectina não demonstra distribuição da inflamação nem permite confirmar retocolite isoladamente na ausência de avaliação clínica e endoscópica apropriadas ao caso.",
+          "O marcador fecal não distingue doença transmural de superficial nem comprova a presença de Crohn com base em um resultado isolado.",
+          "O resultado eleva a suspeita de processo inflamatório, mas requer investigação de diferenciais, extensão e etiologia com exames dirigidos ao quadro.",
+          "Infecções entéricas também podem aumentar a calprotectina; por isso é incorreto usar esse resultado isolado para descartá-las na avaliação inicial."
+        ],
+        "key": "Marcadores fecais orientam o caminho, mas não carimbam o diagnóstico.",
+        "ref": "Ministério da Saúde — PCDT da Retocolite Ulcerativa",
+        "url": "https://www.gov.br/saude/pt-br/assuntos/pcdt/r/retocolite-ulcerativa/view",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese própria com leitura textual dirigida do acervo e confronto com referências oficiais. Nenhum enunciado ou imagem do acervo foi importado.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "Ministério da Saúde — PCDT da Retocolite Ulcerativa",
+        "url": "https://www.gov.br/saude/pt-br/assuntos/pcdt/r/retocolite-ulcerativa/view",
+        "scope": "Diagnóstico, gravidade e cuidado no SUS."
+      },
+      {
+        "title": "Ministério da Saúde — PCDT da Doença de Crohn",
+        "url": "https://www.gov.br/saude/pt-br/assuntos/pcdt/d/doenca-de-crohn/view",
+        "scope": "Diagnóstico, fenótipo e tratamento."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Estratégia MED — Doença Inflamatória Intestinal, resumo",
+        "url": "https://drive.google.com/file/d/1nFtjR2l3Stf183SA28UhtyvEH79A7UAq/view",
+        "scope": "Leitura sobre distribuição, manifestações, exames e diferenciais. Arquivo no grupo “10. Doença Inflamatória Intestinal” da coleção “Gastroenterologia - Extensivo”; não equivale à leitura integral da pasta.",
+        "driveFileId": "1nFtjR2l3Stf183SA28UhtyvEH79A7UAq",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}

@@ -1,0 +1,138 @@
+{
+  "schemaVersion": 1,
+  "id": "deficiencia-de-vitamina-b12",
+  "legacyIndex": null,
+  "area": "Clínica Médica",
+  "specialty": "Hematologia",
+  "title": "Deficiência de vitamina B12 e anemia megaloblástica",
+  "subtitle": "Pistas neurológicas, exames e investigação da causa",
+  "summary": [
+    [
+      "Nem toda deficiência começa no hemograma",
+      "Parestesias, desequilíbrio e perda de sensibilidade vibratória podem ocorrer sem anemia ou macrocitose. Quando presentes, macro-ovalócitos e neutrófilos hipersegmentados apoiam um padrão megaloblástico; não distinguem sozinhos B12 de folato."
+    ],
+    [
+      "Confirme e procure por que ocorreu",
+      "Investigue dieta, cirurgia gástrica ou ileal, má absorção, metformina e exposição a óxido nitroso. Dosagem de B12 total ou ativa é inicial em muitos cenários; formas limítrofes podem exigir marcadores complementares, que devem ser interpretados com função renal e contexto."
+    ],
+    [
+      "Proteja função neurológica",
+      "Na suspeita de megaloblastose com sintomas neurológicos, colha amostra quando possível e não adie reposição indicada até receber todos os resultados. Não trate com folato isolado sem considerar B12. Escolha a via e duração pela causa, gravidade e protocolo, e combine reavaliação."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Nem toda deficiência começa no hemograma",
+      "html": "<p>Parestesias, desequilíbrio e perda de sensibilidade vibratória podem ocorrer sem anemia ou macrocitose. Quando presentes, macro-ovalócitos e neutrófilos hipersegmentados apoiam um padrão megaloblástico; não distinguem sozinhos B12 de folato.</p>"
+    },
+    {
+      "title": "Confirme e procure por que ocorreu",
+      "html": "<p>Investigue dieta, cirurgia gástrica ou ileal, má absorção, metformina e exposição a óxido nitroso. Dosagem de B12 total ou ativa é inicial em muitos cenários; formas limítrofes podem exigir marcadores complementares, que devem ser interpretados com função renal e contexto.</p>"
+    },
+    {
+      "title": "Proteja função neurológica",
+      "html": "<p>Na suspeita de megaloblastose com sintomas neurológicos, colha amostra quando possível e não adie reposição indicada até receber todos os resultados. Não trate com folato isolado sem considerar B12. Escolha a via e duração pela causa, gravidade e protocolo, e combine reavaliação.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "NICE NG239 — Deficiência de vitamina B12 em maiores de 16 anos",
+      "url": "https://www.nice.org.uk/guidance/ng239/chapter/Recommendations"
+    },
+    {
+      "title": "Estratégia MED — Anemias Macrocíticas, resumo",
+      "url": "https://drive.google.com/file/d/13EtrHeCRyFvcoRWye7CA4RlGNu9qahuq/view"
+    }
+  ],
+  "case": {
+    "title": "Parestesias com VCM normal",
+    "presentation": "Paciente com antecedente de cirurgia gástrica tem parestesias e instabilidade, com hemograma sem macrocitose.",
+    "question": "A deficiência deve ser excluída pelo hemograma?",
+    "options": [
+      "Não, é preciso investigar B12",
+      "Sim, o VCM normal é definitivo",
+      "Sim, se não há anemia",
+      "Não, mas dar só folato é suficiente"
+    ],
+    "answer": 0,
+    "explanation": "Sintomas neurológicos podem preceder ou ocorrer sem alteração do VCM.",
+    "reference": {
+      "title": "NICE NG239 — Deficiência de vitamina B12 em maiores de 16 anos",
+      "url": "https://www.nice.org.uk/guidance/ng239/chapter/Recommendations"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "deficiencia-de-vitamina-b12:f001",
+      "question": "B12 baixa e folato baixo produzem a mesma manifestação neurológica?",
+      "answer": "Não necessariamente. Neuropatia e alterações de propriocepção devem fazer procurar B12."
+    },
+    {
+      "id": "deficiencia-de-vitamina-b12:f002",
+      "question": "VCM normal exclui deficiência de B12?",
+      "answer": "Não, especialmente diante de sintomas compatíveis e fatores de risco."
+    }
+  ],
+  "questions": [
+    {
+      "id": "deficiencia-de-vitamina-b12:q001",
+      "stem": "Uma mulher que realizou cirurgia bariátrica procura atendimento por meses de parestesias simétricas nos pés e dificuldade nova para caminhar no escuro. Tem redução da percepção de vibração no exame. O hemograma não apresenta anemia nem macrocitose, e ela não usa reposição regular de vitamina B12.\n\nQual interpretação é mais apropriada?",
+      "options": [
+        "O hemograma normal exclui deficiência de B12",
+        "Investigar deficiência de B12 apesar do hemograma normal",
+        "Prescrever só folato sem avaliação etiológica",
+        "Aguardar surgir macrocitose para agir"
+      ],
+      "answer": 1,
+      "explanation": "A cirurgia e os achados neurológicos justificam avaliação dirigida e tratamento oportuno se houver suspeita clínica significativa, sem depender do hemograma.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Uma mulher que realizou cirurgia bariátrica procura atendimento por meses de parestesias simétricas nos pés e dificuldade nova para caminhar no escuro. Tem redução da percepção de vibração no exame. O hemograma não apresenta anemia nem macrocitose, e ela não usa reposição regular de vitamina B12.\n\nQual interpretação é mais apropriada?",
+        "options": [
+          "O hemograma normal exclui deficiência de B12",
+          "Investigar deficiência de B12 apesar do hemograma normal",
+          "Prescrever só folato sem avaliação etiológica",
+          "Aguardar surgir macrocitose para agir"
+        ],
+        "answer": 1,
+        "why": [
+          "A ausência de macrocitose ou anemia não exclui deficiência de B12 nem afasta a possível causa nutricional dos sintomas neurológicos apresentados.",
+          "A cirurgia e os achados neurológicos justificam avaliação dirigida e tratamento oportuno se houver suspeita clínica significativa, sem depender do hemograma.",
+          "Folato isolado não trata a possível lesão neurológica por falta de B12 e pode dificultar o reconhecimento de manifestações hematológicas.",
+          "Esperar alteração do VCM pode adiar o tratamento de neuropatia potencialmente progressiva, apesar de sintomas compatíveis e fator de risco já identificado."
+        ],
+        "key": "Sempre integre o exame neurológico e a história de absorção ao hemograma.",
+        "ref": "NICE NG239 — Deficiência de vitamina B12 em maiores de 16 anos",
+        "url": "https://www.nice.org.uk/guidance/ng239/chapter/Recommendations",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese própria com leitura textual dirigida do acervo e confronto com referências oficiais. Nenhum enunciado ou imagem do acervo foi importado.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "NICE NG239 — Deficiência de vitamina B12 em maiores de 16 anos",
+        "url": "https://www.nice.org.uk/guidance/ng239/chapter/Recommendations",
+        "scope": "Apresentação sem anemia, diagnóstico, tratamento oportuno e investigação etiológica."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Estratégia MED — Anemias Macrocíticas, resumo",
+        "url": "https://drive.google.com/file/d/13EtrHeCRyFvcoRWye7CA4RlGNu9qahuq/view",
+        "scope": "Trechos de megaloblastose, mudanças hematológicas, sintomas neurológicos e diferenciação de folato. Arquivo no grupo “3. Anemias Macrocíticas” da coleção “Hematologia - Extensivo”; não equivale à leitura integral da pasta.",
+        "driveFileId": "13EtrHeCRyFvcoRWye7CA4RlGNu9qahuq",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}

@@ -1,0 +1,138 @@
+{
+  "schemaVersion": 1,
+  "id": "dermatite-atopica",
+  "legacyIndex": null,
+  "area": "Clínica Médica",
+  "specialty": "Dermatologia",
+  "title": "Dermatite atópica",
+  "subtitle": "Reconhecer eczema pruriginoso e organizar cuidado da barreira cutânea",
+  "summary": [
+    [
+      "O padrão depende da idade",
+      "Eczema crônico ou recorrente e prurido são centrais; distribuição muda entre lactentes, crianças e adultos. Avalie xerose, sono, impacto diário e história de atopia. Considere dermatite de contato, escabiose e outras causas se distribuição ou evolução não forem típicas."
+    ],
+    [
+      "Cuide da pele mesmo quando melhora",
+      "Hidratantes adequados e redução de irritantes sustentam o cuidado contínuo. Na crise, a escolha de anti-inflamatório tópico depende de idade, local, gravidade e orientação sobre quantidade e duração. Não recomende exclusão alimentar ampla de rotina sem indicação clínica."
+    ],
+    [
+      "Distingua infecção de exacerbação simples",
+      "Crosta, pus ou dor podem sugerir infecção bacteriana. Vesículas ou erosões dolorosas de rápida disseminação, febre ou acometimento próximo dos olhos exigem avaliação rápida. Casos refratários devem ser revisados quanto a diagnóstico, adesão e necessidade de especialista."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "O padrão depende da idade",
+      "html": "<p>Eczema crônico ou recorrente e prurido são centrais; distribuição muda entre lactentes, crianças e adultos. Avalie xerose, sono, impacto diário e história de atopia. Considere dermatite de contato, escabiose e outras causas se distribuição ou evolução não forem típicas.</p>"
+    },
+    {
+      "title": "Cuide da pele mesmo quando melhora",
+      "html": "<p>Hidratantes adequados e redução de irritantes sustentam o cuidado contínuo. Na crise, a escolha de anti-inflamatório tópico depende de idade, local, gravidade e orientação sobre quantidade e duração. Não recomende exclusão alimentar ampla de rotina sem indicação clínica.</p>"
+    },
+    {
+      "title": "Distingua infecção de exacerbação simples",
+      "html": "<p>Crosta, pus ou dor podem sugerir infecção bacteriana. Vesículas ou erosões dolorosas de rápida disseminação, febre ou acometimento próximo dos olhos exigem avaliação rápida. Casos refratários devem ser revisados quanto a diagnóstico, adesão e necessidade de especialista.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "Ministério da Saúde — PCDT da Dermatite Atópica",
+      "url": "https://www.gov.br/saude/pt-br/assuntos/pcdt/d/dermatite-atopica/view"
+    },
+    {
+      "title": "Estratégia MED — Dermatoses Eczematosas, resumo",
+      "url": "https://drive.google.com/file/d/1KYFTcymnTraKdnNDUh08Qfdafec2hnxB/view"
+    }
+  ],
+  "case": {
+    "title": "Sono ruim e eczema nas flexuras",
+    "presentation": "Criança com eczema pruriginoso recorrente apresenta xerose e lesões flexurais, sem febre nem sinais sugestivos de infecção.",
+    "question": "O que iniciar no cuidado habitual?",
+    "options": [
+      "Plano de hidratação e manejo individualizado da crise",
+      "Antibiótico de rotina",
+      "Excluir vários alimentos sem avaliação",
+      "Usar a mesma potência de corticoide em toda área para sempre"
+    ],
+    "answer": 0,
+    "explanation": "A base é proteger a barreira e controlar inflamação conforme idade e região.",
+    "reference": {
+      "title": "Ministério da Saúde — PCDT da Dermatite Atópica",
+      "url": "https://www.gov.br/saude/pt-br/assuntos/pcdt/d/dermatite-atopica/view"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "dermatite-atopica:f001",
+      "question": "Hidratação é necessária apenas durante a crise?",
+      "answer": "Não. Cuidado contínuo da barreira ajuda a reduzir recorrências."
+    },
+    {
+      "id": "dermatite-atopica:f002",
+      "question": "Quando dor e vesículas exigem avaliação rápida?",
+      "answer": "Quando há disseminação rápida, febre ou acometimento próximo dos olhos, entre outros sinais preocupantes."
+    }
+  ],
+  "questions": [
+    {
+      "id": "dermatite-atopica:q001",
+      "stem": "Uma menina de sete anos tem eczema recorrente muito pruriginoso nas dobras, pele ressecada e sono interrompido. As lesões pioraram após banho quente frequente, sem febre, crostas purulentas ou dor importante. A família pergunta se deve retirar leite e trigo para resolver a piora.\n\nQual proposta inicial é mais adequada?",
+      "options": [
+        "Excluir leite e trigo sem avaliação",
+        "Iniciar antibiótico sistêmico de rotina",
+        "Ignorar hidratação quando não houver lesões visíveis",
+        "Organizar cuidado da barreira e tratamento tópico adaptado à crise"
+      ],
+      "answer": 3,
+      "explanation": "O cuidado combinado inclui hidratante, redução de irritantes e escolha de terapia tópica conforme gravidade, local e idade, com seguimento.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Uma menina de sete anos tem eczema recorrente muito pruriginoso nas dobras, pele ressecada e sono interrompido. As lesões pioraram após banho quente frequente, sem febre, crostas purulentas ou dor importante. A família pergunta se deve retirar leite e trigo para resolver a piora.\n\nQual proposta inicial é mais adequada?",
+        "options": [
+          "Excluir leite e trigo sem avaliação",
+          "Iniciar antibiótico sistêmico de rotina",
+          "Ignorar hidratação quando não houver lesões visíveis",
+          "Organizar cuidado da barreira e tratamento tópico adaptado à crise"
+        ],
+        "answer": 3,
+        "why": [
+          "Exclusão alimentar indiscriminada não é tratamento de rotina, pode prejudicar nutrição e deveria depender de indicação apoiada por avaliação apropriada.",
+          "Não há elementos clínicos fornecidos de infecção bacteriana que sustentem antibiótico sistêmico de rotina para esse episódio de eczema inflamatório.",
+          "Hidratação regular ajuda a proteger a barreira entre crises e não deve ficar restrita ao momento em que há lesões visíveis.",
+          "O cuidado combinado inclui hidratante, redução de irritantes e escolha de terapia tópica conforme gravidade, local e idade, com seguimento."
+        ],
+        "key": "O cuidado da barreira e o controle da inflamação devem andar juntos.",
+        "ref": "Ministério da Saúde — PCDT da Dermatite Atópica",
+        "url": "https://www.gov.br/saude/pt-br/assuntos/pcdt/d/dermatite-atopica/view",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese própria com leitura textual dirigida do acervo e confronto com referências oficiais. Nenhum enunciado ou imagem do acervo foi importado.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "Ministério da Saúde — PCDT da Dermatite Atópica",
+        "url": "https://www.gov.br/saude/pt-br/assuntos/pcdt/d/dermatite-atopica/view",
+        "scope": "Diagnóstico, tratamento por gravidade e acompanhamento."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Estratégia MED — Dermatoses Eczematosas, resumo",
+        "url": "https://drive.google.com/file/d/1KYFTcymnTraKdnNDUh08Qfdafec2hnxB/view",
+        "scope": "Leitura da seção de dermatite atópica, prurido, distribuição por idade e tratamento. Arquivo no grupo “05. Dermatoses Eczematosas” da coleção “Dermatologia- Extensivo”; não equivale à leitura integral da pasta.",
+        "driveFileId": "1KYFTcymnTraKdnNDUh08Qfdafec2hnxB",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}
