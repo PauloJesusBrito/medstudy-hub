@@ -1,0 +1,138 @@
+{
+  "schemaVersion": 1,
+  "id": "gamopatias-monoclonais-e-mieloma",
+  "legacyIndex": null,
+  "area": "Clínica Médica",
+  "specialty": "Hematologia",
+  "title": "Gamopatias monoclonais e suspeita de mieloma",
+  "subtitle": "Interpretar proteína monoclonal, lesão orgânica e critérios de encaminhamento",
+  "summary": [
+    [
+      "O pico monoclonal é uma pista, não o diagnóstico final",
+      "Eletroforese, imunofixação e cadeias leves podem ajudar na avaliação conforme suspeita. A presença de proteína monoclonal também ocorre em condições que não são mieloma ativo. A interpretação depende de quantificação, tipo de clone, clínica e acompanhamento."
+    ],
+    [
+      "Procure lesão de órgão atribuível ao clone",
+      "Anemia, insuficiência renal, hipercalcemia e lesões ósseas merecem avaliação. Dor óssea persistente, fratura, hipercalcemia sintomática ou disfunção renal progressiva aumentam a urgência. A existência desses achados não prova causalidade por si só; o diagnóstico especializado integra medula, imagem e critérios definidores."
+    ],
+    [
+      "Determine o que não pode aguardar",
+      "Suspeita de compressão medular, piora renal aguda ou hipercalcemia grave exige avaliação imediata. Achado incidental estável sem sinais de dano pede avaliação e seguimento de acordo com o risco, evitando tanto rotular todo pico como mieloma quanto ignorar danos progressivos."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "O pico monoclonal é uma pista, não o diagnóstico final",
+      "html": "<p>Eletroforese, imunofixação e cadeias leves podem ajudar na avaliação conforme suspeita. A presença de proteína monoclonal também ocorre em condições que não são mieloma ativo. A interpretação depende de quantificação, tipo de clone, clínica e acompanhamento.</p>"
+    },
+    {
+      "title": "Procure lesão de órgão atribuível ao clone",
+      "html": "<p>Anemia, insuficiência renal, hipercalcemia e lesões ósseas merecem avaliação. Dor óssea persistente, fratura, hipercalcemia sintomática ou disfunção renal progressiva aumentam a urgência. A existência desses achados não prova causalidade por si só; o diagnóstico especializado integra medula, imagem e critérios definidores.</p>"
+    },
+    {
+      "title": "Determine o que não pode aguardar",
+      "html": "<p>Suspeita de compressão medular, piora renal aguda ou hipercalcemia grave exige avaliação imediata. Achado incidental estável sem sinais de dano pede avaliação e seguimento de acordo com o risco, evitando tanto rotular todo pico como mieloma quanto ignorar danos progressivos.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "Ministério da Saúde — Diretrizes de Mieloma Múltiplo",
+      "url": "https://www.gov.br/saude/pt-br/assuntos/pcdt/m/mieloma-multiplo/view"
+    },
+    {
+      "title": "Hugo Brisolla — Gamopatias Monoclonais, resumo",
+      "url": "https://drive.google.com/file/d/1OjUM2SQlPDmZFOgcFmqzpaevT4WnrQF8/view"
+    }
+  ],
+  "case": {
+    "title": "Pico monoclonal com lesão renal",
+    "presentation": "Pessoa com pico monoclonal apresenta piora recente da função renal e anemia.",
+    "question": "Qual é a prioridade?",
+    "options": [
+      "Investigar dano orgânico e avaliar com hematologia",
+      "Classificar automaticamente como gamopatia indeterminada",
+      "Descartar pela ausência de lesão óssea conhecida",
+      "Aguardar fratura antes de investigar"
+    ],
+    "answer": 0,
+    "explanation": "O dano possível modifica a urgência e precisa ser interpretado no contexto do clone.",
+    "reference": {
+      "title": "Ministério da Saúde — Diretrizes de Mieloma Múltiplo",
+      "url": "https://www.gov.br/saude/pt-br/assuntos/pcdt/m/mieloma-multiplo/view"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "gamopatias-monoclonais-e-mieloma:f001",
+      "question": "Toda proteína monoclonal indica mieloma múltiplo ativo?",
+      "answer": "Não. A classificação exige outros critérios e avaliação especializada."
+    },
+    {
+      "id": "gamopatias-monoclonais-e-mieloma:f002",
+      "question": "Quais achados clássicos de órgão merecem atenção?",
+      "answer": "Hipercalcemia, disfunção renal, anemia e lesões ósseas, interpretadas pela possível relação com o clone."
+    }
+  ],
+  "questions": [
+    {
+      "id": "gamopatias-monoclonais-e-mieloma:q001",
+      "stem": "Um homem de 68 anos tem dor óssea persistente, anemia e aumento recente da creatinina. A eletroforese identificou proteína monoclonal. A equipe ainda não sabe se as alterações de órgão são atribuíveis ao clone, e não há investigação hematológica, imagem óssea ou avaliação de medula prévias.\n\nQual interpretação é mais apropriada?",
+      "options": [
+        "Confirmar mieloma apenas pelo pico sérico",
+        "Repetir eletroforese em um ano sem avaliar sintomas",
+        "Investigar rapidamente possível mieloma e o dano orgânico associado",
+        "Diagnosticar gamopatia indeterminada pelo fato de ser idoso"
+      ],
+      "answer": 2,
+      "explanation": "O conjunto torna necessária investigação rápida do clone e das lesões associadas sem presumir que todos os critérios diagnósticos já estejam preenchidos.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Um homem de 68 anos tem dor óssea persistente, anemia e aumento recente da creatinina. A eletroforese identificou proteína monoclonal. A equipe ainda não sabe se as alterações de órgão são atribuíveis ao clone, e não há investigação hematológica, imagem óssea ou avaliação de medula prévias.\n\nQual interpretação é mais apropriada?",
+        "options": [
+          "Confirmar mieloma apenas pelo pico sérico",
+          "Repetir eletroforese em um ano sem avaliar sintomas",
+          "Investigar rapidamente possível mieloma e o dano orgânico associado",
+          "Diagnosticar gamopatia indeterminada pelo fato de ser idoso"
+        ],
+        "answer": 2,
+        "why": [
+          "O pico monoclonal é uma pista relevante, mas não estabelece por si só mieloma ativo sem integrar outros critérios e exames.",
+          "Dor óssea, anemia e disfunção renal recentes pedem avaliação no momento; um retorno tardio isolado pode atrasar reconhecimento de dano importante.",
+          "O conjunto torna necessária investigação rápida do clone e das lesões associadas sem presumir que todos os critérios diagnósticos já estejam preenchidos.",
+          "Idade avançada aumenta a chance de achados monoclonais, mas não autoriza classificá-los como indeterminados quando há possíveis sinais de dano orgânico."
+        ],
+        "key": "Para saber se o clone importa clinicamente, avalie sintomas, órgão-alvo e critérios especializados.",
+        "ref": "Ministério da Saúde — Diretrizes de Mieloma Múltiplo",
+        "url": "https://www.gov.br/saude/pt-br/assuntos/pcdt/m/mieloma-multiplo/view",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese própria com leitura textual dirigida do acervo e confronto com referências oficiais. Nenhum enunciado ou imagem do acervo foi importado.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "Ministério da Saúde — Diretrizes de Mieloma Múltiplo",
+        "url": "https://www.gov.br/saude/pt-br/assuntos/pcdt/m/mieloma-multiplo/view",
+        "scope": "Critérios diagnósticos, exames e cuidado na rede."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Hugo Brisolla — Gamopatias Monoclonais, resumo",
+        "url": "https://drive.google.com/file/d/1OjUM2SQlPDmZFOgcFmqzpaevT4WnrQF8/view",
+        "scope": "Leitura dirigida a proteína monoclonal, distinção entre gamopatia de significado indeterminado e mieloma, e achados de dano. Arquivo no grupo “8. Gamopatias Monoclonais” da coleção “Hematologia - Extensivo”; não equivale à leitura integral da pasta.",
+        "driveFileId": "1OjUM2SQlPDmZFOgcFmqzpaevT4WnrQF8",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}
