@@ -1,0 +1,126 @@
+{
+  "schemaVersion": 1,
+  "id": "hepatite-autoimune-suspeita-no-adulto",
+  "legacyIndex": null,
+  "area": "Clínica Médica",
+  "specialty": "Hepatologia",
+  "title": "Hepatite autoimune: suspeita e confirmação",
+  "subtitle": "Padrão hepatocelular, IgG, autoanticorpos e exclusão de alternativas",
+  "summary": [
+    [
+      "O padrão sugere, mas não confirma",
+      "Elevação predominantemente hepatocelular, IgG elevada e autoanticorpos compatíveis podem aumentar a suspeita. Autoanticorpos positivos isoladamente não estabelecem diagnóstico. Considere medicações, hepatites virais e outras causas conforme a história."
+    ],
+    [
+      "Integre dados clínicos à histologia",
+      "O protocolo utiliza combinação de achados clínicos, imunológicos, laboratoriais e histológicos. A avaliação especializada orienta confirmação e indicação de biópsia conforme o contexto. Perfis atípicos ou colestáticos podem exigir investigação adicional e não devem ser classificados por um único marcador."
+    ],
+    [
+      "A gravidade muda a urgência",
+      "Icterícia com alteração de consciência, piora do estado geral ou evidência de disfunção hepática importante exige avaliação imediata. Em quadro estável, organize investigação etiológica e encaminhamento, sem iniciar imunossupressão somente por sorologia isolada."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "O padrão sugere, mas não confirma",
+      "html": "<p>Elevação predominantemente hepatocelular, IgG elevada e autoanticorpos compatíveis podem aumentar a suspeita. Autoanticorpos positivos isoladamente não estabelecem diagnóstico. Considere medicações, hepatites virais e outras causas conforme a história.</p>"
+    },
+    {
+      "title": "Integre dados clínicos à histologia",
+      "html": "<p>O protocolo utiliza combinação de achados clínicos, imunológicos, laboratoriais e histológicos. A avaliação especializada orienta confirmação e indicação de biópsia conforme o contexto. Perfis atípicos ou colestáticos podem exigir investigação adicional e não devem ser classificados por um único marcador.</p>"
+    },
+    {
+      "title": "A gravidade muda a urgência",
+      "html": "<p>Icterícia com alteração de consciência, piora do estado geral ou evidência de disfunção hepática importante exige avaliação imediata. Em quadro estável, organize investigação etiológica e encaminhamento, sem iniciar imunossupressão somente por sorologia isolada.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "Ministério da Saúde — Protocolo Clínico e Diretrizes Terapêuticas da Hepatite Autoimune",
+      "url": "https://www.gov.br/saude/pt-br/assuntos/pcdt/h/hepatite-autoimune/view"
+    }
+  ],
+  "case": {
+    "title": "Transaminases elevadas e FAN positivo",
+    "presentation": "Paciente tem padrão hepatocelular, IgG elevada e FAN positivo. A investigação de causas alternativas ainda não terminou.",
+    "question": "Qual interpretação é apropriada?",
+    "options": [
+      "O conjunto sustenta suspeita, mas é preciso integrar exames e alternativas",
+      "FAN positivo confirma sozinho hepatite autoimune",
+      "IgG elevada exclui etiologia viral",
+      "A avaliação histológica nunca acrescenta informação"
+    ],
+    "answer": 0,
+    "explanation": "IgG e autoanticorpos precisam ser interpretados no quadro completo, não como testes definitivos isolados.",
+    "reference": {
+      "title": "Ministério da Saúde — Protocolo Clínico e Diretrizes Terapêuticas da Hepatite Autoimune",
+      "url": "https://www.gov.br/saude/pt-br/assuntos/pcdt/h/hepatite-autoimune/view"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "hepatite-autoimune-suspeita-no-adulto:f001",
+      "question": "FAN positivo isolado confirma hepatite autoimune?",
+      "answer": "Não. O diagnóstico integra clínica, exames, exclusão de alternativas e histologia conforme indicação."
+    },
+    {
+      "id": "hepatite-autoimune-suspeita-no-adulto:f002",
+      "question": "Qual mudança exige avaliação imediata?",
+      "answer": "Alteração de consciência ou sinais de disfunção hepática importante em quadro agudo."
+    }
+  ],
+  "questions": [
+    {
+      "id": "hepatite-autoimune-suspeita-no-adulto:q001",
+      "stem": "Uma mulher de 39 anos tem elevação persistente de AST e ALT, IgG acima do limite de referência e FAN positivo. Está estável e sem alteração de consciência. A equipe ainda não concluiu revisão de medicamentos, investigação de hepatites virais nem avaliação especializada.\n\nQual estratégia diagnóstica é mais apropriada?",
+      "options": [
+        "Assumir diagnóstico definitivo pelo FAN e encerrar os exames",
+        "Integrar dados clínicos e laboratoriais, excluir alternativas e planejar avaliação especializada",
+        "Excluir hepatite autoimune porque não há alteração de consciência",
+        "Iniciar imunossupressão somente pelo teste de FAN"
+      ],
+      "answer": 1,
+      "explanation": "A suspeita é razoável, mas a confirmação depende da combinação de achados, exclusão de outras causas e avaliação histológica conforme indicação.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Uma mulher de 39 anos tem elevação persistente de AST e ALT, IgG acima do limite de referência e FAN positivo. Está estável e sem alteração de consciência. A equipe ainda não concluiu revisão de medicamentos, investigação de hepatites virais nem avaliação especializada.\n\nQual estratégia diagnóstica é mais apropriada?",
+        "options": [
+          "Assumir diagnóstico definitivo pelo FAN e encerrar os exames",
+          "Integrar dados clínicos e laboratoriais, excluir alternativas e planejar avaliação especializada",
+          "Excluir hepatite autoimune porque não há alteração de consciência",
+          "Iniciar imunossupressão somente pelo teste de FAN"
+        ],
+        "answer": 1,
+        "why": [
+          "FAN pode ocorrer em outras condições e não basta para estabelecer a causa de elevação de transaminases em uma investigação incompleta.",
+          "A suspeita é razoável, mas a confirmação depende da combinação de achados, exclusão de outras causas e avaliação histológica conforme indicação.",
+          "Alteração de consciência é sinal de gravidade em certos quadros, não um critério obrigatório para haver hepatite autoimune em pessoa estável.",
+          "Tratamento imunossupressor requer diagnóstico e avaliação do contexto, pois um autoanticorpo positivo isolado não demonstra benefício nem exclui riscos evitáveis."
+        ],
+        "key": "Autoanticorpo é parte do raciocínio, não substituto da investigação etiológica.",
+        "ref": "Ministério da Saúde — Protocolo Clínico e Diretrizes Terapêuticas da Hepatite Autoimune",
+        "url": "https://www.gov.br/saude/pt-br/assuntos/pcdt/h/hepatite-autoimune/view",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Os materiais candidatos do grupo não foram adotados como referência. Síntese própria do PCDT, sem atribuir leitura ao grupo.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": false,
+    "externalReview": [
+      {
+        "title": "Ministério da Saúde — Protocolo Clínico e Diretrizes Terapêuticas da Hepatite Autoimune",
+        "url": "https://www.gov.br/saude/pt-br/assuntos/pcdt/h/hepatite-autoimune/view",
+        "scope": "Critérios diagnósticos, investigação diferencial e papel da histologia."
+      }
+    ],
+    "sourceCoverage": []
+  }
+}

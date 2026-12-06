@@ -1,0 +1,138 @@
+{
+  "schemaVersion": 1,
+  "id": "migranea-episodica-no-adulto",
+  "legacyIndex": null,
+  "area": "Clínica Médica",
+  "specialty": "Neurologia",
+  "title": "Migrânea episódica no adulto",
+  "subtitle": "Reconhecer padrão recorrente e planejar seguimento",
+  "summary": [
+    [
+      "Reconheça o padrão recorrente e o impacto funcional",
+      "Dor moderada ou intensa, por vezes pulsátil, associada a náusea ou sensibilidade a luz e som e piora com atividade, favorece migrânea no contexto adequado. A dor não precisa ter sempre a mesma localização. Investigue duração, frequência e incapacidade."
+    ],
+    [
+      "Avalie mudanças no padrão e características atípicas",
+      "Cefaleia nova abrupta, déficit persistente, febre ou mudança importante no padrão exigem considerar outros diagnósticos. Aura típica, quando presente, apresenta sintomas neurológicos reversíveis com evolução característica. Não atribua qualquer sintoma focal novo a aura sem avaliação."
+    ],
+    [
+      "Use plano individual e acompanhe uso de tratamentos agudos",
+      "Diário ajuda a acompanhar dias de dor e consumo de medicamentos. Escolha abordagem aguda e discuta prevenção conforme impacto, frequência, preferências e contraindicações. Uso frequente de sintomáticos pode contribuir para cronificação e precisa ser revisado."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Reconheça o padrão recorrente e o impacto funcional",
+      "html": "<p>Dor moderada ou intensa, por vezes pulsátil, associada a náusea ou sensibilidade a luz e som e piora com atividade, favorece migrânea no contexto adequado. A dor não precisa ter sempre a mesma localização. Investigue duração, frequência e incapacidade.</p>"
+    },
+    {
+      "title": "Avalie mudanças no padrão e características atípicas",
+      "html": "<p>Cefaleia nova abrupta, déficit persistente, febre ou mudança importante no padrão exigem considerar outros diagnósticos. Aura típica, quando presente, apresenta sintomas neurológicos reversíveis com evolução característica. Não atribua qualquer sintoma focal novo a aura sem avaliação.</p>"
+    },
+    {
+      "title": "Use plano individual e acompanhe uso de tratamentos agudos",
+      "html": "<p>Diário ajuda a acompanhar dias de dor e consumo de medicamentos. Escolha abordagem aguda e discuta prevenção conforme impacto, frequência, preferências e contraindicações. Uso frequente de sintomáticos pode contribuir para cronificação e precisa ser revisado.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "NICE — Headaches in over 12s: Diagnosis and management, CG150",
+      "url": "https://www.nice.org.uk/guidance/cg150/chapter/Recommendations"
+    },
+    {
+      "title": "Estratégia MED — Cefaleias, livro digital",
+      "url": "https://drive.google.com/file/d/1nhU6xhpJPVaUUoSqYP_-xxw3YJO3UTx1/view"
+    }
+  ],
+  "case": {
+    "title": "Crises recorrentes com náusea",
+    "presentation": "Paciente tem crises parecidas há anos, pioram com atividade e são acompanhadas por náusea e sensibilidade à luz.",
+    "question": "Qual medida longitudinal ajuda na decisão compartilhada?",
+    "options": [
+      "Registrar dias de dor, incapacidade e uso de sintomáticos",
+      "Registrar apenas localização da dor",
+      "Ignorar a frequência se o padrão é conhecido",
+      "Tratar toda mudança como aura sem avaliação"
+    ],
+    "answer": 0,
+    "explanation": "O registro permite avaliar impacto clínico e risco de uso excessivo de medicação.",
+    "reference": {
+      "title": "NICE — Headaches in over 12s: Diagnosis and management, CG150",
+      "url": "https://www.nice.org.uk/guidance/cg150/chapter/Recommendations"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "migranea-episodica-no-adulto:f001",
+      "question": "Migrânea precisa ser sempre unilateral?",
+      "answer": "Não. A localização é uma pista, não um requisito isolado que substitui o padrão."
+    },
+    {
+      "id": "migranea-episodica-no-adulto:f002",
+      "question": "O que revisar no diário de cefaleia?",
+      "answer": "Frequência, duração, impacto e dias de uso de tratamento agudo."
+    }
+  ],
+  "questions": [
+    {
+      "id": "migranea-episodica-no-adulto:q001",
+      "stem": "Uma mulher de 36 anos apresenta crises semelhantes há vários anos, com dor moderada a intensa, náusea e sensibilidade à luz, que piora ao subir escadas. Entre as crises está bem. O exame não mostra sinais de alarme, mas ela perdeu dias de trabalho e usa analgésicos em frequência variável.\n\nQual é o próximo passo mais útil para organizar o seguimento?",
+      "options": [
+        "Concluir que é impossível migrânea se a dor mudar de lado",
+        "Avaliar frequência, impacto e uso de sintomáticos para pactuar plano e possível prevenção",
+        "Manter apenas tratamento agudo sem revisar quantos dias é utilizado",
+        "Solicitar imagem apenas para tranquilização como primeira ação em toda cefaleia recorrente"
+      ],
+      "answer": 1,
+      "explanation": "Frequência, incapacidade e consumo de sintomáticos ajudam a individualizar o cuidado, estimar risco de uso excessivo e decidir se vale discutir prevenção.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Uma mulher de 36 anos apresenta crises semelhantes há vários anos, com dor moderada a intensa, náusea e sensibilidade à luz, que piora ao subir escadas. Entre as crises está bem. O exame não mostra sinais de alarme, mas ela perdeu dias de trabalho e usa analgésicos em frequência variável.\n\nQual é o próximo passo mais útil para organizar o seguimento?",
+        "options": [
+          "Concluir que é impossível migrânea se a dor mudar de lado",
+          "Avaliar frequência, impacto e uso de sintomáticos para pactuar plano e possível prevenção",
+          "Manter apenas tratamento agudo sem revisar quantos dias é utilizado",
+          "Solicitar imagem apenas para tranquilização como primeira ação em toda cefaleia recorrente"
+        ],
+        "answer": 1,
+        "why": [
+          "A localização pode variar e deve ser interpretada junto do padrão de sintomas, da evolução e do impacto funcional de cada crise.",
+          "Frequência, incapacidade e consumo de sintomáticos ajudam a individualizar o cuidado, estimar risco de uso excessivo e decidir se vale discutir prevenção.",
+          "Sem revisar o número de dias de uso, é possível perder uma causa de piora por uso excessivo de medicação aguda.",
+          "Na ausência de sinais de alarme e com padrão primário compatível, a imagem não é indicada como regra apenas para tranquilizar."
+        ],
+        "key": "Acompanhe os dias de dor e de tratamento, não só a intensidade de uma crise.",
+        "ref": "NICE — Headaches in over 12s: Diagnosis and management, CG150",
+        "url": "https://www.nice.org.uk/guidance/cg150/chapter/Recommendations",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese própria com leitura textual dirigida do acervo e confronto com referências oficiais. Nenhum enunciado ou imagem do acervo foi importado.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "NICE — Headaches in over 12s: Diagnosis and management, CG150",
+        "url": "https://www.nice.org.uk/guidance/cg150/chapter/Recommendations",
+        "scope": "Padrões clínicos, diário de cefaleia e decisão de tratamento conforme contexto."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Estratégia MED — Cefaleias, livro digital",
+        "url": "https://drive.google.com/file/d/1nhU6xhpJPVaUUoSqYP_-xxw3YJO3UTx1/view",
+        "scope": "Leitura dirigida a padrões de migrânea, sem substituir o capítulo de sinais de alarme. Arquivo no grupo “3. Cefaleias” da coleção “Neurologia-Extensivo”; não equivale à leitura integral da pasta.",
+        "driveFileId": "1nhU6xhpJPVaUUoSqYP_-xxw3YJO3UTx1",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}

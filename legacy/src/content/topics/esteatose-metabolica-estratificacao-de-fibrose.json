@@ -1,0 +1,135 @@
+{
+  "schemaVersion": 1,
+  "id": "esteatose-metabolica-estratificacao-de-fibrose",
+  "legacyIndex": null,
+  "area": "Clínica Médica",
+  "specialty": "Hepatologia",
+  "title": "Esteatose hepática metabólica: estratificar fibrose",
+  "subtitle": "Risco cardiometabólico, FIB-4 e avaliação em etapas",
+  "summary": [
+    [
+      "Esteatose e fibrose são perguntas diferentes",
+      "Imagem mostrando gordura hepática não determina estágio de fibrose. Avalie fatores cardiometabólicos, histórico de álcool, medicamentos e outras causas pertinentes. Transaminases normais não excluem fibrose avançada em uma pessoa com risco."
+    ],
+    [
+      "Use estratégia não invasiva em etapas",
+      "Em pessoas elegíveis, FIB-4 combina idade, AST, ALT e plaquetas para ajudar a estratificar risco. Não é diagnóstico isolado de cirrose. Idade e condições agudas interferem na interpretação; uma faixa indeterminada ou elevada pode justificar elastografia ou outro método, conforme a via local."
+    ],
+    [
+      "O cuidado vai além da imagem do fígado",
+      "Considere risco cardiovascular e metabólico, trate condições associadas e combine plano de acompanhamento. Defina periodicidade e critérios de encaminhamento com base no risco. Na suspeita de doença avançada ou resultados discordantes, organize avaliação especializada."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Esteatose e fibrose são perguntas diferentes",
+      "html": "<p>Imagem mostrando gordura hepática não determina estágio de fibrose. Avalie fatores cardiometabólicos, histórico de álcool, medicamentos e outras causas pertinentes. Transaminases normais não excluem fibrose avançada em uma pessoa com risco.</p>"
+    },
+    {
+      "title": "Use estratégia não invasiva em etapas",
+      "html": "<p>Em pessoas elegíveis, FIB-4 combina idade, AST, ALT e plaquetas para ajudar a estratificar risco. Não é diagnóstico isolado de cirrose. Idade e condições agudas interferem na interpretação; uma faixa indeterminada ou elevada pode justificar elastografia ou outro método, conforme a via local.</p>"
+    },
+    {
+      "title": "O cuidado vai além da imagem do fígado",
+      "html": "<p>Considere risco cardiovascular e metabólico, trate condições associadas e combine plano de acompanhamento. Defina periodicidade e critérios de encaminhamento com base no risco. Na suspeita de doença avançada ou resultados discordantes, organize avaliação especializada.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "American Gastroenterological Association — Via clínica para estratificação e manejo da MASLD",
+      "url": "https://gastro.org/clinical-guidance/clinical-care-pathway-for-the-risk-stratification-and-management-of-patients-with-masld/"
+    },
+    {
+      "title": "American Association for the Study of Liver Diseases — Clinical Assessment and Management of MASLD",
+      "url": "https://www.aasld.org/practice-guidelines/clinical-assessment-and-management-metabolic-dysfunction-associated-steatotic"
+    }
+  ],
+  "case": {
+    "title": "Esteatose com transaminases normais",
+    "presentation": "Pessoa com diabetes tipo 2 e esteatose incidental tem AST e ALT dentro do intervalo de referência.",
+    "question": "O que ainda vale avaliar?",
+    "options": [
+      "Risco de fibrose conforme algoritmo não invasivo e contexto",
+      "Dispensar toda avaliação de fibrose",
+      "Confirmar cirrose só pela imagem de gordura",
+      "Usar FIB-4 como confirmação histológica sem exame complementar"
+    ],
+    "answer": 0,
+    "explanation": "As transaminases isoladas não excluem fibrose e a estratificação ajuda a escolher o próximo passo.",
+    "reference": {
+      "title": "American Gastroenterological Association — Via clínica para estratificação e manejo da MASLD",
+      "url": "https://gastro.org/clinical-guidance/clinical-care-pathway-for-the-risk-stratification-and-management-of-patients-with-masld/"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "esteatose-metabolica-estratificacao-de-fibrose:f001",
+      "question": "FIB-4 confirma sozinho cirrose?",
+      "answer": "Não. Ele ajuda a estratificar risco e a indicar avaliação complementar em casos selecionados."
+    },
+    {
+      "id": "esteatose-metabolica-estratificacao-de-fibrose:f002",
+      "question": "Esteatose em imagem informa diretamente o grau de fibrose?",
+      "answer": "Não. Esteatose e fibrose são características diferentes e exigem avaliação adequada."
+    }
+  ],
+  "questions": [
+    {
+      "id": "esteatose-metabolica-estratificacao-de-fibrose:q001",
+      "stem": "Um homem de 58 anos com diabetes tipo 2 apresenta esteatose em ultrassom feito por outro motivo. Não tem quadro agudo, e as transaminases estão dentro da faixa usual. A equipe quer avaliar risco de fibrose antes de decidir se precisa de exame especializado.\n\nQual estratégia é mais adequada?",
+      "options": [
+        "Considerar ausência de fibrose avançada porque AST e ALT são normais",
+        "Aplicar estratificação não invasiva em etapas, com FIB-4 quando elegível e avaliação adicional se indicada",
+        "Diagnosticar cirrose apenas pelo achado de esteatose",
+        "Pedir biópsia universal de primeira linha sem avaliar risco nem contexto"
+      ],
+      "answer": 1,
+      "explanation": "FIB-4 pode ajudar a separar estratos de risco quando interpretado corretamente, orientando elastografia ou avaliação especializada quando os resultados justificarem.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Um homem de 58 anos com diabetes tipo 2 apresenta esteatose em ultrassom feito por outro motivo. Não tem quadro agudo, e as transaminases estão dentro da faixa usual. A equipe quer avaliar risco de fibrose antes de decidir se precisa de exame especializado.\n\nQual estratégia é mais adequada?",
+        "options": [
+          "Considerar ausência de fibrose avançada porque AST e ALT são normais",
+          "Aplicar estratificação não invasiva em etapas, com FIB-4 quando elegível e avaliação adicional se indicada",
+          "Diagnosticar cirrose apenas pelo achado de esteatose",
+          "Pedir biópsia universal de primeira linha sem avaliar risco nem contexto"
+        ],
+        "answer": 1,
+        "why": [
+          "Enzimas dentro da referência não excluem fibrose avançada em todo paciente com fatores metabólicos, portanto não devem encerrar a avaliação.",
+          "FIB-4 pode ajudar a separar estratos de risco quando interpretado corretamente, orientando elastografia ou avaliação especializada quando os resultados justificarem.",
+          "A presença de gordura na imagem não comprova alteração arquitetural avançada e não confirma cirrose sem avaliação clínica e complementar adequada.",
+          "A escolha de procedimentos deve levar em conta risco e métodos menos invasivos; biópsia não é uma medida universal para esteatose incidental."
+        ],
+        "key": "Estratifique fibrose separadamente da esteatose e não dependa de transaminases isoladas.",
+        "ref": "American Gastroenterological Association — Via clínica para estratificação e manejo da MASLD",
+        "url": "https://gastro.org/clinical-guidance/clinical-care-pathway-for-the-risk-stratification-and-management-of-patients-with-masld/",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "A apostila candidata não forneceu trecho utilizável nesta rodada. Capítulo baseado nas fontes oficiais, sem atribuir leitura ao grupo.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": false,
+    "externalReview": [
+      {
+        "title": "American Gastroenterological Association — Via clínica para estratificação e manejo da MASLD",
+        "url": "https://gastro.org/clinical-guidance/clinical-care-pathway-for-the-risk-stratification-and-management-of-patients-with-masld/",
+        "scope": "Identificação de risco, FIB-4 e avaliação complementar."
+      },
+      {
+        "title": "American Association for the Study of Liver Diseases — Clinical Assessment and Management of MASLD",
+        "url": "https://www.aasld.org/practice-guidelines/clinical-assessment-and-management-metabolic-dysfunction-associated-steatotic",
+        "scope": "Avaliação clínica da doença hepática esteatótica associada à disfunção metabólica."
+      }
+    ],
+    "sourceCoverage": []
+  }
+}
