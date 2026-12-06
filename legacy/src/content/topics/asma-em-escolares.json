@@ -1,0 +1,138 @@
+{
+  "schemaVersion": 1,
+  "id": "asma-em-escolares",
+  "legacyIndex": null,
+  "area": "Pediatria",
+  "specialty": "Pneumologia Pediátrica",
+  "title": "Asma em escolares de 6 a 11 anos",
+  "subtitle": "Confirmar variabilidade, avaliar controle e revisar técnica inalatória",
+  "summary": [
+    [
+      "Busque sintomas e fluxo expiratório variáveis",
+      "Tosse, sibilância, dispneia ou limitação durante brincadeiras podem variar com tempo, exercício, infecções ou exposições. Em escolar que consegue cooperar, espirometria ajuda a documentar variabilidade. Exame normal entre crises não exclui asma; reavalie em contexto apropriado se a suspeita continuar."
+    ],
+    [
+      "Controle atual e risco futuro são diferentes",
+      "Pergunte por sintomas no dia, despertares, limitação de atividade, uso de alívio e crises que exigiram atendimento. Reveja exposição a fumaça, acesso ao medicamento, técnica com dispositivo e espaçador quando indicado, e adesão antes de intensificar um tratamento já prescrito."
+    ],
+    [
+      "O plano deve incluir prevenção",
+      "Para escolares com asma, use estratégia contendo corticosteroide inalatório conforme etapa, opção disponível e protocolo. Não trate de rotina com broncodilatador de alívio isolado. Oriente plano escrito com sinais de piora e quando procurar atendimento; dificuldade grave para falar ou respirar indica avaliação urgente."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Busque sintomas e fluxo expiratório variáveis",
+      "html": "<p>Tosse, sibilância, dispneia ou limitação durante brincadeiras podem variar com tempo, exercício, infecções ou exposições. Em escolar que consegue cooperar, espirometria ajuda a documentar variabilidade. Exame normal entre crises não exclui asma; reavalie em contexto apropriado se a suspeita continuar.</p>"
+    },
+    {
+      "title": "Controle atual e risco futuro são diferentes",
+      "html": "<p>Pergunte por sintomas no dia, despertares, limitação de atividade, uso de alívio e crises que exigiram atendimento. Reveja exposição a fumaça, acesso ao medicamento, técnica com dispositivo e espaçador quando indicado, e adesão antes de intensificar um tratamento já prescrito.</p>"
+    },
+    {
+      "title": "O plano deve incluir prevenção",
+      "html": "<p>Para escolares com asma, use estratégia contendo corticosteroide inalatório conforme etapa, opção disponível e protocolo. Não trate de rotina com broncodilatador de alívio isolado. Oriente plano escrito com sinais de piora e quando procurar atendimento; dificuldade grave para falar ou respirar indica avaliação urgente.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "GINA — Guia resumido de estratégias para asma (2026)",
+      "url": "https://ginasthma.org/2026-gina-summary-guide/"
+    },
+    {
+      "title": "Estratégia MED — Asma em Pediatria, resumo",
+      "url": "https://drive.google.com/file/d/1a33GbkXjNND3lDz9cX8-agjcyEOBtFxq/view"
+    }
+  ],
+  "case": {
+    "title": "Sintomas recorrentes apesar de tratamento",
+    "presentation": "Escolar tem sintomas persistentes e usa inalador, mas nunca mostrou como o aplica.",
+    "question": "O que vale conferir antes de escalar?",
+    "options": [
+      "Técnica, adesão e exposições",
+      "Trocar todos os remédios sem avaliar",
+      "Usar apenas broncodilatador de alívio",
+      "Assumir que não há asma porque não sibila na consulta"
+    ],
+    "answer": 0,
+    "explanation": "Erros de técnica e adesão podem explicar controle ruim e devem ser corrigidos antes de intensificar automaticamente.",
+    "reference": {
+      "title": "GINA — Guia resumido de estratégias para asma (2026)",
+      "url": "https://ginasthma.org/2026-gina-summary-guide/"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "asma-em-escolares:f001",
+      "question": "Espirometria normal entre sintomas exclui asma?",
+      "answer": "Não. A variabilidade pode não estar presente na primeira avaliação."
+    },
+    {
+      "id": "asma-em-escolares:f002",
+      "question": "Use apenas broncodilatador de alívio para tratamento de rotina em escolar com asma?",
+      "answer": "Não. O plano de tratamento deve contemplar estratégia com corticosteroide inalatório conforme etapa e protocolo."
+    }
+  ],
+  "questions": [
+    {
+      "id": "asma-em-escolares:q001",
+      "stem": "Um menino de oito anos tem sibilância ao correr e episódios de tosse noturna. Usa um inalador prescrito, mas a família não sabe quando administrá-lo e não levou o espaçador à avaliação anterior. Não está em crise e a equipe discute aumentar medicamentos antes de rever como o tratamento atual é usado.\n\nQual passo deve vir primeiro?",
+      "options": [
+        "Aumentar tratamento sem verificar uso",
+        "Revisar técnica, adesão, sintomas e risco antes de decidir intensificação",
+        "Trocar todo tratamento por broncodilatador isolado",
+        "Excluir asma por exame normal fora da crise"
+      ],
+      "answer": 1,
+      "explanation": "A avaliação estruturada identifica problemas modificáveis e permite ajustar o plano com base em controle atual, riscos e resposta ao tratamento efetivamente utilizado.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Um menino de oito anos tem sibilância ao correr e episódios de tosse noturna. Usa um inalador prescrito, mas a família não sabe quando administrá-lo e não levou o espaçador à avaliação anterior. Não está em crise e a equipe discute aumentar medicamentos antes de rever como o tratamento atual é usado.\n\nQual passo deve vir primeiro?",
+        "options": [
+          "Aumentar tratamento sem verificar uso",
+          "Revisar técnica, adesão, sintomas e risco antes de decidir intensificação",
+          "Trocar todo tratamento por broncodilatador isolado",
+          "Excluir asma por exame normal fora da crise"
+        ],
+        "answer": 1,
+        "why": [
+          "Escalar sem revisar técnica e adesão pode aumentar a carga de tratamento sem resolver a principal causa de controle inadequado no caso.",
+          "A avaliação estruturada identifica problemas modificáveis e permite ajustar o plano com base em controle atual, riscos e resposta ao tratamento efetivamente utilizado.",
+          "Em escolares, broncodilatador isolado não deve substituir a estratégia com corticosteroide inalatório prevista no plano, especialmente diante de sintomas recorrentes.",
+          "A asma é variável e o exame entre crises pode ser normal, de modo que esse achado não afasta sozinho o diagnóstico."
+        ],
+        "key": "Antes de aumentar o tratamento, confira se a criança consegue recebê-lo com técnica adequada.",
+        "ref": "GINA — Guia resumido de estratégias para asma (2026)",
+        "url": "https://ginasthma.org/2026-gina-summary-guide/",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese própria com leitura textual dirigida do acervo e confronto com referências oficiais. Nenhum enunciado ou imagem do acervo foi importado.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "GINA — Guia resumido de estratégias para asma (2026)",
+        "url": "https://ginasthma.org/2026-gina-summary-guide/",
+        "scope": "Confirmação do diagnóstico, avaliação de controle e tratamento na faixa de 6 a 11 anos."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Estratégia MED — Asma em Pediatria, resumo",
+        "url": "https://drive.google.com/file/d/1a33GbkXjNND3lDz9cX8-agjcyEOBtFxq/view",
+        "scope": "Leitura dirigida a diagnóstico e controle em crianças de 6 a 11 anos; as opções de tratamento foram confrontadas com GINA 2026. Arquivo no grupo “21. Asma” da coleção “Pediatria - Extensivo”; não equivale à leitura integral da pasta.",
+        "driveFileId": "1a33GbkXjNND3lDz9cX8-agjcyEOBtFxq",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}

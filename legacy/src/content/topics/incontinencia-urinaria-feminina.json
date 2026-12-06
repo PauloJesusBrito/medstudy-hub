@@ -1,0 +1,138 @@
+{
+  "schemaVersion": 1,
+  "id": "incontinencia-urinaria-feminina",
+  "legacyIndex": null,
+  "area": "Ginecologia e Obstetrícia",
+  "specialty": "Uroginecologia",
+  "title": "Incontinência urinária feminina",
+  "subtitle": "Diferenciar esforço e urgência e iniciar cuidado conservador",
+  "summary": [
+    [
+      "Identifique o momento da perda",
+      "Perder urina ao tossir ou espirrar sugere esforço; perder logo após vontade intensa sugere urgência. A forma mista reúne ambos os padrões. Pergunte por frequência, volume, situações, medicamentos e impacto, e considere um diário miccional quando útil."
+    ],
+    [
+      "Avalie sinais que mudam a investigação",
+      "Urinálise pode ajudar a identificar infecção ou hematúria. Dor persistente, dificuldade de esvaziamento, infecção recorrente, sangramento ou suspeita neurológica mudam o fluxo. Exames invasivos não são rotina para iniciar o cuidado de todos os quadros típicos."
+    ],
+    [
+      "Comece pela intervenção pertinente ao sintoma",
+      "Treinamento supervisionado do assoalho pélvico é uma opção inicial para esforço e forma mista. Treinamento vesical é indicado na urgência ou mista. Escolha com a pessoa de acordo com o incômodo predominante, capacidade de adesão e preferência, com reavaliação."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Identifique o momento da perda",
+      "html": "<p>Perder urina ao tossir ou espirrar sugere esforço; perder logo após vontade intensa sugere urgência. A forma mista reúne ambos os padrões. Pergunte por frequência, volume, situações, medicamentos e impacto, e considere um diário miccional quando útil.</p>"
+    },
+    {
+      "title": "Avalie sinais que mudam a investigação",
+      "html": "<p>Urinálise pode ajudar a identificar infecção ou hematúria. Dor persistente, dificuldade de esvaziamento, infecção recorrente, sangramento ou suspeita neurológica mudam o fluxo. Exames invasivos não são rotina para iniciar o cuidado de todos os quadros típicos.</p>"
+    },
+    {
+      "title": "Comece pela intervenção pertinente ao sintoma",
+      "html": "<p>Treinamento supervisionado do assoalho pélvico é uma opção inicial para esforço e forma mista. Treinamento vesical é indicado na urgência ou mista. Escolha com a pessoa de acordo com o incômodo predominante, capacidade de adesão e preferência, com reavaliação.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "NICE NG123 — Incontinência urinária e prolapso em mulheres",
+      "url": "https://www.nice.org.uk/guidance/ng123/chapter/Recommendations"
+    },
+    {
+      "title": "Estratégia MED — Incontinência Urinária, resumo",
+      "url": "https://drive.google.com/file/d/1LTc2_TCGsVRrwDWDqED3ZvN-MdLR47OE/view"
+    }
+  ],
+  "case": {
+    "title": "Perdas ao tossir",
+    "presentation": "Uma mulher perde pequenas quantidades ao tossir e correr, sem urgência antecedente ou sinais de alerta.",
+    "question": "Qual abordagem pode iniciar o cuidado?",
+    "options": [
+      "Treino supervisionado do assoalho pélvico",
+      "Cirurgia para todos no primeiro atendimento",
+      "Tratar apenas como urgência",
+      "Indicar antibiótico sem evidência de infecção"
+    ],
+    "answer": 0,
+    "explanation": "O padrão sugere perda ao esforço, para a qual o treino supervisionado é primeira opção em cenário típico.",
+    "reference": {
+      "title": "NICE NG123 — Incontinência urinária e prolapso em mulheres",
+      "url": "https://www.nice.org.uk/guidance/ng123/chapter/Recommendations"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "incontinencia-urinaria-feminina:f001",
+      "question": "O que sugere incontinência de urgência?",
+      "answer": "Perda acompanhada ou precedida de desejo súbito e difícil de adiar."
+    },
+    {
+      "id": "incontinencia-urinaria-feminina:f002",
+      "question": "A avaliação inicial exige urodinâmica para todas as pessoas?",
+      "answer": "Não. A indicação depende do quadro, da dúvida diagnóstica e da estratégia planejada."
+    }
+  ],
+  "questions": [
+    {
+      "id": "incontinencia-urinaria-feminina:q001",
+      "stem": "Uma mulher de 47 anos perde pequenas quantidades de urina quando espirra, ri ou pratica corrida. Nega vontade súbita antes das perdas, hematúria ou dor, e a avaliação inicial não revelou sinais de infecção nem dificuldades de esvaziamento. Ela prefere começar com medidas conservadoras se possível.\n\nQual estratégia inicial é mais apropriada?",
+      "options": [
+        "Treinamento supervisionado dos músculos do assoalho pélvico",
+        "Cirurgia imediata sem tentativa inicial",
+        "Antibiótico empírico de rotina",
+        "Tratar exclusivamente como bexiga hiperativa"
+      ],
+      "answer": 0,
+      "explanation": "O padrão de perdas por esforço sem alerta favorece manejo conservador com treinamento pélvico supervisionado e acompanhamento de resposta e função.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Uma mulher de 47 anos perde pequenas quantidades de urina quando espirra, ri ou pratica corrida. Nega vontade súbita antes das perdas, hematúria ou dor, e a avaliação inicial não revelou sinais de infecção nem dificuldades de esvaziamento. Ela prefere começar com medidas conservadoras se possível.\n\nQual estratégia inicial é mais apropriada?",
+        "options": [
+          "Treinamento supervisionado dos músculos do assoalho pélvico",
+          "Cirurgia imediata sem tentativa inicial",
+          "Antibiótico empírico de rotina",
+          "Tratar exclusivamente como bexiga hiperativa"
+        ],
+        "answer": 0,
+        "why": [
+          "O padrão de perdas por esforço sem alerta favorece manejo conservador com treinamento pélvico supervisionado e acompanhamento de resposta e função.",
+          "Cirurgia não é a primeira etapa para toda pessoa com perda por esforço, especialmente quando há preferência e oportunidade para tratamento conservador adequado.",
+          "Ausência de dados clínicos de infecção não sustenta antibiótico empírico para perdas que ocorrem durante aumentos de pressão, como espirro e corrida.",
+          "Bexiga hiperativa costuma incluir urgência, que não antecede as perdas descritas; o tratamento deve responder ao padrão predominante demonstrado na história."
+        ],
+        "key": "O gatilho da perda orienta a primeira intervenção.",
+        "ref": "NICE NG123 — Incontinência urinária e prolapso em mulheres",
+        "url": "https://www.nice.org.uk/guidance/ng123/chapter/Recommendations",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese própria com leitura textual dirigida do acervo e confronto com referências oficiais. Nenhum enunciado ou imagem do acervo foi importado.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "NICE NG123 — Incontinência urinária e prolapso em mulheres",
+        "url": "https://www.nice.org.uk/guidance/ng123/chapter/Recommendations",
+        "scope": "Avaliação, treinamento de assoalho pélvico, treinamento vesical e sinais de encaminhamento."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Estratégia MED — Incontinência Urinária, resumo",
+        "url": "https://drive.google.com/file/d/1LTc2_TCGsVRrwDWDqED3ZvN-MdLR47OE/view",
+        "scope": "Leitura dirigida a esforço, urgência, formas mistas e avaliação antes do tratamento. Arquivo no grupo “11. Incontinência Urinária” da coleção “Ginecologia - Extensivo”; não equivale à leitura integral da pasta.",
+        "driveFileId": "1LTc2_TCGsVRrwDWDqED3ZvN-MdLR47OE",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}
