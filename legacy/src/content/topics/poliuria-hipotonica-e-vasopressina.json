@@ -1,0 +1,147 @@
+{
+  "schemaVersion": 1,
+  "id": "poliuria-hipotonica-e-vasopressina",
+  "legacyIndex": null,
+  "area": "Clínica Médica",
+  "specialty": "Endocrinologia",
+  "title": "Poliúria hipotônica e distúrbios da vasopressina",
+  "subtitle": "Confirmar volume e diluição antes de classificar a causa",
+  "summary": [
+    [
+      "Diferencie frequência de volume",
+      "Urinar muitas vezes em pequenos volumes não é o mesmo que poliúria. Confirme volume urinário aumentado, idealmente com mensuração em 24 horas quando indicada, e avalie a concentração da urina. Glicosúria, medicamentos diuréticos e outras causas de diurese por solutos podem explicar grande volume sem uma diurese predominantemente de água."
+    ],
+    [
+      "Interprete urina junto com sódio e contexto",
+      "Urina diluída apesar de sódio elevado ou osmolalidade plasmática alta é inapropriada e exige avaliação. Deficiência de vasopressina, antes chamada diabetes insipidus central, e resistência renal à vasopressina, antes chamada forma nefrogênica, têm mecanismos diferentes. Polidipsia primária também pode causar urina diluída; sódio dentro da referência não diferencia sozinho."
+    ],
+    [
+      "Não faça privação de água informal",
+      "Investigue cirurgia hipofisária, medicamentos como lítio e alterações eletrolíticas conforme a história. A diferenciação pode exigir testes especializados sob supervisão, com acesso a monitorização; não oriente privação de água por conta própria. Hipernatremia, desidratação ou incapacidade de ingerir líquidos alteram a urgência da avaliação."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Diferencie frequência de volume",
+      "html": "<p>Urinar muitas vezes em pequenos volumes não é o mesmo que poliúria. Confirme volume urinário aumentado, idealmente com mensuração em 24 horas quando indicada, e avalie a concentração da urina. Glicosúria, medicamentos diuréticos e outras causas de diurese por solutos podem explicar grande volume sem uma diurese predominantemente de água.</p>"
+    },
+    {
+      "title": "Interprete urina junto com sódio e contexto",
+      "html": "<p>Urina diluída apesar de sódio elevado ou osmolalidade plasmática alta é inapropriada e exige avaliação. Deficiência de vasopressina, antes chamada diabetes insipidus central, e resistência renal à vasopressina, antes chamada forma nefrogênica, têm mecanismos diferentes. Polidipsia primária também pode causar urina diluída; sódio dentro da referência não diferencia sozinho.</p>"
+    },
+    {
+      "title": "Não faça privação de água informal",
+      "html": "<p>Investigue cirurgia hipofisária, medicamentos como lítio e alterações eletrolíticas conforme a história. A diferenciação pode exigir testes especializados sob supervisão, com acesso a monitorização; não oriente privação de água por conta própria. Hipernatremia, desidratação ou incapacidade de ingerir líquidos alteram a urgência da avaliação.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "Journal of Clinical Endocrinology & Metabolism — abordagem à poliúria hipotônica",
+      "url": "https://academic.oup.com/jcem/article/110/2/e506/7734047"
+    },
+    {
+      "title": "Consenso internacional sobre resistência congênita à vasopressina",
+      "url": "https://doi.org/10.1038/s41581-024-00897-z"
+    },
+    {
+      "title": "Livro Estratégico — Distúrbios do Sódio",
+      "url": "https://drive.google.com/file/d/1viNxveXsTxwMSjMnl-tOviesw1TPE5Lr/view"
+    }
+  ],
+  "case": {
+    "title": "Muitas idas ao banheiro",
+    "presentation": "Uma pessoa relata urinar a cada hora, mas não sabe dizer quanto sai a cada vez.",
+    "question": "Qual etapa vem antes de classificar distúrbio de vasopressina?",
+    "options": [
+      "Confirmar o volume urinário e avaliar a concentração da urina",
+      "Assumir resistência renal à vasopressina",
+      "Fazer restrição de água em casa",
+      "Concluir que o sódio está alto sem medir"
+    ],
+    "answer": 0,
+    "explanation": "Frequência urinária não confirma poliúria, e a investigação de distúrbios da vasopressina pressupõe caracterizar volume e concentração.",
+    "reference": {
+      "title": "Journal of Clinical Endocrinology & Metabolism — abordagem à poliúria hipotônica",
+      "url": "https://academic.oup.com/jcem/article/110/2/e506/7734047"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "poliuria-hipotonica-e-vasopressina:f001",
+      "question": "Que achado torna a diluição urinária especialmente inapropriada?",
+      "answer": "Urina muito diluída diante de sódio elevado ou osmolalidade plasmática alta."
+    },
+    {
+      "id": "poliuria-hipotonica-e-vasopressina:f002",
+      "question": "Como diferem deficiência e resistência à vasopressina?",
+      "answer": "Na deficiência há falta de resposta hormonal por produção/liberação insuficiente; na resistência, o rim não responde adequadamente ao hormônio."
+    }
+  ],
+  "questions": [
+    {
+      "id": "poliuria-hipotonica-e-vasopressina:q001",
+      "stem": "Uma mulher adulta passou a beber muita água e a eliminar grande volume de urina após iniciar acompanhamento por outro problema clínico. A coleta mostrou volume aumentado e urina muito diluída, mas não há dosagem recente de sódio nem revisão dos medicamentos em uso.\n\nQual é a abordagem mais segura nessa etapa?",
+      "options": [
+        "Orientar privação de água domiciliar e aguardar sintomas",
+        "Concluir deficiência central apenas pela urina diluída",
+        "Avaliar sódio, osmolalidade e exposições e encaminhar para testes supervisionados se necessários",
+        "Afastar causa relevante porque ela consegue beber água"
+      ],
+      "answer": 2,
+      "explanation": "O contexto bioquímico e a revisão de causas potenciais orientam urgência e escolha de testes, sem expor a pessoa a privação informal.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Uma mulher adulta passou a beber muita água e a eliminar grande volume de urina após iniciar acompanhamento por outro problema clínico. A coleta mostrou volume aumentado e urina muito diluída, mas não há dosagem recente de sódio nem revisão dos medicamentos em uso.\n\nQual é a abordagem mais segura nessa etapa?",
+        "options": [
+          "Orientar privação de água domiciliar e aguardar sintomas",
+          "Concluir deficiência central apenas pela urina diluída",
+          "Avaliar sódio, osmolalidade e exposições e encaminhar para testes supervisionados se necessários",
+          "Afastar causa relevante porque ela consegue beber água"
+        ],
+        "answer": 2,
+        "why": [
+          "Privação de água fora de um protocolo monitorado pode precipitar desidratação e elevação perigosa de sódio se houver incapacidade de concentrar urina.",
+          "Diluição aparece em causas diferentes de poliúria e não demonstra, sozinha, que a secreção central de vasopressina esteja deficiente naquele caso.",
+          "O contexto bioquímico e a revisão de causas potenciais orientam urgência e escolha de testes, sem expor a pessoa a privação informal.",
+          "O acesso à água pode mascarar alterações de sódio, mas não exclui um distúrbio de concentração urinária que mereça avaliação apropriada."
+        ],
+        "key": "Confirme o padrão, proteja o equilíbrio hídrico e classifique a causa com avaliação adequada.",
+        "ref": "Journal of Clinical Endocrinology & Metabolism — abordagem à poliúria hipotônica",
+        "url": "https://academic.oup.com/jcem/article/110/2/e506/7734047",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese própria com leitura textual dirigida do acervo e confronto com referências oficiais. Nenhum enunciado ou imagem do acervo foi importado.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "Journal of Clinical Endocrinology & Metabolism — abordagem à poliúria hipotônica",
+        "url": "https://academic.oup.com/jcem/article/110/2/e506/7734047",
+        "scope": "Confirmação de poliúria, avaliação de osmolalidade e diferenciação entre deficiência, resistência e polidipsia."
+      },
+      {
+        "title": "Consenso internacional sobre resistência congênita à vasopressina",
+        "url": "https://doi.org/10.1038/s41581-024-00897-z",
+        "scope": "Reconhecimento de urina inapropriadamente diluída e necessidade de avaliação especializada."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Livro Estratégico — Distúrbios do Sódio",
+        "url": "https://drive.google.com/file/d/1viNxveXsTxwMSjMnl-tOviesw1TPE5Lr/view",
+        "scope": "Leitura dirigida da comparação entre deficiência e resistência à vasopressina; testes e terminologia cotejados com as referências externas. Arquivo no grupo “7 Distúrbios do Sódio - Disnatremias” da coleção “Nefrologia - Extensivo 9”; não equivale à leitura integral da pasta.",
+        "driveFileId": "1viNxveXsTxwMSjMnl-tOviesw1TPE5Lr",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}
