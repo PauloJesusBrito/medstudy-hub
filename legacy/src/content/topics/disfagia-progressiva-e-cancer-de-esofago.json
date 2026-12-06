@@ -1,0 +1,138 @@
+{
+  "schemaVersion": 1,
+  "id": "disfagia-progressiva-e-cancer-de-esofago",
+  "legacyIndex": null,
+  "area": "Clínica Médica",
+  "specialty": "Gastroenterologia",
+  "title": "Disfagia progressiva e suspeita de câncer de esôfago",
+  "subtitle": "Reconhecimento do sinal de alarme e encaminhamento diagnóstico",
+  "summary": [
+    [
+      "Pergunte o que acontece ao engolir",
+      "Dificuldade progressiva inicialmente para sólidos, sobretudo com perda de peso, sugere obstrução mecânica e exige investigação. Caracterize duração, progressão, capacidade de alimentação e sinais associados. Existe diagnóstico diferencial e não é seguro atribuir o quadro a refluxo sem avaliação."
+    ],
+    [
+      "Endoscopia avalia a lesão e permite obter biópsia",
+      "Em suspeita relevante, encaminhe para avaliação diagnóstica oportuna conforme a rede. Endoscopia permite visualizar o esôfago e biopsiar lesões suspeitas. Exames de estadiamento respondem a perguntas diferentes da confirmação histológica."
+    ],
+    [
+      "A capacidade de ingerir líquidos muda a prioridade",
+      "Incapacidade de hidratação, sinais de aspiração, sangramento ou instabilidade exigem avaliação urgente. Organize apoio nutricional e continuidade do cuidado de acordo com gravidade. Registre o encaminhamento e confirme o retorno do resultado."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Pergunte o que acontece ao engolir",
+      "html": "<p>Dificuldade progressiva inicialmente para sólidos, sobretudo com perda de peso, sugere obstrução mecânica e exige investigação. Caracterize duração, progressão, capacidade de alimentação e sinais associados. Existe diagnóstico diferencial e não é seguro atribuir o quadro a refluxo sem avaliação.</p>"
+    },
+    {
+      "title": "Endoscopia avalia a lesão e permite obter biópsia",
+      "html": "<p>Em suspeita relevante, encaminhe para avaliação diagnóstica oportuna conforme a rede. Endoscopia permite visualizar o esôfago e biopsiar lesões suspeitas. Exames de estadiamento respondem a perguntas diferentes da confirmação histológica.</p>"
+    },
+    {
+      "title": "A capacidade de ingerir líquidos muda a prioridade",
+      "html": "<p>Incapacidade de hidratação, sinais de aspiração, sangramento ou instabilidade exigem avaliação urgente. Organize apoio nutricional e continuidade do cuidado de acordo com gravidade. Registre o encaminhamento e confirme o retorno do resultado.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "Ministério da Saúde — Manual de diagnóstico precoce em oncologia para a APS",
+      "url": "https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/guias-e-manuais/2025/manual-de-diagnostico-precoce-em-oncologia-para-a-aps.pdf#page=67"
+    },
+    {
+      "title": "Estratégia MED — Neoplasias do Estômago e do Esôfago, livro digital",
+      "url": "https://drive.google.com/file/d/1b7Cwwwno46U86BgkwfDQuqy_REpygKLK/view"
+    }
+  ],
+  "case": {
+    "title": "Perda de peso e disfagia para sólidos",
+    "presentation": "Pessoa com dificuldade de engolir que piora ao longo de semanas e perda de peso.",
+    "question": "Qual avaliação confirma a etiologia de uma lesão suspeita do esôfago?",
+    "options": [
+      "Endoscopia digestiva alta com biópsia da lesão, quando indicada",
+      "Apenas ultrassom cervical",
+      "Teste empírico prolongado sem reavaliar",
+      "Radioimagem sem necessidade de confirmação histológica"
+    ],
+    "answer": 0,
+    "explanation": "A endoscopia permite identificar a lesão e obter material para diagnóstico.",
+    "reference": {
+      "title": "Ministério da Saúde — Manual de diagnóstico precoce em oncologia para a APS",
+      "url": "https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/guias-e-manuais/2025/manual-de-diagnostico-precoce-em-oncologia-para-a-aps.pdf#page=67"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "disfagia-progressiva-e-cancer-de-esofago:f001",
+      "question": "Disfagia progressiva pode ser tratada como refluxo sem investigação?",
+      "answer": "Não. É sinal de alarme e merece avaliação para causas obstrutivas e outras hipóteses."
+    },
+    {
+      "id": "disfagia-progressiva-e-cancer-de-esofago:f002",
+      "question": "Endoscopia com biópsia e estadiamento respondem à mesma pergunta?",
+      "answer": "Não. A biópsia ajuda a confirmar a natureza da lesão; estadiamento avalia sua extensão."
+    }
+  ],
+  "questions": [
+    {
+      "id": "disfagia-progressiva-e-cancer-de-esofago:q001",
+      "stem": "Um homem de 61 anos apresenta dificuldade de engolir há três meses, inicialmente com alimentos sólidos e agora também com refeições pastosas. Perdeu peso inadvertidamente. Ainda consegue ingerir líquidos e não tem instabilidade. A equipe considera obstrução esofágica e busca esclarecer a causa.\n\nQual conduta diagnóstica deve ser priorizada?",
+      "options": [
+        "Encaminhar para endoscopia digestiva alta, com biópsia de lesão suspeita",
+        "Tratar empiricamente refluxo por tempo prolongado antes de investigar",
+        "Confirmar neoplasia apenas pela perda de peso",
+        "Solicitar somente tomografia para evitar qualquer confirmação histológica"
+      ],
+      "answer": 0,
+      "explanation": "A disfagia progressiva com perda de peso merece investigação endoscópica oportuna, com biópsia da lesão quando indicada para esclarecer a etiologia.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Um homem de 61 anos apresenta dificuldade de engolir há três meses, inicialmente com alimentos sólidos e agora também com refeições pastosas. Perdeu peso inadvertidamente. Ainda consegue ingerir líquidos e não tem instabilidade. A equipe considera obstrução esofágica e busca esclarecer a causa.\n\nQual conduta diagnóstica deve ser priorizada?",
+        "options": [
+          "Encaminhar para endoscopia digestiva alta, com biópsia de lesão suspeita",
+          "Tratar empiricamente refluxo por tempo prolongado antes de investigar",
+          "Confirmar neoplasia apenas pela perda de peso",
+          "Solicitar somente tomografia para evitar qualquer confirmação histológica"
+        ],
+        "answer": 0,
+        "why": [
+          "A disfagia progressiva com perda de peso merece investigação endoscópica oportuna, com biópsia da lesão quando indicada para esclarecer a etiologia.",
+          "O padrão progressivo é sinal de alarme; adiar a investigação por teste empírico prolongado pode retardar o diagnóstico de uma obstrução.",
+          "Perda de peso aumenta a preocupação quando associada a disfagia, mas é inespecífica e não confirma o tipo de lesão.",
+          "A tomografia pode contribuir para outras etapas, inclusive estadiamento, mas não substitui automaticamente a avaliação endoscópica e a obtenção de tecido."
+        ],
+        "key": "Em disfagia progressiva com perda de peso, investigue a causa, não apenas o sintoma.",
+        "ref": "Ministério da Saúde — Manual de diagnóstico precoce em oncologia para a APS",
+        "url": "https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/guias-e-manuais/2025/manual-de-diagnostico-precoce-em-oncologia-para-a-aps.pdf#page=67",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese própria com leitura textual dirigida do acervo e confronto com referências oficiais. Nenhum enunciado ou imagem do acervo foi importado.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "Ministério da Saúde — Manual de diagnóstico precoce em oncologia para a APS",
+        "url": "https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/guias-e-manuais/2025/manual-de-diagnostico-precoce-em-oncologia-para-a-aps.pdf#page=67",
+        "scope": "Sinais de suspeição e confirmação endoscópica com biópsia."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Estratégia MED — Neoplasias do Estômago e do Esôfago, livro digital",
+        "url": "https://drive.google.com/file/d/1b7Cwwwno46U86BgkwfDQuqy_REpygKLK/view",
+        "scope": "Leitura dirigida ao reconhecimento da disfagia mecânica e à avaliação endoscópica, sem abranger neoplasias gástricas. Arquivo no grupo “14. Neoplasias de Estômago e Esôfago” da coleção “Gastroenterologia - Extensivo”; não equivale à leitura integral da pasta.",
+        "driveFileId": "1b7Cwwwno46U86BgkwfDQuqy_REpygKLK",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}

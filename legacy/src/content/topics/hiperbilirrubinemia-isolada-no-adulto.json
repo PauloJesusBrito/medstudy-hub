@@ -1,0 +1,138 @@
+{
+  "schemaVersion": 1,
+  "id": "hiperbilirrubinemia-isolada-no-adulto",
+  "legacyIndex": null,
+  "area": "Clínica Médica",
+  "specialty": "Hepatologia",
+  "title": "Bilirrubina elevada isoladamente no adulto",
+  "subtitle": "Fracionamento, hemólise e padrão compatível com Gilbert",
+  "summary": [
+    [
+      "Confirme que a elevação é realmente isolada",
+      "Integre frações de bilirrubina a transaminases, fosfatase alcalina e história clínica. Aumento de predomínio direto costuma exigir investigação diferente do padrão indireto. Sinais como febre, dor importante, colúria com quadro sugestivo de colestase, ou comprometimento geral mudam a urgência."
+    ],
+    [
+      "Bilirrubina indireta predominante tem mais de uma explicação",
+      "Pode refletir maior produção, como em hemólise, ou alteração na conjugação. Verifique medicamentos e contexto. Hemograma, reticulócitos e outros marcadores podem ajudar se houver suspeita de hemólise."
+    ],
+    [
+      "Gilbert é uma possibilidade, não o nome de toda icterícia",
+      "Elevação discreta, intermitente e predominantemente indireta, com exames hepáticos sem outras alterações e sem hemólise, é compatível com síndrome de Gilbert. Mudança do padrão, elevação persistente atípica ou novos sintomas justificam revisar a hipótese."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Confirme que a elevação é realmente isolada",
+      "html": "<p>Integre frações de bilirrubina a transaminases, fosfatase alcalina e história clínica. Aumento de predomínio direto costuma exigir investigação diferente do padrão indireto. Sinais como febre, dor importante, colúria com quadro sugestivo de colestase, ou comprometimento geral mudam a urgência.</p>"
+    },
+    {
+      "title": "Bilirrubina indireta predominante tem mais de uma explicação",
+      "html": "<p>Pode refletir maior produção, como em hemólise, ou alteração na conjugação. Verifique medicamentos e contexto. Hemograma, reticulócitos e outros marcadores podem ajudar se houver suspeita de hemólise.</p>"
+    },
+    {
+      "title": "Gilbert é uma possibilidade, não o nome de toda icterícia",
+      "html": "<p>Elevação discreta, intermitente e predominantemente indireta, com exames hepáticos sem outras alterações e sem hemólise, é compatível com síndrome de Gilbert. Mudança do padrão, elevação persistente atípica ou novos sintomas justificam revisar a hipótese.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "American College of Gastroenterology — Evaluation of Abnormal Liver Chemistries",
+      "url": "https://gi.org/guideline/evaluation-of-abnormal-liver-chemistries/"
+    },
+    {
+      "title": "Estratégia MED — Introdução à Hepatologia e Icterícia Não Obstrutiva, livro digital",
+      "url": "https://drive.google.com/file/d/1rCHdrUKuu-hmh1HSHSK0MwWVhRDfTOgG/view"
+    }
+  ],
+  "case": {
+    "title": "Aumento discreto com outras medidas normais",
+    "presentation": "Adulto estável tem bilirrubina total pouco elevada e transaminases normais; ainda não há frações.",
+    "question": "Qual informação orienta o próximo passo?",
+    "options": [
+      "Fracionamento em direta e indireta, junto dos demais exames e história",
+      "Diagnóstico imediato de obstrução",
+      "Diagnóstico de Gilbert sem exames adicionais",
+      "Somente repetir peso"
+    ],
+    "answer": 0,
+    "explanation": "Fracionar orienta mecanismos distintos e protege de conclusão prematura.",
+    "reference": {
+      "title": "American College of Gastroenterology — Evaluation of Abnormal Liver Chemistries",
+      "url": "https://gi.org/guideline/evaluation-of-abnormal-liver-chemistries/"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "hiperbilirrubinemia-isolada-no-adulto:f001",
+      "question": "Elevação de predomínio indireto confirma Gilbert?",
+      "answer": "Não. Considere hemólise e outras causas conforme a apresentação."
+    },
+    {
+      "id": "hiperbilirrubinemia-isolada-no-adulto:f002",
+      "question": "O que caracteriza elevação isolada neste contexto?",
+      "answer": "Bilirrubina elevada sem alterações concomitantes nas outras provas usadas para caracterizar o padrão hepático."
+    }
+  ],
+  "questions": [
+    {
+      "id": "hiperbilirrubinemia-isolada-no-adulto:q001",
+      "stem": "Um adulto sem febre ou dor abdominal apresenta bilirrubina discretamente elevada em exames de rotina. A elevação é predominantemente indireta. Transaminases e fosfatase alcalina estão normais; não há anemia nem indícios laboratoriais de hemólise. Episódios parecidos já ocorreram com normalização posterior.\n\nQual é uma interpretação apropriada?",
+      "options": [
+        "O padrão é compatível com Gilbert, desde que novas alterações levem a reavaliação",
+        "Predomínio direto confirma obstrução, como neste caso",
+        "Ausência de anemia prova hemólise grave",
+        "O padrão confirma insuficiência hepática aguda independentemente dos demais achados"
+      ],
+      "answer": 0,
+      "explanation": "Elevação isolada, discreta e intermitente de bilirrubina indireta sem hemólise sustenta Gilbert como hipótese compatível, se a evolução continuar típica.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Um adulto sem febre ou dor abdominal apresenta bilirrubina discretamente elevada em exames de rotina. A elevação é predominantemente indireta. Transaminases e fosfatase alcalina estão normais; não há anemia nem indícios laboratoriais de hemólise. Episódios parecidos já ocorreram com normalização posterior.\n\nQual é uma interpretação apropriada?",
+        "options": [
+          "O padrão é compatível com Gilbert, desde que novas alterações levem a reavaliação",
+          "Predomínio direto confirma obstrução, como neste caso",
+          "Ausência de anemia prova hemólise grave",
+          "O padrão confirma insuficiência hepática aguda independentemente dos demais achados"
+        ],
+        "answer": 0,
+        "why": [
+          "Elevação isolada, discreta e intermitente de bilirrubina indireta sem hemólise sustenta Gilbert como hipótese compatível, se a evolução continuar típica.",
+          "O enunciado descreve predomínio indireto, não direto; e mesmo um padrão direto precisaria de investigação contextual, sem confirmação automática de obstrução.",
+          "A avaliação não mostrou sinais laboratoriais de hemólise, e a ausência de anemia não serve como prova de hemólise importante.",
+          "Bilirrubina isolada não estabelece insuficiência hepática aguda, cuja avaliação integra disfunção, exame clínico e outros parâmetros além de bilirrubina."
+        ],
+        "key": "Veja a fração e os demais exames antes de rotular a icterícia.",
+        "ref": "American College of Gastroenterology — Evaluation of Abnormal Liver Chemistries",
+        "url": "https://gi.org/guideline/evaluation-of-abnormal-liver-chemistries/",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese própria com leitura textual dirigida do acervo e confronto com referências oficiais. Nenhum enunciado ou imagem do acervo foi importado.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "American College of Gastroenterology — Evaluation of Abnormal Liver Chemistries",
+        "url": "https://gi.org/guideline/evaluation-of-abnormal-liver-chemistries/",
+        "scope": "Fracionamento da bilirrubina e investigação de elevação isolada."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Estratégia MED — Introdução à Hepatologia e Icterícia Não Obstrutiva, livro digital",
+        "url": "https://drive.google.com/file/d/1rCHdrUKuu-hmh1HSHSK0MwWVhRDfTOgG/view",
+        "scope": "Leitura dirigida à bilirrubina indireta no adulto e aos mecanismos de hemólise e conjugação; icterícia neonatal não incluída. Arquivo no grupo “1. Introdução à Hepatologia e Icterícia Não Obstrutiva” da coleção “Hepatologia - Extensivo”; não equivale à leitura integral da pasta.",
+        "driveFileId": "1rCHdrUKuu-hmh1HSHSK0MwWVhRDfTOgG",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}

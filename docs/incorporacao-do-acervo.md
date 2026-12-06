@@ -1,5 +1,5 @@
-Warning: truncated output (original token count: 18579)
-Total output lines: 340
+Warning: truncated output (original token count: 19169)
+Total output lines: 352
 
 # Incorporação do conteúdo do Drive
 
@@ -157,15 +157,7 @@ A edição passa a 145 capítulos. As leituras abaixo são dirigidas, não abran
 | Área | Capítulo | Fonte do Drive | Escopo da leitura |
 |---|---|---|---|
 | Urgência e Emergência | `hemorragia-digestiva-baixa` | [Estratégia MED — Hemorragia Digestiva Baixa, resumo](https://drive.google.com/file/d/11RtO1RyIEbIUGsxjhAmhvLFK0KaQiXkT/view) | Leitura dirigida à apresentação, repercussão hemodinâmica e investigação; a sequência de exames foi confrontada com a diretriz. Arquivo no grupo “03. Hemorragia Digestiva Baixa” da coleção “Gastroenterologia - Extensivo”; não equivale à leitura integral da pasta. |
-| Clínica Médica | `dispepsia-na-pratica` | [Élio Castro — Gastrites, gastroparesia e dispepsia funcional, resumo](https://drive.google.com/file/d/1gFcNvVkqMDgqVlEtX4OmoG5FKB3IqcpY/view) | Leitura d…2579 tokens truncated…to-colorretal-na-aps` | [Estratégia MED — Polipose Intestinal e Câncer Colorretal, resumo](https://drive.google.com/file/d/19vc0kg12hNvlbjs6RCHiU0BpIDWRUUQW/view) | Leitura dirigida à relação adenoma-câncer, rastreamento e distinção de síndromes hereditárias; a orientação brasileira foi atualizada com a nota de 2026. Arquivo no grupo “13. Polipose Intestinal e Câncer Colorretal” da coleção “Gastroenterologia - Extensivo”; não equivale à leitura integral da pasta. |
-| Clínica Médica | `hiperprolactinemia` | [Estratégia MED — Hiperprolactinemia, resumo](https://drive.google.com/file/d/15fDC7hQam37CNJGZwuaFZc1hVMJzKmzn/view) | Leitura dirigida à apresentação, macroprolactina e avaliação das causas de elevação. Arquivo no grupo “26. Hipófise - Hiperprolactinemia” da coleção “Endocrinologia-extensivo”; não equivale à leitura integral da pasta. |
-| Pediatria | `brue-no-lactente` | [Estratégia MED — BRUE e síndrome da morte súbita do lactente, resumo](https://drive.google.com/file/d/18HOUAE9EOslR5Abd3LO4ghvxMNzy6LY5/view) | Leitura dirigida à definição, estratificação e conduta no menor risco; sem transpor regra de internação universal para outros casos. Arquivo no grupo “2. BRUE SMSL (Brief Resolved Unexplained Events Síndrome da Morte Súbita do Lactente)” da coleção “Pediatria - Extensivo”; não equivale à leitura integral da pasta. |
-| Pediatria | `coqueluche-na-infancia` | [Estratégia MED — Coqueluche, resumo](https://drive.google.com/file/d/1nQpZ3pvDC289SdDo8qy2t8F3QVFcGSR1/view) | Leitura dirigida aos padrões de tosse e apresentações infantis, incluindo reconhecimento clínico de gravidade. Arquivo no grupo “36. Coqueluche” da coleção “Pediatria - Extensivo”; não equivale à leitura integral da pasta. |
-| Pediatria | `vasculite-por-iga-na-infancia` | [Andrea Makssoudian — Púrpura de Henoch–Schönlein, resumo](https://drive.google.com/file/d/10cfPb8Rxi107IMZFBKppzWzzTfep2NyM/view) | Leitura das seções de manifestações cutâneas, articulares, abdominais e renais; seguimento comparado com IPNA. Arquivo no grupo “30. Púrpura de Hennoch Schonlein-Vasculite por IGA” da coleção “Pediatria - Extensivo”; não equivale à leitura integral da pasta. |
-
-## Lote de ambulatório e urgências: cinco capítulos
-
-A edição passa a 170 capítulos. As leituras abaixo são dirigidas, não abrangem as questões, ilustrações ou o conjunto completo de arquivos dos grupos. Condutas ou gabaritos dos capítulos já revisados não foram alterados.
+| Clínica Médica | `dispepsia-na-pratica` | [Élio Castro — Gastrites, gastroparesia e dispepsia funcional, resumo](https://drive.google.com/file/d/1gFcNvVkqMDgqVlEtX4OmoG5FKB3IqcpY/view) | Leitura d…3169 tokens truncated… passa a 170 capítulos. As leituras abaixo são dirigidas, não abrangem as questões, ilustrações ou o conjunto completo de arquivos dos grupos. Condutas ou gabaritos dos capítulos já revisados não foram alterados.
 
 | Área | Capítulo | Fonte do Drive | Escopo da leitura |
 |---|---|---|---|
@@ -294,3 +286,15 @@ A edição passa a 220 capítulos. As leituras abaixo são dirigidas, não abran
 | Pediatria | `teste-do-coracaozinho-triagem` | Sem leitura textual: Pediatria - Extensivo: 32. Cardiopatias Congênitas | A apostila candidata não foi adotada como referência. Síntese elaborada com a orientação oficial do SUS, sem contar leitura do grupo. |
 | Medicina Preventiva e APS | `genograma-e-ecomapa-na-aps` | [Estratégia MED — Medicina de Família e Comunidade, apostila](https://drive.google.com/file/d/12oL3kvbCVs28jw1R06RQo5BzN4JzEo9j/view) | Leitura dirigida às ferramentas de abordagem familiar. Arquivo no grupo “16 - Medicina de Família e Comunidade” da coleção “Medicina Preventiva”; não equivale à leitura integral da pasta. |
 | Medicina Preventiva e APS | `razao-de-dependencia-demografica` | [Estratégia MED — Indicadores demográficos e transição demográfica, apostila](https://drive.google.com/file/d/1T6ILB3x9ysFnCuHYXnocw0FTYR3V8AW_/view) | Leitura dirigida à composição etária e aos indicadores demográficos. Arquivo no grupo “3 - Medidas de Saúde Coletiva - Parte III Indicadores demográficos + Transição demográfica-epidemiológica” da coleção “Medicina Preventiva”; não equivale à leitura integral da pasta. |
+
+## Lote de hepatologia, gastroenterologia e neurologia: cinco capítulos
+
+A edição passa a 225 capítulos. As leituras abaixo são dirigidas, não abrangem as questões, ilustrações ou o conjunto completo de arquivos dos grupos. Condutas ou gabaritos dos capítulos já revisados não foram alterados.
+
+| Área | Capítulo | Fonte do Drive | Escopo da leitura |
+|---|---|---|---|
+| Clínica Médica | `hiperbilirrubinemia-isolada-no-adulto` | [Estratégia MED — Introdução à Hepatologia e Icterícia Não Obstrutiva, livro digital](https://drive.google.com/file/d/1rCHdrUKuu-hmh1HSHSK0MwWVhRDfTOgG/view) | Leitura dirigida à bilirrubina indireta no adulto e aos mecanismos de hemólise e conjugação; icterícia neonatal não incluída. Arquivo no grupo “1. Introdução à Hepatologia e Icterícia Não Obstrutiva” da coleção “Hepatologia - Extensivo”; não equivale à leitura integral da pasta. |
+| Clínica Médica | `esteatose-metabolica-estratificacao-de-fibrose` | Sem leitura textual: Hepatologia - Extensivo: 4. Outras Hepatopatias | A apostila candidata não forneceu trecho utilizável nesta rodada. Capítulo baseado nas fontes oficiais, sem atribuir leitura ao grupo. |
+| Clínica Médica | `hepatite-autoimune-suspeita-no-adulto` | Sem leitura textual: Hepatologia - Extensivo: 3. Hepatopatias Autoimunes | Os materiais candidatos do grupo não foram adotados como referência. Síntese própria do PCDT, sem atribuir leitura ao grupo. |
+| Clínica Médica | `disfagia-progressiva-e-cancer-de-esofago` | [Estratégia MED — Neoplasias do Estômago e do Esôfago, livro digital](https://drive.google.com/file/d/1b7Cwwwno46U86BgkwfDQuqy_REpygKLK/view) | Leitura dirigida ao reconhecimento da disfagia mecânica e à avaliação endoscópica, sem abranger neoplasias gástricas. Arquivo no grupo “14. Neoplasias de Estômago e Esôfago” da coleção “Gastroenterologia - Extensivo”; não equivale à leitura integral da pasta. |
+| Clínica Médica | `migranea-episodica-no-adulto` | [Estratégia MED — Cefaleias, livro digital](https://drive.google.com/file/d/1nhU6xhpJPVaUUoSqYP_-xxw3YJO3UTx1/view) | Leitura dirigida a padrões de migrânea, sem substituir o capítulo de sinais de alarme. Arquivo no grupo “3. Cefaleias” da coleção “Neurologia-Extensivo”; não equivale à leitura integral da pasta. |
