@@ -1,0 +1,138 @@
+{
+  "schemaVersion": 1,
+  "id": "hipoglicemia-em-adulto-sem-diabetes",
+  "legacyIndex": null,
+  "area": "Clínica Médica",
+  "specialty": "Endocrinologia",
+  "title": "Hipoglicemia em adulto sem diabetes",
+  "subtitle": "Tríade de Whipple e investigação orientada pelo contexto",
+  "summary": [
+    [
+      "Sintoma isolado não comprova hipoglicemia",
+      "Tremor, sudorese e palpitação são inespecíficos. A tríade de Whipple une sintomas compatíveis, glicose plasmática baixa durante o episódio por método confiável e melhora após sua correção. Na alteração importante da consciência, avalie e trate a possível emergência sem atrasar a correção só para obter exames."
+    ],
+    [
+      "O contexto pode explicar o episódio",
+      "Revise medicamentos, álcool, nutrição, doença crítica, comprometimento de órgãos, contexto pós-bariátrico e suspeita de deficiência hormonal. Uma glicemia baixa fora dos sintomas ou uma medição isolada por sensor pode exigir confirmação e não basta para atribuir todos os sintomas à hipoglicemia."
+    ],
+    [
+      "Se a causa não é evidente, planeje coleta orientada",
+      "Uma amostra obtida durante hipoglicemia documentada, se possível sem atrasar a estabilização, pode incluir glicose, insulina, peptídeo C, proinsulina, beta-hidroxibutirato e pesquisa de secretagogos. A seleção e interpretação são especializadas. Evite solicitar exames de localização antes de demonstrar o mecanismo."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Sintoma isolado não comprova hipoglicemia",
+      "html": "<p>Tremor, sudorese e palpitação são inespecíficos. A tríade de Whipple une sintomas compatíveis, glicose plasmática baixa durante o episódio por método confiável e melhora após sua correção. Na alteração importante da consciência, avalie e trate a possível emergência sem atrasar a correção só para obter exames.</p>"
+    },
+    {
+      "title": "O contexto pode explicar o episódio",
+      "html": "<p>Revise medicamentos, álcool, nutrição, doença crítica, comprometimento de órgãos, contexto pós-bariátrico e suspeita de deficiência hormonal. Uma glicemia baixa fora dos sintomas ou uma medição isolada por sensor pode exigir confirmação e não basta para atribuir todos os sintomas à hipoglicemia.</p>"
+    },
+    {
+      "title": "Se a causa não é evidente, planeje coleta orientada",
+      "html": "<p>Uma amostra obtida durante hipoglicemia documentada, se possível sem atrasar a estabilização, pode incluir glicose, insulina, peptídeo C, proinsulina, beta-hidroxibutirato e pesquisa de secretagogos. A seleção e interpretação são especializadas. Evite solicitar exames de localização antes de demonstrar o mecanismo.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "Endocrine Society — Evaluation and Management of Adult Hypoglycemic Disorders",
+      "url": "https://academic.oup.com/jcem/article/94/3/709/2596247"
+    },
+    {
+      "title": "Estratégia MED — Hipoglicemia no paciente não diabético, livro digital",
+      "url": "https://drive.google.com/file/d/1zkE6ghRAOQS9n-rxpjColXX6MIBZVpCg/view"
+    }
+  ],
+  "case": {
+    "title": "Sintomas sem confirmação plasmática",
+    "presentation": "Paciente sem diabetes relata tremor intermitente; o sensor mostra um valor baixo, mas não houve confirmação no laboratório durante sintomas.",
+    "question": "Qual passo evita investigação prematura de insulinoma?",
+    "options": [
+      "Buscar documentação da tríade e revisar causas clínicas",
+      "Solicitar imagem pancreática de rotina",
+      "Diagnosticar insulinoma pelo sensor",
+      "Concluir que todo tremor é hipoglicemia"
+    ],
+    "answer": 0,
+    "explanation": "O relato e o sensor isolado não substituem confirmação da tríade no contexto adequado.",
+    "reference": {
+      "title": "Endocrine Society — Evaluation and Management of Adult Hypoglycemic Disorders",
+      "url": "https://academic.oup.com/jcem/article/94/3/709/2596247"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "hipoglicemia-em-adulto-sem-diabetes:f001",
+      "question": "Quais são os elementos da tríade de Whipple?",
+      "answer": "Sintomas compatíveis, glicose plasmática baixa durante o episódio e melhora após a correção."
+    },
+    {
+      "id": "hipoglicemia-em-adulto-sem-diabetes:f002",
+      "question": "Quando pensar em exame de localização pancreática?",
+      "answer": "Depois de documentar evidência bioquímica que sustente mecanismo compatível, em avaliação especializada."
+    }
+  ],
+  "questions": [
+    {
+      "id": "hipoglicemia-em-adulto-sem-diabetes:q001",
+      "stem": "Um homem de 43 anos sem diabetes tem episódios de sudorese e tremor. Em um episódio anterior, um sensor pessoal marcou glicose baixa, mas não houve amostra plasmática durante os sintomas e ele não sabe se houve melhora após ingestão. Na avaliação presente está estável e sem sintomas.\n\nQual é a melhor abordagem antes de procurar insulinoma por imagem?",
+      "options": [
+        "Documentar a tríade de Whipple e revisar possíveis causas clínicas",
+        "Concluir hiperinsulinismo endógeno apenas pelo sensor pessoal",
+        "Pedir imagem pancreática como primeiro teste confirmatório",
+        "Considerar qualquer tremor como hipoglicemia verdadeira, independentemente da glicose"
+      ],
+      "answer": 0,
+      "explanation": "A tríade relaciona sintomas à glicose plasmática baixa e à melhora após correção; o contexto ajuda a dirigir a investigação posterior.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Um homem de 43 anos sem diabetes tem episódios de sudorese e tremor. Em um episódio anterior, um sensor pessoal marcou glicose baixa, mas não houve amostra plasmática durante os sintomas e ele não sabe se houve melhora após ingestão. Na avaliação presente está estável e sem sintomas.\n\nQual é a melhor abordagem antes de procurar insulinoma por imagem?",
+        "options": [
+          "Documentar a tríade de Whipple e revisar possíveis causas clínicas",
+          "Concluir hiperinsulinismo endógeno apenas pelo sensor pessoal",
+          "Pedir imagem pancreática como primeiro teste confirmatório",
+          "Considerar qualquer tremor como hipoglicemia verdadeira, independentemente da glicose"
+        ],
+        "answer": 0,
+        "why": [
+          "A tríade relaciona sintomas à glicose plasmática baixa e à melhora após correção; o contexto ajuda a dirigir a investigação posterior.",
+          "Sensores podem gerar leituras que precisam de confirmação, e uma medida isolada não diferencia hiperinsulinismo endógeno de outros mecanismos possíveis.",
+          "A imagem é etapa de localização quando indicada, não confirmação inicial do mecanismo da hipoglicemia em uma pessoa sem diabetes conhecido.",
+          "Tremor pode ter várias causas e não estabelece hipoglicemia sem a correlação temporal e bioquímica exigida para a investigação específica."
+        ],
+        "key": "Comprove o evento antes de buscar uma lesão que o explique.",
+        "ref": "Endocrine Society — Evaluation and Management of Adult Hypoglycemic Disorders",
+        "url": "https://academic.oup.com/jcem/article/94/3/709/2596247",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese própria com leitura textual dirigida do acervo e confronto com referências oficiais. Nenhum enunciado ou imagem do acervo foi importado.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "Endocrine Society — Evaluation and Management of Adult Hypoglycemic Disorders",
+        "url": "https://academic.oup.com/jcem/article/94/3/709/2596247",
+        "scope": "Documentação da tríade, causas clínicas e coleta de amostra crítica."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Estratégia MED — Hipoglicemia no paciente não diabético, livro digital",
+        "url": "https://drive.google.com/file/d/1zkE6ghRAOQS9n-rxpjColXX6MIBZVpCg/view",
+        "scope": "Leitura dirigida à tríade de Whipple e à distinção inicial entre pessoa clinicamente enferma e aparentemente saudável. Arquivo no grupo “28. Hipoglicemia no Paciente não Diabético” da coleção “Endocrinologia-extensivo”; não equivale à leitura integral da pasta.",
+        "driveFileId": "1zkE6ghRAOQS9n-rxpjColXX6MIBZVpCg",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}

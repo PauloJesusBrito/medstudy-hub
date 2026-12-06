@@ -1,0 +1,138 @@
+{
+  "schemaVersion": 1,
+  "id": "tireotoxicose-graves-e-tireoidite",
+  "legacyIndex": null,
+  "area": "Clínica Médica",
+  "specialty": "Endocrinologia",
+  "title": "Tireotoxicose: Graves e tireoidite",
+  "subtitle": "Reconhecer excesso hormonal e diferenciar produção de liberação",
+  "summary": [
+    [
+      "Tireotoxicose descreve efeito hormonal, não sua origem",
+      "Na forma manifesta primária, TSH suprimido com T4 livre ou T3 elevado sustenta o quadro no contexto clínico apropriado. Produção aumentada, liberação por destruição e fonte exógena são mecanismos diferentes. Antes de fechar diagnóstico, avalie medicamentos, suplementos, interferentes e apresentações especiais."
+    ],
+    [
+      "TRAb ajuda a caracterizar doença de Graves",
+      "Bócio difuso e manifestações orbitárias aumentam a suspeita, mas nem sempre estão presentes. TRAb positivo apoia Graves. Quando negativo e a etiologia permanece incerta, avaliação especializada pode indicar imagem funcional conforme contexto; não se aplica automaticamente a gestação ou lactação."
+    ],
+    [
+      "O mecanismo muda o efeito esperado do tratamento",
+      "Antitireoidianos reduzem síntese, mas não corrigem liberação transitória de hormônio de uma tireoidite destrutiva. Queixas adrenérgicas podem exigir controle individualizado. Febre, alteração de consciência, insuficiência cardíaca ou arritmia importante pedem avaliação de urgência, não aguardar confirmação etiológica ambulatorial."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Tireotoxicose descreve efeito hormonal, não sua origem",
+      "html": "<p>Na forma manifesta primária, TSH suprimido com T4 livre ou T3 elevado sustenta o quadro no contexto clínico apropriado. Produção aumentada, liberação por destruição e fonte exógena são mecanismos diferentes. Antes de fechar diagnóstico, avalie medicamentos, suplementos, interferentes e apresentações especiais.</p>"
+    },
+    {
+      "title": "TRAb ajuda a caracterizar doença de Graves",
+      "html": "<p>Bócio difuso e manifestações orbitárias aumentam a suspeita, mas nem sempre estão presentes. TRAb positivo apoia Graves. Quando negativo e a etiologia permanece incerta, avaliação especializada pode indicar imagem funcional conforme contexto; não se aplica automaticamente a gestação ou lactação.</p>"
+    },
+    {
+      "title": "O mecanismo muda o efeito esperado do tratamento",
+      "html": "<p>Antitireoidianos reduzem síntese, mas não corrigem liberação transitória de hormônio de uma tireoidite destrutiva. Queixas adrenérgicas podem exigir controle individualizado. Febre, alteração de consciência, insuficiência cardíaca ou arritmia importante pedem avaliação de urgência, não aguardar confirmação etiológica ambulatorial.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "NICE — Thyroid disease: assessment and management, NG145",
+      "url": "https://www.nice.org.uk/guidance/ng145/chapter/Recommendations"
+    },
+    {
+      "title": "Estratégia MED — Tireotoxicose, livro digital",
+      "url": "https://drive.google.com/file/d/13Un5hykUcP2ibPcDi8qRdIwYjcb8FzQt/view"
+    }
+  ],
+  "case": {
+    "title": "Excesso hormonal após dor cervical",
+    "presentation": "Pessoa com taquicardia e tireotoxicose bioquímica apresenta dor na região tireoidiana após quadro viral.",
+    "question": "Qual mecanismo deve entrar no diferencial?",
+    "options": [
+      "Liberação por inflamação destrutiva",
+      "Produção aumentada obrigatória em todo caso",
+      "Deficiência de T4",
+      "Adenoma hipofisário típico sem investigação"
+    ],
+    "answer": 0,
+    "explanation": "Tireoidite dolorosa pode provocar tireotoxicose transitória sem hiperprodução.",
+    "reference": {
+      "title": "NICE — Thyroid disease: assessment and management, NG145",
+      "url": "https://www.nice.org.uk/guidance/ng145/chapter/Recommendations"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "tireotoxicose-graves-e-tireoidite:f001",
+      "question": "Tireotoxicose implica hiperprodução pela tireoide?",
+      "answer": "Não. Também pode ocorrer por liberação destrutiva ou fonte exógena."
+    },
+    {
+      "id": "tireotoxicose-graves-e-tireoidite:f002",
+      "question": "Qual anticorpo pode apoiar diagnóstico de Graves?",
+      "answer": "Anticorpos contra o receptor de TSH, ou TRAb."
+    }
+  ],
+  "questions": [
+    {
+      "id": "tireotoxicose-graves-e-tireoidite:q001",
+      "stem": "Uma mulher de 27 anos, não gestante, apresenta tremor, intolerância ao calor, palpitações e perda ponderal. Os exames mostram TSH suprimido, T4 livre elevado e TRAb positivo. Há bócio difuso indolor. Não faz uso de hormônio tireoidiano nem de suplementos que interfiram nos exames.\n\nQual mecanismo explica melhor o quadro?",
+      "options": [
+        "Destruição folicular transitória como mecanismo obrigatório",
+        "Estímulo autoimune do receptor de TSH, com aumento da síntese hormonal",
+        "Falência completa da tireoide, com baixa produção hormonal",
+        "Excesso de TSH hipofisário como explicação mais provável para a dosagem suprimida"
+      ],
+      "answer": 1,
+      "explanation": "TRAb positivo nesse contexto apoia doença de Graves por estímulo do receptor de TSH, com aumento da síntese e da secreção hormonal.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Uma mulher de 27 anos, não gestante, apresenta tremor, intolerância ao calor, palpitações e perda ponderal. Os exames mostram TSH suprimido, T4 livre elevado e TRAb positivo. Há bócio difuso indolor. Não faz uso de hormônio tireoidiano nem de suplementos que interfiram nos exames.\n\nQual mecanismo explica melhor o quadro?",
+        "options": [
+          "Destruição folicular transitória como mecanismo obrigatório",
+          "Estímulo autoimune do receptor de TSH, com aumento da síntese hormonal",
+          "Falência completa da tireoide, com baixa produção hormonal",
+          "Excesso de TSH hipofisário como explicação mais provável para a dosagem suprimida"
+        ],
+        "answer": 1,
+        "why": [
+          "Tireoidite destrutiva pode elevar hormônios, mas não é mecanismo obrigatório e é menos compatível com o conjunto de TRAb positivo e bócio difuso indolor.",
+          "TRAb positivo nesse contexto apoia doença de Graves por estímulo do receptor de TSH, com aumento da síntese e da secreção hormonal.",
+          "Falência primária causaria redução do hormônio circulante, usualmente com aumento compensatório do TSH, em direção oposta ao padrão desta vinheta.",
+          "Produção inapropriada de TSH exigiria um padrão diferente, com TSH não suprimido frente à elevação dos hormônios em avaliação especializada."
+        ],
+        "key": "Determine a causa antes de assumir que toda tireotoxicose responde ao bloqueio da síntese.",
+        "ref": "NICE — Thyroid disease: assessment and management, NG145",
+        "url": "https://www.nice.org.uk/guidance/ng145/chapter/Recommendations",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese própria com leitura textual dirigida do acervo e confronto com referências oficiais. Nenhum enunciado ou imagem do acervo foi importado.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "NICE — Thyroid disease: assessment and management, NG145",
+        "url": "https://www.nice.org.uk/guidance/ng145/chapter/Recommendations",
+        "scope": "Confirmação bioquímica e investigação etiológica em adultos, com TRAb e avaliação complementar quando indicada."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Estratégia MED — Tireotoxicose, livro digital",
+        "url": "https://drive.google.com/file/d/13Un5hykUcP2ibPcDi8qRdIwYjcb8FzQt/view",
+        "scope": "Leitura dirigida a mecanismos, doença de Graves e tireoidites; sem pretender incorporar gestação ou crise tireotóxica. Arquivo no grupo “09. Tireoide - Tireotoxicose Diagnóstico, Etiologia, Tratamento, Tireotoxicose na Gestação e Crise Tireotóxica 2” da coleção “Endocrinologia-extensivo”; não equivale à leitura integral da pasta.",
+        "driveFileId": "13Un5hykUcP2ibPcDi8qRdIwYjcb8FzQt",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}

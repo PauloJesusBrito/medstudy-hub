@@ -1,0 +1,138 @@
+{
+  "schemaVersion": 1,
+  "id": "mortalidade-infantil-e-componentes",
+  "legacyIndex": null,
+  "area": "Medicina Preventiva e APS",
+  "specialty": "Epidemiologia",
+  "title": "Mortalidade infantil e seus componentes",
+  "subtitle": "Cálculo, faixa etária e cuidados ao comparar territórios",
+  "summary": [
+    [
+      "O denominador é o número de nascidos vivos",
+      "No cálculo direto, divida os óbitos de residentes menores de um ano pelo número de nascidos vivos das mães residentes na mesma área e período, e multiplique por mil. Use bases compatíveis e método oficial quando houver correção por sub-registro. Óbitos fetais não entram nesse numerador."
+    ],
+    [
+      "A idade no óbito separa os componentes",
+      "Neonatal precoce abrange zero a seis dias completos, neonatal tardio sete a 27 dias completos e pós-neonatal 28 dias até antes de um ano. Cada componente usa nascidos vivos no denominador e tem um numerador restrito à respectiva idade no óbito."
+    ],
+    [
+      "Compare com atenção à qualidade dos registros",
+      "Poucos nascimentos ou óbitos podem produzir grande oscilação entre anos. Sub-registro, fluxo entre municípios e uso do local de ocorrência podem distorcer comparações. Examine tendências e contexto e evite atribuir uma mudança à qualidade de um serviço isolado sem investigação."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "O denominador é o número de nascidos vivos",
+      "html": "<p>No cálculo direto, divida os óbitos de residentes menores de um ano pelo número de nascidos vivos das mães residentes na mesma área e período, e multiplique por mil. Use bases compatíveis e método oficial quando houver correção por sub-registro. Óbitos fetais não entram nesse numerador.</p>"
+    },
+    {
+      "title": "A idade no óbito separa os componentes",
+      "html": "<p>Neonatal precoce abrange zero a seis dias completos, neonatal tardio sete a 27 dias completos e pós-neonatal 28 dias até antes de um ano. Cada componente usa nascidos vivos no denominador e tem um numerador restrito à respectiva idade no óbito.</p>"
+    },
+    {
+      "title": "Compare com atenção à qualidade dos registros",
+      "html": "<p>Poucos nascimentos ou óbitos podem produzir grande oscilação entre anos. Sub-registro, fluxo entre municípios e uso do local de ocorrência podem distorcer comparações. Examine tendências e contexto e evite atribuir uma mudança à qualidade de um serviço isolado sem investigação.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "Ministério da Saúde — Boletim Epidemiológico, vol. 53, nº 46",
+      "url": "https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/boletins/epidemiologicos/edicoes/2022/boletim-epidemiologico-vol-53-no46/%40%40download/file#page=27"
+    },
+    {
+      "title": "Estratégia MED — Medidas de Saúde Coletiva: Indicadores de Mortalidade, apostila",
+      "url": "https://drive.google.com/file/d/1lfZAoB7hQ49CvjAgbq5Hb0ShPHA1Be_D/view"
+    }
+  ],
+  "case": {
+    "title": "Oito óbitos e 800 nascidos vivos",
+    "presentation": "Os registros de um município mostram oito óbitos antes de um ano e 800 nascidos vivos, com unidades comparáveis.",
+    "question": "Qual é a TMI direta por mil nascidos vivos?",
+    "options": [
+      "10 por mil",
+      "1 por mil",
+      "0,1 por mil",
+      "100 por mil"
+    ],
+    "answer": 0,
+    "explanation": "Oito dividido por 800 e multiplicado por mil resulta em dez.",
+    "reference": {
+      "title": "Ministério da Saúde — Boletim Epidemiológico, vol. 53, nº 46",
+      "url": "https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/boletins/epidemiologicos/edicoes/2022/boletim-epidemiologico-vol-53-no46/%40%40download/file#page=27"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "mortalidade-infantil-e-componentes:f001",
+      "question": "Um óbito aos 20 dias pertence a qual componente?",
+      "answer": "Neonatal tardio."
+    },
+    {
+      "id": "mortalidade-infantil-e-componentes:f002",
+      "question": "Qual denominador usar no cálculo direto da TMI?",
+      "answer": "Nascidos vivos de mães residentes na mesma área e período."
+    }
+  ],
+  "questions": [
+    {
+      "id": "mortalidade-infantil-e-componentes:q001",
+      "stem": "Uma equipe de vigilância registrou 1.250 nascidos vivos de mães residentes num município e 15 óbitos de crianças residentes menores de um ano no mesmo período. Nove óbitos ocorreram nos primeiros 27 dias completos, e os números são adequados ao cálculo direto, sem ajuste.\n\nQuais são as taxas infantil e pós-neonatal, respectivamente, por mil nascidos vivos?",
+      "options": [
+        "12 e 4,8",
+        "7,2 e 12",
+        "1,2 e 0,48",
+        "15 e 6"
+      ],
+      "answer": 0,
+      "explanation": "Quinze dividido por 1.250 vezes mil é 12; subtraindo nove óbitos neonatais, seis dividido por 1.250 vezes mil é 4,8.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Uma equipe de vigilância registrou 1.250 nascidos vivos de mães residentes num município e 15 óbitos de crianças residentes menores de um ano no mesmo período. Nove óbitos ocorreram nos primeiros 27 dias completos, e os números são adequados ao cálculo direto, sem ajuste.\n\nQuais são as taxas infantil e pós-neonatal, respectivamente, por mil nascidos vivos?",
+        "options": [
+          "12 e 4,8",
+          "7,2 e 12",
+          "1,2 e 0,48",
+          "15 e 6"
+        ],
+        "answer": 0,
+        "why": [
+          "Quinze dividido por 1.250 vezes mil é 12; subtraindo nove óbitos neonatais, seis dividido por 1.250 vezes mil é 4,8.",
+          "Sete vírgula dois é a taxa neonatal; doze é a taxa infantil total e não deve ser apresentada como taxa pós-neonatal.",
+          "Esses números correspondem à divisão expressa em porcentagem, mas a pergunta pede o resultado para cada mil nascidos vivos.",
+          "Quinze e seis são os números absolutos de óbitos, não as taxas; é necessário dividir por nascidos vivos e multiplicar por mil."
+        ],
+        "key": "O componente pós-neonatal muda o numerador, mas não o denominador.",
+        "ref": "Ministério da Saúde — Boletim Epidemiológico, vol. 53, nº 46",
+        "url": "https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/boletins/epidemiologicos/edicoes/2022/boletim-epidemiologico-vol-53-no46/%40%40download/file#page=27",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese própria com leitura textual dirigida do acervo e confronto com referências oficiais. Nenhum enunciado ou imagem do acervo foi importado.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "Ministério da Saúde — Boletim Epidemiológico, vol. 53, nº 46",
+        "url": "https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/boletins/epidemiologicos/edicoes/2022/boletim-epidemiologico-vol-53-no46/%40%40download/file#page=27",
+        "scope": "Definição, cálculo direto e uso de SIM e Sinasc em análise de mortalidade infantil."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Estratégia MED — Medidas de Saúde Coletiva: Indicadores de Mortalidade, apostila",
+        "url": "https://drive.google.com/file/d/1lfZAoB7hQ49CvjAgbq5Hb0ShPHA1Be_D/view",
+        "scope": "Leitura dirigida à mortalidade infantil e à distinção dos componentes neonatal e pós-neonatal. Arquivo no grupo “2 - Medidas de Saúde Coletiva - Parte II Indicadores de Mortalidade” da coleção “Medicina Preventiva”; não equivale à leitura integral da pasta.",
+        "driveFileId": "1lfZAoB7hQ49CvjAgbq5Hb0ShPHA1Be_D",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}

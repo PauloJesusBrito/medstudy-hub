@@ -1,0 +1,138 @@
+{
+  "schemaVersion": 1,
+  "id": "obesidade-no-adulto-avaliacao-inicial",
+  "legacyIndex": null,
+  "area": "Clínica Médica",
+  "specialty": "Endocrinologia",
+  "title": "Obesidade no adulto: avaliação inicial",
+  "subtitle": "Risco clínico, metas pactuadas e cuidado longitudinal",
+  "summary": [
+    [
+      "O IMC orienta a classificação inicial, não resume a saúde",
+      "Para a maioria dos adultos, IMC a partir de 30 kg/m² indica obesidade na classificação usual. Interprete o resultado junto de história, composição corporal quando relevante, distribuição de gordura e presença de complicações. Circunferência abdominal pode acrescentar informação de risco, sem substituir a avaliação clínica."
+    ],
+    [
+      "Identifique o que mais afeta a pessoa e o que dificulta o cuidado",
+      "Avalie peso ao longo do tempo, pressão, fatores de risco metabólico, sintomas de apneia, limitações funcionais, saúde mental, tratamentos prévios e medicamentos relevantes. Pergunte sobre alimentação, sono, atividade e condições de vida sem estigmatizar. Priorize intervenções possíveis no contexto da pessoa."
+    ],
+    [
+      "Planeje seguimento, não uma orientação única",
+      "Combine metas realistas e mensuráveis que incluam saúde e função, não só balança. Apoio nutricional, atividade adaptada e intervenções comportamentais podem se complementar. Indicação de terapias adicionais ou encaminhamento depende de complicações, elegibilidade, preferências e protocolo local."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "O IMC orienta a classificação inicial, não resume a saúde",
+      "html": "<p>Para a maioria dos adultos, IMC a partir de 30 kg/m² indica obesidade na classificação usual. Interprete o resultado junto de história, composição corporal quando relevante, distribuição de gordura e presença de complicações. Circunferência abdominal pode acrescentar informação de risco, sem substituir a avaliação clínica.</p>"
+    },
+    {
+      "title": "Identifique o que mais afeta a pessoa e o que dificulta o cuidado",
+      "html": "<p>Avalie peso ao longo do tempo, pressão, fatores de risco metabólico, sintomas de apneia, limitações funcionais, saúde mental, tratamentos prévios e medicamentos relevantes. Pergunte sobre alimentação, sono, atividade e condições de vida sem estigmatizar. Priorize intervenções possíveis no contexto da pessoa.</p>"
+    },
+    {
+      "title": "Planeje seguimento, não uma orientação única",
+      "html": "<p>Combine metas realistas e mensuráveis que incluam saúde e função, não só balança. Apoio nutricional, atividade adaptada e intervenções comportamentais podem se complementar. Indicação de terapias adicionais ou encaminhamento depende de complicações, elegibilidade, preferências e protocolo local.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "Ministério da Saúde — PCDT de Sobrepeso e Obesidade em Adultos",
+      "url": "https://www.gov.br/saude/pt-br/assuntos/pcdt/s/sobrepeso-e-obesidade-em-adultos/view"
+    },
+    {
+      "title": "Estratégia MED — Obesidade e síndrome metabólica, livro digital",
+      "url": "https://drive.google.com/file/d/1DVBTZDpaZyxDGW-JMP-Dgx5UoNZAlwet/view"
+    }
+  ],
+  "case": {
+    "title": "Peso e sono na consulta",
+    "presentation": "Pessoa com obesidade relata sonolência importante e roncos, mas só recebe aconselhamento genérico de perda de peso.",
+    "question": "Que aspecto não deve ser adiado?",
+    "options": [
+      "Avaliar complicações como possível apneia e pactuar plano de cuidado",
+      "Aguardar atingir peso alvo para verificar sintomas",
+      "Focar apenas em repetir o IMC",
+      "Ignorar sintomas se não houver diabetes"
+    ],
+    "answer": 0,
+    "explanation": "A avaliação inicial inclui complicações e objetivos relevantes para a pessoa.",
+    "reference": {
+      "title": "Ministério da Saúde — PCDT de Sobrepeso e Obesidade em Adultos",
+      "url": "https://www.gov.br/saude/pt-br/assuntos/pcdt/s/sobrepeso-e-obesidade-em-adultos/view"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "obesidade-no-adulto-avaliacao-inicial:f001",
+      "question": "Por que o IMC sozinho não resume o risco?",
+      "answer": "Não mostra distribuição de gordura, composição corporal, função ou complicações."
+    },
+    {
+      "id": "obesidade-no-adulto-avaliacao-inicial:f002",
+      "question": "O que caracteriza seguimento longitudinal?",
+      "answer": "Metas pactuadas, avaliação de barreiras, ajustes e monitoramento de saúde e função ao longo do tempo."
+    }
+  ],
+  "questions": [
+    {
+      "id": "obesidade-no-adulto-avaliacao-inicial:q001",
+      "stem": "Uma mulher de 45 anos com IMC de 34 kg/m² procura a atenção primária. Refere ronco, sonolência diurna e dor no joelho, e teve dificuldade em seguir orientações anteriores porque trabalha em turnos. Ela demonstra interesse em melhorar o sono e a mobilidade, sem sinais de urgência.\n\nQual estratégia inicial é mais apropriada?",
+      "options": [
+        "Considerar apenas o IMC e prescrever dieta igual para todos",
+        "Investigar complicações e barreiras, pactuar metas e estruturar seguimento",
+        "Adiar a avaliação do sono até que a paciente atinja o peso ideal",
+        "Dispensar seguimento se não tiver diabetes conhecido"
+      ],
+      "answer": 1,
+      "explanation": "Avaliação de complicações e negociação de metas ligadas a sono e função permitem selecionar medidas realistas e acompanhar respostas ao longo do tempo.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Uma mulher de 45 anos com IMC de 34 kg/m² procura a atenção primária. Refere ronco, sonolência diurna e dor no joelho, e teve dificuldade em seguir orientações anteriores porque trabalha em turnos. Ela demonstra interesse em melhorar o sono e a mobilidade, sem sinais de urgência.\n\nQual estratégia inicial é mais apropriada?",
+        "options": [
+          "Considerar apenas o IMC e prescrever dieta igual para todos",
+          "Investigar complicações e barreiras, pactuar metas e estruturar seguimento",
+          "Adiar a avaliação do sono até que a paciente atinja o peso ideal",
+          "Dispensar seguimento se não tiver diabetes conhecido"
+        ],
+        "answer": 1,
+        "why": [
+          "Usar somente o IMC ignora complicações, preferências e barreiras que precisam ser compreendidas para definir um plano individualizado e viável.",
+          "Avaliação de complicações e negociação de metas ligadas a sono e função permitem selecionar medidas realistas e acompanhar respostas ao longo do tempo.",
+          "Sintomas sugestivos de apneia podem demandar avaliação mesmo antes de qualquer perda de peso e não devem ser ignorados durante o cuidado.",
+          "A ausência de diabetes não exclui outras complicações e não elimina o benefício de seguimento centrado nas necessidades e riscos da pessoa."
+        ],
+        "key": "Use a antropometria como parte do cuidado, não como substituta da avaliação.",
+        "ref": "Ministério da Saúde — PCDT de Sobrepeso e Obesidade em Adultos",
+        "url": "https://www.gov.br/saude/pt-br/assuntos/pcdt/s/sobrepeso-e-obesidade-em-adultos/view",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese própria com leitura textual dirigida do acervo e confronto com referências oficiais. Nenhum enunciado ou imagem do acervo foi importado.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "Ministério da Saúde — PCDT de Sobrepeso e Obesidade em Adultos",
+        "url": "https://www.gov.br/saude/pt-br/assuntos/pcdt/s/sobrepeso-e-obesidade-em-adultos/view",
+        "scope": "Avaliação de adultos, estratificação clínica e cuidado longitudinal na rede."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Estratégia MED — Obesidade e síndrome metabólica, livro digital",
+        "url": "https://drive.google.com/file/d/1DVBTZDpaZyxDGW-JMP-Dgx5UoNZAlwet/view",
+        "scope": "Leitura dirigida a antropometria e avaliação clínica da obesidade; diferença entre IMC e risco cardiometabólico. Arquivo no grupo “10. Obesidade - Obesidade e Síndrome Metabólica” da coleção “Endocrinologia-extensivo”; não equivale à leitura integral da pasta.",
+        "driveFileId": "1DVBTZDpaZyxDGW-JMP-Dgx5UoNZAlwet",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}

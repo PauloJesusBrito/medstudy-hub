@@ -1,0 +1,138 @@
+{
+  "schemaVersion": 1,
+  "id": "taquicardia-regular-qrs-estreito",
+  "legacyIndex": null,
+  "area": "Urgência e Emergência",
+  "specialty": "Emergências Cardiovasculares",
+  "title": "Taquicardia regular de QRS estreito no adulto",
+  "subtitle": "Estabilidade, reconhecimento do ritmo e abordagem inicial",
+  "summary": [
+    [
+      "Comece pela estabilidade e pela relação causal",
+      "Avalie pulso, perfusão, pressão, consciência, desconforto isquêmico e insuficiência cardíaca aguda. Identifique se a taquiarritmia explica a instabilidade, pois uma taquicardia sinusal pode refletir outra condição. Se a instabilidade decorrer da arritmia com pulso, priorize cardioversão sincronizada por equipe e protocolo."
+    ],
+    [
+      "Em estabilidade, documente o ritmo",
+      "Monitorização e ECG de 12 derivações, quando viável, ajudam a distinguir taquicardia regular estreita de irregularidade, complexo largo e taquicardia sinusal. Na regular de QRS estreito que não é resposta fisiológica, podem ser consideradas manobras vagais e adenosina monitorizada se adequada. Não generalize essa sequência a qualquer taquicardia."
+    ],
+    [
+      "Registre a resposta e reavalie a causa",
+      "Uma resposta transitória pode revelar atividade atrial e não identifica, por si só, todos os mecanismos. Guarde o traçado antes e depois, reavalie sinais e sintomas e organize investigação conforme recorrência, comorbidades e contexto. Se a pessoa piorar, repita avaliação de estabilidade imediatamente."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Comece pela estabilidade e pela relação causal",
+      "html": "<p>Avalie pulso, perfusão, pressão, consciência, desconforto isquêmico e insuficiência cardíaca aguda. Identifique se a taquiarritmia explica a instabilidade, pois uma taquicardia sinusal pode refletir outra condição. Se a instabilidade decorrer da arritmia com pulso, priorize cardioversão sincronizada por equipe e protocolo.</p>"
+    },
+    {
+      "title": "Em estabilidade, documente o ritmo",
+      "html": "<p>Monitorização e ECG de 12 derivações, quando viável, ajudam a distinguir taquicardia regular estreita de irregularidade, complexo largo e taquicardia sinusal. Na regular de QRS estreito que não é resposta fisiológica, podem ser consideradas manobras vagais e adenosina monitorizada se adequada. Não generalize essa sequência a qualquer taquicardia.</p>"
+    },
+    {
+      "title": "Registre a resposta e reavalie a causa",
+      "html": "<p>Uma resposta transitória pode revelar atividade atrial e não identifica, por si só, todos os mecanismos. Guarde o traçado antes e depois, reavalie sinais e sintomas e organize investigação conforme recorrência, comorbidades e contexto. Se a pessoa piorar, repita avaliação de estabilidade imediatamente.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "American Heart Association — Algoritmos de ressuscitação 2025",
+      "url": "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/algorithms"
+    },
+    {
+      "title": "Estratégia MED — Outras taquiarritmias, livro digital",
+      "url": "https://drive.google.com/file/d/1BpdxdaPvaUCHDgC0imJOVnZUWzpvunu4/view"
+    }
+  ],
+  "case": {
+    "title": "Palpitação com hipotensão e confusão",
+    "presentation": "Paciente com taquicardia regular de QRS estreito, pulso presente e instabilidade atribuída à arritmia.",
+    "question": "Qual estratégia ganha prioridade?",
+    "options": [
+      "Cardioversão sincronizada",
+      "Aguardar exames ambulatoriais",
+      "Apenas observar a frequência",
+      "Tratar como resposta normal sem investigar"
+    ],
+    "answer": 0,
+    "explanation": "Instabilidade atribuível à arritmia com pulso muda a prioridade para cardioversão sincronizada.",
+    "reference": {
+      "title": "American Heart Association — Algoritmos de ressuscitação 2025",
+      "url": "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/algorithms"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "taquicardia-regular-qrs-estreito:f001",
+      "question": "Qual a primeira distinção prática em taquiarritmia com pulso?",
+      "answer": "Se há instabilidade atribuível à arritmia."
+    },
+    {
+      "id": "taquicardia-regular-qrs-estreito:f002",
+      "question": "Pode-se usar o algoritmo de QRS estreito regular em todo ritmo rápido?",
+      "answer": "Não. Regularidade, largura do QRS e mecanismo provável mudam a abordagem."
+    }
+  ],
+  "questions": [
+    {
+      "id": "taquicardia-regular-qrs-estreito:q001",
+      "stem": "Uma mulher de 38 anos chega com palpitação súbita há vinte minutos. O ECG mostra taquicardia regular de QRS estreito. Tem pulso, mas apresenta hipotensão persistente, confusão e sinais de hipoperfusão, considerados pela equipe consequência da arritmia. O serviço dispõe de monitor e desfibrilador.\n\nQual é a estratégia prioritária?",
+      "options": [
+        "Aguardar troponina antes de definir se precisa de intervenção",
+        "Tratar com manobras vagais repetidas até normalizar a pressão",
+        "Preparar cardioversão sincronizada, sem atrasar por medidas não essenciais",
+        "Observar até registrar outro episódio porque ainda há pulso"
+      ],
+      "answer": 2,
+      "explanation": "Com pulso e instabilidade causada pela taquiarritmia, o algoritmo prioriza cardioversão sincronizada e suporte, seguindo a equipe e o protocolo de emergência.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Uma mulher de 38 anos chega com palpitação súbita há vinte minutos. O ECG mostra taquicardia regular de QRS estreito. Tem pulso, mas apresenta hipotensão persistente, confusão e sinais de hipoperfusão, considerados pela equipe consequência da arritmia. O serviço dispõe de monitor e desfibrilador.\n\nQual é a estratégia prioritária?",
+        "options": [
+          "Aguardar troponina antes de definir se precisa de intervenção",
+          "Tratar com manobras vagais repetidas até normalizar a pressão",
+          "Preparar cardioversão sincronizada, sem atrasar por medidas não essenciais",
+          "Observar até registrar outro episódio porque ainda há pulso"
+        ],
+        "answer": 2,
+        "why": [
+          "Exames podem ser úteis posteriormente, mas não devem atrasar a intervenção urgente quando a arritmia está provocando hipoperfusão e alteração da consciência.",
+          "Manobras vagais podem ser opção em quadro estável e regular, mas repetição não deve atrasar cardioversão quando há instabilidade atribuível à arritmia.",
+          "Com pulso e instabilidade causada pela taquiarritmia, o algoritmo prioriza cardioversão sincronizada e suporte, seguindo a equipe e o protocolo de emergência.",
+          "Pulso presente distingue este cenário de uma parada, mas não significa perfusão adequada nem torna segura a conduta expectante."
+        ],
+        "key": "Na taquiarritmia com pulso, o impacto hemodinâmico determina a urgência da intervenção.",
+        "ref": "American Heart Association — Algoritmos de ressuscitação 2025",
+        "url": "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/algorithms",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese própria com leitura textual dirigida do acervo e confronto com referências oficiais. Nenhum enunciado ou imagem do acervo foi importado.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "American Heart Association — Algoritmos de ressuscitação 2025",
+        "url": "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/algorithms",
+        "scope": "Algoritmo de taquiarritmia com pulso: avaliação inicial, estabilidade, regularidade e duração do QRS."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Estratégia MED — Outras taquiarritmias, livro digital",
+        "url": "https://drive.google.com/file/d/1BpdxdaPvaUCHDgC0imJOVnZUWzpvunu4/view",
+        "scope": "Leitura dirigida a taquicardias regulares de QRS estreito e mecanismos de reentrada; abordagem de urgência confrontada com a AHA. Arquivo no grupo “3. Taquiarritmias” da coleção “Cardiologia - Extensivo”; não equivale à leitura integral da pasta.",
+        "driveFileId": "1BpdxdaPvaUCHDgC0imJOVnZUWzpvunu4",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}
