@@ -1,0 +1,147 @@
+{
+  "schemaVersion": 1,
+  "id": "controle-social-no-sus-conselhos-e-conferencias",
+  "legacyIndex": null,
+  "area": "Medicina Preventiva e APS",
+  "specialty": "Políticas de Saúde",
+  "title": "Controle social no SUS: conselhos e conferências",
+  "subtitle": "Participação da comunidade, deliberação contínua e periodicidade",
+  "summary": [
+    [
+      "Participação não se limita à consulta individual",
+      "A participação da comunidade na gestão se realiza, entre outras formas, pelos Conselhos de Saúde e pelas Conferências de Saúde. Essas instâncias existem nas esferas de governo e não substituem as atribuições do Legislativo, nem a gestão do atendimento de uma UBS."
+    ],
+    [
+      "Conselho acompanha a política continuamente",
+      "O Conselho de Saúde é permanente e deliberativo. Participa da formulação de estratégias e acompanha a execução da política e seus aspectos financeiros. As deliberações seguem o rito de homologação previsto na lei. Na composição dos conselhos, metade das vagas é destinada aos usuários; a Resolução CNS nº 453 orienta os outros 25% para trabalhadores da saúde e os 25% restantes para governo e prestadores, em conjunto."
+    ],
+    [
+      "Conferência avalia e propõe diretrizes",
+      "A Conferência reúne segmentos sociais para avaliar a situação de saúde e propor diretrizes para a política correspondente. Pela lei, a conferência ordinária ocorre a cada quatro anos, sem prejuízo de convocações extraordinárias. A representação dos usuários é paritária em relação ao conjunto dos demais segmentos também nas conferências."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Participação não se limita à consulta individual",
+      "html": "<p>A participação da comunidade na gestão se realiza, entre outras formas, pelos Conselhos de Saúde e pelas Conferências de Saúde. Essas instâncias existem nas esferas de governo e não substituem as atribuições do Legislativo, nem a gestão do atendimento de uma UBS.</p>"
+    },
+    {
+      "title": "Conselho acompanha a política continuamente",
+      "html": "<p>O Conselho de Saúde é permanente e deliberativo. Participa da formulação de estratégias e acompanha a execução da política e seus aspectos financeiros. As deliberações seguem o rito de homologação previsto na lei. Na composição dos conselhos, metade das vagas é destinada aos usuários; a Resolução CNS nº 453 orienta os outros 25% para trabalhadores da saúde e os 25% restantes para governo e prestadores, em conjunto.</p>"
+    },
+    {
+      "title": "Conferência avalia e propõe diretrizes",
+      "html": "<p>A Conferência reúne segmentos sociais para avaliar a situação de saúde e propor diretrizes para a política correspondente. Pela lei, a conferência ordinária ocorre a cada quatro anos, sem prejuízo de convocações extraordinárias. A representação dos usuários é paritária em relação ao conjunto dos demais segmentos também nas conferências.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "Lei nº 8.142/1990 — Presidência da República",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/l8142.htm"
+    },
+    {
+      "title": "Conselho Nacional de Saúde — Resolução nº 453/2012",
+      "url": "https://www.gov.br/conselho-nacional-de-saude/pt-br/acesso-a-informacao/atos-normativos/resolucoes/2012/resolucao-no-453.pdf/view"
+    },
+    {
+      "title": "Princípios e Diretrizes do SUS — slides",
+      "url": "https://drive.google.com/file/d/1GZvnBrXiE65oRbPCiNODIsuJ1UuSJyhB/view"
+    }
+  ],
+  "case": {
+    "title": "Acompanhamento contínuo de orçamento",
+    "presentation": "Um movimento de usuários quer acompanhar as despesas em saúde e o cumprimento das metas ao longo do ano.",
+    "question": "Qual instância corresponde a essa função contínua?",
+    "options": [
+      "Conferência de Saúde",
+      "Conselho de Saúde",
+      "Equipe de referência da UBS",
+      "Central de Regulação"
+    ],
+    "answer": 1,
+    "explanation": "O conselho atua continuamente sobre a formulação de estratégias e o controle da execução da política, inclusive sobre aspectos econômicos e financeiros.",
+    "reference": {
+      "title": "Lei nº 8.142/1990 — Presidência da República",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/l8142.htm"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "controle-social-no-sus-conselhos-e-conferencias:f001",
+      "question": "Qual é a periodicidade ordinária das conferências pela Lei nº 8.142?",
+      "answer": "A cada quatro anos, com possibilidade de convocação extraordinária."
+    },
+    {
+      "id": "controle-social-no-sus-conselhos-e-conferencias:f002",
+      "question": "O que significa paridade da representação dos usuários?",
+      "answer": "Que o segmento de usuários tem representação equivalente à soma dos demais segmentos, e não a cada um deles separadamente."
+    }
+  ],
+  "questions": [
+    {
+      "id": "controle-social-no-sus-conselhos-e-conferencias:q001",
+      "stem": "Um município pretende ampliar a participação social no novo ciclo de planejamento. Propõe um encontro com vários segmentos para avaliar o cenário de saúde e formular diretrizes, sem interromper o acompanhamento permanente da execução pelo órgão colegiado já existente.\n\nComo dividir corretamente essas atribuições?",
+      "options": [
+        "Conferência propõe diretrizes; Conselho acompanha a execução de modo permanente",
+        "Conselho convoca somente consultas individuais; Conferência executa o orçamento",
+        "Conferência fiscaliza de forma permanente; Conselho se reúne apenas a cada quatro anos",
+        "Conferência substitui o Conselho sempre que houver deliberação sobre política de saúde"
+      ],
+      "answer": 0,
+      "explanation": "A conferência avalia a situação e propõe diretrizes, enquanto o Conselho participa da formulação e acompanha a execução continuamente, inclusive os aspectos financeiros.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Um município pretende ampliar a participação social no novo ciclo de planejamento. Propõe um encontro com vários segmentos para avaliar o cenário de saúde e formular diretrizes, sem interromper o acompanhamento permanente da execução pelo órgão colegiado já existente.\n\nComo dividir corretamente essas atribuições?",
+        "options": [
+          "Conferência propõe diretrizes; Conselho acompanha a execução de modo permanente",
+          "Conselho convoca somente consultas individuais; Conferência executa o orçamento",
+          "Conferência fiscaliza de forma permanente; Conselho se reúne apenas a cada quatro anos",
+          "Conferência substitui o Conselho sempre que houver deliberação sobre política de saúde"
+        ],
+        "answer": 0,
+        "why": [
+          "A conferência avalia a situação e propõe diretrizes, enquanto o Conselho participa da formulação e acompanha a execução continuamente, inclusive os aspectos financeiros.",
+          "Nenhuma dessas instâncias funciona como consulta clínica individual, e a conferência tampouco substitui o órgão gestor na execução do orçamento municipal.",
+          "A alternativa inverte os papéis: a permanência é característica do Conselho, enquanto a periodicidade ordinária quadrienal se refere à Conferência.",
+          "As instâncias são complementares e previstas na mesma lei; a realização da conferência não extingue nem suspende as atribuições do conselho."
+        ],
+        "key": "Para diferenciar: a conferência formula propostas em ciclos; o conselho atua e acompanha de forma permanente.",
+        "ref": "Lei nº 8.142/1990 — Presidência da República",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/l8142.htm",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese própria com leitura textual dirigida do acervo e confronto com referências oficiais. Nenhum enunciado ou imagem do acervo foi importado.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "Lei nº 8.142/1990 — Presidência da República",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/l8142.htm",
+        "scope": "Papel e composição das instâncias colegiadas de participação no SUS."
+      },
+      {
+        "title": "Conselho Nacional de Saúde — Resolução nº 453/2012",
+        "url": "https://www.gov.br/conselho-nacional-de-saude/pt-br/acesso-a-informacao/atos-normativos/resolucoes/2012/resolucao-no-453.pdf/view",
+        "scope": "Diretrizes de composição e funcionamento dos conselhos."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Princípios e Diretrizes do SUS — slides",
+        "url": "https://drive.google.com/file/d/1GZvnBrXiE65oRbPCiNODIsuJ1UuSJyhB/view",
+        "scope": "Leitura dirigida dos slides que situam a participação comunitária entre as diretrizes do SUS, sem reprodução de questões ou imagens. Arquivo no grupo “9 - Princípios e Diretrizes do SUS” da coleção “Medicina Preventiva”; não equivale à leitura integral da pasta.",
+        "driveFileId": "1GZvnBrXiE65oRbPCiNODIsuJ1UuSJyhB",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}

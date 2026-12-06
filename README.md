@@ -1,6 +1,6 @@
 # MedStudy Hub Web
 
-Versão **5.0.0-alpha.1**. Primeira etapa da evolução do MedStudy Hub 4.4 para uma aplicação web independente, em Next.js, React, TypeScript e Tailwind CSS. A edição reúne 245 capítulos e 590 questões. O acervo modular da 4.4 é carregado no build.
+Versão **5.0.0-alpha.1**. Primeira etapa da evolução do MedStudy Hub 4.4 para uma aplicação web independente, em Next.js, React, TypeScript e Tailwind CSS. A edição reúne 250 capítulos e 595 questões. O acervo modular da 4.4 é carregado no build.
 
 ## Abrir a edição offline
 
