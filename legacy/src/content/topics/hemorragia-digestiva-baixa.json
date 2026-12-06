@@ -1,0 +1,138 @@
+{
+  "schemaVersion": 1,
+  "id": "hemorragia-digestiva-baixa",
+  "legacyIndex": null,
+  "area": "Urgência e Emergência",
+  "specialty": "Emergências Digestivas",
+  "title": "Hemorragia digestiva baixa aguda",
+  "subtitle": "Avaliação hemodinâmica, localização da fonte e limites da colonoscopia urgente",
+  "summary": [
+    [
+      "O estado clínico tem prioridade sobre a cor do sangue",
+      "Hematoquezia sugere fonte baixa, mas sangramento digestivo alto intenso pode se apresentar assim, especialmente com instabilidade. Avalie via aérea, perfusão, acesso venoso, intensidade do sangramento, comorbidades e medicamentos. Estabilize enquanto organiza avaliação da fonte."
+    ],
+    [
+      "Estratifique pelo padrão de sangramento",
+      "Em hematoquezia em curso e hemodinamicamente significativa, angiotomografia pode ajudar a localizar o sangramento se disponível e se o paciente puder ser avaliado por esse caminho. Resultado positivo orienta avaliação da equipe de radiologia intervencionista ou estratégia conforme o centro. Considere endoscopia alta quando a hipótese for relevante."
+    ],
+    [
+      "Colonoscopia não é o primeiro passo em toda hemorragia ativa",
+      "Após estabilização, colonoscopia com preparo é útil para muitos pacientes. A ACG não recomenda antecipar de rotina apenas para cumprir 24 horas quando não há benefício clínico demonstrado. Quando a fonte não foi identificada, assegure plano de investigação, monitorização e critérios de retorno."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "O estado clínico tem prioridade sobre a cor do sangue",
+      "html": "<p>Hematoquezia sugere fonte baixa, mas sangramento digestivo alto intenso pode se apresentar assim, especialmente com instabilidade. Avalie via aérea, perfusão, acesso venoso, intensidade do sangramento, comorbidades e medicamentos. Estabilize enquanto organiza avaliação da fonte.</p>"
+    },
+    {
+      "title": "Estratifique pelo padrão de sangramento",
+      "html": "<p>Em hematoquezia em curso e hemodinamicamente significativa, angiotomografia pode ajudar a localizar o sangramento se disponível e se o paciente puder ser avaliado por esse caminho. Resultado positivo orienta avaliação da equipe de radiologia intervencionista ou estratégia conforme o centro. Considere endoscopia alta quando a hipótese for relevante.</p>"
+    },
+    {
+      "title": "Colonoscopia não é o primeiro passo em toda hemorragia ativa",
+      "html": "<p>Após estabilização, colonoscopia com preparo é útil para muitos pacientes. A ACG não recomenda antecipar de rotina apenas para cumprir 24 horas quando não há benefício clínico demonstrado. Quando a fonte não foi identificada, assegure plano de investigação, monitorização e critérios de retorno.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "ACG — Diretriz atualizada de hemorragia digestiva baixa aguda (2023)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36735555/"
+    },
+    {
+      "title": "Estratégia MED — Hemorragia Digestiva Baixa, resumo",
+      "url": "https://drive.google.com/file/d/11RtO1RyIEbIUGsxjhAmhvLFK0KaQiXkT/view"
+    }
+  ],
+  "case": {
+    "title": "Hematoquezia contínua e repercussão",
+    "presentation": "Após início da estabilização, paciente continua evacuando sangue e a equipe precisa localizar a origem rapidamente.",
+    "question": "O que considerar no fluxo de investigação?",
+    "options": [
+      "Angiotomografia se for apropriada e disponível",
+      "Colonoscopia sem preparo para todos",
+      "Descartar fonte alta pela cor",
+      "Alta imediata"
+    ],
+    "answer": 0,
+    "explanation": "Em sangramento significativo em curso, localização rápida pode apoiar controle dirigido, sem atrasar suporte.",
+    "reference": {
+      "title": "ACG — Diretriz atualizada de hemorragia digestiva baixa aguda (2023)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36735555/"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "hemorragia-digestiva-baixa:f001",
+      "question": "Hematoquezia sempre indica fonte baixa?",
+      "answer": "Não. Sangramento alto rápido também pode provocar sangue vivo nas fezes."
+    },
+    {
+      "id": "hemorragia-digestiva-baixa:f002",
+      "question": "A colonoscopia em até 24 horas é regra universal?",
+      "answer": "Não. A urgência do exame depende do estado clínico e do fluxo, com estabilização antes do preparo."
+    }
+  ],
+  "questions": [
+    {
+      "id": "hemorragia-digestiva-baixa:q001",
+      "stem": "Uma mulher de 70 anos chega com hematoquezia volumosa e sinais de hipoperfusão. Após as primeiras medidas de estabilização, o sangramento continua, e a equipe precisa localizar a origem. O serviço dispõe de angiotomografia e radiologia intervencionista, e avalia se existem elementos para suspeitar de fonte alta.\n\nQual estratégia é mais apropriada?",
+      "options": [
+        "Tratar como sangramento trivial porque o sangue é vivo",
+        "Considerar angiotomografia após avaliação e suporte, conforme o fluxo de urgência",
+        "Programar apenas colonoscopia eletiva sem reavaliar",
+        "Excluir fonte alta pelo aspecto do sangue"
+      ],
+      "answer": 1,
+      "explanation": "Em hematoquezia ativa significativa, angiotomografia pode localizar a fonte e orientar controle dirigido, enquanto monitorização e estabilização continuam conforme o contexto.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Uma mulher de 70 anos chega com hematoquezia volumosa e sinais de hipoperfusão. Após as primeiras medidas de estabilização, o sangramento continua, e a equipe precisa localizar a origem. O serviço dispõe de angiotomografia e radiologia intervencionista, e avalia se existem elementos para suspeitar de fonte alta.\n\nQual estratégia é mais apropriada?",
+        "options": [
+          "Tratar como sangramento trivial porque o sangue é vivo",
+          "Considerar angiotomografia após avaliação e suporte, conforme o fluxo de urgência",
+          "Programar apenas colonoscopia eletiva sem reavaliar",
+          "Excluir fonte alta pelo aspecto do sangue"
+        ],
+        "answer": 1,
+        "why": [
+          "A cor não determina gravidade; volume, sangramento em curso e repercussão hemodinâmica tornam inadequado tratar o quadro como trivial ou benigno.",
+          "Em hematoquezia ativa significativa, angiotomografia pode localizar a fonte e orientar controle dirigido, enquanto monitorização e estabilização continuam conforme o contexto.",
+          "Adiar toda avaliação apesar de sangramento em curso e hipoperfusão pode atrasar controle de uma hemorragia com risco clínico relevante imediato.",
+          "Sangramento alto intenso pode se apresentar como hematoquezia, de modo que a decisão deve integrar sinais clínicos e não apenas a aparência."
+        ],
+        "key": "Hematoquezia importante exige estabilizar e escolher exames pelo cenário, não pela cor isolada.",
+        "ref": "ACG — Diretriz atualizada de hemorragia digestiva baixa aguda (2023)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/36735555/",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese própria com leitura textual dirigida do acervo e confronto com referências oficiais. Nenhum enunciado ou imagem do acervo foi importado.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "ACG — Diretriz atualizada de hemorragia digestiva baixa aguda (2023)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/36735555/",
+        "scope": "Estratificação, indicação de angiotomografia em sangramento ativo e tempo da colonoscopia."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Estratégia MED — Hemorragia Digestiva Baixa, resumo",
+        "url": "https://drive.google.com/file/d/11RtO1RyIEbIUGsxjhAmhvLFK0KaQiXkT/view",
+        "scope": "Leitura dirigida à apresentação, repercussão hemodinâmica e investigação; a sequência de exames foi confrontada com a diretriz. Arquivo no grupo “03. Hemorragia Digestiva Baixa” da coleção “Gastroenterologia - Extensivo”; não equivale à leitura integral da pasta.",
+        "driveFileId": "11RtO1RyIEbIUGsxjhAmhvLFK0KaQiXkT",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}

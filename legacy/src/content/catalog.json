@@ -140,7 +140,12 @@
     "infeccao-de-sitio-cirurgico",
     "cicatrizacao-de-feridas-cirurgicas",
     "febre-reumatica-aguda",
-    "farmacodermias-graves-alertas"
+    "farmacodermias-graves-alertas",
+    "hemorragia-digestiva-baixa",
+    "dispepsia-na-pratica",
+    "bronquiectasias-no-adulto",
+    "sifilis-na-gestacao",
+    "hipernatremia-no-adulto-hospitalizado"
   ],
   "areas": [
     [
