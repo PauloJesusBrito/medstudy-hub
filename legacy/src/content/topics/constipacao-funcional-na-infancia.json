@@ -1,0 +1,138 @@
+{
+  "schemaVersion": 1,
+  "id": "constipacao-funcional-na-infancia",
+  "legacyIndex": null,
+  "area": "Pediatria",
+  "specialty": "Gastroenterologia Pediátrica",
+  "title": "Constipação funcional na infância",
+  "subtitle": "Retenção fecal, sinais de alarme e plano de manutenção",
+  "summary": [
+    [
+      "Procure o ciclo de evacuação dolorosa e retenção",
+      "Fezes duras, retenção voluntária, evacuações dolorosas e escape fecal podem fazer parte do quadro. A história inclui frequência, consistência, início, treinamento esfincteriano, dieta, medicamentos, dor e impacto emocional. Escape pode ser transbordamento, não comportamento deliberado."
+    ],
+    [
+      "Identifique sinais de alarme antes do tratamento habitual",
+      "Início neonatal, eliminação tardia de mecônio em recém-nascido a termo, distensão importante, vômitos, alteração de crescimento ou sinais neurológicos exigem avaliação dirigida. Em quadro típico funcional sem alertas, exames extensos e radiografia não são rotineiros."
+    ],
+    [
+      "Trate impactação quando presente e mantenha seguimento",
+      "Desimpactação, manutenção com laxativo conforme protocolo e acompanhamento podem ser necessários. Combine rotina de banheiro sem punição e suporte à família. Não interrompa de forma abrupta apenas porque houve evacuação isolada; reavalie consistência, dor, escape e tempo para redução gradual do tratamento."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Procure o ciclo de evacuação dolorosa e retenção",
+      "html": "<p>Fezes duras, retenção voluntária, evacuações dolorosas e escape fecal podem fazer parte do quadro. A história inclui frequência, consistência, início, treinamento esfincteriano, dieta, medicamentos, dor e impacto emocional. Escape pode ser transbordamento, não comportamento deliberado.</p>"
+    },
+    {
+      "title": "Identifique sinais de alarme antes do tratamento habitual",
+      "html": "<p>Início neonatal, eliminação tardia de mecônio em recém-nascido a termo, distensão importante, vômitos, alteração de crescimento ou sinais neurológicos exigem avaliação dirigida. Em quadro típico funcional sem alertas, exames extensos e radiografia não são rotineiros.</p>"
+    },
+    {
+      "title": "Trate impactação quando presente e mantenha seguimento",
+      "html": "<p>Desimpactação, manutenção com laxativo conforme protocolo e acompanhamento podem ser necessários. Combine rotina de banheiro sem punição e suporte à família. Não interrompa de forma abrupta apenas porque houve evacuação isolada; reavalie consistência, dor, escape e tempo para redução gradual do tratamento.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "NICE CG99 — Constipação em crianças e adolescentes",
+      "url": "https://www.nice.org.uk/guidance/cg99/chapter/Recommendations"
+    },
+    {
+      "title": "Helena Schetinger — Constipação Intestinal, resumo",
+      "url": "https://drive.google.com/file/d/12eGAixtuMXuhvcDaVqh7Gteyk2-6xeo-/view"
+    }
+  ],
+  "case": {
+    "title": "Escape fecal em criança retentora",
+    "presentation": "Criança segura as fezes para evitar dor e passou a sujar a roupa apesar de evacuar fezes volumosas esporadicamente.",
+    "question": "Qual hipótese deve ser considerada?",
+    "options": [
+      "Escape associado à retenção fecal",
+      "Diarreia infecciosa confirmada",
+      "Comportamento proposital demonstrado",
+      "Ausência de constipação porque suja a roupa"
+    ],
+    "answer": 0,
+    "explanation": "Escape pode ocorrer por retenção com transbordamento; avalie impactação e sinais de alarme.",
+    "reference": {
+      "title": "NICE CG99 — Constipação em crianças e adolescentes",
+      "url": "https://www.nice.org.uk/guidance/cg99/chapter/Recommendations"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "constipacao-funcional-na-infancia:f001",
+      "question": "Quando pensar em causa orgânica em bebê com constipação?",
+      "answer": "Início neonatal, mecônio tardio no nascido a termo, distensão importante ou crescimento alterado, entre outros alertas."
+    },
+    {
+      "id": "constipacao-funcional-na-infancia:f002",
+      "question": "Uma evacuação após tratamento encerra o seguimento?",
+      "answer": "Não. A prevenção de recaída exige reavaliar dor, retenção, consistência e necessidade de manutenção."
+    }
+  ],
+  "questions": [
+    {
+      "id": "constipacao-funcional-na-infancia:q001",
+      "stem": "Um menino de sete anos começou a evitar evacuar após fezes dolorosas. Ultimamente suja a roupa e elimina fezes volumosas poucas vezes por semana. Crescimento e exame neurológico são normais, sem sintomas desde o período neonatal. Os pais interpretam as perdas como desobediência.\n\nQual abordagem é mais apropriada?",
+      "options": [
+        "Punir os escapes para melhorar adesão",
+        "Considerar retenção com possível transbordamento e avaliar necessidade de desimpactação e manutenção",
+        "Excluir constipação porque há fezes na roupa",
+        "Solicitar radiografia obrigatória antes de avaliar quadro típico"
+      ],
+      "answer": 1,
+      "explanation": "História de retenção, dor e fezes volumosas sustenta avaliar impactação, organizar tratamento e orientar seguimento com apoio familiar, sem culpabilizar a criança.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Um menino de sete anos começou a evitar evacuar após fezes dolorosas. Ultimamente suja a roupa e elimina fezes volumosas poucas vezes por semana. Crescimento e exame neurológico são normais, sem sintomas desde o período neonatal. Os pais interpretam as perdas como desobediência.\n\nQual abordagem é mais apropriada?",
+        "options": [
+          "Punir os escapes para melhorar adesão",
+          "Considerar retenção com possível transbordamento e avaliar necessidade de desimpactação e manutenção",
+          "Excluir constipação porque há fezes na roupa",
+          "Solicitar radiografia obrigatória antes de avaliar quadro típico"
+        ],
+        "answer": 1,
+        "why": [
+          "O escape pode ser involuntário por retenção e não deve motivar punições, que podem agravar sofrimento e dificuldade no tratamento da criança.",
+          "História de retenção, dor e fezes volumosas sustenta avaliar impactação, organizar tratamento e orientar seguimento com apoio familiar, sem culpabilizar a criança.",
+          "Presença de fezes na roupa não exclui constipação; o escape de fezes pode ocorrer ao redor de material retido no reto.",
+          "Em quadro típico sem sinais de alarme, a avaliação é principalmente clínica e não requer radiografia obrigatória antes de orientar o manejo."
+        ],
+        "key": "Escape fecal pode indicar retenção, não ausência de constipação.",
+        "ref": "NICE CG99 — Constipação em crianças e adolescentes",
+        "url": "https://www.nice.org.uk/guidance/cg99/chapter/Recommendations",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese própria com leitura textual dirigida do acervo e confronto com referências oficiais. Nenhum enunciado ou imagem do acervo foi importado.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "NICE CG99 — Constipação em crianças e adolescentes",
+        "url": "https://www.nice.org.uk/guidance/cg99/chapter/Recommendations",
+        "scope": "Identificação dos sinais de alarme, desimpactação e manutenção."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Helena Schetinger — Constipação Intestinal, resumo",
+        "url": "https://drive.google.com/file/d/12eGAixtuMXuhvcDaVqh7Gteyk2-6xeo-/view",
+        "scope": "Leitura dirigida à constipação funcional e aos alertas para causas orgânicas; não cobre todo o diagnóstico especializado de Hirschsprung. Arquivo no grupo “9. Constipação Intestinal” da coleção “Pediatria - Extensivo”; não equivale à leitura integral da pasta.",
+        "driveFileId": "12eGAixtuMXuhvcDaVqh7Gteyk2-6xeo-",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}

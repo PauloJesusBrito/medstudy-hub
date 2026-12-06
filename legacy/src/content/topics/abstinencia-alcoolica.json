@@ -1,0 +1,138 @@
+{
+  "schemaVersion": 1,
+  "id": "abstinencia-alcoolica",
+  "legacyIndex": null,
+  "area": "Urgência e Emergência",
+  "specialty": "Emergências Psiquiátricas",
+  "title": "Síndrome de abstinência alcoólica",
+  "subtitle": "Reconhecer risco, prevenir complicações e planejar continuidade",
+  "summary": [
+    [
+      "Pergunte quando e como o consumo mudou",
+      "Redução recente após consumo persistente pode causar tremor, sudorese, ansiedade, náusea, insônia ou taquicardia. Antecedentes de convulsões ou delirium por abstinência, doença concomitante e sedativos aumentam preocupação. Outros diagnósticos, inclusive hipoglicemia, trauma, intoxicação e infecção, podem coexistir."
+    ],
+    [
+      "Alto risco exige acompanhamento próximo",
+      "Convulsões, delirium, alteração importante de consciência ou instabilidade requerem atenção emergencial. Escalas são auxiliares quando a pessoa consegue participar e não substituem avaliação em delirium ou quando o exame não é confiável. A equipe usa benzodiazepínicos em muitos casos de abstinência moderada ou grave, com monitorização e ajuste individual."
+    ],
+    [
+      "Proteja nutrição e continuidade",
+      "Avalie risco de deficiência de tiamina e necessidade de reposição, e corrija hipoglicemia sem atraso. Manejar abstinência não é o mesmo que tratar transtorno por uso de álcool. Após estabilização, combine retorno, opções terapêuticas e rede de apoio conforme preferências da pessoa."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Pergunte quando e como o consumo mudou",
+      "html": "<p>Redução recente após consumo persistente pode causar tremor, sudorese, ansiedade, náusea, insônia ou taquicardia. Antecedentes de convulsões ou delirium por abstinência, doença concomitante e sedativos aumentam preocupação. Outros diagnósticos, inclusive hipoglicemia, trauma, intoxicação e infecção, podem coexistir.</p>"
+    },
+    {
+      "title": "Alto risco exige acompanhamento próximo",
+      "html": "<p>Convulsões, delirium, alteração importante de consciência ou instabilidade requerem atenção emergencial. Escalas são auxiliares quando a pessoa consegue participar e não substituem avaliação em delirium ou quando o exame não é confiável. A equipe usa benzodiazepínicos em muitos casos de abstinência moderada ou grave, com monitorização e ajuste individual.</p>"
+    },
+    {
+      "title": "Proteja nutrição e continuidade",
+      "html": "<p>Avalie risco de deficiência de tiamina e necessidade de reposição, e corrija hipoglicemia sem atraso. Manejar abstinência não é o mesmo que tratar transtorno por uso de álcool. Após estabilização, combine retorno, opções terapêuticas e rede de apoio conforme preferências da pessoa.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "American Society of Addiction Medicine — Diretriz de manejo da abstinência alcoólica",
+      "url": "https://www.asam.org/quality-care/clinical-guidelines/alcohol-withdrawal-management-guideline/"
+    },
+    {
+      "title": "Estratégia MED — Dependência Química, resumo",
+      "url": "https://drive.google.com/file/d/1mTZEkNimAOtYXOY6cy8eft6kVfbfctMU/view"
+    }
+  ],
+  "case": {
+    "title": "História de convulsão por abstinência",
+    "presentation": "Paciente reduz consumo intenso e chega trêmulo, com vômitos e antecedente de convulsão de abstinência.",
+    "question": "O que muda o destino?",
+    "options": [
+      "Risco elevado exige avaliação e manejo monitorizado",
+      "Alta por estar alerta",
+      "Aguardar convulsão para tratar",
+      "Usar escore isolado sem história"
+    ],
+    "answer": 0,
+    "explanation": "Antecedente de evento grave modifica estratificação mesmo antes de nova complicação.",
+    "reference": {
+      "title": "American Society of Addiction Medicine — Diretriz de manejo da abstinência alcoólica",
+      "url": "https://www.asam.org/quality-care/clinical-guidelines/alcohol-withdrawal-management-guideline/"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "abstinencia-alcoolica:f001",
+      "question": "Escala clínica substitui avaliação no delirium?",
+      "answer": "Não. A aplicação depende do contexto; delirium exige avaliação de múltiplas causas e monitorização."
+    },
+    {
+      "id": "abstinencia-alcoolica:f002",
+      "question": "Tratar abstinência resolve por si só o transtorno por uso de álcool?",
+      "answer": "Não. A estabilização é só uma etapa; continuidade e opções de tratamento precisam ser organizadas."
+    }
+  ],
+  "questions": [
+    {
+      "id": "abstinencia-alcoolica:q001",
+      "stem": "Um homem com consumo intenso e prolongado de álcool reduz bruscamente a ingestão e desenvolve tremor intenso, taquicardia e sudorese. Ele relata ter convulsionado em uma tentativa anterior de parar e mora sozinho. Ainda não há alteração da consciência, e a equipe precisa decidir como conduzir o atendimento.\n\nQual abordagem é mais adequada?",
+      "options": [
+        "Avaliar e tratar em ambiente monitorizado pelo risco de complicações",
+        "Dar alta por não haver delirium agora",
+        "Aguardar convulsão para iniciar avaliação",
+        "Interpretar tremor como prova de abstinência sem considerar diferenciais"
+      ],
+      "answer": 0,
+      "explanation": "História de convulsão anterior e sintomas autonômicos atuais aumentam risco e justificam avaliação monitorizada, mesmo antes de complicação ou alteração do nível de consciência.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Um homem com consumo intenso e prolongado de álcool reduz bruscamente a ingestão e desenvolve tremor intenso, taquicardia e sudorese. Ele relata ter convulsionado em uma tentativa anterior de parar e mora sozinho. Ainda não há alteração da consciência, e a equipe precisa decidir como conduzir o atendimento.\n\nQual abordagem é mais adequada?",
+        "options": [
+          "Avaliar e tratar em ambiente monitorizado pelo risco de complicações",
+          "Dar alta por não haver delirium agora",
+          "Aguardar convulsão para iniciar avaliação",
+          "Interpretar tremor como prova de abstinência sem considerar diferenciais"
+        ],
+        "answer": 0,
+        "why": [
+          "História de convulsão anterior e sintomas autonômicos atuais aumentam risco e justificam avaliação monitorizada, mesmo antes de complicação ou alteração do nível de consciência.",
+          "Ausência de delirium no momento não elimina possibilidade de progressão, sobretudo com antecedente de evento grave e pouca rede de apoio.",
+          "Não é preciso aguardar uma nova convulsão, pois reconhecer o risco e atuar cedo ajuda a reduzir atrasos de tratamento e complicações.",
+          "Tremor pode ocorrer em abstinência, mas não dispensa investigar causas concorrentes ou associadas, como hipoglicemia, intoxicação, medicamentos ou doença sistêmica."
+        ],
+        "key": "Use antecedentes, gravidade e possibilidade de acompanhamento para decidir o destino.",
+        "ref": "American Society of Addiction Medicine — Diretriz de manejo da abstinência alcoólica",
+        "url": "https://www.asam.org/quality-care/clinical-guidelines/alcohol-withdrawal-management-guideline/",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese própria com leitura textual dirigida do acervo e confronto com referências oficiais. Nenhum enunciado ou imagem do acervo foi importado.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "American Society of Addiction Medicine — Diretriz de manejo da abstinência alcoólica",
+        "url": "https://www.asam.org/quality-care/clinical-guidelines/alcohol-withdrawal-management-guideline/",
+        "scope": "Estratificação de gravidade, tratamento monitorizado e continuidade do cuidado."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Estratégia MED — Dependência Química, resumo",
+        "url": "https://drive.google.com/file/d/1mTZEkNimAOtYXOY6cy8eft6kVfbfctMU/view",
+        "scope": "Leitura dirigida à seção de abstinência alcoólica, convulsões, delirium e decisão de local de cuidado. Arquivo no grupo “4. Dependência Química” da coleção “Psiquiatria - Extensivo”; não equivale à leitura integral da pasta.",
+        "driveFileId": "1mTZEkNimAOtYXOY6cy8eft6kVfbfctMU",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}

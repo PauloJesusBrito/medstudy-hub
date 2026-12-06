@@ -1,0 +1,138 @@
+{
+  "schemaVersion": 1,
+  "id": "nodulo-pulmonar-incidental",
+  "legacyIndex": null,
+  "area": "Clínica Médica",
+  "specialty": "Pneumologia",
+  "title": "Nódulo pulmonar incidental no adulto",
+  "subtitle": "Caracterização em tomografia, risco e seguimento escolhido pelo contexto",
+  "summary": [
+    [
+      "Confira o contexto em que a imagem foi feita",
+      "Nódulo incidental não é o mesmo que achado em programa de rastreio ou em pessoa já acompanhada por câncer. Compare exames anteriores, idade e história, incluindo tabagismo e condições que modificam risco. Se a imagem inicial não caracteriza a lesão, a equipe pode indicar tomografia adequada."
+    ],
+    [
+      "Descreva antes de decidir o intervalo",
+      "Medida, aspecto sólido ou subsólido, número, localização e crescimento orientam o próximo passo. Algumas imagens típicas de benignidade evitam exames desnecessários; outras precisam de seguimento, avaliação especializada ou investigação diagnóstica. Não use tamanho isolado em todos os casos."
+    ],
+    [
+      "A diretriz tem uma população-alvo",
+      "As recomendações Fleischner para nódulos incidentais não se aplicam automaticamente a rastreamento, pessoas imunossuprimidas, pessoas com câncer conhecido ou menores de 35 anos. Registre a estratégia pactuada e organize acompanhamento para não perder uma imagem que precise de comparação."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Confira o contexto em que a imagem foi feita",
+      "html": "<p>Nódulo incidental não é o mesmo que achado em programa de rastreio ou em pessoa já acompanhada por câncer. Compare exames anteriores, idade e história, incluindo tabagismo e condições que modificam risco. Se a imagem inicial não caracteriza a lesão, a equipe pode indicar tomografia adequada.</p>"
+    },
+    {
+      "title": "Descreva antes de decidir o intervalo",
+      "html": "<p>Medida, aspecto sólido ou subsólido, número, localização e crescimento orientam o próximo passo. Algumas imagens típicas de benignidade evitam exames desnecessários; outras precisam de seguimento, avaliação especializada ou investigação diagnóstica. Não use tamanho isolado em todos os casos.</p>"
+    },
+    {
+      "title": "A diretriz tem uma população-alvo",
+      "html": "<p>As recomendações Fleischner para nódulos incidentais não se aplicam automaticamente a rastreamento, pessoas imunossuprimidas, pessoas com câncer conhecido ou menores de 35 anos. Registre a estratégia pactuada e organize acompanhamento para não perder uma imagem que precise de comparação.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "Fleischner Society — Manejo de nódulos incidentais em tomografia",
+      "url": "https://pubs.rsna.org/doi/10.1148/radiol.2017161659"
+    },
+    {
+      "title": "Estratégia MED — Neoplasias Pulmonares, resumo",
+      "url": "https://drive.google.com/file/d/1Z24u-YG9MP5X5BgD3CtWtAGHkVFmXd8g/view"
+    }
+  ],
+  "case": {
+    "title": "Achado com câncer prévio",
+    "presentation": "Pessoa em acompanhamento de neoplasia ativa tem pequeno nódulo pulmonar em tomografia.",
+    "question": "Qual interpretação?",
+    "options": [
+      "Aplicar avaliação individual no contexto oncológico",
+      "Usar fluxo incidental sem exceção",
+      "Declarar metástase por definição",
+      "Desconsiderar o nódulo se for pequeno"
+    ],
+    "answer": 0,
+    "explanation": "Nódulos em pessoas com câncer conhecido não seguem automaticamente as recomendações para achado incidental de rotina.",
+    "reference": {
+      "title": "Fleischner Society — Manejo de nódulos incidentais em tomografia",
+      "url": "https://pubs.rsna.org/doi/10.1148/radiol.2017161659"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "nodulo-pulmonar-incidental:f001",
+      "question": "Nódulo incidental e nódulo de rastreamento usam sempre a mesma regra?",
+      "answer": "Não. População, finalidade do exame e classificação podem exigir fluxos diferentes."
+    },
+    {
+      "id": "nodulo-pulmonar-incidental:f002",
+      "question": "Por que comparar exames prévios?",
+      "answer": "Estabilidade, crescimento ou mudança do componente sólido podem alterar o risco e o plano."
+    }
+  ],
+  "questions": [
+    {
+      "id": "nodulo-pulmonar-incidental:q001",
+      "stem": "Uma mulher de 52 anos tem pequeno nódulo pulmonar encontrado em tomografia feita por outro motivo. É acompanhada por neoplasia ativa, e o laudo anterior ainda não foi comparado. A equipe discute se basta aplicar automaticamente a tabela Fleischner prevista para nódulos incidentais na população geral.\n\nQual abordagem é mais apropriada?",
+      "options": [
+        "Aplicar tabela sem considerar câncer conhecido",
+        "Avaliar no contexto oncológico e comparar exames prévios antes de definir estratégia",
+        "Assumir metástase apenas pela presença do nódulo",
+        "Dispensar avaliação porque o nódulo é pequeno"
+      ],
+      "answer": 1,
+      "explanation": "Contexto oncológico, características da imagem e evolução em exames prévios orientam seguimento e necessidade de avaliação especializada, evitando uso automático de outra população.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Uma mulher de 52 anos tem pequeno nódulo pulmonar encontrado em tomografia feita por outro motivo. É acompanhada por neoplasia ativa, e o laudo anterior ainda não foi comparado. A equipe discute se basta aplicar automaticamente a tabela Fleischner prevista para nódulos incidentais na população geral.\n\nQual abordagem é mais apropriada?",
+        "options": [
+          "Aplicar tabela sem considerar câncer conhecido",
+          "Avaliar no contexto oncológico e comparar exames prévios antes de definir estratégia",
+          "Assumir metástase apenas pela presença do nódulo",
+          "Dispensar avaliação porque o nódulo é pequeno"
+        ],
+        "answer": 1,
+        "why": [
+          "O algoritmo de nódulos incidentais não se aplica automaticamente a pessoas com câncer conhecido, cujo diagnóstico prévio pode alterar a avaliação de risco.",
+          "Contexto oncológico, características da imagem e evolução em exames prévios orientam seguimento e necessidade de avaliação especializada, evitando uso automático de outra população.",
+          "Câncer conhecido não prova a etiologia de cada nódulo, que pode também ter causas benignas ou outras condições que exigem interpretação dirigida.",
+          "Tamanho não é critério isolado para dispensar avaliação em cenário oncológico; é necessário integrar contexto, características e comparação com exames anteriores."
+        ],
+        "key": "Antes de usar uma tabela, confira se o paciente pertence à população para a qual ela foi construída.",
+        "ref": "Fleischner Society — Manejo de nódulos incidentais em tomografia",
+        "url": "https://pubs.rsna.org/doi/10.1148/radiol.2017161659",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese própria com leitura textual dirigida do acervo e confronto com referências oficiais. Nenhum enunciado ou imagem do acervo foi importado.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "Fleischner Society — Manejo de nódulos incidentais em tomografia",
+        "url": "https://pubs.rsna.org/doi/10.1148/radiol.2017161659",
+        "scope": "Elegibilidade, características do nódulo, risco e seguimento."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Estratégia MED — Neoplasias Pulmonares, resumo",
+        "url": "https://drive.google.com/file/d/1Z24u-YG9MP5X5BgD3CtWtAGHkVFmXd8g/view",
+        "scope": "Leitura dirigida à seção de nódulo pulmonar e avaliação de risco; não cobre o tratamento oncológico. Arquivo no grupo “8. Neoplasias Pulmonares” da coleção “Pneumologia-extensivo”; não equivale à leitura integral da pasta.",
+        "driveFileId": "1Z24u-YG9MP5X5BgD3CtWtAGHkVFmXd8g",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}

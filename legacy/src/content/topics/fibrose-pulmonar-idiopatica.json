@@ -1,0 +1,147 @@
+{
+  "schemaVersion": 1,
+  "id": "fibrose-pulmonar-idiopatica",
+  "legacyIndex": null,
+  "area": "Clínica Médica",
+  "specialty": "Pneumologia",
+  "title": "Fibrose pulmonar idiopática: reconhecimento e avaliação",
+  "subtitle": "Dispneia progressiva, tomografia de alta resolução e diagnóstico interdisciplinar",
+  "summary": [
+    [
+      "Suspeite diante de dispneia e tosse seca progressivas",
+      "Crepitações bibasais finas e, às vezes, hipocratismo ajudam a reconhecer doença intersticial em contexto compatível. Documente tabagismo, exposições ocupacionais e ambientais, medicamentos e sinais de doença autoimune. Fibrose não é sinônimo de causa idiopática."
+    ],
+    [
+      "Tomografia de alta resolução informa o padrão, não decide sozinha a causa",
+      "Reticulação subpleural e basal, bronquiectasias de tração e faveolamento podem compor padrão de pneumonia intersticial usual. Padrão semelhante pode aparecer em outras doenças. A médica ou o médico do paciente integra o contexto e a imagem em discussão multidisciplinar; decisão de amostragem é seletiva."
+    ],
+    [
+      "Avalie trajetória e necessidade de suporte",
+      "Registre função pulmonar e repercussão no esforço conforme a avaliação, além de sintomas e progressão. Encaminhe para equipe especializada para definir etiologia, tratamento antifibrótico quando indicado e cuidados como reabilitação e oxigênio conforme critérios. Deterioração rápida exige buscar causas agudas, não atribuir automaticamente à progressão da fibrose."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Suspeite diante de dispneia e tosse seca progressivas",
+      "html": "<p>Crepitações bibasais finas e, às vezes, hipocratismo ajudam a reconhecer doença intersticial em contexto compatível. Documente tabagismo, exposições ocupacionais e ambientais, medicamentos e sinais de doença autoimune. Fibrose não é sinônimo de causa idiopática.</p>"
+    },
+    {
+      "title": "Tomografia de alta resolução informa o padrão, não decide sozinha a causa",
+      "html": "<p>Reticulação subpleural e basal, bronquiectasias de tração e faveolamento podem compor padrão de pneumonia intersticial usual. Padrão semelhante pode aparecer em outras doenças. A médica ou o médico do paciente integra o contexto e a imagem em discussão multidisciplinar; decisão de amostragem é seletiva.</p>"
+    },
+    {
+      "title": "Avalie trajetória e necessidade de suporte",
+      "html": "<p>Registre função pulmonar e repercussão no esforço conforme a avaliação, além de sintomas e progressão. Encaminhe para equipe especializada para definir etiologia, tratamento antifibrótico quando indicado e cuidados como reabilitação e oxigênio conforme critérios. Deterioração rápida exige buscar causas agudas, não atribuir automaticamente à progressão da fibrose.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "ATS, ERS, JRS e ALAT — Diretriz de fibrose pulmonar idiopática e fibrose pulmonar progressiva (2022)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9851481/"
+    },
+    {
+      "title": "ERS e ATS — Classificação multidisciplinar das pneumonias intersticiais (2025)",
+      "url": "https://doi.org/10.1183/13993003.00158-2025"
+    },
+    {
+      "title": "Estratégia MED — Interstício, Bronquiectasias, Hipertensão Pulmonar e Pneumotórax, resumo",
+      "url": "https://drive.google.com/file/d/1pXg7bUgwIGRfs7g21f14IFMnv0SMKFuP/view"
+    }
+  ],
+  "case": {
+    "title": "Fibrose basal com exposição",
+    "presentation": "Pessoa com tosse seca e tomografia de padrão fibrótico relata exposição crônica importante a aves.",
+    "question": "Qual interpretação?",
+    "options": [
+      "Considerar outras causas antes de classificar como idiopática",
+      "Confirmar FPI apenas pela tomografia",
+      "Excluir doença intersticial pela exposição",
+      "Indicar biópsia para todos sem avaliação"
+    ],
+    "answer": 0,
+    "explanation": "A exposição muda o diferencial, e o padrão tomográfico deve ser discutido com os achados clínicos.",
+    "reference": {
+      "title": "ATS, ERS, JRS e ALAT — Diretriz de fibrose pulmonar idiopática e fibrose pulmonar progressiva (2022)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9851481/"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "fibrose-pulmonar-idiopatica:f001",
+      "question": "Padrão de pneumonia intersticial usual equivale sempre a fibrose pulmonar idiopática?",
+      "answer": "Não. Outras etiologias também podem cursar com esse padrão."
+    },
+    {
+      "id": "fibrose-pulmonar-idiopatica:f002",
+      "question": "Qual exame de imagem é central na avaliação do padrão intersticial?",
+      "answer": "Tomografia de alta resolução, interpretada com história clínica e discussão especializada."
+    }
+  ],
+  "questions": [
+    {
+      "id": "fibrose-pulmonar-idiopatica:q001",
+      "stem": "Um homem de 68 anos tem tosse seca, dispneia progressiva e crepitações basais. A tomografia de alta resolução mostra reticulação subpleural e bronquiectasias de tração. A equipe ainda não investigou exposições ambientais, medicamentos, sinais sistêmicos ou antecedentes que poderiam esclarecer a origem da fibrose.\n\nQual conclusão inicial é mais apropriada?",
+      "options": [
+        "Confirmar fibrose idiopática exclusivamente pela imagem",
+        "Integrar o padrão à história e investigar causas em avaliação especializada",
+        "Prescrever corticoide de rotina sem avaliar a etiologia",
+        "Excluir doença pulmonar pela ausência de hemoptise"
+      ],
+      "answer": 1,
+      "explanation": "O quadro é compatível com doença intersticial fibrótica; história dirigida e discussão multidisciplinar ajudam a estabelecer causa, risco e necessidade de exames adicionais.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Um homem de 68 anos tem tosse seca, dispneia progressiva e crepitações basais. A tomografia de alta resolução mostra reticulação subpleural e bronquiectasias de tração. A equipe ainda não investigou exposições ambientais, medicamentos, sinais sistêmicos ou antecedentes que poderiam esclarecer a origem da fibrose.\n\nQual conclusão inicial é mais apropriada?",
+        "options": [
+          "Confirmar fibrose idiopática exclusivamente pela imagem",
+          "Integrar o padrão à história e investigar causas em avaliação especializada",
+          "Prescrever corticoide de rotina sem avaliar a etiologia",
+          "Excluir doença pulmonar pela ausência de hemoptise"
+        ],
+        "answer": 1,
+        "why": [
+          "A imagem define características morfológicas, mas não exclui outras causas de fibrose e não é suficiente por si só para concluir etiologia idiopática.",
+          "O quadro é compatível com doença intersticial fibrótica; história dirigida e discussão multidisciplinar ajudam a estabelecer causa, risco e necessidade de exames adicionais.",
+          "Corticoide não é tratamento universal de fibrose pulmonar, e instituí-lo sem esclarecer o contexto não substitui avaliação etiológica e tratamento indicado.",
+          "Hemoptise não é necessária para a apresentação de doença intersticial fibrótica, que com frequência causa dispneia progressiva e tosse seca em vez de sangramento."
+        ],
+        "key": "Do padrão radiológico à etiologia há uma decisão clínica e multidisciplinar.",
+        "ref": "ATS, ERS, JRS e ALAT — Diretriz de fibrose pulmonar idiopática e fibrose pulmonar progressiva (2022)",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9851481/",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese própria com leitura textual dirigida do acervo e confronto com referências oficiais. Nenhum enunciado ou imagem do acervo foi importado.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "ATS, ERS, JRS e ALAT — Diretriz de fibrose pulmonar idiopática e fibrose pulmonar progressiva (2022)",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9851481/",
+        "scope": "Classificação tomográfica, discussão multidisciplinar e manejo específico da fibrose."
+      },
+      {
+        "title": "ERS e ATS — Classificação multidisciplinar das pneumonias intersticiais (2025)",
+        "url": "https://doi.org/10.1183/13993003.00158-2025",
+        "scope": "Distinção entre padrões morfológicos e etiologia clínica."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Estratégia MED — Interstício, Bronquiectasias, Hipertensão Pulmonar e Pneumotórax, resumo",
+        "url": "https://drive.google.com/file/d/1pXg7bUgwIGRfs7g21f14IFMnv0SMKFuP/view",
+        "scope": "Leitura adicional da seção de doença intersticial e fibrose pulmonar idiopática. Mesmo PDF usado parcialmente para dois outros temas, sem duplicar o documento consultado. Arquivo no grupo “7. Miscelânea (Interstício Bronquiectasias Hipertensão Pulmonar e Pneumotórax)” da coleção “Pneumologia-extensivo”; não equivale à leitura integral da pasta.",
+        "driveFileId": "1pXg7bUgwIGRfs7g21f14IFMnv0SMKFuP",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}
