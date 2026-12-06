@@ -1,0 +1,138 @@
+{
+  "schemaVersion": 1,
+  "id": "hipomagnesemia-avaliacao",
+  "legacyIndex": null,
+  "area": "Clínica Médica",
+  "specialty": "Endocrinologia",
+  "title": "Hipomagnesemia no adulto",
+  "subtitle": "Reconhecer causas, alterações associadas e sinais de gravidade",
+  "summary": [
+    [
+      "Procure perdas e exposição a medicamentos",
+      "Diarreia, absorção reduzida, diuréticos e outros medicamentos podem contribuir. Trace o tempo do distúrbio e avalie função renal. Nem toda alteração tem causa única e corrigir o número sem abordar a perda favorece recorrência."
+    ],
+    [
+      "Potássio e cálcio acrescentam informação",
+      "Hipomagnesemia pode coexistir com hipocalemia ou hipocalcemia e dificultar a correção. Em alteração persistente apesar de reposição, procure o distúrbio combinado. Manifestações significativas incluem tetania, convulsão ou arritmia e exigem avaliação urgente."
+    ],
+    [
+      "A urgência e a via dependem do quadro",
+      "Sintomas, ECG, magnitude da alteração e função renal orientam necessidade de monitoramento e escolha da via. Evite esquema universal, particularmente em disfunção renal. Reavalie cálcio, potássio e magnésio conforme evolução e causa."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Procure perdas e exposição a medicamentos",
+      "html": "<p>Diarreia, absorção reduzida, diuréticos e outros medicamentos podem contribuir. Trace o tempo do distúrbio e avalie função renal. Nem toda alteração tem causa única e corrigir o número sem abordar a perda favorece recorrência.</p>"
+    },
+    {
+      "title": "Potássio e cálcio acrescentam informação",
+      "html": "<p>Hipomagnesemia pode coexistir com hipocalemia ou hipocalcemia e dificultar a correção. Em alteração persistente apesar de reposição, procure o distúrbio combinado. Manifestações significativas incluem tetania, convulsão ou arritmia e exigem avaliação urgente.</p>"
+    },
+    {
+      "title": "A urgência e a via dependem do quadro",
+      "html": "<p>Sintomas, ECG, magnitude da alteração e função renal orientam necessidade de monitoramento e escolha da via. Evite esquema universal, particularmente em disfunção renal. Reavalie cálcio, potássio e magnésio conforme evolução e causa.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "NHS Specialist Pharmacy Service — Tratamento da hipomagnesemia aguda em adultos",
+      "url": "https://sps.nhs.uk/articles/treating-acute-hypomagnesaemia-in-adults/"
+    },
+    {
+      "title": "Estratégia MED — Magnésio e Fosfato, livro digital",
+      "url": "https://drive.google.com/file/d/1V8b3qwSioJNytY-IxiSm2ZpQNM2p0hIB/view"
+    }
+  ],
+  "case": {
+    "title": "Potássio continua baixo",
+    "presentation": "Adulto em uso de diurético tem hipocalemia persistente apesar da abordagem inicial.",
+    "question": "Qual alteração associada vale pesquisar?",
+    "options": [
+      "Hipomagnesemia",
+      "Hipernatremia em todo caso",
+      "Deficiência obrigatória de ferro",
+      "Ausência de outro distúrbio por definição"
+    ],
+    "answer": 0,
+    "explanation": "Magnésio baixo pode dificultar a correção do potássio.",
+    "reference": {
+      "title": "NHS Specialist Pharmacy Service — Tratamento da hipomagnesemia aguda em adultos",
+      "url": "https://sps.nhs.uk/articles/treating-acute-hypomagnesaemia-in-adults/"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "hipomagnesemia-avaliacao:f001",
+      "question": "Que exames devem acompanhar a avaliação inicial conforme o quadro?",
+      "answer": "Potássio, cálcio e função renal; ECG quando sintomas ou gravidade justificam."
+    },
+    {
+      "id": "hipomagnesemia-avaliacao:f002",
+      "question": "Diarreia pode contribuir para hipomagnesemia?",
+      "answer": "Sim. É uma fonte possível de perda gastrointestinal."
+    }
+  ],
+  "questions": [
+    {
+      "id": "hipomagnesemia-avaliacao:q001",
+      "stem": "Uma mulher de 68 anos apresenta hipocalemia recorrente durante internação, apesar da abordagem inicial. Ela tem diarreia persistente e usa um diurético. Está sem sinais de instabilidade no momento da avaliação, e a equipe pretende identificar fatores que dificultam a correção do potássio.\n\nQual conduta é mais apropriada?",
+      "options": [
+        "Apenas aumentar potássio, sem revisar causas nem outros eletrólitos",
+        "Dosar magnésio, rever as perdas e avaliar a função renal",
+        "Desconsiderar diarreia porque toda perda de potássio é renal",
+        "Prescrever reposição intravenosa padronizada sem exames nem avaliação clínica"
+      ],
+      "answer": 1,
+      "explanation": "Diarreia e diurético podem interferir no equilíbrio eletrolítico, e magnésio baixo deve ser investigado quando a correção do potássio é difícil.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Uma mulher de 68 anos apresenta hipocalemia recorrente durante internação, apesar da abordagem inicial. Ela tem diarreia persistente e usa um diurético. Está sem sinais de instabilidade no momento da avaliação, e a equipe pretende identificar fatores que dificultam a correção do potássio.\n\nQual conduta é mais apropriada?",
+        "options": [
+          "Apenas aumentar potássio, sem revisar causas nem outros eletrólitos",
+          "Dosar magnésio, rever as perdas e avaliar a função renal",
+          "Desconsiderar diarreia porque toda perda de potássio é renal",
+          "Prescrever reposição intravenosa padronizada sem exames nem avaliação clínica"
+        ],
+        "answer": 1,
+        "why": [
+          "Aumentar reposição sem investigar pode não corrigir a alteração se persistirem perdas ou houver magnésio baixo contribuindo para a hipocalemia.",
+          "Diarreia e diurético podem interferir no equilíbrio eletrolítico, e magnésio baixo deve ser investigado quando a correção do potássio é difícil.",
+          "Perdas gastrointestinais e renais podem coexistir; afirmar que todo potássio baixo é de origem renal ignora uma pista da história.",
+          "Via e necessidade de reposição dependem do distúrbio documentado, dos sintomas e da função renal, e não devem seguir esquema universal."
+        ],
+        "key": "Em hipocalemia de difícil correção, pense no magnésio e na fonte da perda.",
+        "ref": "NHS Specialist Pharmacy Service — Tratamento da hipomagnesemia aguda em adultos",
+        "url": "https://sps.nhs.uk/articles/treating-acute-hypomagnesaemia-in-adults/",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese própria com leitura textual dirigida do acervo e confronto com referências oficiais. Nenhum enunciado ou imagem do acervo foi importado.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "NHS Specialist Pharmacy Service — Tratamento da hipomagnesemia aguda em adultos",
+        "url": "https://sps.nhs.uk/articles/treating-acute-hypomagnesaemia-in-adults/",
+        "scope": "Gravidade, eletrolíticos associados, função renal e monitoramento."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Estratégia MED — Magnésio e Fosfato, livro digital",
+        "url": "https://drive.google.com/file/d/1V8b3qwSioJNytY-IxiSm2ZpQNM2p0hIB/view",
+        "scope": "Leitura dirigida às causas e manifestações da hipomagnesemia, incluindo sua relação com hipocalemia persistente. Arquivo no grupo “15. Metabolismo Ósseo e Mineral - Magnésio e Fosfato” da coleção “Endocrinologia-extensivo”; não equivale à leitura integral da pasta.",
+        "driveFileId": "1V8b3qwSioJNytY-IxiSm2ZpQNM2p0hIB",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}

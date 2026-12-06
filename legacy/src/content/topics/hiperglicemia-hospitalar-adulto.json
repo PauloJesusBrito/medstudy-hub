@@ -1,0 +1,138 @@
+{
+  "schemaVersion": 1,
+  "id": "hiperglicemia-hospitalar-adulto",
+  "legacyIndex": null,
+  "area": "Clínica Médica",
+  "specialty": "Endocrinologia",
+  "title": "Hiperglicemia no adulto hospitalizado",
+  "subtitle": "Reconhecimento, metas contextualizadas e prevenção de hipoglicemia",
+  "summary": [
+    [
+      "Hiperglicemia hospitalar tem causas variadas",
+      "Diabetes conhecido, doença aguda ou medicamentos podem elevar a glicemia. Se a hiperglicemia for identificada na admissão, verifique hemoglobina glicada recente ou nova medida quando apropriado para ajudar a distinguir padrão crônico de resposta aguda. Interprete a hemoglobina glicada com atenção a interferentes."
+    ],
+    [
+      "Metas e esquema dependem do setor e do risco",
+      "Em muitos pacientes críticos tratados, a ADA adota 140 a 180 mg/dL como faixa típica. Fora da UTI, a meta costuma ser 100 a 180 mg/dL quando alcançável sem hipoglicemia significativa. Não use uma única meta para todos e organize monitoramento, especialmente após mudanças de alimentação, terapia ou função renal."
+    ],
+    [
+      "Jejum não elimina necessidade de cobertura basal no diabetes tipo 1",
+      "A equipe deve ajustar o plano de acordo com ingestão e condição clínica. No diabetes tipo 1, não se pode substituir toda a insulina basal por correções ocasionais apenas porque o paciente está em jejum. Considere risco de hipoglicemia e protocole um plano para a alta."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Hiperglicemia hospitalar tem causas variadas",
+      "html": "<p>Diabetes conhecido, doença aguda ou medicamentos podem elevar a glicemia. Se a hiperglicemia for identificada na admissão, verifique hemoglobina glicada recente ou nova medida quando apropriado para ajudar a distinguir padrão crônico de resposta aguda. Interprete a hemoglobina glicada com atenção a interferentes.</p>"
+    },
+    {
+      "title": "Metas e esquema dependem do setor e do risco",
+      "html": "<p>Em muitos pacientes críticos tratados, a ADA adota 140 a 180 mg/dL como faixa típica. Fora da UTI, a meta costuma ser 100 a 180 mg/dL quando alcançável sem hipoglicemia significativa. Não use uma única meta para todos e organize monitoramento, especialmente após mudanças de alimentação, terapia ou função renal.</p>"
+    },
+    {
+      "title": "Jejum não elimina necessidade de cobertura basal no diabetes tipo 1",
+      "html": "<p>A equipe deve ajustar o plano de acordo com ingestão e condição clínica. No diabetes tipo 1, não se pode substituir toda a insulina basal por correções ocasionais apenas porque o paciente está em jejum. Considere risco de hipoglicemia e protocole um plano para a alta.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "American Diabetes Association — Standards of Care in Diabetes 2026: Diabetes Care in the Hospital",
+      "url": "https://doi.org/10.2337/dc26-s016"
+    },
+    {
+      "title": "Estratégia MED — Hiperglicemia Hospitalar, livro digital",
+      "url": "https://drive.google.com/file/d/16HRQpxPjmwFehLTSFCqGa5zZD5cnZy1E/view"
+    }
+  ],
+  "case": {
+    "title": "Jejum para exame",
+    "presentation": "Pessoa com diabetes tipo 1 ficará em jejum para procedimento, sem instabilidade atual.",
+    "question": "Qual princípio protege de descompensação?",
+    "options": [
+      "Planejar cobertura basal com ajuste e monitoramento",
+      "Suspender toda insulina até voltar a comer",
+      "Usar só correção eventual em todos os casos",
+      "Aplicar a mesma meta em toda internação"
+    ],
+    "answer": 0,
+    "explanation": "Jejum altera componentes ligados à refeição, mas não retira a necessidade basal no diabetes tipo 1.",
+    "reference": {
+      "title": "American Diabetes Association — Standards of Care in Diabetes 2026: Diabetes Care in the Hospital",
+      "url": "https://doi.org/10.2337/dc26-s016"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "hiperglicemia-hospitalar-adulto:f001",
+      "question": "Qual faixa de glicemia é típica para muitos pacientes críticos tratados?",
+      "answer": "140 a 180 mg/dL, com individualização."
+    },
+    {
+      "id": "hiperglicemia-hospitalar-adulto:f002",
+      "question": "Quando considerar hemoglobina glicada na admissão por hiperglicemia?",
+      "answer": "Se não houver medida dos últimos três meses e o teste for útil e interpretável no contexto."
+    }
+  ],
+  "questions": [
+    {
+      "id": "hiperglicemia-hospitalar-adulto:q001",
+      "stem": "Um homem de 36 anos com diabetes tipo 1 está internado na enfermaria e ficará em jejum para um procedimento programado. O paciente está estável, e a equipe quer prevenir tanto hipoglicemia quanto descompensação por falta de insulina, revendo o esquema durante o período sem alimentação.\n\nQual proposta é mais segura?",
+      "options": [
+        "Suspender toda insulina até a próxima refeição",
+        "Manter cobertura basal apropriada, ajustar componentes e monitorar conforme o protocolo",
+        "Manter cegamente o esquema de refeição mesmo sem ingestão",
+        "Trocar toda a cobertura basal por correções ocasionais apenas"
+      ],
+      "answer": 1,
+      "explanation": "A cobertura basal deve ser preservada com ajuste individual e monitoramento, enquanto as necessidades ligadas à ingestão são revistas pela equipe.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Um homem de 36 anos com diabetes tipo 1 está internado na enfermaria e ficará em jejum para um procedimento programado. O paciente está estável, e a equipe quer prevenir tanto hipoglicemia quanto descompensação por falta de insulina, revendo o esquema durante o período sem alimentação.\n\nQual proposta é mais segura?",
+        "options": [
+          "Suspender toda insulina até a próxima refeição",
+          "Manter cobertura basal apropriada, ajustar componentes e monitorar conforme o protocolo",
+          "Manter cegamente o esquema de refeição mesmo sem ingestão",
+          "Trocar toda a cobertura basal por correções ocasionais apenas"
+        ],
+        "answer": 1,
+        "why": [
+          "A retirada completa de insulina no diabetes tipo 1 durante jejum pode causar deficiência basal e precipitar descompensação, inclusive cetoacidose.",
+          "A cobertura basal deve ser preservada com ajuste individual e monitoramento, enquanto as necessidades ligadas à ingestão são revistas pela equipe.",
+          "Manter componente prandial sem avaliar a ausência de ingestão aumenta o risco de hipoglicemia e ignora a mudança na rotina do paciente.",
+          "Correção eventual não substitui insulina basal no diabetes tipo 1, pois reage ao valor glicêmico depois que a necessidade já existe."
+        ],
+        "key": "No tipo 1, jejum muda o esquema, mas não apaga a necessidade de insulina basal.",
+        "ref": "American Diabetes Association — Standards of Care in Diabetes 2026: Diabetes Care in the Hospital",
+        "url": "https://doi.org/10.2337/dc26-s016",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese própria com leitura textual dirigida do acervo e confronto com referências oficiais. Nenhum enunciado ou imagem do acervo foi importado.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "American Diabetes Association — Standards of Care in Diabetes 2026: Diabetes Care in the Hospital",
+        "url": "https://doi.org/10.2337/dc26-s016",
+        "scope": "Triagem hospitalar, metas contextualizadas, monitoramento e segurança."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Estratégia MED — Hiperglicemia Hospitalar, livro digital",
+        "url": "https://drive.google.com/file/d/16HRQpxPjmwFehLTSFCqGa5zZD5cnZy1E/view",
+        "scope": "Leitura dirigida a metas hospitalares e distinção entre nutrição e cobertura basal, conferida com a ADA 2026. Arquivo no grupo “06. Diabetes Mellitus - Hiperglicemia Hospitalar” da coleção “Endocrinologia-extensivo”; não equivale à leitura integral da pasta.",
+        "driveFileId": "16HRQpxPjmwFehLTSFCqGa5zZD5cnZy1E",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}

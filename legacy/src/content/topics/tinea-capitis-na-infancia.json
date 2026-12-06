@@ -1,0 +1,147 @@
+{
+  "schemaVersion": 1,
+  "id": "tinea-capitis-na-infancia",
+  "legacyIndex": null,
+  "area": "Pediatria",
+  "specialty": "Dermatologia Pediátrica",
+  "title": "Tinha do couro cabeludo na infância",
+  "subtitle": "Alopecia com descamação, diagnóstico e necessidade de tratamento sistêmico",
+  "summary": [
+    [
+      "Observe o couro cabeludo e o fio",
+      "Placas de alopecia com descamação e fios quebrados sugerem tinha do couro cabeludo. Diferencie de alopecia areata, dermatites e outras causas. Lesão dolorosa, elevada, intensamente inflamatória ou com secreção exige avaliação oportuna, inclusive para prevenir alopecia cicatricial."
+    ],
+    [
+      "Confirmação ajuda a escolher o manejo",
+      "Microscopia ou cultura de escamas e fios afetados podem orientar a investigação quando disponíveis. Uma hipótese clínica forte com inflamação importante não deve ficar sem avaliação enquanto se espera exame. Integre o caso com idade, apresentação e condições do paciente."
+    ],
+    [
+      "Shampoo isolado não resolve acometimento folicular",
+      "Tratamento do couro cabeludo costuma precisar de antifúngico sistêmico prescrito, escolhido conforme idade, peso, interações e protocolo. Produtos tópicos podem ter papel complementar, mas não substituem a abordagem sistêmica indicada. Organize reavaliação da resposta e verifique causas se o quadro persistir."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Observe o couro cabeludo e o fio",
+      "html": "<p>Placas de alopecia com descamação e fios quebrados sugerem tinha do couro cabeludo. Diferencie de alopecia areata, dermatites e outras causas. Lesão dolorosa, elevada, intensamente inflamatória ou com secreção exige avaliação oportuna, inclusive para prevenir alopecia cicatricial.</p>"
+    },
+    {
+      "title": "Confirmação ajuda a escolher o manejo",
+      "html": "<p>Microscopia ou cultura de escamas e fios afetados podem orientar a investigação quando disponíveis. Uma hipótese clínica forte com inflamação importante não deve ficar sem avaliação enquanto se espera exame. Integre o caso com idade, apresentação e condições do paciente.</p>"
+    },
+    {
+      "title": "Shampoo isolado não resolve acometimento folicular",
+      "html": "<p>Tratamento do couro cabeludo costuma precisar de antifúngico sistêmico prescrito, escolhido conforme idade, peso, interações e protocolo. Produtos tópicos podem ter papel complementar, mas não substituem a abordagem sistêmica indicada. Organize reavaliação da resposta e verifique causas se o quadro persistir.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "CDC — Treatment of Ringworm",
+      "url": "https://www.cdc.gov/ringworm/treatment/"
+    },
+    {
+      "title": "CDC — Clinical Overview of Ringworm",
+      "url": "https://www.cdc.gov/ringworm/hcp/clinical-overview/"
+    },
+    {
+      "title": "Estratégia MED — Dermatoses Infecciosas, livro digital",
+      "url": "https://drive.google.com/file/d/1wde7VVsQPSxYSY4jGx8l1KdlrEMTNZ2m/view"
+    }
+  ],
+  "case": {
+    "title": "Placa com fios partidos",
+    "presentation": "Criança apresenta placa com descamação e fios quebrados; avaliação clínica indica tinha do couro cabeludo.",
+    "question": "Qual princípio terapêutico é mais importante?",
+    "options": [
+      "Avaliar tratamento sistêmico, não depender de shampoo isolado",
+      "Usar shampoo isolado em todas as situações",
+      "Aplicar corticoide sem avaliação",
+      "Esperar cicatriz antes de tratar"
+    ],
+    "answer": 0,
+    "explanation": "O envolvimento folicular explica por que a terapia tópica isolada não costuma ser suficiente.",
+    "reference": {
+      "title": "CDC — Treatment of Ringworm",
+      "url": "https://www.cdc.gov/ringworm/treatment/"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "tinea-capitis-na-infancia:f001",
+      "question": "Qual achado sugere tinha em vez de alopecia areata típica?",
+      "answer": "Descamação na área afetada e fios quebrados aumentam a suspeita de tinha."
+    },
+    {
+      "id": "tinea-capitis-na-infancia:f002",
+      "question": "Shampoo antifúngico é substituto de tratamento sistêmico na tinha do couro cabeludo?",
+      "answer": "Não. Quando indicado, atua como complemento e não como única terapia."
+    }
+  ],
+  "questions": [
+    {
+      "id": "tinea-capitis-na-infancia:q001",
+      "stem": "Uma menina de oito anos tem duas placas de alopecia com descamação e fios quebrados. O material colhido na consulta corrobora a hipótese de tinha do couro cabeludo. Está bem, sem sinais sistêmicos, e a família pergunta se pode tratar apenas com shampoo antifúngico.\n\nQual orientação é mais adequada?",
+      "options": [
+        "Tratar somente com shampoo porque se trata da superfície da pele",
+        "Planejar antifúngico sistêmico prescrito e usar tópico apenas como complemento quando indicado",
+        "Usar corticoide isolado até aparecerem novos fios",
+        "Evitar tratamento até que a infecção cause cicatriz definitiva"
+      ],
+      "answer": 1,
+      "explanation": "O tratamento costuma requerer antifúngico sistêmico, escolhido com avaliação clínica; produtos tópicos podem complementar, mas não substituem a abordagem principal.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Uma menina de oito anos tem duas placas de alopecia com descamação e fios quebrados. O material colhido na consulta corrobora a hipótese de tinha do couro cabeludo. Está bem, sem sinais sistêmicos, e a família pergunta se pode tratar apenas com shampoo antifúngico.\n\nQual orientação é mais adequada?",
+        "options": [
+          "Tratar somente com shampoo porque se trata da superfície da pele",
+          "Planejar antifúngico sistêmico prescrito e usar tópico apenas como complemento quando indicado",
+          "Usar corticoide isolado até aparecerem novos fios",
+          "Evitar tratamento até que a infecção cause cicatriz definitiva"
+        ],
+        "answer": 1,
+        "why": [
+          "O acometimento do cabelo e do folículo torna insuficiente o tratamento tópico como única estratégia para esse tipo de dermatofitose.",
+          "O tratamento costuma requerer antifúngico sistêmico, escolhido com avaliação clínica; produtos tópicos podem complementar, mas não substituem a abordagem principal.",
+          "Corticoide isolado não elimina a micose e pode mascarar sinais relevantes, atrasando a estratégia direcionada para o acometimento do couro cabeludo.",
+          "A avaliação e tratamento oportunos ajudam a evitar complicações; aguardar cicatriz significa aceitar um desfecho que o cuidado pretende prevenir."
+        ],
+        "key": "Não extrapole o tratamento tópico da pele glabra para a tinha do couro cabeludo.",
+        "ref": "CDC — Treatment of Ringworm",
+        "url": "https://www.cdc.gov/ringworm/treatment/",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese própria com leitura textual dirigida do acervo e confronto com referências oficiais. Nenhum enunciado ou imagem do acervo foi importado.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "CDC — Treatment of Ringworm",
+        "url": "https://www.cdc.gov/ringworm/treatment/",
+        "scope": "Diferença entre tratamento de infecção no couro cabeludo e na pele glabra."
+      },
+      {
+        "title": "CDC — Clinical Overview of Ringworm",
+        "url": "https://www.cdc.gov/ringworm/hcp/clinical-overview/",
+        "scope": "Avaliação, confirmação diagnóstica e educação clínica."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Estratégia MED — Dermatoses Infecciosas, livro digital",
+        "url": "https://drive.google.com/file/d/1wde7VVsQPSxYSY4jGx8l1KdlrEMTNZ2m/view",
+        "scope": "Leitura restrita ao trecho de tinha do couro cabeludo, sem atribuir cobertura às demais dermatoses. Arquivo no grupo “04. Dermatoses Infecciosas” da coleção “Dermatologia- Extensivo”; não equivale à leitura integral da pasta.",
+        "driveFileId": "1wde7VVsQPSxYSY4jGx8l1KdlrEMTNZ2m",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}
