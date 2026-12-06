@@ -1,0 +1,138 @@
+{
+  "schemaVersion": 1,
+  "id": "diverticulite-seguimento-e-colonoscopia",
+  "legacyIndex": null,
+  "area": "Cirurgia",
+  "specialty": "Coloproctologia",
+  "title": "Seguimento após diverticulite: quando considerar colonoscopia",
+  "subtitle": "Separar a fase aguda da investigação após recuperação",
+  "summary": [
+    [
+      "Ao planejar seguimento, confirme o que ocorreu na fase aguda",
+      "Recupere o laudo, identifique se houve abscesso ou outra complicação e verifique exames prévios. O objetivo de uma avaliação colônica após a recuperação é excluir diagnósticos concorrentes e organizar a prevenção, não tratar uma coleção durante o episódio agudo."
+    ],
+    [
+      "Indicação depende da história e do último exame",
+      "A orientação da AGA favorece colonoscopia após diverticulite complicada e após o primeiro episódio não complicado, podendo dispensá-la naquele momento se houve colonoscopia recente de boa qualidade, sem motivo para acompanhamento precoce. Em episódios não complicados recorrentes, siga os intervalos habituais de rastreamento, salvo sinais de alarme ou outra indicação."
+    ],
+    [
+      "Planeje o momento sem ignorar sintomas novos",
+      "Após episódio agudo, usualmente aguarde seis a oito semanas ou resolução completa, o que demorar mais. Sangramento, perda ponderal, anemia ferropriva ou sintomas persistentes exigem avaliação dirigida e podem alterar o plano. Se a pessoa ainda tem febre e dor progressiva, reavalie possível complicação da fase aguda."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Ao planejar seguimento, confirme o que ocorreu na fase aguda",
+      "html": "<p>Recupere o laudo, identifique se houve abscesso ou outra complicação e verifique exames prévios. O objetivo de uma avaliação colônica após a recuperação é excluir diagnósticos concorrentes e organizar a prevenção, não tratar uma coleção durante o episódio agudo.</p>"
+    },
+    {
+      "title": "Indicação depende da história e do último exame",
+      "html": "<p>A orientação da AGA favorece colonoscopia após diverticulite complicada e após o primeiro episódio não complicado, podendo dispensá-la naquele momento se houve colonoscopia recente de boa qualidade, sem motivo para acompanhamento precoce. Em episódios não complicados recorrentes, siga os intervalos habituais de rastreamento, salvo sinais de alarme ou outra indicação.</p>"
+    },
+    {
+      "title": "Planeje o momento sem ignorar sintomas novos",
+      "html": "<p>Após episódio agudo, usualmente aguarde seis a oito semanas ou resolução completa, o que demorar mais. Sangramento, perda ponderal, anemia ferropriva ou sintomas persistentes exigem avaliação dirigida e podem alterar o plano. Se a pessoa ainda tem febre e dor progressiva, reavalie possível complicação da fase aguda.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "American Gastroenterological Association — atualização de prática clínica sobre diverticulite",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7878331/"
+    },
+    {
+      "title": "Livro Estratégico — Abdome Agudo Inflamatório: Diverticulite Aguda",
+      "url": "https://drive.google.com/file/d/115BDG8-2_Xe-z4By4TGb0W96cemLWBZx/view"
+    }
+  ],
+  "case": {
+    "title": "Episódio complicado já resolvido",
+    "presentation": "Adulto recupera-se de diverticulite com abscesso e não tem colonoscopia recente.",
+    "question": "Qual plano costuma ser apropriado?",
+    "options": [
+      "Fazer colonoscopia durante dor e febre apenas para confirmar abscesso",
+      "Planejar avaliação colônica após recuperação, conforme protocolo e condições clínicas",
+      "Dispensar seguimento porque a tomografia mostrou diverticulite",
+      "Repetir colonoscopia mensalmente"
+    ],
+    "answer": 1,
+    "explanation": "A evolução complicada orienta avaliar o cólon depois de resolver a inflamação aguda.",
+    "reference": {
+      "title": "American Gastroenterological Association — atualização de prática clínica sobre diverticulite",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7878331/"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "diverticulite-seguimento-e-colonoscopia:f001",
+      "question": "Se os sintomas ainda não tiverem resolvido em seis a oito semanas, faça colonoscopia de rotina mesmo assim?",
+      "answer": "Não automaticamente. Reavalie os sintomas e considere o maior intervalo entre seis a oito semanas e resolução completa no roteiro habitual."
+    },
+    {
+      "id": "diverticulite-seguimento-e-colonoscopia:f002",
+      "question": "Qual exame prévio pode mudar o plano após um primeiro episódio?",
+      "answer": "Colonoscopia recente, de boa qualidade e sem achados que exijam exame em intervalo curto."
+    }
+  ],
+  "questions": [
+    {
+      "id": "diverticulite-seguimento-e-colonoscopia:q001",
+      "stem": "Um adulto de 62 anos retorna após tratamento de um primeiro episódio de diverticulite complicada. Está recuperado, não relata sintomas atuais e não passou por colonoscopia recente. Durante a fase inicial houve uma coleção pericólica tratada pela equipe.\n\nQual estratégia de seguimento é mais apropriada?",
+      "options": [
+        "Dispensar avaliação colônica porque já houve imagem da coleção",
+        "Indicar colonoscopia ainda durante a fase inflamatória em qualquer caso",
+        "Planejar colonoscopia em momento apropriado após a recuperação, para avaliar causas alternativas e o cólon",
+        "Solicitar apenas repetição anual de antibiótico preventivo"
+      ],
+      "answer": 2,
+      "explanation": "Após recuperação de diverticulite complicada, a orientação favorece exame colônico no intervalo apropriado, individualizado conforme evolução e histórico clínico.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Um adulto de 62 anos retorna após tratamento de um primeiro episódio de diverticulite complicada. Está recuperado, não relata sintomas atuais e não passou por colonoscopia recente. Durante a fase inicial houve uma coleção pericólica tratada pela equipe.\n\nQual estratégia de seguimento é mais apropriada?",
+        "options": [
+          "Dispensar avaliação colônica porque já houve imagem da coleção",
+          "Indicar colonoscopia ainda durante a fase inflamatória em qualquer caso",
+          "Planejar colonoscopia em momento apropriado após a recuperação, para avaliar causas alternativas e o cólon",
+          "Solicitar apenas repetição anual de antibiótico preventivo"
+        ],
+        "answer": 2,
+        "why": [
+          "Imagem da fase aguda orienta o tratamento, mas não substitui necessariamente a avaliação colônica após um episódio complicado sem colonoscopia recente.",
+          "Na fase aguda, colonoscopia não é rotina para investigar a coleção e pode acrescentar risco ou dificuldade técnica sem resolver a urgência.",
+          "Após recuperação de diverticulite complicada, a orientação favorece exame colônico no intervalo apropriado, individualizado conforme evolução e histórico clínico.",
+          "Antibiótico preventivo periódico não responde à necessidade de excluir uma causa alternativa nem corresponde ao plano de seguimento proposto nesse contexto."
+        ],
+        "key": "A indicação depende das características do episódio; o momento depende da recuperação e dos sinais de alerta.",
+        "ref": "American Gastroenterological Association — atualização de prática clínica sobre diverticulite",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7878331/",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese própria com leitura textual dirigida do acervo e confronto com referências oficiais. Nenhum enunciado ou imagem do acervo foi importado.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "American Gastroenterological Association — atualização de prática clínica sobre diverticulite",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7878331/",
+        "scope": "Indicação após episódio complicado ou primeiro episódio não complicado, papel de colonoscopia recente e intervalo após recuperação."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Livro Estratégico — Abdome Agudo Inflamatório: Diverticulite Aguda",
+        "url": "https://drive.google.com/file/d/115BDG8-2_Xe-z4By4TGb0W96cemLWBZx/view",
+        "scope": "Leitura dirigida do trecho sobre colonoscopia após o episódio; indicação e exceções cotejadas com a orientação AGA. Arquivo no grupo “12. Abdome Agudo Inflamatório - Diverticulite Aguda” da coleção “Cirurgia - Extensivo”; não equivale à leitura integral da pasta.",
+        "driveFileId": "115BDG8-2_Xe-z4By4TGb0W96cemLWBZx",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}
