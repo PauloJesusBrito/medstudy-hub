@@ -1,0 +1,138 @@
+{
+  "schemaVersion": 1,
+  "id": "exantema-subito-roseola-na-infancia",
+  "legacyIndex": null,
+  "area": "Pediatria",
+  "specialty": "Atenção à criança",
+  "title": "Exantema súbito: como a sequência da febre ajuda a reconhecer o quadro",
+  "subtitle": "Roséola, diferenciais e sinais que exigem reavaliação",
+  "summary": [
+    [
+      "Pergunte quando a pele mudou em relação à febre",
+      "A apresentação típica em criança pequena tem alguns dias de febre, seguida pelo aparecimento de manchas rosadas, com frequência no tronco, quando a febre melhora. Nem todo exantema com febre é roséola, e o benefício da pista temporal é organizar o diagnóstico diferencial."
+    ],
+    [
+      "O estado geral pesa mais que o nome do exantema",
+      "Observe perfusão, hidratação, nível de alerta e sinais respiratórios. Manchas que não desaparecem à pressão em criança doente, sonolência persistente, dificuldade respiratória ou desidratação exigem avaliação imediata. Se há exposição ou contexto compatível com outra doença, avalie segundo o protocolo local."
+    ],
+    [
+      "Em quadro típico e estável, oriente observação e retorno",
+      "Cuidados de suporte e orientação sobre oferta de líquidos e sinais de piora costumam ser suficientes quando o exame é tranquilizador. Febre que não melhora, reaparece ou vem acompanhada de deterioração pede reavaliar a hipótese em vez de insistir em um diagnóstico inicial."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Pergunte quando a pele mudou em relação à febre",
+      "html": "<p>A apresentação típica em criança pequena tem alguns dias de febre, seguida pelo aparecimento de manchas rosadas, com frequência no tronco, quando a febre melhora. Nem todo exantema com febre é roséola, e o benefício da pista temporal é organizar o diagnóstico diferencial.</p>"
+    },
+    {
+      "title": "O estado geral pesa mais que o nome do exantema",
+      "html": "<p>Observe perfusão, hidratação, nível de alerta e sinais respiratórios. Manchas que não desaparecem à pressão em criança doente, sonolência persistente, dificuldade respiratória ou desidratação exigem avaliação imediata. Se há exposição ou contexto compatível com outra doença, avalie segundo o protocolo local.</p>"
+    },
+    {
+      "title": "Em quadro típico e estável, oriente observação e retorno",
+      "html": "<p>Cuidados de suporte e orientação sobre oferta de líquidos e sinais de piora costumam ser suficientes quando o exame é tranquilizador. Febre que não melhora, reaparece ou vem acompanhada de deterioração pede reavaliar a hipótese em vez de insistir em um diagnóstico inicial.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "OMS — guia de atenção primária a crianças e adolescentes",
+      "url": "https://www.paho.org/sites/default/files/who_2022_phc_children_adolescents_1.pdf#page=277"
+    },
+    {
+      "title": "Resumo Estratégico — Doenças Exantemáticas",
+      "url": "https://drive.google.com/file/d/1s0qh_p247cj_ecktEPzKG1h6nLrhpmmC/view"
+    }
+  ],
+  "case": {
+    "title": "Manchas depois de a febre ceder",
+    "presentation": "Criança de 15 meses fica ativa e afebril depois de três dias de febre. Surgem manchas rosadas no tronco, sem sinais de gravidade.",
+    "question": "Qual achado mais favorece roséola?",
+    "options": [
+      "Manchas começarem quando a febre cede",
+      "Manchas não desaparecerem quando pressionadas em criança prostrada",
+      "Febre piorar à medida que as manchas aparecem",
+      "Múltiplas vesículas dolorosas em região localizada"
+    ],
+    "answer": 0,
+    "explanation": "O exantema após a queda da febre é sugestivo quando a criança está bem e não há sinais de alarme.",
+    "reference": {
+      "title": "OMS — guia de atenção primária a crianças e adolescentes",
+      "url": "https://www.paho.org/sites/default/files/who_2022_phc_children_adolescents_1.pdf#page=277"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "exantema-subito-roseola-na-infancia:f001",
+      "question": "Em qual momento costuma surgir o exantema da roséola?",
+      "answer": "Durante ou logo após a melhora da febre."
+    },
+    {
+      "id": "exantema-subito-roseola-na-infancia:f002",
+      "question": "O padrão temporal permite ignorar prostração ou manchas não branqueáveis?",
+      "answer": "Não. Sinais de alarme orientam prioridade e investigação independente da hipótese inicial."
+    }
+  ],
+  "questions": [
+    {
+      "id": "exantema-subito-roseola-na-infancia:q001",
+      "stem": "Uma criança de 16 meses teve febre por três dias. A febre cedeu pela manhã e, depois disso, surgiram máculas rosadas no tronco que empalidecem à pressão. A criança voltou a brincar, aceita líquidos e não tem dificuldade respiratória, prostração nem outros sinais de gravidade ao exame.\n\nQual interpretação é mais apropriada?",
+      "options": [
+        "A sequência favorece exantema súbito; orientar cuidados de suporte e critérios de reavaliação",
+        "O padrão confirma infecção bacteriana que exige antibiótico de rotina",
+        "Manchas típicas permitem ignorar qualquer piora que venha a ocorrer",
+        "A febre que cedeu exclui todos os demais diagnósticos possíveis"
+      ],
+      "answer": 0,
+      "explanation": "A queda da febre antes das manchas e a recuperação do estado geral favorecem roséola, desde que a avaliação não identifique sinais de alerta.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Uma criança de 16 meses teve febre por três dias. A febre cedeu pela manhã e, depois disso, surgiram máculas rosadas no tronco que empalidecem à pressão. A criança voltou a brincar, aceita líquidos e não tem dificuldade respiratória, prostração nem outros sinais de gravidade ao exame.\n\nQual interpretação é mais apropriada?",
+        "options": [
+          "A sequência favorece exantema súbito; orientar cuidados de suporte e critérios de reavaliação",
+          "O padrão confirma infecção bacteriana que exige antibiótico de rotina",
+          "Manchas típicas permitem ignorar qualquer piora que venha a ocorrer",
+          "A febre que cedeu exclui todos os demais diagnósticos possíveis"
+        ],
+        "answer": 0,
+        "why": [
+          "A queda da febre antes das manchas e a recuperação do estado geral favorecem roséola, desde que a avaliação não identifique sinais de alerta.",
+          "O quadro não aponta isoladamente para infecção bacteriana e antibióticos não são parte da abordagem de suporte da roséola não complicada.",
+          "A aparência das manchas não garante evolução benigna; sinais de desidratação, dificuldade respiratória ou deterioração exigem reavaliação independentemente da hipótese inicial.",
+          "A relação temporal aumenta a probabilidade de roséola, mas deve ser interpretada junto com exame físico, contexto epidemiológico e evolução clínica."
+        ],
+        "key": "O encadeamento entre febre e manchas ajuda, mas é o estado clínico que define a prioridade.",
+        "ref": "OMS — guia de atenção primária a crianças e adolescentes",
+        "url": "https://www.paho.org/sites/default/files/who_2022_phc_children_adolescents_1.pdf#page=277",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese própria com leitura textual dirigida do acervo e confronto com referências oficiais. Nenhum enunciado ou imagem do acervo foi importado.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "OMS — guia de atenção primária a crianças e adolescentes",
+        "url": "https://www.paho.org/sites/default/files/who_2022_phc_children_adolescents_1.pdf#page=277",
+        "scope": "Quadro clínico de exantema súbito, avaliação de febre com manchas e diagnósticos diferenciais."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Resumo Estratégico — Doenças Exantemáticas",
+        "url": "https://drive.google.com/file/d/1s0qh_p247cj_ecktEPzKG1h6nLrhpmmC/view",
+        "scope": "Leitura dirigida da seção de roséola, relação temporal com febre e curso clínico. Nenhum conteúdo literal ou pergunta foi copiado. Arquivo no grupo “31. Doenças Exantemáticas” da coleção “Pediatria - Extensivo”; não equivale à leitura integral da pasta.",
+        "driveFileId": "1s0qh_p247cj_ecktEPzKG1h6nLrhpmmC",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}

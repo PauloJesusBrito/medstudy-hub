@@ -1,0 +1,138 @@
+{
+  "schemaVersion": 1,
+  "id": "drc-cronicidade-tfg-albuminuria",
+  "legacyIndex": null,
+  "area": "Clínica Médica",
+  "specialty": "Nefrologia",
+  "title": "Doença renal crônica: como combinar TFG e albuminúria",
+  "subtitle": "Confirmação da cronicidade e estratificação após um exame anormal",
+  "summary": [
+    [
+      "Uma alteração isolada não demonstra duração",
+      "Reveja resultados prévios, histórico, exame clínico e situações que possam indicar injúria renal aguda. Na KDIGO, cronicidade exige evidência de alteração por pelo menos três meses e pode ser documentada com exames anteriores, características de imagem e medidas repetidas. O prazo para confirmar cronicidade não deve adiar a investigação de uma queda aguda suspeita."
+    ],
+    [
+      "Meça albuminúria e TFG estimada como informações complementares",
+      "A relação albumina/creatinina urinária (ACR) ajuda a reconhecer lesão renal e estratificar risco. Uma ACR a partir de 30 mg/g, quando persistente, pode documentar lesão mesmo se a TFG estimada estiver acima de 60. Confirme achados conforme contexto, considerando causas transitórias e a qualidade da amostra."
+    ],
+    [
+      "Classifique só depois de entender o contexto",
+      "Causa, categoria de TFG e categoria de albuminúria ajudam a orientar investigação, seguimento e necessidade de avaliação especializada. Déficit de função renal, proteinúria importante, hematúria glomerular ou deterioração acelerada exigem investigação dirigida; o número isolado não define toda a conduta."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Uma alteração isolada não demonstra duração",
+      "html": "<p>Reveja resultados prévios, histórico, exame clínico e situações que possam indicar injúria renal aguda. Na KDIGO, cronicidade exige evidência de alteração por pelo menos três meses e pode ser documentada com exames anteriores, características de imagem e medidas repetidas. O prazo para confirmar cronicidade não deve adiar a investigação de uma queda aguda suspeita.</p>"
+    },
+    {
+      "title": "Meça albuminúria e TFG estimada como informações complementares",
+      "html": "<p>A relação albumina/creatinina urinária (ACR) ajuda a reconhecer lesão renal e estratificar risco. Uma ACR a partir de 30 mg/g, quando persistente, pode documentar lesão mesmo se a TFG estimada estiver acima de 60. Confirme achados conforme contexto, considerando causas transitórias e a qualidade da amostra.</p>"
+    },
+    {
+      "title": "Classifique só depois de entender o contexto",
+      "html": "<p>Causa, categoria de TFG e categoria de albuminúria ajudam a orientar investigação, seguimento e necessidade de avaliação especializada. Déficit de função renal, proteinúria importante, hematúria glomerular ou deterioração acelerada exigem investigação dirigida; o número isolado não define toda a conduta.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "KDIGO — diretriz de avaliação e manejo da DRC de 2024",
+      "url": "https://kdigo.org/wp-content/uploads/2024/03/KDIGO-2024-CKD-Guideline.pdf"
+    },
+    {
+      "title": "Mapa mental — Doença Renal Crônica",
+      "url": "https://drive.google.com/file/d/1orr2JfcPYiMFQeWGx7PPv-FBGr0UDZun/view"
+    }
+  ],
+  "case": {
+    "title": "Primeiro exame com TFG abaixo de 60",
+    "presentation": "Pessoa sem exames prévios conhecidos tem uma única TFG estimada de 54 em exame de rotina.",
+    "question": "Qual é a leitura inicial mais apropriada?",
+    "options": [
+      "Diagnosticar automaticamente DRC sem revisar valores prévios",
+      "Confirmar persistência e investigar possível alteração aguda de acordo com o contexto",
+      "Ignorar o resultado até o ano seguinte",
+      "Indicar diálise pelo resultado isolado"
+    ],
+    "answer": 1,
+    "explanation": "A alteração precisa de avaliação clínica e de cronicidade; uma medida isolada não estabelece DRC.",
+    "reference": {
+      "title": "KDIGO — diretriz de avaliação e manejo da DRC de 2024",
+      "url": "https://kdigo.org/wp-content/uploads/2024/03/KDIGO-2024-CKD-Guideline.pdf"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "drc-cronicidade-tfg-albuminuria:f001",
+      "question": "O que pode demonstrar cronicidade sem esperar três meses a partir de hoje?",
+      "answer": "Registros anteriores ou outras evidências documentadas de alteração persistente por pelo menos três meses."
+    },
+    {
+      "id": "drc-cronicidade-tfg-albuminuria:f002",
+      "question": "TFG estimada acima de 60 exclui DRC?",
+      "answer": "Não. Albuminúria persistente ou outros marcadores persistentes de lesão renal podem estabelecer a condição."
+    }
+  ],
+  "questions": [
+    {
+      "id": "drc-cronicidade-tfg-albuminuria:q001",
+      "stem": "Uma mulher de 57 anos com hipertensão faz exames de rotina. A TFG estimada está em 72 mL/min por 1,73 m² e a relação albumina/creatinina urinária vem em 85 mg/g pela primeira vez. Não há exames anteriores para estabelecer duração e ela está clinicamente bem.\n\nQual é a interpretação mais apropriada?",
+      "options": [
+        "A TFG acima de 60 exclui doença renal crônica",
+        "A ACR está elevada e merece confirmação e avaliação de persistência, sem diagnóstico definitivo por um resultado isolado",
+        "A ACR isolada já estabelece a duração de três meses",
+        "Não vale medir a ACR novamente porque ela não acrescenta informação à TFG"
+      ],
+      "answer": 1,
+      "explanation": "O resultado de albuminúria merece investigação e repetição orientada; se persistente, pode indicar DRC mesmo com TFG acima de 60.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Uma mulher de 57 anos com hipertensão faz exames de rotina. A TFG estimada está em 72 mL/min por 1,73 m² e a relação albumina/creatinina urinária vem em 85 mg/g pela primeira vez. Não há exames anteriores para estabelecer duração e ela está clinicamente bem.\n\nQual é a interpretação mais apropriada?",
+        "options": [
+          "A TFG acima de 60 exclui doença renal crônica",
+          "A ACR está elevada e merece confirmação e avaliação de persistência, sem diagnóstico definitivo por um resultado isolado",
+          "A ACR isolada já estabelece a duração de três meses",
+          "Não vale medir a ACR novamente porque ela não acrescenta informação à TFG"
+        ],
+        "answer": 1,
+        "why": [
+          "Uma TFG acima de 60 pode coexistir com lesão renal crônica quando há marcadores persistentes, como albuminúria documentada ao longo do tempo.",
+          "O resultado de albuminúria merece investigação e repetição orientada; se persistente, pode indicar DRC mesmo com TFG acima de 60.",
+          "O exame mostra a presença da alteração naquele momento, mas não é suficiente para datar seu início nem estabelecer cronicidade.",
+          "Repetir e interpretar ACR com a TFG melhora a avaliação de risco e ajuda a distinguir um achado transitório de lesão persistente."
+        ],
+        "key": "Confirme a duração e use TFG e albuminúria juntas.",
+        "ref": "KDIGO — diretriz de avaliação e manejo da DRC de 2024",
+        "url": "https://kdigo.org/wp-content/uploads/2024/03/KDIGO-2024-CKD-Guideline.pdf",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese própria com leitura textual dirigida do acervo e confronto com referências oficiais. Nenhum enunciado ou imagem do acervo foi importado.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "KDIGO — diretriz de avaliação e manejo da DRC de 2024",
+        "url": "https://kdigo.org/wp-content/uploads/2024/03/KDIGO-2024-CKD-Guideline.pdf",
+        "scope": "Repetição de achados incidentais, documentação da cronicidade e classificação pela causa, TFG e albuminúria."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Mapa mental — Doença Renal Crônica",
+        "url": "https://drive.google.com/file/d/1orr2JfcPYiMFQeWGx7PPv-FBGr0UDZun/view",
+        "scope": "Leitura dirigida da classificação por função renal. A pasta da Parte I não trouxe candidato textual; este documento da Parte II é material complementar distinto. A avaliação de cronicidade e albuminúria segue a KDIGO. Arquivo no grupo “04. Doença Renal Crônica (DRC) - Parte II” da coleção “Nefrologia - Extensivo 9”; não equivale à leitura integral da pasta.",
+        "driveFileId": "1orr2JfcPYiMFQeWGx7PPv-FBGr0UDZun",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}
