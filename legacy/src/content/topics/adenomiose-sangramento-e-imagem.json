@@ -1,0 +1,135 @@
+{
+  "schemaVersion": 1,
+  "id": "adenomiose-sangramento-e-imagem",
+  "legacyIndex": null,
+  "area": "Ginecologia e Obstetrícia",
+  "specialty": "Ginecologia",
+  "title": "Adenomiose: sangramento, dor e avaliação por imagem",
+  "subtitle": "Diferencial de sangramento uterino anormal e escolha do exame inicial",
+  "summary": [
+    [
+      "Reconheça o padrão sem fechar o diagnóstico no exame clínico",
+      "Adenomiose é caracterizada por glândulas e estroma endometriais no miométrio. Pode estar associada a fluxo menstrual intenso, dismenorreia e dor pélvica, mas também ser assintomática. Útero globoso pode ser uma pista, não um critério isolado, e miomas ou endometriose podem coexistir."
+    ],
+    [
+      "Avalie o sangramento e procure outras causas",
+      "Avalie intensidade, repercussão e sinais de instabilidade; em idade reprodutiva, exclua gestação quando houver possibilidade. Hemograma ajuda a avaliar repercussão do sangramento. O achado sugestivo de adenomiose não exclui outras causas de sangramento uterino anormal nem substitui avaliação endometrial quando indicada por idade, persistência ou fatores de risco."
+    ],
+    [
+      "Escolha a imagem conforme a pergunta",
+      "A ultrassonografia transvaginal é primeira linha na suspeita de adenomiose em pacientes sintomáticas. A ressonância pode complementar a investigação quando a ultrassonografia é inconclusiva, ou quando é necessário esclarecer anatomia para orientar o manejo. Discuta as opções com base na intensidade dos sintomas, desejo gestacional e preferências da paciente."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Reconheça o padrão sem fechar o diagnóstico no exame clínico",
+      "html": "<p>Adenomiose é caracterizada por glândulas e estroma endometriais no miométrio. Pode estar associada a fluxo menstrual intenso, dismenorreia e dor pélvica, mas também ser assintomática. Útero globoso pode ser uma pista, não um critério isolado, e miomas ou endometriose podem coexistir.</p>"
+    },
+    {
+      "title": "Avalie o sangramento e procure outras causas",
+      "html": "<p>Avalie intensidade, repercussão e sinais de instabilidade; em idade reprodutiva, exclua gestação quando houver possibilidade. Hemograma ajuda a avaliar repercussão do sangramento. O achado sugestivo de adenomiose não exclui outras causas de sangramento uterino anormal nem substitui avaliação endometrial quando indicada por idade, persistência ou fatores de risco.</p>"
+    },
+    {
+      "title": "Escolha a imagem conforme a pergunta",
+      "html": "<p>A ultrassonografia transvaginal é primeira linha na suspeita de adenomiose em pacientes sintomáticas. A ressonância pode complementar a investigação quando a ultrassonografia é inconclusiva, ou quando é necessário esclarecer anatomia para orientar o manejo. Discuta as opções com base na intensidade dos sintomas, desejo gestacional e preferências da paciente.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "FEBRASGO — protocolo de sangramento uterino anormal",
+      "url": "https://www.febrasgo.org.br/images/pec/anticoncepcao/n28---G---Sangramento-uterino-anormal.pdf"
+    },
+    {
+      "title": "Society of Obstetricians and Gynaecologists of Canada — diretriz nº 437",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37244746/"
+    }
+  ],
+  "case": {
+    "title": "Dor menstrual e fluxo intenso",
+    "presentation": "Mulher de 41 anos, estável, com fluxo menstrual aumentado e dismenorreia progressiva, tem teste de gravidez negativo.",
+    "question": "Qual a primeira modalidade de imagem para investigar adenomiose?",
+    "options": [
+      "Ultrassonografia transvaginal",
+      "Tomografia abdominal de rotina",
+      "Radiografia simples de pelve",
+      "Ressonância obrigatória como primeiro exame"
+    ],
+    "answer": 0,
+    "explanation": "A ultrassonografia transvaginal é primeira linha; a ressonância tem papel complementar.",
+    "reference": {
+      "title": "FEBRASGO — protocolo de sangramento uterino anormal",
+      "url": "https://www.febrasgo.org.br/images/pec/anticoncepcao/n28---G---Sangramento-uterino-anormal.pdf"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "adenomiose-sangramento-e-imagem:f001",
+      "question": "Fluxo intenso e útero globoso confirmam adenomiose?",
+      "answer": "Não. São pistas a integrar com história, avaliação de outras causas e achados de imagem."
+    },
+    {
+      "id": "adenomiose-sangramento-e-imagem:f002",
+      "question": "Quando considerar ressonância?",
+      "answer": "Quando a ultrassonografia não é conclusiva ou quando mais detalhamento anatômico mudar a avaliação ou o manejo."
+    }
+  ],
+  "questions": [
+    {
+      "id": "adenomiose-sangramento-e-imagem:q001",
+      "stem": "Uma mulher de 43 anos relata ciclos antes toleráveis, mas no último ano passou a apresentar fluxo mais intenso, cólicas progressivas e dor pélvica durante a menstruação. Está estável, o teste de gravidez é negativo e a avaliação inicial sugere adenomiose.\n\nQual é a abordagem de imagem mais apropriada?",
+      "options": [
+        "Confirmar o diagnóstico apenas pelos sintomas e não solicitar imagem",
+        "Solicitar primeiro tomografia com contraste",
+        "Solicitar ultrassonografia transvaginal e considerar ressonância se persistir dúvida relevante",
+        "Aguardar cirurgia para obter histologia antes de qualquer investigação"
+      ],
+      "answer": 2,
+      "explanation": "A ultrassonografia inicia a avaliação; se for inconclusiva e a dúvida importar para o cuidado, a ressonância pode complementar a informação.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Uma mulher de 43 anos relata ciclos antes toleráveis, mas no último ano passou a apresentar fluxo mais intenso, cólicas progressivas e dor pélvica durante a menstruação. Está estável, o teste de gravidez é negativo e a avaliação inicial sugere adenomiose.\n\nQual é a abordagem de imagem mais apropriada?",
+        "options": [
+          "Confirmar o diagnóstico apenas pelos sintomas e não solicitar imagem",
+          "Solicitar primeiro tomografia com contraste",
+          "Solicitar ultrassonografia transvaginal e considerar ressonância se persistir dúvida relevante",
+          "Aguardar cirurgia para obter histologia antes de qualquer investigação"
+        ],
+        "answer": 2,
+        "why": [
+          "Os sintomas se sobrepõem aos de outras condições, e o diagnóstico clínico isolado não delimita o problema nem avalia possíveis condições coexistentes.",
+          "Tomografia não é a modalidade de primeira linha para caracterizar adenomiose nesse quadro; a ultrassonografia transvaginal é a opção inicial recomendada.",
+          "A ultrassonografia inicia a avaliação; se for inconclusiva e a dúvida importar para o cuidado, a ressonância pode complementar a informação.",
+          "Exame histológico não é exigência para iniciar a investigação clínica e por imagem; aguardar cirurgia atrasaria a avaliação do sangramento e da dor."
+        ],
+        "key": "A ultrassonografia transvaginal vem primeiro; avalie outras causas do sangramento em paralelo.",
+        "ref": "FEBRASGO — protocolo de sangramento uterino anormal",
+        "url": "https://www.febrasgo.org.br/images/pec/anticoncepcao/n28---G---Sangramento-uterino-anormal.pdf",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Os slides localizados não foram utilizados. O capítulo é apoiado nas diretrizes oficiais, sem atribuir leitura do grupo.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": false,
+    "externalReview": [
+      {
+        "title": "FEBRASGO — protocolo de sangramento uterino anormal",
+        "url": "https://www.febrasgo.org.br/images/pec/anticoncepcao/n28---G---Sangramento-uterino-anormal.pdf",
+        "scope": "Adenomiose entre causas estruturais de sangramento e investigação clínica e por imagem."
+      },
+      {
+        "title": "Society of Obstetricians and Gynaecologists of Canada — diretriz nº 437",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/37244746/",
+        "scope": "Diagnóstico com imagem e manejo orientado pelos sintomas e planos reprodutivos."
+      }
+    ],
+    "sourceCoverage": []
+  }
+}

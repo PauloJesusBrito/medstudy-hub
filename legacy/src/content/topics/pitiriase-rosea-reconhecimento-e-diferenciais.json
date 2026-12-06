@@ -1,0 +1,147 @@
+{
+  "schemaVersion": 1,
+  "id": "pitiriase-rosea-reconhecimento-e-diferenciais",
+  "legacyIndex": null,
+  "area": "Clínica Médica",
+  "specialty": "Dermatologia",
+  "title": "Pitiríase rósea: reconhecimento e diagnósticos diferenciais",
+  "subtitle": "Placa inicial, distribuição das lesões e sinais que pedem investigação",
+  "summary": [
+    [
+      "Observe a sequência, não só o formato",
+      "A pitiríase rósea frequentemente começa com uma placa maior, seguida dias ou semanas depois de lesões menores e ovais. A descamação em colarete e a distribuição no tronco seguindo linhas de clivagem são pistas úteis. A apresentação é variável: ausência de uma placa inicial percebida não exclui o diagnóstico."
+    ],
+    [
+      "Procure dados que mudam o diferencial",
+      "Uma placa anular isolada pode lembrar dermatofitose, e uma erupção difusa atípica pode lembrar sífilis secundária ou exantema medicamentoso. Lesões em palmas ou plantas, sintomas sistêmicos, exposição relevante ou início após medicamento novo devem levar a reavaliar a hipótese. Conforme o padrão e a história, considere teste para sífilis ou exame micológico."
+    ],
+    [
+      "Explique a evolução e combine reavaliação",
+      "No padrão típico e sem sinais de alerta, o quadro tende a resolver espontaneamente. Se houver prurido, o manejo é orientado pelos sintomas e pelo contexto clínico. Combine retorno se a erupção se tornar atípica, persistir além do esperado ou se surgirem sintomas gerais."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Observe a sequência, não só o formato",
+      "html": "<p>A pitiríase rósea frequentemente começa com uma placa maior, seguida dias ou semanas depois de lesões menores e ovais. A descamação em colarete e a distribuição no tronco seguindo linhas de clivagem são pistas úteis. A apresentação é variável: ausência de uma placa inicial percebida não exclui o diagnóstico.</p>"
+    },
+    {
+      "title": "Procure dados que mudam o diferencial",
+      "html": "<p>Uma placa anular isolada pode lembrar dermatofitose, e uma erupção difusa atípica pode lembrar sífilis secundária ou exantema medicamentoso. Lesões em palmas ou plantas, sintomas sistêmicos, exposição relevante ou início após medicamento novo devem levar a reavaliar a hipótese. Conforme o padrão e a história, considere teste para sífilis ou exame micológico.</p>"
+    },
+    {
+      "title": "Explique a evolução e combine reavaliação",
+      "html": "<p>No padrão típico e sem sinais de alerta, o quadro tende a resolver espontaneamente. Se houver prurido, o manejo é orientado pelos sintomas e pelo contexto clínico. Combine retorno se a erupção se tornar atípica, persistir além do esperado ou se surgirem sintomas gerais.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "American Academy of Dermatology — diagnóstico e tratamento da pitiríase rósea",
+      "url": "https://www.aad.org/public/diseases/a-z/pityriasis-rosea-treatment"
+    },
+    {
+      "title": "American Academy of Dermatology — características da pitiríase rósea",
+      "url": "https://www.aad.org/public/diseases/a-z/pityriasis-rosea-overview"
+    },
+    {
+      "title": "Livro Estratégico — Dermatoses Papuloescamosas",
+      "url": "https://drive.google.com/file/d/1vTLfr_noAjgSTORyMB2Xjab7AMEoZDnH/view"
+    }
+  ],
+  "case": {
+    "title": "Erupção que sai do padrão",
+    "presentation": "Uma pessoa com erupção descamativa no tronco também tem lesões em palmas e plantas e relata exposição sexual recente.",
+    "question": "Qual é o próximo passo coerente?",
+    "options": [
+      "Assumir pitiríase rósea sem rever a hipótese",
+      "Incluir sífilis no diferencial e oferecer investigação apropriada",
+      "Afirmar que a placa inicial exclui sífilis",
+      "Descartar as lesões das mãos como irrelevantes"
+    ],
+    "answer": 1,
+    "explanation": "A distribuição atípica e a exposição tornam importante investigar outras causas, incluindo sífilis secundária.",
+    "reference": {
+      "title": "American Academy of Dermatology — diagnóstico e tratamento da pitiríase rósea",
+      "url": "https://www.aad.org/public/diseases/a-z/pityriasis-rosea-treatment"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "pitiriase-rosea-reconhecimento-e-diferenciais:f001",
+      "question": "Como as lesões costumam evoluir no quadro típico?",
+      "answer": "Uma placa maior pode preceder muitas lesões menores e ovais, com descamação fina predominando no tronco."
+    },
+    {
+      "id": "pitiriase-rosea-reconhecimento-e-diferenciais:f002",
+      "question": "Qual o papel do tratamento no quadro típico sem complicações?",
+      "answer": "Orientar sobre o curso autolimitado e aliviar sintomas se necessário, com reavaliação diante de sinais atípicos ou persistência."
+    }
+  ],
+  "questions": [
+    {
+      "id": "pitiriase-rosea-reconhecimento-e-diferenciais:q001",
+      "stem": "Uma mulher de 25 anos notou primeiro uma placa oval descamativa no abdome. Dez dias depois surgiram múltiplas lesões menores no tronco, com fina borda descamativa e prurido leve. Não refere febre, medicamento novo, lesões palmoplantares nem sintomas sistêmicos.\n\nQual hipótese explica melhor a sequência e a distribuição?",
+      "options": [
+        "Dermatofitose única",
+        "Urticária aguda",
+        "Pitiríase rósea",
+        "Psoríase pustulosa generalizada"
+      ],
+      "answer": 2,
+      "explanation": "A placa maior seguida de lesões ovais menores descamativas no tronco é o padrão que mais favorece pitiríase rósea nessa apresentação.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Uma mulher de 25 anos notou primeiro uma placa oval descamativa no abdome. Dez dias depois surgiram múltiplas lesões menores no tronco, com fina borda descamativa e prurido leve. Não refere febre, medicamento novo, lesões palmoplantares nem sintomas sistêmicos.\n\nQual hipótese explica melhor a sequência e a distribuição?",
+        "options": [
+          "Dermatofitose única",
+          "Urticária aguda",
+          "Pitiríase rósea",
+          "Psoríase pustulosa generalizada"
+        ],
+        "answer": 2,
+        "why": [
+          "Uma dermatofitose pode parecer a primeira placa, mas uma lesão única não explica por si só o padrão posterior de pequenas placas disseminadas.",
+          "Urticária cursa com urticas fugazes sem descamação em colarete, o que difere da evolução em placas persistentes descrita no quadro.",
+          "A placa maior seguida de lesões ovais menores descamativas no tronco é o padrão que mais favorece pitiríase rósea nessa apresentação.",
+          "A psoríase pustulosa generalizada costuma apresentar pústulas e pode ter sintomas sistêmicos; esses elementos não estão presentes no caso apresentado."
+        ],
+        "key": "Sequência temporal, morfologia e distribuição valem mais do que uma lesão vista isoladamente.",
+        "ref": "American Academy of Dermatology — diagnóstico e tratamento da pitiríase rósea",
+        "url": "https://www.aad.org/public/diseases/a-z/pityriasis-rosea-treatment",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese própria com leitura textual dirigida do acervo e confronto com referências oficiais. Nenhum enunciado ou imagem do acervo foi importado.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "American Academy of Dermatology — diagnóstico e tratamento da pitiríase rósea",
+        "url": "https://www.aad.org/public/diseases/a-z/pityriasis-rosea-treatment",
+        "scope": "Diagnóstico clínico no padrão típico, exclusão de imitadores e alívio de sintomas."
+      },
+      {
+        "title": "American Academy of Dermatology — características da pitiríase rósea",
+        "url": "https://www.aad.org/public/diseases/a-z/pityriasis-rosea-overview",
+        "scope": "Placa inicial, curso habitual e apresentações possíveis."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Livro Estratégico — Dermatoses Papuloescamosas",
+        "url": "https://drive.google.com/file/d/1vTLfr_noAjgSTORyMB2Xjab7AMEoZDnH/view",
+        "scope": "Leitura dirigida da seção de pitiríase rósea, com ênfase em morfologia, distribuição e diferenciais. Arquivo no grupo “7. Dermatoses Papuloescamosas” da coleção “Dermatologia- Extensivo”; não equivale à leitura integral da pasta.",
+        "driveFileId": "1vTLfr_noAjgSTORyMB2Xjab7AMEoZDnH",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}

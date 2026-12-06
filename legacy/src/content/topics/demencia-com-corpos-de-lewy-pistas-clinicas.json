@@ -1,0 +1,138 @@
+{
+  "schemaVersion": 1,
+  "id": "demencia-com-corpos-de-lewy-pistas-clinicas",
+  "legacyIndex": null,
+  "area": "Clínica Médica",
+  "specialty": "Neurologia",
+  "title": "Demência com corpos de Lewy: pistas clínicas",
+  "subtitle": "Flutuação cognitiva, alucinações visuais, sono REM e parkinsonismo",
+  "summary": [
+    [
+      "Caracterize a perda funcional e o perfil dos sintomas",
+      "O diagnóstico pressupõe declínio cognitivo que interfira na vida diária. Dificuldades de atenção, função executiva e percepção visuoespacial podem chamar mais atenção que a memória no começo. Pergunte ao paciente e a um informante sobre flutuações marcantes de atenção, alucinações visuais recorrentes e bem formadas, parkinsonismo espontâneo e movimentos que parecem encenar sonhos."
+    ],
+    [
+      "Organize a cronologia e procure causas agudas",
+      "Flutuação crônica pode integrar a síndrome, mas piora abrupta em horas ou dias exige avaliar delirium superposto. Para fins classificatórios, demência que antecede o parkinsonismo ou começa até um ano após ele favorece demência com corpos de Lewy; quando surge no curso de doença de Parkinson estabelecida há mais tempo, emprega-se a denominação demência na doença de Parkinson."
+    ],
+    [
+      "Antecipe riscos e combine encaminhamento",
+      "Investigue quedas, impacto no sono e carga do cuidado. Pode haver sensibilidade importante a antipsicóticos, sobretudo bloqueadores dopaminérgicos. Alucinações sem sofrimento ou risco não justificam automaticamente medicamento; avalie precipitantes, ambiente e necessidade de cuidado especializado, especialmente quando há ameaça à segurança."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Caracterize a perda funcional e o perfil dos sintomas",
+      "html": "<p>O diagnóstico pressupõe declínio cognitivo que interfira na vida diária. Dificuldades de atenção, função executiva e percepção visuoespacial podem chamar mais atenção que a memória no começo. Pergunte ao paciente e a um informante sobre flutuações marcantes de atenção, alucinações visuais recorrentes e bem formadas, parkinsonismo espontâneo e movimentos que parecem encenar sonhos.</p>"
+    },
+    {
+      "title": "Organize a cronologia e procure causas agudas",
+      "html": "<p>Flutuação crônica pode integrar a síndrome, mas piora abrupta em horas ou dias exige avaliar delirium superposto. Para fins classificatórios, demência que antecede o parkinsonismo ou começa até um ano após ele favorece demência com corpos de Lewy; quando surge no curso de doença de Parkinson estabelecida há mais tempo, emprega-se a denominação demência na doença de Parkinson.</p>"
+    },
+    {
+      "title": "Antecipe riscos e combine encaminhamento",
+      "html": "<p>Investigue quedas, impacto no sono e carga do cuidado. Pode haver sensibilidade importante a antipsicóticos, sobretudo bloqueadores dopaminérgicos. Alucinações sem sofrimento ou risco não justificam automaticamente medicamento; avalie precipitantes, ambiente e necessidade de cuidado especializado, especialmente quando há ameaça à segurança.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "Consórcio DLB — diagnóstico e manejo da demência com corpos de Lewy",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5496518/"
+    },
+    {
+      "title": "Livro Estratégico — Demências",
+      "url": "https://drive.google.com/file/d/1OXtajetXEj9Ot7W2mBKRRS6eHYoIUiho/view"
+    }
+  ],
+  "case": {
+    "title": "Um achado não basta",
+    "presentation": "Um homem idoso apresenta alucinações visuais estáveis há alguns meses, mas o impacto cognitivo e funcional ainda não foi avaliado.",
+    "question": "Qual passo melhora a avaliação?",
+    "options": [
+      "Concluir demência apenas pelas alucinações",
+      "Confirmar Alzheimer apenas pela idade",
+      "Avaliar curso cognitivo, funcionamento, medicamentos e demais sinais centrais",
+      "Iniciar antipsicótico de rotina antes de avaliar"
+    ],
+    "answer": 2,
+    "explanation": "A avaliação deve integrar sintomas, perda funcional, cronologia e diagnósticos alternativos; alucinação isolada não é suficiente.",
+    "reference": {
+      "title": "Consórcio DLB — diagnóstico e manejo da demência com corpos de Lewy",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5496518/"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "demencia-com-corpos-de-lewy-pistas-clinicas:f001",
+      "question": "Quais características clínicas centrais devem ser investigadas?",
+      "answer": "Flutuações cognitivas, alucinações visuais recorrentes bem formadas, transtorno comportamental do sono REM e parkinsonismo espontâneo."
+    },
+    {
+      "id": "demencia-com-corpos-de-lewy-pistas-clinicas:f002",
+      "question": "Qual cautela farmacológica é particularmente importante?",
+      "answer": "Evitar antipsicóticos de rotina, pois pode haver sensibilidade importante; situações de risco pedem avaliação individualizada."
+    }
+  ],
+  "questions": [
+    {
+      "id": "demencia-com-corpos-de-lewy-pistas-clinicas:q001",
+      "stem": "Um homem de 73 anos precisa de ajuda para organizar contas e localizar objetos conhecidos. A família descreve grandes oscilações de atenção durante o dia, visões recorrentes de pessoas inexistentes e movimentos noturnos que parecem encenar sonhos. O declínio ocorre há mais de um ano.\n\nQual hipótese explica melhor o conjunto?",
+      "options": [
+        "Delirium isolado",
+        "Demência com corpos de Lewy",
+        "Transtorno depressivo diagnosticado somente pela idade",
+        "Doença de Alzheimer como conclusão inevitável para qualquer demência"
+      ],
+      "answer": 1,
+      "explanation": "Declínio funcional com flutuações, alucinações bem formadas e provável encenação de sonhos reúne pistas clínicas centrais que favorecem a hipótese de Lewy.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Um homem de 73 anos precisa de ajuda para organizar contas e localizar objetos conhecidos. A família descreve grandes oscilações de atenção durante o dia, visões recorrentes de pessoas inexistentes e movimentos noturnos que parecem encenar sonhos. O declínio ocorre há mais de um ano.\n\nQual hipótese explica melhor o conjunto?",
+        "options": [
+          "Delirium isolado",
+          "Demência com corpos de Lewy",
+          "Transtorno depressivo diagnosticado somente pela idade",
+          "Doença de Alzheimer como conclusão inevitável para qualquer demência"
+        ],
+        "answer": 1,
+        "why": [
+          "Delirium isolado não explica bem o curso progressivo de mais de um ano, embora uma alteração aguda adicional ainda exija investigação.",
+          "Declínio funcional com flutuações, alucinações bem formadas e provável encenação de sonhos reúne pistas clínicas centrais que favorecem a hipótese de Lewy.",
+          "A idade não estabelece depressão, e o enunciado não descreve um quadro afetivo que explique adequadamente a constelação de sinais apresentada.",
+          "Alzheimer integra o diferencial, mas não é a conclusão automática quando há flutuação cognitiva importante, alucinações precoces e alteração característica do sono."
+        ],
+        "key": "Avalie conjunto, cronologia e funcionamento, em vez de rotular por um achado único.",
+        "ref": "Consórcio DLB — diagnóstico e manejo da demência com corpos de Lewy",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5496518/",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese própria com leitura textual dirigida do acervo e confronto com referências oficiais. Nenhum enunciado ou imagem do acervo foi importado.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "Consórcio DLB — diagnóstico e manejo da demência com corpos de Lewy",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5496518/",
+        "scope": "Características centrais, diagnóstico diferencial, regra temporal e sensibilidade a antipsicóticos."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Livro Estratégico — Demências",
+        "url": "https://drive.google.com/file/d/1OXtajetXEj9Ot7W2mBKRRS6eHYoIUiho/view",
+        "scope": "Leitura dirigida da seção 7: perfil cognitivo, flutuação e manifestações associadas à demência com corpos de Lewy. Arquivo no grupo “4. Demências” da coleção “Neurologia-Extensivo”; não equivale à leitura integral da pasta.",
+        "driveFileId": "1OXtajetXEj9Ot7W2mBKRRS6eHYoIUiho",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}
