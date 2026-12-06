@@ -1,0 +1,138 @@
+{
+  "schemaVersion": 1,
+  "id": "prevencao-de-nefrolitiase-recorrente",
+  "legacyIndex": null,
+  "area": "Clínica Médica",
+  "specialty": "Nefrologia",
+  "title": "Nefrolitíase recorrente: prevenção individualizada",
+  "subtitle": "Composição do cálculo, risco de recorrência e avaliação metabólica",
+  "summary": [
+    [
+      "Prevenção começa após estabilizar o episódio agudo",
+      "Revise recorrência, idade de início, função renal e doenças associadas. A composição do cálculo, quando disponível, ajuda a direcionar o raciocínio. Esta etapa não substitui avaliação urgente de febre com obstrução ou de outras complicações da cólica."
+    ],
+    [
+      "Selecione investigação metabólica conforme risco",
+      "Todos se beneficiam de avaliação básica e orientação preventiva apropriada. Recorrência ou outros critérios de alto risco podem justificar avaliação específica. A EAU recomenda duas coletas de urina de 24 horas para a avaliação específica, quando a pessoa estiver estável e em dieta e ingestão habituais."
+    ],
+    [
+      "Não prescreva uma prevenção igual para todos",
+      "História alimentar, ingestão hídrica, tipo de cálculo, resultados e restrições clínicas ajudam a pactuar medidas. Não retire cálcio da dieta por rotina sem indicação. Medicamentos preventivos dependem do perfil identificado e exigem seguimento."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Prevenção começa após estabilizar o episódio agudo",
+      "html": "<p>Revise recorrência, idade de início, função renal e doenças associadas. A composição do cálculo, quando disponível, ajuda a direcionar o raciocínio. Esta etapa não substitui avaliação urgente de febre com obstrução ou de outras complicações da cólica.</p>"
+    },
+    {
+      "title": "Selecione investigação metabólica conforme risco",
+      "html": "<p>Todos se beneficiam de avaliação básica e orientação preventiva apropriada. Recorrência ou outros critérios de alto risco podem justificar avaliação específica. A EAU recomenda duas coletas de urina de 24 horas para a avaliação específica, quando a pessoa estiver estável e em dieta e ingestão habituais.</p>"
+    },
+    {
+      "title": "Não prescreva uma prevenção igual para todos",
+      "html": "<p>História alimentar, ingestão hídrica, tipo de cálculo, resultados e restrições clínicas ajudam a pactuar medidas. Não retire cálcio da dieta por rotina sem indicação. Medicamentos preventivos dependem do perfil identificado e exigem seguimento.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "European Association of Urology — Urolithiasis: metabolic evaluation and recurrence prevention",
+      "url": "https://uroweb.org/guidelines/urolithiasis/chapter/metabolic-evaluation-and-recurrence-prevention"
+    },
+    {
+      "title": "Estratégia MED — Nefrolitíase, livro digital",
+      "url": "https://drive.google.com/file/d/10E_MvB41_fMkxUwKheqVt0hlZlvDldZK/view"
+    }
+  ],
+  "case": {
+    "title": "Terceiro cálculo em poucos anos",
+    "presentation": "Pessoa está estável após tratamento da cólica e guardou um fragmento do cálculo.",
+    "question": "Qual avaliação orienta prevenção individual?",
+    "options": [
+      "Analisar o cálculo e considerar investigação metabólica pelo risco",
+      "Dispensar avaliação porque a dor passou",
+      "Eliminar todo cálcio sem investigar",
+      "Prescrever prevenção idêntica para toda composição"
+    ],
+    "answer": 0,
+    "explanation": "Recorrência e caracterização da litíase ajudam a direcionar a prevenção.",
+    "reference": {
+      "title": "European Association of Urology — Urolithiasis: metabolic evaluation and recurrence prevention",
+      "url": "https://uroweb.org/guidelines/urolithiasis/chapter/metabolic-evaluation-and-recurrence-prevention"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "prevencao-de-nefrolitiase-recorrente:f001",
+      "question": "Quando a coleta específica de urina de 24 horas é mais interpretável?",
+      "answer": "Em condição estável, fora do quadro agudo e em dieta e ingestão habituais."
+    },
+    {
+      "id": "prevencao-de-nefrolitiase-recorrente:f002",
+      "question": "É apropriado retirar cálcio da dieta de toda pessoa com cálculo?",
+      "answer": "Não. Evite restrição indiscriminada e individualize conforme achados e orientação clínica."
+    }
+  ],
+  "questions": [
+    {
+      "id": "prevencao-de-nefrolitiase-recorrente:q001",
+      "stem": "Um adulto apresenta o terceiro episódio de nefrolitíase em quatro anos. Já não está com dor, não tem infecção ativa e recuperou o padrão usual de alimentação e ingestão. Tem um fragmento disponível e procura orientação para reduzir novas crises sem receber medidas genéricas inadequadas.\n\nQual abordagem inicial é mais apropriada?",
+      "options": [
+        "Analisar o cálculo, estratificar risco e considerar avaliação metabólica específica",
+        "Excluir todo cálcio alimentar sem considerar a composição do cálculo",
+        "Prescrever a mesma terapia farmacológica usada por qualquer pessoa com litíase",
+        "Considerar que cessar a dor demonstra ausência de risco futuro"
+      ],
+      "answer": 0,
+      "explanation": "Um quadro recorrente favorece investigação do perfil de risco; a análise do cálculo e a avaliação metabólica podem orientar prevenção específica.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Um adulto apresenta o terceiro episódio de nefrolitíase em quatro anos. Já não está com dor, não tem infecção ativa e recuperou o padrão usual de alimentação e ingestão. Tem um fragmento disponível e procura orientação para reduzir novas crises sem receber medidas genéricas inadequadas.\n\nQual abordagem inicial é mais apropriada?",
+        "options": [
+          "Analisar o cálculo, estratificar risco e considerar avaliação metabólica específica",
+          "Excluir todo cálcio alimentar sem considerar a composição do cálculo",
+          "Prescrever a mesma terapia farmacológica usada por qualquer pessoa com litíase",
+          "Considerar que cessar a dor demonstra ausência de risco futuro"
+        ],
+        "answer": 0,
+        "why": [
+          "Um quadro recorrente favorece investigação do perfil de risco; a análise do cálculo e a avaliação metabólica podem orientar prevenção específica.",
+          "Restrição indiscriminada de cálcio não decorre do diagnóstico de litíase e pode ser inadequada, dependendo do tipo de cálculo e contexto alimentar.",
+          "Medicamentos preventivos têm indicações diferentes conforme o perfil metabólico, a composição e outros fatores, de modo que uma prescrição uniforme é inadequada.",
+          "A melhora do episódio é distinta do risco de recorrência, e o histórico de reaparecimento apoia um plano preventivo e de seguimento."
+        ],
+        "key": "Depois da cólica, baseie prevenção no risco e no tipo de cálculo.",
+        "ref": "European Association of Urology — Urolithiasis: metabolic evaluation and recurrence prevention",
+        "url": "https://uroweb.org/guidelines/urolithiasis/chapter/metabolic-evaluation-and-recurrence-prevention",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese própria com leitura textual dirigida do acervo e confronto com referências oficiais. Nenhum enunciado ou imagem do acervo foi importado.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "European Association of Urology — Urolithiasis: metabolic evaluation and recurrence prevention",
+        "url": "https://uroweb.org/guidelines/urolithiasis/chapter/metabolic-evaluation-and-recurrence-prevention",
+        "scope": "Avaliação de risco, investigação metabólica e prevenção orientada por tipo de cálculo."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Estratégia MED — Nefrolitíase, livro digital",
+        "url": "https://drive.google.com/file/d/10E_MvB41_fMkxUwKheqVt0hlZlvDldZK/view",
+        "scope": "Leitura dirigida à investigação de litíase recorrente e parâmetros da urina de 24 horas. Arquivo no grupo “11. Nefrolitíase” da coleção “Nefrologia - Extensivo 9”; não equivale à leitura integral da pasta.",
+        "driveFileId": "10E_MvB41_fMkxUwKheqVt0hlZlvDldZK",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}
