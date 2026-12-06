@@ -8,6 +8,7 @@ import { useStudy } from '@/components/progress';
 const levels = ['Fácil', 'Médio', 'Difícil', 'Avançado'];
 
 export function Practice({ questions, resume = false }: { questions: PracticeQuestion[]; resume?: boolean }) {
+  const [ready, setReady] = useState(false);
   const [level, setLevel] = useState('');
   const [session, setSession] = useState<PracticeQuestion[]>([]);
   const [position, setPosition] = useState(0);
@@ -17,6 +18,9 @@ export function Practice({ questions, resume = false }: { questions: PracticeQue
   const question = session[position];
   const study = useStudy();
   const filtered = questions.filter(question => !level || question.difficulty === level);
+
+  // Keep the server-rendered controls inert until their client handlers are attached.
+  useEffect(() => setReady(true), []);
 
   useEffect(() => {
     if (!resume || restored.current) return;
@@ -34,10 +38,10 @@ export function Practice({ questions, resume = false }: { questions: PracticeQue
   }, [questions, resume, study]);
 
   if (!session.length) return <section className="practice-panel">
-    <label className="single-filter">Dificuldade<select value={level} onChange={event => setLevel(event.target.value)}><option value="">Todas</option>
+    <label className="single-filter">Dificuldade<select disabled={!ready} value={level} onChange={event => setLevel(event.target.value)}><option value="">Todas</option>
       {levels.map(item => <option key={item}>{item}</option>)}</select></label>
     <p className="result-count" role="status">{filtered.length} questões disponíveis</p>
-    <button type="button" className="button" disabled={!filtered.length} onClick={() => {
+    <button type="button" className="button" disabled={!ready || !filtered.length} onClick={() => {
       setSession(filtered);
       setPosition(0);
       setChoices([]);
