@@ -1,0 +1,147 @@
+{
+  "schemaVersion": 1,
+  "id": "obesidade-na-infancia-e-adolescencia",
+  "legacyIndex": null,
+  "area": "Pediatria",
+  "specialty": "Nutrologia Pediátrica",
+  "title": "Sobrepeso e obesidade na infância e adolescência",
+  "subtitle": "Trajetória do IMC, comorbidades e estratégias sem estigma",
+  "summary": [
+    [
+      "Use curva pediátrica e trajetória",
+      "Registre peso e estatura com técnica adequada e interprete IMC segundo idade e sexo. Não aplique limites de adulto em crianças. Mudança sustentada da trajetória complementa o ponto de corte. Ganho de peso com desaceleração de estatura pode sugerir investigação dirigida."
+    ],
+    [
+      "Converse sobre saúde, não culpa",
+      "Peça permissão para discutir o tema e investigue sono, alimentação, movimento, medicamentos, acesso a alimentos e estigma. Meça pressão e avalie sintomas e fatores de risco para comorbidades; exames devem seguir idade, gravidade e protocolo local."
+    ],
+    [
+      "Mudanças sustentáveis envolvem família e rede",
+      "Combine metas pequenas sobre rotina, movimento prazeroso, refeições e sono. Evite dietas restritivas prontas ou metas estéticas. Encaminhamento pode ser necessário conforme gravidade e comorbidades, mas a APS mantém acompanhamento longitudinal."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Use curva pediátrica e trajetória",
+      "html": "<p>Registre peso e estatura com técnica adequada e interprete IMC segundo idade e sexo. Não aplique limites de adulto em crianças. Mudança sustentada da trajetória complementa o ponto de corte. Ganho de peso com desaceleração de estatura pode sugerir investigação dirigida.</p>"
+    },
+    {
+      "title": "Converse sobre saúde, não culpa",
+      "html": "<p>Peça permissão para discutir o tema e investigue sono, alimentação, movimento, medicamentos, acesso a alimentos e estigma. Meça pressão e avalie sintomas e fatores de risco para comorbidades; exames devem seguir idade, gravidade e protocolo local.</p>"
+    },
+    {
+      "title": "Mudanças sustentáveis envolvem família e rede",
+      "html": "<p>Combine metas pequenas sobre rotina, movimento prazeroso, refeições e sono. Evite dietas restritivas prontas ou metas estéticas. Encaminhamento pode ser necessário conforme gravidade e comorbidades, mas a APS mantém acompanhamento longitudinal.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "Ministério da Saúde — Instrutivo de sobrepeso e obesidade de crianças e adolescentes na APS",
+      "url": "https://www.gov.br/saude/pt-br/composicao/saps/promocao-da-saude/programa-crescer-saudavel/publicacoes/instrutivo_crianca_adolescente.pdf/view"
+    },
+    {
+      "title": "OMS — IMC para a idade de 5 a 19 anos",
+      "url": "https://www.who.int/tools/growth-reference-data-for-5to19-years/indicators/bmi-for-age"
+    },
+    {
+      "title": "Estratégia MED — Obesidade Infantil e na Adolescência, resumo",
+      "url": "https://drive.google.com/file/d/1M634tATV_iv_e0TpenO6j5NL4UAxTtKC/view"
+    }
+  ],
+  "case": {
+    "title": "Curva ascendente",
+    "presentation": "Criança com tendência sustentada de aumento do IMC tem hipertensão em medidas repetidas.",
+    "question": "Qual abordagem?",
+    "options": [
+      "Avaliar pela curva e atuar sobre risco e comorbidades em conjunto com a família",
+      "Usar apenas IMC fixo de adulto",
+      "Prescrever dieta padronizada sem avaliação",
+      "Evitar discutir pressão"
+    ],
+    "answer": 0,
+    "explanation": "A classificação pediátrica, a pressão e o contexto familiar orientam o plano.",
+    "reference": {
+      "title": "Ministério da Saúde — Instrutivo de sobrepeso e obesidade de crianças e adolescentes na APS",
+      "url": "https://www.gov.br/saude/pt-br/composicao/saps/promocao-da-saude/programa-crescer-saudavel/publicacoes/instrutivo_crianca_adolescente.pdf/view"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "obesidade-na-infancia-e-adolescencia:f001",
+      "question": "IMC de adulto serve para classificar toda criança?",
+      "answer": "Não. A interpretação deve usar curva adequada à idade e ao sexo."
+    },
+    {
+      "id": "obesidade-na-infancia-e-adolescencia:f002",
+      "question": "O que acrescenta acompanhar estatura junto ao peso?",
+      "answer": "Ajuda a interpretar trajetória e a reconhecer desaceleração linear que pode exigir investigação dirigida."
+    }
+  ],
+  "questions": [
+    {
+      "id": "obesidade-na-infancia-e-adolescencia:q001",
+      "stem": "Uma menina de dez anos apresenta aumento sustentado do IMC na curva apropriada à idade e ao sexo. Na consulta aparece com pressão acima do esperado e relata sofrer comentários sobre seu corpo na escola. A equipe e a família querem elaborar um plano inicial sem aumentar o estigma.\n\nQual é a melhor estratégia?",
+      "options": [
+        "Aplicar o corte de IMC do adulto",
+        "Prescrever perda de peso rápida sem avaliação",
+        "Avaliar pressão e comorbidades e pactuar metas familiares sem estigma",
+        "Adiar todo cuidado até a adolescência"
+      ],
+      "answer": 2,
+      "explanation": "A abordagem combina avaliação clínica, confirmação da pressão e estratégias sustentáveis com a família, preservando respeito e evitando culpabilizar a criança.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Uma menina de dez anos apresenta aumento sustentado do IMC na curva apropriada à idade e ao sexo. Na consulta aparece com pressão acima do esperado e relata sofrer comentários sobre seu corpo na escola. A equipe e a família querem elaborar um plano inicial sem aumentar o estigma.\n\nQual é a melhor estratégia?",
+        "options": [
+          "Aplicar o corte de IMC do adulto",
+          "Prescrever perda de peso rápida sem avaliação",
+          "Avaliar pressão e comorbidades e pactuar metas familiares sem estigma",
+          "Adiar todo cuidado até a adolescência"
+        ],
+        "answer": 2,
+        "why": [
+          "Em crianças, a interpretação exige referências para idade e sexo, e limites fixos de adultos não descrevem adequadamente a trajetória pediátrica.",
+          "Metas rápidas sem avaliação podem ser inadequadas, afetar alimentação e ignorar pressão, crescimento, contexto psicossocial e riscos já presentes na criança.",
+          "A abordagem combina avaliação clínica, confirmação da pressão e estratégias sustentáveis com a família, preservando respeito e evitando culpabilizar a criança.",
+          "A avaliação pode começar na APS agora, especialmente diante de alteração de pressão e impacto emocional que não devem ser ignorados."
+        ],
+        "key": "Comece pela trajetória e o bem-estar, com cuidado familiar e sem estigma.",
+        "ref": "Ministério da Saúde — Instrutivo de sobrepeso e obesidade de crianças e adolescentes na APS",
+        "url": "https://www.gov.br/saude/pt-br/composicao/saps/promocao-da-saude/programa-crescer-saudavel/publicacoes/instrutivo_crianca_adolescente.pdf/view",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese própria com leitura textual dirigida do acervo e confronto com referências oficiais. Nenhum enunciado ou imagem do acervo foi importado.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "Ministério da Saúde — Instrutivo de sobrepeso e obesidade de crianças e adolescentes na APS",
+        "url": "https://www.gov.br/saude/pt-br/composicao/saps/promocao-da-saude/programa-crescer-saudavel/publicacoes/instrutivo_crianca_adolescente.pdf/view",
+        "scope": "Avaliação por idade, comorbidades, cuidado familiar e acompanhamento na rede."
+      },
+      {
+        "title": "OMS — IMC para a idade de 5 a 19 anos",
+        "url": "https://www.who.int/tools/growth-reference-data-for-5to19-years/indicators/bmi-for-age",
+        "scope": "Curvas e interpretação por sexo e idade."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Estratégia MED — Obesidade Infantil e na Adolescência, resumo",
+        "url": "https://drive.google.com/file/d/1M634tATV_iv_e0TpenO6j5NL4UAxTtKC/view",
+        "scope": "Trechos de IMC para idade, crescimento, comorbidades e abordagem familiar. Arquivo no grupo “5. Obesidade Infantil e na Adolescência” da coleção “Pediatria - Extensivo”; não equivale à leitura integral da pasta.",
+        "driveFileId": "1M634tATV_iv_e0TpenO6j5NL4UAxTtKC",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}

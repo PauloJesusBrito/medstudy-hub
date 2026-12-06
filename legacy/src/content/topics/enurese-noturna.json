@@ -1,0 +1,138 @@
+{
+  "schemaVersion": 1,
+  "id": "enurese-noturna",
+  "legacyIndex": null,
+  "area": "Pediatria",
+  "specialty": "Uropediatria",
+  "title": "Enurese noturna na infância",
+  "subtitle": "Identificar sintomas diurnos, comorbidades e apoiar sem punição",
+  "summary": [
+    [
+      "Primeiro qualifique a perda noturna",
+      "Pergunte idade, frequência e se já houve pelo menos seis meses de continência noturna. A presença de urgência, perdas diurnas, jato anormal ou disúria muda a avaliação. Constipação, sono, sede excessiva e impacto na autoestima devem fazer parte da anamnese."
+    ],
+    [
+      "Procure situações que pedem investigação dirigida",
+      "Início recente, febre, dor ou sintomas diurnos podem motivar exame de urina. Poliúria e polidipsia importantes pedem avaliação prontamente para condições como diabetes. Em quadro primário exclusivamente noturno e típico, sem alertas, exames não precisam ser indiscriminados."
+    ],
+    [
+      "Combine um plano sem culpa",
+      "Explique que a criança não faz de propósito. Revise o hábito miccional, ingestão distribuída ao longo do dia e tratamento da constipação. Em caso persistente, alarme pode ser opção se família e criança puderem utilizá-lo; desmopressina tem indicações selecionadas e requer orientação sobre hidratação e segurança."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Primeiro qualifique a perda noturna",
+      "html": "<p>Pergunte idade, frequência e se já houve pelo menos seis meses de continência noturna. A presença de urgência, perdas diurnas, jato anormal ou disúria muda a avaliação. Constipação, sono, sede excessiva e impacto na autoestima devem fazer parte da anamnese.</p>"
+    },
+    {
+      "title": "Procure situações que pedem investigação dirigida",
+      "html": "<p>Início recente, febre, dor ou sintomas diurnos podem motivar exame de urina. Poliúria e polidipsia importantes pedem avaliação prontamente para condições como diabetes. Em quadro primário exclusivamente noturno e típico, sem alertas, exames não precisam ser indiscriminados.</p>"
+    },
+    {
+      "title": "Combine um plano sem culpa",
+      "html": "<p>Explique que a criança não faz de propósito. Revise o hábito miccional, ingestão distribuída ao longo do dia e tratamento da constipação. Em caso persistente, alarme pode ser opção se família e criança puderem utilizá-lo; desmopressina tem indicações selecionadas e requer orientação sobre hidratação e segurança.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "NICE CG111 — Enurese em menores de 19 anos",
+      "url": "https://www.nice.org.uk/guidance/cg111/chapter/Recommendations"
+    },
+    {
+      "title": "Estratégia MED — Enurese Noturna, resumo",
+      "url": "https://drive.google.com/file/d/1Lz9rwGpFJ1zqGHn4cn0pNcyR_HAQ2xso/view"
+    }
+  ],
+  "case": {
+    "title": "Perda noturna e urgência de dia",
+    "presentation": "Criança com perdas durante o sono também tem urgência diurna e evacua com dificuldade.",
+    "question": "Qual é o próximo passo?",
+    "options": [
+      "Avaliar sintomas diurnos e constipação antes de rotular forma isolada",
+      "Tratar como monossintomática sem avaliar",
+      "Punir perdas",
+      "Solicitar urodinâmica em todos"
+    ],
+    "answer": 0,
+    "explanation": "Sintomas diurnos exigem avaliação da função miccional; constipação pode contribuir.",
+    "reference": {
+      "title": "NICE CG111 — Enurese em menores de 19 anos",
+      "url": "https://www.nice.org.uk/guidance/cg111/chapter/Recommendations"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "enurese-noturna:f001",
+      "question": "O que separa enurese primária da secundária?",
+      "answer": "Na secundária, a perda retorna após um período de pelo menos seis meses de continência noturna."
+    },
+    {
+      "id": "enurese-noturna:f002",
+      "question": "Qual sintoma muda a abordagem de uma enurese aparentemente simples?",
+      "answer": "Qualquer sintoma urinário diurno importante; polidipsia ou poliúria também exigem avaliação dirigida."
+    }
+  ],
+  "questions": [
+    {
+      "id": "enurese-noturna:q001",
+      "stem": "Um menino de oito anos tem episódios de perda urinária à noite e nunca ficou seco de forma sustentada. A família só menciona, quando perguntada, que a criança corre ao banheiro várias vezes durante o dia e apresenta constipação frequente. Não há febre ou dor lombar.\n\nComo interpretar e orientar a avaliação?",
+      "options": [
+        "Classificar como enurese monossintomática sem investigação adicional",
+        "Avaliar sintomas diurnos e constipação antes de definir o plano",
+        "Considerar que é um comportamento voluntário",
+        "Indicar alarme como única medida antes de avaliar sintomas"
+      ],
+      "answer": 1,
+      "explanation": "Sintomas diurnos e constipação mudam a abordagem; a avaliação inicial deve integrá-los antes de escolher o tratamento específico da perda noturna.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Um menino de oito anos tem episódios de perda urinária à noite e nunca ficou seco de forma sustentada. A família só menciona, quando perguntada, que a criança corre ao banheiro várias vezes durante o dia e apresenta constipação frequente. Não há febre ou dor lombar.\n\nComo interpretar e orientar a avaliação?",
+        "options": [
+          "Classificar como enurese monossintomática sem investigação adicional",
+          "Avaliar sintomas diurnos e constipação antes de definir o plano",
+          "Considerar que é um comportamento voluntário",
+          "Indicar alarme como única medida antes de avaliar sintomas"
+        ],
+        "answer": 1,
+        "why": [
+          "A presença de urgência durante o dia afasta o padrão exclusivamente noturno e pede investigação clínica da função miccional e seus fatores associados.",
+          "Sintomas diurnos e constipação mudam a abordagem; a avaliação inicial deve integrá-los antes de escolher o tratamento específico da perda noturna.",
+          "Enurese não é habitualmente voluntária, e culpabilizar a criança não melhora o controle além de poder agravar o impacto emocional.",
+          "Alarme pode ter indicação em situações selecionadas, mas não substitui avaliação de sintomas diurnos e condições associadas já presentes na história."
+        ],
+        "key": "Procure perdas ou urgência de dia antes de classificar como monossintomática.",
+        "ref": "NICE CG111 — Enurese em menores de 19 anos",
+        "url": "https://www.nice.org.uk/guidance/cg111/chapter/Recommendations",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese própria com leitura textual dirigida do acervo e confronto com referências oficiais. Nenhum enunciado ou imagem do acervo foi importado.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "NICE CG111 — Enurese em menores de 19 anos",
+        "url": "https://www.nice.org.uk/guidance/cg111/chapter/Recommendations",
+        "scope": "Avaliação inicial, educação, uso de alarme e opções selecionadas."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Estratégia MED — Enurese Noturna, resumo",
+        "url": "https://drive.google.com/file/d/1Lz9rwGpFJ1zqGHn4cn0pNcyR_HAQ2xso/view",
+        "scope": "Leitura das seções de classificação, história, constipação e tratamento inicial. Arquivo no grupo “14. Enurese Noturna” da coleção “Pediatria - Extensivo”; não equivale à leitura integral da pasta.",
+        "driveFileId": "1Lz9rwGpFJ1zqGHn4cn0pNcyR_HAQ2xso",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}

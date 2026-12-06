@@ -1,0 +1,147 @@
+{
+  "schemaVersion": 1,
+  "id": "malaria-abordagem-clinica-no-brasil",
+  "legacyIndex": null,
+  "area": "Clínica Médica",
+  "specialty": "Infectologia",
+  "title": "Malária: suspeita clínica e atendimento no Brasil",
+  "subtitle": "História de exposição, confirmação e reconhecimento de sinais graves",
+  "summary": [
+    [
+      "Pergunte por residência e viagens",
+      "Febre, calafrios, cefaleia e prostração são inespecíficos. A passagem por área de transmissão, mesmo sem periodicidade clássica da febre, deve levantar suspeita. Registre local, período, uso de profilaxia e tratamentos prévios sem fazer exclusão automática por uma única informação."
+    ],
+    [
+      "Confirme sem atrasar a avaliação de gravidade",
+      "A rede utiliza gota espessa e, conforme disponibilidade e cenário, teste rápido. A identificação da espécie orienta o tratamento. Resultado inicial negativo com suspeita persistente exige reavaliação conforme protocolo e diferenciais; não espere padrão febril cíclico para investigar."
+    ],
+    [
+      "Gravidade e espécie definem o fluxo",
+      "Alteração de consciência, sinais de choque, dificuldade respiratória ou disfunção orgânica requerem avaliação hospitalar imediata. O esquema depende de espécie, gravidade, idade, peso, gestação e teste de G6PD quando indicado para cura radical. Utilize o guia vigente do Ministério em vez de reutilizar esquemas de resumos antigos."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Pergunte por residência e viagens",
+      "html": "<p>Febre, calafrios, cefaleia e prostração são inespecíficos. A passagem por área de transmissão, mesmo sem periodicidade clássica da febre, deve levantar suspeita. Registre local, período, uso de profilaxia e tratamentos prévios sem fazer exclusão automática por uma única informação.</p>"
+    },
+    {
+      "title": "Confirme sem atrasar a avaliação de gravidade",
+      "html": "<p>A rede utiliza gota espessa e, conforme disponibilidade e cenário, teste rápido. A identificação da espécie orienta o tratamento. Resultado inicial negativo com suspeita persistente exige reavaliação conforme protocolo e diferenciais; não espere padrão febril cíclico para investigar.</p>"
+    },
+    {
+      "title": "Gravidade e espécie definem o fluxo",
+      "html": "<p>Alteração de consciência, sinais de choque, dificuldade respiratória ou disfunção orgânica requerem avaliação hospitalar imediata. O esquema depende de espécie, gravidade, idade, peso, gestação e teste de G6PD quando indicado para cura radical. Utilize o guia vigente do Ministério em vez de reutilizar esquemas de resumos antigos.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "Ministério da Saúde — Diagnóstico de Malária",
+      "url": "https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/svsa/malaria/diagnostico-de-malaria/diagnostico-de-malaria"
+    },
+    {
+      "title": "Ministério da Saúde — Guia de tratamento da malária no Brasil, 3.ª edição (2026)",
+      "url": "https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/guias-e-manuais/2026/guia-de-tratamento-da-malaria-no-brasil-3a-edicao.pdf"
+    },
+    {
+      "title": "Estratégia MED — Malária, resumo",
+      "url": "https://drive.google.com/file/d/1IbTiGErmeXOQB3r7KKBVRPWVs0D6T2R2/view"
+    }
+  ],
+  "case": {
+    "title": "Febre após viagem",
+    "presentation": "Pessoa volta de região com transmissão de malária e tem febre e calafrios irregulares.",
+    "question": "Qual decisão?",
+    "options": [
+      "Investigar malária na rede sem esperar febre periódica",
+      "Aguardar periodicidade antes de testar",
+      "Excluir por não ter profilaxia registrada",
+      "Tratar apenas como gripe sem avaliar exposição"
+    ],
+    "answer": 0,
+    "explanation": "História de exposição associada a febre orienta avaliação diagnóstica oportuna.",
+    "reference": {
+      "title": "Ministério da Saúde — Diagnóstico de Malária",
+      "url": "https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/svsa/malaria/diagnostico-de-malaria/diagnostico-de-malaria"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "malaria-abordagem-clinica-no-brasil:f001",
+      "question": "Ausência de febre periódica exclui malária?",
+      "answer": "Não. A periodicidade típica pode não estar presente, especialmente no atendimento inicial."
+    },
+    {
+      "id": "malaria-abordagem-clinica-no-brasil:f002",
+      "question": "O que muda o esquema de tratamento?",
+      "answer": "Espécie, gravidade, contexto individual e critérios de segurança do protocolo brasileiro vigente."
+    }
+  ],
+  "questions": [
+    {
+      "id": "malaria-abordagem-clinica-no-brasil:q001",
+      "stem": "Um homem volta há poucos dias de área com transmissão de malária e apresenta febre com calafrios, sem padrão horário definido. No serviço está prostrado, com vômitos e alteração recente do nível de consciência. Ainda não há identificação de espécie, e a equipe investiga várias causas possíveis para o quadro.\n\nQual é a prioridade?",
+      "options": [
+        "Esperar a febre seguir um ciclo regular",
+        "Pedir exame eletivo e retorno em uma semana",
+        "Avaliar e estabilizar com urgência, investigando malária em paralelo",
+        "Excluir malária porque os calafrios são irregulares"
+      ],
+      "answer": 2,
+      "explanation": "Exposição compatível e sinais neurológicos justificam estabilização e investigação urgente em paralelo para malária e outros diagnósticos graves possíveis.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Um homem volta há poucos dias de área com transmissão de malária e apresenta febre com calafrios, sem padrão horário definido. No serviço está prostrado, com vômitos e alteração recente do nível de consciência. Ainda não há identificação de espécie, e a equipe investiga várias causas possíveis para o quadro.\n\nQual é a prioridade?",
+        "options": [
+          "Esperar a febre seguir um ciclo regular",
+          "Pedir exame eletivo e retorno em uma semana",
+          "Avaliar e estabilizar com urgência, investigando malária em paralelo",
+          "Excluir malária porque os calafrios são irregulares"
+        ],
+        "answer": 2,
+        "why": [
+          "A periodicidade clássica pode faltar e não deve ser usada como condição para investigar em quem tem exposição relevante e sinais graves.",
+          "Alteração do nível de consciência exige avaliação imediata; programar investigação eletiva não protege o paciente de deterioração durante esse intervalo.",
+          "Exposição compatível e sinais neurológicos justificam estabilização e investigação urgente em paralelo para malária e outros diagnósticos graves possíveis.",
+          "Calafrios sem regularidade não afastam malária; história epidemiológica e confirmação laboratorial apropriada têm maior valor nessa apresentação aguda e inespecífica."
+        ],
+        "key": "Gravidade orienta o destino antes de conhecer a espécie.",
+        "ref": "Ministério da Saúde — Diagnóstico de Malária",
+        "url": "https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/svsa/malaria/diagnostico-de-malaria/diagnostico-de-malaria",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese própria com leitura textual dirigida do acervo e confronto com referências oficiais. Nenhum enunciado ou imagem do acervo foi importado.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "Ministério da Saúde — Diagnóstico de Malária",
+        "url": "https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/svsa/malaria/diagnostico-de-malaria/diagnostico-de-malaria",
+        "scope": "Suspeita e métodos diagnósticos da rede assistencial."
+      },
+      {
+        "title": "Ministério da Saúde — Guia de tratamento da malária no Brasil, 3.ª edição (2026)",
+        "url": "https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/guias-e-manuais/2026/guia-de-tratamento-da-malaria-no-brasil-3a-edicao.pdf",
+        "scope": "Estratificação, tratamento por espécie e critérios de encaminhamento."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Estratégia MED — Malária, resumo",
+        "url": "https://drive.google.com/file/d/1IbTiGErmeXOQB3r7KKBVRPWVs0D6T2R2/view",
+        "scope": "Leitura de quadro clínico, diagnóstico e sinais de gravidade; os esquemas foram remetidos ao guia brasileiro vigente. Arquivo no grupo “3. Malária” da coleção “Infectologia - Extensivo”; não equivale à leitura integral da pasta.",
+        "driveFileId": "1IbTiGErmeXOQB3r7KKBVRPWVs0D6T2R2",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}
