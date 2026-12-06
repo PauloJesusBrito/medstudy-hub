@@ -1,0 +1,138 @@
+{
+  "schemaVersion": 1,
+  "id": "puberdade-precoce",
+  "legacyIndex": null,
+  "area": "Pediatria",
+  "specialty": "Endocrinologia Pediátrica",
+  "title": "Puberdade precoce: reconhecimento inicial",
+  "subtitle": "Idade, progressão, velocidade de crescimento e avaliação dirigida",
+  "summary": [
+    [
+      "Confirme idade e qual sinal começou",
+      "Características sexuais secundárias antes dos oito anos nas meninas ou nove nos meninos levantam suspeita. Em meninas, desenvolvimento mamário é sinal de ativação gonadal; em meninos, aumento testicular é uma pista. Pelos ou odor axilar isolados não demonstram, por si, ativação central."
+    ],
+    [
+      "A trajetória distingue variantes e formas progressivas",
+      "Registre velocidade de crescimento, sequência das mudanças e antecedentes. Desenvolvimento mamário isolado sem evolução pode ter significado diferente de progressão rápida com avanço de idade óssea. Caracterize sintomas neurológicos ou exposição hormonal quando presentes."
+    ],
+    [
+      "Investigue e encaminhe de forma dirigida",
+      "Idade óssea e exames hormonais podem ajudar conforme protocolo; a indicação de imagem e a distinção entre mecanismos central e periférico dependem do conjunto. Encaminhe quando houver quadro progressivo, idade muito baixa ou outras características preocupantes. Tratamento não é indicado apenas com base em um achado isolado."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Confirme idade e qual sinal começou",
+      "html": "<p>Características sexuais secundárias antes dos oito anos nas meninas ou nove nos meninos levantam suspeita. Em meninas, desenvolvimento mamário é sinal de ativação gonadal; em meninos, aumento testicular é uma pista. Pelos ou odor axilar isolados não demonstram, por si, ativação central.</p>"
+    },
+    {
+      "title": "A trajetória distingue variantes e formas progressivas",
+      "html": "<p>Registre velocidade de crescimento, sequência das mudanças e antecedentes. Desenvolvimento mamário isolado sem evolução pode ter significado diferente de progressão rápida com avanço de idade óssea. Caracterize sintomas neurológicos ou exposição hormonal quando presentes.</p>"
+    },
+    {
+      "title": "Investigue e encaminhe de forma dirigida",
+      "html": "<p>Idade óssea e exames hormonais podem ajudar conforme protocolo; a indicação de imagem e a distinção entre mecanismos central e periférico dependem do conjunto. Encaminhe quando houver quadro progressivo, idade muito baixa ou outras características preocupantes. Tratamento não é indicado apenas com base em um achado isolado.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "Ministério da Saúde — PCDT da Puberdade Precoce Central",
+      "url": "https://www.gov.br/saude/pt-br/assuntos/pcdt/p/puberdade-precoce-central/view"
+    },
+    {
+      "title": "Estratégia MED — Puberdade, resumo",
+      "url": "https://drive.google.com/file/d/1CKIGRsOrJSA_8JFoPRmoxjh0fmnwJ62t/view"
+    }
+  ],
+  "case": {
+    "title": "Desenvolvimento mamário progressivo",
+    "presentation": "Menina de sete anos começa a apresentar aumento mamário e aceleração do crescimento ao longo de meses.",
+    "question": "Qual é o plano inicial?",
+    "options": [
+      "Avaliar progressão e encaminhar para investigação dirigida",
+      "Reassegurar sem acompanhar",
+      "Concluir mecanismo por idade isolada",
+      "Tratar sem investigar"
+    ],
+    "answer": 0,
+    "explanation": "Idade e progressão justificam investigação, mas a causa não se define por um único dado.",
+    "reference": {
+      "title": "Ministério da Saúde — PCDT da Puberdade Precoce Central",
+      "url": "https://www.gov.br/saude/pt-br/assuntos/pcdt/p/puberdade-precoce-central/view"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "puberdade-precoce:f001",
+      "question": "Pelos pubianos isolados confirmam puberdade precoce central?",
+      "answer": "Não. São sinais que também podem acompanhar adrenarca, sem demonstrar ativação gonadal central."
+    },
+    {
+      "id": "puberdade-precoce:f002",
+      "question": "O que torna a avaliação longitudinal importante?",
+      "answer": "Permite observar progressão, velocidade de crescimento e o surgimento de sinais associados."
+    }
+  ],
+  "questions": [
+    {
+      "id": "puberdade-precoce:q001",
+      "stem": "Uma menina de sete anos apresenta desenvolvimento mamário progressivo há cinco meses e aumentou sua velocidade de crescimento. Não há exposição hormonal conhecida, e a equipe ainda não avaliou idade óssea ou função hormonal. A família pergunta se deve apenas esperar até os oito anos para decidir se há algo a investigar.\n\nQual é a abordagem mais apropriada?",
+      "options": [
+        "Aguardar obrigatoriamente os oito anos",
+        "Investigar a progressão e organizar avaliação especializada",
+        "Confirmar causa central por idade isolada",
+        "Considerar que se trata só de pelos ou odor corporal"
+      ],
+      "answer": 1,
+      "explanation": "A combinação justifica investigação da trajetória, exame e estudos escolhidos pelo protocolo, com apoio especializado antes de concluir mecanismo ou indicar tratamento.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Uma menina de sete anos apresenta desenvolvimento mamário progressivo há cinco meses e aumentou sua velocidade de crescimento. Não há exposição hormonal conhecida, e a equipe ainda não avaliou idade óssea ou função hormonal. A família pergunta se deve apenas esperar até os oito anos para decidir se há algo a investigar.\n\nQual é a abordagem mais apropriada?",
+        "options": [
+          "Aguardar obrigatoriamente os oito anos",
+          "Investigar a progressão e organizar avaliação especializada",
+          "Confirmar causa central por idade isolada",
+          "Considerar que se trata só de pelos ou odor corporal"
+        ],
+        "answer": 1,
+        "why": [
+          "Desenvolvimento mamário progressivo antes do limite etário, associado a aceleração do crescimento, é motivo para avaliação e não para espera automática.",
+          "A combinação justifica investigação da trajetória, exame e estudos escolhidos pelo protocolo, com apoio especializado antes de concluir mecanismo ou indicar tratamento.",
+          "A idade levanta suspeita, mas o mecanismo depende de sequência clínica, avaliação de crescimento, exames e outros achados em vez de idade isolada.",
+          "O quadro inclui desenvolvimento mamário, que não se resume a pelos ou odor corporal e deve ser interpretado como possível ativação gonadal."
+        ],
+        "key": "Idade de início e velocidade de progressão devem ser lidas juntas.",
+        "ref": "Ministério da Saúde — PCDT da Puberdade Precoce Central",
+        "url": "https://www.gov.br/saude/pt-br/assuntos/pcdt/p/puberdade-precoce-central/view",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese própria com leitura textual dirigida do acervo e confronto com referências oficiais. Nenhum enunciado ou imagem do acervo foi importado.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "Ministério da Saúde — PCDT da Puberdade Precoce Central",
+        "url": "https://www.gov.br/saude/pt-br/assuntos/pcdt/p/puberdade-precoce-central/view",
+        "scope": "Limites de idade, diferenciação, investigação e cuidado no SUS."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Estratégia MED — Puberdade, resumo",
+        "url": "https://drive.google.com/file/d/1CKIGRsOrJSA_8JFoPRmoxjh0fmnwJ62t/view",
+        "scope": "Leitura dirigida ao início puberal, variantes e puberdade precoce central e periférica. Arquivo no grupo “1. Puberdade” da coleção “Pediatria - Extensivo”; não equivale à leitura integral da pasta.",
+        "driveFileId": "1CKIGRsOrJSA_8JFoPRmoxjh0fmnwJ62t",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}

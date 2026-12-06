@@ -1,0 +1,147 @@
+{
+  "schemaVersion": 1,
+  "id": "atualizacao-vacinal-da-crianca",
+  "legacyIndex": null,
+  "area": "Medicina Preventiva e APS",
+  "specialty": "Imunizações",
+  "title": "Atualização vacinal da criança na APS",
+  "subtitle": "Revisão de registros, esquema em atraso e aproveitamento de oportunidades",
+  "summary": [
+    [
+      "Comece por doses documentadas e idade atual",
+      "Confira caderneta e sistemas disponíveis. Diferencie doses válidas, doses em atraso e registros incompletos. Revise a idade e condições clínicas da criança, além de critérios especiais, sem presumir proteção ou ausência de doses a partir de memória incerta."
+    ],
+    [
+      "Atraso, em geral, não manda reiniciar automaticamente",
+      "Continue a partir das doses válidas e vigentes, observando intervalos mínimos, limites de idade e regras por vacina. Não use tabelas antigas em vez do PNI atualizado. Dúvida sobre intervalo, contraindicação ou registro requer avaliação do serviço conforme normas vigentes."
+    ],
+    [
+      "Combine aplicação hoje e busca ativa do restante",
+      "Aproveite consultas para revisar vacinação e oferecer doses elegíveis. Registre aplicações, documente as que não puderam ser dadas e explique quando retornar. Condições clínicas especiais podem justificar avaliação pelo fluxo de imunobiológicos especiais, sem suspender indiscriminadamente a proteção."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Comece por doses documentadas e idade atual",
+      "html": "<p>Confira caderneta e sistemas disponíveis. Diferencie doses válidas, doses em atraso e registros incompletos. Revise a idade e condições clínicas da criança, além de critérios especiais, sem presumir proteção ou ausência de doses a partir de memória incerta.</p>"
+    },
+    {
+      "title": "Atraso, em geral, não manda reiniciar automaticamente",
+      "html": "<p>Continue a partir das doses válidas e vigentes, observando intervalos mínimos, limites de idade e regras por vacina. Não use tabelas antigas em vez do PNI atualizado. Dúvida sobre intervalo, contraindicação ou registro requer avaliação do serviço conforme normas vigentes.</p>"
+    },
+    {
+      "title": "Combine aplicação hoje e busca ativa do restante",
+      "html": "<p>Aproveite consultas para revisar vacinação e oferecer doses elegíveis. Registre aplicações, documente as que não puderam ser dadas e explique quando retornar. Condições clínicas especiais podem justificar avaliação pelo fluxo de imunobiológicos especiais, sem suspender indiscriminadamente a proteção.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "Ministério da Saúde — Instrução Normativa do Calendário Nacional de Vacinação 2026",
+      "url": "https://www.gov.br/saude/pt-br/vacinacao/publicacoes/instrucao-normativa-que-instrui-o-calendario-nacional-de-vacinacao-2026.pdf/view"
+    },
+    {
+      "title": "Ministério da Saúde — Calendário Nacional de Vacinação da Criança",
+      "url": "https://www.gov.br/saude/pt-br/vacinacao/arquivos/calendario-nacional-de-vacinacao-crianca/view"
+    },
+    {
+      "title": "Estratégia MED — Imunizações em pediatria, resumo",
+      "url": "https://drive.google.com/file/d/1CTU-NMt5gw5Gb3dhlewAllVW-tb13Cv_/view"
+    }
+  ],
+  "case": {
+    "title": "Atraso de doses documentadas",
+    "presentation": "Criança retorna à APS depois de faltar a várias consultas, com doses anteriores válidas e registradas.",
+    "question": "Qual é o princípio do plano?",
+    "options": [
+      "Atualizar segundo idade, elegibilidade e intervalos sem reinício automático",
+      "Reiniciar todas as séries",
+      "Ignorar registro anterior",
+      "Adiar tudo por um ano"
+    ],
+    "answer": 0,
+    "explanation": "A atualização aproveita doses válidas e considera critérios específicos de cada imunobiológico.",
+    "reference": {
+      "title": "Ministério da Saúde — Instrução Normativa do Calendário Nacional de Vacinação 2026",
+      "url": "https://www.gov.br/saude/pt-br/vacinacao/publicacoes/instrucao-normativa-que-instrui-o-calendario-nacional-de-vacinacao-2026.pdf/view"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "atualizacao-vacinal-da-crianca:f001",
+      "question": "Uma caderneta atrasada pede reiniciar todas as vacinas?",
+      "answer": "Em geral não; consulte o PNI vigente para completar as doses e observar exceções, intervalos e idades."
+    },
+    {
+      "id": "atualizacao-vacinal-da-crianca:f002",
+      "question": "Por que não fixar calendários antigos na orientação?",
+      "answer": "Indicações, faixas de idade, produtos e regras de atualização podem mudar."
+    }
+  ],
+  "questions": [
+    {
+      "id": "atualizacao-vacinal-da-crianca:q001",
+      "stem": "Uma criança retorna à unidade com parte das vacinas atrasadas. A caderneta contém doses prévias válidas, aplicadas nos intervalos corretos. A família trocou de município e quer colocar o esquema em dia, e a equipe tem acesso à instrução do Programa Nacional de Imunizações vigente.\n\nQual é a melhor abordagem?",
+      "options": [
+        "Reiniciar todas as séries a partir de hoje",
+        "Aproveitar doses válidas e montar plano pelo calendário, idade e intervalos vigentes",
+        "Esperar até que todas as vacinas possam ser feitas na mesma visita",
+        "Aplicar as doses antigas do cronograma sem conferir limites por vacina"
+      ],
+      "answer": 1,
+      "explanation": "A atualização deve considerar doses válidas, idade, intervalos e condições de elegibilidade, com aplicação das doses indicadas e orientação de retorno.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Uma criança retorna à unidade com parte das vacinas atrasadas. A caderneta contém doses prévias válidas, aplicadas nos intervalos corretos. A família trocou de município e quer colocar o esquema em dia, e a equipe tem acesso à instrução do Programa Nacional de Imunizações vigente.\n\nQual é a melhor abordagem?",
+        "options": [
+          "Reiniciar todas as séries a partir de hoje",
+          "Aproveitar doses válidas e montar plano pelo calendário, idade e intervalos vigentes",
+          "Esperar até que todas as vacinas possam ser feitas na mesma visita",
+          "Aplicar as doses antigas do cronograma sem conferir limites por vacina"
+        ],
+        "answer": 1,
+        "why": [
+          "Um atraso não invalida automaticamente doses prévias e reiniciar séries sem indicação pode aumentar intervenções sem benefício esperado para a criança.",
+          "A atualização deve considerar doses válidas, idade, intervalos e condições de elegibilidade, com aplicação das doses indicadas e orientação de retorno.",
+          "Esperar todas as vacinas coincidirem aumenta oportunidades perdidas; o serviço pode oferecer doses elegíveis agora e programar as demais de acordo com a regra.",
+          "Cada imunobiológico tem critérios próprios, e seguir um cronograma antigo sem conferir idade ou intervalo pode gerar aplicações não indicadas naquela situação."
+        ],
+        "key": "Leia o registro e consulte a norma atual para completar, não apagar, o histórico de vacinação.",
+        "ref": "Ministério da Saúde — Instrução Normativa do Calendário Nacional de Vacinação 2026",
+        "url": "https://www.gov.br/saude/pt-br/vacinacao/publicacoes/instrucao-normativa-que-instrui-o-calendario-nacional-de-vacinacao-2026.pdf/view",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese própria com leitura textual dirigida do acervo e confronto com referências oficiais. Nenhum enunciado ou imagem do acervo foi importado.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "Ministério da Saúde — Instrução Normativa do Calendário Nacional de Vacinação 2026",
+        "url": "https://www.gov.br/saude/pt-br/vacinacao/publicacoes/instrucao-normativa-que-instrui-o-calendario-nacional-de-vacinacao-2026.pdf/view",
+        "scope": "Idades, intervalos, indicações e regras de esquemas no SUS."
+      },
+      {
+        "title": "Ministério da Saúde — Calendário Nacional de Vacinação da Criança",
+        "url": "https://www.gov.br/saude/pt-br/vacinacao/arquivos/calendario-nacional-de-vacinacao-crianca/view",
+        "scope": "Informações operacionais e documentos atualizados."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Estratégia MED — Imunizações em pediatria, resumo",
+        "url": "https://drive.google.com/file/d/1CTU-NMt5gw5Gb3dhlewAllVW-tb13Cv_/view",
+        "scope": "Leitura dirigida à avaliação de doses, intervalos e situações especiais. As regras e o calendário seguem o PNI vigente, não os quadros antigos do resumo. Arquivo no grupo “20. Imunizações” da coleção “Pediatria - Extensivo”; não equivale à leitura integral da pasta.",
+        "driveFileId": "1CTU-NMt5gw5Gb3dhlewAllVW-tb13Cv_",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}
