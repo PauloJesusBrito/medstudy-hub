@@ -1,0 +1,147 @@
+{
+  "schemaVersion": 1,
+  "id": "sindrome-de-realimentacao-risco-e-monitorizacao",
+  "legacyIndex": null,
+  "area": "Clínica Médica",
+  "specialty": "Nutrição Clínica",
+  "title": "Síndrome de realimentação: risco e monitorização",
+  "subtitle": "Identificação precoce na retomada do suporte nutricional",
+  "summary": [
+    [
+      "Identifique o risco antes de reiniciar alimentação",
+      "Ingestão muito baixa por vários dias, perda ponderal relevante, baixo peso e eletrólitos já reduzidos são pistas a integrar. Pergunte sobre a trajetória nutricional e condições que dificultam a ingestão ou absorção. Eletrólitos basais normais não excluem risco se a história indicar depleção."
+    ],
+    [
+      "Planeje suporte nutricional com monitorização",
+      "Antes de iniciar ou ampliar o aporte, solicite avaliação especializada em pessoas de alto risco. Defina com a equipe um plano de alimentação, tiamina e acompanhamento de fósforo, potássio, magnésio e balanço hídrico. O ritmo de progressão deve seguir o protocolo e a capacidade de monitorizar e corrigir alterações, em vez de aplicar uma regra única a todos."
+    ],
+    [
+      "Reconheça alterações após o início do aporte",
+      "Queda de fósforo após realimentação é uma pista, mas não estabelece síndrome isoladamente. Considere o momento do aporte, a mudança dos demais eletrólitos e sinais como fraqueza, edema ou comprometimento respiratório e cardíaco. Deterioração exige avaliação imediata e ajuste pela equipe."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Identifique o risco antes de reiniciar alimentação",
+      "html": "<p>Ingestão muito baixa por vários dias, perda ponderal relevante, baixo peso e eletrólitos já reduzidos são pistas a integrar. Pergunte sobre a trajetória nutricional e condições que dificultam a ingestão ou absorção. Eletrólitos basais normais não excluem risco se a história indicar depleção.</p>"
+    },
+    {
+      "title": "Planeje suporte nutricional com monitorização",
+      "html": "<p>Antes de iniciar ou ampliar o aporte, solicite avaliação especializada em pessoas de alto risco. Defina com a equipe um plano de alimentação, tiamina e acompanhamento de fósforo, potássio, magnésio e balanço hídrico. O ritmo de progressão deve seguir o protocolo e a capacidade de monitorizar e corrigir alterações, em vez de aplicar uma regra única a todos.</p>"
+    },
+    {
+      "title": "Reconheça alterações após o início do aporte",
+      "html": "<p>Queda de fósforo após realimentação é uma pista, mas não estabelece síndrome isoladamente. Considere o momento do aporte, a mudança dos demais eletrólitos e sinais como fraqueza, edema ou comprometimento respiratório e cardíaco. Deterioração exige avaliação imediata e ajuste pela equipe.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "NICE CG32 — suporte nutricional em adultos",
+      "url": "https://www.nice.org.uk/guidance/cg32/chapter/recommendations"
+    },
+    {
+      "title": "AuSPEN — consenso de síndrome de realimentação, 2025",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40090863/"
+    },
+    {
+      "title": "Livro Estratégico — Magnésio e Fosfato",
+      "url": "https://drive.google.com/file/d/1V8b3qwSioJNytY-IxiSm2ZpQNM2p0hIB/view"
+    }
+  ],
+  "case": {
+    "title": "Antes de iniciar suporte",
+    "presentation": "Pessoa com perda ponderal importante teve ingestão mínima por mais de uma semana e começa avaliação para suporte nutricional.",
+    "question": "Qual a medida inicial de segurança?",
+    "options": [
+      "Solicitar avaliação de risco e programar tiamina e monitorização com a equipe",
+      "Iniciar aporte pleno sem exames",
+      "Monitorizar apenas glicemia",
+      "Excluir risco se o fósforo inicial estiver normal"
+    ],
+    "answer": 0,
+    "explanation": "A história já sugere risco. O plano deve anteceder a alimentação e prever observação e reposições conforme necessidade.",
+    "reference": {
+      "title": "NICE CG32 — suporte nutricional em adultos",
+      "url": "https://www.nice.org.uk/guidance/cg32/chapter/recommendations"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "sindrome-de-realimentacao-risco-e-monitorizacao:f001",
+      "question": "Além do fósforo, quais eletrólitos devem ser acompanhados?",
+      "answer": "Potássio e magnésio, com avaliação clínica e do balanço hídrico."
+    },
+    {
+      "id": "sindrome-de-realimentacao-risco-e-monitorizacao:f002",
+      "question": "Um fósforo basal normal garante ausência de risco?",
+      "answer": "Não. A história nutricional pode indicar depleção e os valores podem cair após a retomada da alimentação."
+    }
+  ],
+  "questions": [
+    {
+      "id": "sindrome-de-realimentacao-risco-e-monitorizacao:q001",
+      "stem": "Um adulto internado após ingestão muito baixa e perda ponderal importante reinicia suporte nutricional. Nos dias seguintes apresenta queda de fósforo e magnésio, fraqueza nova e edema. Antes do início da alimentação, o fósforo estava dentro da referência do laboratório.\n\nQual interpretação é mais apropriada?",
+      "options": [
+        "Excluir complicação de realimentação pelo resultado inicial normal",
+        "Atribuir os achados automaticamente a outra doença sem examinar a evolução",
+        "Considerar complicação de realimentação e reavaliar prontamente eletrólitos, estado clínico e aporte com a equipe",
+        "Manter a progressão do aporte sem monitorizar até normalizar espontaneamente"
+      ],
+      "answer": 2,
+      "explanation": "O conjunto requer reavaliação clínica e bioquímica imediata e revisão do suporte nutricional pela equipe, considerando outras causas possíveis e a gravidade.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Um adulto internado após ingestão muito baixa e perda ponderal importante reinicia suporte nutricional. Nos dias seguintes apresenta queda de fósforo e magnésio, fraqueza nova e edema. Antes do início da alimentação, o fósforo estava dentro da referência do laboratório.\n\nQual interpretação é mais apropriada?",
+        "options": [
+          "Excluir complicação de realimentação pelo resultado inicial normal",
+          "Atribuir os achados automaticamente a outra doença sem examinar a evolução",
+          "Considerar complicação de realimentação e reavaliar prontamente eletrólitos, estado clínico e aporte com a equipe",
+          "Manter a progressão do aporte sem monitorizar até normalizar espontaneamente"
+        ],
+        "answer": 2,
+        "why": [
+          "Um resultado basal normal não exclui depleção e não invalida a queda observada após o aporte em paciente com risco nutricional.",
+          "A ligação temporal com a alimentação merece investigação, sem deixar de avaliar causas concorrentes para o edema, a fraqueza e os distúrbios eletrolíticos.",
+          "O conjunto requer reavaliação clínica e bioquímica imediata e revisão do suporte nutricional pela equipe, considerando outras causas possíveis e a gravidade.",
+          "A continuidade sem monitorização pode deixar passar alterações eletrolíticas ou de volume capazes de comprometer a função cardíaca e respiratória do paciente."
+        ],
+        "key": "A prevenção depende de identificar risco antes do aporte e não apenas reagir depois da queda dos eletrólitos.",
+        "ref": "NICE CG32 — suporte nutricional em adultos",
+        "url": "https://www.nice.org.uk/guidance/cg32/chapter/recommendations",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese própria com leitura textual dirigida do acervo e confronto com referências oficiais. Nenhum enunciado ou imagem do acervo foi importado.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "NICE CG32 — suporte nutricional em adultos",
+        "url": "https://www.nice.org.uk/guidance/cg32/chapter/recommendations",
+        "scope": "Identificação de risco, avaliação antes da alimentação e monitorização clínica e bioquímica."
+      },
+      {
+        "title": "AuSPEN — consenso de síndrome de realimentação, 2025",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/40090863/",
+        "scope": "Tiamina e monitorização de eletrólitos; adaptação da estratégia nutricional ao caso."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Livro Estratégico — Magnésio e Fosfato",
+        "url": "https://drive.google.com/file/d/1V8b3qwSioJNytY-IxiSm2ZpQNM2p0hIB/view",
+        "scope": "Leitura dirigida da discussão de hipofosfatemia após realimentação; estratégia de monitorização conferida nas diretrizes. Arquivo no grupo “15. Metabolismo Ósseo e Mineral - Magnésio e Fosfato” da coleção “Endocrinologia-extensivo”; não equivale à leitura integral da pasta.",
+        "driveFileId": "1V8b3qwSioJNytY-IxiSm2ZpQNM2p0hIB",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}

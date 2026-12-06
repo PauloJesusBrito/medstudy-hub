@@ -1,0 +1,147 @@
+{
+  "schemaVersion": 1,
+  "id": "dispneia-persistente-apos-embolia-pulmonar",
+  "legacyIndex": null,
+  "area": "Clínica Médica",
+  "specialty": "Pneumologia",
+  "title": "Dispneia persistente após embolia pulmonar",
+  "subtitle": "Quando investigar doença tromboembólica crônica em vez de presumir descondicionamento",
+  "summary": [
+    [
+      "Pergunte o que a pessoa consegue fazer hoje",
+      "No seguimento do tromboembolismo pulmonar, compare falta de ar, tolerância ao esforço e atividades com o período anterior ao evento. Quando há dispneia ou limitação persistente após pelo menos três meses de anticoagulação terapêutica, investigue doença pulmonar tromboembólica crônica e causas alternativas. Piora aguda ou instabilidade exige avaliação imediata; não espere completar três meses."
+    ],
+    [
+      "Doença tromboembólica crônica nem sempre significa hipertensão pulmonar em repouso",
+      "A obstrução residual organizada pode limitar o esforço. O diagnóstico combina sintomas, evidências de obstrução crônica e avaliação funcional; a hipertensão pulmonar em repouso define um subgrupo. Investigue também insuficiência cardíaca, doença pulmonar, anemia e descondicionamento conforme o quadro, sem antecipar o diagnóstico."
+    ],
+    [
+      "Selecione os exames e articule referência",
+      "A cintilografia de ventilação e perfusão ajuda a pesquisar defeitos de perfusão incompatíveis com a ventilação. Ecocardiograma contribui para a avaliação de hipertensão pulmonar e de diagnósticos alternativos. Achados sugestivos de doença tromboembólica crônica indicam avaliação em centro experiente, que define exames confirmatórios e opções terapêuticas."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Pergunte o que a pessoa consegue fazer hoje",
+      "html": "<p>No seguimento do tromboembolismo pulmonar, compare falta de ar, tolerância ao esforço e atividades com o período anterior ao evento. Quando há dispneia ou limitação persistente após pelo menos três meses de anticoagulação terapêutica, investigue doença pulmonar tromboembólica crônica e causas alternativas. Piora aguda ou instabilidade exige avaliação imediata; não espere completar três meses.</p>"
+    },
+    {
+      "title": "Doença tromboembólica crônica nem sempre significa hipertensão pulmonar em repouso",
+      "html": "<p>A obstrução residual organizada pode limitar o esforço. O diagnóstico combina sintomas, evidências de obstrução crônica e avaliação funcional; a hipertensão pulmonar em repouso define um subgrupo. Investigue também insuficiência cardíaca, doença pulmonar, anemia e descondicionamento conforme o quadro, sem antecipar o diagnóstico.</p>"
+    },
+    {
+      "title": "Selecione os exames e articule referência",
+      "html": "<p>A cintilografia de ventilação e perfusão ajuda a pesquisar defeitos de perfusão incompatíveis com a ventilação. Ecocardiograma contribui para a avaliação de hipertensão pulmonar e de diagnósticos alternativos. Achados sugestivos de doença tromboembólica crônica indicam avaliação em centro experiente, que define exames confirmatórios e opções terapêuticas.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "AHA e ACC — diretriz multissocietária de embolia pulmonar aguda em adultos, 2026",
+      "url": "https://www.jacc.org/doi/full/10.1016/j.jacc.2025.11.005"
+    },
+    {
+      "title": "ESC e ERS — diretriz de hipertensão pulmonar",
+      "url": "https://publications.ersnet.org/content/erj/early/2022/08/25/1399300300879-2022"
+    },
+    {
+      "title": "Livro Estratégico — Tromboembolismo Pulmonar",
+      "url": "https://drive.google.com/file/d/1AD4z_-nNflMHQ7SJKi5eygwCX8LmE35g/view"
+    }
+  ],
+  "case": {
+    "title": "Limitação persistente no retorno",
+    "presentation": "Pessoa relata dispneia aos esforços ainda relevante quatro meses após embolia pulmonar, com anticoagulação terapêutica.",
+    "question": "Como interpretar?",
+    "options": [
+      "É descondicionamento com certeza",
+      "Cabe investigação de doença tromboembólica crônica e de causas alternativas",
+      "A hipótese fica excluída por estar anticoagulada",
+      "O diagnóstico está confirmado sem imagem"
+    ],
+    "answer": 1,
+    "explanation": "Persistência funcional após o período inicial justifica investigação; anticoagulação não garante resolução de obstrução organizada.",
+    "reference": {
+      "title": "AHA e ACC — diretriz multissocietária de embolia pulmonar aguda em adultos, 2026",
+      "url": "https://www.jacc.org/doi/full/10.1016/j.jacc.2025.11.005"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "dispneia-persistente-apos-embolia-pulmonar:f001",
+      "question": "Qual exame ajuda a pesquisar defeitos de perfusão na suspeita de doença tromboembólica crônica?",
+      "answer": "Cintilografia de ventilação e perfusão, integrada aos demais achados."
+    },
+    {
+      "id": "dispneia-persistente-apos-embolia-pulmonar:f002",
+      "question": "É obrigatório ter hipertensão pulmonar em repouso para haver doença pulmonar tromboembólica crônica sintomática?",
+      "answer": "Não. Pode haver limitação relacionada à doença vascular pulmonar mesmo sem hipertensão em repouso."
+    }
+  ],
+  "questions": [
+    {
+      "id": "dispneia-persistente-apos-embolia-pulmonar:q001",
+      "stem": "Quatro meses depois de um tromboembolismo pulmonar, uma mulher de 55 anos ainda não consegue caminhar a distância habitual sem parar por falta de ar. Está estável, tem anticoagulação terapêutica documentada e não voltou ao nível de atividade prévio.\n\nQual é o próximo passo mais adequado?",
+      "options": [
+        "Atribuir a falta de ar apenas à perda de condicionamento",
+        "Concluir que a anticoagulação exclui doença vascular residual",
+        "Investigar doença tromboembólica crônica e demais causas de dispneia persistente, com exames apropriados",
+        "Encerrar seguimento porque não há repercussão em repouso"
+      ],
+      "answer": 2,
+      "explanation": "A limitação sustentada após pelo menos três meses de anticoagulação terapêutica atende à indicação de avaliação diagnóstica, sem presumir um único mecanismo.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Quatro meses depois de um tromboembolismo pulmonar, uma mulher de 55 anos ainda não consegue caminhar a distância habitual sem parar por falta de ar. Está estável, tem anticoagulação terapêutica documentada e não voltou ao nível de atividade prévio.\n\nQual é o próximo passo mais adequado?",
+        "options": [
+          "Atribuir a falta de ar apenas à perda de condicionamento",
+          "Concluir que a anticoagulação exclui doença vascular residual",
+          "Investigar doença tromboembólica crônica e demais causas de dispneia persistente, com exames apropriados",
+          "Encerrar seguimento porque não há repercussão em repouso"
+        ],
+        "answer": 2,
+        "why": [
+          "Descondicionamento é possível, mas a persistência após tratamento inicial exige investigar doença vascular residual e outras causas antes de atribuir tudo a ele.",
+          "Anticoagulação previne novos eventos em contextos apropriados, mas não permite descartar, sozinha, obstrução crônica que continue limitando o esforço da pessoa.",
+          "A limitação sustentada após pelo menos três meses de anticoagulação terapêutica atende à indicação de avaliação diagnóstica, sem presumir um único mecanismo.",
+          "Estabilidade no repouso não elimina limitação significativa durante atividades e não justifica encerrar o seguimento sem investigar o sintoma persistente."
+        ],
+        "key": "No seguimento após embolia, sintomas ao esforço podem revelar doença que não é evidente em repouso.",
+        "ref": "AHA e ACC — diretriz multissocietária de embolia pulmonar aguda em adultos, 2026",
+        "url": "https://www.jacc.org/doi/full/10.1016/j.jacc.2025.11.005",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese própria com leitura textual dirigida do acervo e confronto com referências oficiais. Nenhum enunciado ou imagem do acervo foi importado.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "AHA e ACC — diretriz multissocietária de embolia pulmonar aguda em adultos, 2026",
+        "url": "https://www.jacc.org/doi/full/10.1016/j.jacc.2025.11.005",
+        "scope": "Seguimento e avaliação de sintomas persistentes após anticoagulação terapêutica."
+      },
+      {
+        "title": "ESC e ERS — diretriz de hipertensão pulmonar",
+        "url": "https://publications.ersnet.org/content/erj/early/2022/08/25/1399300300879-2022",
+        "scope": "Doença tromboembólica crônica, cintilografia e encaminhamento especializado."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Livro Estratégico — Tromboembolismo Pulmonar",
+        "url": "https://drive.google.com/file/d/1AD4z_-nNflMHQ7SJKi5eygwCX8LmE35g/view",
+        "scope": "Leitura dirigida ao parágrafo explicativo sobre trombos organizados e hipertensão pulmonar tromboembólica crônica. Estratégia de seguimento vem das diretrizes oficiais. Arquivo no grupo “3 Tromboembolismo Pulmonar (TEP)” da coleção “Pneumologia-extensivo”; não equivale à leitura integral da pasta.",
+        "driveFileId": "1AD4z_-nNflMHQ7SJKi5eygwCX8LmE35g",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}
