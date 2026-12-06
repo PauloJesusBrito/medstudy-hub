@@ -1,0 +1,138 @@
+{
+  "schemaVersion": 1,
+  "id": "alucinacao-ilusao-e-delirio-na-entrevista",
+  "legacyIndex": null,
+  "area": "Psiquiatria",
+  "specialty": "Psicopatologia",
+  "title": "Alucinação, ilusão e delírio na entrevista",
+  "subtitle": "Descrição sem rótulo prematuro e avaliação do contexto",
+  "summary": [
+    [
+      "Comece descrevendo o relato sem presumir a causa",
+      "Alucinação é uma experiência semelhante à percepção sem estímulo externo correspondente. Ilusão é uma interpretação distorcida de um estímulo presente. Pergunte como a experiência ocorreu, em que situação, e se havia algo no ambiente que possa esclarecer o relato."
+    ],
+    [
+      "Delírio é alteração de crença, não de percepção",
+      "Uma crença persistente pouco modificável apesar de evidência contrária pode sugerir delírio, considerando contexto cultural e histórico. Escutar uma voz não é o mesmo que acreditar ser seguido; os fenômenos podem coexistir. Registre as palavras relevantes da pessoa com respeito e sem confronto desnecessário."
+    ],
+    [
+      "O sintoma não define, por si, um transtorno",
+      "Início agudo, flutuação da atenção, uso de substâncias, mudanças de medicação e condições médicas ou neurológicas mudam a avaliação. Verifique repercussão, segurança e sinais de urgência. Não feche diagnóstico de psicose primária por um relato isolado."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Comece descrevendo o relato sem presumir a causa",
+      "html": "<p>Alucinação é uma experiência semelhante à percepção sem estímulo externo correspondente. Ilusão é uma interpretação distorcida de um estímulo presente. Pergunte como a experiência ocorreu, em que situação, e se havia algo no ambiente que possa esclarecer o relato.</p>"
+    },
+    {
+      "title": "Delírio é alteração de crença, não de percepção",
+      "html": "<p>Uma crença persistente pouco modificável apesar de evidência contrária pode sugerir delírio, considerando contexto cultural e histórico. Escutar uma voz não é o mesmo que acreditar ser seguido; os fenômenos podem coexistir. Registre as palavras relevantes da pessoa com respeito e sem confronto desnecessário.</p>"
+    },
+    {
+      "title": "O sintoma não define, por si, um transtorno",
+      "html": "<p>Início agudo, flutuação da atenção, uso de substâncias, mudanças de medicação e condições médicas ou neurológicas mudam a avaliação. Verifique repercussão, segurança e sinais de urgência. Não feche diagnóstico de psicose primária por um relato isolado.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "Organização Mundial da Saúde — Descrições clínicas e requisitos diagnósticos da CID-11",
+      "url": "https://www.who.int/publications/i/item/9789240077263"
+    },
+    {
+      "title": "Estratégia MED — Psicopatologia, livro digital",
+      "url": "https://drive.google.com/file/d/1ae1NtpwUAZjI9U5L35VzqtVWYG33qMtS/view"
+    }
+  ],
+  "case": {
+    "title": "Uma cortina confundida com pessoa",
+    "presentation": "No escuro, uma pessoa confunde por alguns segundos o contorno da cortina com alguém, corrigindo a interpretação ao acender a luz.",
+    "question": "Qual fenômeno descreve melhor o relato?",
+    "options": [
+      "Ilusão",
+      "Alucinação sem estímulo externo",
+      "Delírio persecutório",
+      "Diagnóstico confirmado de transtorno psicótico"
+    ],
+    "answer": 0,
+    "explanation": "Existe um estímulo real que foi interpretado de modo diferente.",
+    "reference": {
+      "title": "Organização Mundial da Saúde — Descrições clínicas e requisitos diagnósticos da CID-11",
+      "url": "https://www.who.int/publications/i/item/9789240077263"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "alucinacao-ilusao-e-delirio-na-entrevista:f001",
+      "question": "Delírio e alucinação descrevem a mesma dimensão?",
+      "answer": "Não. Delírio diz respeito ao conteúdo da crença; alucinação descreve um fenômeno perceptivo."
+    },
+    {
+      "id": "alucinacao-ilusao-e-delirio-na-entrevista:f002",
+      "question": "O que investigar se o relato aparece com alteração aguda da atenção?",
+      "answer": "Causas médicas, substâncias e outros elementos de um possível quadro agudo, conforme a avaliação."
+    }
+  ],
+  "questions": [
+    {
+      "id": "alucinacao-ilusao-e-delirio-na-entrevista:q001",
+      "stem": "Durante a entrevista, uma pessoa relata que, ao entrar em um quarto escuro, viu o que pensou ser um animal. Após acender a luz, identificou que era uma mochila e não manteve a interpretação anterior. Não descreve repetição do episódio nem outras alterações no momento.\n\nQual termo descreve melhor a experiência relatada?",
+      "options": [
+        "Ilusão, pela interpretação equivocada de estímulo presente",
+        "Alucinação, porque sempre que algo é percebido falsamente não existe estímulo",
+        "Delírio, porque a pessoa manteve crença mesmo diante da evidência",
+        "Psicose primária diagnosticada apenas por esse relato"
+      ],
+      "answer": 0,
+      "explanation": "A mochila era um estímulo externo real e foi interpretada de outra forma em condições de pouca luz, caracterizando uma ilusão.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Durante a entrevista, uma pessoa relata que, ao entrar em um quarto escuro, viu o que pensou ser um animal. Após acender a luz, identificou que era uma mochila e não manteve a interpretação anterior. Não descreve repetição do episódio nem outras alterações no momento.\n\nQual termo descreve melhor a experiência relatada?",
+        "options": [
+          "Ilusão, pela interpretação equivocada de estímulo presente",
+          "Alucinação, porque sempre que algo é percebido falsamente não existe estímulo",
+          "Delírio, porque a pessoa manteve crença mesmo diante da evidência",
+          "Psicose primária diagnosticada apenas por esse relato"
+        ],
+        "answer": 0,
+        "why": [
+          "A mochila era um estímulo externo real e foi interpretada de outra forma em condições de pouca luz, caracterizando uma ilusão.",
+          "A presença da mochila diferencia o relato de uma experiência perceptiva para a qual não haja estímulo externo correspondente no ambiente.",
+          "A pessoa corrigiu a interpretação ao ver o objeto e não manteve a crença contra evidência, além de o fenômeno inicial ser perceptivo.",
+          "O episódio isolado descrito não permite diagnosticar psicose primária; a classificação do fenômeno e o diagnóstico sindrômico são etapas diferentes."
+        ],
+        "key": "Primeiro descreva o fenômeno e o contexto; depois avalie se há uma síndrome.",
+        "ref": "Organização Mundial da Saúde — Descrições clínicas e requisitos diagnósticos da CID-11",
+        "url": "https://www.who.int/publications/i/item/9789240077263",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese própria com leitura textual dirigida do acervo e confronto com referências oficiais. Nenhum enunciado ou imagem do acervo foi importado.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "Organização Mundial da Saúde — Descrições clínicas e requisitos diagnósticos da CID-11",
+        "url": "https://www.who.int/publications/i/item/9789240077263",
+        "scope": "Sintomas psicóticos, contexto diagnóstico e exclusão de condições alternativas."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Estratégia MED — Psicopatologia, livro digital",
+        "url": "https://drive.google.com/file/d/1ae1NtpwUAZjI9U5L35VzqtVWYG33qMtS/view",
+        "scope": "Leitura da seção de sensopercepção e distinção de fenômenos perceptivos e conteúdo do pensamento. Arquivo no grupo “10. Psicopatologia” da coleção “Psiquiatria - Extensivo”; não equivale à leitura integral da pasta.",
+        "driveFileId": "1ae1NtpwUAZjI9U5L35VzqtVWYG33qMtS",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}

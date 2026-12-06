@@ -1,0 +1,138 @@
+{
+  "schemaVersion": 1,
+  "id": "primeira-consulta-pre-natal-na-aps",
+  "legacyIndex": null,
+  "area": "Ginecologia e Obstetrícia",
+  "specialty": "Obstetrícia",
+  "title": "Primeira consulta de pré-natal na APS",
+  "subtitle": "Captação, classificação dinâmica de risco e plano de seguimento",
+  "summary": [
+    [
+      "Comece cedo e não recuse quem chega mais tarde",
+      "Acolha e inicie avaliação assim que a gestação for conhecida. Estime idade gestacional, registre antecedentes obstétricos e clínicos, medicações, alergias e fatores sociais pertinentes. A primeira consulta mantém valor mesmo quando a captação ideal não foi possível."
+    ],
+    [
+      "Exames iniciais fazem parte de um plano",
+      "Verifique sinais vitais, sintomas e riscos e solicite exames pertinentes conforme o protocolo, com atenção a anemia, tipagem sanguínea e triagens definidas para a gestação. Organize revisão dos resultados e não deixe achados alterados sem retorno responsável."
+    ],
+    [
+      "Classifique e reavalie a cada etapa",
+      "O risco pode mudar durante a gestação. Diante de sinais de alerta, organize avaliação oportuna e encaminhe quando indicado, sem perder a coordenação pela equipe de referência. Combine próxima consulta e explique o que deve motivar busca de cuidado antes dela."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Comece cedo e não recuse quem chega mais tarde",
+      "html": "<p>Acolha e inicie avaliação assim que a gestação for conhecida. Estime idade gestacional, registre antecedentes obstétricos e clínicos, medicações, alergias e fatores sociais pertinentes. A primeira consulta mantém valor mesmo quando a captação ideal não foi possível.</p>"
+    },
+    {
+      "title": "Exames iniciais fazem parte de um plano",
+      "html": "<p>Verifique sinais vitais, sintomas e riscos e solicite exames pertinentes conforme o protocolo, com atenção a anemia, tipagem sanguínea e triagens definidas para a gestação. Organize revisão dos resultados e não deixe achados alterados sem retorno responsável.</p>"
+    },
+    {
+      "title": "Classifique e reavalie a cada etapa",
+      "html": "<p>O risco pode mudar durante a gestação. Diante de sinais de alerta, organize avaliação oportuna e encaminhe quando indicado, sem perder a coordenação pela equipe de referência. Combine próxima consulta e explique o que deve motivar busca de cuidado antes dela.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "Ministério da Saúde — Linha de cuidado: pré-natal de baixo risco",
+      "url": "https://linhasdecuidado.saude.gov.br/portal/pre-natal-baixo-risco/unidade-de-atencao-primaria/planejamento-terapeutico/?page=C444"
+    },
+    {
+      "title": "Estratégia MED — Assistência ao Pré-Natal, livro digital",
+      "url": "https://drive.google.com/file/d/1Rp_H0kbZkmzSXLK60PzxodOfD41M9Sg8/view"
+    }
+  ],
+  "case": {
+    "title": "Chegada após o primeiro trimestre",
+    "presentation": "Uma pessoa com gestação confirmada chega pela primeira vez após a época ideal de captação.",
+    "question": "Qual é a conduta de acesso adequada?",
+    "options": [
+      "Iniciar avaliação agora, classificar risco e planejar seguimento",
+      "Adiar a avaliação até uma janela fixa de exames",
+      "Encaminhar sem registro e encerrar vínculo",
+      "Pedir para voltar apenas após a primeira intercorrência"
+    ],
+    "answer": 0,
+    "explanation": "A chegada tardia reforça a necessidade de organizar o cuidado sem atraso adicional.",
+    "reference": {
+      "title": "Ministério da Saúde — Linha de cuidado: pré-natal de baixo risco",
+      "url": "https://linhasdecuidado.saude.gov.br/portal/pre-natal-baixo-risco/unidade-de-atencao-primaria/planejamento-terapeutico/?page=C444"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "primeira-consulta-pre-natal-na-aps:f001",
+      "question": "O risco obstétrico fica fixo depois da primeira consulta?",
+      "answer": "Não. Deve ser reavaliado conforme história, exames e evolução."
+    },
+    {
+      "id": "primeira-consulta-pre-natal-na-aps:f002",
+      "question": "O que protege contra perda de seguimento de exames?",
+      "answer": "Registrar o plano, combinar retorno e definir quem verifica e responde aos resultados."
+    }
+  ],
+  "questions": [
+    {
+      "id": "primeira-consulta-pre-natal-na-aps:q001",
+      "stem": "Uma mulher procura a unidade com teste de gravidez positivo e idade gestacional provável de 15 semanas. Ainda não fez pré-natal. Está bem e sem sintomas agudos, mas tem antecedente obstétrico que precisa ser esclarecido. A equipe quer decidir se deve iniciar o cuidado agora.\n\nQual é a conduta adequada?",
+      "options": [
+        "Começar a avaliação, estimar idade gestacional, classificar risco e combinar exames e retorno",
+        "Adiar porque a primeira consulta só é válida no primeiro trimestre",
+        "Solicitar apenas exames e deixar que a pessoa procure retorno por conta própria",
+        "Definir risco exclusivamente pela idade gestacional da primeira consulta"
+      ],
+      "answer": 0,
+      "explanation": "Começar o cuidado na primeira oportunidade reduz atraso e permite avaliar risco, revisar antecedentes e planejar exames e resultados no contexto adequado.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Uma mulher procura a unidade com teste de gravidez positivo e idade gestacional provável de 15 semanas. Ainda não fez pré-natal. Está bem e sem sintomas agudos, mas tem antecedente obstétrico que precisa ser esclarecido. A equipe quer decidir se deve iniciar o cuidado agora.\n\nQual é a conduta adequada?",
+        "options": [
+          "Começar a avaliação, estimar idade gestacional, classificar risco e combinar exames e retorno",
+          "Adiar porque a primeira consulta só é válida no primeiro trimestre",
+          "Solicitar apenas exames e deixar que a pessoa procure retorno por conta própria",
+          "Definir risco exclusivamente pela idade gestacional da primeira consulta"
+        ],
+        "answer": 0,
+        "why": [
+          "Começar o cuidado na primeira oportunidade reduz atraso e permite avaliar risco, revisar antecedentes e planejar exames e resultados no contexto adequado.",
+          "A captação precoce é desejável, mas comparecimento tardio não invalida início de avaliação, classificação de risco nem planejamento assistencial oportuno.",
+          "Exames sem plano de retorno e revisão deixam lacunas no cuidado e podem atrasar reconhecimento de condições relevantes para a gestação.",
+          "Idade gestacional é um dos dados; risco obstétrico depende também de história, exame, condições clínicas, aspectos sociais e evolução durante o seguimento."
+        ],
+        "key": "Captação tardia é motivo para começar hoje, não para criar outra espera.",
+        "ref": "Ministério da Saúde — Linha de cuidado: pré-natal de baixo risco",
+        "url": "https://linhasdecuidado.saude.gov.br/portal/pre-natal-baixo-risco/unidade-de-atencao-primaria/planejamento-terapeutico/?page=C444",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese própria com leitura textual dirigida do acervo e confronto com referências oficiais. Nenhum enunciado ou imagem do acervo foi importado.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "Ministério da Saúde — Linha de cuidado: pré-natal de baixo risco",
+        "url": "https://linhasdecuidado.saude.gov.br/portal/pre-natal-baixo-risco/unidade-de-atencao-primaria/planejamento-terapeutico/?page=C444",
+        "scope": "Captação inicial, investigação de rotina, acompanhamento e encaminhamento."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Estratégia MED — Assistência ao Pré-Natal, livro digital",
+        "url": "https://drive.google.com/file/d/1Rp_H0kbZkmzSXLK60PzxodOfD41M9Sg8/view",
+        "scope": "Leitura dirigida à primeira consulta, exames iniciais e estratificação de risco. Arquivo no grupo “21. Pré-Natal (1)” da coleção “Obstetrícia - Extensivo 25 (1)”; não equivale à leitura integral da pasta.",
+        "driveFileId": "1Rp_H0kbZkmzSXLK60PzxodOfD41M9Sg8",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}

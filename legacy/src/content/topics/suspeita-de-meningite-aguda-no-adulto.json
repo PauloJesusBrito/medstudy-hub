@@ -1,0 +1,138 @@
+{
+  "schemaVersion": 1,
+  "id": "suspeita-de-meningite-aguda-no-adulto",
+  "legacyIndex": null,
+  "area": "Urgência e Emergência",
+  "specialty": "Emergências Neurológicas",
+  "title": "Suspeita de meningite aguda no adulto",
+  "subtitle": "Reconhecimento clínico e avaliação urgente sem atrasar o cuidado",
+  "summary": [
+    [
+      "Não espere todos os sinais clássicos",
+      "Febre, cefaleia, rigidez cervical ou alteração do estado mental aumentam suspeita, mas sua ausência parcial não exclui meningite. Avalie a gravidade e outros diagnósticos urgentes. Instabilidade ou deterioração exigem atendimento imediato."
+    ],
+    [
+      "Punção lombar é útil quando clinicamente segura",
+      "A análise do líquido cefalorraquidiano ajuda a esclarecer diagnóstico, mas certas condições justificam adiar o procedimento e requerem avaliação adicional. Protocolo, sinais neurológicos e estabilidade determinam a sequência. Não trate exames de imagem ou punção como etapas burocráticas universais."
+    ],
+    [
+      "Não deixe o exame atrasar tratamento indicado",
+      "Se a suspeita de meningite bacteriana for relevante e a punção precisar ser adiada, o cuidado empírico conforme o protocolo e o suporte não devem aguardar o exame. Colha os exames oportunos quando não atrasem as medidas necessárias. Organize reavaliação com os resultados."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Não espere todos os sinais clássicos",
+      "html": "<p>Febre, cefaleia, rigidez cervical ou alteração do estado mental aumentam suspeita, mas sua ausência parcial não exclui meningite. Avalie a gravidade e outros diagnósticos urgentes. Instabilidade ou deterioração exigem atendimento imediato.</p>"
+    },
+    {
+      "title": "Punção lombar é útil quando clinicamente segura",
+      "html": "<p>A análise do líquido cefalorraquidiano ajuda a esclarecer diagnóstico, mas certas condições justificam adiar o procedimento e requerem avaliação adicional. Protocolo, sinais neurológicos e estabilidade determinam a sequência. Não trate exames de imagem ou punção como etapas burocráticas universais.</p>"
+    },
+    {
+      "title": "Não deixe o exame atrasar tratamento indicado",
+      "html": "<p>Se a suspeita de meningite bacteriana for relevante e a punção precisar ser adiada, o cuidado empírico conforme o protocolo e o suporte não devem aguardar o exame. Colha os exames oportunos quando não atrasem as medidas necessárias. Organize reavaliação com os resultados.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "Organização Mundial da Saúde — WHO guidelines on meningitis diagnosis, treatment and care",
+      "url": "https://www.who.int/publications/i/item/9789240108042"
+    },
+    {
+      "title": "Estratégia MED — Infecções do Sistema Nervoso Central: Meningites, livro digital",
+      "url": "https://drive.google.com/file/d/1PyDOo_ZcYkbjBCvVlY9-c8MyTWzbSqdV/view"
+    }
+  ],
+  "case": {
+    "title": "Suspeita e punção adiada",
+    "presentation": "Paciente tem febre, alteração de consciência e suspeita relevante de meningite bacteriana; a punção precisará ser adiada pela avaliação de segurança.",
+    "question": "Qual princípio orienta o manejo?",
+    "options": [
+      "Não atrasar tratamento indicado apenas para esperar punção",
+      "Esperar punção em toda situação",
+      "Excluir meningite se nem todos os sinais clássicos estiverem presentes",
+      "Adiar suporte até saber o agente"
+    ],
+    "answer": 0,
+    "explanation": "A punção é útil, mas o tratamento de uma suspeita significativa não deve ser postergado por necessidade de adiar o exame.",
+    "reference": {
+      "title": "Organização Mundial da Saúde — WHO guidelines on meningitis diagnosis, treatment and care",
+      "url": "https://www.who.int/publications/i/item/9789240108042"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "suspeita-de-meningite-aguda-no-adulto:f001",
+      "question": "A ausência de rigidez cervical por si só exclui meningite?",
+      "answer": "Não. A suspeita depende do conjunto de manifestações e da gravidade."
+    },
+    {
+      "id": "suspeita-de-meningite-aguda-no-adulto:f002",
+      "question": "Quando punção lombar não está imediatamente disponível ou segura, deve-se sempre esperar o exame?",
+      "answer": "Não. Na suspeita relevante, não deixe a pendência atrasar o tratamento indicado."
+    }
+  ],
+  "questions": [
+    {
+      "id": "suspeita-de-meningite-aguda-no-adulto:q001",
+      "stem": "Um adulto chega ao pronto atendimento com febre, cefaleia intensa e piora do estado mental. Após avaliação inicial, a equipe considera meningite bacteriana uma hipótese importante, mas julga que a punção deve ser adiada por uma questão de segurança. O protocolo de urgência pode ser iniciado imediatamente.\n\nQual é o princípio de manejo mais apropriado?",
+      "options": [
+        "Aguardar a punção antes de qualquer tratamento em todos os casos",
+        "Iniciar suporte e tratamento empírico indicado sem atrasar só pela punção adiada",
+        "Excluir meningite se nem toda a tríade estiver presente",
+        "Esperar o resultado etiológico completo mesmo com suspeita significativa"
+      ],
+      "answer": 1,
+      "explanation": "Em uma suspeita significativa, organize o cuidado e o tratamento oportuno enquanto planeja exames seguros e reavalia o quadro conforme o protocolo.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Um adulto chega ao pronto atendimento com febre, cefaleia intensa e piora do estado mental. Após avaliação inicial, a equipe considera meningite bacteriana uma hipótese importante, mas julga que a punção deve ser adiada por uma questão de segurança. O protocolo de urgência pode ser iniciado imediatamente.\n\nQual é o princípio de manejo mais apropriado?",
+        "options": [
+          "Aguardar a punção antes de qualquer tratamento em todos os casos",
+          "Iniciar suporte e tratamento empírico indicado sem atrasar só pela punção adiada",
+          "Excluir meningite se nem toda a tríade estiver presente",
+          "Esperar o resultado etiológico completo mesmo com suspeita significativa"
+        ],
+        "answer": 1,
+        "why": [
+          "A punção pode precisar ser adiada, e esperar por ela não é seguro quando a suspeita é relevante e o tratamento já está indicado.",
+          "Em uma suspeita significativa, organize o cuidado e o tratamento oportuno enquanto planeja exames seguros e reavalia o quadro conforme o protocolo.",
+          "A ausência de um sinal clássico não exclui uma apresentação grave, e a combinação clínica do caso justifica manter a hipótese urgente.",
+          "Resultados etiológicos ajudam a ajustar o tratamento, mas não devem ser pré-condição para iniciar medidas necessárias em um quadro plausível e grave."
+        ],
+        "key": "Diagnóstico e tratamento devem avançar em paralelo quando esperar um exame não é seguro.",
+        "ref": "Organização Mundial da Saúde — WHO guidelines on meningitis diagnosis, treatment and care",
+        "url": "https://www.who.int/publications/i/item/9789240108042",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese própria com leitura textual dirigida do acervo e confronto com referências oficiais. Nenhum enunciado ou imagem do acervo foi importado.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "Organização Mundial da Saúde — WHO guidelines on meningitis diagnosis, treatment and care",
+        "url": "https://www.who.int/publications/i/item/9789240108042",
+        "scope": "Reconhecimento de emergência, punção lombar quando segura e tratamento oportuno."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Estratégia MED — Infecções do Sistema Nervoso Central: Meningites, livro digital",
+        "url": "https://drive.google.com/file/d/1PyDOo_ZcYkbjBCvVlY9-c8MyTWzbSqdV/view",
+        "scope": "Leitura dirigida ao reconhecimento inicial de meningite e à relação entre investigação e início do tratamento. Arquivo no grupo “01. Meningites (Infecções do Sistema Nervoso Central)” da coleção “Infectologia - Extensivo”; não equivale à leitura integral da pasta.",
+        "driveFileId": "1PyDOo_ZcYkbjBCvVlY9-c8MyTWzbSqdV",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}
