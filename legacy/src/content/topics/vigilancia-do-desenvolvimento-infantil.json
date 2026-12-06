@@ -1,0 +1,147 @@
+{
+  "schemaVersion": 1,
+  "id": "vigilancia-do-desenvolvimento-infantil",
+  "legacyIndex": null,
+  "area": "Pediatria",
+  "specialty": "Puericultura",
+  "title": "Vigilância do desenvolvimento infantil na APS",
+  "subtitle": "Marcos por domínio, regressão e encaminhamento oportuno",
+  "summary": [
+    [
+      "Acompanhe diferentes domínios em cada consulta",
+      "Pergunte por motricidade ampla e fina, comunicação, socialização e atividades de autonomia. Combine relato da família, observação, história perinatal e registros da caderneta. Não use um único marco como retrato completo do desenvolvimento."
+    ],
+    [
+      "Atraso e regressão não são a mesma coisa",
+      "Regressão é perda de habilidade já adquirida e exige avaliação oportuna. Se houver dúvida sobre linguagem, investigue audição e outros domínios. Prematuridade exige considerar a idade corrigida conforme protocolo e contexto; isso não elimina sinais de regressão ou alteração neurológica."
+    ],
+    [
+      "Apoie a família e acompanhe o encaminhamento",
+      "Explique o achado, indique estratégias apropriadas de interação e estimulação e agende reavaliação. O apoio especializado pode começar enquanto a causa é investigada. Registre habilidades, preocupações dos cuidadores e barreiras de acesso, sem culpabilizar a família."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Acompanhe diferentes domínios em cada consulta",
+      "html": "<p>Pergunte por motricidade ampla e fina, comunicação, socialização e atividades de autonomia. Combine relato da família, observação, história perinatal e registros da caderneta. Não use um único marco como retrato completo do desenvolvimento.</p>"
+    },
+    {
+      "title": "Atraso e regressão não são a mesma coisa",
+      "html": "<p>Regressão é perda de habilidade já adquirida e exige avaliação oportuna. Se houver dúvida sobre linguagem, investigue audição e outros domínios. Prematuridade exige considerar a idade corrigida conforme protocolo e contexto; isso não elimina sinais de regressão ou alteração neurológica.</p>"
+    },
+    {
+      "title": "Apoie a família e acompanhe o encaminhamento",
+      "html": "<p>Explique o achado, indique estratégias apropriadas de interação e estimulação e agende reavaliação. O apoio especializado pode começar enquanto a causa é investigada. Registre habilidades, preocupações dos cuidadores e barreiras de acesso, sem culpabilizar a família.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "Ministério da Saúde — Caderneta da Criança",
+      "url": "https://www.gov.br/saude/pt-br/assuntos/saude-de-a-z/s/saude-da-crianca/caderneta/caderneta"
+    },
+    {
+      "title": "Ministério da Saúde — Diretrizes de estimulação precoce",
+      "url": "https://www.gov.br/saude/pt-br/assuntos/saude-de-a-z/s/saude-da-pessoa-com-deficiencia/publicacoes/diretrizes-de-estimulacao-precoce-criancas-de-zero-a-3-anos-com-atraso-no-desenvolvimento-neuropsicomotorpdf/view"
+    },
+    {
+      "title": "Andrea Makssoudian — Desenvolvimento Neuropsicomotor, resumo",
+      "url": "https://drive.google.com/file/d/16z11llLRRTdOU6hIhD6jo_WWgKxcSRqF/view"
+    }
+  ],
+  "case": {
+    "title": "Perda de fala antes presente",
+    "presentation": "Criança que usava palavras e apontava para objetos deixou de fazê-lo nas últimas semanas.",
+    "question": "Qual é a prioridade?",
+    "options": [
+      "Avaliar regressão e organizar encaminhamento oportuno",
+      "Esperar até entrar na escola",
+      "Atribuir tudo a timidez sem examinar",
+      "Avaliar só o peso"
+    ],
+    "answer": 0,
+    "explanation": "Perder habilidades previamente adquiridas é sinal de alerta e merece investigação, não apenas observação prolongada.",
+    "reference": {
+      "title": "Ministério da Saúde — Caderneta da Criança",
+      "url": "https://www.gov.br/saude/pt-br/assuntos/saude-de-a-z/s/saude-da-crianca/caderneta/caderneta"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "vigilancia-do-desenvolvimento-infantil:f001",
+      "question": "O relato da família tem valor na vigilância do desenvolvimento?",
+      "answer": "Sim. Deve ser integrado à observação clínica e aos registros longitudinais."
+    },
+    {
+      "id": "vigilancia-do-desenvolvimento-infantil:f002",
+      "question": "O que significa regressão?",
+      "answer": "Perda de habilidade adquirida, diferente de nunca ter alcançado o marco."
+    }
+  ],
+  "questions": [
+    {
+      "id": "vigilancia-do-desenvolvimento-infantil:q001",
+      "stem": "Em consulta de rotina, a família de uma criança de 20 meses relata que ela já usava algumas palavras e gestos para pedir objetos, mas deixou de fazê-lo nas últimas semanas. O peso segue na mesma curva, e a equipe ainda não fez avaliação auditiva ou do restante do desenvolvimento.\n\nQual abordagem inicial é mais apropriada?",
+      "options": [
+        "Esperar a próxima consulta anual por estar ganhando peso",
+        "Investigar a perda de habilidades e encaminhar oportunamente, incluindo avaliação auditiva quando indicada",
+        "Atribuir à variação normal sem reavaliar",
+        "Avaliar apenas o comprimento e encerrar"
+      ],
+      "answer": 1,
+      "explanation": "A regressão é um alerta; é preciso caracterizar outros domínios, considerar audição e encaminhar, sem adiar apoio enquanto investiga a causa.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Em consulta de rotina, a família de uma criança de 20 meses relata que ela já usava algumas palavras e gestos para pedir objetos, mas deixou de fazê-lo nas últimas semanas. O peso segue na mesma curva, e a equipe ainda não fez avaliação auditiva ou do restante do desenvolvimento.\n\nQual abordagem inicial é mais apropriada?",
+        "options": [
+          "Esperar a próxima consulta anual por estar ganhando peso",
+          "Investigar a perda de habilidades e encaminhar oportunamente, incluindo avaliação auditiva quando indicada",
+          "Atribuir à variação normal sem reavaliar",
+          "Avaliar apenas o comprimento e encerrar"
+        ],
+        "answer": 1,
+        "why": [
+          "Crescimento adequado não descarta problemas de desenvolvimento, e a perda de habilidades previamente adquiridas pede avaliação além da próxima consulta anual de rotina.",
+          "A regressão é um alerta; é preciso caracterizar outros domínios, considerar audição e encaminhar, sem adiar apoio enquanto investiga a causa.",
+          "Variação de ritmo pode ocorrer entre crianças, mas perda sustentada de habilidade adquirida não deve ser atribuída automaticamente a uma diferença normal.",
+          "Antropometria não substitui avaliação dos domínios social, comunicativo e motor nem responde adequadamente à preocupação relatada pela família nesta situação."
+        ],
+        "key": "Se a criança perdeu uma habilidade, não espere apenas que o próximo marco apareça.",
+        "ref": "Ministério da Saúde — Caderneta da Criança",
+        "url": "https://www.gov.br/saude/pt-br/assuntos/saude-de-a-z/s/saude-da-crianca/caderneta/caderneta",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese própria com leitura textual dirigida do acervo e confronto com referências oficiais. Nenhum enunciado ou imagem do acervo foi importado.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "Ministério da Saúde — Caderneta da Criança",
+        "url": "https://www.gov.br/saude/pt-br/assuntos/saude-de-a-z/s/saude-da-crianca/caderneta/caderneta",
+        "scope": "Vigilância longitudinal e registros de crescimento e desenvolvimento."
+      },
+      {
+        "title": "Ministério da Saúde — Diretrizes de estimulação precoce",
+        "url": "https://www.gov.br/saude/pt-br/assuntos/saude-de-a-z/s/saude-da-pessoa-com-deficiencia/publicacoes/diretrizes-de-estimulacao-precoce-criancas-de-zero-a-3-anos-com-atraso-no-desenvolvimento-neuropsicomotorpdf/view",
+        "scope": "Reconhecimento de atraso e apoio multiprofissional."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Andrea Makssoudian — Desenvolvimento Neuropsicomotor, resumo",
+        "url": "https://drive.google.com/file/d/16z11llLRRTdOU6hIhD6jo_WWgKxcSRqF/view",
+        "scope": "Leitura da avaliação longitudinal, diferenças de domínio e sinais de atraso; sem importar tabelas de marcos. Arquivo no grupo “40. Desenvolvimento Neuropsicomotor (DNPM)” da coleção “Pediatria - Extensivo”; não equivale à leitura integral da pasta.",
+        "driveFileId": "16z11llLRRTdOU6hIhD6jo_WWgKxcSRqF",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}

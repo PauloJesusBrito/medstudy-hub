@@ -1,0 +1,138 @@
+{
+  "schemaVersion": 1,
+  "id": "desconforto-respiratorio-neonatal",
+  "legacyIndex": null,
+  "area": "Pediatria",
+  "specialty": "Neonatologia",
+  "title": "Desconforto respiratório neonatal no prematuro",
+  "subtitle": "Reconhecimento, diferenciais e suporte ventilatório inicial especializado",
+  "summary": [
+    [
+      "Reconheça o esforço respiratório e seu contexto",
+      "Taquipneia, gemência, retrações, dessaturação e apneia exigem avaliação. No prematuro nas primeiras horas, deficiência de surfactante é uma possibilidade importante. Considere também taquipneia transitória, infecção, pneumotórax, cardiopatia e outros diagnósticos segundo idade gestacional e evolução."
+    ],
+    [
+      "Avalie tendência e necessidade de suporte",
+      "Observe frequência, esforço, saturação e necessidade crescente de oxigênio. Na suspeita de síndrome do desconforto respiratório do prematuro, suporte não invasivo pode ser iniciado pela equipe conforme a condição. A decisão sobre surfactante depende de idade gestacional, quadro, resposta ao suporte e protocolo."
+    ],
+    [
+      "Não espere a imagem para cuidar do recém-nascido instável",
+      "Imagem e outros exames ajudam a diferenciar causas, mas devem ocorrer em paralelo ao suporte. Piora abrupta, apneia recorrente, cianose ou aumento do trabalho respiratório exigem reavaliação urgente. Organize transferência com suporte apropriado se o serviço não tiver recursos neonatais necessários."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Reconheça o esforço respiratório e seu contexto",
+      "html": "<p>Taquipneia, gemência, retrações, dessaturação e apneia exigem avaliação. No prematuro nas primeiras horas, deficiência de surfactante é uma possibilidade importante. Considere também taquipneia transitória, infecção, pneumotórax, cardiopatia e outros diagnósticos segundo idade gestacional e evolução.</p>"
+    },
+    {
+      "title": "Avalie tendência e necessidade de suporte",
+      "html": "<p>Observe frequência, esforço, saturação e necessidade crescente de oxigênio. Na suspeita de síndrome do desconforto respiratório do prematuro, suporte não invasivo pode ser iniciado pela equipe conforme a condição. A decisão sobre surfactante depende de idade gestacional, quadro, resposta ao suporte e protocolo.</p>"
+    },
+    {
+      "title": "Não espere a imagem para cuidar do recém-nascido instável",
+      "html": "<p>Imagem e outros exames ajudam a diferenciar causas, mas devem ocorrer em paralelo ao suporte. Piora abrupta, apneia recorrente, cianose ou aumento do trabalho respiratório exigem reavaliação urgente. Organize transferência com suporte apropriado se o serviço não tiver recursos neonatais necessários.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "European Consensus Guidelines — Manejo da síndrome do desconforto respiratório neonatal, atualização 2025",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13038240/"
+    },
+    {
+      "title": "Estratégia MED — Distúrbios Respiratórios do Período Neonatal, resumo",
+      "url": "https://drive.google.com/file/d/1Jl2zIhXWA8Xg0Tk0VMz6wcLHNF5Psnri/view"
+    }
+  ],
+  "case": {
+    "title": "Prematuro com gemência crescente",
+    "presentation": "Recém-nascido prematuro tem retrações e necessidade crescente de oxigênio na primeira hora.",
+    "question": "Qual a prioridade?",
+    "options": [
+      "Avaliação neonatal urgente com suporte e investigação em paralelo",
+      "Aguardar imagem sem apoio",
+      "Assumir taquipneia transitória e ignorar evolução",
+      "Dar alta com retorno eletivo"
+    ],
+    "answer": 0,
+    "explanation": "A necessidade crescente de suporte pede intervenção e investigação em paralelo, sem definir causa apenas pela gemência.",
+    "reference": {
+      "title": "European Consensus Guidelines — Manejo da síndrome do desconforto respiratório neonatal, atualização 2025",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13038240/"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "desconforto-respiratorio-neonatal:f001",
+      "question": "Gemência no prematuro confirma deficiência de surfactante?",
+      "answer": "Não. É sinal de desconforto respiratório e precisa ser interpretado com idade, história e evolução."
+    },
+    {
+      "id": "desconforto-respiratorio-neonatal:f002",
+      "question": "A investigação de imagem deve atrasar suporte no recém-nascido instável?",
+      "answer": "Não. A equipe pode investigar causas enquanto estabiliza."
+    }
+  ],
+  "questions": [
+    {
+      "id": "desconforto-respiratorio-neonatal:q001",
+      "stem": "Um recém-nascido de 30 semanas inicia gemência e retrações logo após o nascimento. Nas primeiras horas, passa a precisar de mais oxigênio para manter saturação adequada. A equipe suspeita de síndrome do desconforto respiratório, mas ainda não recebeu a radiografia nem concluiu a exclusão de outras causas.\n\nQual é a melhor prioridade?",
+      "options": [
+        "Adiar suporte até confirmar a imagem",
+        "Oferecer suporte neonatal monitorizado e investigar diferenciais em paralelo",
+        "Considerar o quadro benigno apenas por ter começado cedo",
+        "Usar observação sem reavaliar necessidade de oxigênio"
+      ],
+      "answer": 1,
+      "explanation": "O prematuro com piora exige avaliação neonatal e suporte conforme protocolo, enquanto os exames e a evolução ajudam a esclarecer etiologia e necessidade adicional.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Um recém-nascido de 30 semanas inicia gemência e retrações logo após o nascimento. Nas primeiras horas, passa a precisar de mais oxigênio para manter saturação adequada. A equipe suspeita de síndrome do desconforto respiratório, mas ainda não recebeu a radiografia nem concluiu a exclusão de outras causas.\n\nQual é a melhor prioridade?",
+        "options": [
+          "Adiar suporte até confirmar a imagem",
+          "Oferecer suporte neonatal monitorizado e investigar diferenciais em paralelo",
+          "Considerar o quadro benigno apenas por ter começado cedo",
+          "Usar observação sem reavaliar necessidade de oxigênio"
+        ],
+        "answer": 1,
+        "why": [
+          "Aumento do esforço e da necessidade de oxigênio indica necessidade de cuidado oportuno, e esperar a imagem pode prolongar hipoxemia e instabilidade.",
+          "O prematuro com piora exige avaliação neonatal e suporte conforme protocolo, enquanto os exames e a evolução ajudam a esclarecer etiologia e necessidade adicional.",
+          "Início precoce é compatível com doença por deficiência de surfactante e com outros diagnósticos relevantes; não permite assumir evolução benigna sem avaliação.",
+          "A tendência de oxigenação e esforço é fundamental, e observar sem reavaliar pode perder uma deterioração que demande suporte ou intervenção adicional."
+        ],
+        "key": "A evolução do suporte necessário importa mais que um rótulo precoce.",
+        "ref": "European Consensus Guidelines — Manejo da síndrome do desconforto respiratório neonatal, atualização 2025",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13038240/",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese própria com leitura textual dirigida do acervo e confronto com referências oficiais. Nenhum enunciado ou imagem do acervo foi importado.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "European Consensus Guidelines — Manejo da síndrome do desconforto respiratório neonatal, atualização 2025",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13038240/",
+        "scope": "Reconhecimento e estratégia respiratória não invasiva, surfactante e encaminhamento."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Estratégia MED — Distúrbios Respiratórios do Período Neonatal, resumo",
+        "url": "https://drive.google.com/file/d/1Jl2zIhXWA8Xg0Tk0VMz6wcLHNF5Psnri/view",
+        "scope": "Leitura dirigida à doença da membrana hialina, taquipneia transitória e manifestações do desconforto no recém-nascido. Arquivo no grupo “11. Distúrbios Respiratórios do Período Neonatal” da coleção “Pediatria - Extensivo”; não equivale à leitura integral da pasta.",
+        "driveFileId": "1Jl2zIhXWA8Xg0Tk0VMz6wcLHNF5Psnri",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}

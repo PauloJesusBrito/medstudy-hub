@@ -1,0 +1,138 @@
+{
+  "schemaVersion": 1,
+  "id": "osteomielite-hematogenica-na-infancia",
+  "legacyIndex": null,
+  "area": "Ortopedia e Traumatologia",
+  "specialty": "Ortopedia Pediátrica",
+  "title": "Osteomielite hematogênica aguda na infância",
+  "subtitle": "Dor óssea focal, exames iniciais e reconhecimento de gravidade",
+  "summary": [
+    [
+      "Suspeite diante de incapacidade funcional nova",
+      "Febre, dor óssea focal, recusa de apoiar ou de usar um membro podem indicar osteomielite. Em crianças pequenas, a localização inicial pode ser difícil. Avalie sinais sistêmicos, articulação adjacente e diferenciais como artrite séptica, trauma ou doenças hematológicas."
+    ],
+    [
+      "Radiografia inicial pode estar normal",
+      "Radiografia ajuda a identificar outros diagnósticos e a documentar referência inicial. Se a suspeita persistir e houver necessidade de localizar extensão, a ressonância costuma ser a imagem mais informativa. Use marcadores inflamatórios e culturas segundo protocolo, sem atrasar terapia em criança gravemente doente."
+    ],
+    [
+      "Controle do foco e seguimento dependem dos achados",
+      "Coordene pediatria, ortopedia e infectologia conforme indicação. Abscessos, persistência de sintomas ou suspeita de complicação podem requerer avaliação para drenagem ou outro controle de foco. Reavalie dor, função, febre e resposta em conjunto, não apenas o laudo inicial."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Suspeite diante de incapacidade funcional nova",
+      "html": "<p>Febre, dor óssea focal, recusa de apoiar ou de usar um membro podem indicar osteomielite. Em crianças pequenas, a localização inicial pode ser difícil. Avalie sinais sistêmicos, articulação adjacente e diferenciais como artrite séptica, trauma ou doenças hematológicas.</p>"
+    },
+    {
+      "title": "Radiografia inicial pode estar normal",
+      "html": "<p>Radiografia ajuda a identificar outros diagnósticos e a documentar referência inicial. Se a suspeita persistir e houver necessidade de localizar extensão, a ressonância costuma ser a imagem mais informativa. Use marcadores inflamatórios e culturas segundo protocolo, sem atrasar terapia em criança gravemente doente.</p>"
+    },
+    {
+      "title": "Controle do foco e seguimento dependem dos achados",
+      "html": "<p>Coordene pediatria, ortopedia e infectologia conforme indicação. Abscessos, persistência de sintomas ou suspeita de complicação podem requerer avaliação para drenagem ou outro controle de foco. Reavalie dor, função, febre e resposta em conjunto, não apenas o laudo inicial.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "PIDS e IDSA — Diretriz de osteomielite hematogênica aguda em pediatria",
+      "url": "https://www.idsociety.org/practice-guideline/bone-and-joint-infections---osteomyelitis/"
+    },
+    {
+      "title": "Estratégia MED — Oncologia Ortopédica e Osteomielite, resumo",
+      "url": "https://drive.google.com/file/d/1ZV7vo41FYFkRP9oXifEJrgUdvw3DhXH5/view"
+    }
+  ],
+  "case": {
+    "title": "Dor focal e radiografia inicial normal",
+    "presentation": "Criança febril não apoia a perna e tem dor óssea focal, mesmo com radiografia normal.",
+    "question": "Qual interpretação?",
+    "options": [
+      "Manter investigação de osteomielite e diferenciais urgentes",
+      "Dar alta porque o exame exclui infecção",
+      "Diagnosticar só contusão",
+      "Esperar alteração radiográfica antes de avaliar"
+    ],
+    "answer": 0,
+    "explanation": "As alterações ósseas podem não aparecer cedo na radiografia; a avaliação segue a suspeita clínica.",
+    "reference": {
+      "title": "PIDS e IDSA — Diretriz de osteomielite hematogênica aguda em pediatria",
+      "url": "https://www.idsociety.org/practice-guideline/bone-and-joint-infections---osteomyelitis/"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "osteomielite-hematogenica-na-infancia:f001",
+      "question": "Radiografia normal no início exclui osteomielite?",
+      "answer": "Não. Pode ser normal nas fases iniciais, sobretudo antes de alterações estruturais detectáveis."
+    },
+    {
+      "id": "osteomielite-hematogenica-na-infancia:f002",
+      "question": "Quando a ressonância é especialmente útil?",
+      "answer": "Quando a suspeita persiste e é preciso demonstrar localização, extensão ou complicações."
+    }
+  ],
+  "questions": [
+    {
+      "id": "osteomielite-hematogenica-na-infancia:q001",
+      "stem": "Um menino de oito anos apresenta febre, recusa de apoiar o membro inferior e dor focal na região distal do fêmur. Não houve trauma importante. A radiografia inicial não mostra alteração inequívoca, e a equipe ainda avalia as articulações adjacentes e os sinais de repercussão sistêmica.\n\nQual é a abordagem inicial mais adequada?",
+      "options": [
+        "Excluir osteomielite pela radiografia",
+        "Investigar infecção osteoarticular com avaliação dirigida e imagem adicional quando indicada",
+        "Tratar como contusão sem retorno",
+        "Esperar alteração no raio X antes de qualquer investigação"
+      ],
+      "answer": 1,
+      "explanation": "A avaliação clínica, os exames e a imagem selecionada ajudam a localizar o foco e reconhecer gravidade, sem atrasar cuidado urgente quando indicado.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Um menino de oito anos apresenta febre, recusa de apoiar o membro inferior e dor focal na região distal do fêmur. Não houve trauma importante. A radiografia inicial não mostra alteração inequívoca, e a equipe ainda avalia as articulações adjacentes e os sinais de repercussão sistêmica.\n\nQual é a abordagem inicial mais adequada?",
+        "options": [
+          "Excluir osteomielite pela radiografia",
+          "Investigar infecção osteoarticular com avaliação dirigida e imagem adicional quando indicada",
+          "Tratar como contusão sem retorno",
+          "Esperar alteração no raio X antes de qualquer investigação"
+        ],
+        "answer": 1,
+        "why": [
+          "Radiografia inicial normal não exclui osteomielite, e dor focal com febre e recusa de apoio mantém a suspeita de infecção osteoarticular.",
+          "A avaliação clínica, os exames e a imagem selecionada ajudam a localizar o foco e reconhecer gravidade, sem atrasar cuidado urgente quando indicado.",
+          "Sem antecedente claro de trauma e com febre, assumir contusão sem reavaliação pode atrasar o diagnóstico de uma infecção ou outra condição relevante.",
+          "Alterações radiográficas podem aparecer depois; esperar evolução do exame simples não é estratégia adequada diante de sinais clínicos que justificam investigação agora."
+        ],
+        "key": "A clínica pode indicar investigação antes de aparecer mudança no raio X.",
+        "ref": "PIDS e IDSA — Diretriz de osteomielite hematogênica aguda em pediatria",
+        "url": "https://www.idsociety.org/practice-guideline/bone-and-joint-infections---osteomyelitis/",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese própria com leitura textual dirigida do acervo e confronto com referências oficiais. Nenhum enunciado ou imagem do acervo foi importado.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "PIDS e IDSA — Diretriz de osteomielite hematogênica aguda em pediatria",
+        "url": "https://www.idsociety.org/practice-guideline/bone-and-joint-infections---osteomyelitis/",
+        "scope": "Suspeita clínica, exames, culturas, imagem e manejo em situação grave."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Estratégia MED — Oncologia Ortopédica e Osteomielite, resumo",
+        "url": "https://drive.google.com/file/d/1ZV7vo41FYFkRP9oXifEJrgUdvw3DhXH5/view",
+        "scope": "Leitura dirigida à seção de osteomielite, dor óssea, apresentação pediátrica e avaliação inicial. Arquivo no grupo “6. Oncologia Ortopédica e Osteomielite” da coleção “Ortopedia - Extensivo”; não equivale à leitura integral da pasta.",
+        "driveFileId": "1ZV7vo41FYFkRP9oXifEJrgUdvw3DhXH5",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}
