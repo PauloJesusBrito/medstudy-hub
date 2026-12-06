@@ -1,0 +1,138 @@
+{
+  "schemaVersion": 1,
+  "id": "melanoma-cutaneo-suspeita-e-biopsia",
+  "legacyIndex": null,
+  "area": "Clínica Médica",
+  "specialty": "Dermatologia",
+  "title": "Melanoma cutâneo: da suspeita à biópsia",
+  "subtitle": "Lesões em evolução, biópsia diagnóstica e dados histopatológicos",
+  "summary": [
+    [
+      "Evolução importa mesmo na lesão pequena",
+      "Assimetria, bordas irregulares, cor variada e mudança ao longo do tempo aumentam a suspeita. Compare com o padrão das outras lesões da pessoa. Melanoma pode ser pequeno, pouco pigmentado ou aparecer em regiões acrais; uma regra visual não exclui malignidade."
+    ],
+    [
+      "Biópsia inicial e cirurgia definitiva são decisões diferentes",
+      "Quando viável, o PCDT orienta biópsia excisional de espessura completa com margem cutânea estreita, em vez de começar por margem terapêutica ampla. Em área funcional ou lesão de difícil excisão, a equipe pode planejar uma amostra parcial representativa. Evite destruição sem material para exame."
+    ],
+    [
+      "Breslow ajuda a planejar o passo seguinte",
+      "A espessura de Breslow, ulceração e demais achados orientam estadiamento e discussão de ampliação de margem e linfonodo sentinela. Não se deve atribuir a espessura a partir do diâmetro superficial. Resultado suspeito ou confirmado exige encaminhamento e seguimento organizados."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Evolução importa mesmo na lesão pequena",
+      "html": "<p>Assimetria, bordas irregulares, cor variada e mudança ao longo do tempo aumentam a suspeita. Compare com o padrão das outras lesões da pessoa. Melanoma pode ser pequeno, pouco pigmentado ou aparecer em regiões acrais; uma regra visual não exclui malignidade.</p>"
+    },
+    {
+      "title": "Biópsia inicial e cirurgia definitiva são decisões diferentes",
+      "html": "<p>Quando viável, o PCDT orienta biópsia excisional de espessura completa com margem cutânea estreita, em vez de começar por margem terapêutica ampla. Em área funcional ou lesão de difícil excisão, a equipe pode planejar uma amostra parcial representativa. Evite destruição sem material para exame.</p>"
+    },
+    {
+      "title": "Breslow ajuda a planejar o passo seguinte",
+      "html": "<p>A espessura de Breslow, ulceração e demais achados orientam estadiamento e discussão de ampliação de margem e linfonodo sentinela. Não se deve atribuir a espessura a partir do diâmetro superficial. Resultado suspeito ou confirmado exige encaminhamento e seguimento organizados.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "Ministério da Saúde — PCDT do melanoma cutâneo",
+      "url": "https://www.gov.br/saude/pt-br/assuntos/pcdt/m/melanoma-cutaneo/view"
+    },
+    {
+      "title": "Estratégia MED — Oncologia cutânea, livro digital",
+      "url": "https://drive.google.com/file/d/1b8JPRXmtLN046Xd4SbaPEL8aEeJ0CIm3/view"
+    }
+  ],
+  "case": {
+    "title": "Lesão em evolução no dorso",
+    "presentation": "Paciente nota que lesão pigmentada assimétrica mudou em três meses e fica acessível para excisão diagnóstica.",
+    "question": "Qual abordagem mantém a possibilidade de estadiar?",
+    "options": [
+      "Biópsia excisional com margem diagnóstica estreita",
+      "Laser sem exame",
+      "Observação anual só pelo diâmetro",
+      "Margem definitiva sem anatomopatológico"
+    ],
+    "answer": 0,
+    "explanation": "A amostra adequada esclarece diagnóstico e mede a espessura para planejar tratamento.",
+    "reference": {
+      "title": "Ministério da Saúde — PCDT do melanoma cutâneo",
+      "url": "https://www.gov.br/saude/pt-br/assuntos/pcdt/m/melanoma-cutaneo/view"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "melanoma-cutaneo-suspeita-e-biopsia:f001",
+      "question": "Breslow corresponde ao diâmetro da lesão?",
+      "answer": "Não. É uma medida histopatológica da espessura tumoral."
+    },
+    {
+      "id": "melanoma-cutaneo-suspeita-e-biopsia:f002",
+      "question": "Qual é a preferência para biópsia inicial quando tecnicamente viável?",
+      "answer": "Biópsia excisional de espessura completa com margem cutânea estreita."
+    }
+  ],
+  "questions": [
+    {
+      "id": "melanoma-cutaneo-suspeita-e-biopsia:q001",
+      "stem": "Uma paciente de 56 anos percebe aumento de uma lesão pigmentada no ombro nos últimos quatro meses. Ao exame ela apresenta assimetria e variação de cor. A lesão mede menos de seis milímetros, há forte suspeita clínica e a localização permite excisão completa com pequena margem.\n\nQual é a melhor estratégia diagnóstica?",
+      "options": [
+        "Aguardar até alcançar seis milímetros antes de investigar",
+        "Remover por laser para evitar cicatriz da biópsia",
+        "Realizar biópsia excisional de espessura completa com margem diagnóstica estreita",
+        "Realizar primeira excisão com ampla margem terapêutica em todos os casos"
+      ],
+      "answer": 2,
+      "explanation": "A excisão completa com margem estreita preserva a amostra para anatomopatológico e permite planejar a ampliação definitiva quando indicada.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Uma paciente de 56 anos percebe aumento de uma lesão pigmentada no ombro nos últimos quatro meses. Ao exame ela apresenta assimetria e variação de cor. A lesão mede menos de seis milímetros, há forte suspeita clínica e a localização permite excisão completa com pequena margem.\n\nQual é a melhor estratégia diagnóstica?",
+        "options": [
+          "Aguardar até alcançar seis milímetros antes de investigar",
+          "Remover por laser para evitar cicatriz da biópsia",
+          "Realizar biópsia excisional de espessura completa com margem diagnóstica estreita",
+          "Realizar primeira excisão com ampla margem terapêutica em todos os casos"
+        ],
+        "answer": 2,
+        "why": [
+          "Uma lesão menor que seis milímetros pode ser melanoma; a evolução e os outros achados justificam investigação sem esperar crescimento.",
+          "O laser destrói material que seria necessário para confirmar diagnóstico e documentar espessura e outros parâmetros relevantes para estadiamento.",
+          "A excisão completa com margem estreita preserva a amostra para anatomopatológico e permite planejar a ampliação definitiva quando indicada.",
+          "A margem terapêutica depende da confirmação e de características como espessura; não deve ser escolhida como regra antes da avaliação histopatológica."
+        ],
+        "key": "Na suspeita, obtenha material adequado sem confundir biópsia com tratamento definitivo.",
+        "ref": "Ministério da Saúde — PCDT do melanoma cutâneo",
+        "url": "https://www.gov.br/saude/pt-br/assuntos/pcdt/m/melanoma-cutaneo/view",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese própria com leitura textual dirigida do acervo e confronto com referências oficiais. Nenhum enunciado ou imagem do acervo foi importado.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "Ministério da Saúde — PCDT do melanoma cutâneo",
+        "url": "https://www.gov.br/saude/pt-br/assuntos/pcdt/m/melanoma-cutaneo/view",
+        "scope": "Suspeita diagnóstica, técnica de biópsia inicial e informações essenciais do histopatológico."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Estratégia MED — Oncologia cutânea, livro digital",
+        "url": "https://drive.google.com/file/d/1b8JPRXmtLN046Xd4SbaPEL8aEeJ0CIm3/view",
+        "scope": "Leitura dirigida à identificação de lesão suspeita de melanoma e à biópsia diagnóstica; não inclui outros cânceres de pele. Arquivo no grupo “03. Oncologia Cutânea (Câncer de Pele)” da coleção “Dermatologia- Extensivo”; não equivale à leitura integral da pasta.",
+        "driveFileId": "1b8JPRXmtLN046Xd4SbaPEL8aEeJ0CIm3",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}
