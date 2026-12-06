@@ -1,0 +1,138 @@
+{
+  "schemaVersion": 1,
+  "id": "febre-reumatica-aguda",
+  "legacyIndex": null,
+  "area": "Pediatria",
+  "specialty": "Cardiologia Pediátrica",
+  "title": "Febre reumática aguda",
+  "subtitle": "Critérios de Jones, investigação de cardite e prevenção secundária",
+  "summary": [
+    [
+      "Reconheça o contexto pós-infeccioso",
+      "História recente compatível com infecção por estreptococo do grupo A, artrite migratória, cardite ou coreia devem orientar a hipótese. Avalie diferenciais, especialmente quando há monoartrite, febre importante ou evolução atípica. Sorologia positiva isolada não fecha diagnóstico."
+    ],
+    [
+      "Critérios consideram risco e manifestação",
+      "Use critérios de Jones ajustados à população de risco e à apresentação inicial ou recorrente, junto à evidência de infecção prévia quando indicada. Coreia ou cardite indolente podem representar situações excepcionais. Ecocardiograma Doppler avalia cardite, inclusive subclínica, ainda que não haja sopro evidente."
+    ],
+    [
+      "Cardite determina seguimento e prevenção",
+      "A equipe avalia repercussão valvar e sinais de insuficiência cardíaca. Tratamento e profilaxia secundária seguem protocolo e dependem do risco e de haver cardite ou lesão valvar residual. Planeje adesão e seguimento na rede para prevenir recorrência."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Reconheça o contexto pós-infeccioso",
+      "html": "<p>História recente compatível com infecção por estreptococo do grupo A, artrite migratória, cardite ou coreia devem orientar a hipótese. Avalie diferenciais, especialmente quando há monoartrite, febre importante ou evolução atípica. Sorologia positiva isolada não fecha diagnóstico.</p>"
+    },
+    {
+      "title": "Critérios consideram risco e manifestação",
+      "html": "<p>Use critérios de Jones ajustados à população de risco e à apresentação inicial ou recorrente, junto à evidência de infecção prévia quando indicada. Coreia ou cardite indolente podem representar situações excepcionais. Ecocardiograma Doppler avalia cardite, inclusive subclínica, ainda que não haja sopro evidente.</p>"
+    },
+    {
+      "title": "Cardite determina seguimento e prevenção",
+      "html": "<p>A equipe avalia repercussão valvar e sinais de insuficiência cardíaca. Tratamento e profilaxia secundária seguem protocolo e dependem do risco e de haver cardite ou lesão valvar residual. Planeje adesão e seguimento na rede para prevenir recorrência.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "OMS — Diretriz de prevenção e diagnóstico de febre reumática e cardiopatia reumática",
+      "url": "https://www.who.int/publications/i/item/9789240100077"
+    },
+    {
+      "title": "Estratégia MED — Febre Reumática, resumo",
+      "url": "https://drive.google.com/file/d/1xRbKZokXi9iY2pQwvKqu6p1-FY6f-isj/view"
+    }
+  ],
+  "case": {
+    "title": "Artrite migratória depois de faringite",
+    "presentation": "Criança tem dor e edema que migram entre grandes articulações algumas semanas após faringite. Ausculta não revela sopro claro.",
+    "question": "Qual exame pode complementar a avaliação de cardite?",
+    "options": [
+      "Ecocardiograma com Doppler",
+      "Radiografia de punho isolada",
+      "ASLO como prova de lesão valvar",
+      "Nenhum porque não há sopro"
+    ],
+    "answer": 0,
+    "explanation": "Cardite pode ser subclínica, e a ecocardiografia é importante na avaliação da suspeita.",
+    "reference": {
+      "title": "OMS — Diretriz de prevenção e diagnóstico de febre reumática e cardiopatia reumática",
+      "url": "https://www.who.int/publications/i/item/9789240100077"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "febre-reumatica-aguda:f001",
+      "question": "ASLO elevado sozinho confirma febre reumática?",
+      "answer": "Não. Pode apoiar evidência de exposição recente, mas deve ser interpretado com critérios e contexto."
+    },
+    {
+      "id": "febre-reumatica-aguda:f002",
+      "question": "Por que fazer ecocardiograma sem sopro evidente?",
+      "answer": "Para avaliar cardite, inclusive apresentações identificadas somente por Doppler."
+    }
+  ],
+  "questions": [
+    {
+      "id": "febre-reumatica-aguda:q001",
+      "stem": "Uma criança de dez anos apresenta febre e artrite migratória algumas semanas após dor de garganta. A equipe considera febre reumática após avaliar diagnósticos alternativos. A ausculta inicial não identifica sopro, e ainda não foi feita avaliação ecocardiográfica ou investigação estruturada pelos critérios de Jones.\n\nQual é a melhor abordagem cardíaca?",
+      "options": [
+        "Excluir cardite porque não há sopro",
+        "Considerar ecocardiograma Doppler na avaliação da suspeita",
+        "Usar sorologia estreptocócica para comprovar lesão valvar",
+        "Postergar avaliação cardíaca até anos depois"
+      ],
+      "answer": 1,
+      "explanation": "Ecocardiograma com Doppler pode demonstrar cardite subclínica e orientar estratificação e seguimento, junto à avaliação clínica e aos critérios diagnósticos.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Uma criança de dez anos apresenta febre e artrite migratória algumas semanas após dor de garganta. A equipe considera febre reumática após avaliar diagnósticos alternativos. A ausculta inicial não identifica sopro, e ainda não foi feita avaliação ecocardiográfica ou investigação estruturada pelos critérios de Jones.\n\nQual é a melhor abordagem cardíaca?",
+        "options": [
+          "Excluir cardite porque não há sopro",
+          "Considerar ecocardiograma Doppler na avaliação da suspeita",
+          "Usar sorologia estreptocócica para comprovar lesão valvar",
+          "Postergar avaliação cardíaca até anos depois"
+        ],
+        "answer": 1,
+        "why": [
+          "Cardite pode não ser audível na ausculta inicial, portanto ausência de sopro não substitui investigação em um quadro clínico sugestivo.",
+          "Ecocardiograma com Doppler pode demonstrar cardite subclínica e orientar estratificação e seguimento, junto à avaliação clínica e aos critérios diagnósticos.",
+          "Sorologia auxilia a reconhecer infecção estreptocócica anterior, mas não descreve estrutura e função valvares nem diagnostica cardite por conta própria.",
+          "A avaliação cardíaca é relevante no episódio atual e adiar por anos pode comprometer detecção de repercussões e planejamento da prevenção secundária."
+        ],
+        "key": "O exame clínico e o Doppler desempenham papéis complementares.",
+        "ref": "OMS — Diretriz de prevenção e diagnóstico de febre reumática e cardiopatia reumática",
+        "url": "https://www.who.int/publications/i/item/9789240100077",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese própria com leitura textual dirigida do acervo e confronto com referências oficiais. Nenhum enunciado ou imagem do acervo foi importado.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "OMS — Diretriz de prevenção e diagnóstico de febre reumática e cardiopatia reumática",
+        "url": "https://www.who.int/publications/i/item/9789240100077",
+        "scope": "Critérios, ecocardiografia e prevenção de recorrências."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Estratégia MED — Febre Reumática, resumo",
+        "url": "https://drive.google.com/file/d/1xRbKZokXi9iY2pQwvKqu6p1-FY6f-isj/view",
+        "scope": "Leitura da apresentação, critérios de Jones, cardite e profilaxia. Arquivo no grupo “12. Febre Reumática” da coleção “Pediatria - Extensivo”; não equivale à leitura integral da pasta.",
+        "driveFileId": "1xRbKZokXi9iY2pQwvKqu6p1-FY6f-isj",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}

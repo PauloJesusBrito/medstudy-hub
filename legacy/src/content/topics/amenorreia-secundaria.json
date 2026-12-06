@@ -1,0 +1,138 @@
+{
+  "schemaVersion": 1,
+  "id": "amenorreia-secundaria",
+  "legacyIndex": null,
+  "area": "Ginecologia e Obstetrícia",
+  "specialty": "Ginecologia",
+  "title": "Amenorreia secundária: abordagem inicial",
+  "subtitle": "Excluir gestação, organizar diferenciais e interpretar exames iniciais",
+  "summary": [
+    [
+      "O primeiro passo é considerar gravidez",
+      "Em pessoa com potencial reprodutivo, ausência menstrual nova deve motivar teste quando gestação é possível, mesmo se houve contracepção. Registre padrão anterior, quando foi a última menstruação e sintomas associados. Dor ou sangramento com gestação possível exigem atenção para ectópica."
+    ],
+    [
+      "Depois, procure pistas clínicas",
+      "Variação de peso, atividade física, estresse, uso de medicamentos, galactorreia, cefaleia, sintomas androgênicos e história de procedimentos uterinos direcionam a avaliação. TSH, prolactina e FSH, com outros exames conforme contexto, ajudam a organizar hipóteses sem substituir história e exame."
+    ],
+    [
+      "Evite presumir o diagnóstico pelo primeiro sinal",
+      "Irregularidade com hiperandrogenismo pode sugerir SOP, mas é preciso considerar causas alternativas. Alterações persistentes das gonadotrofinas, galactorreia com sintomas neurológicos ou suspeita anatômica exigem investigação específica. Defina seguimento e não use sangramento de privação como substituto da avaliação apropriada."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "O primeiro passo é considerar gravidez",
+      "html": "<p>Em pessoa com potencial reprodutivo, ausência menstrual nova deve motivar teste quando gestação é possível, mesmo se houve contracepção. Registre padrão anterior, quando foi a última menstruação e sintomas associados. Dor ou sangramento com gestação possível exigem atenção para ectópica.</p>"
+    },
+    {
+      "title": "Depois, procure pistas clínicas",
+      "html": "<p>Variação de peso, atividade física, estresse, uso de medicamentos, galactorreia, cefaleia, sintomas androgênicos e história de procedimentos uterinos direcionam a avaliação. TSH, prolactina e FSH, com outros exames conforme contexto, ajudam a organizar hipóteses sem substituir história e exame.</p>"
+    },
+    {
+      "title": "Evite presumir o diagnóstico pelo primeiro sinal",
+      "html": "<p>Irregularidade com hiperandrogenismo pode sugerir SOP, mas é preciso considerar causas alternativas. Alterações persistentes das gonadotrofinas, galactorreia com sintomas neurológicos ou suspeita anatômica exigem investigação específica. Defina seguimento e não use sangramento de privação como substituto da avaliação apropriada.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "ASRM — Avaliação atual da amenorreia (2024)",
+      "url": "https://www.asrm.org/practice-guidance/practice-committee-documents/current-evaluation-of-amenorrhea"
+    },
+    {
+      "title": "Monalisa Carvalho — Amenorreia, resumo",
+      "url": "https://drive.google.com/file/d/1VO-wId6kp1Oiv8D9NxQ6J6-2zshyyw6y/view"
+    }
+  ],
+  "case": {
+    "title": "Amenorreia apesar do contraceptivo",
+    "presentation": "Mulher em idade reprodutiva relata atraso novo e uso irregular da medicação contraceptiva.",
+    "question": "Qual passo vem primeiro?",
+    "options": [
+      "Avaliar possibilidade de gestação e testar",
+      "Prescrever hormônio antes de avaliar gestação",
+      "Diagnosticar SOP pelo atraso isolado",
+      "Pedir ressonância de hipófise para todas"
+    ],
+    "answer": 0,
+    "explanation": "Uso contraceptivo não exclui gestação, especialmente com uso irregular.",
+    "reference": {
+      "title": "ASRM — Avaliação atual da amenorreia (2024)",
+      "url": "https://www.asrm.org/practice-guidance/practice-committee-documents/current-evaluation-of-amenorrhea"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "amenorreia-secundaria:f001",
+      "question": "Quais exames comuns ajudam depois de excluir gestação?",
+      "answer": "TSH, prolactina e FSH, escolhendo complementos pelo contexto."
+    },
+    {
+      "id": "amenorreia-secundaria:f002",
+      "question": "Galactorreia sempre significa prolactinoma?",
+      "answer": "Não. Medicamentos e outras causas também podem elevar prolactina; a avaliação depende do quadro e dos exames."
+    }
+  ],
+  "questions": [
+    {
+      "id": "amenorreia-secundaria:q001",
+      "stem": "Uma mulher de 27 anos, que antes tinha ciclos regulares, está sem menstruar há três meses. Usa contracepção, mas relata esquecimentos recentes, mantém atividade sexual e não apresenta galactorreia ou sinais de virilização. Não há avaliação laboratorial prévia e ela está clinicamente estável no atendimento.\n\nQual é a primeira investigação indispensável?",
+      "options": [
+        "Teste de gravidez",
+        "Ressonância de hipófise independente da história",
+        "Dosagem isolada de testosterona para fechar SOP",
+        "Prova com hormônio antes de excluir gestação"
+      ],
+      "answer": 0,
+      "explanation": "A gravidez deve ser excluída no início quando existe possibilidade, independentemente de contracepção declarada e da ausência de sintomas de gestação.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Uma mulher de 27 anos, que antes tinha ciclos regulares, está sem menstruar há três meses. Usa contracepção, mas relata esquecimentos recentes, mantém atividade sexual e não apresenta galactorreia ou sinais de virilização. Não há avaliação laboratorial prévia e ela está clinicamente estável no atendimento.\n\nQual é a primeira investigação indispensável?",
+        "options": [
+          "Teste de gravidez",
+          "Ressonância de hipófise independente da história",
+          "Dosagem isolada de testosterona para fechar SOP",
+          "Prova com hormônio antes de excluir gestação"
+        ],
+        "answer": 0,
+        "why": [
+          "A gravidez deve ser excluída no início quando existe possibilidade, independentemente de contracepção declarada e da ausência de sintomas de gestação.",
+          "Imagem da hipófise é selecionada conforme sintomas e exames; não é a primeira investigação universal de falta de menstruação nessa situação.",
+          "Testosterona pode responder perguntas sobre hiperandrogenismo em contexto específico, mas não exclui gestação nem prova SOP por amenorreia isolada.",
+          "A administração hormonal antes de verificar gravidez não responde à hipótese prioritária e não deve substituir a avaliação clínica e laboratorial inicial."
+        ],
+        "key": "Exclua gestação antes de atribuir amenorreia a outras causas.",
+        "ref": "ASRM — Avaliação atual da amenorreia (2024)",
+        "url": "https://www.asrm.org/practice-guidance/practice-committee-documents/current-evaluation-of-amenorrhea",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese própria com leitura textual dirigida do acervo e confronto com referências oficiais. Nenhum enunciado ou imagem do acervo foi importado.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "ASRM — Avaliação atual da amenorreia (2024)",
+        "url": "https://www.asrm.org/practice-guidance/practice-committee-documents/current-evaluation-of-amenorrhea",
+        "scope": "Fluxo diagnóstico, gravidez, função tireoidiana, prolactina e gonadotrofinas."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Monalisa Carvalho — Amenorreia, resumo",
+        "url": "https://drive.google.com/file/d/1VO-wId6kp1Oiv8D9NxQ6J6-2zshyyw6y/view",
+        "scope": "Leitura de classificação e avaliação da amenorreia secundária; não é síntese de toda amenorreia primária. Arquivo no grupo “3. Amenorreia” da coleção “Ginecologia - Extensivo”; não equivale à leitura integral da pasta.",
+        "driveFileId": "1VO-wId6kp1Oiv8D9NxQ6J6-2zshyyw6y",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}
