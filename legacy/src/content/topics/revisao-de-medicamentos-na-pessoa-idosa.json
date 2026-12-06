@@ -1,0 +1,147 @@
+{
+  "schemaVersion": 1,
+  "id": "revisao-de-medicamentos-na-pessoa-idosa",
+  "legacyIndex": null,
+  "area": "Medicina Preventiva e APS",
+  "specialty": "Saúde da pessoa idosa",
+  "title": "Revisão de medicamentos na pessoa idosa",
+  "subtitle": "Polifarmácia, prioridades da pessoa e acompanhamento das mudanças",
+  "summary": [
+    [
+      "Reconcilie o que a pessoa de fato usa",
+      "Compare lista prescrita, embalagens e o relato de horários e doses. Inclua automedicação, suplementos, fitoterápicos e medicamentos de diferentes prescritores. Cinco ou mais medicamentos é um sinal para revisar, não uma razão automática para retirar um tratamento necessário."
+    ],
+    [
+      "Avalie indicação, benefício e dano de cada item",
+      "Procure duplicidades, medicamentos sem indicação atual e sintomas iniciados após mudanças recentes. Uma reação adversa pode ser confundida com doença nova e levar à adição de outro remédio. Considere função renal, quedas, hipotensão, hipoglicemia, metas de cuidado e carga da rotina para o paciente."
+    ],
+    [
+      "Mude com plano e retorno",
+      "Combine quais mudanças priorizar, explique o motivo e, se for preciso reduzir gradualmente, defina como e com quem. Especifique o que monitorar e quando reavaliar, incluindo reaparecimento da condição tratada ou sintomas de retirada. Mantenha a lista atualizada para a pessoa e para a equipe."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Reconcilie o que a pessoa de fato usa",
+      "html": "<p>Compare lista prescrita, embalagens e o relato de horários e doses. Inclua automedicação, suplementos, fitoterápicos e medicamentos de diferentes prescritores. Cinco ou mais medicamentos é um sinal para revisar, não uma razão automática para retirar um tratamento necessário.</p>"
+    },
+    {
+      "title": "Avalie indicação, benefício e dano de cada item",
+      "html": "<p>Procure duplicidades, medicamentos sem indicação atual e sintomas iniciados após mudanças recentes. Uma reação adversa pode ser confundida com doença nova e levar à adição de outro remédio. Considere função renal, quedas, hipotensão, hipoglicemia, metas de cuidado e carga da rotina para o paciente.</p>"
+    },
+    {
+      "title": "Mude com plano e retorno",
+      "html": "<p>Combine quais mudanças priorizar, explique o motivo e, se for preciso reduzir gradualmente, defina como e com quem. Especifique o que monitorar e quando reavaliar, incluindo reaparecimento da condição tratada ou sintomas de retirada. Mantenha a lista atualizada para a pessoa e para a equipe.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "Ministério da Saúde — uso seguro de medicamentos na pessoa idosa",
+      "url": "https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/s/saude-da-pessoa-idosa/uso-seguro-de-medicamentos"
+    },
+    {
+      "title": "NICE NG56 — avaliação clínica e tratamento da multimorbidade",
+      "url": "https://www.nice.org.uk/guidance/ng56/chapter/recommendations"
+    },
+    {
+      "title": "Saúde do idoso — slides",
+      "url": "https://drive.google.com/file/d/1u9-8s7zwiYIj7mn4VDbH4nvpyCcqR8rB/view"
+    }
+  ],
+  "case": {
+    "title": "Lista antiga e caixas novas",
+    "presentation": "Uma pessoa idosa leva à UBS prescrições desatualizadas e várias embalagens, com relato de tontura recente.",
+    "question": "Qual é o primeiro passo?",
+    "options": [
+      "Suspender tudo",
+      "Prescrever outra medicação sem rever a lista",
+      "Conciliar o que usa e investigar a relação da tontura com as mudanças",
+      "Manter o esquema só porque veio de especialistas"
+    ],
+    "answer": 2,
+    "explanation": "A conciliação esclarece as exposições e permite discutir duplicidades, efeitos adversos e benefícios sem retirar tratamento necessário de forma indiscriminada.",
+    "reference": {
+      "title": "Ministério da Saúde — uso seguro de medicamentos na pessoa idosa",
+      "url": "https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/s/saude-da-pessoa-idosa/uso-seguro-de-medicamentos"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "revisao-de-medicamentos-na-pessoa-idosa:f001",
+      "question": "O número de medicamentos basta para indicar suspensão?",
+      "answer": "Não. Ele sinaliza necessidade de avaliar indicação, benefícios, riscos, carga e prioridades da pessoa."
+    },
+    {
+      "id": "revisao-de-medicamentos-na-pessoa-idosa:f002",
+      "question": "O que deve acompanhar uma retirada planejada?",
+      "answer": "Orientação sobre redução gradual quando indicada, sintomas a monitorar, prazo de retorno e comunicação à equipe."
+    }
+  ],
+  "questions": [
+    {
+      "id": "revisao-de-medicamentos-na-pessoa-idosa:q001",
+      "stem": "Uma mulher de 79 anos relata sonolência e duas quedas após mudanças nas prescrições de profissionais diferentes. O filho traz as caixas de remédios antigos e novos. Ela valoriza permanecer alerta para cozinhar e deseja participar das decisões sobre o tratamento.\n\nQual plano é mais adequado na APS?",
+      "options": [
+        "Retirar todos os medicamentos de uma vez",
+        "Rever o uso real, priorizar causas medicamentosas prováveis com a paciente e combinar monitorização",
+        "Adicionar automaticamente um medicamento para tontura",
+        "Manter a lista sem mudanças até ocorrer outra queda"
+      ],
+      "answer": 1,
+      "explanation": "Conciliar a lista e discutir danos e metas permite priorizar mudanças seguras e acompanhar se a sonolência e as quedas melhoram.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Uma mulher de 79 anos relata sonolência e duas quedas após mudanças nas prescrições de profissionais diferentes. O filho traz as caixas de remédios antigos e novos. Ela valoriza permanecer alerta para cozinhar e deseja participar das decisões sobre o tratamento.\n\nQual plano é mais adequado na APS?",
+        "options": [
+          "Retirar todos os medicamentos de uma vez",
+          "Rever o uso real, priorizar causas medicamentosas prováveis com a paciente e combinar monitorização",
+          "Adicionar automaticamente um medicamento para tontura",
+          "Manter a lista sem mudanças até ocorrer outra queda"
+        ],
+        "answer": 1,
+        "why": [
+          "Suspensão indiscriminada pode causar sintomas de retirada ou descompensar condições tratadas, sem identificar qual mudança tem a melhor relação entre benefício e risco.",
+          "Conciliar a lista e discutir danos e metas permite priorizar mudanças seguras e acompanhar se a sonolência e as quedas melhoram.",
+          "Adicionar outro medicamento sem investigar o sintoma pode iniciar uma cascata de prescrição, deixando intacta a causa da sonolência e das quedas.",
+          "A ocorrência de duas quedas e sintomas temporais após alterações já justifica revisão; adiar sem avaliação prolonga a exposição a possível dano."
+        ],
+        "key": "A boa revisão busca reduzir danos sem perder benefícios importantes para a pessoa.",
+        "ref": "Ministério da Saúde — uso seguro de medicamentos na pessoa idosa",
+        "url": "https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/s/saude-da-pessoa-idosa/uso-seguro-de-medicamentos",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese própria com leitura textual dirigida do acervo e confronto com referências oficiais. Nenhum enunciado ou imagem do acervo foi importado.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "Ministério da Saúde — uso seguro de medicamentos na pessoa idosa",
+        "url": "https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/s/saude-da-pessoa-idosa/uso-seguro-de-medicamentos",
+        "scope": "Identificação da polifarmácia e riscos relevantes à atenção primária."
+      },
+      {
+        "title": "NICE NG56 — avaliação clínica e tratamento da multimorbidade",
+        "url": "https://www.nice.org.uk/guidance/ng56/chapter/recommendations",
+        "scope": "Revisão individualizada de benefícios, danos e carga de tratamento; plano de acompanhamento."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Saúde do idoso — slides",
+        "url": "https://drive.google.com/file/d/1u9-8s7zwiYIj7mn4VDbH4nvpyCcqR8rB/view",
+        "scope": "Leitura dirigida da seção de iatrogenia, efeitos adversos e polifarmácia; sem atribuir leitura de toda a pasta. Arquivo no grupo “19 - Saúde do idoso” da coleção “Medicina Preventiva”; não equivale à leitura integral da pasta.",
+        "driveFileId": "1u9-8s7zwiYIj7mn4VDbH4nvpyCcqR8rB",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}
