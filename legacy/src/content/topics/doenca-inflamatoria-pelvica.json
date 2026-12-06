@@ -1,0 +1,138 @@
+{
+  "schemaVersion": 1,
+  "id": "doenca-inflamatoria-pelvica",
+  "legacyIndex": null,
+  "area": "Ginecologia e Obstetrícia",
+  "specialty": "Ginecologia",
+  "title": "Doença inflamatória pélvica",
+  "subtitle": "Suspeita clínica, tratamento oportuno e reavaliação",
+  "summary": [
+    [
+      "A apresentação pode ser discreta",
+      "Dor pélvica, dispareunia, corrimento ou sangramento anormal em pessoa com risco de IST devem levantar suspeita. Dor à mobilização cervical e dor anexial ou uterina costumam orientar. Febre pode faltar. O exame deve respeitar consentimento e os critérios do protocolo; não use um único achado para fechar diagnóstico sem considerar alternativas."
+    ],
+    [
+      "Exclua situações que mudam o destino",
+      "Teste de gravidez é importante: dor e sangramento podem representar gestação ectópica. Pense também em torção anexial, apendicite e abscesso tubo-ovariano. Ultrassom ajuda se houver dúvida ou suspeita de complicação, mas um exame normal não elimina DIP leve. Se a suspeita clínica é suficiente, não atrase o tratamento aguardando todos os resultados."
+    ],
+    [
+      "Acompanhe resposta e previna recorrência",
+      "Planeje terapia empírica conforme PCDT, alergias e gravidade, com cobertura adequada. Gravidez, suspeita de abscesso, doença grave, impossibilidade de excluir causa cirúrgica ou falha clínica de tratamento ambulatorial favorecem avaliação hospitalar. Reavalie em até 72 horas e organize testagem e abordagem de parcerias conforme orientações de IST."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "A apresentação pode ser discreta",
+      "html": "<p>Dor pélvica, dispareunia, corrimento ou sangramento anormal em pessoa com risco de IST devem levantar suspeita. Dor à mobilização cervical e dor anexial ou uterina costumam orientar. Febre pode faltar. O exame deve respeitar consentimento e os critérios do protocolo; não use um único achado para fechar diagnóstico sem considerar alternativas.</p>"
+    },
+    {
+      "title": "Exclua situações que mudam o destino",
+      "html": "<p>Teste de gravidez é importante: dor e sangramento podem representar gestação ectópica. Pense também em torção anexial, apendicite e abscesso tubo-ovariano. Ultrassom ajuda se houver dúvida ou suspeita de complicação, mas um exame normal não elimina DIP leve. Se a suspeita clínica é suficiente, não atrase o tratamento aguardando todos os resultados.</p>"
+    },
+    {
+      "title": "Acompanhe resposta e previna recorrência",
+      "html": "<p>Planeje terapia empírica conforme PCDT, alergias e gravidade, com cobertura adequada. Gravidez, suspeita de abscesso, doença grave, impossibilidade de excluir causa cirúrgica ou falha clínica de tratamento ambulatorial favorecem avaliação hospitalar. Reavalie em até 72 horas e organize testagem e abordagem de parcerias conforme orientações de IST.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "Ministério da Saúde — PCDT de Atenção Integral às Pessoas com IST",
+      "url": "https://www.gov.br/saude/pt-br/assuntos/pcdt/a/atencao-integral-as-pessoas-com-infeccoes-sexualmente-transmissiveis/view"
+    },
+    {
+      "title": "Estratégia MED — Doença Inflamatória Pélvica, resumo",
+      "url": "https://drive.google.com/file/d/1QIO5dGwXhryahuLcPvylxn5MCBJA_lVf/view"
+    }
+  ],
+  "case": {
+    "title": "Sem melhora após três dias",
+    "presentation": "Mulher em tratamento ambulatorial retorna após 72 horas com dor persistente, febre e piora ao exame.",
+    "question": "Qual é a prioridade?",
+    "options": [
+      "Reavaliar diagnóstico e complicações no hospital",
+      "Aguardar o fim do esquema sem reexaminar",
+      "Encerrar tratamento por falta de resposta inicial",
+      "Trocar apenas o analgésico"
+    ],
+    "answer": 0,
+    "explanation": "A falta de melhora exige investigar abscesso, diagnósticos alternativos, tolerância, adesão e indicação de tratamento hospitalar.",
+    "reference": {
+      "title": "Ministério da Saúde — PCDT de Atenção Integral às Pessoas com IST",
+      "url": "https://www.gov.br/saude/pt-br/assuntos/pcdt/a/atencao-integral-as-pessoas-com-infeccoes-sexualmente-transmissiveis/view"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "doenca-inflamatoria-pelvica:f001",
+      "question": "Ultrassom normal exclui DIP?",
+      "answer": "Não. Quadro leve pode não produzir alterações ultrassonográficas; a decisão considera exame, risco e diagnósticos alternativos."
+    },
+    {
+      "id": "doenca-inflamatoria-pelvica:f002",
+      "question": "Quando a resposta ambulatorial deve ser reavaliada?",
+      "answer": "Em até 72 horas, ou antes se houver piora importante."
+    }
+  ],
+  "questions": [
+    {
+      "id": "doenca-inflamatoria-pelvica:q001",
+      "stem": "Uma mulher de 24 anos tem dor pélvica bilateral e corrimento cervical mucopurulento. O exame mostra dor à mobilização do colo, dor uterina e anexial. O teste de gravidez é negativo, não há sinais peritoneais e ela está estável, com acesso a retorno e exames coletados.\n\nQual é a estratégia inicial mais apropriada?",
+      "options": [
+        "Aguardar todos os testes microbiológicos para cuidar",
+        "Iniciar manejo empírico conforme protocolo e planejar reavaliação",
+        "Descartar DIP por estar estável e sem irritação peritoneal",
+        "Usar apenas manejo sintomático se ultrassom vier normal"
+      ],
+      "answer": 1,
+      "explanation": "O risco de sequelas justifica terapia oportuna conforme protocolo, com reavaliação em até 72 horas e abordagem de IST e parcerias.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Uma mulher de 24 anos tem dor pélvica bilateral e corrimento cervical mucopurulento. O exame mostra dor à mobilização do colo, dor uterina e anexial. O teste de gravidez é negativo, não há sinais peritoneais e ela está estável, com acesso a retorno e exames coletados.\n\nQual é a estratégia inicial mais apropriada?",
+        "options": [
+          "Aguardar todos os testes microbiológicos para cuidar",
+          "Iniciar manejo empírico conforme protocolo e planejar reavaliação",
+          "Descartar DIP por estar estável e sem irritação peritoneal",
+          "Usar apenas manejo sintomático se ultrassom vier normal"
+        ],
+        "answer": 1,
+        "why": [
+          "A espera por todos os resultados pode atrasar o cuidado quando os achados clínicos já sustentam suspeita significativa e diagnósticos urgentes foram avaliados.",
+          "O risco de sequelas justifica terapia oportuna conforme protocolo, com reavaliação em até 72 horas e abordagem de IST e parcerias.",
+          "Estabilidade e ausência de peritonismo ajudam na decisão de destino, mas não excluem o diagnóstico de DIP no quadro compatível.",
+          "O ultrassom normal não exclui doença leve, e analgesia isolada não trata a infecção se houver critérios clínicos para tratamento."
+        ],
+        "key": "Trate a suspeita bem fundamentada no tempo certo e confirme melhora.",
+        "ref": "Ministério da Saúde — PCDT de Atenção Integral às Pessoas com IST",
+        "url": "https://www.gov.br/saude/pt-br/assuntos/pcdt/a/atencao-integral-as-pessoas-com-infeccoes-sexualmente-transmissiveis/view",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese própria com leitura textual dirigida do acervo e confronto com referências oficiais. Nenhum enunciado ou imagem do acervo foi importado.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "Ministério da Saúde — PCDT de Atenção Integral às Pessoas com IST",
+        "url": "https://www.gov.br/saude/pt-br/assuntos/pcdt/a/atencao-integral-as-pessoas-com-infeccoes-sexualmente-transmissiveis/view",
+        "scope": "Critérios clínicos, tratamento na rede, acompanhamento e abordagem de parcerias."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Estratégia MED — Doença Inflamatória Pélvica, resumo",
+        "url": "https://drive.google.com/file/d/1QIO5dGwXhryahuLcPvylxn5MCBJA_lVf/view",
+        "scope": "Leitura dirigida ao exame pélvico, diagnóstico diferencial e decisão ambulatorial versus hospitalar. Arquivo no grupo “18. Doença Inflamatória Pélvica (DIP)” da coleção “Ginecologia - Extensivo”; não equivale à leitura integral da pasta.",
+        "driveFileId": "1QIO5dGwXhryahuLcPvylxn5MCBJA_lVf",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}
