@@ -1,0 +1,138 @@
+{
+  "schemaVersion": 1,
+  "id": "hipotireoidismo-primario-no-adulto",
+  "legacyIndex": null,
+  "area": "Clínica Médica",
+  "specialty": "Endocrinologia",
+  "title": "Hipotireoidismo primário no adulto",
+  "subtitle": "Interpretação de TSH e T4 livre e início orientado do tratamento",
+  "summary": [
+    [
+      "O padrão bioquímico define a forma de apresentação",
+      "TSH elevado com T4 livre baixo sugere hipotireoidismo primário manifesto. TSH elevado com T4 livre normal caracteriza a forma subclínica se persistente; repita no contexto apropriado e considere interferentes. T4 livre baixo sem elevação proporcional de TSH pede avaliação de causa central, contexto clínico e testes."
+    ],
+    [
+      "Levotiroxina é a primeira escolha no primário manifesto",
+      "Dose inicial depende de idade, peso e cardiopatia. Adultos mais velhos ou com doença cardiovascular geralmente iniciam com cautela e titulação. Oriente uso consistente e atenção a interações, inclusive ferro e cálcio. Ajuste pela evolução clínica e laboratorial, evitando suprimir TSH."
+    ],
+    [
+      "Um TSH discretamente elevado não obriga tratamento imediato",
+      "Em adultos não gestantes, decisão no subclínico depende de persistência, magnitude do TSH e sintomas. O NICE considera reposição se TSH for pelo menos 10 mUI/L em duas medidas separadas por três meses. O acompanhamento difere na gestação ou quando se suspeita de hipotireoidismo central."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "O padrão bioquímico define a forma de apresentação",
+      "html": "<p>TSH elevado com T4 livre baixo sugere hipotireoidismo primário manifesto. TSH elevado com T4 livre normal caracteriza a forma subclínica se persistente; repita no contexto apropriado e considere interferentes. T4 livre baixo sem elevação proporcional de TSH pede avaliação de causa central, contexto clínico e testes.</p>"
+    },
+    {
+      "title": "Levotiroxina é a primeira escolha no primário manifesto",
+      "html": "<p>Dose inicial depende de idade, peso e cardiopatia. Adultos mais velhos ou com doença cardiovascular geralmente iniciam com cautela e titulação. Oriente uso consistente e atenção a interações, inclusive ferro e cálcio. Ajuste pela evolução clínica e laboratorial, evitando suprimir TSH.</p>"
+    },
+    {
+      "title": "Um TSH discretamente elevado não obriga tratamento imediato",
+      "html": "<p>Em adultos não gestantes, decisão no subclínico depende de persistência, magnitude do TSH e sintomas. O NICE considera reposição se TSH for pelo menos 10 mUI/L em duas medidas separadas por três meses. O acompanhamento difere na gestação ou quando se suspeita de hipotireoidismo central.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "NICE — Thyroid disease: assessment and management, NG145",
+      "url": "https://www.nice.org.uk/guidance/ng145/chapter/Recommendations"
+    },
+    {
+      "title": "Estratégia MED — Tireoide: Hipotireoidismo, livro digital",
+      "url": "https://drive.google.com/file/d/1FK3mGYLomPe_zg_xTS2lVdeusDwvcSDi/view"
+    }
+  ],
+  "case": {
+    "title": "Cansaço com T4 livre baixo",
+    "presentation": "Paciente não gestante apresenta pele seca, constipação, TSH elevado e T4 livre abaixo da referência.",
+    "question": "Qual padrão é mais provável?",
+    "options": [
+      "Hipotireoidismo primário manifesto",
+      "Hipotireoidismo subclínico",
+      "Hipotireoidismo central típico",
+      "Tireotoxicose"
+    ],
+    "answer": 0,
+    "explanation": "O T4 livre baixo distingue o primário manifesto da forma subclínica nesse contexto.",
+    "reference": {
+      "title": "NICE — Thyroid disease: assessment and management, NG145",
+      "url": "https://www.nice.org.uk/guidance/ng145/chapter/Recommendations"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "hipotireoidismo-primario-no-adulto:f001",
+      "question": "Qual padrão define hipotireoidismo primário manifesto?",
+      "answer": "TSH elevado com T4 livre baixo, interpretados no contexto clínico."
+    },
+    {
+      "id": "hipotireoidismo-primario-no-adulto:f002",
+      "question": "Qual medicamento é a primeira linha no primário manifesto?",
+      "answer": "Levotiroxina, com dose inicial e titulação definidas pelo contexto."
+    }
+  ],
+  "questions": [
+    {
+      "id": "hipotireoidismo-primario-no-adulto:q001",
+      "stem": "Uma mulher de 41 anos, não gestante, procura a unidade por sonolência, pele seca e constipação progressiva ao longo de quatro meses. Não usa medicamentos que interfiram na avaliação. O TSH está acima da referência e o T4 livre está baixo, ambos confirmados em nova amostra.\n\nQual interpretação e estratégia são apropriadas?",
+      "options": [
+        "Hipotireoidismo primário manifesto; planejar reposição com levotiroxina e seguimento",
+        "Hipotireoidismo subclínico; descartar tratamento porque o T4 livre é normal",
+        "Hipotireoidismo central típico; usar somente o TSH para monitorar",
+        "Tireotoxicose; iniciar antitireoidiano para reduzir o TSH"
+      ],
+      "answer": 0,
+      "explanation": "TSH elevado com T4 livre baixo indica a forma primária manifesta nesse contexto; levotiroxina é primeira linha com ajuste e monitoramento.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Uma mulher de 41 anos, não gestante, procura a unidade por sonolência, pele seca e constipação progressiva ao longo de quatro meses. Não usa medicamentos que interfiram na avaliação. O TSH está acima da referência e o T4 livre está baixo, ambos confirmados em nova amostra.\n\nQual interpretação e estratégia são apropriadas?",
+        "options": [
+          "Hipotireoidismo primário manifesto; planejar reposição com levotiroxina e seguimento",
+          "Hipotireoidismo subclínico; descartar tratamento porque o T4 livre é normal",
+          "Hipotireoidismo central típico; usar somente o TSH para monitorar",
+          "Tireotoxicose; iniciar antitireoidiano para reduzir o TSH"
+        ],
+        "answer": 0,
+        "why": [
+          "TSH elevado com T4 livre baixo indica a forma primária manifesta nesse contexto; levotiroxina é primeira linha com ajuste e monitoramento.",
+          "No hipotireoidismo subclínico, o T4 livre permanece em faixa normal, o que não corresponde ao padrão confirmado na vinheta.",
+          "No hipotireoidismo central o TSH pode estar inadequado para o T4 livre baixo e não deve ser utilizado isoladamente para monitoramento.",
+          "Tireotoxicose geralmente cursa com supressão de TSH, e um antitireoidiano agravaria a deficiência hormonal sugerida por esses exames."
+        ],
+        "key": "Não confunda TSH elevado com T4 livre baixo e TSH elevado com T4 livre normal.",
+        "ref": "NICE — Thyroid disease: assessment and management, NG145",
+        "url": "https://www.nice.org.uk/guidance/ng145/chapter/Recommendations",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese própria com leitura textual dirigida do acervo e confronto com referências oficiais. Nenhum enunciado ou imagem do acervo foi importado.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "NICE — Thyroid disease: assessment and management, NG145",
+        "url": "https://www.nice.org.uk/guidance/ng145/chapter/Recommendations",
+        "scope": "Diagnóstico, tratamento de primeira linha e acompanhamento de adultos."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Estratégia MED — Tireoide: Hipotireoidismo, livro digital",
+        "url": "https://drive.google.com/file/d/1FK3mGYLomPe_zg_xTS2lVdeusDwvcSDi/view",
+        "scope": "Leitura dirigida a hipotireoidismo primário, tratamento e interpretação da forma subclínica, conferida com a diretriz. Arquivo no grupo “08. Tireoide - Hipotireoidismo” da coleção “Endocrinologia-extensivo”; não equivale à leitura integral da pasta.",
+        "driveFileId": "1FK3mGYLomPe_zg_xTS2lVdeusDwvcSDi",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}

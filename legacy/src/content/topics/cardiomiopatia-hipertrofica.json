@@ -1,0 +1,138 @@
+{
+  "schemaVersion": 1,
+  "id": "cardiomiopatia-hipertrofica",
+  "legacyIndex": null,
+  "area": "Clínica Médica",
+  "specialty": "Cardiologia",
+  "title": "Cardiomiopatia hipertrófica",
+  "subtitle": "Reconhecimento, obstrução dinâmica e rastreio familiar",
+  "summary": [
+    [
+      "Hipertrofia sem explicação suficiente orienta a investigação",
+      "Espessamento ventricular pode refletir hipertensão, doença valvar, adaptação fisiológica ou condição infiltrativa. Em adultos, espessura máxima de 15 mm ou mais sem explicação por condições de sobrecarga é um critério usual; valores menores podem ser relevantes em familiares ou com outros achados. A investigação integra imagem, história e contexto."
+    ],
+    [
+      "Obstrução é dinâmica, e sua ausência não exclui doença",
+      "Ecocardiograma define distribuição da hipertrofia e avalia gradiente na via de saída, inclusive com provocação apropriada quando necessário. Ausência de obstrução em repouso ou de sopro não exclui cardiomiopatia hipertrófica. Ressonância complementa a avaliação anatômica e de fibrose em casos selecionados."
+    ],
+    [
+      "O diagnóstico muda a avaliação familiar",
+      "História de síncope ao esforço, morte súbita familiar ou arritmia exige atenção. Familiares de primeiro grau devem receber oferta de avaliação clínica com ECG e imagem. Se a equipe documentar variante patogênica ou provavelmente patogênica no caso índice, pode oferecer teste em cascata com aconselhamento; variante de significado incerto não basta."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Hipertrofia sem explicação suficiente orienta a investigação",
+      "html": "<p>Espessamento ventricular pode refletir hipertensão, doença valvar, adaptação fisiológica ou condição infiltrativa. Em adultos, espessura máxima de 15 mm ou mais sem explicação por condições de sobrecarga é um critério usual; valores menores podem ser relevantes em familiares ou com outros achados. A investigação integra imagem, história e contexto.</p>"
+    },
+    {
+      "title": "Obstrução é dinâmica, e sua ausência não exclui doença",
+      "html": "<p>Ecocardiograma define distribuição da hipertrofia e avalia gradiente na via de saída, inclusive com provocação apropriada quando necessário. Ausência de obstrução em repouso ou de sopro não exclui cardiomiopatia hipertrófica. Ressonância complementa a avaliação anatômica e de fibrose em casos selecionados.</p>"
+    },
+    {
+      "title": "O diagnóstico muda a avaliação familiar",
+      "html": "<p>História de síncope ao esforço, morte súbita familiar ou arritmia exige atenção. Familiares de primeiro grau devem receber oferta de avaliação clínica com ECG e imagem. Se a equipe documentar variante patogênica ou provavelmente patogênica no caso índice, pode oferecer teste em cascata com aconselhamento; variante de significado incerto não basta.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "Sociedade Europeia de Cardiologia — Diretriz de cardiomiopatias de 2023",
+      "url": "https://academic.oup.com/eurheartj/article/44/37/3503/7246608"
+    },
+    {
+      "title": "Estratégia MED — Cardiomiopatias, livro digital",
+      "url": "https://drive.google.com/file/d/14QWUGL5tWwtVBbrKoxAHVpkD9qZ-TeLB/view"
+    }
+  ],
+  "case": {
+    "title": "Hipertrofia em dois irmãos",
+    "presentation": "Um paciente de 28 anos tem espessamento septal inexplicado, e o irmão teve síncope durante exercício.",
+    "question": "O que é mais útil além de estudar o caso índice?",
+    "options": [
+      "Avaliar risco familiar e oferecer ECG e imagem aos parentes de primeiro grau",
+      "Esperar que todos tenham sopro",
+      "Usar só exame físico",
+      "Excluir doença se não houver gradiente de repouso"
+    ],
+    "answer": 0,
+    "explanation": "O fenótipo pode ter expressão variável; familiares em risco merecem avaliação clínica.",
+    "reference": {
+      "title": "Sociedade Europeia de Cardiologia — Diretriz de cardiomiopatias de 2023",
+      "url": "https://academic.oup.com/eurheartj/article/44/37/3503/7246608"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "cardiomiopatia-hipertrofica:f001",
+      "question": "Gradiente normal em repouso exclui cardiomiopatia hipertrófica?",
+      "answer": "Não. A doença pode ser não obstrutiva ou apresentar obstrução apenas sob provocação."
+    },
+    {
+      "id": "cardiomiopatia-hipertrofica:f002",
+      "question": "Uma variante genética de significado incerto basta para teste preditivo em cascata?",
+      "answer": "Não. A indicação baseada no resultado do caso índice exige interpretação especializada."
+    }
+  ],
+  "questions": [
+    {
+      "id": "cardiomiopatia-hipertrofica:q001",
+      "stem": "Um homem de 35 anos, sem hipertensão conhecida, é avaliado por dispneia no esforço e tem hipertrofia septal inexplicada no ecocardiograma. O pai morreu subitamente antes dos 50 anos. Não há obstrução em repouso, e sua irmã adulta não apresenta sintomas.\n\nQual é uma medida apropriada para a irmã?",
+      "options": [
+        "Dispensar avaliação até surgirem sintomas",
+        "Oferecer rastreio clínico com ECG e imagem cardíaca",
+        "Solicitar somente teste ergométrico como método de exclusão",
+        "Afirmar que ausência de sopro garante que não há risco familiar"
+      ],
+      "answer": 1,
+      "explanation": "Parentes de primeiro grau de um caso de cardiomiopatia devem receber oferta de avaliação com ECG e imagem, mesmo sem sintomas.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Um homem de 35 anos, sem hipertensão conhecida, é avaliado por dispneia no esforço e tem hipertrofia septal inexplicada no ecocardiograma. O pai morreu subitamente antes dos 50 anos. Não há obstrução em repouso, e sua irmã adulta não apresenta sintomas.\n\nQual é uma medida apropriada para a irmã?",
+        "options": [
+          "Dispensar avaliação até surgirem sintomas",
+          "Oferecer rastreio clínico com ECG e imagem cardíaca",
+          "Solicitar somente teste ergométrico como método de exclusão",
+          "Afirmar que ausência de sopro garante que não há risco familiar"
+        ],
+        "answer": 1,
+        "why": [
+          "A ausência de sintomas não elimina risco porque a expressão da cardiomiopatia é variável e a avaliação pode identificar alterações subclínicas.",
+          "Parentes de primeiro grau de um caso de cardiomiopatia devem receber oferta de avaliação com ECG e imagem, mesmo sem sintomas.",
+          "O teste ergométrico pode ter utilidade em cenários selecionados, mas sozinho não substitui ECG e imagem para investigar um fenótipo hereditário.",
+          "O sopro pode faltar mesmo no caso índice e sua ausência na irmã não determina se existe ou não doença familiar."
+        ],
+        "key": "Pense na família mesmo quando a cardiomiopatia não é obstrutiva em repouso.",
+        "ref": "Sociedade Europeia de Cardiologia — Diretriz de cardiomiopatias de 2023",
+        "url": "https://academic.oup.com/eurheartj/article/44/37/3503/7246608",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese própria com leitura textual dirigida do acervo e confronto com referências oficiais. Nenhum enunciado ou imagem do acervo foi importado.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "Sociedade Europeia de Cardiologia — Diretriz de cardiomiopatias de 2023",
+        "url": "https://academic.oup.com/eurheartj/article/44/37/3503/7246608",
+        "scope": "Definição, avaliação de obstrução, estratificação e rastreio familiar."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Estratégia MED — Cardiomiopatias, livro digital",
+        "url": "https://drive.google.com/file/d/14QWUGL5tWwtVBbrKoxAHVpkD9qZ-TeLB/view",
+        "scope": "Leitura dirigida à seção de cardiomiopatia hipertrófica e à caracterização da obstrução, sem atribuir cobertura às demais cardiomiopatias. Arquivo no grupo “20 - Cardiomiopatias” da coleção “Cardiologia - Extensivo”; não equivale à leitura integral da pasta.",
+        "driveFileId": "14QWUGL5tWwtVBbrKoxAHVpkD9qZ-TeLB",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}

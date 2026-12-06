@@ -1,0 +1,147 @@
+{
+  "schemaVersion": 1,
+  "id": "impetigo-e-ectima",
+  "legacyIndex": null,
+  "area": "Clínica Médica",
+  "specialty": "Dermatologia",
+  "title": "Impetigo e ectima",
+  "subtitle": "Reconhecimento clínico e ajuste da via de tratamento",
+  "summary": [
+    [
+      "Impetigo superficial tem apresentações diferentes",
+      "A forma não bolhosa pode ter erosões com crosta amarelada; a forma bolhosa apresenta bolhas flácidas. Ectima é mais profundo e pode deixar úlcera sob crosta aderida. Prurido e excoriações favorecem disseminação por contato."
+    ],
+    [
+      "Número, profundidade e estado geral orientam a escolha",
+      "Poucas lesões superficiais em pessoa bem podem ser tratadas com antibiótico tópico quando apropriado. Lesões numerosas, surtos ou ectima favorecem tratamento oral conforme protocolo e fatores clínicos. Febre, progressão rápida ou dor importante indicam reavaliação para outras infecções e maior gravidade."
+    ],
+    [
+      "Cuidados de contato complementam o tratamento",
+      "Lave as mãos, evite compartilhar toalhas e cubra as lesões quando possível. Cultura pode orientar falha, surtos ou quadro atípico; conduta empírica é razoável em apresentações típicas. Siga orientações locais de retorno à escola e acompanhe evolução."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Impetigo superficial tem apresentações diferentes",
+      "html": "<p>A forma não bolhosa pode ter erosões com crosta amarelada; a forma bolhosa apresenta bolhas flácidas. Ectima é mais profundo e pode deixar úlcera sob crosta aderida. Prurido e excoriações favorecem disseminação por contato.</p>"
+    },
+    {
+      "title": "Número, profundidade e estado geral orientam a escolha",
+      "html": "<p>Poucas lesões superficiais em pessoa bem podem ser tratadas com antibiótico tópico quando apropriado. Lesões numerosas, surtos ou ectima favorecem tratamento oral conforme protocolo e fatores clínicos. Febre, progressão rápida ou dor importante indicam reavaliação para outras infecções e maior gravidade.</p>"
+    },
+    {
+      "title": "Cuidados de contato complementam o tratamento",
+      "html": "<p>Lave as mãos, evite compartilhar toalhas e cubra as lesões quando possível. Cultura pode orientar falha, surtos ou quadro atípico; conduta empírica é razoável em apresentações típicas. Siga orientações locais de retorno à escola e acompanhe evolução.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "CDC — Orientação clínica para impetigo",
+      "url": "https://www.cdc.gov/group-a-strep/hcp/clinical-guidance/impetigo.html"
+    },
+    {
+      "title": "IDSA — Diretriz de infecções de pele e partes moles",
+      "url": "https://www.idsociety.org/practice-guideline/skin-and-soft-tissue-infections/"
+    },
+    {
+      "title": "Estratégia MED — Piodermites, livro digital",
+      "url": "https://drive.google.com/file/d/1EgS8Rjc0XWHLYURIUqwBxQAWtx73ieal/view"
+    }
+  ],
+  "case": {
+    "title": "Duas crostas amareladas",
+    "presentation": "Criança em bom estado geral tem duas erosões crostosas rasas junto à narina, sem febre.",
+    "question": "Qual estratégia pode ser suficiente após avaliação?",
+    "options": [
+      "Tratamento tópico e orientações de higiene",
+      "Drenagem cirúrgica rotineira",
+      "Internação para toda criança",
+      "Corticoide isolado"
+    ],
+    "answer": 0,
+    "explanation": "O quadro superficial localizado permite considerar terapia tópica e cuidados de contato.",
+    "reference": {
+      "title": "CDC — Orientação clínica para impetigo",
+      "url": "https://www.cdc.gov/group-a-strep/hcp/clinical-guidance/impetigo.html"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "impetigo-e-ectima:f001",
+      "question": "Qual achado diferencia ectima de impetigo superficial?",
+      "answer": "Úlcera mais profunda sob crosta aderida, com possibilidade de cicatriz."
+    },
+    {
+      "id": "impetigo-e-ectima:f002",
+      "question": "Quando a via oral ganha importância?",
+      "answer": "Em ectima, lesões numerosas ou surto, conforme avaliação e protocolo."
+    }
+  ],
+  "questions": [
+    {
+      "id": "impetigo-e-ectima:q001",
+      "stem": "Uma criança de sete anos apresenta duas erosões rasas com crosta amarelo-dourada próximas ao nariz, sem febre, dor importante ou sinais de acometimento profundo. A família pode fazer os cuidados de higiene e acompanhar a evolução, e não há surto nem contraindicação a tratamento tópico.\n\nQual é o manejo inicial mais adequado?",
+      "options": [
+        "Corticoide isolado até desaparecerem as crostas",
+        "Antibiótico tópico apropriado e orientação para reduzir transmissão",
+        "Antibioticoterapia intravenosa para todo impetigo em idade escolar",
+        "Drenagem cirúrgica em ambas as erosões antes de qualquer tratamento"
+      ],
+      "answer": 1,
+      "explanation": "Poucas lesões superficiais típicas, sem sinais sistêmicos, podem ser tratadas por via tópica, com higiene e orientação de retorno se houver piora.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Uma criança de sete anos apresenta duas erosões rasas com crosta amarelo-dourada próximas ao nariz, sem febre, dor importante ou sinais de acometimento profundo. A família pode fazer os cuidados de higiene e acompanhar a evolução, e não há surto nem contraindicação a tratamento tópico.\n\nQual é o manejo inicial mais adequado?",
+        "options": [
+          "Corticoide isolado até desaparecerem as crostas",
+          "Antibiótico tópico apropriado e orientação para reduzir transmissão",
+          "Antibioticoterapia intravenosa para todo impetigo em idade escolar",
+          "Drenagem cirúrgica em ambas as erosões antes de qualquer tratamento"
+        ],
+        "answer": 1,
+        "why": [
+          "Corticoide isolado não trata a infecção bacteriana superficial descrita e pode retardar o reconhecimento de progressão ou de falha terapêutica.",
+          "Poucas lesões superficiais típicas, sem sinais sistêmicos, podem ser tratadas por via tópica, com higiene e orientação de retorno se houver piora.",
+          "A via intravenosa não é indicação rotineira para impetigo localizado em criança em bom estado geral, sem sinais de infecção profunda.",
+          "Drenagem é medida para uma coleção quando indicada; erosões crostosas superficiais não representam por si só um abscesso a drenar."
+        ],
+        "key": "Reserve a via sistêmica para quadros em que extensão, profundidade ou contexto a justifiquem.",
+        "ref": "CDC — Orientação clínica para impetigo",
+        "url": "https://www.cdc.gov/group-a-strep/hcp/clinical-guidance/impetigo.html",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese própria com leitura textual dirigida do acervo e confronto com referências oficiais. Nenhum enunciado ou imagem do acervo foi importado.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "CDC — Orientação clínica para impetigo",
+        "url": "https://www.cdc.gov/group-a-strep/hcp/clinical-guidance/impetigo.html",
+        "scope": "Reconhecimento, escolha de via pelo número de lesões e prevenção de transmissão."
+      },
+      {
+        "title": "IDSA — Diretriz de infecções de pele e partes moles",
+        "url": "https://www.idsociety.org/practice-guideline/skin-and-soft-tissue-infections/",
+        "scope": "Impetigo bolhoso e não bolhoso, ectima e critérios para tratamento sistêmico."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Estratégia MED — Piodermites, livro digital",
+        "url": "https://drive.google.com/file/d/1EgS8Rjc0XWHLYURIUqwBxQAWtx73ieal/view",
+        "scope": "Leitura dirigida ao padrão de impetigo não bolhoso e à diferenciação de ectima, sem atribuir cobertura a outras piodermites. Arquivo no grupo “11. Piodermites” da coleção “Dermatologia- Extensivo”; não equivale à leitura integral da pasta.",
+        "driveFileId": "1EgS8Rjc0XWHLYURIUqwBxQAWtx73ieal",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}

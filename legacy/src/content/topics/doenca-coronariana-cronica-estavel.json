@@ -1,0 +1,138 @@
+{
+  "schemaVersion": 1,
+  "id": "doenca-coronariana-cronica-estavel",
+  "legacyIndex": null,
+  "area": "Clínica Médica",
+  "specialty": "Cardiologia",
+  "title": "Síndrome coronariana crônica: suspeita e investigação",
+  "subtitle": "Angina de esforço, probabilidade clínica e escolha do exame",
+  "summary": [
+    [
+      "A primeira pergunta é se a apresentação se tornou aguda",
+      "Desconforto previsível ao esforço com melhora no repouso sustenta suspeita no cenário ambulatorial. Dor nova em repouso, padrão em aceleração ou instabilidade requerem avaliação de síndrome coronariana aguda, não agendamento eletivo. ECG de repouso normal não exclui isquemia."
+    ],
+    [
+      "Probabilidade clínica ajuda a escolher, não substitui julgamento",
+      "Sintomas, idade, sexo e fatores de risco orientam a probabilidade de doença epicárdica obstrutiva. Angiotomografia coronariana é uma opção inicial especialmente útil em probabilidade baixa a moderada e sem limitação relevante. Exames funcionais ou avaliação invasiva podem ser mais adequados conforme risco, sintomas, anatomia prévia e recursos."
+    ],
+    [
+      "Ausência de obstrução não encerra toda a investigação",
+      "Isquemia pode ocorrer por disfunção microvascular ou vasoespasmo. Na doença confirmada, trate fatores de risco e sintomas e personalize o seguimento; revascularização não substitui prevenção cardiovascular. Procure avaliação especializada se sintomas persistirem ou o risco indicar."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "A primeira pergunta é se a apresentação se tornou aguda",
+      "html": "<p>Desconforto previsível ao esforço com melhora no repouso sustenta suspeita no cenário ambulatorial. Dor nova em repouso, padrão em aceleração ou instabilidade requerem avaliação de síndrome coronariana aguda, não agendamento eletivo. ECG de repouso normal não exclui isquemia.</p>"
+    },
+    {
+      "title": "Probabilidade clínica ajuda a escolher, não substitui julgamento",
+      "html": "<p>Sintomas, idade, sexo e fatores de risco orientam a probabilidade de doença epicárdica obstrutiva. Angiotomografia coronariana é uma opção inicial especialmente útil em probabilidade baixa a moderada e sem limitação relevante. Exames funcionais ou avaliação invasiva podem ser mais adequados conforme risco, sintomas, anatomia prévia e recursos.</p>"
+    },
+    {
+      "title": "Ausência de obstrução não encerra toda a investigação",
+      "html": "<p>Isquemia pode ocorrer por disfunção microvascular ou vasoespasmo. Na doença confirmada, trate fatores de risco e sintomas e personalize o seguimento; revascularização não substitui prevenção cardiovascular. Procure avaliação especializada se sintomas persistirem ou o risco indicar.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "Sociedade Europeia de Cardiologia — Diretriz de síndromes coronarianas crônicas, 2024",
+      "url": "https://doi.org/10.1093/eurheartj/ehae177"
+    },
+    {
+      "title": "Estratégia MED — Doença arterial coronariana estável, livro digital",
+      "url": "https://drive.google.com/file/d/1YEpwc2K4Gfh_8kAuxJxIe4bkihXXnjx_/view"
+    }
+  ],
+  "case": {
+    "title": "Dor previsível, agora em repouso",
+    "presentation": "Pessoa com desconforto ao caminhar passa a ter dor prolongada em repouso.",
+    "question": "Qual fluxo priorizar?",
+    "options": [
+      "Avaliação de síndrome coronariana aguda",
+      "Agendamento eletivo isolado",
+      "Alta se o ECG inicial for normal",
+      "Somente aumentar atividade física"
+    ],
+    "answer": 0,
+    "explanation": "A mudança de padrão reduz a segurança de tratar o quadro como estável.",
+    "reference": {
+      "title": "Sociedade Europeia de Cardiologia — Diretriz de síndromes coronarianas crônicas, 2024",
+      "url": "https://doi.org/10.1093/eurheartj/ehae177"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "doenca-coronariana-cronica-estavel:f001",
+      "question": "ECG de repouso normal exclui doença coronariana crônica?",
+      "answer": "Não. História, probabilidade clínica e indicação de exames precisam ser consideradas."
+    },
+    {
+      "id": "doenca-coronariana-cronica-estavel:f002",
+      "question": "Em que perfil a angiotomografia pode ajudar especialmente como exame inicial?",
+      "answer": "Suspeita estável com probabilidade baixa a moderada de obstrução, quando não há limitação relevante."
+    }
+  ],
+  "questions": [
+    {
+      "id": "doenca-coronariana-cronica-estavel:q001",
+      "stem": "Um homem de 54 anos apresenta pressão retroesternal previsível ao caminhar em subida, com alívio em poucos minutos de repouso, sem mudança nas últimas semanas. ECG basal não mostra alterações agudas. Após avaliação, a chance de doença coronariana obstrutiva é baixa a moderada e não há limitação para contraste ou aquisição de imagens.\n\nQual exame não invasivo é apropriado para avaliar inicialmente a anatomia coronariana?",
+      "options": [
+        "Angiotomografia coronariana",
+        "Radiografia de tórax como teste de exclusão de obstrução",
+        "Ecocardiograma de repouso isolado como teste anatômico das coronárias",
+        "Nenhum, pois o ECG normal exclui obstrução"
+      ],
+      "answer": 0,
+      "explanation": "A angiotomografia avalia anatomia coronariana e é uma opção inicial adequada quando a probabilidade é baixa a moderada e o exame é viável.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Um homem de 54 anos apresenta pressão retroesternal previsível ao caminhar em subida, com alívio em poucos minutos de repouso, sem mudança nas últimas semanas. ECG basal não mostra alterações agudas. Após avaliação, a chance de doença coronariana obstrutiva é baixa a moderada e não há limitação para contraste ou aquisição de imagens.\n\nQual exame não invasivo é apropriado para avaliar inicialmente a anatomia coronariana?",
+        "options": [
+          "Angiotomografia coronariana",
+          "Radiografia de tórax como teste de exclusão de obstrução",
+          "Ecocardiograma de repouso isolado como teste anatômico das coronárias",
+          "Nenhum, pois o ECG normal exclui obstrução"
+        ],
+        "answer": 0,
+        "why": [
+          "A angiotomografia avalia anatomia coronariana e é uma opção inicial adequada quando a probabilidade é baixa a moderada e o exame é viável.",
+          "A radiografia pode ajudar em diagnósticos alternativos, mas não avalia estenose coronariana nem exclui doença obstrutiva na suspeita descrita.",
+          "O ecocardiograma pode avaliar estrutura e função, mas sua versão de repouso não substitui o estudo anatômico das artérias coronárias.",
+          "Um eletrocardiograma de repouso sem alterações agudas não exclui doença coronariana crônica nem dispensa investigação quando a suspeita é relevante."
+        ],
+        "key": "Estime a probabilidade e escolha exame anatômico ou funcional conforme o problema clínico.",
+        "ref": "Sociedade Europeia de Cardiologia — Diretriz de síndromes coronarianas crônicas, 2024",
+        "url": "https://doi.org/10.1093/eurheartj/ehae177",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese própria com leitura textual dirigida do acervo e confronto com referências oficiais. Nenhum enunciado ou imagem do acervo foi importado.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "Sociedade Europeia de Cardiologia — Diretriz de síndromes coronarianas crônicas, 2024",
+        "url": "https://doi.org/10.1093/eurheartj/ehae177",
+        "scope": "Probabilidade clínica ponderada por fatores de risco e escolha inicial do exame conforme perfil."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Estratégia MED — Doença arterial coronariana estável, livro digital",
+        "url": "https://drive.google.com/file/d/1YEpwc2K4Gfh_8kAuxJxIe4bkihXXnjx_/view",
+        "scope": "Leitura dirigida à caracterização de angina de esforço e raciocínio de probabilidade pré-teste, com seleção de exames conferida na ESC 2024. Arquivo no grupo “7. Doença Arterial Coronariana Estável (DAC Estável)” da coleção “Cardiologia - Extensivo”; não equivale à leitura integral da pasta.",
+        "driveFileId": "1YEpwc2K4Gfh_8kAuxJxIe4bkihXXnjx_",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}
