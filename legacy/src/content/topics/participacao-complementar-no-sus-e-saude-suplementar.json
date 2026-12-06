@@ -1,0 +1,156 @@
+{
+  "schemaVersion": 1,
+  "id": "participacao-complementar-no-sus-e-saude-suplementar",
+  "legacyIndex": null,
+  "area": "Medicina Preventiva e APS",
+  "specialty": "Políticas de Saúde",
+  "title": "Participação complementar no SUS e saúde suplementar",
+  "subtitle": "Distinguir contratação pública de prestação via plano privado",
+  "summary": [
+    [
+      "Complementar é integrar uma oferta ao SUS",
+      "Quando a oferta própria é insuficiente para garantir cobertura, a legislação prevê que o SUS recorra a serviços privados em caráter complementar. Essa participação segue as diretrizes do SUS e é formalizada por contrato de direito público ou convênio, conforme o caso."
+    ],
+    [
+      "Preferência não é exclusividade",
+      "A Constituição dá preferência a entidades filantrópicas e sem fins lucrativos para participação complementar. Isso não significa que a oferta privada se torne automaticamente parte do SUS nem que a existência de planos privados suprima a responsabilidade pública. A prestação na modalidade SUS continua vinculada ao respectivo instrumento e à organização da rede pública."
+    ],
+    [
+      "Saúde suplementar é outra relação",
+      "Na saúde suplementar, operadoras de planos privados e suas coberturas integram setor regulado pela ANS. Uma mesma instituição pode prestar serviços em modalidades diferentes. Para diferenciar no caso concreto, pergunte de onde vem o encaminhamento, qual arranjo paga o serviço e a qual rede o atendimento pertence."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Complementar é integrar uma oferta ao SUS",
+      "html": "<p>Quando a oferta própria é insuficiente para garantir cobertura, a legislação prevê que o SUS recorra a serviços privados em caráter complementar. Essa participação segue as diretrizes do SUS e é formalizada por contrato de direito público ou convênio, conforme o caso.</p>"
+    },
+    {
+      "title": "Preferência não é exclusividade",
+      "html": "<p>A Constituição dá preferência a entidades filantrópicas e sem fins lucrativos para participação complementar. Isso não significa que a oferta privada se torne automaticamente parte do SUS nem que a existência de planos privados suprima a responsabilidade pública. A prestação na modalidade SUS continua vinculada ao respectivo instrumento e à organização da rede pública.</p>"
+    },
+    {
+      "title": "Saúde suplementar é outra relação",
+      "html": "<p>Na saúde suplementar, operadoras de planos privados e suas coberturas integram setor regulado pela ANS. Uma mesma instituição pode prestar serviços em modalidades diferentes. Para diferenciar no caso concreto, pergunte de onde vem o encaminhamento, qual arranjo paga o serviço e a qual rede o atendimento pertence.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "Constituição Federal — art. 199",
+      "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm"
+    },
+    {
+      "title": "Lei nº 8.080/1990 — arts. 24 a 26",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/l8080.htm"
+    },
+    {
+      "title": "ANS — regulação e fiscalização dos planos privados",
+      "url": "https://www.gov.br/ans/pt-br/regulacao-fiscalizacao-e-intermediacao-de-conflitos"
+    },
+    {
+      "title": "Marcos legais do Sistema Único de Saúde — slides",
+      "url": "https://drive.google.com/file/d/1JXWzVLGT-IuuHmdnhJVZgVGdYxhT0fVp/view"
+    }
+  ],
+  "case": {
+    "title": "Exame regulado em prestador privado",
+    "presentation": "Pessoa encaminhada pelo SUS realiza exame em uma clínica privada contratada pelo gestor, sem usar plano de saúde.",
+    "question": "Como classificar esse atendimento?",
+    "options": [
+      "Saúde suplementar por ser uma clínica privada",
+      "Participação complementar no SUS",
+      "Atendimento particular contratado pelo paciente",
+      "Atendimento fora do SUS por definição"
+    ],
+    "answer": 1,
+    "explanation": "A natureza privada da clínica não muda o arranjo público: o serviço integra a oferta complementar regulada pelo SUS.",
+    "reference": {
+      "title": "Constituição Federal — art. 199",
+      "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "participacao-complementar-no-sus-e-saude-suplementar:f001",
+      "question": "Qual instrumento formaliza a participação complementar?",
+      "answer": "Contrato de direito público ou convênio, segundo a Constituição e as normas aplicáveis."
+    },
+    {
+      "id": "participacao-complementar-no-sus-e-saude-suplementar:f002",
+      "question": "Que setor a ANS regula e fiscaliza?",
+      "answer": "O setor de planos privados de assistência à saúde, chamado saúde suplementar."
+    }
+  ],
+  "questions": [
+    {
+      "id": "participacao-complementar-no-sus-e-saude-suplementar:q001",
+      "stem": "Uma rede municipal tem oferta insuficiente de um exame. Um hospital filantrópico passa a prestar parte da demanda por convênio, com encaminhamento pela regulação pública. O mesmo hospital também admite pacientes por operadoras de planos em outra modalidade de atendimento.\n\nQue distinção é correta?",
+      "options": [
+        "Todas as consultas desse hospital passam a pertencer ao SUS",
+        "Os exames via regulação pública são oferta complementar ao SUS; os via operadora pertencem à saúde suplementar",
+        "As pessoas encaminhadas pela rede precisam ter plano privado",
+        "O convênio elimina a responsabilidade do gestor pela organização do acesso"
+      ],
+      "answer": 1,
+      "explanation": "O enquadramento depende da relação e da forma de acesso em cada atendimento, não apenas da natureza jurídica ou do nome do prestador.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Uma rede municipal tem oferta insuficiente de um exame. Um hospital filantrópico passa a prestar parte da demanda por convênio, com encaminhamento pela regulação pública. O mesmo hospital também admite pacientes por operadoras de planos em outra modalidade de atendimento.\n\nQue distinção é correta?",
+        "options": [
+          "Todas as consultas desse hospital passam a pertencer ao SUS",
+          "Os exames via regulação pública são oferta complementar ao SUS; os via operadora pertencem à saúde suplementar",
+          "As pessoas encaminhadas pela rede precisam ter plano privado",
+          "O convênio elimina a responsabilidade do gestor pela organização do acesso"
+        ],
+        "answer": 1,
+        "why": [
+          "Uma instituição pode operar em mais de uma modalidade; a participação complementar não transforma automaticamente todo atendimento privado que ela oferece em SUS.",
+          "O enquadramento depende da relação e da forma de acesso em cada atendimento, não apenas da natureza jurídica ou do nome do prestador.",
+          "O encaminhamento pela rede pública vinculada ao convênio não depende de contrato individual de plano, que se refere a uma modalidade distinta.",
+          "A contratação complementar amplia a oferta, mas o serviço prestado no âmbito do SUS continua vinculado à regulação pública e às diretrizes do sistema."
+        ],
+        "key": "Identifique a rede e o vínculo do atendimento, e não apenas quem é dono do estabelecimento.",
+        "ref": "Constituição Federal — art. 199",
+        "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese própria com leitura textual dirigida do acervo e confronto com referências oficiais. Nenhum enunciado ou imagem do acervo foi importado.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "Constituição Federal — art. 199",
+        "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+        "scope": "Participação privada complementar segundo as diretrizes do SUS."
+      },
+      {
+        "title": "Lei nº 8.080/1990 — arts. 24 a 26",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/l8080.htm",
+        "scope": "Utilização de serviços privados quando a capacidade pública é insuficiente e forma de contratação."
+      },
+      {
+        "title": "ANS — regulação e fiscalização dos planos privados",
+        "url": "https://www.gov.br/ans/pt-br/regulacao-fiscalizacao-e-intermediacao-de-conflitos",
+        "scope": "Distinção entre o setor de planos privados e a participação complementar no SUS."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Marcos legais do Sistema Único de Saúde — slides",
+        "url": "https://drive.google.com/file/d/1JXWzVLGT-IuuHmdnhJVZgVGdYxhT0fVp/view",
+        "scope": "Leitura dirigida do trecho sobre o art. 199 e participação complementar, sem uso de exercícios. Arquivo no grupo “11 - Marcos legais do Sistema Único de Saúde” da coleção “Medicina Preventiva”; não equivale à leitura integral da pasta.",
+        "driveFileId": "1JXWzVLGT-IuuHmdnhJVZgVGdYxhT0fVp",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}

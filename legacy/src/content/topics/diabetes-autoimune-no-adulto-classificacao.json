@@ -1,0 +1,138 @@
+{
+  "schemaVersion": 1,
+  "id": "diabetes-autoimune-no-adulto-classificacao",
+  "legacyIndex": null,
+  "area": "Clínica Médica",
+  "specialty": "Endocrinologia",
+  "title": "Diabetes autoimune de início no adulto",
+  "subtitle": "Sinais de deficiência de insulina e classificação quando o fenótipo é duvidoso",
+  "summary": [
+    [
+      "Idade adulta não exclui diabetes tipo 1",
+      "Em adultos, a apresentação autoimune pode ser abrupta ou progressiva. Emagrecimento involuntário, cetose, sintomas osmóticos intensos e necessidade precoce de insulina aumentam a suspeita de deficiência de insulina. Peso, idade e velocidade de apresentação ajudam a raciocinar, mas não determinam isoladamente o tipo."
+    ],
+    [
+      "Enquadre os testes na pergunta clínica",
+      "Quando os fenótipos se sobrepõem, considere autoanticorpos padronizados das ilhotas. A ADA propõe pesquisar anti-GAD inicialmente e, se negativo, considerar IA-2 ou ZnT8 conforme disponibilidade e contexto. Em casos selecionados já em insulinoterapia, o peptídeo C pode ajudar a avaliar a reserva secretória, sem interpretação isolada no contexto pós-crise."
+    ],
+    [
+      "Não adie tratamento de risco para ter um rótulo",
+      "Avalie imediatamente sintomas compatíveis com cetose ou cetoacidose. Quando o quadro indica deficiência importante de insulina, a decisão clínica é guiada pela segurança e não precisa aguardar o painel de anticorpos. Depois de estabilizar, revise a classificação, o plano de acompanhamento e a educação sobre sinais de alarme."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Idade adulta não exclui diabetes tipo 1",
+      "html": "<p>Em adultos, a apresentação autoimune pode ser abrupta ou progressiva. Emagrecimento involuntário, cetose, sintomas osmóticos intensos e necessidade precoce de insulina aumentam a suspeita de deficiência de insulina. Peso, idade e velocidade de apresentação ajudam a raciocinar, mas não determinam isoladamente o tipo.</p>"
+    },
+    {
+      "title": "Enquadre os testes na pergunta clínica",
+      "html": "<p>Quando os fenótipos se sobrepõem, considere autoanticorpos padronizados das ilhotas. A ADA propõe pesquisar anti-GAD inicialmente e, se negativo, considerar IA-2 ou ZnT8 conforme disponibilidade e contexto. Em casos selecionados já em insulinoterapia, o peptídeo C pode ajudar a avaliar a reserva secretória, sem interpretação isolada no contexto pós-crise.</p>"
+    },
+    {
+      "title": "Não adie tratamento de risco para ter um rótulo",
+      "html": "<p>Avalie imediatamente sintomas compatíveis com cetose ou cetoacidose. Quando o quadro indica deficiência importante de insulina, a decisão clínica é guiada pela segurança e não precisa aguardar o painel de anticorpos. Depois de estabilizar, revise a classificação, o plano de acompanhamento e a educação sobre sinais de alarme.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "American Diabetes Association — classificação e diagnóstico, Standards of Care 2026",
+      "url": "https://doi.org/10.2337/dc26-s002"
+    },
+    {
+      "title": "Livro Estratégico — Introdução ao Diabetes Mellitus",
+      "url": "https://drive.google.com/file/d/1B0AfQRgOw9--GFph2uXJzygkNZtrXSFV/view"
+    }
+  ],
+  "case": {
+    "title": "Rótulo inicial fica incerto",
+    "presentation": "Adulto inicialmente considerado como diabetes tipo 2 perde peso sem intenção e piora rapidamente apesar da abordagem inicial.",
+    "question": "Qual é o passo coerente?",
+    "options": [
+      "Ignorar a possibilidade de diabetes tipo 1 devido à idade",
+      "Reavaliar a deficiência de insulina e considerar autoanticorpos padronizados",
+      "Aguardar vários meses sem ajustar a avaliação",
+      "Concluir diabetes monogênico apenas pela perda de peso"
+    ],
+    "answer": 1,
+    "explanation": "Progressão e perda de peso podem indicar deficiência insulínica. A avaliação clínica e a classificação devem ser revistas.",
+    "reference": {
+      "title": "American Diabetes Association — classificação e diagnóstico, Standards of Care 2026",
+      "url": "https://doi.org/10.2337/dc26-s002"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "diabetes-autoimune-no-adulto-classificacao:f001",
+      "question": "Que autoanticorpo a ADA propõe como primeira opção quando há dúvida no adulto?",
+      "answer": "Anti-GAD, com outros testes de ilhotas conforme resultado, contexto e disponibilidade."
+    },
+    {
+      "id": "diabetes-autoimune-no-adulto-classificacao:f002",
+      "question": "A investigação etiológica deve atrasar avaliação de cetose ou tratamento urgente?",
+      "answer": "Não. Avalie e trate o risco clínico imediato enquanto a classificação é esclarecida."
+    }
+  ],
+  "questions": [
+    {
+      "id": "diabetes-autoimune-no-adulto-classificacao:q001",
+      "stem": "Um homem de 35 anos com diabetes recém-diagnosticado tem poliúria, sede intensa e perda involuntária de peso. O quadro piorou rapidamente em poucas semanas. Um familiar diz que, por ele ser adulto, basta manter a hipótese inicial de diabetes tipo 2.\n\nQual abordagem é mais apropriada?",
+      "options": [
+        "Confirmar diabetes tipo 2 apenas pela idade",
+        "Esperar resultado dos anticorpos antes de avaliar se há cetose",
+        "Avaliar imediatamente sinais de deficiência de insulina e possível crise, e investigar diabetes autoimune conforme o contexto",
+        "Excluir diabetes autoimune se não houver familiar com a doença"
+      ],
+      "answer": 2,
+      "explanation": "A evolução com emagrecimento e sintomas osmóticos orienta avaliar gravidade e deficiência insulínica sem demora, usando testes de classificação quando úteis.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Um homem de 35 anos com diabetes recém-diagnosticado tem poliúria, sede intensa e perda involuntária de peso. O quadro piorou rapidamente em poucas semanas. Um familiar diz que, por ele ser adulto, basta manter a hipótese inicial de diabetes tipo 2.\n\nQual abordagem é mais apropriada?",
+        "options": [
+          "Confirmar diabetes tipo 2 apenas pela idade",
+          "Esperar resultado dos anticorpos antes de avaliar se há cetose",
+          "Avaliar imediatamente sinais de deficiência de insulina e possível crise, e investigar diabetes autoimune conforme o contexto",
+          "Excluir diabetes autoimune se não houver familiar com a doença"
+        ],
+        "answer": 2,
+        "why": [
+          "Diabetes autoimune pode começar na idade adulta, e a idade não prevalece sobre sintomas e evolução clínica sugestivos de deficiência de insulina.",
+          "A avaliação da segurança metabólica é imediata quando há sintomas relevantes e não pode depender do tempo para confirmar a etiologia.",
+          "A evolução com emagrecimento e sintomas osmóticos orienta avaliar gravidade e deficiência insulínica sem demora, usando testes de classificação quando úteis.",
+          "História familiar negativa não exclui diabetes autoimune, sobretudo diante de deterioração clínica que exige investigação e ajuste seguro do cuidado inicial."
+        ],
+        "key": "Primeiro avalie risco e necessidade de insulina; depois refine a classificação.",
+        "ref": "American Diabetes Association — classificação e diagnóstico, Standards of Care 2026",
+        "url": "https://doi.org/10.2337/dc26-s002",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese própria com leitura textual dirigida do acervo e confronto com referências oficiais. Nenhum enunciado ou imagem do acervo foi importado.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "American Diabetes Association — classificação e diagnóstico, Standards of Care 2026",
+        "url": "https://doi.org/10.2337/dc26-s002",
+        "scope": "Critérios para suspeitar e classificar diabetes autoimune em adultos, autoanticorpos e uso contextual do peptídeo C."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Livro Estratégico — Introdução ao Diabetes Mellitus",
+        "url": "https://drive.google.com/file/d/1B0AfQRgOw9--GFph2uXJzygkNZtrXSFV/view",
+        "scope": "Leitura dirigida da seção sobre diabetes autoimune no adulto e anti-GAD; prioridades clínicas atualizadas pela ADA. Arquivo no grupo “01. Introdução ao Diabetes Mellitus” da coleção “Endocrinologia-extensivo”; não equivale à leitura integral da pasta.",
+        "driveFileId": "1B0AfQRgOw9--GFph2uXJzygkNZtrXSFV",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}

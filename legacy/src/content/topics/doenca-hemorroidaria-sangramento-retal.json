@@ -1,0 +1,126 @@
+{
+  "schemaVersion": 1,
+  "id": "doenca-hemorroidaria-sangramento-retal",
+  "legacyIndex": null,
+  "area": "Cirurgia",
+  "specialty": "Coloproctologia",
+  "title": "Doença hemorroidária e sangramento retal",
+  "subtitle": "Avaliação da origem do sangue e medidas iniciais",
+  "summary": [
+    [
+      "Descreva o sangramento e examine antes de concluir",
+      "Sangue vivo associado à evacuação e prolapso podem ser manifestações de doença hemorroidária interna. A avaliação inclui história, inspeção e exame anorretal quando indicado e tolerado. Dor intensa muda o diferencial e pode sugerir trombose externa, fissura ou outra condição."
+    ],
+    [
+      "Um achado frequente não explica todo caso",
+      "Não atribua automaticamente hematochezia a hemorroidas. Anemia, perda de peso, alteração recente do hábito intestinal, ausência de fonte anorretal identificada ou persistência do sangramento justificam ampliar a avaliação. Indique exame do cólon conforme o quadro, o histórico e a situação do rastreamento."
+    ],
+    [
+      "Comece pelas medidas que reduzem esforço evacuatório",
+      "Em quadro típico, leve e sem alerta, oriente ingestão adequada de fibras e líquidos, conforme condições clínicas, e ajuste de hábitos como esforço e tempo prolongado no vaso. Reavalie sintomas persistentes e discuta procedimento ou encaminhamento conforme extensão, resposta e preferência."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Descreva o sangramento e examine antes de concluir",
+      "html": "<p>Sangue vivo associado à evacuação e prolapso podem ser manifestações de doença hemorroidária interna. A avaliação inclui história, inspeção e exame anorretal quando indicado e tolerado. Dor intensa muda o diferencial e pode sugerir trombose externa, fissura ou outra condição.</p>"
+    },
+    {
+      "title": "Um achado frequente não explica todo caso",
+      "html": "<p>Não atribua automaticamente hematochezia a hemorroidas. Anemia, perda de peso, alteração recente do hábito intestinal, ausência de fonte anorretal identificada ou persistência do sangramento justificam ampliar a avaliação. Indique exame do cólon conforme o quadro, o histórico e a situação do rastreamento.</p>"
+    },
+    {
+      "title": "Comece pelas medidas que reduzem esforço evacuatório",
+      "html": "<p>Em quadro típico, leve e sem alerta, oriente ingestão adequada de fibras e líquidos, conforme condições clínicas, e ajuste de hábitos como esforço e tempo prolongado no vaso. Reavalie sintomas persistentes e discuta procedimento ou encaminhamento conforme extensão, resposta e preferência.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "American Society of Colon and Rectal Surgeons — diretriz de hemorroidas, 2024",
+      "url": "https://doi.org/10.1097/DCR.0000000000003276"
+    }
+  ],
+  "case": {
+    "title": "Outra causa ainda precisa ser investigada",
+    "presentation": "Pessoa com hemorroidas conhecidas passa a apresentar sangramento mais frequente e anemia recém-detectada.",
+    "question": "Qual próximo passo é coerente?",
+    "options": [
+      "Atribuir anemia ao diagnóstico prévio sem exames",
+      "Investigar fonte de sangramento e não presumir origem hemorroidária",
+      "Orientar apenas pomada e não acompanhar",
+      "Excluir necessidade de exames pela cor viva do sangue"
+    ],
+    "answer": 1,
+    "explanation": "Anemia nova é um achado que exige avaliar a causa da perda, mesmo quando há hemorroidas conhecidas.",
+    "reference": {
+      "title": "American Society of Colon and Rectal Surgeons — diretriz de hemorroidas, 2024",
+      "url": "https://doi.org/10.1097/DCR.0000000000003276"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "doenca-hemorroidaria-sangramento-retal:f001",
+      "question": "Que medidas vêm primeiro no quadro leve sem alerta?",
+      "answer": "Adequar fibras e líquidos e reduzir esforço evacuatório e tempo prolongado no vaso."
+    },
+    {
+      "id": "doenca-hemorroidaria-sangramento-retal:f002",
+      "question": "Hemorroidas visíveis excluem patologia colônica concomitante?",
+      "answer": "Não. A investigação é orientada por história, sinais de alerta, persistência e contexto de rastreamento."
+    }
+  ],
+  "questions": [
+    {
+      "id": "doenca-hemorroidaria-sangramento-retal:q001",
+      "stem": "Uma mulher de 62 anos relata sangue vivo intermitente nas fezes e alteração recente do hábito intestinal. Já teve diagnóstico de hemorroidas em consulta anterior, mas não há avaliação recente da causa do sangramento. Encontra-se estável, sem sangramento intenso atual.\n\nQual é a abordagem mais apropriada?",
+      "options": [
+        "Presumir que o diagnóstico antigo explica os sintomas novos",
+        "Orientar tratamento local e ignorar a alteração evacuatória",
+        "Reavaliar a origem do sangramento e considerar investigação do cólon conforme o quadro",
+        "Afastar neoplasia apenas porque o sangue é vermelho vivo"
+      ],
+      "answer": 2,
+      "explanation": "A combinação de hematochezia e mudança evacuatória merece reavaliação e pode indicar exame colônico, mesmo que hemorroidas também estejam presentes.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Uma mulher de 62 anos relata sangue vivo intermitente nas fezes e alteração recente do hábito intestinal. Já teve diagnóstico de hemorroidas em consulta anterior, mas não há avaliação recente da causa do sangramento. Encontra-se estável, sem sangramento intenso atual.\n\nQual é a abordagem mais apropriada?",
+        "options": [
+          "Presumir que o diagnóstico antigo explica os sintomas novos",
+          "Orientar tratamento local e ignorar a alteração evacuatória",
+          "Reavaliar a origem do sangramento e considerar investigação do cólon conforme o quadro",
+          "Afastar neoplasia apenas porque o sangue é vermelho vivo"
+        ],
+        "answer": 2,
+        "why": [
+          "Um diagnóstico anterior não prova a origem de sintomas novos, principalmente quando há mudança do hábito intestinal ou evolução diferente daquela esperada.",
+          "Medidas locais não substituem investigação quando existem sinais de que a hemorragia possa ter outra origem além da região anorretal.",
+          "A combinação de hematochezia e mudança evacuatória merece reavaliação e pode indicar exame colônico, mesmo que hemorroidas também estejam presentes.",
+          "A cor do sangue sozinha não exclui neoplasia colorretal nem identifica com segurança o local da perda no trato digestivo."
+        ],
+        "key": "Investigue sinais de alerta e não deixe o diagnóstico prévio encerrar o raciocínio.",
+        "ref": "American Society of Colon and Rectal Surgeons — diretriz de hemorroidas, 2024",
+        "url": "https://doi.org/10.1097/DCR.0000000000003276",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "O candidato de slides não foi usado; capítulo apoiado na diretriz da sociedade, sem atribuição de nova leitura.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": false,
+    "externalReview": [
+      {
+        "title": "American Society of Colon and Rectal Surgeons — diretriz de hemorroidas, 2024",
+        "url": "https://doi.org/10.1097/DCR.0000000000003276",
+        "scope": "Avaliação, indicação seletiva de investigação colônica e manejo inicial."
+      }
+    ],
+    "sourceCoverage": []
+  }
+}
