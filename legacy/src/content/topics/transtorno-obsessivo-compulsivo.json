@@ -1,0 +1,138 @@
+{
+  "schemaVersion": 1,
+  "id": "transtorno-obsessivo-compulsivo",
+  "legacyIndex": null,
+  "area": "Psiquiatria",
+  "specialty": "Transtornos Obsessivo-Compulsivos",
+  "title": "Transtorno obsessivo-compulsivo",
+  "subtitle": "Obsessões, compulsões, impacto e tratamento orientado pela gravidade",
+  "summary": [
+    [
+      "Pergunte sobre pensamentos e rituais sem julgamento",
+      "Obsessões são pensamentos, imagens ou impulsos intrusivos e recorrentes. Compulsões podem ser ações observáveis ou rituais mentais realizados para reduzir desconforto. A pessoa nem sempre reconhece a desproporção da crença; grau de insight não exclui a hipótese por si só."
+    ],
+    [
+      "Importam tempo, sofrimento e prejuízo",
+      "Pergunte quanto tempo a rotina consome, o que é evitado e como tarefas e relações são afetadas. Diferencie o padrão de preocupações comuns, crenças psicóticas, hábitos sem prejuízo e outros transtornos. Avalie depressão, risco suicida, apoio familiar e efeitos do comportamento no dia a dia."
+    ],
+    [
+      "Escolha tratamento e acompanhe resposta",
+      "Terapia cognitivo-comportamental com exposição e prevenção de resposta é tratamento fundamentado. Inibidor seletivo de recaptação de serotonina pode ser opção conforme gravidade e preferência, considerando resposta, tolerância e seguimento. Casos graves, complexos ou resistentes merecem avaliação especializada."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Pergunte sobre pensamentos e rituais sem julgamento",
+      "html": "<p>Obsessões são pensamentos, imagens ou impulsos intrusivos e recorrentes. Compulsões podem ser ações observáveis ou rituais mentais realizados para reduzir desconforto. A pessoa nem sempre reconhece a desproporção da crença; grau de insight não exclui a hipótese por si só.</p>"
+    },
+    {
+      "title": "Importam tempo, sofrimento e prejuízo",
+      "html": "<p>Pergunte quanto tempo a rotina consome, o que é evitado e como tarefas e relações são afetadas. Diferencie o padrão de preocupações comuns, crenças psicóticas, hábitos sem prejuízo e outros transtornos. Avalie depressão, risco suicida, apoio familiar e efeitos do comportamento no dia a dia.</p>"
+    },
+    {
+      "title": "Escolha tratamento e acompanhe resposta",
+      "html": "<p>Terapia cognitivo-comportamental com exposição e prevenção de resposta é tratamento fundamentado. Inibidor seletivo de recaptação de serotonina pode ser opção conforme gravidade e preferência, considerando resposta, tolerância e seguimento. Casos graves, complexos ou resistentes merecem avaliação especializada.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "NICE CG31 — Transtorno obsessivo-compulsivo: recomendações",
+      "url": "https://www.nice.org.uk/guidance/cg31/chapter/Recommendations"
+    },
+    {
+      "title": "Thales Thaumaturgo — Transtorno Obsessivo-Compulsivo, resumo",
+      "url": "https://drive.google.com/file/d/1mQIYvEIlbnccOxrumjfdDCcTsCbrMFRu/view"
+    }
+  ],
+  "case": {
+    "title": "Checagem que impede sair de casa",
+    "presentation": "Pessoa verifica a fechadura repetidamente por horas para aliviar o medo de causar um dano e chega atrasada ao trabalho.",
+    "question": "Qual padrão aparece?",
+    "options": [
+      "Compulsão com prejuízo funcional",
+      "Organização habitual sem prejuízo",
+      "Prova isolada de psicose",
+      "Ausência de transtorno porque a checagem alivia a ansiedade"
+    ],
+    "answer": 0,
+    "explanation": "O alívio transitório obtido com ritual e seu custo funcional sugerem um padrão compulsivo.",
+    "reference": {
+      "title": "NICE CG31 — Transtorno obsessivo-compulsivo: recomendações",
+      "url": "https://www.nice.org.uk/guidance/cg31/chapter/Recommendations"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "transtorno-obsessivo-compulsivo:f001",
+      "question": "Compulsões são sempre observáveis?",
+      "answer": "Não. Contar, repetir frases ou checar mentalmente também podem funcionar como rituais."
+    },
+    {
+      "id": "transtorno-obsessivo-compulsivo:f002",
+      "question": "Qual técnica psicológica é específica no cuidado do TOC?",
+      "answer": "Exposição com prevenção de resposta, planejada com profissional treinado."
+    }
+  ],
+  "questions": [
+    {
+      "id": "transtorno-obsessivo-compulsivo:q001",
+      "stem": "Uma mulher de 29 anos relata pensamentos intrusivos de que deixará o fogão ligado e provocará um incêndio. Passa mais de uma hora checando botões e retorna várias vezes ao apartamento, o que prejudica seu trabalho. Reconhece que os rituais são excessivos, mas a ansiedade cai temporariamente ao repeti-los.\n\nQual abordagem terapêutica é apropriada na avaliação inicial?",
+      "options": [
+        "Considerar terapia cognitivo-comportamental com exposição e prevenção de resposta",
+        "Dizer que é apenas preferência por organização",
+        "Reforçar a checagem sempre que o medo surgir",
+        "Considerar que reconhecer o excesso exclui TOC"
+      ],
+      "answer": 0,
+      "explanation": "Exposição e prevenção de resposta é tratamento indicado para o padrão obsessivo-compulsivo, ajustado a gravidade, preferência, recursos e avaliação individual de comorbidades.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Uma mulher de 29 anos relata pensamentos intrusivos de que deixará o fogão ligado e provocará um incêndio. Passa mais de uma hora checando botões e retorna várias vezes ao apartamento, o que prejudica seu trabalho. Reconhece que os rituais são excessivos, mas a ansiedade cai temporariamente ao repeti-los.\n\nQual abordagem terapêutica é apropriada na avaliação inicial?",
+        "options": [
+          "Considerar terapia cognitivo-comportamental com exposição e prevenção de resposta",
+          "Dizer que é apenas preferência por organização",
+          "Reforçar a checagem sempre que o medo surgir",
+          "Considerar que reconhecer o excesso exclui TOC"
+        ],
+        "answer": 0,
+        "why": [
+          "Exposição e prevenção de resposta é tratamento indicado para o padrão obsessivo-compulsivo, ajustado a gravidade, preferência, recursos e avaliação individual de comorbidades.",
+          "Tempo consumido e prejuízo laboral não são explicados por uma preferência simples de organização e justificam avaliação dirigida e conversa sobre tratamento.",
+          "Reforçar o ritual tende a manter o ciclo de alívio temporário e não substitui estratégias terapêuticas orientadas para retomar a função.",
+          "Insight preservado é compatível com TOC; reconhecer que o ritual é excessivo não impede sofrimento, compulsões ou prejuízo funcional clinicamente relevante."
+        ],
+        "key": "O problema é o ciclo de intrusão, ritual e prejuízo, não gostar de conferir.",
+        "ref": "NICE CG31 — Transtorno obsessivo-compulsivo: recomendações",
+        "url": "https://www.nice.org.uk/guidance/cg31/chapter/Recommendations",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese própria com leitura textual dirigida do acervo e confronto com referências oficiais. Nenhum enunciado ou imagem do acervo foi importado.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "NICE CG31 — Transtorno obsessivo-compulsivo: recomendações",
+        "url": "https://www.nice.org.uk/guidance/cg31/chapter/Recommendations",
+        "scope": "Identificação, avaliação de impacto, terapia com exposição e prevenção de resposta e farmacoterapia."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Thales Thaumaturgo — Transtorno Obsessivo-Compulsivo, resumo",
+        "url": "https://drive.google.com/file/d/1mQIYvEIlbnccOxrumjfdDCcTsCbrMFRu/view",
+        "scope": "Trechos de reconhecimento de obsessões e compulsões, diagnóstico diferencial e tratamento. Arquivo no grupo “05. TOC Transtornos Somáticos, Dissociativos e Relacionados ao Estresse” da coleção “Psiquiatria - Extensivo”; não equivale à leitura integral da pasta.",
+        "driveFileId": "1mQIYvEIlbnccOxrumjfdDCcTsCbrMFRu",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}

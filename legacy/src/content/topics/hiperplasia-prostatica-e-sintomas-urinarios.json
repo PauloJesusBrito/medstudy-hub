@@ -1,0 +1,147 @@
+{
+  "schemaVersion": 1,
+  "id": "hiperplasia-prostatica-e-sintomas-urinarios",
+  "legacyIndex": null,
+  "area": "Cirurgia",
+  "specialty": "Urologia",
+  "title": "Hiperplasia prostática e sintomas urinários no homem",
+  "subtitle": "Avaliação inicial, sinais de complicação e escolha compartilhada",
+  "summary": [
+    [
+      "Sintomas urinários não são sinônimo de próstata grande",
+      "Urgência, noctúria e frequência pertencem à fase de armazenamento; jato fraco e esforço, à fase de esvaziamento. Pergunte por medicamentos, ingestão, infecção e antecedentes neurológicos. Tire a dúvida sobre repercussão na vida, não só número de micções."
+    ],
+    [
+      "Avalie complicações e hipóteses concorrentes",
+      "Exame físico e urinálise fazem parte da investigação inicial. Use resíduo pós-miccional e outros exames conforme os achados. Hematúria, infecção recorrente, retenção ou alteração renal mudam a prioridade. PSA não deve ser usado como prova isolada de hiperplasia e é solicitado quando o resultado pode mudar uma decisão informada."
+    ],
+    [
+      "O manejo depende de incômodo, risco e preferência",
+      "Sintomas leves podem permitir observação e ajustes comportamentais. Tratamento farmacológico pode ser apropriado em sintomas incômodos, com escolha por resposta esperada, volume prostático, efeitos adversos e risco de progressão. Retenção aguda dolorosa exige atendimento imediato, não simples consulta de rotina."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Sintomas urinários não são sinônimo de próstata grande",
+      "html": "<p>Urgência, noctúria e frequência pertencem à fase de armazenamento; jato fraco e esforço, à fase de esvaziamento. Pergunte por medicamentos, ingestão, infecção e antecedentes neurológicos. Tire a dúvida sobre repercussão na vida, não só número de micções.</p>"
+    },
+    {
+      "title": "Avalie complicações e hipóteses concorrentes",
+      "html": "<p>Exame físico e urinálise fazem parte da investigação inicial. Use resíduo pós-miccional e outros exames conforme os achados. Hematúria, infecção recorrente, retenção ou alteração renal mudam a prioridade. PSA não deve ser usado como prova isolada de hiperplasia e é solicitado quando o resultado pode mudar uma decisão informada.</p>"
+    },
+    {
+      "title": "O manejo depende de incômodo, risco e preferência",
+      "html": "<p>Sintomas leves podem permitir observação e ajustes comportamentais. Tratamento farmacológico pode ser apropriado em sintomas incômodos, com escolha por resposta esperada, volume prostático, efeitos adversos e risco de progressão. Retenção aguda dolorosa exige atendimento imediato, não simples consulta de rotina.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "European Association of Urology — Sintomas urinários masculinos: avaliação diagnóstica",
+      "url": "https://uroweb.org/guidelines/management-of-non-neurogenic-male-luts/chapter/diagnostic-evaluation"
+    },
+    {
+      "title": "European Association of Urology — Sintomas urinários masculinos: manejo",
+      "url": "https://uroweb.org/guidelines/management-of-non-neurogenic-male-luts/chapter/disease-management"
+    },
+    {
+      "title": "Estratégia MED — Urologia, resumo",
+      "url": "https://drive.google.com/file/d/1gpUOfnnRkT1z_m4r-63Orv8pNHTvgb9m/view"
+    }
+  ],
+  "case": {
+    "title": "Incapacidade súbita de urinar",
+    "presentation": "Homem com jato cronicamente fraco passa horas sem conseguir urinar, com dor e distensão suprapúbica.",
+    "question": "Qual é a prioridade?",
+    "options": [
+      "Avaliar retenção aguda no serviço de urgência",
+      "Agendar avaliação eletiva",
+      "Diagnosticar câncer só pelo sintoma",
+      "Aguardar desaparecer a dor em casa"
+    ],
+    "answer": 0,
+    "explanation": "Distensão dolorosa e incapacidade súbita de urinar sugerem retenção aguda, que exige alívio e avaliação.",
+    "reference": {
+      "title": "European Association of Urology — Sintomas urinários masculinos: avaliação diagnóstica",
+      "url": "https://uroweb.org/guidelines/management-of-non-neurogenic-male-luts/chapter/diagnostic-evaluation"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "hiperplasia-prostatica-e-sintomas-urinarios:f001",
+      "question": "Jato fraco confirma hiperplasia prostática?",
+      "answer": "Não. É um sintoma de esvaziamento com várias causas possíveis."
+    },
+    {
+      "id": "hiperplasia-prostatica-e-sintomas-urinarios:f002",
+      "question": "Quando hematúria muda a condução?",
+      "answer": "Quando presente, deve ser investigada conforme risco e quadro clínico, sem atribuição automática à hiperplasia."
+    }
+  ],
+  "questions": [
+    {
+      "id": "hiperplasia-prostatica-e-sintomas-urinarios:q001",
+      "stem": "Um homem de 68 anos relata jato mais fraco, noctúria e urgência há vários meses. Ele não apresenta febre, dor ou retenção, mas refere impacto no sono. Ainda não houve exame físico nem urinálise, e a causa não foi documentada na avaliação anterior.\n\nQual passo é mais apropriado no início?",
+      "options": [
+        "Diagnosticar obstrução prostática somente pelo jato",
+        "Fazer história dirigida, exame e urinálise para orientar próximos passos",
+        "Solicitar cirurgia de imediato sem avaliação",
+        "Confirmar hiperplasia por PSA isolado"
+      ],
+      "answer": 1,
+      "explanation": "Avaliação inicial estruturada distingue padrões de sintomas e detecta causas ou sinais de complicação, permitindo planejar exames e cuidado conforme o incômodo.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Um homem de 68 anos relata jato mais fraco, noctúria e urgência há vários meses. Ele não apresenta febre, dor ou retenção, mas refere impacto no sono. Ainda não houve exame físico nem urinálise, e a causa não foi documentada na avaliação anterior.\n\nQual passo é mais apropriado no início?",
+        "options": [
+          "Diagnosticar obstrução prostática somente pelo jato",
+          "Fazer história dirigida, exame e urinálise para orientar próximos passos",
+          "Solicitar cirurgia de imediato sem avaliação",
+          "Confirmar hiperplasia por PSA isolado"
+        ],
+        "answer": 1,
+        "why": [
+          "Jato fraco pode decorrer de várias causas, e sua presença isolada não confirma tamanho prostático, mecanismo de obstrução ou necessidade de intervenção.",
+          "Avaliação inicial estruturada distingue padrões de sintomas e detecta causas ou sinais de complicação, permitindo planejar exames e cuidado conforme o incômodo.",
+          "Sem avaliação das causas, gravidade e manejo prévio, não há fundamento para cirurgia imediata apenas pela história de sintomas urinários inespecíficos.",
+          "PSA isolado não confirma hiperplasia nem explica a origem dos sintomas; deve ser considerado apenas quando o resultado pode mudar avaliação e conduta."
+        ],
+        "key": "Comece pela síndrome urinária e só depois atribua sua causa.",
+        "ref": "European Association of Urology — Sintomas urinários masculinos: avaliação diagnóstica",
+        "url": "https://uroweb.org/guidelines/management-of-non-neurogenic-male-luts/chapter/diagnostic-evaluation",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese própria com leitura textual dirigida do acervo e confronto com referências oficiais. Nenhum enunciado ou imagem do acervo foi importado.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "European Association of Urology — Sintomas urinários masculinos: avaliação diagnóstica",
+        "url": "https://uroweb.org/guidelines/management-of-non-neurogenic-male-luts/chapter/diagnostic-evaluation",
+        "scope": "História, exame, urinálise e indicação de exames complementares."
+      },
+      {
+        "title": "European Association of Urology — Sintomas urinários masculinos: manejo",
+        "url": "https://uroweb.org/guidelines/management-of-non-neurogenic-male-luts/chapter/disease-management",
+        "scope": "Observação, terapia farmacológica e abordagem de complicações."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Estratégia MED — Urologia, resumo",
+        "url": "https://drive.google.com/file/d/1gpUOfnnRkT1z_m4r-63Orv8pNHTvgb9m/view",
+        "scope": "Leitura somente da seção de hiperplasia prostática benigna, sintomas e avaliação inicial; não cobre o capítulo de câncer de próstata. Arquivo no grupo “23. Urologia” da coleção “Cirurgia - Extensivo”; não equivale à leitura integral da pasta.",
+        "driveFileId": "1gpUOfnnRkT1z_m4r-63Orv8pNHTvgb9m",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}

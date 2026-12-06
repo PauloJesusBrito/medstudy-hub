@@ -1,0 +1,138 @@
+{
+  "schemaVersion": 1,
+  "id": "sindrome-de-guillain-barre",
+  "legacyIndex": null,
+  "area": "Urgência e Emergência",
+  "specialty": "Neurologia",
+  "title": "Síndrome de Guillain–Barré",
+  "subtitle": "Fraqueza progressiva, vigilância respiratória e prioridade hospitalar",
+  "summary": [
+    [
+      "Reconheça o padrão, mas considere outros diagnósticos",
+      "Fraqueza bilateral progressiva, comum nos membros inferiores no início, acompanhada de reflexos reduzidos, sustenta a hipótese. Parestesias, dor e paresia facial podem coexistir. Sensibilidade com nível medular, disfunção esfincteriana precoce ou apresentação muito assimétrica pedem investigação de outros mecanismos."
+    ],
+    [
+      "Ameaça respiratória pode preceder dessaturação",
+      "Avalie força respiratória em série e sintomas bulbares. Tosse fraca, dificuldade para engolir ou voz alterada aumentam risco; monitorize também instabilidade autonômica. Oximetria isolada não mede adequadamente a progressão da fraqueza ventilatória e não substitui avaliação clínica."
+    ],
+    [
+      "Investigação não deve atrasar suporte",
+      "Líquor e eletroneuromiografia podem apoiar a hipótese, mas podem não mostrar alterações típicas nos primeiros dias. Encaminhe para avaliação hospitalar urgente se a suspeita é relevante. Imunoglobulina intravenosa ou plasmaférese são opções selecionadas pela equipe conforme gravidade e tempo de evolução."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Reconheça o padrão, mas considere outros diagnósticos",
+      "html": "<p>Fraqueza bilateral progressiva, comum nos membros inferiores no início, acompanhada de reflexos reduzidos, sustenta a hipótese. Parestesias, dor e paresia facial podem coexistir. Sensibilidade com nível medular, disfunção esfincteriana precoce ou apresentação muito assimétrica pedem investigação de outros mecanismos.</p>"
+    },
+    {
+      "title": "Ameaça respiratória pode preceder dessaturação",
+      "html": "<p>Avalie força respiratória em série e sintomas bulbares. Tosse fraca, dificuldade para engolir ou voz alterada aumentam risco; monitorize também instabilidade autonômica. Oximetria isolada não mede adequadamente a progressão da fraqueza ventilatória e não substitui avaliação clínica.</p>"
+    },
+    {
+      "title": "Investigação não deve atrasar suporte",
+      "html": "<p>Líquor e eletroneuromiografia podem apoiar a hipótese, mas podem não mostrar alterações típicas nos primeiros dias. Encaminhe para avaliação hospitalar urgente se a suspeita é relevante. Imunoglobulina intravenosa ou plasmaférese são opções selecionadas pela equipe conforme gravidade e tempo de evolução.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "EAN e PNS — Diretriz de diagnóstico e tratamento da síndrome de Guillain–Barré (2023)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37814552/"
+    },
+    {
+      "title": "Estratégia MED — Neuropatias periféricas, resumo",
+      "url": "https://drive.google.com/file/d/1wY3TvkLXnRbJEo1M9ZQyyYfjAN5pIsOI/view"
+    }
+  ],
+  "case": {
+    "title": "Piora apesar de oximetria normal",
+    "presentation": "Uma pessoa com fraqueza progressiva de membros tem tosse cada vez mais fraca e relata engasgos. A oximetria ainda é normal.",
+    "question": "Qual é a prioridade?",
+    "options": [
+      "Avaliar respiração e deglutição em ambiente monitorizado",
+      "Aguardar dessaturação",
+      "Alta com fisioterapia eletiva",
+      "Excluir doença neuromuscular pela oximetria"
+    ],
+    "answer": 0,
+    "explanation": "Fraqueza bulbar e ventilatória podem progredir antes de dessaturação.",
+    "reference": {
+      "title": "EAN e PNS — Diretriz de diagnóstico e tratamento da síndrome de Guillain–Barré (2023)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37814552/"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "sindrome-de-guillain-barre:f001",
+      "question": "Líquor normal no início exclui Guillain–Barré?",
+      "answer": "Não. Avalie o quadro clínico, evolução e exames em conjunto."
+    },
+    {
+      "id": "sindrome-de-guillain-barre:f002",
+      "question": "Quais domínios exigem avaliação seriada?",
+      "answer": "Força respiratória, sintomas bulbares, marcha ou força motora e sinais autonômicos."
+    }
+  ],
+  "questions": [
+    {
+      "id": "sindrome-de-guillain-barre:q001",
+      "stem": "Um homem de 36 anos apresenta fraqueza simétrica que progrediu das pernas aos braços em três dias, com arreflexia. Nas últimas horas surgiu tosse fraca e dificuldade para engolir líquido. A saturação medida na triagem continua normal e os exames confirmatórios ainda não foram feitos.\n\nQual é a prioridade?",
+      "options": [
+        "Esperar dessaturação antes de avaliar ventilação",
+        "Encaminhar para avaliação monitorizada de respiração e deglutição",
+        "Aguardar eletroneuromiografia ambulatorial antes de qualquer suporte",
+        "Excluir risco respiratório pela oximetria isolada"
+      ],
+      "answer": 1,
+      "explanation": "Fraqueza progressiva, tosse fraca e disfagia justificam avaliação hospitalar e monitorização respiratória e bulbar em paralelo à investigação do quadro neurológico.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Um homem de 36 anos apresenta fraqueza simétrica que progrediu das pernas aos braços em três dias, com arreflexia. Nas últimas horas surgiu tosse fraca e dificuldade para engolir líquido. A saturação medida na triagem continua normal e os exames confirmatórios ainda não foram feitos.\n\nQual é a prioridade?",
+        "options": [
+          "Esperar dessaturação antes de avaliar ventilação",
+          "Encaminhar para avaliação monitorizada de respiração e deglutição",
+          "Aguardar eletroneuromiografia ambulatorial antes de qualquer suporte",
+          "Excluir risco respiratório pela oximetria isolada"
+        ],
+        "answer": 1,
+        "why": [
+          "A dessaturação pode aparecer tardiamente, e esperar esse sinal ignora fraqueza da tosse e sintomas bulbares que já indicam risco relevante.",
+          "Fraqueza progressiva, tosse fraca e disfagia justificam avaliação hospitalar e monitorização respiratória e bulbar em paralelo à investigação do quadro neurológico.",
+          "O exame complementar ajuda a esclarecer o diagnóstico, mas não é pré-requisito para suporte quando já existem sinais de progressão potencialmente grave.",
+          "Oximetria mede saturação e não avalia diretamente capacidade ventilatória ou proteção da via aérea; não é suficiente para descartar deterioração iminente."
+        ],
+        "key": "Vigie a força respiratória e a deglutição antes de depender de uma alteração da oximetria.",
+        "ref": "EAN e PNS — Diretriz de diagnóstico e tratamento da síndrome de Guillain–Barré (2023)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/37814552/",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese própria com leitura textual dirigida do acervo e confronto com referências oficiais. Nenhum enunciado ou imagem do acervo foi importado.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "EAN e PNS — Diretriz de diagnóstico e tratamento da síndrome de Guillain–Barré (2023)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/37814552/",
+        "scope": "Avaliação diagnóstica, risco respiratório, monitorização e tratamento."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Estratégia MED — Neuropatias periféricas, resumo",
+        "url": "https://drive.google.com/file/d/1wY3TvkLXnRbJEo1M9ZQyyYfjAN5pIsOI/view",
+        "scope": "Leitura dirigida ao quadro de Guillain–Barré, avaliação sensitivo-motora e sinais de alerta; não abrange as outras doenças neuromusculares. Arquivo no grupo “7. Doenças Neuromusculares (Neuropatias Periféricas Miopatias Doenças da Junção Neuromuscular e Doença do Neurônio Motor)” da coleção “Neurologia-Extensivo”; não equivale à leitura integral da pasta.",
+        "driveFileId": "1wY3TvkLXnRbJEo1M9ZQyyYfjAN5pIsOI",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}

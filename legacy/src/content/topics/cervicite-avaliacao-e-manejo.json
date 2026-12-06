@@ -1,0 +1,138 @@
+{
+  "schemaVersion": 1,
+  "id": "cervicite-avaliacao-e-manejo",
+  "legacyIndex": null,
+  "area": "Ginecologia e Obstetrícia",
+  "specialty": "Ginecologia",
+  "title": "Cervicite: avaliação inicial e manejo",
+  "subtitle": "Reconhecer inflamação cervical, testar IST e avaliar sinais de DIP",
+  "summary": [
+    [
+      "O exame pode localizar a inflamação",
+      "Cervicite pode ser assintomática ou cursar com corrimento cervical, sangramento pós-coito e friabilidade. Pergunte por risco e sintomas sem estigmatizar, e avalie vagina e colo conforme consentimento. Sangramento persistente ou lesão suspeita exige investigação própria."
+    ],
+    [
+      "Procure acometimento pélvico alto",
+      "Dor abdominal baixa ou pélvica, dor uterina ou anexial e dor à mobilização cervical podem sugerir DIP. Considere também gestação e outras causas de dor. A presença de achados cervicais não reduz a necessidade de avaliar gravidade e diagnósticos alternativos."
+    ],
+    [
+      "Organize testes, tratamento e seguimento",
+      "Colete testes para clamídia e gonococo quando disponíveis, e ofereça avaliação para outras IST segundo protocolo. A decisão de tratar imediatamente varia com risco, disponibilidade e seguimento; suspeita de DIP segue seu próprio fluxo. Oriente prevenção, manejo de parcerias e retorno se piorar."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "O exame pode localizar a inflamação",
+      "html": "<p>Cervicite pode ser assintomática ou cursar com corrimento cervical, sangramento pós-coito e friabilidade. Pergunte por risco e sintomas sem estigmatizar, e avalie vagina e colo conforme consentimento. Sangramento persistente ou lesão suspeita exige investigação própria.</p>"
+    },
+    {
+      "title": "Procure acometimento pélvico alto",
+      "html": "<p>Dor abdominal baixa ou pélvica, dor uterina ou anexial e dor à mobilização cervical podem sugerir DIP. Considere também gestação e outras causas de dor. A presença de achados cervicais não reduz a necessidade de avaliar gravidade e diagnósticos alternativos.</p>"
+    },
+    {
+      "title": "Organize testes, tratamento e seguimento",
+      "html": "<p>Colete testes para clamídia e gonococo quando disponíveis, e ofereça avaliação para outras IST segundo protocolo. A decisão de tratar imediatamente varia com risco, disponibilidade e seguimento; suspeita de DIP segue seu próprio fluxo. Oriente prevenção, manejo de parcerias e retorno se piorar.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "Ministério da Saúde — PCDT de Atenção Integral às Pessoas com IST",
+      "url": "https://www.gov.br/saude/pt-br/assuntos/pcdt/a/atencao-integral-as-pessoas-com-infeccoes-sexualmente-transmissiveis/view"
+    },
+    {
+      "title": "Estratégia MED — Cervicites, resumo",
+      "url": "https://drive.google.com/file/d/1mtqlp0fWw8i4kY6L4MLYpLHWBjp5-Rsy/view"
+    }
+  ],
+  "case": {
+    "title": "Corrimento cervical e dor pélvica",
+    "presentation": "Paciente apresenta corrimento mucopurulento e dor abdominal baixa, com dor à mobilização cervical.",
+    "question": "O que deve mudar a avaliação?",
+    "options": [
+      "Investigar DIP e outras causas de dor, sem restringir o foco ao colo",
+      "Considerar cervicite isolada sem avaliar",
+      "Excluir IST por não haver febre",
+      "Usar somente citologia para a queixa aguda"
+    ],
+    "answer": 0,
+    "explanation": "Dor pélvica e sensibilidade à mobilização exigem investigação de acometimento alto e diferenciais.",
+    "reference": {
+      "title": "Ministério da Saúde — PCDT de Atenção Integral às Pessoas com IST",
+      "url": "https://www.gov.br/saude/pt-br/assuntos/pcdt/a/atencao-integral-as-pessoas-com-infeccoes-sexualmente-transmissiveis/view"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "cervicite-avaliacao-e-manejo:f001",
+      "question": "Citologia de rastreamento substitui teste de IST na cervicite?",
+      "answer": "Não. São avaliações com objetivos diferentes."
+    },
+    {
+      "id": "cervicite-avaliacao-e-manejo:f002",
+      "question": "Ausência de febre exclui DIP na presença de dor pélvica?",
+      "answer": "Não. Interprete a história, o exame e a gravidade."
+    }
+  ],
+  "questions": [
+    {
+      "id": "cervicite-avaliacao-e-manejo:q001",
+      "stem": "Uma mulher de 25 anos procura a unidade por corrimento e sangramento após relações. O exame mostra colo friável com secreção mucopurulenta. Ela também relata dor pélvica recente e tem dor à mobilização cervical. Ainda não há testes etiológicos, e a equipe considera se o quadro está restrito ao colo.\n\nQual é a abordagem mais apropriada?",
+      "options": [
+        "Avaliar doença inflamatória pélvica e diagnósticos alternativos além da cervicite",
+        "Tratar como cervicite isolada independentemente da dor",
+        "Aguardar resultado de citologia antes de avaliar a dor",
+        "Excluir acometimento alto pela ausência de febre registrada"
+      ],
+      "answer": 0,
+      "explanation": "Sintomas e sensibilidade pélvica levantam suspeita de acometimento alto e requerem avaliação dirigida em paralelo ao cuidado das possíveis infecções cervicais.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Uma mulher de 25 anos procura a unidade por corrimento e sangramento após relações. O exame mostra colo friável com secreção mucopurulenta. Ela também relata dor pélvica recente e tem dor à mobilização cervical. Ainda não há testes etiológicos, e a equipe considera se o quadro está restrito ao colo.\n\nQual é a abordagem mais apropriada?",
+        "options": [
+          "Avaliar doença inflamatória pélvica e diagnósticos alternativos além da cervicite",
+          "Tratar como cervicite isolada independentemente da dor",
+          "Aguardar resultado de citologia antes de avaliar a dor",
+          "Excluir acometimento alto pela ausência de febre registrada"
+        ],
+        "answer": 0,
+        "why": [
+          "Sintomas e sensibilidade pélvica levantam suspeita de acometimento alto e requerem avaliação dirigida em paralelo ao cuidado das possíveis infecções cervicais.",
+          "O corrimento e a friabilidade sustentam inflamação cervical, mas não explicam com segurança dor pélvica e sensibilidade à mobilização cervical sem investigação.",
+          "Citologia tem finalidade de rastreamento e não substitui avaliação clínica da dor pélvica e dos riscos de uma infecção genital ascendente.",
+          "DIP pode ocorrer sem febre, e a avaliação deve integrar a história, os achados do exame e a possibilidade de outros diagnósticos."
+        ],
+        "key": "Ao encontrar cervicite, não deixe de perguntar por dor pélvica.",
+        "ref": "Ministério da Saúde — PCDT de Atenção Integral às Pessoas com IST",
+        "url": "https://www.gov.br/saude/pt-br/assuntos/pcdt/a/atencao-integral-as-pessoas-com-infeccoes-sexualmente-transmissiveis/view",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese própria com leitura textual dirigida do acervo e confronto com referências oficiais. Nenhum enunciado ou imagem do acervo foi importado.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "Ministério da Saúde — PCDT de Atenção Integral às Pessoas com IST",
+        "url": "https://www.gov.br/saude/pt-br/assuntos/pcdt/a/atencao-integral-as-pessoas-com-infeccoes-sexualmente-transmissiveis/view",
+        "scope": "Diagnóstico, abordagem de cervicites, investigação de DIP e cuidado de parcerias."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Estratégia MED — Cervicites, resumo",
+        "url": "https://drive.google.com/file/d/1mtqlp0fWw8i4kY6L4MLYpLHWBjp5-Rsy/view",
+        "scope": "Leitura dirigida às manifestações cervicais, diagnóstico etiológico e conduta inicial. Arquivo no grupo “17. Cervicites” da coleção “Ginecologia - Extensivo”; não equivale à leitura integral da pasta.",
+        "driveFileId": "1mtqlp0fWw8i4kY6L4MLYpLHWBjp5-Rsy",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}
