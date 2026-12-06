@@ -1,0 +1,147 @@
+{
+  "schemaVersion": 1,
+  "id": "acidose-tubular-renal-distal-pistas",
+  "legacyIndex": null,
+  "area": "Clínica Médica",
+  "specialty": "Nefrologia",
+  "title": "Acidose tubular renal distal: pistas para investigação",
+  "subtitle": "Acidose hiperclorêmica, potássio e interpretação do pH urinário",
+  "summary": [
+    [
+      "Comece pelo padrão de acidose",
+      "A forma distal clássica pode causar acidose metabólica hiperclorêmica com hiato aniônico sérico normal e potássio baixo. Confirme o distúrbio e considere também perdas digestivas de bicarbonato, uso de medicamentos e doença renal avançada. O potássio ajuda na distinção: a forma relacionada a hipoaldosteronismo costuma cursar com hiperpotassemia, não com hipopotassemia."
+    ],
+    [
+      "Interprete o pH urinário junto com o sangue",
+      "Durante acidose sistêmica, urina persistentemente pouco ácida pode apoiar defeito distal de acidificação. O pH urinário acima de 5,5 não fecha diagnóstico isoladamente; qualidade da amostra, infecção urinária e condições clínicas interferem na interpretação. Em casos selecionados sem causa evidente, exames urinários complementares ajudam a avaliar a excreção renal de ácido."
+    ],
+    [
+      "Investigue consequências e associações",
+      "História de cálculos de cálcio ou nefrocalcinose reforça a necessidade de avaliação especializada quando o perfil bioquímico é compatível. Revise medicamentos, antecedentes familiares e sinais de doença autoimune conforme idade e contexto. Discutir com nefrologia ajuda a confirmar a causa e orientar correção das alterações eletrolíticas."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Comece pelo padrão de acidose",
+      "html": "<p>A forma distal clássica pode causar acidose metabólica hiperclorêmica com hiato aniônico sérico normal e potássio baixo. Confirme o distúrbio e considere também perdas digestivas de bicarbonato, uso de medicamentos e doença renal avançada. O potássio ajuda na distinção: a forma relacionada a hipoaldosteronismo costuma cursar com hiperpotassemia, não com hipopotassemia.</p>"
+    },
+    {
+      "title": "Interprete o pH urinário junto com o sangue",
+      "html": "<p>Durante acidose sistêmica, urina persistentemente pouco ácida pode apoiar defeito distal de acidificação. O pH urinário acima de 5,5 não fecha diagnóstico isoladamente; qualidade da amostra, infecção urinária e condições clínicas interferem na interpretação. Em casos selecionados sem causa evidente, exames urinários complementares ajudam a avaliar a excreção renal de ácido.</p>"
+    },
+    {
+      "title": "Investigue consequências e associações",
+      "html": "<p>História de cálculos de cálcio ou nefrocalcinose reforça a necessidade de avaliação especializada quando o perfil bioquímico é compatível. Revise medicamentos, antecedentes familiares e sinais de doença autoimune conforme idade e contexto. Discutir com nefrologia ajuda a confirmar a causa e orientar correção das alterações eletrolíticas.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "ERKNet e ESPN — consenso de prática clínica para acidose tubular renal distal",
+      "url": "https://doi.org/10.1093/ndt/gfab171"
+    },
+    {
+      "title": "SRLF e SFMU — recomendações sobre acidose metabólica",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6695455/"
+    },
+    {
+      "title": "Livro Estratégico — Túbulo-Interstício Renal",
+      "url": "https://drive.google.com/file/d/1GZauaLuCV9yIkfYDDa-_EME-7MNdA-k-/view"
+    }
+  ],
+  "case": {
+    "title": "Bicarbonato baixo com potássio baixo",
+    "presentation": "Paciente com resultados repetidos de acidose metabólica hiperclorêmica e hipopotassemia tem pH urinário de 6,1 durante a acidemia.",
+    "question": "Como interpretar?",
+    "options": [
+      "Afastar defeito distal porque a urina não é muito ácida",
+      "Confirmar o diagnóstico apenas pelo pH",
+      "Considerar defeito de acidificação distal no diferencial sem dispensar avaliação complementar",
+      "Confirmar forma hiperpotassêmica"
+    ],
+    "answer": 2,
+    "explanation": "Urina inadequadamente pouco ácida durante acidemia é uma pista de defeito distal, mas não basta sem avaliação das alternativas e da coleta.",
+    "reference": {
+      "title": "ERKNet e ESPN — consenso de prática clínica para acidose tubular renal distal",
+      "url": "https://doi.org/10.1093/ndt/gfab171"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "acidose-tubular-renal-distal-pistas:f001",
+      "question": "Qual padrão sérico caracteriza a forma distal clássica?",
+      "answer": "Acidose metabólica hiperclorêmica com hiato aniônico normal, frequentemente com hipopotassemia."
+    },
+    {
+      "id": "acidose-tubular-renal-distal-pistas:f002",
+      "question": "pH urinário alto isolado confirma acidose tubular renal distal?",
+      "answer": "Não. É necessário interpretá-lo durante a acidose sistêmica, considerando amostra, infecção e outras causas."
+    }
+  ],
+  "questions": [
+    {
+      "id": "acidose-tubular-renal-distal-pistas:q001",
+      "stem": "Uma mulher de 34 anos com cálculo renal recorrente apresenta bicarbonato sérico repetidamente baixo, acidose metabólica com hiato aniônico normal, potássio baixo e função renal preservada. Não refere diarreia e uma amostra recente de urina tem pH de 6,2 durante a acidemia.\n\nQual hipótese merece avaliação dirigida?",
+      "options": [
+        "Acidose tubular renal distal clássica",
+        "Alcalose metabólica causada por vômitos",
+        "Forma de acidose tubular associada a hiperpotassemia como única hipótese",
+        "Acidose metabólica com hiato aniônico elevado como conclusão automática"
+      ],
+      "answer": 0,
+      "explanation": "Acidose hiperclorêmica, hipopotassemia, urina pouco ácida e cálculos formam um conjunto sugestivo de acidose tubular distal, que precisa de confirmação clínica.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Uma mulher de 34 anos com cálculo renal recorrente apresenta bicarbonato sérico repetidamente baixo, acidose metabólica com hiato aniônico normal, potássio baixo e função renal preservada. Não refere diarreia e uma amostra recente de urina tem pH de 6,2 durante a acidemia.\n\nQual hipótese merece avaliação dirigida?",
+        "options": [
+          "Acidose tubular renal distal clássica",
+          "Alcalose metabólica causada por vômitos",
+          "Forma de acidose tubular associada a hiperpotassemia como única hipótese",
+          "Acidose metabólica com hiato aniônico elevado como conclusão automática"
+        ],
+        "answer": 0,
+        "why": [
+          "Acidose hiperclorêmica, hipopotassemia, urina pouco ácida e cálculos formam um conjunto sugestivo de acidose tubular distal, que precisa de confirmação clínica.",
+          "Vômitos costumam causar alcalose metabólica por perda de ácido gástrico e não explicam o padrão de acidose metabólica demonstrado no caso.",
+          "A forma frequentemente ligada ao hipoaldosteronismo caracteriza-se por potássio elevado, o contrário do achado persistente apresentado nesta paciente na avaliação inicial.",
+          "O hiato aniônico foi medido e está normal; a queda de bicarbonato não implica automaticamente um hiato aumentado em todo distúrbio metabólico."
+        ],
+        "key": "Use em conjunto o hiato sérico, o potássio, a história clínica e a resposta urinária à acidose.",
+        "ref": "ERKNet e ESPN — consenso de prática clínica para acidose tubular renal distal",
+        "url": "https://doi.org/10.1093/ndt/gfab171",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese própria com leitura textual dirigida do acervo e confronto com referências oficiais. Nenhum enunciado ou imagem do acervo foi importado.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "ERKNet e ESPN — consenso de prática clínica para acidose tubular renal distal",
+        "url": "https://doi.org/10.1093/ndt/gfab171",
+        "scope": "Padrão bioquímico, pH urinário e avaliação clínica e radiológica."
+      },
+      {
+        "title": "SRLF e SFMU — recomendações sobre acidose metabólica",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6695455/",
+        "scope": "Confirmação do distúrbio e uso criterioso de exames urinários."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Livro Estratégico — Túbulo-Interstício Renal",
+        "url": "https://drive.google.com/file/d/1GZauaLuCV9yIkfYDDa-_EME-7MNdA-k-/view",
+        "scope": "Leitura dirigida do quadro de tubulopatias hipocalêmicas para contraste entre acidose e alcalose; critérios de acidificação urinária vêm das referências externas. O arquivo já foi registrado para outro recorte. Arquivo no grupo “9. Túbulo-Interstício Renal” da coleção “Nefrologia - Extensivo 9”; não equivale à leitura integral da pasta.",
+        "driveFileId": "1GZauaLuCV9yIkfYDDa-_EME-7MNdA-k-",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}

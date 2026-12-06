@@ -1,0 +1,135 @@
+{
+  "schemaVersion": 1,
+  "id": "anemia-hemolitica-investigacao-inicial",
+  "legacyIndex": null,
+  "area": "Clínica Médica",
+  "specialty": "Hematologia",
+  "title": "Anemia hemolítica: reconhecer e investigar",
+  "subtitle": "Reticulócitos, marcadores de hemólise, esfregaço e teste de antiglobulina direta",
+  "summary": [
+    [
+      "Confirme a hipótese com um conjunto de dados",
+      "Anemia com bilirrubina indireta e desidrogenase lática elevadas, haptoglobina reduzida e reticulocitose sugere hemólise. Nenhum marcador é infalível isoladamente. A resposta reticulocitária pode estar atenuada se houver comprometimento da medula ou deficiência associada, e haptoglobina e desidrogenase lática exigem interpretação no contexto clínico."
+    ],
+    [
+      "Use o esfregaço para orientar, não para decidir sozinho",
+      "Esferócitos podem aparecer tanto em hemólise imune quanto em defeitos de membrana, e não distinguem essas causas sem outros dados. Esquizócitos acompanhados de trombocitopenia e disfunção orgânica nova exigem avaliar rapidamente microangiopatia trombótica. Revise exposições medicamentosas e transfusões recentes, pois mudam o diagnóstico diferencial e a urgência."
+    ],
+    [
+      "O que o teste de antiglobulina direta informa",
+      "O teste de antiglobulina direta detecta anticorpos e/ou complemento aderidos às hemácias. Em paciente com evidência de hemólise, o resultado ajuda a distinguir causas imunes e não imunes, mas positividade sem sinais de hemólise não é sinônimo de anemia hemolítica autoimune. Resultados discordantes exigem avaliação especializada."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Confirme a hipótese com um conjunto de dados",
+      "html": "<p>Anemia com bilirrubina indireta e desidrogenase lática elevadas, haptoglobina reduzida e reticulocitose sugere hemólise. Nenhum marcador é infalível isoladamente. A resposta reticulocitária pode estar atenuada se houver comprometimento da medula ou deficiência associada, e haptoglobina e desidrogenase lática exigem interpretação no contexto clínico.</p>"
+    },
+    {
+      "title": "Use o esfregaço para orientar, não para decidir sozinho",
+      "html": "<p>Esferócitos podem aparecer tanto em hemólise imune quanto em defeitos de membrana, e não distinguem essas causas sem outros dados. Esquizócitos acompanhados de trombocitopenia e disfunção orgânica nova exigem avaliar rapidamente microangiopatia trombótica. Revise exposições medicamentosas e transfusões recentes, pois mudam o diagnóstico diferencial e a urgência.</p>"
+    },
+    {
+      "title": "O que o teste de antiglobulina direta informa",
+      "html": "<p>O teste de antiglobulina direta detecta anticorpos e/ou complemento aderidos às hemácias. Em paciente com evidência de hemólise, o resultado ajuda a distinguir causas imunes e não imunes, mas positividade sem sinais de hemólise não é sinônimo de anemia hemolítica autoimune. Resultados discordantes exigem avaliação especializada.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "ARUP Laboratories — investigação laboratorial das anemias hemolíticas",
+      "url": "https://arupconsult.com/content/hemolytic-anemias"
+    },
+    {
+      "title": "British Society for Haematology — diagnóstico e manejo da anemia hemolítica autoimune primária",
+      "url": "https://doi.org/10.1111/bjh.14478"
+    }
+  ],
+  "case": {
+    "title": "Teste positivo fora de contexto",
+    "presentation": "Uma pessoa tem teste de antiglobulina direta positivo, hemograma normal e nenhum marcador de hemólise alterado.",
+    "question": "Qual conclusão é apropriada?",
+    "options": [
+      "O teste isolado não confirma anemia hemolítica autoimune",
+      "O teste confirma hemólise grave",
+      "O teste indica transfusão urgente",
+      "O teste exclui qualquer causa não imune de anemia futura"
+    ],
+    "answer": 0,
+    "explanation": "Positividade não equivale à destruição clinicamente significativa de hemácias; o diagnóstico precisa de correlação clínica e laboratorial.",
+    "reference": {
+      "title": "ARUP Laboratories — investigação laboratorial das anemias hemolíticas",
+      "url": "https://arupconsult.com/content/hemolytic-anemias"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "anemia-hemolitica-investigacao-inicial:f001",
+      "question": "Quais exames iniciais ajudam a reconhecer hemólise?",
+      "answer": "Reticulócitos, bilirrubina indireta, desidrogenase lática e haptoglobina, integrados ao hemograma e ao esfregaço."
+    },
+    {
+      "id": "anemia-hemolitica-investigacao-inicial:f002",
+      "question": "Qual exame ajuda a avaliar contribuição imune quando há hemólise confirmada?",
+      "answer": "O teste de antiglobulina direta, interpretado com o contexto e outros resultados."
+    }
+  ],
+  "questions": [
+    {
+      "id": "anemia-hemolitica-investigacao-inicial:q001",
+      "stem": "Um homem de 40 anos apresenta fadiga e icterícia. A hemoglobina caiu em relação ao exame anterior, há reticulocitose, bilirrubina indireta e desidrogenase lática elevadas, haptoglobina baixa e alguns esferócitos. Não há diagnóstico familiar conhecido de anemia.\n\nQual teste ajuda mais a distinguir uma causa imune nessa etapa?",
+      "options": [
+        "Ferritina como teste único",
+        "Teste de antiglobulina direta",
+        "Prova de função pulmonar",
+        "Contagem de esferócitos isolada como confirmação definitiva de causa hereditária"
+      ],
+      "answer": 1,
+      "explanation": "Com evidência clínica e laboratorial de hemólise, o teste de antiglobulina direta ajuda a identificar anticorpos ou complemento ligados às hemácias.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Um homem de 40 anos apresenta fadiga e icterícia. A hemoglobina caiu em relação ao exame anterior, há reticulocitose, bilirrubina indireta e desidrogenase lática elevadas, haptoglobina baixa e alguns esferócitos. Não há diagnóstico familiar conhecido de anemia.\n\nQual teste ajuda mais a distinguir uma causa imune nessa etapa?",
+        "options": [
+          "Ferritina como teste único",
+          "Teste de antiglobulina direta",
+          "Prova de função pulmonar",
+          "Contagem de esferócitos isolada como confirmação definitiva de causa hereditária"
+        ],
+        "answer": 1,
+        "why": [
+          "Ferritina avalia principalmente o metabolismo do ferro e não distingue, nesse contexto, hemólise mediada por anticorpos de causas não imunes.",
+          "Com evidência clínica e laboratorial de hemólise, o teste de antiglobulina direta ajuda a identificar anticorpos ou complemento ligados às hemácias.",
+          "A prova de função pulmonar não investiga o mecanismo da anemia nem identifica ligação de anticorpos ou complemento às hemácias circulantes.",
+          "Esferócitos podem estar presentes em causas imunes e em defeitos de membrana; o achado sozinho não permite declarar uma causa hereditária."
+        ],
+        "key": "Primeiro sustente a existência da hemólise; depois investigue seu mecanismo.",
+        "ref": "ARUP Laboratories — investigação laboratorial das anemias hemolíticas",
+        "url": "https://arupconsult.com/content/hemolytic-anemias",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "O candidato de slides não retornou texto utilizável; a síntese usa as referências laboratoriais e de sociedade acima.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": false,
+    "externalReview": [
+      {
+        "title": "ARUP Laboratories — investigação laboratorial das anemias hemolíticas",
+        "url": "https://arupconsult.com/content/hemolytic-anemias",
+        "scope": "Marcadores iniciais, papel do esfregaço e investigação etiológica."
+      },
+      {
+        "title": "British Society for Haematology — diagnóstico e manejo da anemia hemolítica autoimune primária",
+        "url": "https://doi.org/10.1111/bjh.14478",
+        "scope": "Interpretação do teste de antiglobulina direta em conjunto com evidências de hemólise."
+      }
+    ],
+    "sourceCoverage": []
+  }
+}
