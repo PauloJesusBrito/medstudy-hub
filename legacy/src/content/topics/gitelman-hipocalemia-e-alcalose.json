@@ -1,0 +1,147 @@
+{
+  "schemaVersion": 1,
+  "id": "gitelman-hipocalemia-e-alcalose",
+  "legacyIndex": null,
+  "area": "Clínica Médica",
+  "specialty": "Nefrologia",
+  "title": "Síndrome de Gitelman: hipopotassemia e alcalose",
+  "subtitle": "Raciocínio sobre perda renal de eletrólitos e diferenciais",
+  "summary": [
+    [
+      "Identifique um padrão recorrente",
+      "Hipopotassemia persistente com alcalose metabólica, hipomagnesemia, hipocalciúria e pressão normal ou baixa pode levantar a hipótese de Gitelman. Cãibras, fraqueza e fadiga são possíveis, mas pouco específicas. Um único valor de potássio baixo não estabelece tubulopatia."
+    ],
+    [
+      "Antes de concluir, procure causas adquiridas",
+      "Vômitos e diuréticos podem produzir alcalose hipocalêmica. Revise uso prescrito e não prescrito, perdas e pressão arterial, e avalie a perda renal de eletrólitos com exames urinários conforme o contexto. Hipocalciúria favorece Gitelman em relação a alguns fenótipos de Bartter, mas há sobreposição e não se deve decidir por um marcador isolado."
+    ],
+    [
+      "Defina gravidade e encaminhe conforme achados",
+      "Considere ECG e avaliação de urgência se houver palpitações, síncope, fraqueza importante ou desequilíbrio eletrolítico relevante. Na suspeita persistente, nefrologia pode orientar confirmação, inclusive genética, e reposição individualizada. Documente medicamentos, antecedentes familiares e evolução dos eletrólitos."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Identifique um padrão recorrente",
+      "html": "<p>Hipopotassemia persistente com alcalose metabólica, hipomagnesemia, hipocalciúria e pressão normal ou baixa pode levantar a hipótese de Gitelman. Cãibras, fraqueza e fadiga são possíveis, mas pouco específicas. Um único valor de potássio baixo não estabelece tubulopatia.</p>"
+    },
+    {
+      "title": "Antes de concluir, procure causas adquiridas",
+      "html": "<p>Vômitos e diuréticos podem produzir alcalose hipocalêmica. Revise uso prescrito e não prescrito, perdas e pressão arterial, e avalie a perda renal de eletrólitos com exames urinários conforme o contexto. Hipocalciúria favorece Gitelman em relação a alguns fenótipos de Bartter, mas há sobreposição e não se deve decidir por um marcador isolado.</p>"
+    },
+    {
+      "title": "Defina gravidade e encaminhe conforme achados",
+      "html": "<p>Considere ECG e avaliação de urgência se houver palpitações, síncope, fraqueza importante ou desequilíbrio eletrolítico relevante. Na suspeita persistente, nefrologia pode orientar confirmação, inclusive genética, e reposição individualizada. Documente medicamentos, antecedentes familiares e evolução dos eletrólitos.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "KDIGO — consenso sobre síndrome de Gitelman",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28003083/"
+    },
+    {
+      "title": "KDIGO — relatório integral da conferência sobre Gitelman",
+      "url": "https://kdigo.org/wp-content/uploads/2017/02/KDIGO-Gitelman-conf-report.pdf"
+    },
+    {
+      "title": "Livro Estratégico — Túbulo-Interstício Renal",
+      "url": "https://drive.google.com/file/d/1GZauaLuCV9yIkfYDDa-_EME-7MNdA-k-/view"
+    }
+  ],
+  "case": {
+    "title": "Hipopotassemia recorrente, pressão baixa",
+    "presentation": "Uma pessoa com câimbras tem hipopotassemia persistente, alcalose metabólica, magnésio baixo e pressão no limite inferior.",
+    "question": "Qual achado complementa a suspeita de Gitelman?",
+    "options": [
+      "Hipocalciúria",
+      "Hipercalcemia isolada",
+      "Acidose metabólica grave",
+      "Hipernatremia isolada"
+    ],
+    "answer": 0,
+    "explanation": "A calciúria reduzida apoia a hipótese nesse padrão, sem substituir a avaliação de causas adquiridas e a confirmação especializada.",
+    "reference": {
+      "title": "KDIGO — consenso sobre síndrome de Gitelman",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28003083/"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "gitelman-hipocalemia-e-alcalose:f001",
+      "question": "Qual grupo de medicamentos pode mimetizar o padrão de Gitelman?",
+      "answer": "Diuréticos tiazídicos; revise a exposição antes de atribuir as alterações a uma tubulopatia hereditária."
+    },
+    {
+      "id": "gitelman-hipocalemia-e-alcalose:f002",
+      "question": "Em que direção costumam variar o magnésio sérico e o cálcio urinário?",
+      "answer": "Frequentemente há hipomagnesemia e hipocalciúria."
+    }
+  ],
+  "questions": [
+    {
+      "id": "gitelman-hipocalemia-e-alcalose:q001",
+      "stem": "Uma mulher de 27 anos tem cãibras de repetição. Em três avaliações, apresenta hipopotassemia, alcalose metabólica e magnésio baixo, com eliminação urinária de cálcio reduzida e pressão arterial normal. A investigação inicial não encontrou história de vômitos nem uso de diuréticos.\n\nQual hipótese merece investigação específica?",
+      "options": [
+        "Síndrome de Gitelman",
+        "Acidose tubular renal distal clássica",
+        "Hipoaldosteronismo com hiperpotassemia",
+        "Insuficiência adrenal como causa típica desse padrão"
+      ],
+      "answer": 0,
+      "explanation": "A combinação recorrente de alcalose hipocalêmica, hipomagnesemia e hipocalciúria sem hipertensão favorece Gitelman, mesmo que ainda seja necessária confirmação diagnóstica.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Uma mulher de 27 anos tem cãibras de repetição. Em três avaliações, apresenta hipopotassemia, alcalose metabólica e magnésio baixo, com eliminação urinária de cálcio reduzida e pressão arterial normal. A investigação inicial não encontrou história de vômitos nem uso de diuréticos.\n\nQual hipótese merece investigação específica?",
+        "options": [
+          "Síndrome de Gitelman",
+          "Acidose tubular renal distal clássica",
+          "Hipoaldosteronismo com hiperpotassemia",
+          "Insuficiência adrenal como causa típica desse padrão"
+        ],
+        "answer": 0,
+        "why": [
+          "A combinação recorrente de alcalose hipocalêmica, hipomagnesemia e hipocalciúria sem hipertensão favorece Gitelman, mesmo que ainda seja necessária confirmação diagnóstica.",
+          "A acidose tubular distal pode cursar com hipopotassemia, mas seu distúrbio primário é acidose metabólica, não alcalose persistente como descrito.",
+          "O hipoaldosteronismo com padrão hiperpotassêmico não explica o potássio baixo acompanhado de alcalose, magnésio baixo e cálcio urinário reduzido nesse caso.",
+          "Insuficiência adrenal primária costuma levantar outro perfil clínico e eletrolítico; não é a explicação típica para esse conjunto de achados repetidos."
+        ],
+        "key": "Use o perfil combinado e exclua imitadores, especialmente a exposição a diuréticos.",
+        "ref": "KDIGO — consenso sobre síndrome de Gitelman",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/28003083/",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese própria com leitura textual dirigida do acervo e confronto com referências oficiais. Nenhum enunciado ou imagem do acervo foi importado.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "KDIGO — consenso sobre síndrome de Gitelman",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/28003083/",
+        "scope": "Achados bioquímicos, diagnóstico diferencial e papel da confirmação genética."
+      },
+      {
+        "title": "KDIGO — relatório integral da conferência sobre Gitelman",
+        "url": "https://kdigo.org/wp-content/uploads/2017/02/KDIGO-Gitelman-conf-report.pdf",
+        "scope": "Investigação de perdas renais de potássio e magnésio e interpretação da calciúria."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Livro Estratégico — Túbulo-Interstício Renal",
+        "url": "https://drive.google.com/file/d/1GZauaLuCV9yIkfYDDa-_EME-7MNdA-k-/view",
+        "scope": "Leitura dirigida do quadro de diferenciação das tubulopatias hipocalêmicas, com foco em Gitelman; mesma fonte já registrada em outros recortes. Arquivo no grupo “9. Túbulo-Interstício Renal” da coleção “Nefrologia - Extensivo 9”; não equivale à leitura integral da pasta.",
+        "driveFileId": "1GZauaLuCV9yIkfYDDa-_EME-7MNdA-k-",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}

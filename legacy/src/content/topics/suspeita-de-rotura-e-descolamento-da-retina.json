@@ -1,0 +1,135 @@
+{
+  "schemaVersion": 1,
+  "id": "suspeita-de-rotura-e-descolamento-da-retina",
+  "legacyIndex": null,
+  "area": "Urgência e Emergência",
+  "specialty": "Emergências Oftalmológicas",
+  "title": "Suspeita de rotura ou descolamento da retina",
+  "subtitle": "Flashes, moscas volantes, perda de campo e encaminhamento urgente",
+  "summary": [
+    [
+      "Pergunte sobre início e perda de campo",
+      "Flashes e aumento súbito de moscas volantes em um olho podem ocorrer com descolamento posterior do vítreo, mas também com rotura de retina. Uma sombra persistente, sensação de cortina, perda de campo ou redução recente da visão aumenta a urgência. O quadro pode ser indolor."
+    ],
+    [
+      "Encaminhe conforme o risco, sem esperar dor",
+      "Com sombra ou perda visual nova após flashes ou moscas volantes, organize avaliação oftalmológica imediata para examinar a retina. Documente acuidade e sintomas por olho quando isso não atrasar o atendimento. Acuidade central preservada não exclui lesão retiniana periférica, e uma inspeção simples normal não substitui o exame de retina periférica com pupila dilatada."
+    ],
+    [
+      "Oriente reavaliação se os sintomas mudarem",
+      "Se a avaliação especializada diagnosticar descolamento posterior do vítreo sem rotura, siga o plano de revisão conforme os achados e fatores de risco. Explique que piora súbita dos flashes ou das moscas volantes, queda de visão ou perda de campo exige nova avaliação, mesmo após um exame inicial tranquilizador."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Pergunte sobre início e perda de campo",
+      "html": "<p>Flashes e aumento súbito de moscas volantes em um olho podem ocorrer com descolamento posterior do vítreo, mas também com rotura de retina. Uma sombra persistente, sensação de cortina, perda de campo ou redução recente da visão aumenta a urgência. O quadro pode ser indolor.</p>"
+    },
+    {
+      "title": "Encaminhe conforme o risco, sem esperar dor",
+      "html": "<p>Com sombra ou perda visual nova após flashes ou moscas volantes, organize avaliação oftalmológica imediata para examinar a retina. Documente acuidade e sintomas por olho quando isso não atrasar o atendimento. Acuidade central preservada não exclui lesão retiniana periférica, e uma inspeção simples normal não substitui o exame de retina periférica com pupila dilatada.</p>"
+    },
+    {
+      "title": "Oriente reavaliação se os sintomas mudarem",
+      "html": "<p>Se a avaliação especializada diagnosticar descolamento posterior do vítreo sem rotura, siga o plano de revisão conforme os achados e fatores de risco. Explique que piora súbita dos flashes ou das moscas volantes, queda de visão ou perda de campo exige nova avaliação, mesmo após um exame inicial tranquilizador.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "American Academy of Ophthalmology — diretriz sobre descolamento posterior do vítreo e roturas retinianas",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39918519/"
+    },
+    {
+      "title": "American Academy of Ophthalmology — resumo de avaliação inicial e seguimento em retina",
+      "url": "https://www.aao.org/Assets/08a0a79f-98fe-4ab4-88e7-2ca5b9ec61a5/639094523758530000/ppp-summary-benchmarks-25-retina-pdf"
+    }
+  ],
+  "case": {
+    "title": "Moscas volantes seguidas de sombra",
+    "presentation": "Pessoa adulta relata novas moscas volantes e sombra periférica persistente em um olho, sem dor.",
+    "question": "O que fazer?",
+    "options": [
+      "Aguardar até sentir dor",
+      "Agendar correção dos óculos",
+      "Encaminhar para avaliação oftalmológica imediata",
+      "Prescrever colírio lubrificante como medida única"
+    ],
+    "answer": 2,
+    "explanation": "Sombra periférica recente sugere possível complicação retiniana e pede exame especializado urgente, independentemente de dor.",
+    "reference": {
+      "title": "American Academy of Ophthalmology — diretriz sobre descolamento posterior do vítreo e roturas retinianas",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39918519/"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "suspeita-de-rotura-e-descolamento-da-retina:f001",
+      "question": "Uma acuidade central preservada exclui uma rotura de retina periférica?",
+      "answer": "Não. Alterações periféricas podem existir antes que a acuidade central fique comprometida."
+    },
+    {
+      "id": "suspeita-de-rotura-e-descolamento-da-retina:f002",
+      "question": "Que mudança deve motivar reavaliação após primeiro exame sem rotura?",
+      "answer": "Mais flashes ou moscas volantes de forma súbita, surgimento de sombra, perda de campo ou queda de visão."
+    }
+  ],
+  "questions": [
+    {
+      "id": "suspeita-de-rotura-e-descolamento-da-retina:q001",
+      "stem": "Um homem de 62 anos com miopia nota flashes e aumento repentino de pontos móveis no olho direito. No dia seguinte percebe uma sombra fixa ocupando parte do campo visual desse lado. Não há dor ocular nem olho vermelho.\n\nQual é a prioridade?",
+      "options": [
+        "Revisar o grau dos óculos antes de decidir",
+        "Organizar avaliação oftalmológica imediata para excluir rotura ou descolamento de retina",
+        "Observar por uma semana, pois não há dor",
+        "Tratar como olho seco e aguardar avaliação eletiva"
+      ],
+      "answer": 1,
+      "explanation": "O conjunto de sintomas sugere risco de alteração retiniana e precisa de avaliação imediata com exame especializado, sem esperar surgimento de dor.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Um homem de 62 anos com miopia nota flashes e aumento repentino de pontos móveis no olho direito. No dia seguinte percebe uma sombra fixa ocupando parte do campo visual desse lado. Não há dor ocular nem olho vermelho.\n\nQual é a prioridade?",
+        "options": [
+          "Revisar o grau dos óculos antes de decidir",
+          "Organizar avaliação oftalmológica imediata para excluir rotura ou descolamento de retina",
+          "Observar por uma semana, pois não há dor",
+          "Tratar como olho seco e aguardar avaliação eletiva"
+        ],
+        "answer": 1,
+        "why": [
+          "Alteração refrativa não explica bem a associação de flashes novos, múltiplos pontos móveis e sombra fixa em parte do campo de um olho.",
+          "O conjunto de sintomas sugere risco de alteração retiniana e precisa de avaliação imediata com exame especializado, sem esperar surgimento de dor.",
+          "Alterações retinianas podem ocorrer sem dor e a perda nova de campo torna inadequada a proposta de observar por uma semana.",
+          "Olho seco pode provocar desconforto e flutuação da nitidez, mas não explica adequadamente a perda de campo fixa após sintomas vitreorretinianos."
+        ],
+        "key": "Uma sombra fixa nova é sinal de alarme, mesmo quando o olho não dói e não está vermelho.",
+        "ref": "American Academy of Ophthalmology — diretriz sobre descolamento posterior do vítreo e roturas retinianas",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/39918519/",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "A cópia de slides localizada não foi usada; não há leitura textual do grupo creditada a este capítulo.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": false,
+    "externalReview": [
+      {
+        "title": "American Academy of Ophthalmology — diretriz sobre descolamento posterior do vítreo e roturas retinianas",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/39918519/",
+        "scope": "Reconhecimento de sintomas de tração vitreorretiniana, exame periférico e seguimento."
+      },
+      {
+        "title": "American Academy of Ophthalmology — resumo de avaliação inicial e seguimento em retina",
+        "url": "https://www.aao.org/Assets/08a0a79f-98fe-4ab4-88e7-2ca5b9ec61a5/639094523758530000/ppp-summary-benchmarks-25-retina-pdf",
+        "scope": "Exame e sinais de retorno: flashes, moscas volantes, perda de campo ou de acuidade."
+      }
+    ],
+    "sourceCoverage": []
+  }
+}

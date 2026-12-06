@@ -1,0 +1,147 @@
+{
+  "schemaVersion": 1,
+  "id": "liquen-plano-cutaneo-e-oral-reconhecimento",
+  "legacyIndex": null,
+  "area": "Clínica Médica",
+  "specialty": "Dermatologia",
+  "title": "Líquen plano cutâneo e oral: reconhecimento",
+  "subtitle": "Morfologia das lesões e avaliação de erosões persistentes",
+  "summary": [
+    [
+      "Descreva morfologia e distribuição",
+      "No líquen plano cutâneo clássico podem surgir pápulas achatadas, violáceas, pruriginosas e poligonais, particularmente nos punhos e tornozelos. Linhas brancas delicadas na superfície são chamadas estrias de Wickham. A intensidade da cor varia, e um padrão semelhante pode ser provocado por medicamentos."
+    ],
+    [
+      "Examine a mucosa e os anexos",
+      "Na boca, procure estrias esbranquiçadas reticuladas e áreas dolorosas, eritematosas ou erosivas. Pergunte sobre ardor e dificuldade para comer. Examine unhas e couro cabeludo quando houver sintomas; a localização e o impacto funcional ajudam a definir prioridade do encaminhamento."
+    ],
+    [
+      "Reavalie lesões que não seguem o padrão",
+      "Úlcera oral persistente, endurecida ou resistente ao cuidado exige avaliação especializada com consideração de biópsia, mesmo em quem tem diagnóstico anterior de líquen plano. A avaliação clínica pode direcionar exames para excluir lesões liquenoides, outras doenças inflamatórias e neoplasia."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Descreva morfologia e distribuição",
+      "html": "<p>No líquen plano cutâneo clássico podem surgir pápulas achatadas, violáceas, pruriginosas e poligonais, particularmente nos punhos e tornozelos. Linhas brancas delicadas na superfície são chamadas estrias de Wickham. A intensidade da cor varia, e um padrão semelhante pode ser provocado por medicamentos.</p>"
+    },
+    {
+      "title": "Examine a mucosa e os anexos",
+      "html": "<p>Na boca, procure estrias esbranquiçadas reticuladas e áreas dolorosas, eritematosas ou erosivas. Pergunte sobre ardor e dificuldade para comer. Examine unhas e couro cabeludo quando houver sintomas; a localização e o impacto funcional ajudam a definir prioridade do encaminhamento.</p>"
+    },
+    {
+      "title": "Reavalie lesões que não seguem o padrão",
+      "html": "<p>Úlcera oral persistente, endurecida ou resistente ao cuidado exige avaliação especializada com consideração de biópsia, mesmo em quem tem diagnóstico anterior de líquen plano. A avaliação clínica pode direcionar exames para excluir lesões liquenoides, outras doenças inflamatórias e neoplasia.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "European Dermatology Forum e EADV — diretriz de líquen plano",
+      "url": "https://doi.org/10.1111/jdv.16464"
+    },
+    {
+      "title": "Diretriz francesa de manejo não farmacológico do líquen plano oral",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34238586/"
+    },
+    {
+      "title": "Livro Estratégico — Dermatoses Papuloescamosas",
+      "url": "https://drive.google.com/file/d/1vTLfr_noAjgSTORyMB2Xjab7AMEoZDnH/view"
+    }
+  ],
+  "case": {
+    "title": "Úlcera persistente em pessoa acompanhada",
+    "presentation": "Pessoa com líquen plano oral tem uma nova úlcera que não cicatriza e se tornou endurecida.",
+    "question": "Qual o passo mais adequado?",
+    "options": [
+      "Atribuir ao diagnóstico anterior e manter o mesmo acompanhamento",
+      "Orientar avaliação especializada para considerar biópsia e excluir outras causas",
+      "Concluir que é candidíase sem exame",
+      "Aguardar desaparecer antes de examinar novamente"
+    ],
+    "answer": 1,
+    "explanation": "Uma lesão persistente ou endurecida não deve ser automaticamente atribuída a uma doença mucosa prévia; cabe investigação dirigida.",
+    "reference": {
+      "title": "European Dermatology Forum e EADV — diretriz de líquen plano",
+      "url": "https://doi.org/10.1111/jdv.16464"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "liquen-plano-cutaneo-e-oral-reconhecimento:f001",
+      "question": "Como são as estrias de Wickham?",
+      "answer": "Linhas esbranquiçadas finas e reticuladas sobre lesões típicas, visíveis na pele ou na mucosa."
+    },
+    {
+      "id": "liquen-plano-cutaneo-e-oral-reconhecimento:f002",
+      "question": "O que deve motivar avaliação de uma nova lesão oral?",
+      "answer": "Persistência, endurecimento, ulceração ou mudança em relação ao padrão usual, sobretudo se não responder ao cuidado inicial."
+    }
+  ],
+  "questions": [
+    {
+      "id": "liquen-plano-cutaneo-e-oral-reconhecimento:q001",
+      "stem": "Uma mulher de 47 anos relata prurido nos dois punhos. Ao exame tem pápulas achatadas, arroxeadas e poligonais com finas linhas claras na superfície. Na mucosa jugal observam-se estrias brancas em rede, sem lesão endurecida ou ulceração.\n\nQual hipótese melhor integra os achados?",
+      "options": [
+        "Líquen plano",
+        "Urticária aguda",
+        "Dermatofitose única dos punhos",
+        "Impetigo bolhoso"
+      ],
+      "answer": 0,
+      "explanation": "Pápulas poligonais violáceas com estrias claras e padrão reticulado na mucosa oral formam um conjunto bastante sugestivo de líquen plano.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Uma mulher de 47 anos relata prurido nos dois punhos. Ao exame tem pápulas achatadas, arroxeadas e poligonais com finas linhas claras na superfície. Na mucosa jugal observam-se estrias brancas em rede, sem lesão endurecida ou ulceração.\n\nQual hipótese melhor integra os achados?",
+        "options": [
+          "Líquen plano",
+          "Urticária aguda",
+          "Dermatofitose única dos punhos",
+          "Impetigo bolhoso"
+        ],
+        "answer": 0,
+        "why": [
+          "Pápulas poligonais violáceas com estrias claras e padrão reticulado na mucosa oral formam um conjunto bastante sugestivo de líquen plano.",
+          "Urticária causa lesões elevadas e fugazes; esse padrão não explica pápulas achatadas persistentes associadas a estrias reticuladas na mucosa.",
+          "Dermatofitose pode causar lesões anulares descamativas, mas uma micose cutânea localizada não explica bem as estrias orais junto da morfologia descrita.",
+          "Impetigo bolhoso costuma produzir bolhas flácidas e erosões, que não correspondem às pápulas pruriginosas poligonais nem ao desenho reticulado oral."
+        ],
+        "key": "Observe pele e mucosa em conjunto e vigie mudanças que não se encaixem no padrão.",
+        "ref": "European Dermatology Forum e EADV — diretriz de líquen plano",
+        "url": "https://doi.org/10.1111/jdv.16464",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese própria com leitura textual dirigida do acervo e confronto com referências oficiais. Nenhum enunciado ou imagem do acervo foi importado.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "European Dermatology Forum e EADV — diretriz de líquen plano",
+        "url": "https://doi.org/10.1111/jdv.16464",
+        "scope": "Manifestações cutâneas e mucosas, diagnóstico diferencial e avaliação de lesões persistentes."
+      },
+      {
+        "title": "Diretriz francesa de manejo não farmacológico do líquen plano oral",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/34238586/",
+        "scope": "Avaliação de lesões orais erosivas, biópsia conforme apresentação e acompanhamento."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Livro Estratégico — Dermatoses Papuloescamosas",
+        "url": "https://drive.google.com/file/d/1vTLfr_noAjgSTORyMB2Xjab7AMEoZDnH/view",
+        "scope": "Leitura dirigida da seção 4, sobre lesões cutâneas e mucosas. Documento já registrado para outro recorte. Arquivo no grupo “7. Dermatoses Papuloescamosas” da coleção “Dermatologia- Extensivo”; não equivale à leitura integral da pasta.",
+        "driveFileId": "1vTLfr_noAjgSTORyMB2Xjab7AMEoZDnH",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}

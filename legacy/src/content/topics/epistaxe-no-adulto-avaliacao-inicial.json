@@ -1,0 +1,135 @@
+{
+  "schemaVersion": 1,
+  "id": "epistaxe-no-adulto-avaliacao-inicial",
+  "legacyIndex": null,
+  "area": "Urgência e Emergência",
+  "specialty": "Otorrinolaringologia",
+  "title": "Epistaxe no adulto: avaliação inicial e encaminhamento",
+  "subtitle": "Compressão correta, gravidade e investigação de recorrência",
+  "summary": [
+    [
+      "Classifique a gravidade antes de buscar a origem",
+      "Identifique sinais de instabilidade, perda persistente e comprometimento respiratório. Em sangramento volumoso com dificuldade de manejar secreções, prioridade é suporte urgente da via aérea e circulação. Registre anticoagulantes, antiagregantes, história de sangramento e intervenções nasais recentes."
+    ],
+    [
+      "Compressão contínua é a primeira medida no quadro estável",
+      "Oriente sentar e inclinar levemente para a frente. Comprima firmemente a parte macia do nariz, abaixo dos ossos nasais, sem soltar repetidamente para conferir. A diretriz recomenda pelo menos cinco minutos contínuos; se não controlar, reavalie gravidade e acione o fluxo de tratamento apropriado. Não incline a cabeça para trás."
+    ],
+    [
+      "Investigue persistência e recorrência",
+      "Quem tem sangramento recorrente unilateral ou recorrência apesar de tamponamento ou cauterização deve ter o local avaliado, inclusive por endoscopia nasal quando indicada. Na ausência de sangramento com risco de vida, priorize medidas locais antes de suspender ou reverter anticoagulantes por conta da epistaxe; decisões dependem da gravidade e da indicação do medicamento."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Classifique a gravidade antes de buscar a origem",
+      "html": "<p>Identifique sinais de instabilidade, perda persistente e comprometimento respiratório. Em sangramento volumoso com dificuldade de manejar secreções, prioridade é suporte urgente da via aérea e circulação. Registre anticoagulantes, antiagregantes, história de sangramento e intervenções nasais recentes.</p>"
+    },
+    {
+      "title": "Compressão contínua é a primeira medida no quadro estável",
+      "html": "<p>Oriente sentar e inclinar levemente para a frente. Comprima firmemente a parte macia do nariz, abaixo dos ossos nasais, sem soltar repetidamente para conferir. A diretriz recomenda pelo menos cinco minutos contínuos; se não controlar, reavalie gravidade e acione o fluxo de tratamento apropriado. Não incline a cabeça para trás.</p>"
+    },
+    {
+      "title": "Investigue persistência e recorrência",
+      "html": "<p>Quem tem sangramento recorrente unilateral ou recorrência apesar de tamponamento ou cauterização deve ter o local avaliado, inclusive por endoscopia nasal quando indicada. Na ausência de sangramento com risco de vida, priorize medidas locais antes de suspender ou reverter anticoagulantes por conta da epistaxe; decisões dependem da gravidade e da indicação do medicamento.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "AAO-HNSF — diretriz clínica sobre epistaxe",
+      "url": "https://www.entnet.org/quality-practice/quality-products/clinical-practice-guidelines/nosebleed-epistaxis/"
+    },
+    {
+      "title": "AAO-HNSF — resumo executivo sobre epistaxe",
+      "url": "https://doi.org/10.1177/0194599819889955"
+    }
+  ],
+  "case": {
+    "title": "Compressão no local errado",
+    "presentation": "Pessoa estável com epistaxe pressiona a parte óssea do nariz, soltando a cada poucos segundos.",
+    "question": "Como orientar a medida inicial?",
+    "options": [
+      "Continuar apertando o osso e inclinar a cabeça para trás",
+      "Comprimir a parte macia continuamente, sentada e inclinada para a frente",
+      "Deitar completamente e engolir o sangue",
+      "Evitar compressão em qualquer caso"
+    ],
+    "answer": 1,
+    "explanation": "Comprimir a parte macia continuamente pode reduzir o sangramento; inclinar para frente diminui o sangue que escorre para a garganta.",
+    "reference": {
+      "title": "AAO-HNSF — diretriz clínica sobre epistaxe",
+      "url": "https://www.entnet.org/quality-practice/quality-products/clinical-practice-guidelines/nosebleed-epistaxis/"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "epistaxe-no-adulto-avaliacao-inicial:f001",
+      "question": "Onde fazer a compressão inicial?",
+      "answer": "Na parte macia do nariz, abaixo do dorso ósseo, com pressão firme e contínua."
+    },
+    {
+      "id": "epistaxe-no-adulto-avaliacao-inicial:f002",
+      "question": "Que recorrência chama atenção para investigação do local?",
+      "answer": "Epistaxe unilateral recorrente ou episódios que retornam apesar de tratamento local, como tamponamento ou cauterização."
+    }
+  ],
+  "questions": [
+    {
+      "id": "epistaxe-no-adulto-avaliacao-inicial:q001",
+      "stem": "Uma mulher de 56 anos relata quatro episódios de sangramento apenas pela narina esquerda no último mês, inclusive um após cauterização prévia. Hoje não sangra, está hemodinamicamente estável e não apresenta sinais de obstrução respiratória no exame inicial.\n\nQual é a conduta mais apropriada?",
+      "options": [
+        "Orientar somente repouso, sem avaliar a recorrência",
+        "Repetir cauterização às cegas sem identificar a origem",
+        "Encaminhar para avaliação otorrinolaringológica com exame endoscópico quando indicado",
+        "Considerar a causa irrelevante porque o episódio de hoje cessou"
+      ],
+      "answer": 2,
+      "explanation": "A recorrência unilateral e a falha de medida anterior justificam avaliação dirigida, com endoscopia nasal para localizar a origem quando indicada.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Uma mulher de 56 anos relata quatro episódios de sangramento apenas pela narina esquerda no último mês, inclusive um após cauterização prévia. Hoje não sangra, está hemodinamicamente estável e não apresenta sinais de obstrução respiratória no exame inicial.\n\nQual é a conduta mais apropriada?",
+        "options": [
+          "Orientar somente repouso, sem avaliar a recorrência",
+          "Repetir cauterização às cegas sem identificar a origem",
+          "Encaminhar para avaliação otorrinolaringológica com exame endoscópico quando indicado",
+          "Considerar a causa irrelevante porque o episódio de hoje cessou"
+        ],
+        "answer": 2,
+        "why": [
+          "Orientações gerais podem ajudar, mas recorrência unilateral após tratamento local requer investigar o sítio do sangramento e sua causa, mesmo fora da crise.",
+          "Cauterizar sem localizar adequadamente a fonte pode não tratar a causa e não substitui o exame de um sangramento unilateral recorrente.",
+          "A recorrência unilateral e a falha de medida anterior justificam avaliação dirigida, com endoscopia nasal para localizar a origem quando indicada.",
+          "A ausência de sangramento naquele momento reduz a urgência imediata, mas não elimina a necessidade de investigação dos episódios repetidos e unilaterais."
+        ],
+        "key": "Controle o episódio agudo e investigue o padrão recorrente, particularmente se for sempre do mesmo lado.",
+        "ref": "AAO-HNSF — diretriz clínica sobre epistaxe",
+        "url": "https://www.entnet.org/quality-practice/quality-products/clinical-practice-guidelines/nosebleed-epistaxis/",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Nenhum grupo temático dedicado à epistaxe identificado nesta coleção; sem leitura atribuída.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": false,
+    "externalReview": [
+      {
+        "title": "AAO-HNSF — diretriz clínica sobre epistaxe",
+        "url": "https://www.entnet.org/quality-practice/quality-products/clinical-practice-guidelines/nosebleed-epistaxis/",
+        "scope": "Avaliação de urgência, compressão nasal e encaminhamento de recorrência."
+      },
+      {
+        "title": "AAO-HNSF — resumo executivo sobre epistaxe",
+        "url": "https://doi.org/10.1177/0194599819889955",
+        "scope": "Indicação de avaliação endoscópica e prioridades quando há anticoagulação."
+      }
+    ],
+    "sourceCoverage": []
+  }
+}
