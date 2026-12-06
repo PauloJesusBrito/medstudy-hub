@@ -1,0 +1,138 @@
+{
+  "schemaVersion": 1,
+  "id": "doenca-de-parkinson-e-parkinsonismo",
+  "legacyIndex": null,
+  "area": "Clínica Médica",
+  "specialty": "Neurologia",
+  "title": "Doença de Parkinson e parkinsonismo",
+  "subtitle": "Reconhecimento motor e sinais que sugerem causas alternativas",
+  "summary": [
+    [
+      "Bradicinesia é mais do que lentidão",
+      "Observe repetição de movimentos: lentificação e queda de amplitude ou velocidade ajudam a reconhecer bradicinesia. Na síndrome parkinsoniana, ela se associa a rigidez ou tremor de repouso; tremor de ação isolado não basta. Assimetria, progressão e resposta ao tratamento podem apoiar doença de Parkinson."
+    ],
+    [
+      "Procure sinais que mudam a hipótese",
+      "Revise bloqueadores dopaminérgicos e antecedentes vasculares. Quedas precoces recorrentes, alterações oculomotoras, disautonomia grave inicial ou progressão rápida merecem avaliação para outras síndromes. Nenhum sinal sozinho confirma etiologia; neuroimagem é escolhida conforme diferencial."
+    ],
+    [
+      "Avalie impacto funcional e sintomas não motores",
+      "Sono, constipação, alterações de humor, cognição e disfagia podem reduzir qualidade de vida. Organize equipe e atividades seguras. A escolha farmacológica, incluindo levodopa conforme o caso, considera incapacidade, risco de efeitos adversos e plano de seguimento."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Bradicinesia é mais do que lentidão",
+      "html": "<p>Observe repetição de movimentos: lentificação e queda de amplitude ou velocidade ajudam a reconhecer bradicinesia. Na síndrome parkinsoniana, ela se associa a rigidez ou tremor de repouso; tremor de ação isolado não basta. Assimetria, progressão e resposta ao tratamento podem apoiar doença de Parkinson.</p>"
+    },
+    {
+      "title": "Procure sinais que mudam a hipótese",
+      "html": "<p>Revise bloqueadores dopaminérgicos e antecedentes vasculares. Quedas precoces recorrentes, alterações oculomotoras, disautonomia grave inicial ou progressão rápida merecem avaliação para outras síndromes. Nenhum sinal sozinho confirma etiologia; neuroimagem é escolhida conforme diferencial.</p>"
+    },
+    {
+      "title": "Avalie impacto funcional e sintomas não motores",
+      "html": "<p>Sono, constipação, alterações de humor, cognição e disfagia podem reduzir qualidade de vida. Organize equipe e atividades seguras. A escolha farmacológica, incluindo levodopa conforme o caso, considera incapacidade, risco de efeitos adversos e plano de seguimento.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "Ministério da Saúde — PCDT da Doença de Parkinson",
+      "url": "https://www.gov.br/saude/pt-br/assuntos/pcdt/d/doenca-de-parkinson/view"
+    },
+    {
+      "title": "Estratégia MED — Distúrbios do Movimento, resumo",
+      "url": "https://drive.google.com/file/d/1EFiF4RVgmoBXwAeeyZwkkAZw_AJ3Wf8b/view"
+    }
+  ],
+  "case": {
+    "title": "Tremor sem lentificação",
+    "presentation": "Pessoa tem tremor bilateral ao usar talheres, sem rigidez ou redução de amplitude em movimentos repetidos.",
+    "question": "O que os achados permitem concluir?",
+    "options": [
+      "Tremor isolado não confirma parkinsonismo",
+      "Parkinson confirmado",
+      "Tremor de repouso obrigatório na história",
+      "Levodopa obrigatória sem avaliação"
+    ],
+    "answer": 0,
+    "explanation": "O padrão de ação sem bradicinesia requer investigação do tremor, não rotulagem automática de Parkinson.",
+    "reference": {
+      "title": "Ministério da Saúde — PCDT da Doença de Parkinson",
+      "url": "https://www.gov.br/saude/pt-br/assuntos/pcdt/d/doenca-de-parkinson/view"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "doenca-de-parkinson-e-parkinsonismo:f001",
+      "question": "Qual sinal é indispensável no reconhecimento clínico da síndrome parkinsoniana?",
+      "answer": "Bradicinesia, acompanhada de rigidez ou tremor de repouso conforme os critérios clínicos."
+    },
+    {
+      "id": "doenca-de-parkinson-e-parkinsonismo:f002",
+      "question": "Quais achados iniciais sugerem um parkinsonismo atípico?",
+      "answer": "Quedas precoces, disautonomia grave, alteração oculomotora ou progressão muito rápida."
+    }
+  ],
+  "questions": [
+    {
+      "id": "doenca-de-parkinson-e-parkinsonismo:q001",
+      "stem": "Uma mulher de 67 anos é avaliada por tremor unilateral em repouso e dificuldade para abotoar a camisa. Ao bater o polegar no indicador de forma repetida, os movimentos tornam-se lentos e progressivamente menores. Há rigidez no mesmo lado, sem uso recente de bloqueadores dopaminérgicos.\n\nQue conjunto sustenta o reconhecimento de parkinsonismo?",
+      "options": [
+        "Tremor isolado ao escrever",
+        "Bradicinesia com rigidez e tremor de repouso",
+        "Rigidez sem qualquer alteração dos movimentos",
+        "Idade avançada sem necessidade de exame motor"
+      ],
+      "answer": 1,
+      "explanation": "A redução progressiva dos movimentos repetitivos caracteriza bradicinesia, e sua combinação com rigidez ou tremor de repouso sustenta a síndrome.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Uma mulher de 67 anos é avaliada por tremor unilateral em repouso e dificuldade para abotoar a camisa. Ao bater o polegar no indicador de forma repetida, os movimentos tornam-se lentos e progressivamente menores. Há rigidez no mesmo lado, sem uso recente de bloqueadores dopaminérgicos.\n\nQue conjunto sustenta o reconhecimento de parkinsonismo?",
+        "options": [
+          "Tremor isolado ao escrever",
+          "Bradicinesia com rigidez e tremor de repouso",
+          "Rigidez sem qualquer alteração dos movimentos",
+          "Idade avançada sem necessidade de exame motor"
+        ],
+        "answer": 1,
+        "why": [
+          "Tremor ao escrever pode ter vários mecanismos e, isoladamente, não estabelece a presença dos sinais motores que definem parkinsonismo clínico.",
+          "A redução progressiva dos movimentos repetitivos caracteriza bradicinesia, e sua combinação com rigidez ou tremor de repouso sustenta a síndrome.",
+          "Mesmo quando presente, rigidez isolada não basta para estabelecer parkinsonismo sem demonstrar bradicinesia no contexto de uma avaliação motora dirigida.",
+          "Idade aumenta a probabilidade de alguns diagnósticos, mas não substitui o exame necessário para demonstrar e classificar os sinais motores."
+        ],
+        "key": "Primeiro identifique a síndrome motora, depois investigue a causa.",
+        "ref": "Ministério da Saúde — PCDT da Doença de Parkinson",
+        "url": "https://www.gov.br/saude/pt-br/assuntos/pcdt/d/doenca-de-parkinson/view",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese própria com leitura textual dirigida do acervo e confronto com referências oficiais. Nenhum enunciado ou imagem do acervo foi importado.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "Ministério da Saúde — PCDT da Doença de Parkinson",
+        "url": "https://www.gov.br/saude/pt-br/assuntos/pcdt/d/doenca-de-parkinson/view",
+        "scope": "Diagnóstico clínico, diferenciais e tratamento no SUS."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Estratégia MED — Distúrbios do Movimento, resumo",
+        "url": "https://drive.google.com/file/d/1EFiF4RVgmoBXwAeeyZwkkAZw_AJ3Wf8b/view",
+        "scope": "Leitura dirigida da semiologia motora, diferenciação de tremores e síndrome parkinsoniana. Arquivo no grupo “8. Distúrbios do Movimento” da coleção “Neurologia-Extensivo”; não equivale à leitura integral da pasta.",
+        "driveFileId": "1EFiF4RVgmoBXwAeeyZwkkAZw_AJ3Wf8b",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}
