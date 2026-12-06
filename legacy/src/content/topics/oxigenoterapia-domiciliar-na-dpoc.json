@@ -1,0 +1,147 @@
+{
+  "schemaVersion": 1,
+  "id": "oxigenoterapia-domiciliar-na-dpoc",
+  "legacyIndex": null,
+  "area": "Clínica Médica",
+  "specialty": "Pneumologia",
+  "title": "Oxigenoterapia domiciliar na DPOC",
+  "subtitle": "Hipoxemia estável, confirmação e seguimento",
+  "summary": [
+    [
+      "Oxigênio prolongado não é tratamento de toda dispneia",
+      "A indicação depende de hipoxemia documentada, geralmente em condição estável, interpretada com a clínica e o protocolo. DPOC por si só ou intensidade subjetiva da falta de ar não substituem a avaliação da oxigenação."
+    ],
+    [
+      "Após uma exacerbação, o quadro pode mudar",
+      "Hipoxemia durante a piora aguda ou na alta pode melhorar com recuperação. Se foi necessário oxigênio temporário, organize reavaliação da necessidade após estabilização conforme o plano da equipe. Não prescreva uso permanente apenas com base na pior medida aguda."
+    ],
+    [
+      "Orientação e segurança integram o cuidado",
+      "Quando houver indicação, documente objetivos e combine treinamento para equipamento, prevenção de incêndio e seguimento. Reavalie exposição a tabaco e outras fontes de ignição. Sintomas agudos importantes exigem avaliação sem depender de ajuste doméstico."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Oxigênio prolongado não é tratamento de toda dispneia",
+      "html": "<p>A indicação depende de hipoxemia documentada, geralmente em condição estável, interpretada com a clínica e o protocolo. DPOC por si só ou intensidade subjetiva da falta de ar não substituem a avaliação da oxigenação.</p>"
+    },
+    {
+      "title": "Após uma exacerbação, o quadro pode mudar",
+      "html": "<p>Hipoxemia durante a piora aguda ou na alta pode melhorar com recuperação. Se foi necessário oxigênio temporário, organize reavaliação da necessidade após estabilização conforme o plano da equipe. Não prescreva uso permanente apenas com base na pior medida aguda.</p>"
+    },
+    {
+      "title": "Orientação e segurança integram o cuidado",
+      "html": "<p>Quando houver indicação, documente objetivos e combine treinamento para equipamento, prevenção de incêndio e seguimento. Reavalie exposição a tabaco e outras fontes de ignição. Sintomas agudos importantes exigem avaliação sem depender de ajuste doméstico.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "American Thoracic Society — Home Oxygen Therapy for Adults with Chronic Lung Disease",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7667898/"
+    },
+    {
+      "title": "Ministério da Saúde — Linha de cuidado da DPOC: planejamento terapêutico",
+      "url": "https://linhasdecuidado.saude.gov.br/portal/doenca-pulmonar-obstrutiva-cronica/atencao-especializada/planejamento-terapeutico/"
+    },
+    {
+      "title": "Estratégia MED — DPOC, livro digital",
+      "url": "https://drive.google.com/file/d/1pjjLPcbuH66m6S5YHSGgURsxaq8wRiu_/view"
+    }
+  ],
+  "case": {
+    "title": "Oxigênio na alta, recuperação em curso",
+    "presentation": "Pessoa recebeu oxigênio após exacerbação e volta mais estável em seguimento.",
+    "question": "Qual ação é importante?",
+    "options": [
+      "Reavaliar a necessidade conforme a oxigenação após estabilização",
+      "Afirmar que o uso é definitivo pela prescrição inicial",
+      "Suspender sem avaliação individual",
+      "Prescrever uso para todos os pacientes com dispneia"
+    ],
+    "answer": 0,
+    "explanation": "A necessidade pode se modificar após a recuperação do quadro agudo.",
+    "reference": {
+      "title": "American Thoracic Society — Home Oxygen Therapy for Adults with Chronic Lung Disease",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7667898/"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "oxigenoterapia-domiciliar-na-dpoc:f001",
+      "question": "Dispneia intensa isolada define indicação de oxigênio domiciliar prolongado?",
+      "answer": "Não. A indicação depende de oxigenação documentada, estabilidade e contexto."
+    },
+    {
+      "id": "oxigenoterapia-domiciliar-na-dpoc:f002",
+      "question": "Que tema de segurança deve ser discutido?",
+      "answer": "Uso correto do equipamento e prevenção de incêndio, incluindo evitar fontes de ignição."
+    }
+  ],
+  "questions": [
+    {
+      "id": "oxigenoterapia-domiciliar-na-dpoc:q001",
+      "stem": "Uma mulher com DPOC recebeu oxigênio temporário na alta de uma internação por exacerbação. No primeiro retorno está clinicamente melhor, sem sinais agudos, e pergunta se terá de manter o equipamento definitivamente. A equipe ainda não reavaliou sua oxigenação em condição estável.\n\nQual é a orientação mais apropriada?",
+      "options": [
+        "Programar reavaliação da oxigenação após estabilização antes de definir necessidade prolongada",
+        "Declarar que o uso será permanente porque foi necessário durante a internação",
+        "Suspender o oxigênio imediatamente só porque a dispneia melhorou",
+        "Definir a prescrição exclusivamente pela intensidade de falta de ar relatada"
+      ],
+      "answer": 0,
+      "explanation": "A hipoxemia pode melhorar após a exacerbação, por isso reavaliar a condição estável ajuda a indicar ou retirar oxigênio com segurança.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Uma mulher com DPOC recebeu oxigênio temporário na alta de uma internação por exacerbação. No primeiro retorno está clinicamente melhor, sem sinais agudos, e pergunta se terá de manter o equipamento definitivamente. A equipe ainda não reavaliou sua oxigenação em condição estável.\n\nQual é a orientação mais apropriada?",
+        "options": [
+          "Programar reavaliação da oxigenação após estabilização antes de definir necessidade prolongada",
+          "Declarar que o uso será permanente porque foi necessário durante a internação",
+          "Suspender o oxigênio imediatamente só porque a dispneia melhorou",
+          "Definir a prescrição exclusivamente pela intensidade de falta de ar relatada"
+        ],
+        "answer": 0,
+        "why": [
+          "A hipoxemia pode melhorar após a exacerbação, por isso reavaliar a condição estável ajuda a indicar ou retirar oxigênio com segurança.",
+          "Necessidade na internação não prova que a hipoxemia permanecerá grave quando o quadro agudo estiver resolvido e o tratamento estiver estabilizado.",
+          "Melhora subjetiva não basta para confirmar oxigenação adequada; retirada ou ajuste precisam ser guiados pela avaliação e pelo plano da equipe.",
+          "Dispneia e hipoxemia não são equivalentes, e uma decisão segura integra medida objetiva, evolução recente e contexto clínico individual."
+        ],
+        "key": "Necessidade de oxigênio após exacerbação deve ser reavaliada fora da fase aguda.",
+        "ref": "American Thoracic Society — Home Oxygen Therapy for Adults with Chronic Lung Disease",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7667898/",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese própria com leitura textual dirigida do acervo e confronto com referências oficiais. Nenhum enunciado ou imagem do acervo foi importado.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "American Thoracic Society — Home Oxygen Therapy for Adults with Chronic Lung Disease",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7667898/",
+        "scope": "Avaliação de hipoxemia crônica, indicação seletiva e reavaliação."
+      },
+      {
+        "title": "Ministério da Saúde — Linha de cuidado da DPOC: planejamento terapêutico",
+        "url": "https://linhasdecuidado.saude.gov.br/portal/doenca-pulmonar-obstrutiva-cronica/atencao-especializada/planejamento-terapeutico/",
+        "scope": "Avaliação da necessidade de oxigenoterapia e encaminhamento na rede."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Estratégia MED — DPOC, livro digital",
+        "url": "https://drive.google.com/file/d/1pjjLPcbuH66m6S5YHSGgURsxaq8wRiu_/view",
+        "scope": "Leitura dirigida à seção de oxigenoterapia domiciliar prolongada, confrontada com diretrizes. Arquivo no grupo “2. DPOC” da coleção “Pneumologia-extensivo”; não equivale à leitura integral da pasta.",
+        "driveFileId": "1pjjLPcbuH66m6S5YHSGgURsxaq8wRiu_",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}

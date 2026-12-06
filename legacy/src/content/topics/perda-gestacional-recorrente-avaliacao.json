@@ -1,0 +1,138 @@
+{
+  "schemaVersion": 1,
+  "id": "perda-gestacional-recorrente-avaliacao",
+  "legacyIndex": null,
+  "area": "Ginecologia e Obstetrícia",
+  "specialty": "Obstetrícia",
+  "title": "Perda gestacional recorrente: avaliação inicial",
+  "subtitle": "Acolhimento, caracterização da história e investigação dirigida",
+  "summary": [
+    [
+      "A história precisa ser reconstruída com acolhimento",
+      "Caracterize cada gestação e idade gestacional da perda, exames disponíveis, antecedentes pessoais e familiares. Definições variam; a ESHRE admite considerar perda recorrente após duas perdas. A avaliação deve respeitar contexto e preferências e não presumir culpa da pessoa."
+    ],
+    [
+      "Escolha investigação de acordo com o histórico",
+      "Conforme o quadro, considere anatomia uterina, fatores endócrinos e avaliação para síndrome antifosfolípide. Exames genéticos precisam de indicação contextual e aconselhamento. Não inicie anticoagulante ou outro tratamento empírico para todas as pessoas sem caracterizar a causa."
+    ],
+    [
+      "Organize o seguimento, mesmo sem causa definida",
+      "Explique o que é possível concluir, comorbidades relevantes e como buscar cuidado em nova gestação. Oferta de apoio emocional e acompanhamento especializado pode ser importante. Separe avaliação longitudinal de um episódio atual com sangramento intenso, dor relevante ou instabilidade, que demanda avaliação imediata."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "A história precisa ser reconstruída com acolhimento",
+      "html": "<p>Caracterize cada gestação e idade gestacional da perda, exames disponíveis, antecedentes pessoais e familiares. Definições variam; a ESHRE admite considerar perda recorrente após duas perdas. A avaliação deve respeitar contexto e preferências e não presumir culpa da pessoa.</p>"
+    },
+    {
+      "title": "Escolha investigação de acordo com o histórico",
+      "html": "<p>Conforme o quadro, considere anatomia uterina, fatores endócrinos e avaliação para síndrome antifosfolípide. Exames genéticos precisam de indicação contextual e aconselhamento. Não inicie anticoagulante ou outro tratamento empírico para todas as pessoas sem caracterizar a causa.</p>"
+    },
+    {
+      "title": "Organize o seguimento, mesmo sem causa definida",
+      "html": "<p>Explique o que é possível concluir, comorbidades relevantes e como buscar cuidado em nova gestação. Oferta de apoio emocional e acompanhamento especializado pode ser importante. Separe avaliação longitudinal de um episódio atual com sangramento intenso, dor relevante ou instabilidade, que demanda avaliação imediata.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "European Society of Human Reproduction and Embryology — Recurrent Pregnancy Loss Guideline",
+      "url": "https://www.eshre.eu/guidelines-and-legal/guidelines/recurrent-pregnancy-loss"
+    },
+    {
+      "title": "Estratégia MED — Abortamento de Repetição e Insuficiência Istmocervical, livro digital",
+      "url": "https://drive.google.com/file/d/1TLfHqMKVXUW9FfXjcGdDlJYqvIi2ymmF/view"
+    }
+  ],
+  "case": {
+    "title": "Duas perdas e pedido de orientação",
+    "presentation": "Após duas perdas confirmadas, uma pessoa procura cuidado sem sangramento ou sintomas agudos atualmente.",
+    "question": "Qual resposta é adequada?",
+    "options": [
+      "Oferecer acolhimento e avaliação dirigida sem exigir automaticamente uma terceira perda",
+      "Prescrever anticoagulante para todos com duas perdas",
+      "Garantir uma causa genética",
+      "Recusar qualquer avaliação porque não há sintomas atuais"
+    ],
+    "answer": 0,
+    "explanation": "A diretriz permite considerar investigação individualizada a partir de duas perdas.",
+    "reference": {
+      "title": "European Society of Human Reproduction and Embryology — Recurrent Pregnancy Loss Guideline",
+      "url": "https://www.eshre.eu/guidelines-and-legal/guidelines/recurrent-pregnancy-loss"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "perda-gestacional-recorrente-avaliacao:f001",
+      "question": "Toda perda recorrente tem causa demonstrável?",
+      "answer": "Não. Explique incertezas e mantenha apoio e plano mesmo se a investigação não indicar causa."
+    },
+    {
+      "id": "perda-gestacional-recorrente-avaliacao:f002",
+      "question": "Anticoagulação empírica é recomendação para toda perda recorrente?",
+      "answer": "Não. A indicação depende de diagnóstico e contexto clínico."
+    }
+  ],
+  "questions": [
+    {
+      "id": "perda-gestacional-recorrente-avaliacao:q001",
+      "stem": "Uma pessoa de 34 anos relata duas perdas gestacionais documentadas no primeiro trimestre. Não está gestante nem apresenta sintomas agudos na consulta. Ela quer saber se precisa esperar outra perda antes de conversar com a equipe sobre investigação e planejamento reprodutivo.\n\nQual é a abordagem mais apropriada?",
+      "options": [
+        "Acolher, reconstruir a história e considerar avaliação individualizada após duas perdas",
+        "Aguardar obrigatoriamente uma terceira perda antes mesmo de avaliar antecedentes",
+        "Prescrever anticoagulante de rotina em próximas gestações sem indicação específica",
+        "Garantir que encontraremos uma causa única com um painel de exames indiscriminado"
+      ],
+      "answer": 0,
+      "explanation": "A avaliação pode ser considerada após duas perdas na definição da ESHRE, com investigação orientada pela história e suporte à pessoa.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Uma pessoa de 34 anos relata duas perdas gestacionais documentadas no primeiro trimestre. Não está gestante nem apresenta sintomas agudos na consulta. Ela quer saber se precisa esperar outra perda antes de conversar com a equipe sobre investigação e planejamento reprodutivo.\n\nQual é a abordagem mais apropriada?",
+        "options": [
+          "Acolher, reconstruir a história e considerar avaliação individualizada após duas perdas",
+          "Aguardar obrigatoriamente uma terceira perda antes mesmo de avaliar antecedentes",
+          "Prescrever anticoagulante de rotina em próximas gestações sem indicação específica",
+          "Garantir que encontraremos uma causa única com um painel de exames indiscriminado"
+        ],
+        "answer": 0,
+        "why": [
+          "A avaliação pode ser considerada após duas perdas na definição da ESHRE, com investigação orientada pela história e suporte à pessoa.",
+          "A escolha do momento e dos exames depende do quadro; exigir uma terceira perda de forma automática pode atrasar acolhimento e avaliação.",
+          "Anticoagulação tem indicações próprias e não deve ser iniciada de forma universal apenas pela contagem de perdas anteriores em uma pessoa.",
+          "A causa pode permanecer indeterminada após avaliação, e uma promessa de resposta única não é sustentada nem justifica investigação indiscriminada."
+        ],
+        "key": "Acolha a pessoa e individualize o início da investigação, sem regra rígida de contagem.",
+        "ref": "European Society of Human Reproduction and Embryology — Recurrent Pregnancy Loss Guideline",
+        "url": "https://www.eshre.eu/guidelines-and-legal/guidelines/recurrent-pregnancy-loss",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese própria com leitura textual dirigida do acervo e confronto com referências oficiais. Nenhum enunciado ou imagem do acervo foi importado.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "European Society of Human Reproduction and Embryology — Recurrent Pregnancy Loss Guideline",
+        "url": "https://www.eshre.eu/guidelines-and-legal/guidelines/recurrent-pregnancy-loss",
+        "scope": "Definição operacional, avaliação individual e apoio ao casal."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Estratégia MED — Abortamento de Repetição e Insuficiência Istmocervical, livro digital",
+        "url": "https://drive.google.com/file/d/1TLfHqMKVXUW9FfXjcGdDlJYqvIi2ymmF/view",
+        "scope": "Leitura dirigida à definição e à avaliação inicial da perda recorrente; não abrange manejo de insuficiência cervical. Arquivo no grupo “13. Abortamento de Repetição” da coleção “Obstetrícia - Extensivo 25 (1)”; não equivale à leitura integral da pasta.",
+        "driveFileId": "1TLfHqMKVXUW9FfXjcGdDlJYqvIi2ymmF",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}

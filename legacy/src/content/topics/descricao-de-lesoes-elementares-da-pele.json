@@ -1,0 +1,138 @@
+{
+  "schemaVersion": 1,
+  "id": "descricao-de-lesoes-elementares-da-pele",
+  "legacyIndex": null,
+  "area": "Fundamentos e habilidades médicas",
+  "specialty": "Semiologia",
+  "title": "Lesões elementares da pele: como descrever",
+  "subtitle": "Relevo, conteúdo, superfície e distribuição",
+  "summary": [
+    [
+      "Comece descrevendo o que vê e palpa",
+      "Uma mácula é alteração de cor sem relevo palpável. Pápula e placa são lesões elevadas e sólidas que se distinguem por dimensões e configuração conforme a nomenclatura adotada. Registre medida, forma e bordas em vez de depender só de um rótulo."
+    ],
+    [
+      "Descreva conteúdo e alterações de superfície",
+      "Lesões elevadas com líquido claro ou pus recebem descritores diferentes das lesões sólidas. Escama, crosta, erosão ou úlcera acrescentam informação sobre a superfície e profundidade. Observe se a lesão atual pode ter mudado pela evolução ou por escoriação."
+    ],
+    [
+      "Localização e distribuição fazem parte do exame",
+      "Descreva se ocorre isoladamente, em grupos, em distribuição simétrica, em dobras, em áreas expostas ou em mucosa. Combine descrição com sintomas e evolução. Um termo morfológico não é automaticamente um diagnóstico etiológico."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Comece descrevendo o que vê e palpa",
+      "html": "<p>Uma mácula é alteração de cor sem relevo palpável. Pápula e placa são lesões elevadas e sólidas que se distinguem por dimensões e configuração conforme a nomenclatura adotada. Registre medida, forma e bordas em vez de depender só de um rótulo.</p>"
+    },
+    {
+      "title": "Descreva conteúdo e alterações de superfície",
+      "html": "<p>Lesões elevadas com líquido claro ou pus recebem descritores diferentes das lesões sólidas. Escama, crosta, erosão ou úlcera acrescentam informação sobre a superfície e profundidade. Observe se a lesão atual pode ter mudado pela evolução ou por escoriação.</p>"
+    },
+    {
+      "title": "Localização e distribuição fazem parte do exame",
+      "html": "<p>Descreva se ocorre isoladamente, em grupos, em distribuição simétrica, em dobras, em áreas expostas ou em mucosa. Combine descrição com sintomas e evolução. Um termo morfológico não é automaticamente um diagnóstico etiológico.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "International League of Dermatological Societies — Glossário revisado de lesões cutâneas",
+      "url": "https://academic.oup.com/bjd/article/174/6/1351/6617055"
+    },
+    {
+      "title": "Estratégia MED — Histologia, Fisiologia da Pele e Lesões Elementares, livro digital",
+      "url": "https://drive.google.com/file/d/14s9OJBsgyqClp7bPqX_cinA7xUqKl-iF/view"
+    }
+  ],
+  "case": {
+    "title": "Alteração de cor sem relevo",
+    "presentation": "Há área delimitada de cor diferente, sem alteração palpável na superfície da pele.",
+    "question": "Qual termo descreve o achado?",
+    "options": [
+      "Mácula",
+      "Pápula",
+      "Vesícula",
+      "Úlcera"
+    ],
+    "answer": 0,
+    "explanation": "A descrição corresponde a uma alteração de cor plana e não palpável.",
+    "reference": {
+      "title": "International League of Dermatological Societies — Glossário revisado de lesões cutâneas",
+      "url": "https://academic.oup.com/bjd/article/174/6/1351/6617055"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "descricao-de-lesoes-elementares-da-pele:f001",
+      "question": "Uma placa é um diagnóstico etiológico?",
+      "answer": "Não. É um descritor morfológico que precisa ser integrado à história e aos outros achados."
+    },
+    {
+      "id": "descricao-de-lesoes-elementares-da-pele:f002",
+      "question": "O que registrar além do nome elementar?",
+      "answer": "Dimensões, cor, relevo, forma, borda, superfície, localização e distribuição conforme o caso."
+    }
+  ],
+  "questions": [
+    {
+      "id": "descricao-de-lesoes-elementares-da-pele:q001",
+      "stem": "Durante uma consulta, uma estudante observa no antebraço uma lesão delimitada de quatro milímetros, mais escura que a pele adjacente. A área está no mesmo plano da pele, sem relevo palpável, líquido, descamação ou perda de superfície. A estudante quer descrevê-la antes de formular hipóteses.\n\nQual termo morfológico é o mais adequado?",
+      "options": [
+        "Mácula",
+        "Pápula",
+        "Vesícula",
+        "Úlcera"
+      ],
+      "answer": 0,
+      "explanation": "Mácula descreve alteração circunscrita de cor sem elevação palpável, compatível com a observação apresentada e sem presumir uma etiologia particular.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Durante uma consulta, uma estudante observa no antebraço uma lesão delimitada de quatro milímetros, mais escura que a pele adjacente. A área está no mesmo plano da pele, sem relevo palpável, líquido, descamação ou perda de superfície. A estudante quer descrevê-la antes de formular hipóteses.\n\nQual termo morfológico é o mais adequado?",
+        "options": [
+          "Mácula",
+          "Pápula",
+          "Vesícula",
+          "Úlcera"
+        ],
+        "answer": 0,
+        "why": [
+          "Mácula descreve alteração circunscrita de cor sem elevação palpável, compatível com a observação apresentada e sem presumir uma etiologia particular.",
+          "Pápula é lesão sólida elevada; o fato de a área ser pequena não significa que haja elevação ou consistência palpável.",
+          "Vesícula é lesão elevada com conteúdo líquido, que não foi observado; alteração plana de cor não corresponde a esse descritor.",
+          "Úlcera implica perda de tecido em profundidade; neste exame a superfície está íntegra e não há perda cutânea descrita."
+        ],
+        "key": "Registre primeiro cor, relevo e superfície, e só depois formule uma hipótese.",
+        "ref": "International League of Dermatological Societies — Glossário revisado de lesões cutâneas",
+        "url": "https://academic.oup.com/bjd/article/174/6/1351/6617055",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese própria com leitura textual dirigida do acervo e confronto com referências oficiais. Nenhum enunciado ou imagem do acervo foi importado.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "International League of Dermatological Societies — Glossário revisado de lesões cutâneas",
+        "url": "https://academic.oup.com/bjd/article/174/6/1351/6617055",
+        "scope": "Nomenclatura padronizada para descrever lesões cutâneas."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Estratégia MED — Histologia, Fisiologia da Pele e Lesões Elementares, livro digital",
+        "url": "https://drive.google.com/file/d/14s9OJBsgyqClp7bPqX_cinA7xUqKl-iF/view",
+        "scope": "Leitura dirigida à diferenciação de lesões elementares e à descrição de erupções, sem importar imagens. Arquivo no grupo “01. Histologia e Fisiologia da Pele e Lesões Elementares” da coleção “Dermatologia- Extensivo”; não equivale à leitura integral da pasta.",
+        "driveFileId": "14s9OJBsgyqClp7bPqX_cinA7xUqKl-iF",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}

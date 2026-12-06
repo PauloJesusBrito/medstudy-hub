@@ -1,0 +1,138 @@
+{
+  "schemaVersion": 1,
+  "id": "tdah-na-infancia-avaliacao",
+  "legacyIndex": null,
+  "area": "Pediatria",
+  "specialty": "Saúde Mental Infantil",
+  "title": "TDAH na infância: avaliação inicial",
+  "subtitle": "Prejuízo funcional, múltiplos contextos e diagnóstico diferencial",
+  "summary": [
+    [
+      "Comportamento deve ser interpretado no desenvolvimento",
+      "Desatenção, hiperatividade ou impulsividade podem ocorrer sem transtorno. Avalie início, duração, frequência, adequação para a idade e prejuízo no aprendizado, relações e rotina. Não conclua por uma observação breve na consulta."
+    ],
+    [
+      "Procure informações de ambientes diferentes",
+      "História com criança, família e escola ajuda a identificar se os sintomas são persistentes e aparecem em mais de um contexto. Escalas podem apoiar a entrevista, mas não substituem avaliação ou demonstração de prejuízo. Desacordo entre observadores merece ser explorado."
+    ],
+    [
+      "Considere alternativas e comorbidades",
+      "Sono inadequado, dificuldades de aprendizagem, sofrimento emocional, perda auditiva ou situações ambientais podem parecer desatenção. A avaliação busca contextualizar o quadro e combinar estratégias com família e escola, antes de decisões específicas de tratamento."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Comportamento deve ser interpretado no desenvolvimento",
+      "html": "<p>Desatenção, hiperatividade ou impulsividade podem ocorrer sem transtorno. Avalie início, duração, frequência, adequação para a idade e prejuízo no aprendizado, relações e rotina. Não conclua por uma observação breve na consulta.</p>"
+    },
+    {
+      "title": "Procure informações de ambientes diferentes",
+      "html": "<p>História com criança, família e escola ajuda a identificar se os sintomas são persistentes e aparecem em mais de um contexto. Escalas podem apoiar a entrevista, mas não substituem avaliação ou demonstração de prejuízo. Desacordo entre observadores merece ser explorado.</p>"
+    },
+    {
+      "title": "Considere alternativas e comorbidades",
+      "html": "<p>Sono inadequado, dificuldades de aprendizagem, sofrimento emocional, perda auditiva ou situações ambientais podem parecer desatenção. A avaliação busca contextualizar o quadro e combinar estratégias com família e escola, antes de decisões específicas de tratamento.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "Ministério da Saúde — Protocolo Clínico e Diretrizes Terapêuticas do TDAH",
+      "url": "https://www.gov.br/saude/pt-br/assuntos/pcdt/t/transtorno-do-deficit-de-atencao-com-hiperatividade-tdah/view"
+    },
+    {
+      "title": "Estratégia MED — Psiquiatria Infantil, livro digital",
+      "url": "https://drive.google.com/file/d/1-aWZDKlUlWzA_peJHJjJO0MTiE0qsFV3/view"
+    }
+  ],
+  "case": {
+    "title": "Desatenção relatada apenas em uma aula",
+    "presentation": "A escola comunica dificuldade durante uma disciplina, mas não há informação confiável de outros ambientes.",
+    "question": "Qual passo inicial faz sentido?",
+    "options": [
+      "Obter história funcional de diferentes contextos e avaliar causas alternativas",
+      "Confirmar TDAH com uma queixa isolada",
+      "Prescrever sem entrevista",
+      "Ignorar todo prejuízo escolar"
+    ],
+    "answer": 0,
+    "explanation": "O diagnóstico exige contexto, persistência e prejuízo, não um relato isolado.",
+    "reference": {
+      "title": "Ministério da Saúde — Protocolo Clínico e Diretrizes Terapêuticas do TDAH",
+      "url": "https://www.gov.br/saude/pt-br/assuntos/pcdt/t/transtorno-do-deficit-de-atencao-com-hiperatividade-tdah/view"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "tdah-na-infancia-avaliacao:f001",
+      "question": "Escala de sintomas confirma TDAH sozinha?",
+      "answer": "Não. É apoio à avaliação clínica e não substitui história e funcionamento em mais de um contexto."
+    },
+    {
+      "id": "tdah-na-infancia-avaliacao:f002",
+      "question": "Quais contextos costumam ser úteis na investigação infantil?",
+      "answer": "Casa, escola e outros ambientes relevantes para a rotina da criança."
+    }
+  ],
+  "questions": [
+    {
+      "id": "tdah-na-infancia-avaliacao:q001",
+      "stem": "Um menino de nove anos é encaminhado porque um professor relata desatenção durante tarefas longas. A família ainda não foi entrevistada, não há relato de outros professores e o sono piorou após mudança recente de rotina. O serviço quer avaliar a possibilidade de TDAH.\n\nQual é o próximo passo mais adequado?",
+      "options": [
+        "Confirmar o diagnóstico apenas pelo relato escolar de um professor",
+        "Reunir informações de casa e escola, avaliar prejuízo e investigar sono e outras hipóteses",
+        "Considerar que qualquer desatenção é normal e não merece seguimento",
+        "Concluir tratamento medicamentoso antes de avaliar se os sintomas são persistentes"
+      ],
+      "answer": 1,
+      "explanation": "Obter informações em múltiplos contextos e examinar sono ou dificuldades associadas permite distinguir sintomas do desenvolvimento, do ambiente e do transtorno.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Um menino de nove anos é encaminhado porque um professor relata desatenção durante tarefas longas. A família ainda não foi entrevistada, não há relato de outros professores e o sono piorou após mudança recente de rotina. O serviço quer avaliar a possibilidade de TDAH.\n\nQual é o próximo passo mais adequado?",
+        "options": [
+          "Confirmar o diagnóstico apenas pelo relato escolar de um professor",
+          "Reunir informações de casa e escola, avaliar prejuízo e investigar sono e outras hipóteses",
+          "Considerar que qualquer desatenção é normal e não merece seguimento",
+          "Concluir tratamento medicamentoso antes de avaliar se os sintomas são persistentes"
+        ],
+        "answer": 1,
+        "why": [
+          "Um relato isolado não demonstra persistência, prejuízo e presença em contextos diferentes; ele deve motivar uma avaliação mais completa do funcionamento.",
+          "Obter informações em múltiplos contextos e examinar sono ou dificuldades associadas permite distinguir sintomas do desenvolvimento, do ambiente e do transtorno.",
+          "A observação atual é incompleta, mas o motivo de encaminhamento merece avaliação, especialmente se houver prejuízo escolar ou sofrimento da criança.",
+          "Decidir o tratamento antes de esclarecer o diagnóstico e suas alternativas corre o risco de tratar como TDAH uma dificuldade de outra origem."
+        ],
+        "key": "Avalie desenvolvimento, prejuízo e contextos diferentes antes de rotular a desatenção.",
+        "ref": "Ministério da Saúde — Protocolo Clínico e Diretrizes Terapêuticas do TDAH",
+        "url": "https://www.gov.br/saude/pt-br/assuntos/pcdt/t/transtorno-do-deficit-de-atencao-com-hiperatividade-tdah/view",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese própria com leitura textual dirigida do acervo e confronto com referências oficiais. Nenhum enunciado ou imagem do acervo foi importado.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "Ministério da Saúde — Protocolo Clínico e Diretrizes Terapêuticas do TDAH",
+        "url": "https://www.gov.br/saude/pt-br/assuntos/pcdt/t/transtorno-do-deficit-de-atencao-com-hiperatividade-tdah/view",
+        "scope": "Avaliação clínica, prejuízo e investigação em múltiplos ambientes."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Estratégia MED — Psiquiatria Infantil, livro digital",
+        "url": "https://drive.google.com/file/d/1-aWZDKlUlWzA_peJHJjJO0MTiE0qsFV3/view",
+        "scope": "Leitura dirigida aos critérios e à avaliação inicial de TDAH na infância. Arquivo no grupo “06. Psiquiatria Infantil” da coleção “Psiquiatria - Extensivo”; não equivale à leitura integral da pasta.",
+        "driveFileId": "1-aWZDKlUlWzA_peJHJjJO0MTiE0qsFV3",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}

@@ -1,5 +1,5 @@
-Warning: truncated output (original token count: 19169)
-Total output lines: 352
+Warning: truncated output (original token count: 19832)
+Total output lines: 364
 
 # Incorporação do conteúdo do Drive
 
@@ -157,19 +157,7 @@ A edição passa a 145 capítulos. As leituras abaixo são dirigidas, não abran
 | Área | Capítulo | Fonte do Drive | Escopo da leitura |
 |---|---|---|---|
 | Urgência e Emergência | `hemorragia-digestiva-baixa` | [Estratégia MED — Hemorragia Digestiva Baixa, resumo](https://drive.google.com/file/d/11RtO1RyIEbIUGsxjhAmhvLFK0KaQiXkT/view) | Leitura dirigida à apresentação, repercussão hemodinâmica e investigação; a sequência de exames foi confrontada com a diretriz. Arquivo no grupo “03. Hemorragia Digestiva Baixa” da coleção “Gastroenterologia - Extensivo”; não equivale à leitura integral da pasta. |
-| Clínica Médica | `dispepsia-na-pratica` | [Élio Castro — Gastrites, gastroparesia e dispepsia funcional, resumo](https://drive.google.com/file/d/1gFcNvVkqMDgqVlEtX4OmoG5FKB3IqcpY/view) | Leitura d…3169 tokens truncated… passa a 170 capítulos. As leituras abaixo são dirigidas, não abrangem as questões, ilustrações ou o conjunto completo de arquivos dos grupos. Condutas ou gabaritos dos capítulos já revisados não foram alterados.
-
-| Área | Capítulo | Fonte do Drive | Escopo da leitura |
-|---|---|---|---|
-| Clínica Médica | `esofagite-eosinofilica` | [Estratégia MED — DRGE, esofagites e corpo estranho, resumo](https://drive.google.com/file/d/1A7Ep4gi24tQNU0-crHZlkFL8fx8-GWOK/view) | Leitura adicional da seção de esofagite eosinofílica, disfagia e impactação; o mesmo arquivo já foi usado para DRGE. Arquivo no grupo “4. Doença do Refluxo Gastroesofágico Esofagites Não-Pépticas e Ingestão de Corpo Estranho” da coleção “Gastroenterologia - Extensivo”; não equivale à leitura integral da pasta. |
-| Ginecologia e Obstetrícia | `incontinencia-urinaria-feminina` | [Estratégia MED — Incontinência Urinária, resumo](https://drive.google.com/file/d/1LTc2_TCGsVRrwDWDqED3ZvN-MdLR47OE/view) | Leitura dirigida a esforço, urgência, formas mistas e avaliação antes do tratamento. Arquivo no grupo “11. Incontinência Urinária” da coleção “Ginecologia - Extensivo”; não equivale à leitura integral da pasta. |
-| Ginecologia e Obstetrícia | `nodulo-mamario-sintomatico` | [Estratégia MED — Câncer de Mama, livro](https://drive.google.com/file/d/1FoJFRvq2Tv2si10U0-Q2XrtQGSg-N24a/view) | Leitura dirigida à avaliação clínica, imagem e confirmação histológica; não inclui os esquemas oncológicos terapêuticos. Arquivo no grupo “12. Câncer de Mama” da coleção “Ginecologia - Extensivo”; não equivale à leitura integral da pasta. |
-| Pediatria | `asma-em-escolares` | [Estratégia MED — Asma em Pediatria, resumo](https://drive.google.com/file/d/1a33GbkXjNND3lDz9cX8-agjcyEOBtFxq/view) | Leitura dirigida a diagnóstico e controle em crianças de 6 a 11 anos; as opções de tratamento foram confrontadas com GINA 2026. Arquivo no grupo “21. Asma” da coleção “Pediatria - Extensivo”; não equivale à leitura integral da pasta. |
-| Urgência e Emergência | `hipocalcemia-sintomatica-no-adulto` | [Estratégia MED — Hipocalcemia, resumo](https://drive.google.com/file/d/1xDfVIu_K5zjbnqdkPPiMzb8BA2bG2anx/view) | Leitura dirigida a sintomas neuromusculares, avaliação etiológica e relação com magnésio. Arquivo no grupo “14. Hipocalcemia” da coleção “Endocrinologia-extensivo”; não equivale à leitura integral da pasta. |
-
-## Lote neonatal, desenvolvimento e cirurgia: cinco capítulos
-
-A edição passa a 175 capítulos. As leituras abaixo são dirigidas, não abrangem as questões, ilustrações ou o conjunto completo de arquivos dos grupos. Condutas ou gabaritos dos capítulos já revisados não foram alterados.
+| Clínica Médica | `dispepsia-na-pratica` | [Élio Castro — Gastrites, gastroparesia e dispepsia funcional, resumo](https://drive.google.com/file/d/1gFcNvVkqMDgqVlEtX4OmoG5FKB3IqcpY/view) | Leitura d…3832 tokens truncated…não abrangem as questões, ilustrações ou o conjunto completo de arquivos dos grupos. Condutas ou gabaritos dos capítulos já revisados não foram alterados.
 
 | Área | Capítulo | Fonte do Drive | Escopo da leitura |
 |---|---|---|---|
@@ -298,3 +286,15 @@ A edição passa a 225 capítulos. As leituras abaixo são dirigidas, não abran
 | Clínica Médica | `hepatite-autoimune-suspeita-no-adulto` | Sem leitura textual: Hepatologia - Extensivo: 3. Hepatopatias Autoimunes | Os materiais candidatos do grupo não foram adotados como referência. Síntese própria do PCDT, sem atribuir leitura ao grupo. |
 | Clínica Médica | `disfagia-progressiva-e-cancer-de-esofago` | [Estratégia MED — Neoplasias do Estômago e do Esôfago, livro digital](https://drive.google.com/file/d/1b7Cwwwno46U86BgkwfDQuqy_REpygKLK/view) | Leitura dirigida ao reconhecimento da disfagia mecânica e à avaliação endoscópica, sem abranger neoplasias gástricas. Arquivo no grupo “14. Neoplasias de Estômago e Esôfago” da coleção “Gastroenterologia - Extensivo”; não equivale à leitura integral da pasta. |
 | Clínica Médica | `migranea-episodica-no-adulto` | [Estratégia MED — Cefaleias, livro digital](https://drive.google.com/file/d/1nhU6xhpJPVaUUoSqYP_-xxw3YJO3UTx1/view) | Leitura dirigida a padrões de migrânea, sem substituir o capítulo de sinais de alarme. Arquivo no grupo “3. Cefaleias” da coleção “Neurologia-Extensivo”; não equivale à leitura integral da pasta. |
+
+## Lote de nefrologia, obstetrícia, pediatria e habilidades clínicas: cinco capítulos
+
+A edição passa a 230 capítulos. As leituras abaixo são dirigidas, não abrangem as questões, ilustrações ou o conjunto completo de arquivos dos grupos. Condutas ou gabaritos dos capítulos já revisados não foram alterados.
+
+| Área | Capítulo | Fonte do Drive | Escopo da leitura |
+|---|---|---|---|
+| Clínica Médica | `prevencao-de-nefrolitiase-recorrente` | [Estratégia MED — Nefrolitíase, livro digital](https://drive.google.com/file/d/10E_MvB41_fMkxUwKheqVt0hlZlvDldZK/view) | Leitura dirigida à investigação de litíase recorrente e parâmetros da urina de 24 horas. Arquivo no grupo “11. Nefrolitíase” da coleção “Nefrologia - Extensivo 9”; não equivale à leitura integral da pasta. |
+| Ginecologia e Obstetrícia | `perda-gestacional-recorrente-avaliacao` | [Estratégia MED — Abortamento de Repetição e Insuficiência Istmocervical, livro digital](https://drive.google.com/file/d/1TLfHqMKVXUW9FfXjcGdDlJYqvIi2ymmF/view) | Leitura dirigida à definição e à avaliação inicial da perda recorrente; não abrange manejo de insuficiência cervical. Arquivo no grupo “13. Abortamento de Repetição” da coleção “Obstetrícia - Extensivo 25 (1)”; não equivale à leitura integral da pasta. |
+| Pediatria | `tdah-na-infancia-avaliacao` | [Estratégia MED — Psiquiatria Infantil, livro digital](https://drive.google.com/file/d/1-aWZDKlUlWzA_peJHJjJO0MTiE0qsFV3/view) | Leitura dirigida aos critérios e à avaliação inicial de TDAH na infância. Arquivo no grupo “06. Psiquiatria Infantil” da coleção “Psiquiatria - Extensivo”; não equivale à leitura integral da pasta. |
+| Fundamentos e habilidades médicas | `descricao-de-lesoes-elementares-da-pele` | [Estratégia MED — Histologia, Fisiologia da Pele e Lesões Elementares, livro digital](https://drive.google.com/file/d/14s9OJBsgyqClp7bPqX_cinA7xUqKl-iF/view) | Leitura dirigida à diferenciação de lesões elementares e à descrição de erupções, sem importar imagens. Arquivo no grupo “01. Histologia e Fisiologia da Pele e Lesões Elementares” da coleção “Dermatologia- Extensivo”; não equivale à leitura integral da pasta. |
+| Clínica Médica | `oxigenoterapia-domiciliar-na-dpoc` | [Estratégia MED — DPOC, livro digital](https://drive.google.com/file/d/1pjjLPcbuH66m6S5YHSGgURsxaq8wRiu_/view) | Leitura dirigida à seção de oxigenoterapia domiciliar prolongada, confrontada com diretrizes. Arquivo no grupo “2. DPOC” da coleção “Pneumologia-extensivo”; não equivale à leitura integral da pasta. |
