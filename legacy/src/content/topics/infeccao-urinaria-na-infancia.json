@@ -1,0 +1,138 @@
+{
+  "schemaVersion": 1,
+  "id": "infeccao-urinaria-na-infancia",
+  "legacyIndex": null,
+  "area": "Pediatria",
+  "specialty": "Nefrologia Pediátrica",
+  "title": "Infecção urinária na infância",
+  "subtitle": "Coleta confiável, febre no lactente e investigação seletiva",
+  "summary": [
+    [
+      "A apresentação depende da idade",
+      "Lactentes podem apresentar apenas febre, irritabilidade, vômitos ou diminuição da alimentação. Em maiores, disúria, urgência e dor suprapúbica favorecem infecção baixa; febre alta ou dor lombar aumentam suspeita de acometimento alto. Lactente jovem febril, sobretudo abaixo de três meses, requer avaliação pediátrica urgente."
+    ],
+    [
+      "A amostra muda o valor do exame",
+      "Colha antes do antibiótico quando viável, sem atrasar o cuidado se a criança estiver gravemente doente. Prefira coleta limpa; se técnicas não invasivas forem inadequadas, equipe treinada pode colher por cateter ou punção suprapúbica conforme protocolo. Cultura positiva em saco coletor tem alto risco de contaminação e não confirma sozinha uma ITU."
+    ],
+    [
+      "Da suspeita ao seguimento",
+      "Interprete urina e cultura com idade, sintomas e método de coleta. Fita negativa não deve ser usada isoladamente em lactente jovem ou quando a suspeita permanece alta. A escolha e a via de antibiótico seguem idade, gravidade e resistência local. Imagem é seletiva conforme faixa etária, recorrência, sinais atípicos e resposta, não automática para qualquer cistite."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "A apresentação depende da idade",
+      "html": "<p>Lactentes podem apresentar apenas febre, irritabilidade, vômitos ou diminuição da alimentação. Em maiores, disúria, urgência e dor suprapúbica favorecem infecção baixa; febre alta ou dor lombar aumentam suspeita de acometimento alto. Lactente jovem febril, sobretudo abaixo de três meses, requer avaliação pediátrica urgente.</p>"
+    },
+    {
+      "title": "A amostra muda o valor do exame",
+      "html": "<p>Colha antes do antibiótico quando viável, sem atrasar o cuidado se a criança estiver gravemente doente. Prefira coleta limpa; se técnicas não invasivas forem inadequadas, equipe treinada pode colher por cateter ou punção suprapúbica conforme protocolo. Cultura positiva em saco coletor tem alto risco de contaminação e não confirma sozinha uma ITU.</p>"
+    },
+    {
+      "title": "Da suspeita ao seguimento",
+      "html": "<p>Interprete urina e cultura com idade, sintomas e método de coleta. Fita negativa não deve ser usada isoladamente em lactente jovem ou quando a suspeita permanece alta. A escolha e a via de antibiótico seguem idade, gravidade e resistência local. Imagem é seletiva conforme faixa etária, recorrência, sinais atípicos e resposta, não automática para qualquer cistite.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "NICE NG224 — Infecção urinária em menores de 16 anos",
+      "url": "https://www.nice.org.uk/guidance/ng224/chapter/Recommendations"
+    },
+    {
+      "title": "Andrea Makssoudian — ITU em Pediatria, resumo de 2023",
+      "url": "https://drive.google.com/file/d/1umLJh1Kqz9ZLggLaOLWdTFhS04XB3c3b/view"
+    }
+  ],
+  "case": {
+    "title": "Febre com amostra contaminável",
+    "presentation": "Uma lactente febril tem cultura positiva a partir de saco coletor. Está sob avaliação no serviço, sem sinais de choque.",
+    "question": "Como melhorar a confiança diagnóstica?",
+    "options": [
+      "Colher amostra adequada e interpretar com o quadro",
+      "Confirmar apenas pelo saco",
+      "Pedir cistografia antes de qualquer avaliação",
+      "Esperar uma segunda febre para investigar"
+    ],
+    "answer": 0,
+    "explanation": "A cultura do saco não confirma ITU por si só. Uma amostra confiável ajuda a esclarecer o quadro, sem atrasar tratamento se houver gravidade.",
+    "reference": {
+      "title": "NICE NG224 — Infecção urinária em menores de 16 anos",
+      "url": "https://www.nice.org.uk/guidance/ng224/chapter/Recommendations"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "infeccao-urinaria-na-infancia:f001",
+      "question": "Uma cultura positiva de saco confirma ITU?",
+      "answer": "Não. O risco de contaminação exige confirmação por amostra adequada em contexto clínico compatível."
+    },
+    {
+      "id": "infeccao-urinaria-na-infancia:f002",
+      "question": "Quando colher a urina em relação ao antibiótico?",
+      "answer": "Antes, quando viável; não atrase tratamento urgente se a criança estiver gravemente doente."
+    }
+  ],
+  "questions": [
+    {
+      "id": "infeccao-urinaria-na-infancia:q001",
+      "stem": "Uma menina de 10 meses apresenta febre sem foco e mantém estabilidade clínica. A família trouxe um resultado de urocultura positiva cuja amostra foi obtida por saco coletor, sem registro de outra coleta. A equipe discute a melhor forma de confirmar a hipótese antes de concluir o diagnóstico.\n\nQual é o próximo passo mais apropriado?",
+      "options": [
+        "Tratar o resultado como confirmação definitiva",
+        "Obter amostra de urina por método apropriado e integrar ao quadro",
+        "Solicitar cistografia como substituto da urocultura",
+        "Excluir ITU porque a criança ainda não relata disúria"
+      ],
+      "answer": 1,
+      "explanation": "Uma amostra confiável e a leitura contextual dos achados permitem confirmar ou enfraquecer a hipótese sem transformar contaminação em diagnóstico.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Uma menina de 10 meses apresenta febre sem foco e mantém estabilidade clínica. A família trouxe um resultado de urocultura positiva cuja amostra foi obtida por saco coletor, sem registro de outra coleta. A equipe discute a melhor forma de confirmar a hipótese antes de concluir o diagnóstico.\n\nQual é o próximo passo mais apropriado?",
+        "options": [
+          "Tratar o resultado como confirmação definitiva",
+          "Obter amostra de urina por método apropriado e integrar ao quadro",
+          "Solicitar cistografia como substituto da urocultura",
+          "Excluir ITU porque a criança ainda não relata disúria"
+        ],
+        "answer": 1,
+        "why": [
+          "A positividade de uma cultura de saco pode refletir contaminação; esse método não oferece confirmação isolada mesmo em uma criança febril.",
+          "Uma amostra confiável e a leitura contextual dos achados permitem confirmar ou enfraquecer a hipótese sem transformar contaminação em diagnóstico.",
+          "Cistografia investiga anatomia ou refluxo em situações selecionadas, não substitui o diagnóstico microbiológico na avaliação inicial de uma infecção.",
+          "A ausência de disúria relatada é pouco informativa nessa idade; lactentes com ITU podem ter febre sem sintomas urinários reconhecíveis."
+        ],
+        "key": "Escolha o método de coleta antes de interpretar o resultado.",
+        "ref": "NICE NG224 — Infecção urinária em menores de 16 anos",
+        "url": "https://www.nice.org.uk/guidance/ng224/chapter/Recommendations",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese própria com leitura textual dirigida do acervo e confronto com referências oficiais. Nenhum enunciado ou imagem do acervo foi importado.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "NICE NG224 — Infecção urinária em menores de 16 anos",
+        "url": "https://www.nice.org.uk/guidance/ng224/chapter/Recommendations",
+        "scope": "Coleta antes do antibiótico, teste por idade, encaminhamento e imagem seletiva."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Andrea Makssoudian — ITU em Pediatria, resumo de 2023",
+        "url": "https://drive.google.com/file/d/1umLJh1Kqz9ZLggLaOLWdTFhS04XB3c3b/view",
+        "scope": "Leitura dirigida à apresentação clínica, à coleta e à interpretação de urocultura. Arquivo no grupo “3. Infecção de Trato Urinário em Pediatria (ITU)” da coleção “Pediatria - Extensivo”; não equivale à leitura integral da pasta.",
+        "driveFileId": "1umLJh1Kqz9ZLggLaOLWdTFhS04XB3c3b",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}

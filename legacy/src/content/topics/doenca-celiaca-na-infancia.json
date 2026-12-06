@@ -1,0 +1,147 @@
+{
+  "schemaVersion": 1,
+  "id": "doenca-celiaca-na-infancia",
+  "legacyIndex": null,
+  "area": "Pediatria",
+  "specialty": "Gastroenterologia Pediátrica",
+  "title": "Doença celíaca na infância",
+  "subtitle": "Investigar ainda com glúten, interpretar sorologia e confirmar com segurança",
+  "summary": [
+    [
+      "Apresentação além da diarreia",
+      "Distensão, evacuações alteradas, anemia ferropriva, baixa velocidade de crescimento e perda de peso podem motivar investigação. Parentes de primeiro grau e algumas condições associadas têm risco maior; não é necessário aguardar a tríade clássica."
+    ],
+    [
+      "Colha sorologia antes de retirar o glúten",
+      "Com consumo habitual de glúten, solicite anticorpo antitransglutaminase tecidual IgA acompanhado de IgA total. Na deficiência de IgA, selecione teste baseado em IgG conforme protocolo. Restrição dietética antes da investigação pode normalizar a sorologia e prejudicar a confirmação."
+    ],
+    [
+      "Sorologia positiva não encerra a avaliação",
+      "Encaminhe para confirmação. A ESPGHAN permite um caminho sem biópsia para crianças selecionadas com tTG-IgA pelo menos dez vezes o limite superior e antiendomísio IgA positivo em segunda amostra, com concordância familiar e supervisão especializada. O caminho do SUS e os critérios locais devem ser conferidos; resultados abaixo desse limiar ou discordantes podem exigir biópsia. Após confirmar, oriente dieta com apoio nutricional e monitoramento do crescimento."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Apresentação além da diarreia",
+      "html": "<p>Distensão, evacuações alteradas, anemia ferropriva, baixa velocidade de crescimento e perda de peso podem motivar investigação. Parentes de primeiro grau e algumas condições associadas têm risco maior; não é necessário aguardar a tríade clássica.</p>"
+    },
+    {
+      "title": "Colha sorologia antes de retirar o glúten",
+      "html": "<p>Com consumo habitual de glúten, solicite anticorpo antitransglutaminase tecidual IgA acompanhado de IgA total. Na deficiência de IgA, selecione teste baseado em IgG conforme protocolo. Restrição dietética antes da investigação pode normalizar a sorologia e prejudicar a confirmação.</p>"
+    },
+    {
+      "title": "Sorologia positiva não encerra a avaliação",
+      "html": "<p>Encaminhe para confirmação. A ESPGHAN permite um caminho sem biópsia para crianças selecionadas com tTG-IgA pelo menos dez vezes o limite superior e antiendomísio IgA positivo em segunda amostra, com concordância familiar e supervisão especializada. O caminho do SUS e os critérios locais devem ser conferidos; resultados abaixo desse limiar ou discordantes podem exigir biópsia. Após confirmar, oriente dieta com apoio nutricional e monitoramento do crescimento.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "Ministério da Saúde — PCDT da Doença Celíaca",
+      "url": "https://www.gov.br/saude/pt-br/assuntos/pcdt/d/doenca-celiaca/view"
+    },
+    {
+      "title": "ESPGHAN — Diretriz para diagnóstico pediátrico (2020)",
+      "url": "https://doi.org/10.1097/MPG.0000000000002497"
+    },
+    {
+      "title": "Andrea Makssoudian — Doença Celíaca na Infância, resumo de 2023",
+      "url": "https://drive.google.com/file/d/1C4TP3ZQqWZEbhsSPzaa8k-zm3d2YBfQT/view"
+    }
+  ],
+  "case": {
+    "title": "Ferro baixo e crescimento lento",
+    "presentation": "Uma criança com anemia ferropriva e desaceleração do crescimento ainda consome glúten regularmente.",
+    "question": "Qual teste inicial é mais útil?",
+    "options": [
+      "tTG-IgA e IgA total",
+      "HLA isolado para confirmar",
+      "Retirar glúten antes de testar",
+      "Coprocultura como teste específico"
+    ],
+    "answer": 0,
+    "explanation": "A sorologia inicial depende de exposição ao glúten e a IgA total evita interpretar falsamente um resultado em deficiência de IgA.",
+    "reference": {
+      "title": "Ministério da Saúde — PCDT da Doença Celíaca",
+      "url": "https://www.gov.br/saude/pt-br/assuntos/pcdt/d/doenca-celiaca/view"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "doenca-celiaca-na-infancia:f001",
+      "question": "Por que dosar IgA total?",
+      "answer": "Para reconhecer deficiência de IgA, situação em que é preciso usar sorologia baseada em IgG."
+    },
+    {
+      "id": "doenca-celiaca-na-infancia:f002",
+      "question": "A melhora com dieta sem glúten confirma doença celíaca?",
+      "answer": "Não. Melhora isolada não diferencia as causas e a dieta pode dificultar a confirmação."
+    }
+  ],
+  "questions": [
+    {
+      "id": "doenca-celiaca-na-infancia:q001",
+      "stem": "Uma menina de oito anos apresenta anemia ferropriva recorrente e redução da velocidade de crescimento. A família ainda não retirou o glúten e pergunta se pode começar a dieta antes dos exames. Não há sorologias anteriores e a criança está clinicamente estável, em acompanhamento ambulatorial.\n\nComo proceder primeiro?",
+      "options": [
+        "Excluir doença celíaca por ausência de diarreia",
+        "Retirar o glúten e testar só após melhora",
+        "Dosar tTG-IgA e IgA total enquanto ainda consome glúten",
+        "Pedir HLA isolado para confirmar o diagnóstico"
+      ],
+      "answer": 2,
+      "explanation": "tTG-IgA e IgA total durante consumo habitual de glúten constituem a primeira avaliação sorológica adequada, com interpretação e confirmação posteriores.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Uma menina de oito anos apresenta anemia ferropriva recorrente e redução da velocidade de crescimento. A família ainda não retirou o glúten e pergunta se pode começar a dieta antes dos exames. Não há sorologias anteriores e a criança está clinicamente estável, em acompanhamento ambulatorial.\n\nComo proceder primeiro?",
+        "options": [
+          "Excluir doença celíaca por ausência de diarreia",
+          "Retirar o glúten e testar só após melhora",
+          "Dosar tTG-IgA e IgA total enquanto ainda consome glúten",
+          "Pedir HLA isolado para confirmar o diagnóstico"
+        ],
+        "answer": 2,
+        "why": [
+          "Doença celíaca pode se manifestar com sinais extraintestinais, como anemia ou crescimento insuficiente, sem a presença de diarreia no início.",
+          "A retirada prévia pode reduzir os anticorpos e dificultar a confirmação; em situação estável, deve-se concluir a investigação antes de restringir.",
+          "tTG-IgA e IgA total durante consumo habitual de glúten constituem a primeira avaliação sorológica adequada, com interpretação e confirmação posteriores.",
+          "A presença de HLA associado representa predisposição e não estabelece o diagnóstico; a estratégia inicial deve priorizar a sorologia apropriada."
+        ],
+        "key": "Preserve a exposição ao glúten até organizar o diagnóstico, quando clinicamente seguro.",
+        "ref": "Ministério da Saúde — PCDT da Doença Celíaca",
+        "url": "https://www.gov.br/saude/pt-br/assuntos/pcdt/d/doenca-celiaca/view",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese própria com leitura textual dirigida do acervo e confronto com referências oficiais. Nenhum enunciado ou imagem do acervo foi importado.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "Ministério da Saúde — PCDT da Doença Celíaca",
+        "url": "https://www.gov.br/saude/pt-br/assuntos/pcdt/d/doenca-celiaca/view",
+        "scope": "Rastreio, diagnóstico e cuidado no SUS."
+      },
+      {
+        "title": "ESPGHAN — Diretriz para diagnóstico pediátrico (2020)",
+        "url": "https://doi.org/10.1097/MPG.0000000000002497",
+        "scope": "Sorologia inicial, deficiência de IgA e protocolo pediátrico sem biópsia."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Andrea Makssoudian — Doença Celíaca na Infância, resumo de 2023",
+        "url": "https://drive.google.com/file/d/1C4TP3ZQqWZEbhsSPzaa8k-zm3d2YBfQT/view",
+        "scope": "Leitura dirigida à apresentação, sorologia e confirmação diagnóstica. Arquivo no grupo “33. Doença Celíaca em Pediatria” da coleção “Pediatria - Extensivo”; não equivale à leitura integral da pasta.",
+        "driveFileId": "1C4TP3ZQqWZEbhsSPzaa8k-zm3d2YBfQT",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}

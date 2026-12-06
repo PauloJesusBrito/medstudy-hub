@@ -1,0 +1,147 @@
+{
+  "schemaVersion": 1,
+  "id": "cetoacidose-diabetica-no-adulto",
+  "legacyIndex": null,
+  "area": "Urgência e Emergência",
+  "specialty": "Emergências Metabólicas",
+  "title": "Cetoacidose diabética no adulto",
+  "subtitle": "Reconhecer cetose e acidose mesmo sem hiperglicemia acentuada",
+  "summary": [
+    [
+      "Três componentes que devem coexistir",
+      "No consenso de 2024, procure diabetes conhecido ou glicemia de pelo menos 200 mg/dL, cetose significativa e acidose metabólica. Prefira beta-hidroxibutirato sanguíneo, com 3 mmol/L ou mais como critério de cetose; pH abaixo de 7,30 ou bicarbonato abaixo de 18 mmol/L sustentam o componente de acidose. A glicemia pode estar abaixo de 200 em quem já tem diabetes, especialmente com inibidor de SGLT2 ou baixa ingesta."
+    ],
+    [
+      "Avalie a gravidade e procure o gatilho",
+      "Vômitos, dor abdominal, respiração de Kussmaul, desidratação e alteração de consciência são pistas. Cheque avaliação hemodinâmica, gasometria venosa, eletrólitos, função renal e glicemia. Procure fatores como omissão de insulina, infecção ou outras doenças agudas e não atribua a acidose automaticamente ao diabetes se a cetose não estiver demonstrada."
+    ],
+    [
+      "O potássio orienta a sequência e a glicemia não define resolução",
+      "Reposição de fluidos e insulina são acompanhadas por monitorização frequente, com volume adaptado ao paciente. Pelo consenso, se potássio estiver abaixo de 3,5 mmol/L, corrija-o e adie a insulina até superar esse valor. A glicemia costuma cair antes da cetose; ajuste oferta de glicose para permitir completar o tratamento da cetose com insulina conforme protocolo. Resolução depende de cetonemia e parâmetros de acidose, não de glicemia isolada."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Três componentes que devem coexistir",
+      "html": "<p>No consenso de 2024, procure diabetes conhecido ou glicemia de pelo menos 200 mg/dL, cetose significativa e acidose metabólica. Prefira beta-hidroxibutirato sanguíneo, com 3 mmol/L ou mais como critério de cetose; pH abaixo de 7,30 ou bicarbonato abaixo de 18 mmol/L sustentam o componente de acidose. A glicemia pode estar abaixo de 200 em quem já tem diabetes, especialmente com inibidor de SGLT2 ou baixa ingesta.</p>"
+    },
+    {
+      "title": "Avalie a gravidade e procure o gatilho",
+      "html": "<p>Vômitos, dor abdominal, respiração de Kussmaul, desidratação e alteração de consciência são pistas. Cheque avaliação hemodinâmica, gasometria venosa, eletrólitos, função renal e glicemia. Procure fatores como omissão de insulina, infecção ou outras doenças agudas e não atribua a acidose automaticamente ao diabetes se a cetose não estiver demonstrada.</p>"
+    },
+    {
+      "title": "O potássio orienta a sequência e a glicemia não define resolução",
+      "html": "<p>Reposição de fluidos e insulina são acompanhadas por monitorização frequente, com volume adaptado ao paciente. Pelo consenso, se potássio estiver abaixo de 3,5 mmol/L, corrija-o e adie a insulina até superar esse valor. A glicemia costuma cair antes da cetose; ajuste oferta de glicose para permitir completar o tratamento da cetose com insulina conforme protocolo. Resolução depende de cetonemia e parâmetros de acidose, não de glicemia isolada.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "ADA, EASD e colaboradores — Consenso de crises hiperglicêmicas em adultos (2024)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11272983/"
+    },
+    {
+      "title": "Ministério da Saúde — Linha de Cuidado do DM2, hiperglicemia aguda no hospital",
+      "url": "https://linhasdecuidado.saude.gov.br/portal/diabetes-mellitus-tipo-2-%28DM2%29-no-adulto/unidade-hospitalar/dm2-aguda/hiperglicemia/sintomatica/"
+    },
+    {
+      "title": "Maria Tereza Guerra — Diabetes Mellitus: Complicações Agudas, resumo",
+      "url": "https://drive.google.com/file/d/1Oh6HcXPGmw7wR16jkYc82xbt015k7F4L/view"
+    }
+  ],
+  "case": {
+    "title": "Glicose pouco elevada com acidose",
+    "presentation": "Pessoa com diabetes em uso de inibidor de SGLT2 tem vômitos, glicose de 168 mg/dL, pH 7,23 e beta-hidroxibutirato de 4 mmol/L.",
+    "question": "Qual hipótese deve ser reconhecida?",
+    "options": [
+      "Cetoacidose diabética euglicêmica",
+      "Excluir CAD pela glicemia",
+      "Estado hiperosmolar sem cetose",
+      "Acidose isolada sem relação com cetonas"
+    ],
+    "answer": 0,
+    "explanation": "Com diabetes conhecido, cetose significativa e acidose, a glicemia pouco elevada não afasta CAD euglicêmica.",
+    "reference": {
+      "title": "ADA, EASD e colaboradores — Consenso de crises hiperglicêmicas em adultos (2024)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11272983/"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "cetoacidose-diabetica-no-adulto:f001",
+      "question": "Quando o potássio pode obrigar a adiar insulina na CAD?",
+      "answer": "Abaixo de 3,5 mmol/L segundo o consenso de 2024, enquanto é corrigido com monitorização."
+    },
+    {
+      "id": "cetoacidose-diabetica-no-adulto:f002",
+      "question": "Queda da glicemia resolve a CAD?",
+      "answer": "Não. É preciso confirmar resolução da cetose e da acidose conforme os parâmetros do protocolo."
+    }
+  ],
+  "questions": [
+    {
+      "id": "cetoacidose-diabetica-no-adulto:q001",
+      "stem": "Uma mulher com diabetes tipo 2 usa um inibidor de SGLT2 e apresenta vômitos e respiração profunda após reduzir muito a ingestão. Na emergência, a glicemia é 172 mg/dL, o pH venoso 7,21, o bicarbonato 14 mmol/L e o beta-hidroxibutirato 4,8 mmol/L.\n\nQual mecanismo é mais compatível com a combinação de achados?",
+      "options": [
+        "Cetoacidose diabética euglicêmica",
+        "Estado hiperglicêmico hiperosmolar sem cetose",
+        "Ausência de crise diabética porque a glicemia é inferior a 200",
+        "Alcalose metabólica por vômitos como explicação principal"
+      ],
+      "answer": 0,
+      "explanation": "Diabetes conhecido, cetose importante e acidose preenchem os componentes requeridos e a glicemia abaixo de 200 é compatível com apresentação euglicêmica.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Uma mulher com diabetes tipo 2 usa um inibidor de SGLT2 e apresenta vômitos e respiração profunda após reduzir muito a ingestão. Na emergência, a glicemia é 172 mg/dL, o pH venoso 7,21, o bicarbonato 14 mmol/L e o beta-hidroxibutirato 4,8 mmol/L.\n\nQual mecanismo é mais compatível com a combinação de achados?",
+        "options": [
+          "Cetoacidose diabética euglicêmica",
+          "Estado hiperglicêmico hiperosmolar sem cetose",
+          "Ausência de crise diabética porque a glicemia é inferior a 200",
+          "Alcalose metabólica por vômitos como explicação principal"
+        ],
+        "answer": 0,
+        "why": [
+          "Diabetes conhecido, cetose importante e acidose preenchem os componentes requeridos e a glicemia abaixo de 200 é compatível com apresentação euglicêmica.",
+          "Estado hiperglicêmico hiperosmolar isolado não explica a glicemia pouco elevada associada à cetonemia importante e à acidose metabólica neste caso.",
+          "Em quem já tem diabetes, uma glicemia baixa para os padrões tradicionais não exclui CAD quando os outros dois componentes estão presentes.",
+          "pH baixo com bicarbonato reduzido demonstra acidose, e a concentração elevada de beta-hidroxibutirato indica cetose relevante, não alcalose isolada."
+        ],
+        "key": "Não use glicemia isolada para excluir CAD, especialmente na exposição a inibidor de SGLT2.",
+        "ref": "ADA, EASD e colaboradores — Consenso de crises hiperglicêmicas em adultos (2024)",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11272983/",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese própria com leitura textual dirigida do acervo e confronto com referências oficiais. Nenhum enunciado ou imagem do acervo foi importado.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "ADA, EASD e colaboradores — Consenso de crises hiperglicêmicas em adultos (2024)",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11272983/",
+        "scope": "Diagnóstico, reposição guiada, potássio e resolução."
+      },
+      {
+        "title": "Ministério da Saúde — Linha de Cuidado do DM2, hiperglicemia aguda no hospital",
+        "url": "https://linhasdecuidado.saude.gov.br/portal/diabetes-mellitus-tipo-2-%28DM2%29-no-adulto/unidade-hospitalar/dm2-aguda/hiperglicemia/sintomatica/",
+        "scope": "Organização do atendimento da hiperglicemia sintomática na rede."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Maria Tereza Guerra — Diabetes Mellitus: Complicações Agudas, resumo",
+        "url": "https://drive.google.com/file/d/1Oh6HcXPGmw7wR16jkYc82xbt015k7F4L/view",
+        "scope": "Leitura dirigida a diagnóstico, cetonemia e CAD euglicêmica. O nome do arquivo no Drive não corresponde ao título interno deste PDF. Arquivo no grupo “04. Diabetes Mellitus - Complicações Agudas” da coleção “Endocrinologia-extensivo”; não equivale à leitura integral da pasta.",
+        "driveFileId": "1Oh6HcXPGmw7wR16jkYc82xbt015k7F4L",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}

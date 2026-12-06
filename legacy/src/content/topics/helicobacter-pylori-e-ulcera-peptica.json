@@ -1,0 +1,138 @@
+{
+  "schemaVersion": 1,
+  "id": "helicobacter-pylori-e-ulcera-peptica",
+  "legacyIndex": null,
+  "area": "Clínica Médica",
+  "specialty": "Gastroenterologia",
+  "title": "Helicobacter pylori e úlcera péptica",
+  "subtitle": "Testes de infecção ativa, terapia guiada e confirmação de erradicação",
+  "summary": [
+    [
+      "Reconheça quem precisa de avaliação por complicação",
+      "H. pylori e anti-inflamatórios são fatores importantes para úlcera. Hematêmese, melena com sinais sistêmicos ou dor súbita com irritação peritoneal mudam a prioridade de atendimento. Dispepsia sem sinais de alarme pode seguir investigação não invasiva conforme avaliação individual e protocolo local."
+    ],
+    [
+      "Infecção ativa exige teste apropriado",
+      "Teste respiratório com ureia ou antígeno fecal são opções não invasivas para infecção ativa. Em quem tem indicação de endoscopia, testes da biópsia podem ser úteis. Inibidor da bomba de prótons pode reduzir a sensibilidade; sorologia não diferencia de forma confiável exposição passada de infecção ativa e não confirma cura."
+    ],
+    [
+      "A melhora não prova erradicação",
+      "A escolha terapêutica considera tratamento prévio, alergias, opção disponível e resistência; não use claritromicina empiricamente quando suscetibilidade não estiver demonstrada conforme ACG. Confirme erradicação com teste apropriado a partir de quatro semanas após antibióticos e, em geral, após pelo menos duas semanas sem IBP. Use protocolo local e não interrompa medicação essencial sem avaliação."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Reconheça quem precisa de avaliação por complicação",
+      "html": "<p>H. pylori e anti-inflamatórios são fatores importantes para úlcera. Hematêmese, melena com sinais sistêmicos ou dor súbita com irritação peritoneal mudam a prioridade de atendimento. Dispepsia sem sinais de alarme pode seguir investigação não invasiva conforme avaliação individual e protocolo local.</p>"
+    },
+    {
+      "title": "Infecção ativa exige teste apropriado",
+      "html": "<p>Teste respiratório com ureia ou antígeno fecal são opções não invasivas para infecção ativa. Em quem tem indicação de endoscopia, testes da biópsia podem ser úteis. Inibidor da bomba de prótons pode reduzir a sensibilidade; sorologia não diferencia de forma confiável exposição passada de infecção ativa e não confirma cura.</p>"
+    },
+    {
+      "title": "A melhora não prova erradicação",
+      "html": "<p>A escolha terapêutica considera tratamento prévio, alergias, opção disponível e resistência; não use claritromicina empiricamente quando suscetibilidade não estiver demonstrada conforme ACG. Confirme erradicação com teste apropriado a partir de quatro semanas após antibióticos e, em geral, após pelo menos duas semanas sem IBP. Use protocolo local e não interrompa medicação essencial sem avaliação.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "American College of Gastroenterology — Tratamento da infecção por H. pylori (2024)",
+      "url": "https://gi.org/guideline/treatment-of-helicobacter-pylori-infection"
+    },
+    {
+      "title": "Élio Castro — Doença Ulcerosa Péptica, IBP e Helicobacter pylori, resumo de 2021",
+      "url": "https://drive.google.com/file/d/1QGeX8G_jd3lnJ_Fi5ggCjN00IssQZjyZ/view"
+    }
+  ],
+  "case": {
+    "title": "Sem dor após tratamento",
+    "presentation": "Uma pessoa completou o tratamento para H. pylori e relata desaparecimento da dor.",
+    "question": "O que ainda precisa ser feito?",
+    "options": [
+      "Confirmar erradicação com teste de infecção ativa",
+      "Assumir cura pela melhora",
+      "Confirmar com sorologia em poucos dias",
+      "Manter antibiótico indefinidamente"
+    ],
+    "answer": 0,
+    "explanation": "Melhora sintomática não comprova erradicação; o tempo e o preparo do teste são importantes.",
+    "reference": {
+      "title": "American College of Gastroenterology — Tratamento da infecção por H. pylori (2024)",
+      "url": "https://gi.org/guideline/treatment-of-helicobacter-pylori-infection"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "helicobacter-pylori-e-ulcera-peptica:f001",
+      "question": "Por que evitar sorologia como teste de cura?",
+      "answer": "Anticorpos podem permanecer após erradicação e não demonstram presença de bactéria ativa."
+    },
+    {
+      "id": "helicobacter-pylori-e-ulcera-peptica:f002",
+      "question": "Por que considerar suspensão temporária de IBP antes do teste?",
+      "answer": "Para reduzir a chance de falso negativo, planejando com a equipe se a suspensão for segura."
+    }
+  ],
+  "questions": [
+    {
+      "id": "helicobacter-pylori-e-ulcera-peptica:q001",
+      "stem": "Um homem de 46 anos terminou o esquema de erradicação de H. pylori há seis semanas após diagnóstico associado a úlcera duodenal. Está bem e mantém omeprazol diário. A equipe quer saber se a bactéria foi eliminada e considera que pode interromper o IBP de forma planejada.\n\nQual estratégia é a mais apropriada?",
+      "options": [
+        "Dosar anticorpos para confirmar cura",
+        "Não testar, pois os sintomas desapareceram",
+        "Fazer teste respiratório ou antígeno fecal após preparo adequado",
+        "Repetir antibióticos empiricamente sem avaliação"
+      ],
+      "answer": 2,
+      "explanation": "Teste respiratório ou antígeno fecal após intervalo adequado dos antibióticos e pausa planejada do IBP permite avaliar infecção ativa residual.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Um homem de 46 anos terminou o esquema de erradicação de H. pylori há seis semanas após diagnóstico associado a úlcera duodenal. Está bem e mantém omeprazol diário. A equipe quer saber se a bactéria foi eliminada e considera que pode interromper o IBP de forma planejada.\n\nQual estratégia é a mais apropriada?",
+        "options": [
+          "Dosar anticorpos para confirmar cura",
+          "Não testar, pois os sintomas desapareceram",
+          "Fazer teste respiratório ou antígeno fecal após preparo adequado",
+          "Repetir antibióticos empiricamente sem avaliação"
+        ],
+        "answer": 2,
+        "why": [
+          "Anticorpos podem permanecer positivos apesar da cura e não respondem corretamente à pergunta sobre infecção ativa residual após o tratamento.",
+          "A ausência de sintomas não demonstra eliminação da bactéria, e a verificação de erradicação continua indicada depois do esquema concluído.",
+          "Teste respiratório ou antígeno fecal após intervalo adequado dos antibióticos e pausa planejada do IBP permite avaliar infecção ativa residual.",
+          "Repetir antibióticos sem confirmação ou avaliação de uma possível falha pode expor a efeitos adversos e favorecer seleção de resistência."
+        ],
+        "key": "O seguimento termina com evidência de erradicação, não com a melhora isolada.",
+        "ref": "American College of Gastroenterology — Tratamento da infecção por H. pylori (2024)",
+        "url": "https://gi.org/guideline/treatment-of-helicobacter-pylori-infection",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese própria com leitura textual dirigida do acervo e confronto com referências oficiais. Nenhum enunciado ou imagem do acervo foi importado.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "American College of Gastroenterology — Tratamento da infecção por H. pylori (2024)",
+        "url": "https://gi.org/guideline/treatment-of-helicobacter-pylori-infection",
+        "scope": "Seleção de tratamento e verificação de erradicação; adaptar à resistência local."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Élio Castro — Doença Ulcerosa Péptica, IBP e Helicobacter pylori, resumo de 2021",
+        "url": "https://drive.google.com/file/d/1QGeX8G_jd3lnJ_Fi5ggCjN00IssQZjyZ/view",
+        "scope": "Leitura dirigida às relações entre Helicobacter, úlcera, testes diagnósticos e acompanhamento, sem importar esquemas antigos. Arquivo no grupo “7. Doença Ulcerosa Péptica Inibidores de Bomba de Prótons (IBP) e Helicobacter pylori” da coleção “Gastroenterologia - Extensivo”; não equivale à leitura integral da pasta.",
+        "driveFileId": "1QGeX8G_jd3lnJ_Fi5ggCjN00IssQZjyZ",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}
