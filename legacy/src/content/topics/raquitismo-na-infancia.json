@@ -1,0 +1,138 @@
+{
+  "schemaVersion": 1,
+  "id": "raquitismo-na-infancia",
+  "legacyIndex": null,
+  "area": "Pediatria",
+  "specialty": "Endocrinologia Pediátrica",
+  "title": "Raquitismo na infância",
+  "subtitle": "Vigilância do crescimento, alterações ósseas e diferenciação de causas",
+  "summary": [
+    [
+      "Reconheça a alteração do osso em crescimento",
+      "Alargamento dos punhos, deformidade de membros, atraso motor ou dor óssea podem levantar suspeita. Avalie idade, trajetória de crescimento, dieta, exposição, doenças crônicas, medicamentos e história familiar. Curvatura fisiológica não deve ser confundida automaticamente com raquitismo."
+    ],
+    [
+      "Integre exames bioquímicos e radiografia quando indicada",
+      "Cálcio, fosfato, fosfatase alcalina, PTH e vitamina D podem ajudar a distinguir mecanismos, conforme o cenário. Alterações metafisárias em imagem podem apoiar a suspeita. Nem todo raquitismo decorre de deficiência isolada de vitamina D; baixa ingestão de cálcio, perdas renais de fosfato e outras causas precisam ser consideradas."
+    ],
+    [
+      "Individualize manejo e reavalie a resposta",
+      "A equipe define reposição e avaliação de acordo com causa, gravidade e protocolo, acompanhando crescimento, exame e parâmetros bioquímicos. Quadro atípico, hipofosfatemia persistente ou resposta inadequada justificam investigação especializada, sem repetir suplementação de forma indiscriminada."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Reconheça a alteração do osso em crescimento",
+      "html": "<p>Alargamento dos punhos, deformidade de membros, atraso motor ou dor óssea podem levantar suspeita. Avalie idade, trajetória de crescimento, dieta, exposição, doenças crônicas, medicamentos e história familiar. Curvatura fisiológica não deve ser confundida automaticamente com raquitismo.</p>"
+    },
+    {
+      "title": "Integre exames bioquímicos e radiografia quando indicada",
+      "html": "<p>Cálcio, fosfato, fosfatase alcalina, PTH e vitamina D podem ajudar a distinguir mecanismos, conforme o cenário. Alterações metafisárias em imagem podem apoiar a suspeita. Nem todo raquitismo decorre de deficiência isolada de vitamina D; baixa ingestão de cálcio, perdas renais de fosfato e outras causas precisam ser consideradas.</p>"
+    },
+    {
+      "title": "Individualize manejo e reavalie a resposta",
+      "html": "<p>A equipe define reposição e avaliação de acordo com causa, gravidade e protocolo, acompanhando crescimento, exame e parâmetros bioquímicos. Quadro atípico, hipofosfatemia persistente ou resposta inadequada justificam investigação especializada, sem repetir suplementação de forma indiscriminada.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "Consenso Global — Prevenção e manejo do raquitismo nutricional",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4880117/"
+    },
+    {
+      "title": "Andrea Makssoudian — Metabolismo Ósseo e Mineral: Raquitismo, resumo",
+      "url": "https://drive.google.com/file/d/1s7bkFxGnFqTE3NP9OCuZQ2HZeMD5MXBW/view"
+    }
+  ],
+  "case": {
+    "title": "Punhos alargados e crescimento lento",
+    "presentation": "Criança pequena tem alargamento de punhos e desaceleração de crescimento.",
+    "question": "Qual abordagem inicial?",
+    "options": [
+      "Investigar padrão clínico, nutrição e alterações do metabolismo ósseo",
+      "Confirmar deficiência isolada apenas pelo exame",
+      "Presumir curvatura fisiológica sem olhar a trajetória",
+      "Iniciar qualquer dose por tempo indefinido"
+    ],
+    "answer": 0,
+    "explanation": "Há sinais que justificam investigação, mas etiologia exige integração clínica e laboratorial.",
+    "reference": {
+      "title": "Consenso Global — Prevenção e manejo do raquitismo nutricional",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4880117/"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "raquitismo-na-infancia:f001",
+      "question": "Todo raquitismo é deficiência de vitamina D?",
+      "answer": "Não. Ingestão de cálcio e distúrbios do fosfato também podem participar, entre outras causas."
+    },
+    {
+      "id": "raquitismo-na-infancia:f002",
+      "question": "O que deve motivar avaliação especializada?",
+      "answer": "Quadro atípico, persistência de alterações laboratoriais ou ausência de resposta esperada ao tratamento definido."
+    }
+  ],
+  "questions": [
+    {
+      "id": "raquitismo-na-infancia:q001",
+      "stem": "Uma criança de dois anos tem alargamento dos punhos, dificuldade motora e crescimento mais lento ao longo dos últimos meses. A família relata alimentação pouco variada, mas ainda não foram avaliados cálcio, fosfato ou vitamina D. A equipe quer investigar o metabolismo ósseo sem assumir uma única causa pela aparência.\n\nQual abordagem é mais adequada?",
+      "options": [
+        "Concluir deficiência isolada de vitamina D sem avaliar outras causas",
+        "Integrar história, exame, parâmetros minerais e imagem quando indicada",
+        "Tratar o padrão como variação fisiológica obrigatória",
+        "Repetir apenas o peso e adiar avaliação dos sinais ósseos"
+      ],
+      "answer": 1,
+      "explanation": "A combinação de trajetória, nutrição, exame e testes direcionados ajuda a confirmar o padrão e a separar mecanismos que exigem tratamentos diferentes.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Uma criança de dois anos tem alargamento dos punhos, dificuldade motora e crescimento mais lento ao longo dos últimos meses. A família relata alimentação pouco variada, mas ainda não foram avaliados cálcio, fosfato ou vitamina D. A equipe quer investigar o metabolismo ósseo sem assumir uma única causa pela aparência.\n\nQual abordagem é mais adequada?",
+        "options": [
+          "Concluir deficiência isolada de vitamina D sem avaliar outras causas",
+          "Integrar história, exame, parâmetros minerais e imagem quando indicada",
+          "Tratar o padrão como variação fisiológica obrigatória",
+          "Repetir apenas o peso e adiar avaliação dos sinais ósseos"
+        ],
+        "answer": 1,
+        "why": [
+          "A apresentação sugere raquitismo, mas não identifica sozinha o mecanismo, e causas nutricionais, renais ou genéticas podem precisar ser consideradas no contexto.",
+          "A combinação de trajetória, nutrição, exame e testes direcionados ajuda a confirmar o padrão e a separar mecanismos que exigem tratamentos diferentes.",
+          "Desaceleração de crescimento com alterações ósseas e dificuldade motora não deve ser presumida como variação fisiológica sem avaliação dirigida proporcional aos achados.",
+          "A medição do peso não esclarece sozinha os sinais do osso em crescimento, que requerem avaliação do desenvolvimento e do metabolismo mineral."
+        ],
+        "key": "Confirme o padrão e investigue a causa antes de fixar uma estratégia de reposição.",
+        "ref": "Consenso Global — Prevenção e manejo do raquitismo nutricional",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4880117/",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese própria com leitura textual dirigida do acervo e confronto com referências oficiais. Nenhum enunciado ou imagem do acervo foi importado.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "Consenso Global — Prevenção e manejo do raquitismo nutricional",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4880117/",
+        "scope": "Diagnóstico, prevenção e distinção entre contribuição de vitamina D e cálcio."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Andrea Makssoudian — Metabolismo Ósseo e Mineral: Raquitismo, resumo",
+        "url": "https://drive.google.com/file/d/1s7bkFxGnFqTE3NP9OCuZQ2HZeMD5MXBW/view",
+        "scope": "Leitura dirigida às alterações ósseas, fatores nutricionais, crescimento e diagnóstico. Arquivo no grupo “17. l - Raquitismo” da coleção “Endocrinologia-extensivo”; não equivale à leitura integral da pasta.",
+        "driveFileId": "1s7bkFxGnFqTE3NP9OCuZQ2HZeMD5MXBW",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}

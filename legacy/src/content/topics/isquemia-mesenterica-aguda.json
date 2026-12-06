@@ -1,0 +1,138 @@
+{
+  "schemaVersion": 1,
+  "id": "isquemia-mesenterica-aguda",
+  "legacyIndex": null,
+  "area": "Urgência e Emergência",
+  "specialty": "Emergências Digestivas",
+  "title": "Isquemia mesentérica aguda",
+  "subtitle": "Suspeita diante de dor intensa, angiotomografia e avaliação urgente",
+  "summary": [
+    [
+      "Insuficiência de perfusão intestinal tem mecanismos diferentes",
+      "Embolia ou trombose arterial, trombose venosa e hipoperfusão não oclusiva podem causar isquemia. Dor súbita ou intensa em paciente com fibrilação atrial, aterosclerose ou baixo débito aumenta a suspeita, mas nem todos terão o quadro clássico de dor desproporcional ao exame inicial."
+    ],
+    [
+      "Não espere sinais tardios para investigar",
+      "Peritonismo pode aparecer com lesão avançada. Lactato normal não exclui isquemia inicial. Na suspeita relevante, angiotomografia sem atraso desnecessário pode localizar o mecanismo e orientar tratamento. Ressuscitação e acionamento das equipes devem avançar em paralelo."
+    ],
+    [
+      "Estratégia depende de mecanismo e viabilidade",
+      "A equipe avalia necessidade de revascularização, controle cirúrgico, anticoagulação quando indicada e manejo de fatores precipitantes. Sinais peritoneais ou deterioração tornam urgente a avaliação cirúrgica. Suporte isolado não é substituto para abordar a causa."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Insuficiência de perfusão intestinal tem mecanismos diferentes",
+      "html": "<p>Embolia ou trombose arterial, trombose venosa e hipoperfusão não oclusiva podem causar isquemia. Dor súbita ou intensa em paciente com fibrilação atrial, aterosclerose ou baixo débito aumenta a suspeita, mas nem todos terão o quadro clássico de dor desproporcional ao exame inicial.</p>"
+    },
+    {
+      "title": "Não espere sinais tardios para investigar",
+      "html": "<p>Peritonismo pode aparecer com lesão avançada. Lactato normal não exclui isquemia inicial. Na suspeita relevante, angiotomografia sem atraso desnecessário pode localizar o mecanismo e orientar tratamento. Ressuscitação e acionamento das equipes devem avançar em paralelo.</p>"
+    },
+    {
+      "title": "Estratégia depende de mecanismo e viabilidade",
+      "html": "<p>A equipe avalia necessidade de revascularização, controle cirúrgico, anticoagulação quando indicada e manejo de fatores precipitantes. Sinais peritoneais ou deterioração tornam urgente a avaliação cirúrgica. Suporte isolado não é substituto para abordar a causa.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "World Society of Emergency Surgery — Diretriz de isquemia mesentérica aguda",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9580452/"
+    },
+    {
+      "title": "Estratégia MED — Abdome Agudo Vascular, resumo",
+      "url": "https://drive.google.com/file/d/1SU1aRFQuitz6OM2Bh7D6i0euLUdodWJR/view"
+    }
+  ],
+  "case": {
+    "title": "Dor súbita antes da defesa abdominal",
+    "presentation": "Paciente com fibrilação atrial apresenta dor abdominal intensa de início súbito, mas pouca dor à palpação inicial.",
+    "question": "Qual hipótese precisa ser avaliada com urgência?",
+    "options": [
+      "Isquemia mesentérica aguda",
+      "Condição benigna comprovada pelo exame inicial",
+      "Isquemia excluída sem peritonismo",
+      "Cólica simples por definição"
+    ],
+    "answer": 0,
+    "explanation": "Risco embólico e dor intensa sustentam investigação sem aguardar sinais abdominais tardios.",
+    "reference": {
+      "title": "World Society of Emergency Surgery — Diretriz de isquemia mesentérica aguda",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9580452/"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "isquemia-mesenterica-aguda:f001",
+      "question": "Lactato normal exclui isquemia inicial?",
+      "answer": "Não. Suspeita e contexto orientam a investigação, mesmo com exames iniciais pouco alterados."
+    },
+    {
+      "id": "isquemia-mesenterica-aguda:f002",
+      "question": "Qual exame pode localizar a causa vascular na suspeita aguda?",
+      "answer": "Angiotomografia conforme protocolo e avaliação de urgência."
+    }
+  ],
+  "questions": [
+    {
+      "id": "isquemia-mesenterica-aguda:q001",
+      "stem": "Uma mulher de 75 anos com fibrilação atrial chega com dor abdominal súbita e muito intensa. O exame encontra pouca sensibilidade inicial, sem rigidez, e o primeiro lactato está normal. A instabilidade foi avaliada e o serviço dispõe de angiotomografia e de equipe capaz de tratar causas vasculares.\n\nQual é a melhor estratégia?",
+      "options": [
+        "Dar alta porque o lactato é normal",
+        "Investigar urgentemente isquemia mesentérica com angiotomografia e acionar a equipe",
+        "Aguardar rigidez abdominal antes de investigar",
+        "Confirmar doença benigna pelo exame inicial"
+      ],
+      "answer": 1,
+      "explanation": "Dor súbita intensa com risco embólico merece investigação vascular urgente e avaliação especializada em paralelo, sem esperar achados tardios para agir.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Uma mulher de 75 anos com fibrilação atrial chega com dor abdominal súbita e muito intensa. O exame encontra pouca sensibilidade inicial, sem rigidez, e o primeiro lactato está normal. A instabilidade foi avaliada e o serviço dispõe de angiotomografia e de equipe capaz de tratar causas vasculares.\n\nQual é a melhor estratégia?",
+        "options": [
+          "Dar alta porque o lactato é normal",
+          "Investigar urgentemente isquemia mesentérica com angiotomografia e acionar a equipe",
+          "Aguardar rigidez abdominal antes de investigar",
+          "Confirmar doença benigna pelo exame inicial"
+        ],
+        "answer": 1,
+        "why": [
+          "Um lactato inicialmente normal não exclui isquemia mesentérica, especialmente na fase precoce, e não torna segura a alta num quadro de suspeita relevante.",
+          "Dor súbita intensa com risco embólico merece investigação vascular urgente e avaliação especializada em paralelo, sem esperar achados tardios para agir.",
+          "Rigidez pode representar doença avançada; esperar esse sinal pode atrasar diagnóstico e reduzir as oportunidades de controlar a falta de perfusão intestinal.",
+          "Dor desproporcional a um exame inicial pouco expressivo é uma pista de isquemia e não confirma mecanismo benigno nem dispensa investigação."
+        ],
+        "key": "Quando a suspeita é relevante, não deixe exames iniciais tranquilizadores atrasarem a avaliação da circulação intestinal.",
+        "ref": "World Society of Emergency Surgery — Diretriz de isquemia mesentérica aguda",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9580452/",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese própria com leitura textual dirigida do acervo e confronto com referências oficiais. Nenhum enunciado ou imagem do acervo foi importado.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "World Society of Emergency Surgery — Diretriz de isquemia mesentérica aguda",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9580452/",
+        "scope": "Suspeita clínica, angiotomografia urgente e tratamento multidisciplinar."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Estratégia MED — Abdome Agudo Vascular, resumo",
+        "url": "https://drive.google.com/file/d/1SU1aRFQuitz6OM2Bh7D6i0euLUdodWJR/view",
+        "scope": "Leitura dirigida à isquemia aguda, mecanismos arterial, venoso e não oclusivo e reconhecimento clínico. Arquivo no grupo “13. Abdome Agudo Vascular” da coleção “Cirurgia - Extensivo”; não equivale à leitura integral da pasta.",
+        "driveFileId": "1SU1aRFQuitz6OM2Bh7D6i0euLUdodWJR",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}
