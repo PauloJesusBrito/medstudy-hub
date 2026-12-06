@@ -1,0 +1,147 @@
+{
+  "schemaVersion": 1,
+  "id": "rotura-prematura-de-membranas",
+  "legacyIndex": null,
+  "area": "Ginecologia e Obstetrícia",
+  "specialty": "Obstetrícia",
+  "title": "Rotura prematura de membranas",
+  "subtitle": "Confirmação, riscos de infecção e planejamento pela idade gestacional",
+  "summary": [
+    [
+      "Rotura antes do trabalho de parto não significa sempre prematuridade",
+      "A expressão descreve o momento relativo ao início do trabalho de parto. Se ocorre antes de 37 semanas, é rotura pré-termo. Registre a idade gestacional e o início da perda, e avalie vitalidade fetal, sinais maternos, sangramento e contrações."
+    ],
+    [
+      "Exame especular antes de toque digital",
+      "O exame especular estéril pode mostrar acúmulo de líquido ou saída pelo colo. Se não houver líquido visível, testes complementares conforme protocolo ajudam no contexto clínico; ultrassom é auxiliar, não faz a confirmação sozinho. Evite toque digital rotineiro se não houver indicação obstétrica, especialmente no manejo expectante."
+    ],
+    [
+      "Quando o plano precisa mudar",
+      "Febre, dor uterina, alterações da frequência cardíaca fetal, sangramento importante ou sinais de prolapso de cordão exigem avaliação imediata. O plano para paciente estável depende de idade gestacional, infecção, vitalidade e recursos da rede. Antibiótico de latência, corticoide e profilaxias seguem protocolos de indicação próprios, sem extrapolar uma conduta única para todas as idades gestacionais."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Rotura antes do trabalho de parto não significa sempre prematuridade",
+      "html": "<p>A expressão descreve o momento relativo ao início do trabalho de parto. Se ocorre antes de 37 semanas, é rotura pré-termo. Registre a idade gestacional e o início da perda, e avalie vitalidade fetal, sinais maternos, sangramento e contrações.</p>"
+    },
+    {
+      "title": "Exame especular antes de toque digital",
+      "html": "<p>O exame especular estéril pode mostrar acúmulo de líquido ou saída pelo colo. Se não houver líquido visível, testes complementares conforme protocolo ajudam no contexto clínico; ultrassom é auxiliar, não faz a confirmação sozinho. Evite toque digital rotineiro se não houver indicação obstétrica, especialmente no manejo expectante.</p>"
+    },
+    {
+      "title": "Quando o plano precisa mudar",
+      "html": "<p>Febre, dor uterina, alterações da frequência cardíaca fetal, sangramento importante ou sinais de prolapso de cordão exigem avaliação imediata. O plano para paciente estável depende de idade gestacional, infecção, vitalidade e recursos da rede. Antibiótico de latência, corticoide e profilaxias seguem protocolos de indicação próprios, sem extrapolar uma conduta única para todas as idades gestacionais.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "Ministério da Saúde — Manual de Gestação de Alto Risco",
+      "url": "https://bvsms.saude.gov.br/bvs/publicacoes/manual_gestacao_alto_risco.pdf"
+    },
+    {
+      "title": "NICE NG25 — Trabalho de parto prematuro e nascimento",
+      "url": "https://www.nice.org.uk/guidance/ng25/chapter/Recommendations"
+    },
+    {
+      "title": "Natália Carvalho — Rotura Prematura de Membranas, resumo",
+      "url": "https://drive.google.com/file/d/1TsQEdqhzqlwFZM9kyId8d4ASXVjrUop6/view"
+    }
+  ],
+  "case": {
+    "title": "Perda persistente com 31 semanas",
+    "presentation": "Gestante com 31 semanas relata perda de líquido claro, sem contrações ou febre, e procura a maternidade.",
+    "question": "Qual exame inicial ajuda confirmar?",
+    "options": [
+      "Especular estéril",
+      "Toque digital de rotina",
+      "Ultrassom isolado como confirmação definitiva",
+      "Nenhum exame até começar o parto"
+    ],
+    "answer": 0,
+    "explanation": "O exame especular permite ver líquido sem recorrer a toque digital rotineiro.",
+    "reference": {
+      "title": "Ministério da Saúde — Manual de Gestação de Alto Risco",
+      "url": "https://bvsms.saude.gov.br/bvs/publicacoes/manual_gestacao_alto_risco.pdf"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "rotura-prematura-de-membranas:f001",
+      "question": "O que define rotura pré-termo?",
+      "answer": "Rotura antes do trabalho de parto e antes de 37 semanas."
+    },
+    {
+      "id": "rotura-prematura-de-membranas:f002",
+      "question": "Ultrassom com líquido reduzido confirma a rotura sozinho?",
+      "answer": "Não. É achado auxiliar; a história, exame especular e testes indicados esclarecem."
+    }
+  ],
+  "questions": [
+    {
+      "id": "rotura-prematura-de-membranas:q001",
+      "stem": "Uma gestante de 31 semanas tem perda vaginal de líquido claro há quatro horas. Está afebril, sem dor uterina ou contrações regulares, e a avaliação fetal inicial é tranquilizadora. A equipe da maternidade vai investigar a origem da perda antes de definir o manejo.\n\nQual é a melhor avaliação inicial dirigida à hipótese de rotura?",
+      "options": [
+        "Realizar exame especular estéril e evitar toque digital de rotina",
+        "Usar apenas volume de líquido no ultrassom para confirmar",
+        "Realizar toques digitais seriados sem indicação",
+        "Dar alta porque a ausência de febre exclui rotura"
+      ],
+      "answer": 0,
+      "explanation": "Visualizar líquido ao exame especular é um passo inicial adequado, complementado conforme o protocolo quando o achado não for claro.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Uma gestante de 31 semanas tem perda vaginal de líquido claro há quatro horas. Está afebril, sem dor uterina ou contrações regulares, e a avaliação fetal inicial é tranquilizadora. A equipe da maternidade vai investigar a origem da perda antes de definir o manejo.\n\nQual é a melhor avaliação inicial dirigida à hipótese de rotura?",
+        "options": [
+          "Realizar exame especular estéril e evitar toque digital de rotina",
+          "Usar apenas volume de líquido no ultrassom para confirmar",
+          "Realizar toques digitais seriados sem indicação",
+          "Dar alta porque a ausência de febre exclui rotura"
+        ],
+        "answer": 0,
+        "why": [
+          "Visualizar líquido ao exame especular é um passo inicial adequado, complementado conforme o protocolo quando o achado não for claro.",
+          "O ultrassom auxilia a avaliação, mas o volume observado não confirma isoladamente a origem da perda nem exclui rotura quando preservado.",
+          "Toques digitais rotineiros não são necessários para confirmar a rotura e podem aumentar o risco de infecção quando a avaliação é expectante.",
+          "A febre avalia complicações infecciosas, mas sua ausência não exclui rotura e não substitui investigação e avaliação da vitalidade fetal."
+        ],
+        "key": "Confirme sem toque rotineiro e estratifique pelo contexto gestacional.",
+        "ref": "Ministério da Saúde — Manual de Gestação de Alto Risco",
+        "url": "https://bvsms.saude.gov.br/bvs/publicacoes/manual_gestacao_alto_risco.pdf",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese própria com leitura textual dirigida do acervo e confronto com referências oficiais. Nenhum enunciado ou imagem do acervo foi importado.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "Ministério da Saúde — Manual de Gestação de Alto Risco",
+        "url": "https://bvsms.saude.gov.br/bvs/publicacoes/manual_gestacao_alto_risco.pdf",
+        "scope": "Avaliação, condutas por idade gestacional e sinais de infecção."
+      },
+      {
+        "title": "NICE NG25 — Trabalho de parto prematuro e nascimento",
+        "url": "https://www.nice.org.uk/guidance/ng25/chapter/Recommendations",
+        "scope": "Diagnóstico especular e manejo da rotura pré-termo."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Natália Carvalho — Rotura Prematura de Membranas, resumo",
+        "url": "https://drive.google.com/file/d/1TsQEdqhzqlwFZM9kyId8d4ASXVjrUop6/view",
+        "scope": "Trechos sobre confirmação, infecção e conduta dependente da idade gestacional. Arquivo no grupo “2. Rotura Prematura de Membranas (RPM)” da coleção “Obstetrícia - Extensivo 25 (1)”; não equivale à leitura integral da pasta.",
+        "driveFileId": "1TsQEdqhzqlwFZM9kyId8d4ASXVjrUop6",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}

@@ -1,0 +1,138 @@
+{
+  "schemaVersion": 1,
+  "id": "aleitamento-materno-na-puericultura",
+  "legacyIndex": null,
+  "area": "Pediatria",
+  "specialty": "Puericultura",
+  "title": "Aleitamento materno na puericultura",
+  "subtitle": "Pega, transferência de leite e apoio nos primeiros meses",
+  "summary": [
+    [
+      "O que significa exclusivo",
+      "Nos primeiros seis meses, a recomendação geral é leite materno sem outros alimentos ou líquidos, inclusive água e chá. Fórmula ou outros complementos podem ser necessários em circunstâncias clínicas específicas. A partir de seis meses, alimentação complementar adequada e manutenção da amamentação até dois anos ou mais são recomendadas."
+    ],
+    [
+      "Observe uma mamada antes de concluir que falta leite",
+      "Verifique posição, conforto, se a boca abocanha a mama com boa abertura e se há sucção seguida de deglutição. Escute a queixa de dor e cheque feridas, frequência de mamadas, ganho ponderal e eliminações. Mamas menos cheias ou choro isolado não provam baixa produção."
+    ],
+    [
+      "Combine apoio com segurança",
+      "Ajuste a técnica com a família e estabeleça retorno. Avalie prontamente baixa ingestão suspeita, redução de diurese, letargia, icterícia importante ou ganho de peso inadequado. Se complemento for indicado, faça plano individualizado e ofereça apoio para manter produção quando apropriado."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "O que significa exclusivo",
+      "html": "<p>Nos primeiros seis meses, a recomendação geral é leite materno sem outros alimentos ou líquidos, inclusive água e chá. Fórmula ou outros complementos podem ser necessários em circunstâncias clínicas específicas. A partir de seis meses, alimentação complementar adequada e manutenção da amamentação até dois anos ou mais são recomendadas.</p>"
+    },
+    {
+      "title": "Observe uma mamada antes de concluir que falta leite",
+      "html": "<p>Verifique posição, conforto, se a boca abocanha a mama com boa abertura e se há sucção seguida de deglutição. Escute a queixa de dor e cheque feridas, frequência de mamadas, ganho ponderal e eliminações. Mamas menos cheias ou choro isolado não provam baixa produção.</p>"
+    },
+    {
+      "title": "Combine apoio com segurança",
+      "html": "<p>Ajuste a técnica com a família e estabeleça retorno. Avalie prontamente baixa ingestão suspeita, redução de diurese, letargia, icterícia importante ou ganho de peso inadequado. Se complemento for indicado, faça plano individualizado e ofereça apoio para manter produção quando apropriado.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "Ministério da Saúde — Amamentação",
+      "url": "https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/a/aleitamento-materno"
+    },
+    {
+      "title": "Lígia Modelli — Aleitamento Materno, resumo de 2023",
+      "url": "https://drive.google.com/file/d/1XzE5ah_x0hlX6UOq01VEhA4_iORqhlAU/view"
+    }
+  ],
+  "case": {
+    "title": "Dor durante as mamadas",
+    "presentation": "Mãe de recém-nascido relata fissuras e dor desde a alta. A criança está estável e os registros de peso e diurese estão disponíveis.",
+    "question": "Qual primeiro passo de apoio?",
+    "options": [
+      "Observar a mamada e rever transferência e crescimento",
+      "Prescrever água ao recém-nascido",
+      "Considerar fissura prova de baixa produção",
+      "Orientar suspensão definitiva sem avaliação"
+    ],
+    "answer": 0,
+    "explanation": "A avaliação direta identifica problemas modificáveis e ajuda a verificar se o bebê recebe leite suficiente.",
+    "reference": {
+      "title": "Ministério da Saúde — Amamentação",
+      "url": "https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/a/aleitamento-materno"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "aleitamento-materno-na-puericultura:f001",
+      "question": "É necessário oferecer água de rotina a lactente em aleitamento exclusivo?",
+      "answer": "Não. A recomendação geral é leite materno exclusivo nos primeiros seis meses, sem água nem chá."
+    },
+    {
+      "id": "aleitamento-materno-na-puericultura:f002",
+      "question": "Quais dados ajudam a avaliar transferência de leite?",
+      "answer": "Deglutição durante mamada, trajetória de peso e eliminações, no contexto da idade e do exame."
+    }
+  ],
+  "questions": [
+    {
+      "id": "aleitamento-materno-na-puericultura:q001",
+      "stem": "Uma mãe de um bebê de três semanas refere dor persistente nas mamadas e receio de que seu leite seja insuficiente. A criança está alerta, sem sinais de desidratação, e apresentou ganho de peso esperado nos registros da unidade. Ela quer continuar amamentando e pede uma orientação prática.\n\nQual abordagem inicial é mais útil?",
+      "options": [
+        "Observar a mamada, revisar pega e oferecer seguimento",
+        "Indicar água ou chá entre mamadas",
+        "Diagnosticar insuficiência de leite pela dor isolada",
+        "Recomendar suspensão definitiva do aleitamento"
+      ],
+      "answer": 0,
+      "explanation": "A observação direta permite ajustar a técnica e reconhecer outros motivos de dor, enquanto o ganho esperado ajuda a avaliar a transferência.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Uma mãe de um bebê de três semanas refere dor persistente nas mamadas e receio de que seu leite seja insuficiente. A criança está alerta, sem sinais de desidratação, e apresentou ganho de peso esperado nos registros da unidade. Ela quer continuar amamentando e pede uma orientação prática.\n\nQual abordagem inicial é mais útil?",
+        "options": [
+          "Observar a mamada, revisar pega e oferecer seguimento",
+          "Indicar água ou chá entre mamadas",
+          "Diagnosticar insuficiência de leite pela dor isolada",
+          "Recomendar suspensão definitiva do aleitamento"
+        ],
+        "answer": 0,
+        "why": [
+          "A observação direta permite ajustar a técnica e reconhecer outros motivos de dor, enquanto o ganho esperado ajuda a avaliar a transferência.",
+          "Água ou chá não corrigem a dor ou a pega e não são indicados por rotina durante o período de aleitamento exclusivo.",
+          "A dor merece avaliação, mas isoladamente não demonstra baixa produção, especialmente quando a criança tem trajetória ponderal e hidratação adequadas.",
+          "Suspensão definitiva sem avaliação não responde à preferência da mãe e pode deixar de corrigir um problema tratável de amamentação."
+        ],
+        "key": "Observe, ajuste e reavalie em vez de presumir baixa produção.",
+        "ref": "Ministério da Saúde — Amamentação",
+        "url": "https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/a/aleitamento-materno",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese própria com leitura textual dirigida do acervo e confronto com referências oficiais. Nenhum enunciado ou imagem do acervo foi importado.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "Ministério da Saúde — Amamentação",
+        "url": "https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/a/aleitamento-materno",
+        "scope": "Aleitamento exclusivo, duração e apoio."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Lígia Modelli — Aleitamento Materno, resumo de 2023",
+        "url": "https://drive.google.com/file/d/1XzE5ah_x0hlX6UOq01VEhA4_iORqhlAU/view",
+        "scope": "Trechos de aleitamento exclusivo, técnica e problemas da amamentação; sem reproduzir ilustrações. Arquivo no grupo “17. Aleitamento Materno” da coleção “Pediatria - Extensivo”; não equivale à leitura integral da pasta.",
+        "driveFileId": "1XzE5ah_x0hlX6UOq01VEhA4_iORqhlAU",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}

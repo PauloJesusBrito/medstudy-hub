@@ -1,0 +1,138 @@
+{
+  "schemaVersion": 1,
+  "id": "espondiloartrite-axial",
+  "legacyIndex": null,
+  "area": "Clínica Médica",
+  "specialty": "Reumatologia",
+  "title": "Espondiloartrite axial",
+  "subtitle": "Padrão inflamatório, manifestações associadas e avaliação da sacroilíaca",
+  "summary": [
+    [
+      "Procure um conjunto de pistas",
+      "Lombalgia que começou antes dos 45 anos, dura meses, piora em repouso e melhora com movimento, rigidez matinal ou dor glútea alternante favorece perfil inflamatório. Questione uveíte, psoríase, doença inflamatória intestinal, entesite e antecedentes familiares. Nenhum achado isolado é específico."
+    ],
+    [
+      "Imagem e HLA respondem perguntas distintas",
+      "HLA-B27 pode aumentar ou reduzir probabilidade em contexto apropriado, não confirma sozinho. Radiografia sacroilíaca pode ser normal no início; RM pode mostrar lesões inflamatórias em casos selecionados, mas alterações por outras causas também existem. Critérios de classificação não substituem diagnóstico clínico."
+    ],
+    [
+      "O cuidado não se resume a escalar medicamentos",
+      "Apoie atividade física e fisioterapia conforme capacidade, revise tabagismo e impacto funcional. Tratamento farmacológico depende de atividade, contraindicações e manifestações associadas, com reavaliação especializada. Olho vermelho doloroso e fotofobia em pessoa com suspeita de uveíte requerem avaliação ocular urgente."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Procure um conjunto de pistas",
+      "html": "<p>Lombalgia que começou antes dos 45 anos, dura meses, piora em repouso e melhora com movimento, rigidez matinal ou dor glútea alternante favorece perfil inflamatório. Questione uveíte, psoríase, doença inflamatória intestinal, entesite e antecedentes familiares. Nenhum achado isolado é específico.</p>"
+    },
+    {
+      "title": "Imagem e HLA respondem perguntas distintas",
+      "html": "<p>HLA-B27 pode aumentar ou reduzir probabilidade em contexto apropriado, não confirma sozinho. Radiografia sacroilíaca pode ser normal no início; RM pode mostrar lesões inflamatórias em casos selecionados, mas alterações por outras causas também existem. Critérios de classificação não substituem diagnóstico clínico.</p>"
+    },
+    {
+      "title": "O cuidado não se resume a escalar medicamentos",
+      "html": "<p>Apoie atividade física e fisioterapia conforme capacidade, revise tabagismo e impacto funcional. Tratamento farmacológico depende de atividade, contraindicações e manifestações associadas, com reavaliação especializada. Olho vermelho doloroso e fotofobia em pessoa com suspeita de uveíte requerem avaliação ocular urgente.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "ASAS–EULAR — Manejo da espondiloartrite axial, atualização de 2022",
+      "url": "https://ard.bmj.com/content/82/1/19"
+    },
+    {
+      "title": "Taysa Moreira — Espondiloartrites, resumo",
+      "url": "https://drive.google.com/file/d/1VSFNmxR1eoGkFy5xohCXPZOUNrA3mDfj/view"
+    }
+  ],
+  "case": {
+    "title": "Lombalgia e uveíte prévia",
+    "presentation": "Adulto jovem relata rigidez matinal e melhora da dor ao se movimentar. Já teve uveíte anterior.",
+    "question": "Qual hipótese merece investigação?",
+    "options": [
+      "Espondiloartrite axial",
+      "Lombalgia mecânica comprovada",
+      "Fibromialgia confirmada por uveíte",
+      "Exclusão de doença inflamatória sem testar"
+    ],
+    "answer": 0,
+    "explanation": "A associação de dor de padrão inflamatório com uveíte aumenta a suspeita sem fechar o diagnóstico.",
+    "reference": {
+      "title": "ASAS–EULAR — Manejo da espondiloartrite axial, atualização de 2022",
+      "url": "https://ard.bmj.com/content/82/1/19"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "espondiloartrite-axial:f001",
+      "question": "Radiografia normal exclui espondiloartrite axial?",
+      "answer": "Não. Pode não haver alterações radiográficas iniciais; a investigação depende da hipótese clínica."
+    },
+    {
+      "id": "espondiloartrite-axial:f002",
+      "question": "Para que serve HLA-B27 na avaliação?",
+      "answer": "Para modificar probabilidade em contexto apropriado, não como confirmação isolada ou teste universal."
+    }
+  ],
+  "questions": [
+    {
+      "id": "espondiloartrite-axial:q001",
+      "stem": "Um homem de 29 anos relata lombalgia há nove meses, pior no repouso e ao despertar, com melhora durante atividade. Foi tratado recentemente por uveíte anterior e tem exame neurológico normal. A primeira radiografia de sacroilíacas não mostrou alterações inequívocas, e os sintomas persistem.\n\nQual interpretação e conduta são as mais apropriadas?",
+      "options": [
+        "Excluir doença inflamatória por radiografia normal",
+        "Diagnosticar apenas lombalgia mecânica porque melhora ao se mover",
+        "Investigar espondiloartrite axial com avaliação clínica especializada",
+        "Usar HLA-B27 como prova absoluta se positivo"
+      ],
+      "answer": 2,
+      "explanation": "Persistência da suspeita indica avaliação especializada e investigação escolhida pelo contexto, que pode incluir imagem adicional e testes para diagnósticos diferenciais.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Um homem de 29 anos relata lombalgia há nove meses, pior no repouso e ao despertar, com melhora durante atividade. Foi tratado recentemente por uveíte anterior e tem exame neurológico normal. A primeira radiografia de sacroilíacas não mostrou alterações inequívocas, e os sintomas persistem.\n\nQual interpretação e conduta são as mais apropriadas?",
+        "options": [
+          "Excluir doença inflamatória por radiografia normal",
+          "Diagnosticar apenas lombalgia mecânica porque melhora ao se mover",
+          "Investigar espondiloartrite axial com avaliação clínica especializada",
+          "Usar HLA-B27 como prova absoluta se positivo"
+        ],
+        "answer": 2,
+        "why": [
+          "A radiografia inicial pode ser normal na forma não radiográfica e não sobrepõe o conjunto de características clínicas com uveíte.",
+          "Melhora com exercício, dor em repouso e uveíte sugerem um perfil inflamatório e não autorizam rotular automaticamente como dor mecânica.",
+          "Persistência da suspeita indica avaliação especializada e investigação escolhida pelo contexto, que pode incluir imagem adicional e testes para diagnósticos diferenciais.",
+          "HLA-B27 positivo indica associação em contexto adequado, mas não confirma sozinho a presença de espondiloartrite nem determina tratamento por si só."
+        ],
+        "key": "Integre curso da dor, manifestações associadas e limites da imagem inicial.",
+        "ref": "ASAS–EULAR — Manejo da espondiloartrite axial, atualização de 2022",
+        "url": "https://ard.bmj.com/content/82/1/19",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese própria com leitura textual dirigida do acervo e confronto com referências oficiais. Nenhum enunciado ou imagem do acervo foi importado.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "ASAS–EULAR — Manejo da espondiloartrite axial, atualização de 2022",
+        "url": "https://ard.bmj.com/content/82/1/19",
+        "scope": "Avaliação clínica, exercício, tratamento e decisão compartilhada."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Taysa Moreira — Espondiloartrites, resumo",
+        "url": "https://drive.google.com/file/d/1VSFNmxR1eoGkFy5xohCXPZOUNrA3mDfj/view",
+        "scope": "Trechos sobre lombalgia inflamatória, uveíte, entesite e interpretação de HLA-B27. Arquivo no grupo “4. Espondiloartrite” da coleção “Reumatologia”; não equivale à leitura integral da pasta.",
+        "driveFileId": "1VSFNmxR1eoGkFy5xohCXPZOUNrA3mDfj",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}
