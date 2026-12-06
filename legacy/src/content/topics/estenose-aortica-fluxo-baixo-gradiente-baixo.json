@@ -1,0 +1,126 @@
+{
+  "schemaVersion": 1,
+  "id": "estenose-aortica-fluxo-baixo-gradiente-baixo",
+  "legacyIndex": null,
+  "area": "Clínica Médica",
+  "specialty": "Cardiologia",
+  "title": "Estenose aórtica com baixo fluxo e baixo gradiente",
+  "subtitle": "Como investigar a discordância entre área valvar e gradiente no ecocardiograma",
+  "summary": [
+    [
+      "Uma área pequena com gradiente baixo pede conferência",
+      "Quando a área valvar calculada sugere estenose importante, mas o gradiente é menor que o esperado, revise a qualidade das medidas, incluindo via de saída do ventrículo esquerdo e alinhamento do Doppler. Interprete com pressão arterial, fluxo, função ventricular e sintomas."
+    ],
+    [
+      "Entenda por que o gradiente pode subestimar a gravidade",
+      "Em fluxo reduzido, o gradiente pode ser baixo mesmo com obstrução importante. A estenose também pode parecer grave pela área calculada quando a abertura está limitada pelo fluxo. Por isso, nem área nem gradiente isolado decidem se a estenose é verdadeiramente importante."
+    ],
+    [
+      "Use exames complementares conforme o padrão",
+      "Com baixo fluxo e fração de ejeção reduzida, ecocardiograma de estresse com dobutamina pode ajudar na avaliação especializada. A tomografia cardíaca para quantificar cálcio valvar pode complementar casos selecionados. A equipe de valvopatias integra o conjunto antes de recomendar intervenção."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Uma área pequena com gradiente baixo pede conferência",
+      "html": "<p>Quando a área valvar calculada sugere estenose importante, mas o gradiente é menor que o esperado, revise a qualidade das medidas, incluindo via de saída do ventrículo esquerdo e alinhamento do Doppler. Interprete com pressão arterial, fluxo, função ventricular e sintomas.</p>"
+    },
+    {
+      "title": "Entenda por que o gradiente pode subestimar a gravidade",
+      "html": "<p>Em fluxo reduzido, o gradiente pode ser baixo mesmo com obstrução importante. A estenose também pode parecer grave pela área calculada quando a abertura está limitada pelo fluxo. Por isso, nem área nem gradiente isolado decidem se a estenose é verdadeiramente importante.</p>"
+    },
+    {
+      "title": "Use exames complementares conforme o padrão",
+      "html": "<p>Com baixo fluxo e fração de ejeção reduzida, ecocardiograma de estresse com dobutamina pode ajudar na avaliação especializada. A tomografia cardíaca para quantificar cálcio valvar pode complementar casos selecionados. A equipe de valvopatias integra o conjunto antes de recomendar intervenção.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "ESC/EACTS — diretriz de valvopatias de 2025",
+      "url": "https://academic.oup.com/eurheartj/article/46/44/4635/8234488"
+    }
+  ],
+  "case": {
+    "title": "Área valvar pequena, gradiente discreto e função ventricular reduzida",
+    "presentation": "Pessoa com dispneia tem área valvar pequena, gradiente abaixo do esperado e fração de ejeção reduzida.",
+    "question": "O gradiente baixo basta para excluir estenose importante?",
+    "options": [
+      "Sim, independentemente do fluxo",
+      "Não; confirme medidas, fluxo e considere avaliação multimodal",
+      "Sim, se a pressão arterial estiver normal",
+      "Não; por isso toda pessoa deve seguir diretamente para intervenção"
+    ],
+    "answer": 1,
+    "explanation": "O valor do gradiente depende do fluxo. A discordância exige esclarecimento antes de decidir conduta definitiva.",
+    "reference": {
+      "title": "ESC/EACTS — diretriz de valvopatias de 2025",
+      "url": "https://academic.oup.com/eurheartj/article/46/44/4635/8234488"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "estenose-aortica-fluxo-baixo-gradiente-baixo:f001",
+      "question": "Qual a primeira etapa diante de medidas discordantes?",
+      "answer": "Revisar qualidade técnica e integrar medidas de fluxo, função ventricular, pressão arterial e sintomas."
+    },
+    {
+      "id": "estenose-aortica-fluxo-baixo-gradiente-baixo:f002",
+      "question": "Quando o eco com dobutamina pode ser útil?",
+      "answer": "Em baixo fluxo e baixo gradiente com fração de ejeção reduzida, conforme avaliação especializada."
+    }
+  ],
+  "questions": [
+    {
+      "id": "estenose-aortica-fluxo-baixo-gradiente-baixo:q001",
+      "stem": "Uma pessoa de 76 anos investiga dispneia aos esforços. O ecocardiograma mostra área valvar aórtica calculada pequena, gradiente médio abaixo da faixa usual da estenose grave e fração de ejeção reduzida. O volume sistólico indexado foi descrito como baixo. O laudo aponta discordância entre os parâmetros de gravidade.\n\nQual plano é mais apropriado?",
+      "options": [
+        "Descartar estenose grave pelo gradiente baixo",
+        "Indicar intervenção valvar imediata só pela área calculada",
+        "Revisar a qualidade das medidas e investigar a discordância com avaliação especializada",
+        "Definir a gravidade apenas pela presença de dispneia"
+      ],
+      "answer": 2,
+      "explanation": "Rever o ecocardiograma e considerar exames complementares conforme a função ventricular ajuda a distinguir estenose verdadeiramente grave de uma aparência dependente do fluxo.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Uma pessoa de 76 anos investiga dispneia aos esforços. O ecocardiograma mostra área valvar aórtica calculada pequena, gradiente médio abaixo da faixa usual da estenose grave e fração de ejeção reduzida. O volume sistólico indexado foi descrito como baixo. O laudo aponta discordância entre os parâmetros de gravidade.\n\nQual plano é mais apropriado?",
+        "options": [
+          "Descartar estenose grave pelo gradiente baixo",
+          "Indicar intervenção valvar imediata só pela área calculada",
+          "Revisar a qualidade das medidas e investigar a discordância com avaliação especializada",
+          "Definir a gravidade apenas pela presença de dispneia"
+        ],
+        "answer": 2,
+        "why": [
+          "Com fluxo reduzido, o gradiente pode ser baixo apesar de obstrução importante, então não pode ser usado sozinho para excluir gravidade.",
+          "Área pequena isolada também pode enganar. Antes de intervenção, a equipe deve integrar medidas e, quando necessário, confirmação adicional da gravidade.",
+          "Rever o ecocardiograma e considerar exames complementares conforme a função ventricular ajuda a distinguir estenose verdadeiramente grave de uma aparência dependente do fluxo.",
+          "Dispneia aumenta a prioridade da avaliação, mas pode ter múltiplas causas e não determina isoladamente o grau anatômico ou hemodinâmico da estenose."
+        ],
+        "key": "Discordância em baixo fluxo é uma pergunta diagnóstica, não uma resposta pronta.",
+        "ref": "ESC/EACTS — diretriz de valvopatias de 2025",
+        "url": "https://academic.oup.com/eurheartj/article/46/44/4635/8234488",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "O grupo não tem candidato textual no inventário atual. A diretriz ESC/EACTS é fonte alternativa e não conta como leitura da pasta.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": false,
+    "externalReview": [
+      {
+        "title": "ESC/EACTS — diretriz de valvopatias de 2025",
+        "url": "https://academic.oup.com/eurheartj/article/46/44/4635/8234488",
+        "scope": "Verificação de medidas, avaliação do fluxo e função ventricular, papel do eco de estresse e do cálcio valvar."
+      }
+    ],
+    "sourceCoverage": []
+  }
+}

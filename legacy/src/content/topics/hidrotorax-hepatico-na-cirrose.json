@@ -1,0 +1,135 @@
+{
+  "schemaVersion": 1,
+  "id": "hidrotorax-hepatico-na-cirrose",
+  "legacyIndex": null,
+  "area": "Clínica Médica",
+  "specialty": "Hepatologia",
+  "title": "Hidrotórax hepático: derrame pleural na pessoa com cirrose",
+  "subtitle": "Confirmação diagnóstica, diferenciais e por que o dreno não é de rotina",
+  "summary": [
+    [
+      "Em cirrose, derrame pleural não é automaticamente hidrotórax",
+      "A passagem de líquido pela região diafragmática pode produzir derrame, frequentemente à direita, inclusive sem ascite clinicamente evidente. Considere causas cardíacas, pulmonares, malignas e infecciosas; o contexto da hipertensão portal sozinho não encerra a investigação."
+    ],
+    [
+      "Derrame novo ou não explicado costuma exigir caracterização",
+      "A toracocentese diagnóstica, se clinicamente apropriada, permite analisar características do líquido e investigar infecção. Febre, dor ou deterioração precisam de avaliação rápida, inclusive para excluir pneumonia e infecção pleural. Integre resultados do líquido, sangue, imagens e contexto clínico."
+    ],
+    [
+      "Planeje manejo da causa e evite dreno contínuo de rotina",
+      "Em hidrotórax hepático não complicado, a drenagem contínua pode levar a perdas de líquido e proteína, disfunção renal e infecção. O plano pode envolver diuréticos, restrição de sódio, alívio de sintomas quando indicado e avaliação especializada para terapias definitivas ou transplante em casos selecionados. Pus franco ou outra causa de derrame exige avaliação específica."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Em cirrose, derrame pleural não é automaticamente hidrotórax",
+      "html": "<p>A passagem de líquido pela região diafragmática pode produzir derrame, frequentemente à direita, inclusive sem ascite clinicamente evidente. Considere causas cardíacas, pulmonares, malignas e infecciosas; o contexto da hipertensão portal sozinho não encerra a investigação.</p>"
+    },
+    {
+      "title": "Derrame novo ou não explicado costuma exigir caracterização",
+      "html": "<p>A toracocentese diagnóstica, se clinicamente apropriada, permite analisar características do líquido e investigar infecção. Febre, dor ou deterioração precisam de avaliação rápida, inclusive para excluir pneumonia e infecção pleural. Integre resultados do líquido, sangue, imagens e contexto clínico.</p>"
+    },
+    {
+      "title": "Planeje manejo da causa e evite dreno contínuo de rotina",
+      "html": "<p>Em hidrotórax hepático não complicado, a drenagem contínua pode levar a perdas de líquido e proteína, disfunção renal e infecção. O plano pode envolver diuréticos, restrição de sódio, alívio de sintomas quando indicado e avaliação especializada para terapias definitivas ou transplante em casos selecionados. Pus franco ou outra causa de derrame exige avaliação específica.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "AASLD — orientação sobre ascite, peritonite bacteriana espontânea e síndrome hepatorrenal",
+      "url": "https://onlinelibrary.wiley.com/doi/full/10.1002/hep.31884"
+    },
+    {
+      "title": "AASLD — diagnóstico e manejo do hidrotórax hepático",
+      "url": "https://www.aasld.org/liver-fellow-network/core-series/back-basics/diagnosis-and-management-hepatic-hydrothorax"
+    }
+  ],
+  "case": {
+    "title": "Derrame à direita novo em paciente cirrótico",
+    "presentation": "Adulto com cirrose e dispneia tem derrame pleural novo predominantemente à direita, ainda sem causa definida.",
+    "question": "O que deve orientar a abordagem?",
+    "options": [
+      "Atribuir automaticamente à ascite",
+      "Caracterizar o derrame e investigar outras causas, com toracocentese se indicada",
+      "Indicar dreno contínuo em todo caso",
+      "Afastar hidrotórax pela ausência de ascite evidente"
+    ],
+    "answer": 1,
+    "explanation": "O derrame novo exige avaliação de causa; a cirrose aumenta a suspeita, mas não exclui diagnósticos alternativos.",
+    "reference": {
+      "title": "AASLD — orientação sobre ascite, peritonite bacteriana espontânea e síndrome hepatorrenal",
+      "url": "https://onlinelibrary.wiley.com/doi/full/10.1002/hep.31884"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "hidrotorax-hepatico-na-cirrose:f001",
+      "question": "Hidrotórax hepático exige ascite visível?",
+      "answer": "Não. Pode se apresentar sem ascite clinicamente evidente."
+    },
+    {
+      "id": "hidrotorax-hepatico-na-cirrose:f002",
+      "question": "Dreno torácico contínuo é rotina no hidrotórax hepático não complicado?",
+      "answer": "Não. Há riscos importantes, e indicações de drenagem por outra causa exigem avaliação separada."
+    }
+  ],
+  "questions": [
+    {
+      "id": "hidrotorax-hepatico-na-cirrose:q001",
+      "stem": "Uma mulher com cirrose e hipertensão portal relata dispneia progressiva. A imagem mostra derrame pleural novo à direita, sem etiologia caracterizada. Está estável, sem febre, e não tem ascite evidente ao exame. A equipe discute se basta atribuir o achado à cirrose e se deve instalar um dreno de rotina.\n\nQual abordagem é mais apropriada?",
+      "options": [
+        "Afastar hidrotórax imediatamente porque não há ascite visível",
+        "Assumir origem hepática pela localização e instalar dreno contínuo",
+        "Investigar a causa e considerar toracocentese diagnóstica, evitando dreno rotineiro se for hidrotórax não complicado",
+        "Desconsiderar o derrame porque não há febre"
+      ],
+      "answer": 2,
+      "explanation": "Caracterizar um derrame novo ajuda a distinguir diagnósticos concorrentes, e a indicação de drenagem depende de complicações e da origem confirmada.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Uma mulher com cirrose e hipertensão portal relata dispneia progressiva. A imagem mostra derrame pleural novo à direita, sem etiologia caracterizada. Está estável, sem febre, e não tem ascite evidente ao exame. A equipe discute se basta atribuir o achado à cirrose e se deve instalar um dreno de rotina.\n\nQual abordagem é mais apropriada?",
+        "options": [
+          "Afastar hidrotórax imediatamente porque não há ascite visível",
+          "Assumir origem hepática pela localização e instalar dreno contínuo",
+          "Investigar a causa e considerar toracocentese diagnóstica, evitando dreno rotineiro se for hidrotórax não complicado",
+          "Desconsiderar o derrame porque não há febre"
+        ],
+        "answer": 2,
+        "why": [
+          "Hidrotórax pode ocorrer sem ascite palpável ou evidente; a causa precisa ser avaliada com os dados clínicos e exames apropriados.",
+          "A localização é compatível, mas não diagnóstica. Dreno contínuo no hidrotórax não complicado pode aumentar risco de perdas importantes e disfunção renal.",
+          "Caracterizar um derrame novo ajuda a distinguir diagnósticos concorrentes, e a indicação de drenagem depende de complicações e da origem confirmada.",
+          "Ausência de febre não determina a causa do derrame e não impede que causas relevantes, inclusive infecciosas em alguns casos, mereçam investigação."
+        ],
+        "key": "Cirrrose orienta o diagnóstico diferencial, não substitui a avaliação de derrame pleural novo.",
+        "ref": "AASLD — orientação sobre ascite, peritonite bacteriana espontânea e síndrome hepatorrenal",
+        "url": "https://onlinelibrary.wiley.com/doi/full/10.1002/hep.31884",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "O grupo não tem candidato textual no inventário atual. Usa-se a AASLD como alternativa, sem registrar leitura do grupo.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": false,
+    "externalReview": [
+      {
+        "title": "AASLD — orientação sobre ascite, peritonite bacteriana espontânea e síndrome hepatorrenal",
+        "url": "https://onlinelibrary.wiley.com/doi/full/10.1002/hep.31884",
+        "scope": "Reconhecimento de hidrotórax hepático, análise do derrame e princípios do manejo."
+      },
+      {
+        "title": "AASLD — diagnóstico e manejo do hidrotórax hepático",
+        "url": "https://www.aasld.org/liver-fellow-network/core-series/back-basics/diagnosis-and-management-hepatic-hydrothorax",
+        "scope": "Punção para derrame novo, diferenciais e riscos de drenagem torácica de rotina."
+      }
+    ],
+    "sourceCoverage": []
+  }
+}

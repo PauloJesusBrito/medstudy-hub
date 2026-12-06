@@ -1,0 +1,126 @@
+{
+  "schemaVersion": 1,
+  "id": "pericardite-recorrente-reavaliacao",
+  "legacyIndex": null,
+  "area": "Clínica Médica",
+  "specialty": "Cardiologia",
+  "title": "Pericardite recorrente: como reconhecer uma recaída",
+  "subtitle": "Intervalo de remissão, evidência de inflamação e sinais que mudam a urgência",
+  "summary": [
+    [
+      "Reconstitua a evolução desde o episódio inicial",
+      "Um novo episódio após remissão clínica é diferente de sintomas que nunca desapareceram ou que voltam precocemente durante redução do tratamento. Em ambos os cenários, confirme se há sinais compatíveis com inflamação pericárdica e considere outros diagnósticos para dor torácica."
+    ],
+    [
+      "Procure dados objetivos, especialmente se o padrão mudou",
+      "ECG, marcadores inflamatórios e ecocardiograma podem ajudar conforme a apresentação. A ressonância cardíaca pode ser útil quando a suspeita persiste e os dados usuais não esclarecem se há inflamação. Um exame isolado não resolve todo caso."
+    ],
+    [
+      "Não atribua instabilidade a uma recaída simples",
+      "Hipotensão, piora respiratória, derrame importante ou suspeita de acometimento miocárdico mudam a prioridade e exigem avaliação imediata. Em doença recorrente confirmada e sem instabilidade, a estratégia considera a causa, tratamentos anteriores e seguimento especializado."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Reconstitua a evolução desde o episódio inicial",
+      "html": "<p>Um novo episódio após remissão clínica é diferente de sintomas que nunca desapareceram ou que voltam precocemente durante redução do tratamento. Em ambos os cenários, confirme se há sinais compatíveis com inflamação pericárdica e considere outros diagnósticos para dor torácica.</p>"
+    },
+    {
+      "title": "Procure dados objetivos, especialmente se o padrão mudou",
+      "html": "<p>ECG, marcadores inflamatórios e ecocardiograma podem ajudar conforme a apresentação. A ressonância cardíaca pode ser útil quando a suspeita persiste e os dados usuais não esclarecem se há inflamação. Um exame isolado não resolve todo caso.</p>"
+    },
+    {
+      "title": "Não atribua instabilidade a uma recaída simples",
+      "html": "<p>Hipotensão, piora respiratória, derrame importante ou suspeita de acometimento miocárdico mudam a prioridade e exigem avaliação imediata. Em doença recorrente confirmada e sem instabilidade, a estratégia considera a causa, tratamentos anteriores e seguimento especializado.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "ESC — diretriz de miocardite e pericardite de 2025",
+      "url": "https://www.escardio.org/guidelines/clinical-practice-guidelines/all-esc-practice-guidelines/myocarditis-and-pericarditis/"
+    }
+  ],
+  "case": {
+    "title": "Nova dor posicional após remissão",
+    "presentation": "Adulto com pericardite documentada teve remissão, mas voltou com dor torácica posicional e elevação de marcador inflamatório.",
+    "question": "Qual abordagem é mais apropriada?",
+    "options": [
+      "Reavaliar se há inflamação compatível e estratificar gravidade",
+      "Presumir recorrência sem avaliação",
+      "Ignorar a dor por ter tratado a pericardite anterior",
+      "Diagnosticar miocardite apenas pela dor posicional"
+    ],
+    "answer": 0,
+    "explanation": "O intervalo de remissão e a dor compatível levantam a hipótese, mas a confirmação e a avaliação de gravidade continuam necessárias.",
+    "reference": {
+      "title": "ESC — diretriz de miocardite e pericardite de 2025",
+      "url": "https://www.escardio.org/guidelines/clinical-practice-guidelines/all-esc-practice-guidelines/myocarditis-and-pericarditis/"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "pericardite-recorrente-reavaliacao:f001",
+      "question": "O que diferencia recorrência de doença incessante?",
+      "answer": "Na recorrência, há novo episódio após remissão; na doença incessante, há manutenção dos sintomas ou recaída precoce no curso do tratamento."
+    },
+    {
+      "id": "pericardite-recorrente-reavaliacao:f002",
+      "question": "Quando a ressonância pode ajudar?",
+      "answer": "Quando é importante documentar inflamação e a avaliação inicial deixou dúvida, conforme o caso e o acesso."
+    }
+  ],
+  "questions": [
+    {
+      "id": "pericardite-recorrente-reavaliacao:q001",
+      "stem": "Um homem de 40 anos com episódio documentado de pericardite retornou às atividades após um período assintomático. Dois meses depois, procura atendimento por nova dor que piora ao deitar e melhora ao inclinar o tronco para frente. Está hemodinamicamente estável, mas ainda não fez ECG ou exames de inflamação.\n\nQual é o próximo passo mais apropriado?",
+      "options": [
+        "Reavaliar evidências objetivas de inflamação e gravidade, considerando diagnósticos alternativos",
+        "Confirmar recorrência pela história e dispensar exames em todos os casos",
+        "Classificar automaticamente como doença incessante, ignorando a remissão",
+        "Afastar pericardite porque houve boa resposta no episódio anterior"
+      ],
+      "answer": 0,
+      "explanation": "O padrão e a remissão prévia levantam a hipótese de recorrência; exames dirigidos ajudam a confirmar inflamação e avaliar possíveis complicações.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Um homem de 40 anos com episódio documentado de pericardite retornou às atividades após um período assintomático. Dois meses depois, procura atendimento por nova dor que piora ao deitar e melhora ao inclinar o tronco para frente. Está hemodinamicamente estável, mas ainda não fez ECG ou exames de inflamação.\n\nQual é o próximo passo mais apropriado?",
+        "options": [
+          "Reavaliar evidências objetivas de inflamação e gravidade, considerando diagnósticos alternativos",
+          "Confirmar recorrência pela história e dispensar exames em todos os casos",
+          "Classificar automaticamente como doença incessante, ignorando a remissão",
+          "Afastar pericardite porque houve boa resposta no episódio anterior"
+        ],
+        "answer": 0,
+        "why": [
+          "O padrão e a remissão prévia levantam a hipótese de recorrência; exames dirigidos ajudam a confirmar inflamação e avaliar possíveis complicações.",
+          "A dor típica orienta a investigação, mas não confirma de forma isolada o diagnóstico nem avalia gravidade ou outras causas torácicas.",
+          "Doença incessante e recorrência descrevem trajetórias diferentes; lembrar o intervalo assintomático ajuda a distinguir o novo episódio da persistência anterior.",
+          "Melhora no episódio inicial não impede um novo episódio e não é motivo para descartar a hipótese quando há sinais compatíveis."
+        ],
+        "key": "Remissão prévia ajuda a definir o padrão, mas avaliar o episódio atual continua essencial.",
+        "ref": "ESC — diretriz de miocardite e pericardite de 2025",
+        "url": "https://www.escardio.org/guidelines/clinical-practice-guidelines/all-esc-practice-guidelines/myocarditis-and-pericarditis/",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "O grupo não tem candidato textual no inventário atual. A diretriz oficial é fonte alternativa; não se atribuiu leitura ao grupo.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": false,
+    "externalReview": [
+      {
+        "title": "ESC — diretriz de miocardite e pericardite de 2025",
+        "url": "https://www.escardio.org/guidelines/clinical-practice-guidelines/all-esc-practice-guidelines/myocarditis-and-pericarditis/",
+        "scope": "Definições de recorrência e doença incessante, estratificação e papel de exames complementares."
+      }
+    ],
+    "sourceCoverage": []
+  }
+}

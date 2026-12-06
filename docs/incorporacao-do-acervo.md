@@ -630,3 +630,15 @@ A edição passa a 340 capítulos. As leituras abaixo são dirigidas, não abran
 | Medicina Preventiva e APS | `vitamina-a-programa-nacional-na-puericultura` | Sem leitura textual: Pediatria - Extensivo / 25. Deficiências Vitamínicas e Profilaxias | O candidato consultado para triagem não disponibilizou texto legível. Este capítulo usa o caderno oficial do Ministério da Saúde e não atribui leitura à pasta. |
 | Ortopedia e Traumatologia | `osgood-schlatter-dor-tuberosidade-tibial` | Sem leitura textual: Ortopedia - Extensivo / 9. Ombro e Joelho Pediátrico | O slide encontrado tem marcas explícitas de republicação não autorizada e não foi utilizado. A síntese usa as referências oficiais. |
 | Ortopedia e Traumatologia | `genu-varo-fisiologico-ou-blount` | Sem leitura textual: Ortopedia - Extensivo / 12. Desenvolvimento Ortopédico da Criança | O slide encontrado tem marcas explícitas de republicação não autorizada e não foi usado; a síntese se baseia em orientações ortopédicas oficiais. |
+
+## Lote de lacunas textuais em cardiologia, nefrologia, hepatologia e pediatria: cinco capítulos
+
+A edição passa a 345 capítulos. As leituras abaixo são dirigidas, não abrangem as questões, ilustrações ou o conjunto completo de arquivos dos grupos. Condutas ou gabaritos dos capítulos já revisados não foram alterados.
+
+| Área | Capítulo | Fonte do Drive | Escopo da leitura |
+|---|---|---|---|
+| Clínica Médica | `pericardite-recorrente-reavaliacao` | Sem leitura textual: Cardiologia - Extensivo / 21. Pericardiopatias | O grupo não tem candidato textual no inventário atual. A diretriz oficial é fonte alternativa; não se atribuiu leitura ao grupo. |
+| Clínica Médica | `nefropatia-iga-quando-considerar-biopsia` | Sem leitura textual: Nefrologia - Extensivo 9 / 01. Doenças Glomerulares | Sem candidato textual na pasta do inventário. Diretriz KDIGO usada como alternativa sem crédito de leitura no Drive. |
+| Clínica Médica | `hidrotorax-hepatico-na-cirrose` | Sem leitura textual: Hepatologia - Extensivo / 6. Complicações da Cirrose Hepática | O grupo não tem candidato textual no inventário atual. Usa-se a AASLD como alternativa, sem registrar leitura do grupo. |
+| Clínica Médica | `estenose-aortica-fluxo-baixo-gradiente-baixo` | Sem leitura textual: Cardiologia - Extensivo / 19. Valvopatias | O grupo não tem candidato textual no inventário atual. A diretriz ESC/EACTS é fonte alternativa e não conta como leitura da pasta. |
+| Pediatria | `kawasaki-seguimento-coronario` | Sem leitura textual: Pediatria - Extensivo / 28. Doença de Kawasaki | Não há candidato textual no grupo do inventário. A declaração oficial serve de fonte alternativa sem atribuir leitura à pasta. |
