@@ -1,0 +1,135 @@
+{
+  "schemaVersion": 1,
+  "id": "osgood-schlatter-dor-tuberosidade-tibial",
+  "legacyIndex": null,
+  "area": "Ortopedia e Traumatologia",
+  "specialty": "Ortopedia pediátrica",
+  "title": "Osgood-Schlatter: dor na tuberosidade tibial em adolescentes",
+  "subtitle": "Reconheça o padrão por sobrecarga e os sinais que pedem outra investigação",
+  "summary": [
+    [
+      "Localize a dor na inserção do tendão patelar",
+      "Adolescente em crescimento pode desenvolver dor focal na tuberosidade tibial anterior, pior ao correr, saltar ou ajoelhar. A pressão local e a extensão ativa podem reproduzir a dor. A relação com sobrecarga gradual e ausência de sintomas sistêmicos ajudam a reconhecer o padrão."
+    ],
+    [
+      "Não trate como sobrecarga o que tem sinais de outro problema",
+      "Trauma súbito, incapacidade de estender ativamente o joelho, derrame volumoso, febre ou dor em repouso persistente justificam ampliar a investigação. A apresentação típica pode ser reconhecida clinicamente; quando há sinais atípicos ou suspeita de outra lesão, exames podem ser úteis."
+    ],
+    [
+      "Oriente retorno pela função, não por calendário fixo",
+      "Em quadro típico e não complicado, ajuste temporariamente atividades dolorosas e retome de forma gradual conforme sintomas e função. Exercícios de flexibilidade ou fortalecimento orientados podem ajudar. Se a dor persistir, piorar ou limitar muito a atividade diária, reavalie o diagnóstico."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Localize a dor na inserção do tendão patelar",
+      "html": "<p>Adolescente em crescimento pode desenvolver dor focal na tuberosidade tibial anterior, pior ao correr, saltar ou ajoelhar. A pressão local e a extensão ativa podem reproduzir a dor. A relação com sobrecarga gradual e ausência de sintomas sistêmicos ajudam a reconhecer o padrão.</p>"
+    },
+    {
+      "title": "Não trate como sobrecarga o que tem sinais de outro problema",
+      "html": "<p>Trauma súbito, incapacidade de estender ativamente o joelho, derrame volumoso, febre ou dor em repouso persistente justificam ampliar a investigação. A apresentação típica pode ser reconhecida clinicamente; quando há sinais atípicos ou suspeita de outra lesão, exames podem ser úteis.</p>"
+    },
+    {
+      "title": "Oriente retorno pela função, não por calendário fixo",
+      "html": "<p>Em quadro típico e não complicado, ajuste temporariamente atividades dolorosas e retome de forma gradual conforme sintomas e função. Exercícios de flexibilidade ou fortalecimento orientados podem ajudar. Se a dor persistir, piorar ou limitar muito a atividade diária, reavalie o diagnóstico.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "American Academy of Orthopaedic Surgeons — doença de Osgood-Schlatter",
+      "url": "https://www.orthoinfo.org/bodypart/kneelower-leg/osgood-schlatter-disease-knee-pain/"
+    },
+    {
+      "title": "American Academy of Pediatrics — dor no joelho por Osgood-Schlatter",
+      "url": "https://www.healthychildren.org/English/health-issues/injuries-emergencies/sports-injuries/Pages/Knee-Pain-and-Osgood-Schlatter-Disease.aspx"
+    }
+  ],
+  "case": {
+    "title": "Adolescente com dor de sobrecarga durante treinos",
+    "presentation": "Atleta de 13 anos sente dor localizada na tuberosidade tibial há semanas, pior nos saltos e sem trauma agudo ou derrame.",
+    "question": "Qual é a conduta inicial mais apropriada?",
+    "options": [
+      "Imobilizar todo caso por seis semanas",
+      "Manejar conservadoramente, com ajuste de carga e reavaliação conforme sintomas",
+      "Pedir ressonância obrigatória antes de orientar o treino",
+      "Infiltrar o ponto doloroso como medida de rotina"
+    ],
+    "answer": 1,
+    "explanation": "O padrão típico favorece manejo inicial conservador e retorno gradual, sem imagem avançada obrigatória.",
+    "reference": {
+      "title": "American Academy of Orthopaedic Surgeons — doença de Osgood-Schlatter",
+      "url": "https://www.orthoinfo.org/bodypart/kneelower-leg/osgood-schlatter-disease-knee-pain/"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "osgood-schlatter-dor-tuberosidade-tibial:f001",
+      "question": "Onde costuma doer na doença de Osgood-Schlatter?",
+      "answer": "Na tuberosidade tibial anterior, abaixo da patela."
+    },
+    {
+      "id": "osgood-schlatter-dor-tuberosidade-tibial:f002",
+      "question": "Dor após trauma com perda da extensão ativa deve ser tratada como Osgood-Schlatter típico?",
+      "answer": "Não. Esse padrão exige investigar lesão aguda do mecanismo extensor ou outra causa."
+    }
+  ],
+  "questions": [
+    {
+      "id": "osgood-schlatter-dor-tuberosidade-tibial:q001",
+      "stem": "Um jogador de vôlei de 14 anos relata dor progressiva abaixo da patela há seis semanas, pior ao saltar e ajoelhar. Nega trauma agudo, febre e dor noturna. Ao exame, a dor é bem localizada na tuberosidade tibial anterior, sem derrame e com extensão ativa preservada.\n\nQual plano inicial é mais apropriado?",
+      "options": [
+        "Ajustar a carga, orientar medidas conservadoras e retomar atividades conforme dor e função",
+        "Continuar treinos no mesmo volume até o fim da temporada, mesmo com piora",
+        "Solicitar ressonância imediatamente em todo caso com esse padrão",
+        "Indicar procedimento invasivo como primeira medida"
+      ],
+      "answer": 0,
+      "explanation": "A apresentação típica favorece medidas conservadoras, com redução temporária dos movimentos provocadores, reavaliação da função e progressão gradual da carga.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Um jogador de vôlei de 14 anos relata dor progressiva abaixo da patela há seis semanas, pior ao saltar e ajoelhar. Nega trauma agudo, febre e dor noturna. Ao exame, a dor é bem localizada na tuberosidade tibial anterior, sem derrame e com extensão ativa preservada.\n\nQual plano inicial é mais apropriado?",
+        "options": [
+          "Ajustar a carga, orientar medidas conservadoras e retomar atividades conforme dor e função",
+          "Continuar treinos no mesmo volume até o fim da temporada, mesmo com piora",
+          "Solicitar ressonância imediatamente em todo caso com esse padrão",
+          "Indicar procedimento invasivo como primeira medida"
+        ],
+        "answer": 0,
+        "why": [
+          "A apresentação típica favorece medidas conservadoras, com redução temporária dos movimentos provocadores, reavaliação da função e progressão gradual da carga.",
+          "Ignorar dor crescente pode dificultar a recuperação; redução orientada da carga é diferente de afastar todo adolescente de qualquer atividade física.",
+          "A imagem avançada não é obrigatória em apresentação clássica e sem alarme, mas pode ser necessária quando o diagnóstico permanece incerto.",
+          "Procedimentos invasivos não são primeira escolha em uma apresentação típica de sobrecarga da tuberosidade; a maioria começa com medidas conservadoras."
+        ],
+        "key": "O ponto doloroso e o contexto de sobrecarga ajudam a distinguir o quadro de uma lesão aguda.",
+        "ref": "American Academy of Orthopaedic Surgeons — doença de Osgood-Schlatter",
+        "url": "https://www.orthoinfo.org/bodypart/kneelower-leg/osgood-schlatter-disease-knee-pain/",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "O slide encontrado tem marcas explícitas de republicação não autorizada e não foi utilizado. A síntese usa as referências oficiais.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": false,
+    "externalReview": [
+      {
+        "title": "American Academy of Orthopaedic Surgeons — doença de Osgood-Schlatter",
+        "url": "https://www.orthoinfo.org/bodypart/kneelower-leg/osgood-schlatter-disease-knee-pain/",
+        "scope": "Apresentação clínica, investigação dirigida e medidas conservadoras."
+      },
+      {
+        "title": "American Academy of Pediatrics — dor no joelho por Osgood-Schlatter",
+        "url": "https://www.healthychildren.org/English/health-issues/injuries-emergencies/sports-injuries/Pages/Knee-Pain-and-Osgood-Schlatter-Disease.aspx",
+        "scope": "Padrão de dor relacionado à atividade e orientação para modificação de carga."
+      }
+    ],
+    "sourceCoverage": []
+  }
+}

@@ -1,0 +1,147 @@
+{
+  "schemaVersion": 1,
+  "id": "massa-cervical-lateral-congenita-na-crianca",
+  "legacyIndex": null,
+  "area": "Pediatria",
+  "specialty": "Otorrinolaringologia pediátrica",
+  "title": "Massa cervical lateral na criança: quando pensar em cisto branquial",
+  "subtitle": "Como diferenciar uma lesão congênita de uma adenopatia e planejar avaliação",
+  "summary": [
+    [
+      "A localização ajuda a formular a hipótese",
+      "Massa lateral recorrente que aumenta após infecção de vias aéreas, especialmente perto do bordo anterior do esternocleidomastoideo, pode sugerir anomalia branquial. A apresentação não basta para fechar o diagnóstico: linfonodos, malformações vasculares ou linfáticas e outras lesões podem se parecer."
+    ],
+    [
+      "Escolha a imagem conforme profundidade e quadro",
+      "Em criança estável com massa superficial não pulsátil, ultrassonografia pode caracterizar o conteúdo e a relação com estruturas próximas sem radiação. Se houver suspeita de extensão profunda, complicação ou anatomia ainda incerta, coordene a avaliação especializada para decidir se outra imagem é necessária."
+    ],
+    [
+      "Reconheça quando a urgência muda",
+      "Dispneia, voz alterada, dificuldade importante para deglutir, aspecto tóxico ou crescimento rápido exigem avaliação prioritária. Em apresentação estável e recorrente, envolva pediatria e otorrinolaringologia; não use antibióticos repetidos sem sinais de infecção bacteriana e sem esclarecer a causa."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "A localização ajuda a formular a hipótese",
+      "html": "<p>Massa lateral recorrente que aumenta após infecção de vias aéreas, especialmente perto do bordo anterior do esternocleidomastoideo, pode sugerir anomalia branquial. A apresentação não basta para fechar o diagnóstico: linfonodos, malformações vasculares ou linfáticas e outras lesões podem se parecer.</p>"
+    },
+    {
+      "title": "Escolha a imagem conforme profundidade e quadro",
+      "html": "<p>Em criança estável com massa superficial não pulsátil, ultrassonografia pode caracterizar o conteúdo e a relação com estruturas próximas sem radiação. Se houver suspeita de extensão profunda, complicação ou anatomia ainda incerta, coordene a avaliação especializada para decidir se outra imagem é necessária.</p>"
+    },
+    {
+      "title": "Reconheça quando a urgência muda",
+      "html": "<p>Dispneia, voz alterada, dificuldade importante para deglutir, aspecto tóxico ou crescimento rápido exigem avaliação prioritária. Em apresentação estável e recorrente, envolva pediatria e otorrinolaringologia; não use antibióticos repetidos sem sinais de infecção bacteriana e sem esclarecer a causa.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "American College of Radiology — critérios de imagem para massa cervical",
+      "url": "https://acsearch.acr.org/docs/69504/Narrative/"
+    },
+    {
+      "title": "American Academy of Pediatrics — avaliação de massas cervicais nas crianças",
+      "url": "https://www.healthychildren.org/English/health-issues/conditions/ear-nose-throat/Pages/What-to-Do-If-You-Discover-a-Lump-on-Your-Childs-Neck.aspx"
+    },
+    {
+      "title": "Material de otorrinolaringologia — neoplasias cervicais e doenças congênitas",
+      "url": "https://drive.google.com/file/d/1-6sJT4ngrTjUGSApK1Th4uqNHRXrCO-K/view"
+    }
+  ],
+  "case": {
+    "title": "Volume lateral recorrente em criança sem febre",
+    "presentation": "Menino de oito anos tem nódulo cervical lateral superficial, de crescimento lento, que ficou mais visível após dois resfriados. Está bem e não tem febre nem estridor.",
+    "question": "Qual é o próximo passo razoável?",
+    "options": [
+      "Presumir cisto branquial e dispensar avaliação",
+      "Avaliação clínica dirigida e ultrassom para caracterização, conforme o exame",
+      "Prescrever antibiótico prolongado sem sinais de infecção",
+      "Escolher tomografia para todas as crianças com nódulo"
+    ],
+    "answer": 1,
+    "explanation": "A história levanta hipótese congênita, mas o exame e a imagem devem distinguir outras causas e orientar eventual encaminhamento.",
+    "reference": {
+      "title": "American College of Radiology — critérios de imagem para massa cervical",
+      "url": "https://acsearch.acr.org/docs/69504/Narrative/"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "massa-cervical-lateral-congenita-na-crianca:f001",
+      "question": "Massa lateral após resfriado confirma anomalia branquial?",
+      "answer": "Não. O padrão levanta a hipótese, mas localização, caracterização e evolução devem ser avaliadas."
+    },
+    {
+      "id": "massa-cervical-lateral-congenita-na-crianca:f002",
+      "question": "Qual exame pode caracterizar massa superficial não pulsátil sem radiação?",
+      "answer": "Ultrassonografia, quando apropriada ao quadro e à região."
+    }
+  ],
+  "questions": [
+    {
+      "id": "massa-cervical-lateral-congenita-na-crianca:q001",
+      "stem": "Uma menina de sete anos tem massa lateral esquerda próxima à borda anterior do esternocleidomastoideo. A família diz que aparece com mais nitidez quando ela tem resfriado. No momento está afebril, sem dor, dificuldade respiratória ou deglutição alterada. A massa é superficial e não pulsátil ao exame.\n\nQual estratégia inicial é mais apropriada?",
+      "options": [
+        "Confirmar cisto branquial apenas pela localização",
+        "Fazer avaliação clínica e considerar ultrassom para caracterizar, com encaminhamento conforme os achados",
+        "Prescrever antibiótico como única intervenção e ignorar recorrências",
+        "Pedir biópsia imediata de toda massa lateral estável na infância"
+      ],
+      "answer": 1,
+      "explanation": "Em criança estável, a avaliação dirigida e o ultrassom quando indicado ajudam a distinguir lesões superficiais e planejar encaminhamento sem radiação.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Uma menina de sete anos tem massa lateral esquerda próxima à borda anterior do esternocleidomastoideo. A família diz que aparece com mais nitidez quando ela tem resfriado. No momento está afebril, sem dor, dificuldade respiratória ou deglutição alterada. A massa é superficial e não pulsátil ao exame.\n\nQual estratégia inicial é mais apropriada?",
+        "options": [
+          "Confirmar cisto branquial apenas pela localização",
+          "Fazer avaliação clínica e considerar ultrassom para caracterizar, com encaminhamento conforme os achados",
+          "Prescrever antibiótico como única intervenção e ignorar recorrências",
+          "Pedir biópsia imediata de toda massa lateral estável na infância"
+        ],
+        "answer": 1,
+        "why": [
+          "A localização é uma pista anatômica, mas não diferencia sozinha anomalia branquial de possíveis causas linfonodais, vasculares ou outras lesões.",
+          "Em criança estável, a avaliação dirigida e o ultrassom quando indicado ajudam a distinguir lesões superficiais e planejar encaminhamento sem radiação.",
+          "Sem sinais de infecção bacteriana, antibióticos não resolvem a questão diagnóstica e sintomas recorrentes merecem uma explicação antes de novas prescrições.",
+          "Biópsia não é um primeiro passo universal; risco, características clínicas e imagem ajudam a decidir se uma investigação invasiva é necessária."
+        ],
+        "key": "Use a anatomia para levantar a hipótese e o exame dirigido para evitar um diagnóstico precipitado.",
+        "ref": "American College of Radiology — critérios de imagem para massa cervical",
+        "url": "https://acsearch.acr.org/docs/69504/Narrative/",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese própria com leitura textual dirigida do acervo e confronto com referências oficiais. Nenhum enunciado ou imagem do acervo foi importado.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "American College of Radiology — critérios de imagem para massa cervical",
+        "url": "https://acsearch.acr.org/docs/69504/Narrative/",
+        "scope": "Escolha de imagem em massa cervical pediátrica conforme localização e suspeita clínica."
+      },
+      {
+        "title": "American Academy of Pediatrics — avaliação de massas cervicais nas crianças",
+        "url": "https://www.healthychildren.org/English/health-issues/conditions/ear-nose-throat/Pages/What-to-Do-If-You-Discover-a-Lump-on-Your-Childs-Neck.aspx",
+        "scope": "Causas infecciosas e congênitas, incluindo anomalias branquiais, e necessidade de avaliação clínica."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Material de otorrinolaringologia — neoplasias cervicais e doenças congênitas",
+        "url": "https://drive.google.com/file/d/1-6sJT4ngrTjUGSApK1Th4uqNHRXrCO-K/view",
+        "scope": "Leitura dirigida dos trechos sobre localização lateral e anomalias branquiais. Nenhum cartão ou enunciado foi importado; critérios de imagem e encaminhamento vêm das fontes oficiais. Arquivo no grupo “7 - Cirurgia de Cabeça e Pescoço - Neoplasias Benignas e Malignas, Doenças Congênitas Cervicofaciais” da coleção “Otorrinolaringologia e Cirurgia de Cabeça e Pescoço 👂”; não equivale à leitura integral da pasta.",
+        "driveFileId": "1-6sJT4ngrTjUGSApK1Th4uqNHRXrCO-K",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}
