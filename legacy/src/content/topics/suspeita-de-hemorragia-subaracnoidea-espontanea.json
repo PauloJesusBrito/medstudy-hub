@@ -1,0 +1,138 @@
+{
+  "schemaVersion": 1,
+  "id": "suspeita-de-hemorragia-subaracnoidea-espontanea",
+  "legacyIndex": null,
+  "area": "Urgência e Emergência",
+  "specialty": "Neurologia de Urgência",
+  "title": "Suspeita de hemorragia subaracnoidea espontânea",
+  "subtitle": "Cefaleia súbita e limites da tomografia negativa",
+  "summary": [
+    [
+      "Cefaleia súbita é um contexto de urgência",
+      "Uma cefaleia não traumática que atinge intensidade máxima rapidamente exige considerar hemorragia subaracnoidea e outras emergências. O exame neurológico inicial pode estar normal. Registre o horário do começo, evolução, alteração de consciência e sintomas associados; solicite avaliação urgente conforme o quadro."
+    ],
+    [
+      "Tomografia negativa não tem sempre o mesmo significado",
+      "A tomografia de crânio sem contraste é o exame inicial usual. Em casos selecionados vistos em até seis horas, sem déficit neurológico novo, uma tomografia de alta qualidade com interpretação especializada pode ser suficiente conforme a diretriz. Se a pessoa procura atendimento após seis horas ou tem déficit novo, tomografia negativa não encerra a investigação quando a suspeita persiste."
+    ],
+    [
+      "Integre exames adicionais ao contexto",
+      "Em apresentação tardia com alta suspeita e tomografia negativa, a diretriz AHA/ASA recomenda prosseguir a investigação com punção lombar quando indicada e segura. A definição de exames vasculares, transferência e avaliação neurovascular depende dos achados e dos protocolos da rede. Evite tranquilizar apenas pelo exame inicial normal."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Cefaleia súbita é um contexto de urgência",
+      "html": "<p>Uma cefaleia não traumática que atinge intensidade máxima rapidamente exige considerar hemorragia subaracnoidea e outras emergências. O exame neurológico inicial pode estar normal. Registre o horário do começo, evolução, alteração de consciência e sintomas associados; solicite avaliação urgente conforme o quadro.</p>"
+    },
+    {
+      "title": "Tomografia negativa não tem sempre o mesmo significado",
+      "html": "<p>A tomografia de crânio sem contraste é o exame inicial usual. Em casos selecionados vistos em até seis horas, sem déficit neurológico novo, uma tomografia de alta qualidade com interpretação especializada pode ser suficiente conforme a diretriz. Se a pessoa procura atendimento após seis horas ou tem déficit novo, tomografia negativa não encerra a investigação quando a suspeita persiste.</p>"
+    },
+    {
+      "title": "Integre exames adicionais ao contexto",
+      "html": "<p>Em apresentação tardia com alta suspeita e tomografia negativa, a diretriz AHA/ASA recomenda prosseguir a investigação com punção lombar quando indicada e segura. A definição de exames vasculares, transferência e avaliação neurovascular depende dos achados e dos protocolos da rede. Evite tranquilizar apenas pelo exame inicial normal.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "AHA/ASA — diretriz para hemorragia subaracnoidea aneurismática, 2023",
+      "url": "https://doi.org/10.1161/STR.0000000000000436"
+    },
+    {
+      "title": "Atlas de Radiologia — Estratégia MED",
+      "url": "https://drive.google.com/file/d/1d0DPGiplPTw74d4yz_nHM4SmskWfqsUz/view"
+    }
+  ],
+  "case": {
+    "title": "Apresentação tardia com suspeita persistente",
+    "presentation": "Pessoa procura atendimento dez horas após cefaleia súbita intensa. A tomografia inicial é negativa e a equipe mantém alta suspeita.",
+    "question": "Como interpretar esse exame?",
+    "options": [
+      "Como exclusão universal de hemorragia",
+      "Como insuficiente para excluir a hipótese nesse contexto, exigindo avaliação complementar",
+      "Como confirmação de enxaqueca",
+      "Como motivo para esperar semanas sem reavaliação"
+    ],
+    "answer": 1,
+    "explanation": "O desempenho da tomografia depende do tempo e da qualidade. Na apresentação tardia com alta suspeita, investigue além da tomografia inicial.",
+    "reference": {
+      "title": "AHA/ASA — diretriz para hemorragia subaracnoidea aneurismática, 2023",
+      "url": "https://doi.org/10.1161/STR.0000000000000436"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "suspeita-de-hemorragia-subaracnoidea-espontanea:f001",
+      "question": "Exame neurológico inicial normal exclui hemorragia subaracnoidea?",
+      "answer": "Não. História e contexto determinam a urgência e a investigação."
+    },
+    {
+      "id": "suspeita-de-hemorragia-subaracnoidea-espontanea:f002",
+      "question": "A regra para tomografia precoce negativa vale para qualquer paciente?",
+      "answer": "Não. Ela depende de janela apropriada, ausência de déficit novo, qualidade da imagem e interpretação especializada."
+    }
+  ],
+  "questions": [
+    {
+      "id": "suspeita-de-hemorragia-subaracnoidea-espontanea:q001",
+      "stem": "Uma pessoa adulta chega doze horas após cefaleia inédita que atingiu intensidade máxima em instantes. O exame neurológico não mostra déficit focal. A tomografia sem contraste não identificou sangue, mas a história mantém alta suspeita de hemorragia subaracnoidea.\n\nQual o próximo passo mais apropriado?",
+      "options": [
+        "Encerrar investigação porque o exame neurológico e a tomografia são normais",
+        "Presumir enxaqueca e agendar retorno eletivo",
+        "Prosseguir com avaliação diagnóstica urgente, considerando punção lombar quando indicada e segura",
+        "Aplicar o critério de tomografia precoce apesar de já terem passado doze horas"
+      ],
+      "answer": 2,
+      "explanation": "A diretriz orienta investigação adicional, incluindo punção lombar quando indicada e segura, se tomografia negativa não afastar a hipótese nesse contexto.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Uma pessoa adulta chega doze horas após cefaleia inédita que atingiu intensidade máxima em instantes. O exame neurológico não mostra déficit focal. A tomografia sem contraste não identificou sangue, mas a história mantém alta suspeita de hemorragia subaracnoidea.\n\nQual o próximo passo mais apropriado?",
+        "options": [
+          "Encerrar investigação porque o exame neurológico e a tomografia são normais",
+          "Presumir enxaqueca e agendar retorno eletivo",
+          "Prosseguir com avaliação diagnóstica urgente, considerando punção lombar quando indicada e segura",
+          "Aplicar o critério de tomografia precoce apesar de já terem passado doze horas"
+        ],
+        "answer": 2,
+        "why": [
+          "Em apresentação tardia, tomografia negativa e ausência de déficit não são suficientes para excluir uma hemorragia diante de história típica e suspeita elevada.",
+          "O caráter abrupto e inédito exige investigar causas secundárias urgentes e não deve ser atribuído a enxaqueca sem avaliação apropriada.",
+          "A diretriz orienta investigação adicional, incluindo punção lombar quando indicada e segura, se tomografia negativa não afastar a hipótese nesse contexto.",
+          "O tempo desde o início dos sintomas faz parte dos critérios de interpretação e não pode ser ignorado ao aplicar uma regra de exclusão."
+        ],
+        "key": "Registre a hora de início e não generalize o que uma tomografia negativa pode excluir.",
+        "ref": "AHA/ASA — diretriz para hemorragia subaracnoidea aneurismática, 2023",
+        "url": "https://doi.org/10.1161/STR.0000000000000436",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese própria com leitura textual dirigida do acervo e confronto com referências oficiais. Nenhum enunciado ou imagem do acervo foi importado.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "AHA/ASA — diretriz para hemorragia subaracnoidea aneurismática, 2023",
+        "url": "https://doi.org/10.1161/STR.0000000000000436",
+        "scope": "Diagnóstico da suspeita inicial e papel do tempo, exame neurológico e qualidade da tomografia."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Atlas de Radiologia — Estratégia MED",
+        "url": "https://drive.google.com/file/d/1d0DPGiplPTw74d4yz_nHM4SmskWfqsUz/view",
+        "scope": "Leitura dirigida da seção 1.8 sobre reconhecimento de sangue no espaço subaracnoideo. Algoritmo diagnóstico verificado na diretriz; não foi reproduzida imagem. Arquivo no grupo “(raiz da coleção)” da coleção “Radiologia”; não equivale à leitura integral da pasta.",
+        "driveFileId": "1d0DPGiplPTw74d4yz_nHM4SmskWfqsUz",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}

@@ -1,0 +1,147 @@
+{
+  "schemaVersion": 1,
+  "id": "contraste-iodado-intravenoso-e-risco-renal",
+  "legacyIndex": null,
+  "area": "Fundamentos e habilidades médicas",
+  "specialty": "Radiologia",
+  "title": "Contraste iodado intravenoso: avaliação de risco renal",
+  "subtitle": "Indicação do exame, função renal e distinção entre associação e causa",
+  "summary": [
+    [
+      "Comece pela pergunta clínica e pelo tipo de contraste",
+      "Confirme se o contraste intravenoso acrescenta informação necessária e se outro exame responderia adequadamente à pergunta. Uma angiotomografia para ver vasos, por exemplo, não equivale a fazer o mesmo exame sem contraste. Esta avaliação não se aplica automaticamente a gadolínio ou contraste intra-arterial."
+    ],
+    [
+      "Separe associação temporal de causalidade",
+      "Uma elevação da creatinina depois do exame não demonstra que o contraste tenha sido a causa. A situação clínica pode incluir hipovolemia, sepse e outras exposições. Considere lesão renal aguda, função renal basal e evolução em vez de interpretar um valor isolado sem contexto."
+    ],
+    [
+      "Avalie risco maior sem inviabilizar exame necessário",
+      "Lesão renal aguda ou doença renal avançada justificam conversar com radiologia e equipe sobre alternativas, urgência e prevenção. Em pacientes selecionados com lesão renal aguda ou filtração estimada abaixo de 30, o consenso considera hidratação intravenosa preventiva se apropriada e sem contraindicação, fora de diálise de manutenção. Não adie um exame essencial para diagnóstico potencialmente grave apenas por um número sem ponderar o risco de não investigar."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Comece pela pergunta clínica e pelo tipo de contraste",
+      "html": "<p>Confirme se o contraste intravenoso acrescenta informação necessária e se outro exame responderia adequadamente à pergunta. Uma angiotomografia para ver vasos, por exemplo, não equivale a fazer o mesmo exame sem contraste. Esta avaliação não se aplica automaticamente a gadolínio ou contraste intra-arterial.</p>"
+    },
+    {
+      "title": "Separe associação temporal de causalidade",
+      "html": "<p>Uma elevação da creatinina depois do exame não demonstra que o contraste tenha sido a causa. A situação clínica pode incluir hipovolemia, sepse e outras exposições. Considere lesão renal aguda, função renal basal e evolução em vez de interpretar um valor isolado sem contexto.</p>"
+    },
+    {
+      "title": "Avalie risco maior sem inviabilizar exame necessário",
+      "html": "<p>Lesão renal aguda ou doença renal avançada justificam conversar com radiologia e equipe sobre alternativas, urgência e prevenção. Em pacientes selecionados com lesão renal aguda ou filtração estimada abaixo de 30, o consenso considera hidratação intravenosa preventiva se apropriada e sem contraindicação, fora de diálise de manutenção. Não adie um exame essencial para diagnóstico potencialmente grave apenas por um número sem ponderar o risco de não investigar.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "American College of Radiology — Manual sobre meios de contraste",
+      "url": "https://www.acr.org/clinical-resources/clinical-tools-and-reference/contrast-manual"
+    },
+    {
+      "title": "ACR e National Kidney Foundation — consenso sobre contraste iodado intravenoso",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7525144/"
+    },
+    {
+      "title": "Atlas de Radiologia — Estratégia MED",
+      "url": "https://drive.google.com/file/d/1d0DPGiplPTw74d4yz_nHM4SmskWfqsUz/view"
+    }
+  ],
+  "case": {
+    "title": "Creatinina sobe após exame",
+    "presentation": "Pessoa internada por sepse apresenta aumento de creatinina depois de tomografia contrastada.",
+    "question": "Qual interpretação é correta?",
+    "options": [
+      "A sequência temporal não prova lesão induzida pelo contraste",
+      "Qualquer elevação após exame é obrigatoriamente induzida pelo contraste",
+      "Sepse exclui a possibilidade de outros fatores",
+      "A creatinina não precisa de reavaliação"
+    ],
+    "answer": 0,
+    "explanation": "Lesão renal temporalmente associada ao contraste não é sinônimo de lesão causada por ele; procure causas concorrentes.",
+    "reference": {
+      "title": "American College of Radiology — Manual sobre meios de contraste",
+      "url": "https://www.acr.org/clinical-resources/clinical-tools-and-reference/contrast-manual"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "contraste-iodado-intravenoso-e-risco-renal:f001",
+      "question": "A avaliação ACR/NKF sobre contraste intravenoso vale automaticamente para contraste intra-arterial?",
+      "answer": "Não. A via e o contexto clínico são diferentes e exigem orientação apropriada."
+    },
+    {
+      "id": "contraste-iodado-intravenoso-e-risco-renal:f002",
+      "question": "Quais situações elevam a atenção ao risco renal?",
+      "answer": "Lesão renal aguda e doença renal avançada, interpretadas com a urgência do exame e o risco da alternativa."
+    }
+  ],
+  "questions": [
+    {
+      "id": "contraste-iodado-intravenoso-e-risco-renal:q001",
+      "stem": "Uma pessoa com doença renal crônica avançada precisa ser avaliada por suspeita de condição grave. A equipe considera uma tomografia com contraste iodado intravenoso porque um estudo sem contraste pode não responder à pergunta clínica. Há preocupação com a função renal, sem decisão ainda tomada.\n\nQual estratégia é mais apropriada?",
+      "options": [
+        "Cancelar qualquer exame contrastado sem discutir o risco da doença",
+        "Solicitar exame sem contraste presumindo que fornece a mesma informação",
+        "Discutir benefício, urgência, alternativas e medidas preventivas individualizadas com a equipe e radiologia",
+        "Atribuir previamente qualquer alteração futura de creatinina exclusivamente ao contraste"
+      ],
+      "answer": 2,
+      "explanation": "A avaliação individualizada considera função renal, urgência, alternativas diagnósticas e prevenção compatível com o estado clínico, sem atrasar indevidamente um exame essencial.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Uma pessoa com doença renal crônica avançada precisa ser avaliada por suspeita de condição grave. A equipe considera uma tomografia com contraste iodado intravenoso porque um estudo sem contraste pode não responder à pergunta clínica. Há preocupação com a função renal, sem decisão ainda tomada.\n\nQual estratégia é mais apropriada?",
+        "options": [
+          "Cancelar qualquer exame contrastado sem discutir o risco da doença",
+          "Solicitar exame sem contraste presumindo que fornece a mesma informação",
+          "Discutir benefício, urgência, alternativas e medidas preventivas individualizadas com a equipe e radiologia",
+          "Atribuir previamente qualquer alteração futura de creatinina exclusivamente ao contraste"
+        ],
+        "answer": 2,
+        "why": [
+          "A doença renal aumenta a necessidade de avaliação, mas o risco de não diagnosticar uma condição grave também deve entrar na decisão clínica.",
+          "O uso de contraste pode ser indispensável para responder perguntas vasculares e outras indicações; omiti-lo não produz necessariamente um exame equivalente.",
+          "A avaliação individualizada considera função renal, urgência, alternativas diagnósticas e prevenção compatível com o estado clínico, sem atrasar indevidamente um exame essencial.",
+          "A coincidência temporal não demonstra causalidade e não permite excluir lesão renal por outras condições, especialmente em pessoas já clinicamente complexas."
+        ],
+        "key": "O risco do exame deve ser comparado ao risco de não obter a informação.",
+        "ref": "American College of Radiology — Manual sobre meios de contraste",
+        "url": "https://www.acr.org/clinical-resources/clinical-tools-and-reference/contrast-manual",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese própria com leitura textual dirigida do acervo e confronto com referências oficiais. Nenhum enunciado ou imagem do acervo foi importado.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "American College of Radiology — Manual sobre meios de contraste",
+        "url": "https://www.acr.org/clinical-resources/clinical-tools-and-reference/contrast-manual",
+        "scope": "Avaliação de risco relacionada a contraste intravenoso e medidas preventivas no contexto clínico."
+      },
+      {
+        "title": "ACR e National Kidney Foundation — consenso sobre contraste iodado intravenoso",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7525144/",
+        "scope": "Lesão renal associada versus causada pelo contraste e priorização diagnóstica."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Atlas de Radiologia — Estratégia MED",
+        "url": "https://drive.google.com/file/d/1d0DPGiplPTw74d4yz_nHM4SmskWfqsUz/view",
+        "scope": "Leitura dirigida da explicação sobre angiotomografia e necessidade de fase contrastada para visualizar artérias pulmonares. Avaliação do risco renal vem do consenso ACR/NKF; nenhuma imagem reproduzida. Arquivo no grupo “(raiz da coleção)” da coleção “Radiologia”; não equivale à leitura integral da pasta.",
+        "driveFileId": "1d0DPGiplPTw74d4yz_nHM4SmskWfqsUz",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}

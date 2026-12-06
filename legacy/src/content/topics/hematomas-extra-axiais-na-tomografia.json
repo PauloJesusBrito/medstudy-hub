@@ -1,0 +1,138 @@
+{
+  "schemaVersion": 1,
+  "id": "hematomas-extra-axiais-na-tomografia",
+  "legacyIndex": null,
+  "area": "Fundamentos e habilidades médicas",
+  "specialty": "Radiologia",
+  "title": "Hematomas extra-axiais na tomografia de crânio",
+  "subtitle": "Padrões epidural e subdural, efeito de massa e comunicação urgente",
+  "summary": [
+    [
+      "Reconheça padrões sem tratá-los como regras absolutas",
+      "Hematoma epidural costuma ter formato lentiforme e ser limitado por suturas. Hematoma subdural frequentemente tem formato em crescente, pode cruzar suturas e é limitado por reflexões durais. Considere idade da lesão, localização, variações e achados associados; o padrão clássico é pista para a avaliação radiológica."
+    ],
+    [
+      "Relate o que muda a urgência",
+      "Além de localizar a coleção, procure efeito de massa, desvio da linha média e compressão de estruturas. Compare com evolução neurológica e exame seriado. Deterioração clínica ou achado com relevância cirúrgica pede comunicação urgente e discussão neurocirúrgica conforme o fluxo local."
+    ],
+    [
+      "Não espere a forma clássica para agir",
+      "A tomografia sem contraste é a modalidade inicial nas situações em que há indicação após trauma craniano agudo. Um laudo preliminar deve comunicar a suspeita, os sinais de gravidade e qualquer incerteza relevante. Avaliação de via aérea, circulação e estado neurológico não deve ser interrompida enquanto se discute o subtipo."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Reconheça padrões sem tratá-los como regras absolutas",
+      "html": "<p>Hematoma epidural costuma ter formato lentiforme e ser limitado por suturas. Hematoma subdural frequentemente tem formato em crescente, pode cruzar suturas e é limitado por reflexões durais. Considere idade da lesão, localização, variações e achados associados; o padrão clássico é pista para a avaliação radiológica.</p>"
+    },
+    {
+      "title": "Relate o que muda a urgência",
+      "html": "<p>Além de localizar a coleção, procure efeito de massa, desvio da linha média e compressão de estruturas. Compare com evolução neurológica e exame seriado. Deterioração clínica ou achado com relevância cirúrgica pede comunicação urgente e discussão neurocirúrgica conforme o fluxo local.</p>"
+    },
+    {
+      "title": "Não espere a forma clássica para agir",
+      "html": "<p>A tomografia sem contraste é a modalidade inicial nas situações em que há indicação após trauma craniano agudo. Um laudo preliminar deve comunicar a suspeita, os sinais de gravidade e qualquer incerteza relevante. Avaliação de via aérea, circulação e estado neurológico não deve ser interrompida enquanto se discute o subtipo.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "NICE NG232 — avaliação inicial do traumatismo craniano",
+      "url": "https://www.nice.org.uk/guidance/ng232/chapter/Recommendations"
+    },
+    {
+      "title": "Atlas de Radiologia — Estratégia MED",
+      "url": "https://drive.google.com/file/d/1d0DPGiplPTw74d4yz_nHM4SmskWfqsUz/view"
+    }
+  ],
+  "case": {
+    "title": "Coleção em crescente",
+    "presentation": "Após uma queda, a tomografia mostra coleção extra-axial em crescente, atravessando uma sutura.",
+    "question": "Qual padrão é mais compatível?",
+    "options": [
+      "Epidural típico",
+      "Subdural típico",
+      "Edema sem hemorragia por definição",
+      "Tomografia normal"
+    ],
+    "answer": 1,
+    "explanation": "A forma em crescente cruzando suturas favorece hematoma subdural, sem substituir o laudo e a avaliação de gravidade.",
+    "reference": {
+      "title": "NICE NG232 — avaliação inicial do traumatismo craniano",
+      "url": "https://www.nice.org.uk/guidance/ng232/chapter/Recommendations"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "hematomas-extra-axiais-na-tomografia:f001",
+      "question": "O que costuma limitar um hematoma epidural típico?",
+      "answer": "As suturas cranianas."
+    },
+    {
+      "id": "hematomas-extra-axiais-na-tomografia:f002",
+      "question": "Que achados devem ser comunicados além da localização?",
+      "answer": "Efeito de massa, desvio da linha média, compressão de estruturas e evolução neurológica no contexto do atendimento."
+    }
+  ],
+  "questions": [
+    {
+      "id": "hematomas-extra-axiais-na-tomografia:q001",
+      "stem": "Um adulto sofre queda acidental e permanece em observação. A tomografia sem contraste mostra uma coleção extra-axial e desvio da linha média. Durante a avaliação, seu nível de consciência piora, e ainda há discussão entre os observadores sobre o formato exato do hematoma.\n\nQual é a prioridade?",
+      "options": [
+        "Aguardar definição precisa do subtipo antes de comunicar",
+        "Acompanhar em casa porque o nome da coleção ainda não está definido",
+        "Comunicar de imediato a piora neurológica e o efeito de massa, com avaliação urgente e discussão neurocirúrgica",
+        "Solicitar apenas nova imagem eletiva depois de vários dias"
+      ],
+      "answer": 2,
+      "explanation": "Os sinais de gravidade já justificam resposta urgente e contato especializado conforme o fluxo, mesmo que o rótulo anatômico ainda esteja em revisão.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Um adulto sofre queda acidental e permanece em observação. A tomografia sem contraste mostra uma coleção extra-axial e desvio da linha média. Durante a avaliação, seu nível de consciência piora, e ainda há discussão entre os observadores sobre o formato exato do hematoma.\n\nQual é a prioridade?",
+        "options": [
+          "Aguardar definição precisa do subtipo antes de comunicar",
+          "Acompanhar em casa porque o nome da coleção ainda não está definido",
+          "Comunicar de imediato a piora neurológica e o efeito de massa, com avaliação urgente e discussão neurocirúrgica",
+          "Solicitar apenas nova imagem eletiva depois de vários dias"
+        ],
+        "answer": 2,
+        "why": [
+          "A classificação radiológica ajuda, mas efeito de massa e deterioração neurológica exigem comunicação imediata antes de resolver toda a incerteza do subtipo.",
+          "Uma piora documentada com manifestação intracraniana relevante não é compatível com observação domiciliar nem com adiar a discussão do caso.",
+          "Os sinais de gravidade já justificam resposta urgente e contato especializado conforme o fluxo, mesmo que o rótulo anatômico ainda esteja em revisão.",
+          "Uma investigação eletiva não acompanha o risco imediato associado à piora neurológica e ao desvio de linha média observados durante o atendimento."
+        ],
+        "key": "Comunique primeiro o risco e as mudanças clínicas; depois refine a classificação.",
+        "ref": "NICE NG232 — avaliação inicial do traumatismo craniano",
+        "url": "https://www.nice.org.uk/guidance/ng232/chapter/Recommendations",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese própria com leitura textual dirigida do acervo e confronto com referências oficiais. Nenhum enunciado ou imagem do acervo foi importado.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "NICE NG232 — avaliação inicial do traumatismo craniano",
+        "url": "https://www.nice.org.uk/guidance/ng232/chapter/Recommendations",
+        "scope": "Tomografia para lesão aguda clinicamente importante, monitorização e discussão neurocirúrgica."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Atlas de Radiologia — Estratégia MED",
+        "url": "https://drive.google.com/file/d/1d0DPGiplPTw74d4yz_nHM4SmskWfqsUz/view",
+        "scope": "Leitura dirigida da seção 1.6 sobre padrões epidural e subdural. Nenhuma imagem ou enunciado foi reproduzido; documento já registrado para outro recorte. Arquivo no grupo “(raiz da coleção)” da coleção “Radiologia”; não equivale à leitura integral da pasta.",
+        "driveFileId": "1d0DPGiplPTw74d4yz_nHM4SmskWfqsUz",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}
