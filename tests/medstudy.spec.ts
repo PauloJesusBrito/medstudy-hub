@@ -63,13 +63,20 @@ test('importa backup 4.4 após confirmação e mantém estado ao recarregar', as
   expect(await page.evaluate(() => JSON.parse(localStorage.getItem('msh_v4_stable_state')!).cmA_notes_v1['derrame-pleural'])).toBe('Nota anterior');
 });
 
-test('todas as rotas de capítulos abrem em tela estreita e as telas principais não transbordam', async ({ page }) => {
-  await page.setViewportSize({ width: 390, height: 810 });
-  for (const slug of catalog.order) {
-    expect((await page.goto(`/biblioteca/${slug}`))?.status()).toBe(200);
-    await expect(page.getByRole('heading', { level: 1 })).toBeVisible();
-    expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth + 1), slug).toBe(true);
-  }
+const chapterGroupSize = 25;
+for (let start = 0; start < catalog.order.length; start += chapterGroupSize) {
+  const group = catalog.order.slice(start, start + chapterGroupSize);
+  test(`capítulos ${start + 1} a ${start + group.length} abrem em tela estreita sem transbordar`, async ({ page }) => {
+    await page.setViewportSize({ width: 390, height: 810 });
+    for (const slug of group) {
+      expect((await page.goto(`/biblioteca/${slug}`))?.status(), slug).toBe(200);
+      await expect(page.getByRole('heading', { level: 1 }), slug).toBeVisible();
+      expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth + 1), slug).toBe(true);
+    }
+  });
+}
+
+test('telas principais não transbordam em larguras de celular, tablet e desktop', async ({ page }) => {
   for (const width of [320, 820, 1440]) {
     await page.setViewportSize({ width, height: 900 });
     for (const route of ['/', '/biblioteca', '/biblioteca/derrame-pleural', '/pratica', '/cientifica']) {
