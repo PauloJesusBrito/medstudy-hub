@@ -1,0 +1,138 @@
+{
+  "schemaVersion": 1,
+  "id": "trauma-na-gestacao",
+  "legacyIndex": null,
+  "area": "Urgência e Emergência",
+  "specialty": "Trauma",
+  "title": "Trauma na gestação",
+  "subtitle": "Estabilização materna, avaliação fetal e sinais para observação",
+  "summary": [
+    [
+      "Primeiro, priorize a mãe",
+      "Siga a avaliação primária do trauma e trate imediatamente hipóxia, hemorragia ou choque. A fisiologia da gestação pode modificar a resposta aos sinais vitais. Em gestação mais avançada, a equipe deve considerar medidas para aliviar compressão aortocava sem comprometer a proteção ou as prioridades do trauma."
+    ],
+    [
+      "Imagem necessária não deve ser omitida",
+      "Selecione o exame de acordo com a suspeita de lesão e o risco clínico. Não deixe de realizar imagem materna indicada apenas pelo receio genérico de radiação; se houver opção equivalente, escolha em conjunto com a equipe. Avaliação obstétrica e fetal complementa a avaliação primária, depois das prioridades maternas imediatas."
+    ],
+    [
+      "A observação depende de idade gestacional e sinais",
+      "Para gestação viável, a EAST recomenda de forma condicional observação formal mínima de quatro a seis horas após trauma, com avaliação apropriada. Contrações, dor uterina, sangramento, perda de líquido ou alterações materno-fetais podem exigir observação prolongada e mudança de conduta. Não transforme esse intervalo mínimo em regra de alta automática."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Primeiro, priorize a mãe",
+      "html": "<p>Siga a avaliação primária do trauma e trate imediatamente hipóxia, hemorragia ou choque. A fisiologia da gestação pode modificar a resposta aos sinais vitais. Em gestação mais avançada, a equipe deve considerar medidas para aliviar compressão aortocava sem comprometer a proteção ou as prioridades do trauma.</p>"
+    },
+    {
+      "title": "Imagem necessária não deve ser omitida",
+      "html": "<p>Selecione o exame de acordo com a suspeita de lesão e o risco clínico. Não deixe de realizar imagem materna indicada apenas pelo receio genérico de radiação; se houver opção equivalente, escolha em conjunto com a equipe. Avaliação obstétrica e fetal complementa a avaliação primária, depois das prioridades maternas imediatas.</p>"
+    },
+    {
+      "title": "A observação depende de idade gestacional e sinais",
+      "html": "<p>Para gestação viável, a EAST recomenda de forma condicional observação formal mínima de quatro a seis horas após trauma, com avaliação apropriada. Contrações, dor uterina, sangramento, perda de líquido ou alterações materno-fetais podem exigir observação prolongada e mudança de conduta. Não transforme esse intervalo mínimo em regra de alta automática.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "Eastern Association for the Surgery of Trauma — Trauma na gestação, diretriz de 2025",
+      "url": "https://www.east.org/education-resources/practice-management-guidelines/details/trauma-in-pregnancy-a-systematic-review-metaanalysis-and-practice-management-guideline-from-the-east"
+    },
+    {
+      "title": "Estratégia MED — Trauma pediátrico, gestante e idoso, resumo",
+      "url": "https://drive.google.com/file/d/15aBo8yUp0uSA6JYloC4X3rWXS7bT6uzH/view"
+    }
+  ],
+  "case": {
+    "title": "Colisão com instabilidade",
+    "presentation": "Gestante no terceiro trimestre chega hipotensa e dispneica após colisão.",
+    "question": "Qual é a prioridade inicial?",
+    "options": [
+      "Tratar ameaças maternas imediatamente e organizar avaliação fetal",
+      "Aguardar cardiotocografia antes de reanimar",
+      "Evitar toda imagem indicada",
+      "Liberar se não houver sangramento vaginal"
+    ],
+    "answer": 0,
+    "explanation": "A estabilização materna é a primeira medida para proteger mãe e feto; a avaliação obstétrica complementa, sem atrasá-la.",
+    "reference": {
+      "title": "Eastern Association for the Surgery of Trauma — Trauma na gestação, diretriz de 2025",
+      "url": "https://www.east.org/education-resources/practice-management-guidelines/details/trauma-in-pregnancy-a-systematic-review-metaanalysis-and-practice-management-guideline-from-the-east"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "trauma-na-gestacao:f001",
+      "question": "A gravidez contraindica todo exame com radiação?",
+      "answer": "Não. Se uma lesão materna importante precisa ser investigada, a imagem indicada não deve ser omitida apenas pela gestação."
+    },
+    {
+      "id": "trauma-na-gestacao:f002",
+      "question": "Quatro a seis horas de observação significam alta garantida?",
+      "answer": "Não. É uma referência mínima condicional em gestação viável; sintomas, mecanismo e avaliação materno-fetal orientam a decisão final."
+    }
+  ],
+  "questions": [
+    {
+      "id": "trauma-na-gestacao:q001",
+      "stem": "Uma gestante de 31 semanas sofre colisão e procura o pronto atendimento. A avaliação materna inicial já foi concluída, sem lesões que exijam intervenção imediata. Ela está estável, mas o serviço precisa decidir a avaliação fetal e o tempo inicial de observação, antes de pensar em alta.\n\nQual abordagem se alinha à diretriz?",
+      "options": [
+        "Dar alta imediata se não há sangramento",
+        "Fazer avaliação fetal e observação formal, prolongando se surgirem achados preocupantes",
+        "Usar somente presença de movimentos fetais como critério de alta",
+        "Evitar qualquer avaliação obstétrica se a mãe estiver estável"
+      ],
+      "answer": 1,
+      "explanation": "Avaliação fetal e período inicial de observação de pelo menos quatro a seis horas são recomendados condicionalmente; achados clínicos podem exigir tempo maior.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Uma gestante de 31 semanas sofre colisão e procura o pronto atendimento. A avaliação materna inicial já foi concluída, sem lesões que exijam intervenção imediata. Ela está estável, mas o serviço precisa decidir a avaliação fetal e o tempo inicial de observação, antes de pensar em alta.\n\nQual abordagem se alinha à diretriz?",
+        "options": [
+          "Dar alta imediata se não há sangramento",
+          "Fazer avaliação fetal e observação formal, prolongando se surgirem achados preocupantes",
+          "Usar somente presença de movimentos fetais como critério de alta",
+          "Evitar qualquer avaliação obstétrica se a mãe estiver estável"
+        ],
+        "answer": 1,
+        "why": [
+          "A ausência de sangramento não exclui complicações e, em gestação viável, não substitui avaliação fetal e observação após o trauma.",
+          "Avaliação fetal e período inicial de observação de pelo menos quatro a seis horas são recomendados condicionalmente; achados clínicos podem exigir tempo maior.",
+          "Movimentos fetais são uma informação relevante, mas não substituem monitorização adequada nem a investigação de sintomas maternos ou obstétricos preocupantes.",
+          "Estabilidade materna depois da avaliação primária permite avançar para avaliação fetal e obstétrica, não é motivo para omiti-las no trauma."
+        ],
+        "key": "Estabilize primeiro a mãe; depois avalie o feto e o risco de complicações tardias.",
+        "ref": "Eastern Association for the Surgery of Trauma — Trauma na gestação, diretriz de 2025",
+        "url": "https://www.east.org/education-resources/practice-management-guidelines/details/trauma-in-pregnancy-a-systematic-review-metaanalysis-and-practice-management-guideline-from-the-east",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese própria com leitura textual dirigida do acervo e confronto com referências oficiais. Nenhum enunciado ou imagem do acervo foi importado.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "Eastern Association for the Surgery of Trauma — Trauma na gestação, diretriz de 2025",
+        "url": "https://www.east.org/education-resources/practice-management-guidelines/details/trauma-in-pregnancy-a-systematic-review-metaanalysis-and-practice-management-guideline-from-the-east",
+        "scope": "Prioridade da reanimação materna, indicação de imagem e observação em gestação viável."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Estratégia MED — Trauma pediátrico, gestante e idoso, resumo",
+        "url": "https://drive.google.com/file/d/15aBo8yUp0uSA6JYloC4X3rWXS7bT6uzH/view",
+        "scope": "Leitura dirigida à seção de trauma na gestação, adaptações maternas e avaliação fetal. Arquivo no grupo “6. Trauma (Pediátrico Gestante e Idosos)” da coleção “Cirurgia - Extensivo”; não equivale à leitura integral da pasta.",
+        "driveFileId": "15aBo8yUp0uSA6JYloC4X3rWXS7bT6uzH",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}
