@@ -1,0 +1,138 @@
+{
+  "schemaVersion": 1,
+  "id": "hiperparatireoidismo-primario-calcio-e-pth",
+  "legacyIndex": null,
+  "area": "Clínica Médica",
+  "specialty": "Endocrinologia",
+  "title": "Hiperparatireoidismo primário: leitura conjunta de cálcio e PTH",
+  "subtitle": "Confirmação bioquímica, causas concorrentes e avaliação de órgãos-alvo",
+  "summary": [
+    [
+      "PTH normal não é sempre resposta apropriada",
+      "Na presença de hipercalcemia verdadeira, o esperado é supressão do PTH. Por isso, PTH dentro da referência pode ser inadequadamente normal e sugerir hipercalcemia dependente de PTH. Confirme o padrão com cálcio adequadamente interpretado e PTH em nova amostra; sinais de hipercalcemia grave exigem avaliação imediata, sem aguardar investigação eletiva."
+    ],
+    [
+      "Investigue diagnósticos que alteram a interpretação",
+      "Revise função renal, vitamina D e uso de medicamentos como lítio e tiazídicos. História familiar, idade e excreção urinária de cálcio podem ajudar a avaliar hipercalcemia hipocalciúrica familiar em situações selecionadas. PTH elevado com cálcio persistentemente normal exige excluir causas secundárias antes de classificar hiperparatireoidismo normocalcêmico."
+    ],
+    [
+      "Avalie rim e osso antes de pedir exame de localização",
+      "Após caracterizar o diagnóstico bioquímico, avalie repercussões renais e ósseas de modo dirigido. Ultrassonografia cervical e outros exames de localização não estabelecem nem excluem o diagnóstico; são usados para planejar cirurgia quando indicada pela avaliação clínica."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "PTH normal não é sempre resposta apropriada",
+      "html": "<p>Na presença de hipercalcemia verdadeira, o esperado é supressão do PTH. Por isso, PTH dentro da referência pode ser inadequadamente normal e sugerir hipercalcemia dependente de PTH. Confirme o padrão com cálcio adequadamente interpretado e PTH em nova amostra; sinais de hipercalcemia grave exigem avaliação imediata, sem aguardar investigação eletiva.</p>"
+    },
+    {
+      "title": "Investigue diagnósticos que alteram a interpretação",
+      "html": "<p>Revise função renal, vitamina D e uso de medicamentos como lítio e tiazídicos. História familiar, idade e excreção urinária de cálcio podem ajudar a avaliar hipercalcemia hipocalciúrica familiar em situações selecionadas. PTH elevado com cálcio persistentemente normal exige excluir causas secundárias antes de classificar hiperparatireoidismo normocalcêmico.</p>"
+    },
+    {
+      "title": "Avalie rim e osso antes de pedir exame de localização",
+      "html": "<p>Após caracterizar o diagnóstico bioquímico, avalie repercussões renais e ósseas de modo dirigido. Ultrassonografia cervical e outros exames de localização não estabelecem nem excluem o diagnóstico; são usados para planejar cirurgia quando indicada pela avaliação clínica.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "Quinto Workshop Internacional — avaliação e manejo do hiperparatireoidismo primário",
+      "url": "https://doi.org/10.1002/jbmr.4677"
+    },
+    {
+      "title": "Livro Estratégico — Metabolismo Ósseo e Mineral, Princípios e Fisiologia",
+      "url": "https://drive.google.com/file/d/1kmmDUTyGksWiZfbWyGwQBZn8kFgfw8ej/view"
+    }
+  ],
+  "case": {
+    "title": "PTH dentro da referência com cálcio alto",
+    "presentation": "Pessoa estável tem hipercalcemia repetida, com PTH no meio do intervalo do laboratório.",
+    "question": "Como interpretar?",
+    "options": [
+      "O PTH está adequadamente suprimido",
+      "O PTH pode estar inadequadamente normal para a hipercalcemia",
+      "A imagem cervical confirma sozinha a causa",
+      "Não é necessário investigar função renal"
+    ],
+    "answer": 1,
+    "explanation": "Na hipercalcemia, a resposta fisiológica esperada é queda do PTH, mesmo quando o laudo isolado o informa como normal.",
+    "reference": {
+      "title": "Quinto Workshop Internacional — avaliação e manejo do hiperparatireoidismo primário",
+      "url": "https://doi.org/10.1002/jbmr.4677"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "hiperparatireoidismo-primario-calcio-e-pth:f001",
+      "question": "Um ultrassom cervical normal exclui hiperparatireoidismo primário?",
+      "answer": "Não. O diagnóstico é bioquímico; o exame localiza uma glândula quando há planejamento de procedimento."
+    },
+    {
+      "id": "hiperparatireoidismo-primario-calcio-e-pth:f002",
+      "question": "O que fazer diante de cálcio normal e PTH elevado persistente?",
+      "answer": "Confirmar o padrão e excluir causas secundárias, incluindo deficiência de vitamina D e alterações da função renal, antes de rotular."
+    }
+  ],
+  "questions": [
+    {
+      "id": "hiperparatireoidismo-primario-calcio-e-pth:q001",
+      "stem": "Uma mulher de 57 anos tem cálcio elevado em duas avaliações e PTH não suprimido. Está estável e não tem exame de imagem de paratireoides. O médico quer avaliar se o padrão reflete hiperparatireoidismo primário e decidir os próximos passos.\n\nQual estratégia é mais adequada?",
+      "options": [
+        "Pedir cintilografia primeiro e descartar o diagnóstico se o exame for negativo",
+        "Interpretar PTH no contexto, avaliar causas concorrentes e investigar repercussões renais e ósseas",
+        "Considerar o PTH irrelevante porque está dentro da faixa do laboratório",
+        "Presumir indicação cirúrgica sem caracterização da paciente"
+      ],
+      "answer": 1,
+      "explanation": "O raciocínio começa pela combinação bioquímica e pelos diagnósticos concorrentes, seguido de avaliação direcionada dos possíveis efeitos renais e ósseos.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Uma mulher de 57 anos tem cálcio elevado em duas avaliações e PTH não suprimido. Está estável e não tem exame de imagem de paratireoides. O médico quer avaliar se o padrão reflete hiperparatireoidismo primário e decidir os próximos passos.\n\nQual estratégia é mais adequada?",
+        "options": [
+          "Pedir cintilografia primeiro e descartar o diagnóstico se o exame for negativo",
+          "Interpretar PTH no contexto, avaliar causas concorrentes e investigar repercussões renais e ósseas",
+          "Considerar o PTH irrelevante porque está dentro da faixa do laboratório",
+          "Presumir indicação cirúrgica sem caracterização da paciente"
+        ],
+        "answer": 1,
+        "why": [
+          "A cintilografia não é teste para estabelecer ou afastar o diagnóstico; sua finalidade é localizar tecido anormal quando já existe planejamento cirúrgico.",
+          "O raciocínio começa pela combinação bioquímica e pelos diagnósticos concorrentes, seguido de avaliação direcionada dos possíveis efeitos renais e ósseos.",
+          "Um PTH aparentemente normal pode ser inadequado para o cálcio elevado e deve ser interpretado como parte do padrão bioquímico, não isoladamente.",
+          "A indicação cirúrgica exige caracterização clínica e laboratorial, com avaliação do contexto e das repercussões, e não decorre apenas de suspeita inicial."
+        ],
+        "key": "Use exames de localização só depois da decisão clínica, não para fazer o diagnóstico inicial.",
+        "ref": "Quinto Workshop Internacional — avaliação e manejo do hiperparatireoidismo primário",
+        "url": "https://doi.org/10.1002/jbmr.4677",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese própria com leitura textual dirigida do acervo e confronto com referências oficiais. Nenhum enunciado ou imagem do acervo foi importado.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "Quinto Workshop Internacional — avaliação e manejo do hiperparatireoidismo primário",
+        "url": "https://doi.org/10.1002/jbmr.4677",
+        "scope": "Critérios bioquímicos, diferenciais, avaliação renal e óssea e função da imagem."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Livro Estratégico — Metabolismo Ósseo e Mineral, Princípios e Fisiologia",
+        "url": "https://drive.google.com/file/d/1kmmDUTyGksWiZfbWyGwQBZn8kFgfw8ej/view",
+        "scope": "Leitura dirigida da seção 5.1.1 sobre resposta fisiológica do PTH ao cálcio. A confirmação diagnóstica e a avaliação de órgãos-alvo seguem a diretriz. Arquivo no grupo “12. Metabolismo Ósseo e Mineral - Princípios e Fisiologia” da coleção “Endocrinologia-extensivo”; não equivale à leitura integral da pasta.",
+        "driveFileId": "1kmmDUTyGksWiZfbWyGwQBZn8kFgfw8ej",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}
