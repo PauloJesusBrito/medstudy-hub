@@ -1,0 +1,147 @@
+{
+  "schemaVersion": 1,
+  "id": "razao-de-mortalidade-materna",
+  "legacyIndex": null,
+  "area": "Medicina Preventiva e APS",
+  "specialty": "Epidemiologia",
+  "title": "Razão de mortalidade materna: cálculo e interpretação",
+  "subtitle": "Numerador, nascidos vivos e vigilância do óbito",
+  "summary": [
+    [
+      "Determine quais eventos entram no numerador",
+      "Óbito materno, para a razão convencional, ocorre durante a gestação ou até 42 dias do seu término e decorre de uma causa relacionada à gestação, agravada por ela ou associada à assistência. Causas acidentais ou incidentais não são incluídas apenas pela coincidência temporal. Mortes maternas tardias são monitoradas separadamente quando classificadas como tal."
+    ],
+    [
+      "Use nascidos vivos do mesmo recorte",
+      "A razão é o número de óbitos maternos dividido pelo número de nascidos vivos, multiplicado por 100 mil. Use o mesmo território e período no numerador e denominador. No Brasil, SIM e Sinasc subsidiam a vigilância; qualidade e completude dos registros influenciam o resultado."
+    ],
+    [
+      "Interprete com o contexto",
+      "Em populações pequenas, um evento a mais muda muito uma razão anual. Na comparação entre locais e períodos, observe números absolutos, investigação e variação do denominador antes de inferir mudança no risco ou na qualidade da assistência. Um near miss não é óbito e é acompanhado por indicador separado."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Determine quais eventos entram no numerador",
+      "html": "<p>Óbito materno, para a razão convencional, ocorre durante a gestação ou até 42 dias do seu término e decorre de uma causa relacionada à gestação, agravada por ela ou associada à assistência. Causas acidentais ou incidentais não são incluídas apenas pela coincidência temporal. Mortes maternas tardias são monitoradas separadamente quando classificadas como tal.</p>"
+    },
+    {
+      "title": "Use nascidos vivos do mesmo recorte",
+      "html": "<p>A razão é o número de óbitos maternos dividido pelo número de nascidos vivos, multiplicado por 100 mil. Use o mesmo território e período no numerador e denominador. No Brasil, SIM e Sinasc subsidiam a vigilância; qualidade e completude dos registros influenciam o resultado.</p>"
+    },
+    {
+      "title": "Interprete com o contexto",
+      "html": "<p>Em populações pequenas, um evento a mais muda muito uma razão anual. Na comparação entre locais e períodos, observe números absolutos, investigação e variação do denominador antes de inferir mudança no risco ou na qualidade da assistência. Um near miss não é óbito e é acompanhado por indicador separado.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "Ministério da Saúde — Nota Técnica Conjunta nº 227/2025",
+      "url": "https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/notas-tecnicas/2025/nota-tecnica-conjunta-no-2272025-svsa-saps-saes-sesai-ms.pdf"
+    },
+    {
+      "title": "IBGE — ODS 3.1.1, razão de mortalidade materna",
+      "url": "https://odsbrasil.gov.br/objetivo3/indicador311"
+    },
+    {
+      "title": "Indicadores de Mortalidade — slides",
+      "url": "https://drive.google.com/file/d/1H_mInk99hrL4pMyrKrgz95_JBSNuvWkM/view"
+    }
+  ],
+  "case": {
+    "title": "Sobrevida após complicação grave",
+    "presentation": "Uma pessoa sobrevive a complicação obstétrica com disfunção de órgão e é classificada como caso de near miss.",
+    "question": "O evento entra no numerador da razão convencional de mortalidade materna?",
+    "options": [
+      "Sim, por ter havido desfecho grave",
+      "Sim, caso haja internação em UTI",
+      "Não: o indicador de mortalidade conta óbitos",
+      "Não, porque apenas óbitos após 42 dias entram"
+    ],
+    "answer": 2,
+    "explanation": "Near miss é um evento grave com sobrevida; a razão de mortalidade conta óbitos maternos segundo a definição.",
+    "reference": {
+      "title": "Ministério da Saúde — Nota Técnica Conjunta nº 227/2025",
+      "url": "https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/notas-tecnicas/2025/nota-tecnica-conjunta-no-2272025-svsa-saps-saes-sesai-ms.pdf"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "razao-de-mortalidade-materna:f001",
+      "question": "Qual é o denominador da razão de mortalidade materna?",
+      "answer": "Nascidos vivos no território e período considerados."
+    },
+    {
+      "id": "razao-de-mortalidade-materna:f002",
+      "question": "Em que escala se expressa o indicador?",
+      "answer": "Óbitos maternos por 100 mil nascidos vivos."
+    }
+  ],
+  "questions": [
+    {
+      "id": "razao-de-mortalidade-materna:q001",
+      "stem": "Uma rede municipal apurou quatro óbitos maternos que atendem à definição convencional e 8.000 nascidos vivos de residentes no mesmo ano. A equipe vai apresentar a razão de mortalidade materna e precisa evitar confundi-la com uma porcentagem dos partos.\n\nQual resultado deve ser apresentado?",
+      "options": [
+        "4 por 100 mil nascidos vivos",
+        "5 por mil nascidos vivos",
+        "0,05 por 100 mil nascidos vivos",
+        "50 por 100 mil nascidos vivos"
+      ],
+      "answer": 3,
+      "explanation": "Quatro divididos por oito mil, multiplicados por cem mil, resultam em cinquenta óbitos maternos por cem mil nascidos vivos do período.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Uma rede municipal apurou quatro óbitos maternos que atendem à definição convencional e 8.000 nascidos vivos de residentes no mesmo ano. A equipe vai apresentar a razão de mortalidade materna e precisa evitar confundi-la com uma porcentagem dos partos.\n\nQual resultado deve ser apresentado?",
+        "options": [
+          "4 por 100 mil nascidos vivos",
+          "5 por mil nascidos vivos",
+          "0,05 por 100 mil nascidos vivos",
+          "50 por 100 mil nascidos vivos"
+        ],
+        "answer": 3,
+        "why": [
+          "Quatro é a contagem absoluta de óbitos, mas para obter a razão é necessário usar o denominador e multiplicar pela escala do indicador.",
+          "Cinco por mil corresponderia a quarenta eventos entre oito mil nascidos vivos, portanto não é equivalente aos quatro óbitos informados.",
+          "A fração pode ser convertida para 0,05%, mas esse valor não pode ser mantido ao mudar a unidade para cada 100 mil.",
+          "Quatro divididos por oito mil, multiplicados por cem mil, resultam em cinquenta óbitos maternos por cem mil nascidos vivos do período."
+        ],
+        "key": "Reporte a unidade completa e confira se numerador e denominador se referem à mesma população.",
+        "ref": "Ministério da Saúde — Nota Técnica Conjunta nº 227/2025",
+        "url": "https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/notas-tecnicas/2025/nota-tecnica-conjunta-no-2272025-svsa-saps-saes-sesai-ms.pdf",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese própria com leitura textual dirigida do acervo e confronto com referências oficiais. Nenhum enunciado ou imagem do acervo foi importado.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "Ministério da Saúde — Nota Técnica Conjunta nº 227/2025",
+        "url": "https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/notas-tecnicas/2025/nota-tecnica-conjunta-no-2272025-svsa-saps-saes-sesai-ms.pdf",
+        "scope": "Classificação de óbito materno, investigação e fontes de vigilância."
+      },
+      {
+        "title": "IBGE — ODS 3.1.1, razão de mortalidade materna",
+        "url": "https://odsbrasil.gov.br/objetivo3/indicador311",
+        "scope": "Metadados do indicador e unidade de medida por 100 mil nascidos vivos."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Indicadores de Mortalidade — slides",
+        "url": "https://drive.google.com/file/d/1H_mInk99hrL4pMyrKrgz95_JBSNuvWkM/view",
+        "scope": "Leitura dirigida das seções sobre razão de mortalidade materna e diferença em relação ao near miss; já existe leitura de outro recorte nesse grupo. Arquivo no grupo “2 - Medidas de Saúde Coletiva - Parte II Indicadores de Mortalidade” da coleção “Medicina Preventiva”; não equivale à leitura integral da pasta.",
+        "driveFileId": "1H_mInk99hrL4pMyrKrgz95_JBSNuvWkM",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}

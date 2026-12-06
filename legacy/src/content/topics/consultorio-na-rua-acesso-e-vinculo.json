@@ -1,0 +1,135 @@
+{
+  "schemaVersion": 1,
+  "id": "consultorio-na-rua-acesso-e-vinculo",
+  "legacyIndex": null,
+  "area": "Medicina Preventiva e APS",
+  "specialty": "Atenção Primária",
+  "title": "Consultório na Rua: acesso e vínculo no SUS",
+  "subtitle": "Acolhimento sem barreiras documentais e responsabilidade compartilhada",
+  "summary": [
+    [
+      "Atenda conforme a necessidade, sem exigir endereço fixo",
+      "A população em situação de rua tem direito ao SUS. Ausência de documento de identificação ou comprovante de residência não deve bloquear o acolhimento e o cuidado. A equipe pode apoiar a regularização de cadastro depois, sem transformar essa providência em condição para avaliar uma necessidade de saúde."
+    ],
+    [
+      "Consultório na Rua amplia acesso, mas não é o único responsável",
+      "As equipes especializadas articulam cuidado integral com as demais equipes e serviços e podem atuar de forma itinerante. A responsabilidade é de toda a rede SUS. Se não houver equipe de Consultório na Rua no território, a UBS e os demais serviços continuam responsáveis pelo atendimento."
+    ],
+    [
+      "Combine seguimento compatível com a rotina e seguro para a pessoa",
+      "Pergunte como a pessoa prefere ser localizada ou voltar, sem presumir telefone ou apoio familiar. Combine local, janela de retorno e referências de cuidado, respeitando privacidade. Quando houver urgência, priorize avaliação e encaminhamento apropriado, não a discussão administrativa de cadastro."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Atenda conforme a necessidade, sem exigir endereço fixo",
+      "html": "<p>A população em situação de rua tem direito ao SUS. Ausência de documento de identificação ou comprovante de residência não deve bloquear o acolhimento e o cuidado. A equipe pode apoiar a regularização de cadastro depois, sem transformar essa providência em condição para avaliar uma necessidade de saúde.</p>"
+    },
+    {
+      "title": "Consultório na Rua amplia acesso, mas não é o único responsável",
+      "html": "<p>As equipes especializadas articulam cuidado integral com as demais equipes e serviços e podem atuar de forma itinerante. A responsabilidade é de toda a rede SUS. Se não houver equipe de Consultório na Rua no território, a UBS e os demais serviços continuam responsáveis pelo atendimento.</p>"
+    },
+    {
+      "title": "Combine seguimento compatível com a rotina e seguro para a pessoa",
+      "html": "<p>Pergunte como a pessoa prefere ser localizada ou voltar, sem presumir telefone ou apoio familiar. Combine local, janela de retorno e referências de cuidado, respeitando privacidade. Quando houver urgência, priorize avaliação e encaminhamento apropriado, não a discussão administrativa de cadastro.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "Ministério da Saúde — estratégia Consultório na Rua",
+      "url": "https://www.gov.br/saude/pt-br/composicao/saps/esf/consultorio-na-rua/consultorio-na-rua"
+    },
+    {
+      "title": "Ministério da Saúde — Nota Técnica nº 15/2024",
+      "url": "https://www.gov.br/saude/pt-br/composicao/svsa/coes/chuvas-intensas-e-inundacoes-no-sul/notas-tecnicas-e-informativas/nota-tecnica-no-15-2024-desco-saps-ms"
+    }
+  ],
+  "case": {
+    "title": "UBS sem equipe especializada",
+    "presentation": "Uma pessoa sem endereço fixo procura a UBS por queixa clínica. O município não tem equipe de Consultório na Rua.",
+    "question": "Como a UBS deve agir?",
+    "options": [
+      "Encaminhar sem avaliar, pois só Consultório na Rua atende",
+      "Acolher e avaliar de acordo com a necessidade",
+      "Exigir comprovante de residência antes da escuta",
+      "Suspender a consulta até a regularização de documentos"
+    ],
+    "answer": 1,
+    "explanation": "O dever de atender integra toda a rede, independentemente da existência de equipe especializada.",
+    "reference": {
+      "title": "Ministério da Saúde — estratégia Consultório na Rua",
+      "url": "https://www.gov.br/saude/pt-br/composicao/saps/esf/consultorio-na-rua/consultorio-na-rua"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "consultorio-na-rua-acesso-e-vinculo:f001",
+      "question": "O Consultório na Rua é uma porta exclusiva para essa população?",
+      "answer": "Não. É uma estratégia para ampliar o acesso, sem substituir a responsabilidade dos demais serviços do SUS."
+    },
+    {
+      "id": "consultorio-na-rua-acesso-e-vinculo:f002",
+      "question": "Qual informação torna o seguimento mais viável?",
+      "answer": "A forma de contato e retorno que a própria pessoa consegue usar, com proteção da privacidade."
+    }
+  ],
+  "questions": [
+    {
+      "id": "consultorio-na-rua-acesso-e-vinculo:q001",
+      "stem": "Uma pessoa em situação de rua procura uma unidade de saúde relatando dor e uma ferida que piorou. Não tem documento naquele momento, nem telefone próprio. O trabalhador da recepção cogita adiar o atendimento até que ela obtenha comprovante de endereço.\n\nQual ação é mais apropriada?",
+      "options": [
+        "Pedir que volte após regularizar documentos",
+        "Acolher, avaliar a urgência e combinar retorno acessível sem condicionar a assistência a endereço fixo",
+        "Encaminhar apenas para assistência social sem avaliação de saúde",
+        "Marcar atendimento exclusivamente por aplicativo no celular pessoal"
+      ],
+      "answer": 1,
+      "explanation": "O acolhimento deve ocorrer conforme a necessidade clínica, com seguimento pactuado de modo possível e sem criar exigência de endereço fixo.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Uma pessoa em situação de rua procura uma unidade de saúde relatando dor e uma ferida que piorou. Não tem documento naquele momento, nem telefone próprio. O trabalhador da recepção cogita adiar o atendimento até que ela obtenha comprovante de endereço.\n\nQual ação é mais apropriada?",
+        "options": [
+          "Pedir que volte após regularizar documentos",
+          "Acolher, avaliar a urgência e combinar retorno acessível sem condicionar a assistência a endereço fixo",
+          "Encaminhar apenas para assistência social sem avaliação de saúde",
+          "Marcar atendimento exclusivamente por aplicativo no celular pessoal"
+        ],
+        "answer": 1,
+        "why": [
+          "Regularização de documentos pode ser apoiada depois, mas não deve adiar a escuta e a avaliação clínica de uma ferida que piorou.",
+          "O acolhimento deve ocorrer conforme a necessidade clínica, com seguimento pactuado de modo possível e sem criar exigência de endereço fixo.",
+          "A rede socioassistencial pode contribuir se pertinente, mas não substitui o atendimento de saúde já procurado nem a avaliação da urgência.",
+          "A alternativa ignora que não há telefone próprio e cria uma barreira de acesso que poderia ser evitada com outro plano de retorno."
+        ],
+        "key": "Ofereça cuidado agora e negocie continuidade sem depender de meios que a pessoa não tem.",
+        "ref": "Ministério da Saúde — estratégia Consultório na Rua",
+        "url": "https://www.gov.br/saude/pt-br/composicao/saps/esf/consultorio-na-rua/consultorio-na-rua",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Não foi creditada leitura específica sobre Consultório na Rua. As referências utilizadas para este capítulo são públicas.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": false,
+    "externalReview": [
+      {
+        "title": "Ministério da Saúde — estratégia Consultório na Rua",
+        "url": "https://www.gov.br/saude/pt-br/composicao/saps/esf/consultorio-na-rua/consultorio-na-rua",
+        "scope": "Responsabilidade das equipes de Consultório na Rua e de todos os profissionais do SUS."
+      },
+      {
+        "title": "Ministério da Saúde — Nota Técnica nº 15/2024",
+        "url": "https://www.gov.br/saude/pt-br/composicao/svsa/coes/chuvas-intensas-e-inundacoes-no-sul/notas-tecnicas-e-informativas/nota-tecnica-no-15-2024-desco-saps-ms",
+        "scope": "Orientações de acesso sem exigência de documento ou comprovante de endereço nas situações cobertas, com referência ao marco do SUS."
+      }
+    ],
+    "sourceCoverage": []
+  }
+}
