@@ -1,0 +1,138 @@
+{
+  "schemaVersion": 1,
+  "id": "trauma-abdominal-contuso",
+  "legacyIndex": null,
+  "area": "Urgência e Emergência",
+  "specialty": "Trauma",
+  "title": "Trauma abdominal contuso",
+  "subtitle": "Estabilidade, limites do FAST e avaliação seriada",
+  "summary": [
+    [
+      "A estabilidade define o primeiro caminho",
+      "Trate ameaças imediatas no atendimento ao trauma e busque fontes torácicas, abdominais, pélvicas e externas de choque. Em instabilidade persistente, a investigação à beira-leito não deve atrasar controle de hemorragia. A integração com a equipe de trauma define o próximo passo."
+    ],
+    [
+      "FAST responde se há líquido visível, não se há toda lesão",
+      "Um FAST positivo apoia a localização da hemorragia no contexto adequado. Um exame negativo não exclui sangramento pequeno, retroperitoneal ou lesão intestinal. Em pessoa estável com suspeita significativa, a TC contrastada pode avaliar lesões e orientar manejo, sem dispensar exame clínico."
+    ],
+    [
+      "Exame seriado importa no trauma contuso",
+      "Dor crescente, sinais peritoneais ou deterioração após avaliação inicial exigem nova avaliação. Lesão de víscera oca pode não ser evidente na primeira imagem. A decisão de observar ou repetir imagem considera exame, mecanismo, evolução e suporte disponível."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "A estabilidade define o primeiro caminho",
+      "html": "<p>Trate ameaças imediatas no atendimento ao trauma e busque fontes torácicas, abdominais, pélvicas e externas de choque. Em instabilidade persistente, a investigação à beira-leito não deve atrasar controle de hemorragia. A integração com a equipe de trauma define o próximo passo.</p>"
+    },
+    {
+      "title": "FAST responde se há líquido visível, não se há toda lesão",
+      "html": "<p>Um FAST positivo apoia a localização da hemorragia no contexto adequado. Um exame negativo não exclui sangramento pequeno, retroperitoneal ou lesão intestinal. Em pessoa estável com suspeita significativa, a TC contrastada pode avaliar lesões e orientar manejo, sem dispensar exame clínico.</p>"
+    },
+    {
+      "title": "Exame seriado importa no trauma contuso",
+      "html": "<p>Dor crescente, sinais peritoneais ou deterioração após avaliação inicial exigem nova avaliação. Lesão de víscera oca pode não ser evidente na primeira imagem. A decisão de observar ou repetir imagem considera exame, mecanismo, evolução e suporte disponível.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "WSES — Diretriz de lesão intestinal no trauma abdominal",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8896237/"
+    },
+    {
+      "title": "Estratégia MED — Trauma Abdominal e Pélvico, resumo",
+      "url": "https://drive.google.com/file/d/1K6zUmQZhfiDNumkJocSqug5_U4fiMf2d/view"
+    }
+  ],
+  "case": {
+    "title": "Dor piora após FAST negativo",
+    "presentation": "Após colisão, paciente estável tem FAST negativo, mas dor abdominal e defesa aumentam durante observação.",
+    "question": "Qual é a prioridade?",
+    "options": [
+      "Reavaliar e acionar investigação de lesão abdominal",
+      "Alta por FAST negativo",
+      "Adiar a avaliação até o dia seguinte",
+      "Apenas analgésico sem reexaminar"
+    ],
+    "answer": 0,
+    "explanation": "A evolução desfavorável prevalece sobre a falsa segurança de um exame inicial negativo.",
+    "reference": {
+      "title": "WSES — Diretriz de lesão intestinal no trauma abdominal",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8896237/"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "trauma-abdominal-contuso:f001",
+      "question": "FAST negativo exclui lesão de víscera oca?",
+      "answer": "Não. Reavaliação e exames adicionais podem ser necessários conforme sinais e evolução."
+    },
+    {
+      "id": "trauma-abdominal-contuso:f002",
+      "question": "Quando a TC é útil no trauma abdominal contuso?",
+      "answer": "Quando a pessoa está estável o suficiente e há suspeita que justifique investigar extensão e tipo de lesão."
+    }
+  ],
+  "questions": [
+    {
+      "id": "trauma-abdominal-contuso:q001",
+      "stem": "Um homem sofre colisão de automóvel e chega com dor abdominal após compressão pelo cinto. O FAST inicial não identifica líquido livre. A pressão permanece adequada, mas a dor aumenta e surge defesa no exame abdominal durante a observação. A equipe decide sobre o próximo passo.\n\nQual estratégia é mais adequada?",
+      "options": [
+        "Dar alta porque não houve líquido livre",
+        "Reavaliar urgentemente com equipe de trauma e ampliar a investigação",
+        "Descartar lesão abdominal por pressão normal",
+        "Esperar o dia seguinte sem exame seriado"
+      ],
+      "answer": 1,
+      "explanation": "Dor crescente e defesa exigem reavaliação urgente, investigação complementar e avaliação cirúrgica conforme os achados, independentemente do FAST inicial.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Um homem sofre colisão de automóvel e chega com dor abdominal após compressão pelo cinto. O FAST inicial não identifica líquido livre. A pressão permanece adequada, mas a dor aumenta e surge defesa no exame abdominal durante a observação. A equipe decide sobre o próximo passo.\n\nQual estratégia é mais adequada?",
+        "options": [
+          "Dar alta porque não houve líquido livre",
+          "Reavaliar urgentemente com equipe de trauma e ampliar a investigação",
+          "Descartar lesão abdominal por pressão normal",
+          "Esperar o dia seguinte sem exame seriado"
+        ],
+        "answer": 1,
+        "why": [
+          "Um FAST negativo não exclui lesão abdominal significativa, especialmente de víscera oca, e não sustenta alta com piora do exame.",
+          "Dor crescente e defesa exigem reavaliação urgente, investigação complementar e avaliação cirúrgica conforme os achados, independentemente do FAST inicial.",
+          "Pressão preservada ajuda na escolha dos exames, mas não exclui lesão intestinal ou outra condição abdominal que exija intervenção urgente.",
+          "Exames seriados são úteis justamente porque lesões iniciais podem progredir, e aguardar sem avaliação pode atrasar o reconhecimento de complicações."
+        ],
+        "key": "Resultado negativo do FAST nunca substitui a reavaliação de um exame que piorou.",
+        "ref": "WSES — Diretriz de lesão intestinal no trauma abdominal",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8896237/",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese própria com leitura textual dirigida do acervo e confronto com referências oficiais. Nenhum enunciado ou imagem do acervo foi importado.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "WSES — Diretriz de lesão intestinal no trauma abdominal",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8896237/",
+        "scope": "Limites do FAST e da TC para víscera oca, exame seriado e escalonamento."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Estratégia MED — Trauma Abdominal e Pélvico, resumo",
+        "url": "https://drive.google.com/file/d/1K6zUmQZhfiDNumkJocSqug5_U4fiMf2d/view",
+        "scope": "Leitura de avaliação inicial, estabilidade, FAST e TC no trauma contuso. Arquivo no grupo “3. Trauma Abdominal e Pélvico” da coleção “Cirurgia - Extensivo”; não equivale à leitura integral da pasta.",
+        "driveFileId": "1K6zUmQZhfiDNumkJocSqug5_U4fiMf2d",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}

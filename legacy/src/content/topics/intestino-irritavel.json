@@ -1,0 +1,138 @@
+{
+  "schemaVersion": 1,
+  "id": "intestino-irritavel",
+  "legacyIndex": null,
+  "area": "Clínica Médica",
+  "specialty": "Gastroenterologia",
+  "title": "Síndrome do intestino irritável",
+  "subtitle": "Diagnóstico positivo e investigação seletiva de sinais de alarme",
+  "summary": [
+    [
+      "Busque relação entre dor e hábito intestinal",
+      "Dor abdominal recorrente ligada à defecação ou a mudanças na frequência ou na forma das fezes sustenta a hipótese em contexto adequado. Distensão é comum, mas não é suficiente sozinha. Descreva o padrão de fezes para orientar cuidado."
+    ],
+    [
+      "O diagnóstico é positivo, não um rótulo automático",
+      "Sangramento, anemia, perda de peso inexplicada, história familiar relevante ou mudança recente de hábito em pessoa de risco justificam investigação. Selecione exames iniciais e rastreio de doença celíaca ou inflamação conforme protocolo. Colonoscopia não é necessária apenas para confirmar SII típica sem sinais de alarme ou outra indicação."
+    ],
+    [
+      "Combine intervenções com revisão",
+      "Explique o diagnóstico sem minimizar a dor e registre o impacto funcional. Discuta alimentação, atividade e tratamento conforme sintomas predominantes. Dietas restritivas devem ser individualizadas e orientadas para evitar restrição desnecessária. Reavalie se surgir mudança sustentada ou sinal novo."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Busque relação entre dor e hábito intestinal",
+      "html": "<p>Dor abdominal recorrente ligada à defecação ou a mudanças na frequência ou na forma das fezes sustenta a hipótese em contexto adequado. Distensão é comum, mas não é suficiente sozinha. Descreva o padrão de fezes para orientar cuidado.</p>"
+    },
+    {
+      "title": "O diagnóstico é positivo, não um rótulo automático",
+      "html": "<p>Sangramento, anemia, perda de peso inexplicada, história familiar relevante ou mudança recente de hábito em pessoa de risco justificam investigação. Selecione exames iniciais e rastreio de doença celíaca ou inflamação conforme protocolo. Colonoscopia não é necessária apenas para confirmar SII típica sem sinais de alarme ou outra indicação.</p>"
+    },
+    {
+      "title": "Combine intervenções com revisão",
+      "html": "<p>Explique o diagnóstico sem minimizar a dor e registre o impacto funcional. Discuta alimentação, atividade e tratamento conforme sintomas predominantes. Dietas restritivas devem ser individualizadas e orientadas para evitar restrição desnecessária. Reavalie se surgir mudança sustentada ou sinal novo.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "NICE CG61 — Síndrome do intestino irritável em adultos",
+      "url": "https://www.nice.org.uk/guidance/cg61/chapter/recommendations"
+    },
+    {
+      "title": "Estratégia MED — Anatomia do Intestino e Síndrome do Intestino Irritável, resumo",
+      "url": "https://drive.google.com/file/d/1UPBgRQm19E5VPyo-gukAEAU-RYxfO7cM/view"
+    }
+  ],
+  "case": {
+    "title": "Sintomas novos além do padrão",
+    "presentation": "Pessoa com quadro antes compatível com SII desenvolve perda ponderal e anemia.",
+    "question": "O que fazer?",
+    "options": [
+      "Reavaliar e investigar sinais de alarme",
+      "Atribuir tudo à SII",
+      "Iniciar dieta restritiva sem avaliação",
+      "Assistir sem plano de retorno"
+    ],
+    "answer": 0,
+    "explanation": "Novos sinais de alarme exigem reconsiderar o diagnóstico e a investigação.",
+    "reference": {
+      "title": "NICE CG61 — Síndrome do intestino irritável em adultos",
+      "url": "https://www.nice.org.uk/guidance/cg61/chapter/recommendations"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "intestino-irritavel:f001",
+      "question": "Distensão isolada confirma SII?",
+      "answer": "Não. O padrão de dor e relação com evacuação ou alteração das fezes são mais úteis."
+    },
+    {
+      "id": "intestino-irritavel:f002",
+      "question": "Colonoscopia é obrigatória para confirmar SII típica?",
+      "answer": "Não quando não há alarme nem indicação independente, conforme avaliação clínica."
+    }
+  ],
+  "questions": [
+    {
+      "id": "intestino-irritavel:q001",
+      "stem": "Uma mulher de 32 anos apresenta há um ano dor abdominal recorrente relacionada às evacuações e mudança na consistência das fezes. Não há sangue, perda de peso, anemia ou história familiar relevante. O exame físico e os exames iniciais dirigidos não mostram sinais de doença orgânica.\n\nQual abordagem é mais adequada?",
+      "options": [
+        "Exigir colonoscopia antes de discutir a hipótese",
+        "Fazer diagnóstico positivo provável e planejar tratamento e seguimento",
+        "Atribuir a dor exclusivamente a ansiedade",
+        "Ignorar a evolução futura por já ter hipótese funcional"
+      ],
+      "answer": 1,
+      "explanation": "O conjunto de sintomas e a avaliação sem sinais de alerta permitem abordagem positiva com plano individualizado e revisão se algo mudar.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Uma mulher de 32 anos apresenta há um ano dor abdominal recorrente relacionada às evacuações e mudança na consistência das fezes. Não há sangue, perda de peso, anemia ou história familiar relevante. O exame físico e os exames iniciais dirigidos não mostram sinais de doença orgânica.\n\nQual abordagem é mais adequada?",
+        "options": [
+          "Exigir colonoscopia antes de discutir a hipótese",
+          "Fazer diagnóstico positivo provável e planejar tratamento e seguimento",
+          "Atribuir a dor exclusivamente a ansiedade",
+          "Ignorar a evolução futura por já ter hipótese funcional"
+        ],
+        "answer": 1,
+        "why": [
+          "O padrão típico sem alarme ou outra indicação não exige colonoscopia universal antes de considerar diagnóstico positivo e planejar o cuidado.",
+          "O conjunto de sintomas e a avaliação sem sinais de alerta permitem abordagem positiva com plano individualizado e revisão se algo mudar.",
+          "Aspectos emocionais podem interagir com os sintomas, mas não justificam desconsiderar a dor nem substituir a avaliação e o manejo fundamentados.",
+          "O seguimento é importante, pois sintomas novos como perda de peso ou sangramento exigem reconsiderar a investigação mesmo após hipótese funcional."
+        ],
+        "key": "Reconheça o padrão e deixe claros os motivos para reavaliar.",
+        "ref": "NICE CG61 — Síndrome do intestino irritável em adultos",
+        "url": "https://www.nice.org.uk/guidance/cg61/chapter/recommendations",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese própria com leitura textual dirigida do acervo e confronto com referências oficiais. Nenhum enunciado ou imagem do acervo foi importado.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "NICE CG61 — Síndrome do intestino irritável em adultos",
+        "url": "https://www.nice.org.uk/guidance/cg61/chapter/recommendations",
+        "scope": "Reconhecimento, testes seletivos e manejo."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Estratégia MED — Anatomia do Intestino e Síndrome do Intestino Irritável, resumo",
+        "url": "https://drive.google.com/file/d/1UPBgRQm19E5VPyo-gukAEAU-RYxfO7cM/view",
+        "scope": "Leitura da parte de SII, incluindo padrão de dor, alteração de evacuações, sinais de alerta e critérios. Arquivo no grupo “9. Anatomia do Intestino e Síndrome do Intestino Irritável” da coleção “Gastroenterologia - Extensivo”; não equivale à leitura integral da pasta.",
+        "driveFileId": "1UPBgRQm19E5VPyo-gukAEAU-RYxfO7cM",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}

@@ -1,0 +1,138 @@
+{
+  "schemaVersion": 1,
+  "id": "sindrome-compartimental-aguda",
+  "legacyIndex": null,
+  "area": "Ortopedia e Traumatologia",
+  "specialty": "Traumatologia",
+  "title": "Síndrome compartimental aguda",
+  "subtitle": "Dor desproporcional, sinais precoces e escalonamento imediato",
+  "summary": [
+    [
+      "A dor pode chegar antes dos sinais tardios",
+      "Dor desproporcional à lesão, aumento da necessidade de analgesia e dor ao estiramento passivo são pistas importantes, especialmente em membro recentemente lesionado. Parestesia ou fraqueza podem aparecer; pulsos presentes não excluem a síndrome."
+    ],
+    [
+      "Reavalie em série e acione a equipe especializada",
+      "Documente sintomas e exame neurovascular. A equipe remove compressões externas e reavalia de imediato, sem adiar o acionamento ortopédico se a suspeita for alta. Se o exame não for confiável ou permanecer equívoco, a mensuração de pressão pode ajudar conforme protocolo, em vez de esperar sinais irreversíveis."
+    ],
+    [
+      "A intervenção depende de urgência, não de uma fotografia",
+      "Compressão persistente compromete músculos e nervos. Quando a síndrome é identificada, a descompressão cirúrgica é urgente. Analgesia e eventual tratamento da fratura não substituem o reconhecimento. Registre horário, achados comparativos e reavaliações."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "A dor pode chegar antes dos sinais tardios",
+      "html": "<p>Dor desproporcional à lesão, aumento da necessidade de analgesia e dor ao estiramento passivo são pistas importantes, especialmente em membro recentemente lesionado. Parestesia ou fraqueza podem aparecer; pulsos presentes não excluem a síndrome.</p>"
+    },
+    {
+      "title": "Reavalie em série e acione a equipe especializada",
+      "html": "<p>Documente sintomas e exame neurovascular. A equipe remove compressões externas e reavalia de imediato, sem adiar o acionamento ortopédico se a suspeita for alta. Se o exame não for confiável ou permanecer equívoco, a mensuração de pressão pode ajudar conforme protocolo, em vez de esperar sinais irreversíveis.</p>"
+    },
+    {
+      "title": "A intervenção depende de urgência, não de uma fotografia",
+      "html": "<p>Compressão persistente compromete músculos e nervos. Quando a síndrome é identificada, a descompressão cirúrgica é urgente. Analgesia e eventual tratamento da fratura não substituem o reconhecimento. Registre horário, achados comparativos e reavaliações.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "British Orthopaedic Association — BOAST: Síndrome compartimental, revisão de 2025",
+      "url": "https://www.boa.ac.uk/resource/boast-10-pdf.html"
+    },
+    {
+      "title": "Estratégia MED — Complicações do Trauma Ortopédico, resumo",
+      "url": "https://drive.google.com/file/d/1Znf4o1seqZNNd8bbnImhRxnVLgtou4Ow/view"
+    }
+  ],
+  "case": {
+    "title": "Pulso presente, dor em piora",
+    "presentation": "Após fratura de tíbia, paciente tem dor crescente ao movimento passivo dos dedos, apesar de pulso palpável.",
+    "question": "Qual é a prioridade?",
+    "options": [
+      "Avaliação ortopédica imediata por suspeita compartimental",
+      "Aguardar perda de pulso",
+      "Dar alta com reforço analgésico",
+      "No dia seguinte repetir radiografia"
+    ],
+    "answer": 0,
+    "explanation": "Pulso distal presente não exclui elevação de pressão compartimental.",
+    "reference": {
+      "title": "British Orthopaedic Association — BOAST: Síndrome compartimental, revisão de 2025",
+      "url": "https://www.boa.ac.uk/resource/boast-10-pdf.html"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "sindrome-compartimental-aguda:f001",
+      "question": "A ausência de pulso é necessária para suspeitar?",
+      "answer": "Não. É achado tardio; pulso presente não afasta síndrome compartimental."
+    },
+    {
+      "id": "sindrome-compartimental-aguda:f002",
+      "question": "Quando medir pressão compartimental pode ajudar?",
+      "answer": "Quando o exame é não confiável ou equívoco, conforme equipe especializada e protocolo."
+    }
+  ],
+  "questions": [
+    {
+      "id": "sindrome-compartimental-aguda:q001",
+      "stem": "Um rapaz de 24 anos com fratura de tíbia apresenta dor cada vez mais intensa após imobilização. A mobilização passiva dos dedos piora muito a dor e há parestesias novas. O pé não está pálido, o pulso permanece palpável e o analgésico não controlou os sintomas.\n\nQual abordagem é mais adequada?",
+      "options": [
+        "Aguardar ausência de pulso para acionar ortopedia",
+        "Tratar somente com analgésico e reavaliar amanhã",
+        "Avaliar de imediato suspeita compartimental e acionar ortopedia",
+        "Usar a radiografia para excluir aumento de pressão"
+      ],
+      "answer": 2,
+      "explanation": "A combinação de sinais precoces indica reavaliação urgente, alívio de compressão externa pela equipe e avaliação ortopédica imediata para decidir descompressão.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Um rapaz de 24 anos com fratura de tíbia apresenta dor cada vez mais intensa após imobilização. A mobilização passiva dos dedos piora muito a dor e há parestesias novas. O pé não está pálido, o pulso permanece palpável e o analgésico não controlou os sintomas.\n\nQual abordagem é mais adequada?",
+        "options": [
+          "Aguardar ausência de pulso para acionar ortopedia",
+          "Tratar somente com analgésico e reavaliar amanhã",
+          "Avaliar de imediato suspeita compartimental e acionar ortopedia",
+          "Usar a radiografia para excluir aumento de pressão"
+        ],
+        "answer": 2,
+        "why": [
+          "Pulso ausente é um sinal tardio e não deve ser aguardado diante de dor desproporcional, dor ao estiramento e parestesia nova.",
+          "Analgesia não corrige a pressão no compartimento e adiar avaliação pode permitir lesão muscular ou neurológica que se torne irreversível.",
+          "A combinação de sinais precoces indica reavaliação urgente, alívio de compressão externa pela equipe e avaliação ortopédica imediata para decidir descompressão.",
+          "A radiografia informa sobre a fratura e alinhamento, mas não exclui pressão compartimental elevada nem substitui o exame neurovascular repetido."
+        ],
+        "key": "Suspeite cedo: pulso palpável e radiografia não afastam síndrome compartimental.",
+        "ref": "British Orthopaedic Association — BOAST: Síndrome compartimental, revisão de 2025",
+        "url": "https://www.boa.ac.uk/resource/boast-10-pdf.html",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese própria com leitura textual dirigida do acervo e confronto com referências oficiais. Nenhum enunciado ou imagem do acervo foi importado.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "British Orthopaedic Association — BOAST: Síndrome compartimental, revisão de 2025",
+        "url": "https://www.boa.ac.uk/resource/boast-10-pdf.html",
+        "scope": "Achados precoces, avaliação seriada, medidas iniciais e descompressão urgente."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Estratégia MED — Complicações do Trauma Ortopédico, resumo",
+        "url": "https://drive.google.com/file/d/1Znf4o1seqZNNd8bbnImhRxnVLgtou4Ow/view",
+        "scope": "Leitura dirigida ao reconhecimento, avaliação e conduta inicial da síndrome compartimental. Arquivo no grupo “4. Complicações do Trauma Ortopédico” da coleção “Ortopedia - Extensivo”; não equivale à leitura integral da pasta.",
+        "driveFileId": "1Znf4o1seqZNNd8bbnImhRxnVLgtou4Ow",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}
