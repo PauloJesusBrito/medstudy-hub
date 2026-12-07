@@ -65,8 +65,11 @@ test('UEPA: cinco edições válidas de acesso direto e retificação 2026',()=>
  expect(exams.map(x=>x.edition)).toEqual(['2026','2025','2024','2023','2022']);
  for(const p of exams) expect(p).toMatchObject({minutes:240,alternatives:5,questions:100});
  expect(findOfficialSheet('uepa-2026-grupo-a')?.answers[72]).toBe('D');
- expect(compareUepaOpening().topics[0]).toEqual(['SUS, políticas e organização da atenção primária',15]);
- expect(compareUepaOpening().total).toBe(50);
+ expect(compareUepaOpening().topics[0]).toEqual(['SUS, políticas e organização da atenção primária',23]);
+ expect(compareUepaOpening().total).toBe(100);
+ const openings=residencySamples.filter(x=>x.exam==='uepa');
+ expect(openings.map(x=>x.year)).toEqual([2022,2023,2024,2025,2026]);
+ for(const sample of openings) expect(sample.groups.flatMap(([,q])=>q).sort((a,b)=>a-b)).toEqual(Array.from({length:20},(_,i)=>i+1));
 });
 
 test('SUS-PE identifica cinco provas e um recorte de 100 itens de Clínica',()=>{
