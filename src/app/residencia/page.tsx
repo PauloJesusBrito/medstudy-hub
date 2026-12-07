@@ -57,7 +57,7 @@ export default async function ResidencyPage({searchParams}:{searchParams:Params}
       <h2>Modelo: {selected.name}</h2><p>{selected.format}</p><p>{selected.coverage}</p>
       <p><a href={selected.source} target="_blank" rel="noopener noreferrer">Fonte oficial da edição</a>{selected.papers && <> · <a href={selected.papers} target="_blank" rel="noopener noreferrer">Publicações de provas e gabaritos</a></>}</p>
       {historicalNotes[selected.id] && <p>{historicalNotes[selected.id]}</p>}
-      {(selected.id==='amrigs'||selected.id==='amp'||selected.id==='fmusp') && <p><a className="button" href={'/residencia/oficial?banca='+selected.id}>Abrir cadernos e corrigir minhas respostas</a></p>}
+      {(selected.id==='amrigs'||selected.id==='amp'||selected.id==='fmusp'||selected.id==='enare') && <p><a className="button" href={'/residencia/oficial?banca='+selected.id}>Abrir cadernos e corrigir minhas respostas</a></p>}
       {selected.id==='fmusp' && <p>Folhas oficiais disponíveis para A (2022), A1 (2023–2024) e AD1 (2025), conforme o ano de aplicação. Não são versões de pré-requisito. A prova de 2026 está no acervo; sem correção no Hub até o gabarito definitivo ser conferido.</p>}
       {selected.id==='amp' && (!year||year==='2026') && <>
         <h3>Instituições com edital no portal UCAMP (amostra, 2026)</h3>

@@ -1,6 +1,6 @@
 import { publicOfficialSheets } from './official-sheets-data';
 import { amrigsAnnex } from './residency-participants';
-type ArchiveRow = {exam:string;year:number;edition:string;notes:string;link:string;kind:'prova'|'edital'|'gabarito'|'acervo'|'anexo'};
+type ArchiveRow = {exam:string;year:number;edition:string;notes:string;link:string;kind:'prova'|'edital'|'gabarito'|'acervo'|'anexo'|'retificacao'};
 const enareRoot='https://www.gov.br/hubrasil/pt-br/ensino-e-pesquisa/exame-nacional-de-residencia-enare/edicoes-anteriores';
 const enamed='https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enamed/provas-e-gabaritos';
 const archiveFuvest='https://www.fuvest.br/residencia-medica-provas-gabarito/';
@@ -31,9 +31,12 @@ export const residencyArchive: readonly ArchiveRow[] = [
   ]),
   {exam:'amrigs',year:2026,edition:'2026',kind:'acervo',link:'https://www.amrigs.org.br/prova/',notes:'Publicações, cadernos e gabaritos preliminares da edição. Sem correção no Hub enquanto não houver gabarito definitivo conferido.'},
   {exam:'amrigs',year:2026,edition:'2026',kind:'anexo',link:amrigsAnnex,notes:'Anexo VI: instituições e especialidades de acesso direto em primeira oportunidade, atualizado em 23/11/2026.'},
+  {exam:'enare',year:2024,edition:'2024/25',kind:'retificacao',link:'https://www.gov.br/hubrasil/pt-br/ensino-e-pesquisa/exame-nacional-de-residencia-enare/edicoes-anteriores/2024-2025/anexos-residencia-medica/Comunicadoanulacaomedica_retiricado.pdf',notes:'Retificação posterior ao primeiro gabarito definitivo: questão 17 no Tipo 2.'},
+  {exam:'enare',year:2023,edition:'2023/24',kind:'prova',link:enareRoot+'/2023-2024/provas/area-medica/programa-de-residencia-com-acesso-direto-todos-os-programas-t361-tipo-1.pdf/view',notes:'Caderno Tipo 1 de acesso direto de 2023; gabarito arquivado com o caderno é preliminar.'},
+  {exam:'enare',year:2022,edition:'2022/23',kind:'prova',link:enareRoot+'/2022-2023/provas/area-medica/prm-acesso-direto-todas-as-areas-t361-tipo-1.pdf/view',notes:'Caderno Tipo 1 de acesso direto de 2022; gabarito arquivado com o caderno é preliminar.'},
   ...[2022,2023,2024,2025].map((year):ArchiveRow=>({exam:'amp',year,edition:`Ingresso ${year+1}`,kind:'edital',link:`https://ucamp.org.br/pdf/editais/edital-${year}.pdf`,notes:'Edital arquivado no portal UCAMP. As instituições podem variar por edição.'})),
   {exam:'amp',year:2026,edition:'Ingresso 2027',kind:'edital',link:'https://ucamp.org.br/residencia-medica/531',notes:'Edital do Exame AMP de 2026; consulte retificações no portal.'},
   {exam:'fmusp',year:2026,edition:'Ingresso 2027',kind:'prova',link:'https://www.fuvest.br/wp-content/uploads/rm2027-prova-AD1-areasbasicas-acessodireto.pdf',notes:'Grupo AD1; caderno oficial, sem correção no Hub até conferir o gabarito definitivo.'},
   {exam:'amp',year:2026,edition:'Ingresso 2027',kind:'acervo',link:'https://ucamp.org.br/residencia-medica/539',notes:'Prova Geral, provas específicas e publicações oficiais da edição.'},
 ];
-export const archiveLabels = {prova:'Caderno de prova',edital:'Edital',gabarito:'Gabarito',acervo:'Publicações da edição',anexo:'Anexo institucional'};
+export const archiveLabels = {prova:'Caderno de prova',edital:'Edital',gabarito:'Gabarito',acervo:'Publicações da edição',anexo:'Anexo institucional',retificacao:'Retificação oficial'};

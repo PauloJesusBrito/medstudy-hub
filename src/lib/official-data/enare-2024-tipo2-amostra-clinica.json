@@ -1,0 +1,74 @@
+{
+  "exam": "enare",
+  "year": 2024,
+  "label": "ENARE/FGV 2024/25 — Clínica Médica, Tipo 2",
+  "scope": "As 20 questões do bloco de Clínica Médica (1–20) de um único caderno, classificadas pelo assunto principal. Não representa outras áreas, edições ou o Enamed. A questão 17 apareceu no caderno, mas foi anulada depois; conta apenas para a incidência temática, não para a nota.",
+  "source": "https://mapa-vagas-enare-ebserh.conhecimento.fgv.br/provas-gabaritos/medica/acesso-direto/ACESSO%20DIRETO%20%28ADACEDIRT02%29%20-%20Tipo%202.pdf",
+  "groups": [
+    [
+      "Infectologia e imunossupressão",
+      [
+        4,
+        10,
+        14,
+        17
+      ]
+    ],
+    [
+      "Gastroenterologia e hepatologia",
+      [
+        3,
+        13,
+        16,
+        19
+      ]
+    ],
+    [
+      "Hematologia e metabolismo do heme",
+      [
+        2,
+        5,
+        6,
+        11
+      ]
+    ],
+    [
+      "Toxicidade medicamentosa e reações adversas",
+      [
+        12,
+        18
+      ]
+    ],
+    [
+      "Reumatologia e doenças musculoesqueléticas",
+      [
+        7,
+        15
+      ]
+    ],
+    [
+      "Cardiologia",
+      [
+        1
+      ]
+    ],
+    [
+      "Nefrologia e hipertensão secundária",
+      [
+        9
+      ]
+    ],
+    [
+      "Pneumologia",
+      [
+        8
+      ]
+    ],
+    [
+      "Neurologia",
+      [
+        20
+      ]
+    ]
+  ]
+}

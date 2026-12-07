@@ -84,3 +84,18 @@ test('FMUSP 2022 respeita duas alternativas aceitas em gabarito e mantém treino
  await page.getByLabel('Filtrar resultado').selectOption('correta');
  await expect(page.getByText('Sua resposta: D · Gabarito: A ou D',{exact:true})).toBeVisible();
 });
+
+test('ENARE aplica retificação posterior e agrega somente folhas oficiais entregues',async({page})=>{
+ await page.goto('/residencia/oficial?banca=enare&prova=enare-2024-tipo-2');
+ await page.getByRole('button',{name:'Iniciar folha'}).click();
+ await page.getByLabel('Questão 1',{exact:true}).selectOption('D');
+ await page.getByRole('button',{name:'Entregar folha'}).click();
+ await page.getByRole('button',{name:'Confirmar entrega'}).click();
+ await expect(page.getByText('1 corretas · 0 erradas · 95 em branco · 4 anuladas')).toBeVisible();
+ await expect(page.getByRole('link',{name:'Retificação posterior aplicada à correção'})).toHaveAttribute('href',/Comunicadoanulacao/);
+ await page.getByRole('link',{name:'Ver desempenho nas provas oficiais'}).click();
+ await expect(page.getByRole('heading',{name:'Desempenho em provas oficiais'})).toBeVisible();
+ await page.getByLabel('Banca ou seleção').selectOption('enare');
+ await expect(page.getByText('1/96 acertos · 0 erros · 95 em branco')).toBeVisible();
+ await expect(page.getByRole('progressbar',{name:'Percentual agregado de acertos nas questões válidas'})).toHaveAttribute('value','1');
+});

@@ -5,17 +5,19 @@ export const metadata = { title: 'Cadernos oficiais de Residência' };
 type Params = Promise<{ prova?: string | string[]; banca?: string | string[] }>;
 export default async function OfficialResidencyPage({searchParams}:{searchParams:Params}) {
   const {prova,banca}=await searchParams;
-  const board=banca==='amp'||banca==='amrigs'||banca==='fmusp' ? banca : '';
+  const board=banca==='amp'||banca==='amrigs'||banca==='fmusp'||banca==='enare' ? banca : '';
   const selected=typeof prova==='string' && publicOfficialSheet(prova);
   return <>
     <p><a href={board ? '/residencia?selecao='+board+'#modelo' : '/residencia'}>Voltar ao acervo de Residência</a></p>
     <h1>Provas oficiais: caderno e folha de respostas</h1>
     <p className="lede">Resolva no PDF da organizadora e corrija pelas respostas definitivas. O resultado fica neste navegador, separado do treino autoral, e não entra na nota oficial nem no backup do Hub.</p>
+    <p><a className="button secondary" href="/residencia/oficial/desempenho">Ver desempenho nas provas oficiais</a></p>
     {!selected && prova && <p role="status">Caderno não encontrado. Escolha entre as edições disponíveis.</p>}
     <nav aria-label="Seleção do caderno" className="pagination">
       <a href="/residencia/oficial" aria-current={!board?'page':undefined}>Todas</a>
       <a href="/residencia/oficial?banca=amrigs" aria-current={board==='amrigs'?'page':undefined}>AMB/AMRIGS</a>
       <a href="/residencia/oficial?banca=fmusp" aria-current={board==='fmusp'?'page':undefined}>FMUSP/FUVEST</a>
+      <a href="/residencia/oficial?banca=enare" aria-current={board==='enare'?'page':undefined}>ENARE</a>
       <a href="/residencia/oficial?banca=amp" aria-current={board==='amp'?'page':undefined}>Exame AMP</a>
     </nav>
     <ul className="file-list">{publicOfficialSheets(board).map(sheet=><li key={sheet.id}>

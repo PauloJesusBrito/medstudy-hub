@@ -1,0 +1,54 @@
+{
+  "exam": "enare",
+  "year": 2024,
+  "label": "ENARE/FGV 2024/25 — Cirurgia, Tipo 2",
+  "scope": "As 20 questões do bloco oficial de Cirurgia Geral (21–40) de um único caderno, classificadas por assunto principal. Não representa outras edições, áreas ou o Enamed.",
+  "source": "https://mapa-vagas-enare-ebserh.conhecimento.fgv.br/provas-gabaritos/medica/acesso-direto/ACESSO%20DIRETO%20%28ADACEDIRT02%29%20-%20Tipo%202.pdf",
+  "groups": [
+    [
+      "Cirurgia digestiva e parede abdominal não oncológica",
+      [
+        22,
+        24,
+        28,
+        31,
+        33,
+        34,
+        36,
+        37,
+        40
+      ]
+    ],
+    [
+      "Trauma agudo, queimaduras e ortopedia traumática",
+      [
+        21,
+        25,
+        26,
+        27,
+        38
+      ]
+    ],
+    [
+      "Tumores, lesões suspeitas e oncologia cirúrgica",
+      [
+        23,
+        30,
+        35
+      ]
+    ],
+    [
+      "Pós-operatório e fisiologia perioperatória",
+      [
+        29,
+        39
+      ]
+    ],
+    [
+      "Diagnóstico diferencial ginecológico no abdome agudo",
+      [
+        32
+      ]
+    ]
+  ]
+}
