@@ -1,0 +1,144 @@
+{
+  "schemaVersion": 1,
+  "id": "adenocarcinoma-pancreas-ictericia-imagem-dedicada",
+  "legacyIndex": null,
+  "area": "Clínica Médica",
+  "specialty": "Gastroenterologia",
+  "title": "Suspeita de câncer de cabeça do pâncreas: da colestase à imagem dedicada",
+  "subtitle": "Icterícia obstrutiva, avaliação de extensão e limites do CA 19-9",
+  "summary": [
+    [
+      "Icterícia colestática com perda de peso exige investigação rápida",
+      "Colúria, fezes claras, prurido e perda ponderal podem acompanhar obstrução de vias biliares por tumor da cabeça pancreática. Cálculo, lesões biliares e outras causas também são possíveis. Febre ou instabilidade exigem avaliar urgência, inclusive colangite."
+    ],
+    [
+      "Escolha imagem para a pergunta correta",
+      "Ultrassom pode identificar dilatação biliar, mas não caracteriza toda neoplasia pancreática. Em suspeita de tumor, TC contrastada com técnica adequada ao pâncreas ou ressonância conforme indicação ajudam a localizar a lesão e investigar extensão."
+    ],
+    [
+      "Não use marcador isolado para confirmar ou excluir neoplasia",
+      "CA 19-9 pode ter papel complementar, mas elevações também ocorrem com obstrução ou inflamação. Planejamento de confirmação tecidual e de eventual drenagem depende da estabilidade, da imagem e da estratégia da equipe especializada."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Icterícia colestática com perda de peso exige investigação rápida",
+      "html": "<p>Colúria, fezes claras, prurido e perda ponderal podem acompanhar obstrução de vias biliares por tumor da cabeça pancreática. Cálculo, lesões biliares e outras causas também são possíveis. Febre ou instabilidade exigem avaliar urgência, inclusive colangite.</p>"
+    },
+    {
+      "title": "Escolha imagem para a pergunta correta",
+      "html": "<p>Ultrassom pode identificar dilatação biliar, mas não caracteriza toda neoplasia pancreática. Em suspeita de tumor, TC contrastada com técnica adequada ao pâncreas ou ressonância conforme indicação ajudam a localizar a lesão e investigar extensão.</p>"
+    },
+    {
+      "title": "Não use marcador isolado para confirmar ou excluir neoplasia",
+      "html": "<p>CA 19-9 pode ter papel complementar, mas elevações também ocorrem com obstrução ou inflamação. Planejamento de confirmação tecidual e de eventual drenagem depende da estabilidade, da imagem e da estratégia da equipe especializada.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "Instituto Nacional de Câncer — câncer de pâncreas para profissionais de saúde",
+      "url": "https://www.gov.br/inca/pt-br/assuntos/cancer/tipos/pancreas/versao-para-profissionais-de-saude"
+    },
+    {
+      "title": "American College of Radiology — avaliação por imagem do adenocarcinoma ductal pancreático, 2025",
+      "url": "https://acsearch.acr.org/docs/3099847/Narrative/"
+    },
+    {
+      "title": "European Society for Medical Oncology — diretriz de câncer de pâncreas",
+      "url": "https://www.esmo.org/guidelines/esmo-clinical-practice-guideline-pancreatic-cancer"
+    }
+  ],
+  "case": {
+    "title": "Icterícia e perda de peso com dilatação biliar",
+    "presentation": "Adulto apresenta colúria, acolia e perda ponderal; ultrassom mostra dilatação sem causa definida.",
+    "question": "Qual é o raciocínio correto?",
+    "options": [
+      "Esperar a perda de peso melhorar antes de investigar",
+      "Interpretar CA 19-9 isolado como confirmação",
+      "Organizar avaliação especializada e imagem dedicada para definir a causa e extensão",
+      "Excluir tumor se não houver dor intensa"
+    ],
+    "answer": 2,
+    "explanation": "A imagem inicial registrou obstrução, mas é necessária investigação dirigida da causa.",
+    "reference": {
+      "title": "Instituto Nacional de Câncer — câncer de pâncreas para profissionais de saúde",
+      "url": "https://www.gov.br/inca/pt-br/assuntos/cancer/tipos/pancreas/versao-para-profissionais-de-saude"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "adenocarcinoma-pancreas-ictericia-imagem-dedicada:f001",
+      "question": "Ultrassom sem massa visível exclui neoplasia da cabeça pancreática?",
+      "answer": "Não. Limitações de visualização podem exigir outro exame se a suspeita permanece."
+    },
+    {
+      "id": "adenocarcinoma-pancreas-ictericia-imagem-dedicada:f002",
+      "question": "CA 19-9 elevado identifica sozinho a causa da icterícia?",
+      "answer": "Não. Elevação pode acompanhar obstrução biliar benigna ou outras condições."
+    }
+  ],
+  "questions": [
+    {
+      "id": "adenocarcinoma-pancreas-ictericia-imagem-dedicada:q001",
+      "stem": "Uma pessoa de 64 anos apresenta icterícia progressiva, urina escura, fezes claras e perda involuntária de peso. Não tem febre nem instabilidade. Ultrassom identifica dilatação das vias biliares, mas não visualiza bem a cabeça pancreática. A equipe considera se deve usar apenas um marcador tumoral para encaminhamento.\n\nQual alternativa orienta melhor a investigação?",
+      "options": [
+        "Solicitar CA 19-9 e encerrar investigação se normal",
+        "Organizar imagem contrastada apropriada e avaliação especializada, sem usar o marcador como diagnóstico isolado",
+        "Aguardar surgir dor intensa para diferenciar de causas benignas",
+        "Considerar ultrassom conclusivo para descartar tumor se não descreveu uma massa"
+      ],
+      "answer": 1,
+      "explanation": "Imagem dedicada permite explorar causa obstrutiva e extensão, além de apoiar encaminhamento e planejamento de outras medidas conforme condição clínica e achados.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Uma pessoa de 64 anos apresenta icterícia progressiva, urina escura, fezes claras e perda involuntária de peso. Não tem febre nem instabilidade. Ultrassom identifica dilatação das vias biliares, mas não visualiza bem a cabeça pancreática. A equipe considera se deve usar apenas um marcador tumoral para encaminhamento.\n\nQual alternativa orienta melhor a investigação?",
+        "options": [
+          "Solicitar CA 19-9 e encerrar investigação se normal",
+          "Organizar imagem contrastada apropriada e avaliação especializada, sem usar o marcador como diagnóstico isolado",
+          "Aguardar surgir dor intensa para diferenciar de causas benignas",
+          "Considerar ultrassom conclusivo para descartar tumor se não descreveu uma massa"
+        ],
+        "answer": 1,
+        "why": [
+          "Resultados normais não excluem neoplasia e valores elevados podem acompanhar colestase, portanto o marcador sozinho não responde à pergunta anatômica nem define encaminhamento.",
+          "Imagem dedicada permite explorar causa obstrutiva e extensão, além de apoiar encaminhamento e planejamento de outras medidas conforme condição clínica e achados.",
+          "Neoplasias podem causar icterícia progressiva sem dor intensa, e adiar nesse cenário pode atrasar investigação de diversas causas importantes de obstrução.",
+          "Se a cabeça pancreática não foi bem visualizada, a ausência de massa descrita não exclui lesão e não encerra investigação."
+        ],
+        "key": "Sinais de colestase com perda de peso pedem imagem dirigida, não apenas marcador.",
+        "ref": "Instituto Nacional de Câncer — câncer de pâncreas para profissionais de saúde",
+        "url": "https://www.gov.br/inca/pt-br/assuntos/cancer/tipos/pancreas/versao-para-profissionais-de-saude",
+        "checkedOn": "2026-12-07",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Os candidatos examinados foram excluídos por marca explícita de republicação não autorizada. Síntese temática com referências oficiais, sem crédito de leitura.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-07",
+    "acervoConsultado": false,
+    "externalReview": [
+      {
+        "title": "Instituto Nacional de Câncer — câncer de pâncreas para profissionais de saúde",
+        "url": "https://www.gov.br/inca/pt-br/assuntos/cancer/tipos/pancreas/versao-para-profissionais-de-saude",
+        "scope": "Reconhecimento clínico e investigação no contexto brasileiro."
+      },
+      {
+        "title": "American College of Radiology — avaliação por imagem do adenocarcinoma ductal pancreático, 2025",
+        "url": "https://acsearch.acr.org/docs/3099847/Narrative/",
+        "scope": "Adequação de TC com contraste e ressonância conforme a pergunta diagnóstica ou de estadiamento."
+      },
+      {
+        "title": "European Society for Medical Oncology — diretriz de câncer de pâncreas",
+        "url": "https://www.esmo.org/guidelines/esmo-clinical-practice-guideline-pancreatic-cancer",
+        "scope": "Investigação, estadiamento e encaminhamento especializado."
+      }
+    ],
+    "sourceCoverage": []
+  }
+}

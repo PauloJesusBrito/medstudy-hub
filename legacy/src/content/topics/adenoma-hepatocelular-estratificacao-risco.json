@@ -1,0 +1,135 @@
+{
+  "schemaVersion": 1,
+  "id": "adenoma-hepatocelular-estratificacao-risco",
+  "legacyIndex": null,
+  "area": "Clínica Médica",
+  "specialty": "Hepatologia",
+  "title": "Adenoma hepatocelular: por que tamanho não é o único critério",
+  "subtitle": "Risco de sangramento, transformação maligna e encaminhamento individualizado",
+  "summary": [
+    [
+      "Caracterize antes de presumir comportamento benigno",
+      "Adenoma hepatocelular pode sangrar e, em algumas circunstâncias, sofrer transformação maligna. A avaliação considera tamanho, crescimento, características da lesão, exposição hormonal e outras condições. É importante distinguir hiperplasia nodular focal e outras lesões."
+    ],
+    [
+      "Use o contexto para decidir a necessidade de intervenção",
+      "Homens com adenoma e pacientes com subtipo de alto risco, como mutação da beta-catenina confirmada, requerem avaliação especializada para ressecção independentemente do tamanho segundo a ACG. Em mulheres com lesões menores, estratégia pode envolver revisão de exposições e vigilância conforme diretriz."
+    ],
+    [
+      "Dor súbita e instabilidade mudam o cenário",
+      "Diante de dor nova intensa e sinais de perda sanguínea, avalie rapidamente a possibilidade de hemorragia. No caso estável, compartilhe a decisão com hepatologia e equipe hepatobiliopancreática; não transforme um tamanho isolado em conduta universal."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Caracterize antes de presumir comportamento benigno",
+      "html": "<p>Adenoma hepatocelular pode sangrar e, em algumas circunstâncias, sofrer transformação maligna. A avaliação considera tamanho, crescimento, características da lesão, exposição hormonal e outras condições. É importante distinguir hiperplasia nodular focal e outras lesões.</p>"
+    },
+    {
+      "title": "Use o contexto para decidir a necessidade de intervenção",
+      "html": "<p>Homens com adenoma e pacientes com subtipo de alto risco, como mutação da beta-catenina confirmada, requerem avaliação especializada para ressecção independentemente do tamanho segundo a ACG. Em mulheres com lesões menores, estratégia pode envolver revisão de exposições e vigilância conforme diretriz.</p>"
+    },
+    {
+      "title": "Dor súbita e instabilidade mudam o cenário",
+      "html": "<p>Diante de dor nova intensa e sinais de perda sanguínea, avalie rapidamente a possibilidade de hemorragia. No caso estável, compartilhe a decisão com hepatologia e equipe hepatobiliopancreática; não transforme um tamanho isolado em conduta universal.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "American College of Gastroenterology — diretriz de lesões hepáticas focais, 2024",
+      "url": "https://doi.org/10.14309/ajg.0000000000002857"
+    },
+    {
+      "title": "American College of Gastroenterology — pontos-chave de lesões hepáticas focais",
+      "url": "https://gi.org/wp-content/uploads/2025/04/GuidelineHighlight_FLL.pdf"
+    }
+  ],
+  "case": {
+    "title": "Adenoma pequeno em homem assintomático",
+    "presentation": "Homem com adenoma caracterizado por avaliação especializada pergunta se lesão pequena sempre dispensa seguimento ou intervenção.",
+    "question": "Qual orientação se alinha à diretriz?",
+    "options": [
+      "Dar alta automaticamente abaixo de certo tamanho",
+      "Discutir avaliação hepatobiliopancreática para tratamento, porque sexo modifica a recomendação",
+      "Tratar como hiperplasia nodular focal",
+      "Repetir exames somente se houver icterícia"
+    ],
+    "answer": 1,
+    "explanation": "Em homens a diretriz recomenda considerar ressecção independentemente do tamanho, dentro de avaliação individualizada.",
+    "reference": {
+      "title": "American College of Gastroenterology — diretriz de lesões hepáticas focais, 2024",
+      "url": "https://doi.org/10.14309/ajg.0000000000002857"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "adenoma-hepatocelular-estratificacao-risco:f001",
+      "question": "A conduta depende apenas do maior diâmetro?",
+      "answer": "Não. Crescimento, sexo, subtipo confirmado e contexto clínico podem mudar a recomendação."
+    },
+    {
+      "id": "adenoma-hepatocelular-estratificacao-risco:f002",
+      "question": "Dor intensa nova em alguém com adenoma merece atenção?",
+      "answer": "Sim. Instabilidade ou suspeita de hemorragia exigem avaliação emergencial."
+    }
+  ],
+  "questions": [
+    {
+      "id": "adenoma-hepatocelular-estratificacao-risco:q001",
+      "stem": "Um homem sem sintomas tem adenoma hepatocelular pequeno caracterizado após investigação especializada. A equipe revê exposições e o padrão das imagens, sem evidência de sangramento agudo. Ele pergunta se ser pequeno permite dispensar discussão com uma equipe cirúrgica, como ouviu de uma conhecida com outro tipo de lesão hepática.\n\nQual orientação é mais apropriada?",
+      "options": [
+        "Dispensar discussão por qualquer adenoma menor que cinco centímetros",
+        "Encaminhar para decisão especializada, pois em homens a ACG recomenda avaliação para ressecção independentemente do tamanho",
+        "Apresentar risco igual ao de hiperplasia nodular focal com diagnóstico inequívoco",
+        "Esperar um episódio de dor aguda para reavaliar tratamento"
+      ],
+      "answer": 1,
+      "explanation": "O sexo é um dos fatores que muda a recomendação, e uma equipe especializada confirma diagnóstico e orienta a melhor estratégia clínica.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Um homem sem sintomas tem adenoma hepatocelular pequeno caracterizado após investigação especializada. A equipe revê exposições e o padrão das imagens, sem evidência de sangramento agudo. Ele pergunta se ser pequeno permite dispensar discussão com uma equipe cirúrgica, como ouviu de uma conhecida com outro tipo de lesão hepática.\n\nQual orientação é mais apropriada?",
+        "options": [
+          "Dispensar discussão por qualquer adenoma menor que cinco centímetros",
+          "Encaminhar para decisão especializada, pois em homens a ACG recomenda avaliação para ressecção independentemente do tamanho",
+          "Apresentar risco igual ao de hiperplasia nodular focal com diagnóstico inequívoco",
+          "Esperar um episódio de dor aguda para reavaliar tratamento"
+        ],
+        "answer": 1,
+        "why": [
+          "Um tamanho pequeno não anula fatores que modificam risco e o limiar empregado em alguns cenários não vale universalmente para homens.",
+          "O sexo é um dos fatores que muda a recomendação, e uma equipe especializada confirma diagnóstico e orienta a melhor estratégia clínica.",
+          "Adenoma e hiperplasia nodular focal são entidades distintas quanto a risco de sangramento e transformação, e as recomendações de manejo não são intercambiáveis.",
+          "Esperar sintomas de complicação adia discussão que pode ser feita de forma organizada enquanto o paciente está estável e ainda assintomático."
+        ],
+        "key": "No adenoma, tamanho e contexto devem ser considerados juntos.",
+        "ref": "American College of Gastroenterology — diretriz de lesões hepáticas focais, 2024",
+        "url": "https://doi.org/10.14309/ajg.0000000000002857",
+        "checkedOn": "2026-12-07",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Os candidatos examinados foram excluídos por marca explícita de republicação não autorizada. Síntese temática baseada na diretriz, sem crédito de leitura.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-07",
+    "acervoConsultado": false,
+    "externalReview": [
+      {
+        "title": "American College of Gastroenterology — diretriz de lesões hepáticas focais, 2024",
+        "url": "https://doi.org/10.14309/ajg.0000000000002857",
+        "scope": "Estratificação e manejo de adenoma hepatocelular por tamanho, sexo, fatores associados e subtipos de risco."
+      },
+      {
+        "title": "American College of Gastroenterology — pontos-chave de lesões hepáticas focais",
+        "url": "https://gi.org/wp-content/uploads/2025/04/GuidelineHighlight_FLL.pdf",
+        "scope": "Resumo oficial de estratificação, condutas especializadas e situações de sangramento."
+      }
+    ],
+    "sourceCoverage": []
+  }
+}

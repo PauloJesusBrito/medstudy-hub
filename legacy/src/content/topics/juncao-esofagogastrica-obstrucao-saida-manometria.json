@@ -1,0 +1,126 @@
+{
+  "schemaVersion": 1,
+  "id": "juncao-esofagogastrica-obstrucao-saida-manometria",
+  "legacyIndex": null,
+  "area": "Clínica Médica",
+  "specialty": "Gastroenterologia",
+  "title": "Obstrução de saída da junção esofagogástrica: o laudo não basta",
+  "subtitle": "Correlação de sintomas, manometria e teste confirmatório",
+  "summary": [
+    [
+      "Separe padrão de manometria de diagnóstico clínico",
+      "O padrão de obstrução de saída pode aparecer com peristalse preservada. A classificação exige alterações em condições padronizadas, e pressão de relaxamento elevada em uma posição, sem outros dados, não estabelece obstrução clínica."
+    ],
+    [
+      "Procure explicar pressões e sintomas pelo conjunto",
+      "Disfagia ou dor torácica não cardíaca tornam o achado potencialmente relevante. Reveja endoscopia e outras pistas de causa mecânica, história de intervenção e medicamentos. Artefato ou causa secundária podem produzir padrões que não devem ser tratados como acalasia primária."
+    ],
+    [
+      "Use apoio objetivo antes de tratamento irreversível",
+      "Se a suspeita continuar após descartar explicações mecânicas, esofagograma baritado cronometrado, preferencialmente com comprimido, ou planimetria por impedância (FLIP) podem ajudar a demonstrar dificuldade de esvaziamento ou abertura. A decisão depende da avaliação especializada."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Separe padrão de manometria de diagnóstico clínico",
+      "html": "<p>O padrão de obstrução de saída pode aparecer com peristalse preservada. A classificação exige alterações em condições padronizadas, e pressão de relaxamento elevada em uma posição, sem outros dados, não estabelece obstrução clínica.</p>"
+    },
+    {
+      "title": "Procure explicar pressões e sintomas pelo conjunto",
+      "html": "<p>Disfagia ou dor torácica não cardíaca tornam o achado potencialmente relevante. Reveja endoscopia e outras pistas de causa mecânica, história de intervenção e medicamentos. Artefato ou causa secundária podem produzir padrões que não devem ser tratados como acalasia primária.</p>"
+    },
+    {
+      "title": "Use apoio objetivo antes de tratamento irreversível",
+      "html": "<p>Se a suspeita continuar após descartar explicações mecânicas, esofagograma baritado cronometrado, preferencialmente com comprimido, ou planimetria por impedância (FLIP) podem ajudar a demonstrar dificuldade de esvaziamento ou abertura. A decisão depende da avaliação especializada.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "Grupo internacional de trabalho — Classificação de Chicago 4.0",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8034247/"
+    }
+  ],
+  "case": {
+    "title": "Pressão alterada apenas em decúbito",
+    "presentation": "Pessoa com disfagia tem peristalse preservada e pressão de relaxamento elevada somente em decúbito.",
+    "question": "Qual interpretação é mais adequada?",
+    "options": [
+      "A alteração em uma posição confirma acalasia",
+      "O laudo é insuficiente; correlacionar com sintomas, anatomia e avaliação adicional quando indicada",
+      "Indicar miotomia pela pressão isolada",
+      "Excluir causa mecânica porque a manometria foi alterada"
+    ],
+    "answer": 1,
+    "explanation": "A pressão isolada não estabelece obstrução clinicamente relevante e não substitui avaliação estrutural ou exame confirmatório.",
+    "reference": {
+      "title": "Grupo internacional de trabalho — Classificação de Chicago 4.0",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8034247/"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "juncao-esofagogastrica-obstrucao-saida-manometria:f001",
+      "question": "Padrão manométrico de obstrução basta para confirmar a doença clínica?",
+      "answer": "Não. Sintomas compatíveis e evidência objetiva adicional entram na caracterização, em contexto apropriado."
+    },
+    {
+      "id": "juncao-esofagogastrica-obstrucao-saida-manometria:f002",
+      "question": "O que pode apoiar o diagnóstico?",
+      "answer": "Esofagograma cronometrado com comprimido e/ou FLIP são opções conforme contexto e disponibilidade."
+    }
+  ],
+  "questions": [
+    {
+      "id": "juncao-esofagogastrica-obstrucao-saida-manometria:q001",
+      "stem": "Uma pessoa com disfagia intermitente recebe laudo de possível obstrução de saída da junção esofagogástrica. Há peristalse preservada e pressão de relaxamento elevada deitada, mas não sentada. O laudo não menciona evidência adicional de retenção e alguém propõe encaminhamento direto para miotomia.\n\nQual é a leitura mais adequada do resultado?",
+      "options": [
+        "A alteração em uma única posição comprova acalasia e dispensa investigação",
+        "O padrão isolado é inconclusivo; devem-se correlacionar sintomas, pesquisar causa estrutural e usar exames de suporte quando apropriado",
+        "Observar sem investigar mesmo se disfagia progressiva e perda de peso",
+        "Repetir apenas o valor em decúbito e indicar miotomia se novamente alto"
+      ],
+      "answer": 1,
+      "explanation": "A integração do quadro clínico com investigação estrutural e testes de suporte evita tratar artefatos ou mecanismos secundários como doença motora definitiva.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Uma pessoa com disfagia intermitente recebe laudo de possível obstrução de saída da junção esofagogástrica. Há peristalse preservada e pressão de relaxamento elevada deitada, mas não sentada. O laudo não menciona evidência adicional de retenção e alguém propõe encaminhamento direto para miotomia.\n\nQual é a leitura mais adequada do resultado?",
+        "options": [
+          "A alteração em uma única posição comprova acalasia e dispensa investigação",
+          "O padrão isolado é inconclusivo; devem-se correlacionar sintomas, pesquisar causa estrutural e usar exames de suporte quando apropriado",
+          "Observar sem investigar mesmo se disfagia progressiva e perda de peso",
+          "Repetir apenas o valor em decúbito e indicar miotomia se novamente alto"
+        ],
+        "answer": 1,
+        "why": [
+          "A pressão elevada em uma posição não cumpre sozinha os critérios do padrão estudado e não demonstra, por si só, acalasia.",
+          "A integração do quadro clínico com investigação estrutural e testes de suporte evita tratar artefatos ou mecanismos secundários como doença motora definitiva.",
+          "Disfagia com progressão ou sinais de alarme merece avaliação apropriada, mesmo que a alteração manométrica inicial seja inconclusiva ou tenha baixa especificidade.",
+          "Reproduzir somente uma medida não demonstra retenção clinicamente importante nem substitui avaliação em posições padronizadas e caracterização da anatomia da junção."
+        ],
+        "key": "Não trate uma pressão isolada como diagnóstico definitivo.",
+        "ref": "Grupo internacional de trabalho — Classificação de Chicago 4.0",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8034247/",
+        "checkedOn": "2026-12-07",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Os candidatos examinados foram excluídos por marca explícita de republicação não autorizada. A síntese usa o consenso original, sem crédito de leitura.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-07",
+    "acervoConsultado": false,
+    "externalReview": [
+      {
+        "title": "Grupo internacional de trabalho — Classificação de Chicago 4.0",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8034247/",
+        "scope": "Critérios manométricos e clínicos, interpretação em posições diferentes e exames de suporte."
+      }
+    ],
+    "sourceCoverage": []
+  }
+}
