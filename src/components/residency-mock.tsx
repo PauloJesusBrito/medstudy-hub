@@ -11,6 +11,8 @@ function shuffle<T>(list: readonly T[]): T[] {
 }
 
 export function ResidencyMock({questions,balanced,perQuestion}: {questions:PracticeQuestion[];balanced:boolean;perQuestion:number}) {
+  const [mounted,setMounted]=useState(false);
+  useEffect(()=>{setMounted(true)},[]);
   const [count,setCount]=useState(10), [block,setBlock]=useState<PracticeQuestion[]>([]);
   const [position,go]=useState(0),[answers,choose]=useState<Record<string,number>>({});
   const [deadline,setDeadline]=useState(0),[remaining,setRemaining]=useState(0),[locked,setLocked]=useState(false);
@@ -57,7 +59,7 @@ export function ResidencyMock({questions,balanced,perQuestion}: {questions:Pract
   if(!block.length)return <section className="practice-panel"><h2>Simulado cronometrado</h2>
     <p>Bloco autoral. O gabarito fica fechado até entregar ou acabar o tempo. Não é a nota oficial da seleção. Mantenha esta aba aberta.</p>
     <label className="single-filter">Tamanho do simulado<select value={count} onChange={e=>setCount(Number(e.target.value))}>{[10,20,50,100].filter(n=>n<=questions.length).map(n=><option key={n}>{n}</option>)}</select></label>
-    <p>{Math.round(count*perQuestion/60)} minutos para o bloco.</p><button className="button" type="button" disabled={questions.length<count} onClick={start}>Iniciar simulado</button>
+    <p>{Math.round(count*perQuestion/60)} minutos para o bloco.</p><button className="button" type="button" disabled={!mounted||questions.length<count} onClick={start}>Iniciar simulado</button>
   </section>;
   if(grades)return <section className="practice-panel">
     <h2>Resultado do simulado</h2><p><strong>{correct} de {block.length}</strong> corretas · {Object.keys(answers).length} respondidas · {block.length-Object.keys(answers).length} em branco</p>
