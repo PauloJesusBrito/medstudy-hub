@@ -1,0 +1,126 @@
+{
+  "schemaVersion": 1,
+  "id": "hiperplasia-nodular-focal-ressonancia-contraste",
+  "legacyIndex": null,
+  "area": "Clínica Médica",
+  "specialty": "Hepatologia",
+  "title": "Hiperplasia nodular focal: quando a imagem pode evitar biópsia",
+  "subtitle": "Lesão hepática incidental, fase hepatobiliar e limites de uma imagem típica",
+  "summary": [
+    [
+      "Comece pelo risco de quem tem a lesão",
+      "Um achado incidental em pessoa sem hepatopatia ou câncer conhecido tem significado diferente do mesmo achado em alguém de alto risco. Revise sintomas, risco de malignidade, hepatopatia e exames anteriores antes de aceitar um rótulo baseado em imagem incompleta."
+    ],
+    [
+      "Use imagem apropriada para diferenciar lesões de manejo diferente",
+      "Ressonância multifásica com contraste hepatobiliar pode distinguir hiperplasia nodular focal de adenoma em muitos casos. A conclusão é dada pelo conjunto dos achados e contexto, não simplesmente pela presença ou ausência de uma cicatriz."
+    ],
+    [
+      "Um diagnóstico seguro reduz intervenções desnecessárias",
+      "Hiperplasia nodular focal inequivocamente caracterizada em cenário habitual não requer seguimento rotineiro segundo a ACG. Se o aspecto for atípico, houver hepatopatia vascular ou o contexto discordar, discuta com especialistas antes de encerrar a avaliação."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Comece pelo risco de quem tem a lesão",
+      "html": "<p>Um achado incidental em pessoa sem hepatopatia ou câncer conhecido tem significado diferente do mesmo achado em alguém de alto risco. Revise sintomas, risco de malignidade, hepatopatia e exames anteriores antes de aceitar um rótulo baseado em imagem incompleta.</p>"
+    },
+    {
+      "title": "Use imagem apropriada para diferenciar lesões de manejo diferente",
+      "html": "<p>Ressonância multifásica com contraste hepatobiliar pode distinguir hiperplasia nodular focal de adenoma em muitos casos. A conclusão é dada pelo conjunto dos achados e contexto, não simplesmente pela presença ou ausência de uma cicatriz.</p>"
+    },
+    {
+      "title": "Um diagnóstico seguro reduz intervenções desnecessárias",
+      "html": "<p>Hiperplasia nodular focal inequivocamente caracterizada em cenário habitual não requer seguimento rotineiro segundo a ACG. Se o aspecto for atípico, houver hepatopatia vascular ou o contexto discordar, discuta com especialistas antes de encerrar a avaliação.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "American College of Gastroenterology — diretriz de lesões hepáticas focais, 2024",
+      "url": "https://doi.org/10.14309/ajg.0000000000002857"
+    }
+  ],
+  "case": {
+    "title": "Lesão focal típica em ressonância dirigida",
+    "presentation": "Pessoa sem hepatopatia tem lesão incidental caracterizada de modo inequívoco como hiperplasia nodular focal por imagem adequada.",
+    "question": "O que evita intervenção desnecessária?",
+    "options": [
+      "Confirmar se o laudo e o contexto sustentam o diagnóstico, sem indicar biópsia de rotina",
+      "Biopsiar toda lesão identificada",
+      "Usar somente a descrição ultrassonográfica inicial",
+      "Tratar como adenoma de alto risco independentemente da imagem"
+    ],
+    "answer": 0,
+    "explanation": "Diagnóstico típico por imagem apropriada pode dispensar biópsia e vigilância rotineira no cenário habitual.",
+    "reference": {
+      "title": "American College of Gastroenterology — diretriz de lesões hepáticas focais, 2024",
+      "url": "https://doi.org/10.14309/ajg.0000000000002857"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "hiperplasia-nodular-focal-ressonancia-contraste:f001",
+      "question": "Uma cicatriz central confirma o diagnóstico sozinha?",
+      "answer": "Não. A interpretação depende do padrão multifásico e dos fatores de risco."
+    },
+    {
+      "id": "hiperplasia-nodular-focal-ressonancia-contraste:f002",
+      "question": "Toda hiperplasia nodular focal precisa de seguimento por imagem?",
+      "answer": "Não se o diagnóstico for inequívoco no cenário habitual. Situações atípicas ou com risco associado pedem avaliação individualizada."
+    }
+  ],
+  "questions": [
+    {
+      "id": "hiperplasia-nodular-focal-ressonancia-contraste:q001",
+      "stem": "Uma mulher sem cirrose, antecedente de câncer ou sintomas sistêmicos tem uma lesão sólida incidental. A ressonância multifásica com contraste hepatobiliar foi interpretada como inequivocamente típica de hiperplasia nodular focal por radiologista experiente. Não há contexto clínico discordante. A paciente pergunta se deve programar biópsia ou ressonância anual.\n\nQual orientação segue a diretriz?",
+      "options": [
+        "Indicar biópsia de toda lesão sólida mesmo se o diagnóstico por imagem for seguro",
+        "Explicar que nesse contexto hiperplasia nodular focal típica não exige biópsia ou vigilância de rotina",
+        "Vigiar anualmente porque hiperplasia nodular focal equivale a adenoma",
+        "Indicar cirurgia apenas porque a lesão é visível no ultrassom original"
+      ],
+      "answer": 1,
+      "explanation": "O diagnóstico típico permite evitar procedimentos e exames seriados sem benefício demonstrado nesse cenário, preservando reavaliação se o contexto se tornar discordante.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Uma mulher sem cirrose, antecedente de câncer ou sintomas sistêmicos tem uma lesão sólida incidental. A ressonância multifásica com contraste hepatobiliar foi interpretada como inequivocamente típica de hiperplasia nodular focal por radiologista experiente. Não há contexto clínico discordante. A paciente pergunta se deve programar biópsia ou ressonância anual.\n\nQual orientação segue a diretriz?",
+        "options": [
+          "Indicar biópsia de toda lesão sólida mesmo se o diagnóstico por imagem for seguro",
+          "Explicar que nesse contexto hiperplasia nodular focal típica não exige biópsia ou vigilância de rotina",
+          "Vigiar anualmente porque hiperplasia nodular focal equivale a adenoma",
+          "Indicar cirurgia apenas porque a lesão é visível no ultrassom original"
+        ],
+        "answer": 1,
+        "why": [
+          "A biópsia de rotina não é necessária quando imagem apropriada e contexto sustentam hiperplasia nodular focal típica com segurança diagnóstica suficiente.",
+          "O diagnóstico típico permite evitar procedimentos e exames seriados sem benefício demonstrado nesse cenário, preservando reavaliação se o contexto se tornar discordante.",
+          "Hiperplasia nodular focal e adenoma hepatocelular têm perfis clínicos e de risco diferentes; a distinção por imagem evita assumir estratégias de seguimento iguais.",
+          "O simples fato de uma lesão ser detectável não determina indicação de intervenção, que considera diagnóstico, sintomas, risco e eventual incerteza."
+        ],
+        "key": "Imagem adequada e contexto típico podem evitar biópsia e vigilância.",
+        "ref": "American College of Gastroenterology — diretriz de lesões hepáticas focais, 2024",
+        "url": "https://doi.org/10.14309/ajg.0000000000002857",
+        "checkedOn": "2026-12-07",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Os candidatos examinados foram excluídos por marca explícita de republicação não autorizada. Síntese temática baseada na diretriz, sem crédito de leitura.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-07",
+    "acervoConsultado": false,
+    "externalReview": [
+      {
+        "title": "American College of Gastroenterology — diretriz de lesões hepáticas focais, 2024",
+        "url": "https://doi.org/10.14309/ajg.0000000000002857",
+        "scope": "Caracterização da hiperplasia nodular focal e distinção de adenoma hepatocelular."
+      }
+    ],
+    "sourceCoverage": []
+  }
+}

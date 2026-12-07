@@ -1,5 +1,5 @@
-Warning: truncated output (original token count: 44062)
-Total output lines: 848
+Warning: truncated output (original token count: 44588)
+Total output lines: 860
 
 # Incorporação do conteúdo do Drive
 
@@ -372,19 +372,7 @@ A edição passa a 235 capítulos. As leituras abaixo são dirigidas, não abran
 
 | Área | Capítulo | Fonte do Drive | Escopo da leitura |
 |---|---|---|---|
-| Ginecologia e Obstetrícia | `primeira-consulta-pre-natal-na-aps` | [Estratégia MED — Assistência ao Pré-Natal, livro digital](https://drive.google.com/file/d/1Rp_H0kbZkmzSXLK60PzxodOfD41M9Sg8/view) | Leitura dirigida à primeira consulta, exames iniciais e estratificação …4062 tokens truncated…-Interstício Renal](https://drive.google.com/file/d/1GZauaLuCV9yIkfYDDa-_EME-7MNdA-k-/view) | Leitura dirigida do quadro de diferenciação das tubulopatias hipocalêmicas, com foco em Gitelman; mesma fonte já registrada em outros recortes. Arquivo no grupo “9. Túbulo-Interstício Renal” da coleção “Nefrologia - Extensivo 9”; não equivale à leitura integral da pasta. |
-| Urgência e Emergência | `epistaxe-no-adulto-avaliacao-inicial` | Sem leitura textual: Otorrinolaringologia e Cirurgia de Cabeça e Pescoço — lacuna de epistaxe | Nenhum grupo temático dedicado à epistaxe identificado nesta coleção; sem leitura atribuída. |
-| Medicina Preventiva e APS | `revisao-de-medicamentos-na-pessoa-idosa` | [Saúde do idoso — slides](https://drive.google.com/file/d/1u9-8s7zwiYIj7mn4VDbH4nvpyCcqR8rB/view) | Leitura dirigida da seção de iatrogenia, efeitos adversos e polifarmácia; sem atribuir leitura de toda a pasta. Arquivo no grupo “19 - Saúde do idoso” da coleção “Medicina Preventiva”; não equivale à leitura integral da pasta. |
-| Urgência e Emergência | `suspeita-de-rotura-e-descolamento-da-retina` | Sem leitura textual: Oftalmologia - Extensivo / 9. Doenças do Polo Posterior | A cópia de slides localizada não foi usada; não há leitura textual do grupo creditada a este capítulo. |
-
-## Lote de lactação, cardiologia, pré-natal e saúde coletiva: cinco capítulos
-
-A edição passa a 270 capítulos. As leituras abaixo são dirigidas, não abrangem as questões, ilustrações ou o conjunto completo de arquivos dos grupos. Condutas ou gabaritos dos capítulos já revisados não foram alterados.
-
-| Área | Capítulo | Fonte do Drive | Escopo da leitura |
-|---|---|---|---|
-| Ginecologia e Obstetrícia | `mastite-lactacional-reavaliacao-e-abscesso` | Sem leitura textual: Pediatria - Extensivo / 17. Aleitamento Materno; Ginecologia - Extensivo / 10. Doenças Benignas da Mama | Cópias localizadas não utilizadas; nenhuma leitura textual desses arquivos foi creditada. |
-| Clínica Médica | `cardiomiopatia-dilatada-investigacao-e-familia` | [Livro Estratégico — Cardiomiopatias](https://drive.google.com/file/d/14QWUGL5tWwtVBbrKoxAHVpkD9qZ-TeLB/view) | Leitura dirigida do trecho de cardiomiopatia dilatada e reconhecimento do fenótipo. Arquivo previamente vinculado a outro recorte. Arquivo no grupo “20 - Cardiomiopatias” da coleção “Cardiologia - Extensivo”; não equivale à leitura integral da pasta. |
+| Ginecologia e Obstetrícia | `primeira-consulta-pre-natal-na-aps` | [Estratégia MED — Assistência ao Pré-Natal, livro digital](https://drive.google.com/file/d/1Rp_H0kbZkmzSXLK60PzxodOfD41M9Sg8/view) | Leitura dirigida à primeira consulta, exames iniciais e estratificação …4588 tokens truncated…` | [Livro Estratégico — Cardiomiopatias](https://drive.google.com/file/d/14QWUGL5tWwtVBbrKoxAHVpkD9qZ-TeLB/view) | Leitura dirigida do trecho de cardiomiopatia dilatada e reconhecimento do fenótipo. Arquivo previamente vinculado a outro recorte. Arquivo no grupo “20 - Cardiomiopatias” da coleção “Cardiologia - Extensivo”; não equivale à leitura integral da pasta. |
 | Ginecologia e Obstetrícia | `aloimunizacao-rh-rastreio-e-prevencao` | Sem leitura textual: Obstetrícia - Extensivo 25 (1) / 10. Aloimunização Materna e Doença Hemolítica Perinatal | Os slides localizados não foram utilizados; não foi creditada leitura da pasta. |
 | Medicina Preventiva e APS | `determinantes-sociais-no-cuidado-da-aps` | [Processo Saúde-Doença — slides](https://drive.google.com/file/d/1pFlMa1aX5xwvd3-HS9thIqmB_ZkO_m8Y/view) | Leitura dirigida da seção de determinantes sociais e da distinção entre condições de vida, políticas e aspectos individuais. Arquivo no grupo “6 - Processo Saúde-Doença” da coleção “Medicina Preventiva”; não equivale à leitura integral da pasta. |
 | Medicina Preventiva e APS | `reforma-sanitaria-e-oitava-conferencia` | [História do SUS — slides](https://drive.google.com/file/d/1tOXUImVaG24K2iK8drZ9zr4bhCV2NDkm/view) | Leitura dirigida das seções sobre Reforma Sanitária e 8ª Conferência; sem uso das questões. Arquivo no grupo “13 - História do SUS” da coleção “Medicina Preventiva”; não equivale à leitura integral da pasta. |
@@ -772,3 +760,15 @@ A edição passa a 430 capítulos. As leituras abaixo são dirigidas, não abran
 | Pediatria | `invaginacao-ileocolica-sem-triade-classica` | Sem leitura textual: Cirurgia - Extensivo / 24. Cirurgia Infantil - Parte I; Cirurgia - Extensivo / 25. Cirurgia Infantil - Parte II; Cirurgia - Extensivo / 26. Cirurgia Infantil - Parte III | Os candidatos em PDF desta pasta foram excluídos por marca explícita de republicação não autorizada. Equivalente temático geral baseado nas referências oficiais, sem confirmar a distribuição dos temas entre as aulas e sem atribuir crédito de leitura ao Drive. |
 | Pediatria | `hirschsprung-neonato-biopsia-retal-suspeita` | Sem leitura textual: Cirurgia - Extensivo / 24. Cirurgia Infantil - Parte I; Cirurgia - Extensivo / 25. Cirurgia Infantil - Parte II; Cirurgia - Extensivo / 26. Cirurgia Infantil - Parte III | Os candidatos em PDF desta pasta foram excluídos por marca explícita de republicação não autorizada. Equivalente temático geral baseado nas referências oficiais, sem confirmar a distribuição dos temas entre as aulas e sem atribuir crédito de leitura ao Drive. |
 | Pediatria | `gastrosquise-protecao-intestinal-primeiras-horas` | Sem leitura textual: Cirurgia - Extensivo / 24. Cirurgia Infantil - Parte I; Cirurgia - Extensivo / 25. Cirurgia Infantil - Parte II; Cirurgia - Extensivo / 26. Cirurgia Infantil - Parte III | Os candidatos em PDF desta pasta foram excluídos por marca explícita de republicação não autorizada. Equivalente temático geral baseado nas referências oficiais, sem confirmar a distribuição dos temas entre as aulas e sem atribuir crédito de leitura ao Drive. |
+
+## Lote de motilidade esofágica e lesões hepatopancreáticas: cinco capítulos
+
+A edição passa a 435 capítulos. As leituras abaixo são dirigidas, não abrangem as questões, ilustrações ou o conjunto completo de arquivos dos grupos. Condutas ou gabaritos dos capítulos já revisados não foram alterados.
+
+| Área | Capítulo | Fonte do Drive | Escopo da leitura |
+|---|---|---|---|
+| Clínica Médica | `juncao-esofagogastrica-obstrucao-saida-manometria` | Sem leitura textual: Gastroenterologia - Extensivo / 5. Disfagia Alterações Estruturais e Distúrbios da Motilidade do Esôfago | Os candidatos examinados foram excluídos por marca explícita de republicação não autorizada. A síntese usa o consenso original, sem crédito de leitura. |
+| Clínica Médica | `zenker-disfagia-cervical-regurgitacao` | Sem leitura textual: Gastroenterologia - Extensivo / 5. Disfagia Alterações Estruturais e Distúrbios da Motilidade do Esôfago | Os candidatos examinados foram excluídos por marca explícita de republicação não autorizada. Síntese temática com referências oficiais, sem crédito de leitura. |
+| Clínica Médica | `adenocarcinoma-pancreas-ictericia-imagem-dedicada` | Sem leitura textual: Gastroenterologia - Extensivo / 15. Anatomia e Fisiologia do Pâncreas e Neoplasias Pancreáticas | Os candidatos examinados foram excluídos por marca explícita de republicação não autorizada. Síntese temática com referências oficiais, sem crédito de leitura. |
+| Clínica Médica | `hiperplasia-nodular-focal-ressonancia-contraste` | Sem leitura textual: Hepatologia - Extensivo / 8. Tumores Hepáticos | Os candidatos examinados foram excluídos por marca explícita de republicação não autorizada. Síntese temática baseada na diretriz, sem crédito de leitura. |
+| Clínica Médica | `adenoma-hepatocelular-estratificacao-risco` | Sem leitura textual: Hepatologia - Extensivo / 8. Tumores Hepáticos | Os candidatos examinados foram excluídos por marca explícita de republicação não autorizada. Síntese temática baseada na diretriz, sem crédito de leitura. |

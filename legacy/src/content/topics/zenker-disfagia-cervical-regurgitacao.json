@@ -1,0 +1,135 @@
+{
+  "schemaVersion": 1,
+  "id": "zenker-disfagia-cervical-regurgitacao",
+  "legacyIndex": null,
+  "area": "Clínica Médica",
+  "specialty": "Gastroenterologia",
+  "title": "Divertículo de Zenker: quando a disfagia vem com regurgitação tardia",
+  "subtitle": "Sintomas proximais, risco de aspiração e investigação contrastada",
+  "summary": [
+    [
+      "Pergunte quando e como o alimento volta",
+      "Regurgitação de alimento pouco digerido após a refeição, tosse noturna e disfagia proximal sugerem retenção em divertículo, sobretudo no idoso. Halitose pode acompanhar, mas não é necessária. A localização percebida não identifica com certeza a anatomia."
+    ],
+    [
+      "Avalie aspiração e risco nutricional",
+      "Pneumonias de repetição, tosse ao alimentar, perda de peso e dificuldade progressiva aumentam a prioridade. Considere causas orofaríngeas e esofágicas; encaminhe para avaliação conforme gravidade e recursos."
+    ],
+    [
+      "Use imagem contrastada para documentar anatomia",
+      "Esofagograma ou estudo fluoroscópico adequado pode mostrar a bolsa e orientar planejamento. O papel da endoscopia e de eventual tratamento é definido por equipe experiente, de acordo com sintomas, outras causas e anatomia."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Pergunte quando e como o alimento volta",
+      "html": "<p>Regurgitação de alimento pouco digerido após a refeição, tosse noturna e disfagia proximal sugerem retenção em divertículo, sobretudo no idoso. Halitose pode acompanhar, mas não é necessária. A localização percebida não identifica com certeza a anatomia.</p>"
+    },
+    {
+      "title": "Avalie aspiração e risco nutricional",
+      "html": "<p>Pneumonias de repetição, tosse ao alimentar, perda de peso e dificuldade progressiva aumentam a prioridade. Considere causas orofaríngeas e esofágicas; encaminhe para avaliação conforme gravidade e recursos.</p>"
+    },
+    {
+      "title": "Use imagem contrastada para documentar anatomia",
+      "html": "<p>Esofagograma ou estudo fluoroscópico adequado pode mostrar a bolsa e orientar planejamento. O papel da endoscopia e de eventual tratamento é definido por equipe experiente, de acordo com sintomas, outras causas e anatomia.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "American Gastroenterological Association — atualização clínica sobre divertículo de Zenker e barra cricofaríngea",
+      "url": "https://www.cghjournal.org/article/S1542-3565%2826%2900722-6/fulltext"
+    },
+    {
+      "title": "American College of Radiology — critérios de adequação para disfagia",
+      "url": "https://acsearch.acr.org/docs/69471/narrative/"
+    }
+  ],
+  "case": {
+    "title": "Alimento volta sem digestão horas após comer",
+    "presentation": "Idoso com tosse noturna e disfagia percebe retorno de pedaços pouco digeridos muito depois de terminar as refeições.",
+    "question": "Qual hipótese merece investigação dirigida?",
+    "options": [
+      "Apenas refluxo ácido, sem avaliar deglutição",
+      "Divertículo de Zenker, com avaliação contrastada e de risco de aspiração",
+      "Excluir lesão estrutural pela descrição",
+      "Investigar somente se houver hematêmese"
+    ],
+    "answer": 1,
+    "explanation": "A combinação sugere retenção proximal, e tosse levanta risco de aspiração.",
+    "reference": {
+      "title": "American Gastroenterological Association — atualização clínica sobre divertículo de Zenker e barra cricofaríngea",
+      "url": "https://www.cghjournal.org/article/S1542-3565%2826%2900722-6/fulltext"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "zenker-disfagia-cervical-regurgitacao:f001",
+      "question": "Tosse em quem tem suspeita de Zenker importa?",
+      "answer": "Sim. Pode indicar aspiração; avalie também pneumonias recorrentes e repercussão nutricional."
+    },
+    {
+      "id": "zenker-disfagia-cervical-regurgitacao:f002",
+      "question": "Qual exame ajuda a demonstrar a bolsa?",
+      "answer": "Estudo contrastado adequado da deglutição, escolhido conforme a apresentação e o fluxo local."
+    }
+  ],
+  "questions": [
+    {
+      "id": "zenker-disfagia-cervical-regurgitacao:q001",
+      "stem": "Um idoso relata dificuldade para iniciar ou completar algumas deglutições, tosse noturna e retorno de alimento pouco digerido bastante tempo depois de comer. Teve pneumonias recorrentes e agora evita certas consistências. Não descreve apenas ardor retroesternal. A equipe considera uma lesão de retenção proximal.\n\nQual plano é mais apropriado?",
+      "options": [
+        "Usar sintomas de refluxo como explicação única e não reavaliar pneumonias",
+        "Suspeitar de Zenker, avaliar aspiração e solicitar estudo contrastado apropriado conforme a equipe",
+        "Afastar causa estrutural porque a queixa não é sempre igual",
+        "Usar halitose como critério isolado e suficiente para diagnóstico"
+      ],
+      "answer": 1,
+      "explanation": "Suspeita de retenção proximal justifica imagem direcionada à anatomia e avaliação da segurança da deglutição, sem presumir diagnóstico antes de documentá-lo.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Um idoso relata dificuldade para iniciar ou completar algumas deglutições, tosse noturna e retorno de alimento pouco digerido bastante tempo depois de comer. Teve pneumonias recorrentes e agora evita certas consistências. Não descreve apenas ardor retroesternal. A equipe considera uma lesão de retenção proximal.\n\nQual plano é mais apropriado?",
+        "options": [
+          "Usar sintomas de refluxo como explicação única e não reavaliar pneumonias",
+          "Suspeitar de Zenker, avaliar aspiração e solicitar estudo contrastado apropriado conforme a equipe",
+          "Afastar causa estrutural porque a queixa não é sempre igual",
+          "Usar halitose como critério isolado e suficiente para diagnóstico"
+        ],
+        "answer": 1,
+        "why": [
+          "Refluxo pode coexistir, mas regurgitação de alimento retido e pneumonias repetidas pedem investigação de disfagia e de risco de aspiração.",
+          "Suspeita de retenção proximal justifica imagem direcionada à anatomia e avaliação da segurança da deglutição, sem presumir diagnóstico antes de documentá-lo.",
+          "A variabilidade não impede um divertículo ou outro problema estrutural e não reduz o valor de investigar o quadro com repercussão respiratória.",
+          "Halitose é inespecífica e não confirma Zenker; diagnóstico depende da associação de sintomas com avaliação anatômica por exames apropriados."
+        ],
+        "key": "A forma e o momento da regurgitação ajudam a orientar investigação.",
+        "ref": "American Gastroenterological Association — atualização clínica sobre divertículo de Zenker e barra cricofaríngea",
+        "url": "https://www.cghjournal.org/article/S1542-3565%2826%2900722-6/fulltext",
+        "checkedOn": "2026-12-07",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Os candidatos examinados foram excluídos por marca explícita de republicação não autorizada. Síntese temática com referências oficiais, sem crédito de leitura.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-07",
+    "acervoConsultado": false,
+    "externalReview": [
+      {
+        "title": "American Gastroenterological Association — atualização clínica sobre divertículo de Zenker e barra cricofaríngea",
+        "url": "https://www.cghjournal.org/article/S1542-3565%2826%2900722-6/fulltext",
+        "scope": "Sintomas, avaliação por estudo contrastado e definição de quem se beneficia de intervenção."
+      },
+      {
+        "title": "American College of Radiology — critérios de adequação para disfagia",
+        "url": "https://acsearch.acr.org/docs/69471/narrative/",
+        "scope": "Escolha de exame da deglutição conforme localização e achados clínicos."
+      }
+    ],
+    "sourceCoverage": []
+  }
+}
