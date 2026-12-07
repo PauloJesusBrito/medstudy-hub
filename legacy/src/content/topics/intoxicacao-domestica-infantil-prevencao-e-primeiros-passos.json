@@ -1,0 +1,147 @@
+{
+  "schemaVersion": 1,
+  "id": "intoxicacao-domestica-infantil-prevencao-e-primeiros-passos",
+  "legacyIndex": null,
+  "area": "Medicina Preventiva e APS",
+  "specialty": "Segurança infantil",
+  "title": "Intoxicação doméstica na infância: prevenir e orientar a primeira resposta",
+  "subtitle": "Armazenamento, identificação do produto e contato rápido com o CIATox",
+  "summary": [
+    [
+      "Olhe a casa da altura da criança",
+      "Mantenha medicamentos, saneantes e outros produtos perigosos em armário trancado e fora do alcance, nas embalagens originais e com identificação. Evite deixar sobre bancada ou transportar para garrafas de bebida. Reavalie também as casas de familiares que a criança frequenta."
+    ],
+    [
+      "Depois de uma exposição, peça orientação sem esperar sinais",
+      "Afaste a criança do produto e procure orientação do CIATox ou serviço de saúde. Informe idade, produto, horário, via de contato, quantidade provável e sintomas; conserve o rótulo ou a embalagem para identificação quando estiver seguro. Em caso de inconsciência, falta de ar ou convulsão, acione o serviço de emergência."
+    ],
+    [
+      "Não improvise para neutralizar ou retirar o produto",
+      "Não induza vômito nem ofereça receitas caseiras sem instrução especializada. O risco e os primeiros cuidados variam conforme o produto e a via. Uma criança inicialmente bem não é prova de que a exposição foi de baixo risco."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Olhe a casa da altura da criança",
+      "html": "<p>Mantenha medicamentos, saneantes e outros produtos perigosos em armário trancado e fora do alcance, nas embalagens originais e com identificação. Evite deixar sobre bancada ou transportar para garrafas de bebida. Reavalie também as casas de familiares que a criança frequenta.</p>"
+    },
+    {
+      "title": "Depois de uma exposição, peça orientação sem esperar sinais",
+      "html": "<p>Afaste a criança do produto e procure orientação do CIATox ou serviço de saúde. Informe idade, produto, horário, via de contato, quantidade provável e sintomas; conserve o rótulo ou a embalagem para identificação quando estiver seguro. Em caso de inconsciência, falta de ar ou convulsão, acione o serviço de emergência.</p>"
+    },
+    {
+      "title": "Não improvise para neutralizar ou retirar o produto",
+      "html": "<p>Não induza vômito nem ofereça receitas caseiras sem instrução especializada. O risco e os primeiros cuidados variam conforme o produto e a via. Uma criança inicialmente bem não é prova de que a exposição foi de baixo risco.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "Anvisa — prevenção de intoxicação por produtos de limpeza",
+      "url": "https://www.gov.br/anvisa/pt-br/assuntos/noticias-anvisa/2020/alerta-cresce-intoxicacao-por-produtos-de-limpeza"
+    },
+    {
+      "title": "Ministério da Saúde — Centros de Informação e Assistência Toxicológica",
+      "url": "https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/a/animais-peconhentos/ciatox"
+    },
+    {
+      "title": "Mapa mental — Segurança em Pediatria",
+      "url": "https://drive.google.com/file/d/18mcXibjdCHFbUSPbOLWNwpB52T9H3sT6/view"
+    }
+  ],
+  "case": {
+    "title": "Frasco aberto de saneante ao alcance de criança",
+    "presentation": "Uma criança de dois anos foi encontrada com a embalagem aberta de produto de limpeza e não tem sintomas aparentes.",
+    "question": "Qual é a melhor primeira orientação?",
+    "options": [
+      "Induzir vômito antes de buscar ajuda",
+      "Aguardar até surgir dor para entrar em contato",
+      "Identificar o produto e buscar orientação imediata, sem provocar vômito",
+      "Oferecer uma receita caseira para neutralizar o produto"
+    ],
+    "answer": 2,
+    "explanation": "O risco depende da exposição e do produto. Orientação rápida evita condutas caseiras que podem agravar o quadro.",
+    "reference": {
+      "title": "Anvisa — prevenção de intoxicação por produtos de limpeza",
+      "url": "https://www.gov.br/anvisa/pt-br/assuntos/noticias-anvisa/2020/alerta-cresce-intoxicacao-por-produtos-de-limpeza"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "intoxicacao-domestica-infantil-prevencao-e-primeiros-passos:f001",
+      "question": "Por que conservar o produto na embalagem original?",
+      "answer": "O rótulo orienta prevenção e permite identificar rapidamente o produto se ocorrer uma exposição."
+    },
+    {
+      "id": "intoxicacao-domestica-infantil-prevencao-e-primeiros-passos:f002",
+      "question": "Deve-se provocar vômito em casa após possível ingestão?",
+      "answer": "Não. Procure orientação imediata e siga instruções específicas para o produto e a situação."
+    }
+  ],
+  "questions": [
+    {
+      "id": "intoxicacao-domestica-infantil-prevencao-e-primeiros-passos:q001",
+      "stem": "Uma criança de três anos é encontrada segurando um frasco aberto de produto de limpeza. A família não sabe se ela engoliu alguma quantidade. A criança está acordada, respira normalmente e ainda não tem sintomas. Um adulto sugere provocar vômito para “tirar o produto” enquanto outro tenta localizar o rótulo.\n\nO que a equipe deve orientar?",
+      "options": [
+        "Provocar vômito antes de conversar com o serviço de saúde",
+        "Conservar a informação do rótulo, buscar orientação imediata e não induzir vômito",
+        "Esperar sintomas, porque criança sem queixa não pode estar intoxicada",
+        "Oferecer leite ou outra receita como estratégia universal de neutralização"
+      ],
+      "answer": 1,
+      "explanation": "O rótulo ajuda a identificar a composição, e a orientação imediata define a conduta conforme a via, o produto e os sintomas.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Uma criança de três anos é encontrada segurando um frasco aberto de produto de limpeza. A família não sabe se ela engoliu alguma quantidade. A criança está acordada, respira normalmente e ainda não tem sintomas. Um adulto sugere provocar vômito para “tirar o produto” enquanto outro tenta localizar o rótulo.\n\nO que a equipe deve orientar?",
+        "options": [
+          "Provocar vômito antes de conversar com o serviço de saúde",
+          "Conservar a informação do rótulo, buscar orientação imediata e não induzir vômito",
+          "Esperar sintomas, porque criança sem queixa não pode estar intoxicada",
+          "Oferecer leite ou outra receita como estratégia universal de neutralização"
+        ],
+        "answer": 1,
+        "why": [
+          "Induzir vômito pode causar dano adicional e não deve ser feito como medida caseira antes de orientação específica pelo serviço competente.",
+          "O rótulo ajuda a identificar a composição, e a orientação imediata define a conduta conforme a via, o produto e os sintomas.",
+          "Alguns efeitos demoram a aparecer; estar bem no início não elimina risco quando ainda não se sabe o produto ou a quantidade.",
+          "Não há neutralização caseira universal e oferecer líquidos ou alimentos sem orientação pode ser inadequado conforme a substância e a via."
+        ],
+        "key": "Identifique o produto e procure orientação cedo, sem improvisar tratamentos.",
+        "ref": "Anvisa — prevenção de intoxicação por produtos de limpeza",
+        "url": "https://www.gov.br/anvisa/pt-br/assuntos/noticias-anvisa/2020/alerta-cresce-intoxicacao-por-produtos-de-limpeza",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese própria com leitura textual dirigida do acervo e confronto com referências oficiais. Nenhum enunciado ou imagem do acervo foi importado.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "Anvisa — prevenção de intoxicação por produtos de limpeza",
+        "url": "https://www.gov.br/anvisa/pt-br/assuntos/noticias-anvisa/2020/alerta-cresce-intoxicacao-por-produtos-de-limpeza",
+        "scope": "Prevenção doméstica, armazenamento seguro, alternativas a práticas inadequadas e busca de orientação."
+      },
+      {
+        "title": "Ministério da Saúde — Centros de Informação e Assistência Toxicológica",
+        "url": "https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/a/animais-peconhentos/ciatox",
+        "scope": "Rede de orientação e suporte diante de exposição e intoxicação."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Mapa mental — Segurança em Pediatria",
+        "url": "https://drive.google.com/file/d/18mcXibjdCHFbUSPbOLWNwpB52T9H3sT6/view",
+        "scope": "Conferência visual do trecho sobre medicamentos fora do alcance e produtos de higiene em embalagem original. Passos após exposição vêm da Anvisa e da rede CIATox. Arquivo no grupo “39. Segurança em Pediatria” da coleção “Pediatria - Extensivo”; não equivale à leitura integral da pasta.",
+        "driveFileId": "18mcXibjdCHFbUSPbOLWNwpB52T9H3sT6",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}

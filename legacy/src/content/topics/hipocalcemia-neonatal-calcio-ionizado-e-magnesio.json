@@ -1,0 +1,138 @@
+{
+  "schemaVersion": 1,
+  "id": "hipocalcemia-neonatal-calcio-ionizado-e-magnesio",
+  "legacyIndex": null,
+  "area": "Pediatria",
+  "specialty": "Neonatologia",
+  "title": "Hipocalcemia neonatal: o que avaliar além do cálcio total",
+  "subtitle": "Cálcio ionizado, magnésio e investigação de sinais neuromusculares",
+  "summary": [
+    [
+      "Observe a idade e o contexto do recém-nascido",
+      "Prematuridade, baixo peso ou restrição de crescimento, diabetes materno e sofrimento perinatal podem elevar o risco. A apresentação pode não ter sintomas ou incluir tremores, irritabilidade, dificuldade respiratória e convulsões, achados que também ocorrem por outras causas."
+    ],
+    [
+      "Não use apenas o cálcio total para interpretar os sintomas",
+      "O cálcio ionizado representa a fração biologicamente ativa; proteína sérica e pH interferem na interpretação das medidas. Se houver suspeita clínica ou um cálcio total inesperado, avalie a medida ionizada conforme disponibilidade e também investigue glicose, magnésio e outros exames conforme o quadro."
+    ],
+    [
+      "Magnésio baixo pode dificultar a correção",
+      "A hipomagnesemia pode prejudicar a resposta do paratormônio e contribuir para hipocalcemia persistente. Sintomas importantes exigem avaliação imediata e manejo monitorado em neonatologia; investigação da causa e tratamento devem caminhar juntos em vez de repetir correções às cegas."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Observe a idade e o contexto do recém-nascido",
+      "html": "<p>Prematuridade, baixo peso ou restrição de crescimento, diabetes materno e sofrimento perinatal podem elevar o risco. A apresentação pode não ter sintomas ou incluir tremores, irritabilidade, dificuldade respiratória e convulsões, achados que também ocorrem por outras causas.</p>"
+    },
+    {
+      "title": "Não use apenas o cálcio total para interpretar os sintomas",
+      "html": "<p>O cálcio ionizado representa a fração biologicamente ativa; proteína sérica e pH interferem na interpretação das medidas. Se houver suspeita clínica ou um cálcio total inesperado, avalie a medida ionizada conforme disponibilidade e também investigue glicose, magnésio e outros exames conforme o quadro.</p>"
+    },
+    {
+      "title": "Magnésio baixo pode dificultar a correção",
+      "html": "<p>A hipomagnesemia pode prejudicar a resposta do paratormônio e contribuir para hipocalcemia persistente. Sintomas importantes exigem avaliação imediata e manejo monitorado em neonatologia; investigação da causa e tratamento devem caminhar juntos em vez de repetir correções às cegas.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "Ministério da Saúde — guia de atenção à saúde do recém-nascido, volume III",
+      "url": "https://bvsms.saude.gov.br/bvs/publicacoes/atencao_saude_recem_nascido_v3.pdf#page=110"
+    },
+    {
+      "title": "Mapa mental — Distúrbios Metabólicos do Neonato",
+      "url": "https://drive.google.com/file/d/1a5GZ8AehxTSc78tsWlG539EV1fk0KN8V/view"
+    }
+  ],
+  "case": {
+    "title": "Tremores em prematuro com cálcio total baixo",
+    "presentation": "Prematuro apresenta tremores persistentes, glicemia inicial normal e cálcio total baixo. O magnésio não foi medido.",
+    "question": "O que ajuda a interpretar o quadro?",
+    "options": [
+      "Conferir cálcio ionizado e avaliar magnésio junto com o exame clínico",
+      "Atribuir tudo a tremor fisiológico e não investigar",
+      "Pedir apenas vitamina D e aguardar o resultado",
+      "Confirmar a etiologia com base somente no cálcio total"
+    ],
+    "answer": 0,
+    "explanation": "A medida ionizada ajuda a definir a alteração relevante, e o magnésio pode ser parte da causa ou da persistência.",
+    "reference": {
+      "title": "Ministério da Saúde — guia de atenção à saúde do recém-nascido, volume III",
+      "url": "https://bvsms.saude.gov.br/bvs/publicacoes/atencao_saude_recem_nascido_v3.pdf#page=110"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "hipocalcemia-neonatal-calcio-ionizado-e-magnesio:f001",
+      "question": "Por que medir cálcio ionizado em um neonato quando apropriado?",
+      "answer": "Ele representa a fração ativa e ajuda quando o cálcio total é difícil de interpretar."
+    },
+    {
+      "id": "hipocalcemia-neonatal-calcio-ionizado-e-magnesio:f002",
+      "question": "Que eletrólito deve ser lembrado na hipocalcemia persistente?",
+      "answer": "Magnésio, porque níveis baixos podem comprometer a regulação do cálcio."
+    }
+  ],
+  "questions": [
+    {
+      "id": "hipocalcemia-neonatal-calcio-ionizado-e-magnesio:q001",
+      "stem": "Um recém-nascido prematuro apresenta irritabilidade e episódios de tremores persistentes na unidade neonatal. A glicemia inicial está normal e o cálcio total está abaixo da faixa do laboratório. Não foram dosados cálcio ionizado ou magnésio, e a equipe precisa entender se o achado metabólico explica parte dos sintomas.\n\nQual plano é mais apropriado?",
+      "options": [
+        "Checar cálcio ionizado e magnésio, avaliando causas alternativas e a gravidade sem atrasar o cuidado",
+        "Tratar os tremores como fisiológicos porque a glicemia está normal",
+        "Considerar só o cálcio total suficiente para encerrar toda investigação",
+        "Esperar vários dias, ainda que os sintomas se agravem"
+      ],
+      "answer": 0,
+      "explanation": "O cálcio ionizado esclarece a fração ativa, o magnésio pode modificar a interpretação e os sintomas exigem investigação e avaliação imediatas de gravidade.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Um recém-nascido prematuro apresenta irritabilidade e episódios de tremores persistentes na unidade neonatal. A glicemia inicial está normal e o cálcio total está abaixo da faixa do laboratório. Não foram dosados cálcio ionizado ou magnésio, e a equipe precisa entender se o achado metabólico explica parte dos sintomas.\n\nQual plano é mais apropriado?",
+        "options": [
+          "Checar cálcio ionizado e magnésio, avaliando causas alternativas e a gravidade sem atrasar o cuidado",
+          "Tratar os tremores como fisiológicos porque a glicemia está normal",
+          "Considerar só o cálcio total suficiente para encerrar toda investigação",
+          "Esperar vários dias, ainda que os sintomas se agravem"
+        ],
+        "answer": 0,
+        "why": [
+          "O cálcio ionizado esclarece a fração ativa, o magnésio pode modificar a interpretação e os sintomas exigem investigação e avaliação imediatas de gravidade.",
+          "Uma medida de glicose normal não explica todos os tremores e não exclui alterações do cálcio, do magnésio ou de outras causas neonatais.",
+          "O cálcio total é útil, mas precisa ser interpretado com a fração ativa, contexto neonatal e possíveis fatores que sustentem a alteração.",
+          "Deterioração clínica ou sintomas persistentes em recém-nascido não são motivo para adiar investigação; a avaliação deve acompanhar o risco do quadro."
+        ],
+        "key": "Interprete cálcio ionizado e magnésio em conjunto, sem ancorar em um único valor.",
+        "ref": "Ministério da Saúde — guia de atenção à saúde do recém-nascido, volume III",
+        "url": "https://bvsms.saude.gov.br/bvs/publicacoes/atencao_saude_recem_nascido_v3.pdf#page=110",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese própria com leitura textual dirigida do acervo e confronto com referências oficiais. Nenhum enunciado ou imagem do acervo foi importado.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "Ministério da Saúde — guia de atenção à saúde do recém-nascido, volume III",
+        "url": "https://bvsms.saude.gov.br/bvs/publicacoes/atencao_saude_recem_nascido_v3.pdf#page=110",
+        "scope": "Fatores de risco, manifestações neonatais, interpretação laboratorial e magnésio."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Mapa mental — Distúrbios Metabólicos do Neonato",
+        "url": "https://drive.google.com/file/d/1a5GZ8AehxTSc78tsWlG539EV1fk0KN8V/view",
+        "scope": "Conferência visual da página sobre distúrbios do cálcio e leitura dirigida dos fatores de risco e manifestações de hipocalcemia. O manejo segue a referência oficial. Arquivo no grupo “6. Distúrbios Metabólicos do Neonato” da coleção “Pediatria - Extensivo”; não equivale à leitura integral da pasta.",
+        "driveFileId": "1a5GZ8AehxTSc78tsWlG539EV1fk0KN8V",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}

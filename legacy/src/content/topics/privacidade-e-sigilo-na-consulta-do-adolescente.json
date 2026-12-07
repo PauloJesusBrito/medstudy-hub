@@ -1,0 +1,147 @@
+{
+  "schemaVersion": 1,
+  "id": "privacidade-e-sigilo-na-consulta-do-adolescente",
+  "legacyIndex": null,
+  "area": "Medicina Preventiva e APS",
+  "specialty": "Saúde do adolescente",
+  "title": "Privacidade e sigilo na consulta do adolescente",
+  "subtitle": "Como oferecer atendimento individual e explicar os limites de confidencialidade",
+  "summary": [
+    [
+      "Combine um tempo de conversa em particular",
+      "A presença de familiares pode ajudar, mas reserve um momento de escuta individual conforme idade, discernimento e situação. Explique a rotina a todos, sem dar a entender que há uma revelação prévia, e não negue acolhimento só porque o adolescente chegou sem acompanhante."
+    ],
+    [
+      "Explique confidencialidade e limites antes das perguntas sensíveis",
+      "O sigilo facilita uma história clínica honesta. Ele não é absoluto: risco grave, suspeita de violência ou obrigações de proteção podem exigir outras medidas. Se precisar compartilhar informações, explique o motivo ao adolescente quando isso for possível e seguro e limite o conteúdo ao necessário."
+    ],
+    [
+      "Negocie participação do acompanhante sem perder a autonomia",
+      "Avalie se a pessoa compreende as decisões e se a intervenção requer apoio adicional. Combine o que pode ser compartilhado e com quem, sem atrasar cuidado urgente. Registre a avaliação, o plano de seguimento e eventual acionamento de proteção conforme o caso."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Combine um tempo de conversa em particular",
+      "html": "<p>A presença de familiares pode ajudar, mas reserve um momento de escuta individual conforme idade, discernimento e situação. Explique a rotina a todos, sem dar a entender que há uma revelação prévia, e não negue acolhimento só porque o adolescente chegou sem acompanhante.</p>"
+    },
+    {
+      "title": "Explique confidencialidade e limites antes das perguntas sensíveis",
+      "html": "<p>O sigilo facilita uma história clínica honesta. Ele não é absoluto: risco grave, suspeita de violência ou obrigações de proteção podem exigir outras medidas. Se precisar compartilhar informações, explique o motivo ao adolescente quando isso for possível e seguro e limite o conteúdo ao necessário.</p>"
+    },
+    {
+      "title": "Negocie participação do acompanhante sem perder a autonomia",
+      "html": "<p>Avalie se a pessoa compreende as decisões e se a intervenção requer apoio adicional. Combine o que pode ser compartilhado e com quem, sem atrasar cuidado urgente. Registre a avaliação, o plano de seguimento e eventual acionamento de proteção conforme o caso.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "Ministério da Saúde — Nota Técnica nº 2/2022 sobre atenção a adolescentes na APS",
+      "url": "https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/notas-tecnicas/2022/nota-tecnica-no-2-2022.pdf"
+    },
+    {
+      "title": "Ministério da Saúde — orientações de atenção primária para adolescentes",
+      "url": "https://www.gov.br/saude/pt-br/assuntos/noticias/2022/marco/ministerio-da-saude-atualiza-recomendacoes-para-atendimento-de-adolescentes-na-aps/"
+    },
+    {
+      "title": "Mapa mental — Tópicos em Pediatria",
+      "url": "https://drive.google.com/file/d/1xWSDDCfvPFnCB5yfOG4uknwA7hiBnbEi/view"
+    }
+  ],
+  "case": {
+    "title": "Adolescente solicita conversar sem a mãe",
+    "presentation": "Adolescente de 15 anos chega com a mãe à UBS e pede alguns minutos a sós. Não há sinais imediatos de risco.",
+    "question": "Como acolher?",
+    "options": [
+      "Oferecer momento individual e explicar o sigilo e seus limites",
+      "Exigir autorização por escrito para toda conversa",
+      "Prometer sigilo absoluto em qualquer circunstância",
+      "Pedir que fale de tudo com a mãe presente"
+    ],
+    "answer": 0,
+    "explanation": "Um momento privado permite escuta qualificada e a explicação inicial esclarece quando medidas de proteção podem ser necessárias.",
+    "reference": {
+      "title": "Ministério da Saúde — Nota Técnica nº 2/2022 sobre atenção a adolescentes na APS",
+      "url": "https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/notas-tecnicas/2022/nota-tecnica-no-2-2022.pdf"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "privacidade-e-sigilo-na-consulta-do-adolescente:f001",
+      "question": "O adolescente que chega sozinho deve ser recusado automaticamente?",
+      "answer": "Não. A equipe deve acolher, avaliar a situação e organizar eventual apoio conforme a necessidade."
+    },
+    {
+      "id": "privacidade-e-sigilo-na-consulta-do-adolescente:f002",
+      "question": "Em caso de risco grave, a regra é preservar sigilo absoluto?",
+      "answer": "Não. A proteção pode exigir compartilhamento limitado, conforme avaliação e norma aplicável."
+    }
+  ],
+  "questions": [
+    {
+      "id": "privacidade-e-sigilo-na-consulta-do-adolescente:q001",
+      "stem": "Uma adolescente de 15 anos vai à UBS com o pai para uma consulta de rotina. Pede conversar em particular sobre um assunto que a preocupa. A equipe não identificou emergência e ainda não sabe qual é o assunto. O pai pergunta se seria necessário permanecer dentro da sala durante toda a avaliação.\n\nQual é a resposta mais apropriada?",
+      "options": [
+        "Explicar que parte da consulta pode ser individual e combinar como funciona a confidencialidade e seus limites",
+        "Negar consulta individual até que a adolescente complete 18 anos",
+        "Prometer que nunca será necessário envolver ninguém, mesmo em risco grave",
+        "Pedir que a adolescente diga primeiro o assunto em voz alta para decidir se merece privacidade"
+      ],
+      "answer": 0,
+      "explanation": "A escuta individual é compatível com a atenção integral e permite estabelecer regras de confidencialidade antes de uma conversa potencialmente sensível.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Uma adolescente de 15 anos vai à UBS com o pai para uma consulta de rotina. Pede conversar em particular sobre um assunto que a preocupa. A equipe não identificou emergência e ainda não sabe qual é o assunto. O pai pergunta se seria necessário permanecer dentro da sala durante toda a avaliação.\n\nQual é a resposta mais apropriada?",
+        "options": [
+          "Explicar que parte da consulta pode ser individual e combinar como funciona a confidencialidade e seus limites",
+          "Negar consulta individual até que a adolescente complete 18 anos",
+          "Prometer que nunca será necessário envolver ninguém, mesmo em risco grave",
+          "Pedir que a adolescente diga primeiro o assunto em voz alta para decidir se merece privacidade"
+        ],
+        "answer": 0,
+        "why": [
+          "A escuta individual é compatível com a atenção integral e permite estabelecer regras de confidencialidade antes de uma conversa potencialmente sensível.",
+          "A orientação de atenção primária não condiciona toda conversa reservada à maioridade; é necessário avaliar o contexto e a capacidade de compreensão.",
+          "Prometer segredo absoluto é inadequado porque casos graves ou obrigações de proteção podem exigir participação de outros profissionais ou responsáveis conforme a situação.",
+          "A exposição antecipada do tema contraria o propósito do atendimento privado e pode dificultar que a adolescente relate suas preocupações com segurança."
+        ],
+        "key": "Ofereça privacidade e explique os limites do sigilo antes de abordar temas sensíveis.",
+        "ref": "Ministério da Saúde — Nota Técnica nº 2/2022 sobre atenção a adolescentes na APS",
+        "url": "https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/notas-tecnicas/2022/nota-tecnica-no-2-2022.pdf",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese própria com leitura textual dirigida do acervo e confronto com referências oficiais. Nenhum enunciado ou imagem do acervo foi importado.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "Ministério da Saúde — Nota Técnica nº 2/2022 sobre atenção a adolescentes na APS",
+        "url": "https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/notas-tecnicas/2022/nota-tecnica-no-2-2022.pdf",
+        "scope": "Acolhimento independente da presença de acompanhante, momento privado e situações de proteção."
+      },
+      {
+        "title": "Ministério da Saúde — orientações de atenção primária para adolescentes",
+        "url": "https://www.gov.br/saude/pt-br/assuntos/noticias/2022/marco/ministerio-da-saude-atualiza-recomendacoes-para-atendimento-de-adolescentes-na-aps/",
+        "scope": "Autonomia progressiva, avaliação de necessidades e organização da consulta."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Mapa mental — Tópicos em Pediatria",
+        "url": "https://drive.google.com/file/d/1xWSDDCfvPFnCB5yfOG4uknwA7hiBnbEi/view",
+        "scope": "Leitura por OCR e revisão visual do bloco sobre consulta do adolescente, privacidade e limites de sigilo. A síntese segue a orientação federal para a APS. Arquivo no grupo “44. Tópicos em Pediatria” da coleção “Pediatria - Extensivo”; não equivale à leitura integral da pasta.",
+        "driveFileId": "1xWSDDCfvPFnCB5yfOG4uknwA7hiBnbEi",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}
