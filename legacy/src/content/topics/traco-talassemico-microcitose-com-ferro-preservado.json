@@ -1,0 +1,135 @@
+{
+  "schemaVersion": 1,
+  "id": "traco-talassemico-microcitose-com-ferro-preservado",
+  "legacyIndex": null,
+  "area": "Clínica Médica",
+  "specialty": "Hematologia",
+  "title": "Traço talassêmico: o que investigar na microcitose persistente",
+  "subtitle": "Reservas de ferro, frações de hemoglobina e limites da eletroforese",
+  "summary": [
+    [
+      "Microcitose não significa carência de ferro sempre",
+      "Revise hemograma anterior, reservas de ferro, inflamação, perdas e história familiar. Quando a microcitose é persistente, a anemia é discreta ou ausente e a quantidade de hemácias está relativamente preservada, considere traço talassêmico, sem concluir pelo índice hematimétrico sozinho."
+    ],
+    [
+      "A análise das frações pode apoiar o diagnóstico",
+      "Aumento de HbA2 pode apoiar traço beta-talassêmico no contexto adequado. Na alfa-talassemia leve, as frações podem não mostrar alteração típica, e avaliação complementar ou teste genético podem ser considerados conforme indicação clínica e aconselhamento."
+    ],
+    [
+      "Ferro e traço podem coexistir",
+      "Não prescreva ferro indefinidamente sem evidência de deficiência e não ignore ferro baixo porque há suspeita hereditária. A identificação correta pode evitar intervenções desnecessárias e orientar avaliação familiar quando pertinente, sem rotular todos os familiares como afetados."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Microcitose não significa carência de ferro sempre",
+      "html": "<p>Revise hemograma anterior, reservas de ferro, inflamação, perdas e história familiar. Quando a microcitose é persistente, a anemia é discreta ou ausente e a quantidade de hemácias está relativamente preservada, considere traço talassêmico, sem concluir pelo índice hematimétrico sozinho.</p>"
+    },
+    {
+      "title": "A análise das frações pode apoiar o diagnóstico",
+      "html": "<p>Aumento de HbA2 pode apoiar traço beta-talassêmico no contexto adequado. Na alfa-talassemia leve, as frações podem não mostrar alteração típica, e avaliação complementar ou teste genético podem ser considerados conforme indicação clínica e aconselhamento.</p>"
+    },
+    {
+      "title": "Ferro e traço podem coexistir",
+      "html": "<p>Não prescreva ferro indefinidamente sem evidência de deficiência e não ignore ferro baixo porque há suspeita hereditária. A identificação correta pode evitar intervenções desnecessárias e orientar avaliação familiar quando pertinente, sem rotular todos os familiares como afetados.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "Thalassaemia International Federation — fisiopatologia e diagnóstico de alfa-talassemia",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK602225/"
+    },
+    {
+      "title": "Thalassaemia International Federation — guia de beta-talassemia, diagnóstico",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK614253/"
+    }
+  ],
+  "case": {
+    "title": "VCM baixo em hemogramas seriados com ferro preservado",
+    "presentation": "Pessoa com anemia discreta tem microcitose persistente, reservas de ferro preservadas e história familiar de resultados semelhantes.",
+    "question": "Qual ação ajuda a esclarecer a causa?",
+    "options": [
+      "Manter ferro indefinidamente sem avaliar a causa",
+      "Considerar traço e organizar análise de hemoglobinas e avaliação conforme os achados",
+      "Afastar traço porque a anemia não é intensa",
+      "Confirmar alfa-talassemia pelo VCM isolado"
+    ],
+    "answer": 1,
+    "explanation": "Microcitose persistente sem deficiência motiva investigação de hemoglobinopatia, sem definir subtipo pelo hemograma.",
+    "reference": {
+      "title": "Thalassaemia International Federation — fisiopatologia e diagnóstico de alfa-talassemia",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK602225/"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "traco-talassemico-microcitose-com-ferro-preservado:f001",
+      "question": "Que achado pode apoiar o traço beta-talassêmico?",
+      "answer": "HbA2 elevada na análise adequada de hemoglobinas, interpretada no contexto."
+    },
+    {
+      "id": "traco-talassemico-microcitose-com-ferro-preservado:f002",
+      "question": "Frações de hemoglobina normais descartam todo traço alfa-talassêmico?",
+      "answer": "Não. Podem ser normais nas formas leves e a investigação adicional depende da indicação clínica."
+    }
+  ],
+  "questions": [
+    {
+      "id": "traco-talassemico-microcitose-com-ferro-preservado:q001",
+      "stem": "Uma mulher de 28 anos apresenta VCM baixo nos hemogramas desde a adolescência, com anemia leve e contagem de hemácias relativamente preservada. As reservas de ferro foram avaliadas e não sugerem deficiência no momento. Sua irmã tem hemogramas semelhantes. A equipe discute se é melhor prescrever ferro por vários meses sem investigar outras causas.\n\nQual plano é mais apropriado?",
+      "options": [
+        "Prescrever ferro indefinidamente com base apenas na microcitose",
+        "Considerar traço talassêmico e investigar frações de hemoglobina e diagnósticos alternativos conforme contexto",
+        "Descartar traço porque a hemoglobina não é muito baixa",
+        "Diagnosticar subtipo de talassemia pelo VCM sem dados complementares"
+      ],
+      "answer": 1,
+      "explanation": "História familiar e padrão hematológico sugerem avaliar hemoglobinopatia, integrando ferro, análise de hemoglobinas e outros exames conforme o resultado e a indicação clínica.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Uma mulher de 28 anos apresenta VCM baixo nos hemogramas desde a adolescência, com anemia leve e contagem de hemácias relativamente preservada. As reservas de ferro foram avaliadas e não sugerem deficiência no momento. Sua irmã tem hemogramas semelhantes. A equipe discute se é melhor prescrever ferro por vários meses sem investigar outras causas.\n\nQual plano é mais apropriado?",
+        "options": [
+          "Prescrever ferro indefinidamente com base apenas na microcitose",
+          "Considerar traço talassêmico e investigar frações de hemoglobina e diagnósticos alternativos conforme contexto",
+          "Descartar traço porque a hemoglobina não é muito baixa",
+          "Diagnosticar subtipo de talassemia pelo VCM sem dados complementares"
+        ],
+        "answer": 1,
+        "why": [
+          "Microcitose persistente não comprova deficiência de ferro, e suplementação prolongada sem indicação pode atrasar esclarecimento da causa e ser desnecessária.",
+          "História familiar e padrão hematológico sugerem avaliar hemoglobinopatia, integrando ferro, análise de hemoglobinas e outros exames conforme o resultado e a indicação clínica.",
+          "Traço talassêmico pode causar alterações discretas, com anemia leve ou ausente, por isso intensidade pequena não afasta a possibilidade de portadora.",
+          "VCM orienta o diferencial, mas não classifica sozinho alfa ou beta-talassemia e não substitui análise adequada quando há suspeita clínica consistente."
+        ],
+        "key": "A microcitose é uma pista; trate deficiência de ferro quando documentada e investigue outras causas quando indicado.",
+        "ref": "Thalassaemia International Federation — fisiopatologia e diagnóstico de alfa-talassemia",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK602225/",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "A apostila, o resumo e o slide não retornaram texto utilizável no conector. O capítulo usa o guia internacional e não atribui leitura ao grupo.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": false,
+    "externalReview": [
+      {
+        "title": "Thalassaemia International Federation — fisiopatologia e diagnóstico de alfa-talassemia",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK602225/",
+        "scope": "Apresentação de portadores e papel dos métodos laboratoriais e genéticos na alfa-talassemia."
+      },
+      {
+        "title": "Thalassaemia International Federation — guia de beta-talassemia, diagnóstico",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK614253/",
+        "scope": "Avaliação hematológica e análise de hemoglobinas na suspeita de beta-talassemia."
+      }
+    ],
+    "sourceCoverage": []
+  }
+}

@@ -1,0 +1,135 @@
+{
+  "schemaVersion": 1,
+  "id": "ptt-suspeita-clinica-e-adamts13",
+  "legacyIndex": null,
+  "area": "Clínica Médica",
+  "specialty": "Hematologia",
+  "title": "Púrpura trombocitopênica trombótica: reconheça a urgência antes do resultado",
+  "subtitle": "Hemólise microangiopática, plaquetopenia e avaliação de ADAMTS13",
+  "summary": [
+    [
+      "Esquizócitos e plaquetopenia mudam a urgência",
+      "Anemia hemolítica microangiopática com plaquetopenia, sem explicação melhor, exige considerar PTT entre outras microangiopatias. O quadro pode ter sinais neurológicos, renais ou outros, mas não é necessário esperar a apresentação clássica completa para agir."
+    ],
+    [
+      "Estime probabilidade e organize coleta sem atrasar tratamento",
+      "Quando possível, colha ADAMTS13 antes de troca plasmática ou produtos plasmáticos, mas, com alta suspeita, inicie manejo urgente coordenado com hematologia sem aguardar a confirmação. Escores como PLASMIC podem complementar a avaliação em contextos apropriados."
+    ],
+    [
+      "Diferencie outras causas em paralelo",
+      "Infecção, hipertensão grave, medicações e outras microangiopatias podem ter parte do mesmo padrão. A equipe integra contexto, resultados e evolução para ajustar tratamento. O resultado de ADAMTS13 é importante para confirmar a hipótese e orientar seguimento, não um motivo para atrasar assistência urgente."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Esquizócitos e plaquetopenia mudam a urgência",
+      "html": "<p>Anemia hemolítica microangiopática com plaquetopenia, sem explicação melhor, exige considerar PTT entre outras microangiopatias. O quadro pode ter sinais neurológicos, renais ou outros, mas não é necessário esperar a apresentação clássica completa para agir.</p>"
+    },
+    {
+      "title": "Estime probabilidade e organize coleta sem atrasar tratamento",
+      "html": "<p>Quando possível, colha ADAMTS13 antes de troca plasmática ou produtos plasmáticos, mas, com alta suspeita, inicie manejo urgente coordenado com hematologia sem aguardar a confirmação. Escores como PLASMIC podem complementar a avaliação em contextos apropriados.</p>"
+    },
+    {
+      "title": "Diferencie outras causas em paralelo",
+      "html": "<p>Infecção, hipertensão grave, medicações e outras microangiopatias podem ter parte do mesmo padrão. A equipe integra contexto, resultados e evolução para ajustar tratamento. O resultado de ADAMTS13 é importante para confirmar a hipótese e orientar seguimento, não um motivo para atrasar assistência urgente.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "ISTH — diretriz de diagnóstico da púrpura trombocitopênica trombótica",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8146131/"
+    },
+    {
+      "title": "ISTH — atualização focada de manejo em 2025",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40533296/"
+    }
+  ],
+  "case": {
+    "title": "Hemólise com esquizócitos e plaquetopenia",
+    "presentation": "Adulto tem trombocitopenia importante, hemólise e esquizócitos no esfregaço. A análise de ADAMTS13 não estará pronta no mesmo dia.",
+    "question": "Qual é a prioridade na suspeita alta de PTT?",
+    "options": [
+      "Aguardar resultados em ambulatório",
+      "Acionar hematologia urgentemente, colher amostra quando viável e não atrasar manejo",
+      "Exigir todos os sinais clássicos antes de investigar",
+      "Afastar PTT se não existir febre"
+    ],
+    "answer": 1,
+    "explanation": "Alta suspeita é uma urgência e não depende de esperar o resultado definitivo ou um conjunto completo de sintomas.",
+    "reference": {
+      "title": "ISTH — diretriz de diagnóstico da púrpura trombocitopênica trombótica",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8146131/"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "ptt-suspeita-clinica-e-adamts13:f001",
+      "question": "É necessário esperar a pêntade clássica completa para suspeitar de PTT?",
+      "answer": "Não. Plaquetopenia e hemólise microangiopática já exigem investigar uma causa potencialmente grave."
+    },
+    {
+      "id": "ptt-suspeita-clinica-e-adamts13:f002",
+      "question": "Quando colher ADAMTS13?",
+      "answer": "Antes de tratamento plasmático quando viável, sem atrasar cuidado urgente diante de alta suspeita."
+    }
+  ],
+  "questions": [
+    {
+      "id": "ptt-suspeita-clinica-e-adamts13:q001",
+      "stem": "Uma mulher de 37 anos apresenta anemia hemolítica, plaquetopenia importante, esquizócitos no esfregaço e confusão recente. A equipe considera PTT com alta probabilidade clínica. O serviço pode coletar amostra para ADAMTS13, mas o resultado não ficará pronto a tempo de orientar a decisão inicial. Não há causa alternativa estabelecida.\n\nQual é o plano mais apropriado?",
+      "options": [
+        "Esperar confirmar ADAMTS13 antes de contatar hematologia ou iniciar o manejo",
+        "Coletar amostra antes de terapia plasmática quando possível e coordenar manejo urgente sem esperar o resultado",
+        "Descartar PTT porque a pêntade clássica não foi registrada completa",
+        "Interpretar os esquizócitos isoladamente como prova definitiva e não avaliar diferenciais"
+      ],
+      "answer": 1,
+      "explanation": "A coleta adequada ajuda no diagnóstico, mas deve ocorrer paralelamente à avaliação e ao tratamento urgentes conforme a equipe especializada e o protocolo.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Uma mulher de 37 anos apresenta anemia hemolítica, plaquetopenia importante, esquizócitos no esfregaço e confusão recente. A equipe considera PTT com alta probabilidade clínica. O serviço pode coletar amostra para ADAMTS13, mas o resultado não ficará pronto a tempo de orientar a decisão inicial. Não há causa alternativa estabelecida.\n\nQual é o plano mais apropriado?",
+        "options": [
+          "Esperar confirmar ADAMTS13 antes de contatar hematologia ou iniciar o manejo",
+          "Coletar amostra antes de terapia plasmática quando possível e coordenar manejo urgente sem esperar o resultado",
+          "Descartar PTT porque a pêntade clássica não foi registrada completa",
+          "Interpretar os esquizócitos isoladamente como prova definitiva e não avaliar diferenciais"
+        ],
+        "answer": 1,
+        "why": [
+          "Quando a suspeita clínica é alta, esperar pelo resultado pode atrasar tratamento de uma microangiopatia ameaçadora e não é a estratégia recomendada.",
+          "A coleta adequada ajuda no diagnóstico, mas deve ocorrer paralelamente à avaliação e ao tratamento urgentes conforme a equipe especializada e o protocolo.",
+          "Muitas apresentações não reúnem todos os componentes clássicos e a combinação de hemólise microangiopática, plaquetopenia e sintomas neurológicos é preocupante.",
+          "Esquizócitos sustentam o padrão microangiopático, mas outras causas podem se parecer e a investigação etiológica continua necessária durante o manejo inicial."
+        ],
+        "key": "Não deixe a confirmação laboratorial atrasar uma resposta a PTT altamente suspeita.",
+        "ref": "ISTH — diretriz de diagnóstico da púrpura trombocitopênica trombótica",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8146131/",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Resumo e slide verificados não retornaram texto utilizável. O capítulo usa diretrizes oficiais e não atribui leitura à pasta.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": false,
+    "externalReview": [
+      {
+        "title": "ISTH — diretriz de diagnóstico da púrpura trombocitopênica trombótica",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8146131/",
+        "scope": "Reconhecimento de suspeita alta, coleta para ADAMTS13 antes de tratamento se viável e não adiar cuidado."
+      },
+      {
+        "title": "ISTH — atualização focada de manejo em 2025",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/40533296/",
+        "scope": "Contexto atualizado de manejo especializado da PTT adquirida e congênita."
+      }
+    ],
+    "sourceCoverage": []
+  }
+}
