@@ -1,5 +1,12 @@
 import susSp2024Data from './official-data/sussp-2024-instituicoes.json';
 
+export const sesGo2022Annex='https://agencia.go.gov.br/governo-abre-processo-seletivo-com-152-vagas-para-programa-de-residencia-medica/';
+export const sesGo2022Participants=[
+ 'Hospital Estadual de Aparecida de Goiânia Caio Louzada (HEAPA)','Centro Estadual de Reabilitação e Readaptação Dr. Henrique Santillo (CRER)','Hospital Estadual Dr. Alberto Rassi (HGG)',
+ 'Hospital Estadual de Doenças Tropicais Dr. Anuar Auad (HDT)','Hospital de Urgências de Goiás Dr. Valdemiro Cruz (HUGO)','Hospital Estadual de Urgências Governador Otávio Lage de Siqueira (HUGOL)',
+ 'Hospital Estadual Materno Infantil Dr. Jurandir do Nascimento (HMI)',
+] as const;
+
 export const susSp2024Participants:readonly string[]=susSp2024Data;
 export const susSp2024Annex='https://quadrix.org.br/uploads/861/concursos/1129/anexos/da342949129156fd63e0f06f5eb66895.pdf';
 export const amrigsAnnex = 'https://concursos-publicacoes.s3.amazonaws.com/1111/publico/Anexo_edital23.11.2026_6b0440df3bfd0.pdf';

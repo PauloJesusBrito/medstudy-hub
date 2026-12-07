@@ -2,7 +2,7 @@ import { describe, expect, test } from 'vitest';
 import { gradeOfficialSheet } from '../src/lib/official-sheet';
 import { findOfficialSheet, publicOfficialSheets } from '../src/lib/official-sheets-data';
 import { POST } from '../src/app/api/residencia/oficial/route';
-import { compareAmpSurgery, compareSusSpClinical, compareSusPeClinical, compareUepaOpening } from '../src/lib/residency-analysis';
+import { compareAmpSurgery, compareSesGoOpening, compareSusSpClinical, compareSusPeClinical, compareUepaOpening } from '../src/lib/residency-analysis';
 import { examsFor } from '../src/lib/residency';
 
 describe('folhas oficiais AMB/AMRIGS',()=>{
@@ -90,4 +90,17 @@ test('SUS-SP separa Quadrix de Vunesp e aplica as anulações oficiais',()=>{
  expect(keys[3][91]).toBe('C');
  expect(compareSusSpClinical()).toMatchObject({total:20,years:[2022,2023,2024,2025]});
  expect(compareSusSpClinical().topics[0]).toEqual(['Cardiologia, vascular e ressuscitação',7]);
+});
+
+test('Goiás separa duas seleções e retificações de acesso direto',()=>{
+ const ses=publicOfficialSheets('ses-go');
+ expect(ses.map(e=>e.edition)).toEqual(['2026','2025','2024','2023','2022']);
+ for(const s of ses)expect(s).toMatchObject({questions:100,alternatives:4,minutes:240,officialTime:true});
+ expect(ses.map(e=>findOfficialSheet(e.id)!.answers.flatMap((a,i)=>a===null?[i+1]:[]))).toEqual([[10,16,49,71,80],[5,14],[14,69,70],[53,90,97],[10,21,27,32,59,89]]);
+ const psu=publicOfficialSheets('psu-go');
+ expect(psu).toHaveLength(1);
+ expect(findOfficialSheet(psu[0].id)!.answers.flatMap((a,i)=>a===null?[i+1]:[])).toEqual([18,55,58,81,86,100]);
+ expect(examsFor('GO','','').map(e=>e.id)).toEqual(['psu-go','ses-go']);
+ expect(compareSesGoOpening()).toMatchObject({total:50,years:[2022,2023,2024,2025,2026]});
+ expect(compareSesGoOpening().topics[0]).toEqual(['Cirurgia digestiva, hepatobiliar e parede abdominal',17]);
 });

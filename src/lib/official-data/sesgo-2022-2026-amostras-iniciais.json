@@ -1,0 +1,212 @@
+[
+  {
+    "exam": "ses-go",
+    "year": 2022,
+    "label": "SES-GO 2022 · questões 1–10",
+    "scope": "Classificação editorial do tema principal das dez primeiras questões. Inclui temas de itens anulados; o recorte não representa a prova inteira.",
+    "source": "https://centrodeselecao.ufg.br/2022/coreme-ses/sistema/provas_gabaritos/provas/ACESSO_DIRETO.pdf",
+    "groups": [
+      [
+        "Cirurgia vascular e trombose",
+        [
+          1,
+          2
+        ]
+      ],
+      [
+        "Cirurgia digestiva, hepatobiliar e parede abdominal",
+        [
+          5,
+          7,
+          8,
+          9,
+          10
+        ]
+      ],
+      [
+        "Anestesia e avaliação perioperatória",
+        [
+          3
+        ]
+      ],
+      [
+        "Trauma, ortopedia e reanimação",
+        [
+          4
+        ]
+      ],
+      [
+        "Oncologia cirúrgica",
+        [
+          6
+        ]
+      ]
+    ]
+  },
+  {
+    "exam": "ses-go",
+    "year": 2023,
+    "label": "SES-GO 2023 · questões 1–10",
+    "scope": "Classificação editorial do tema principal das dez primeiras questões. Inclui temas de itens anulados; o recorte não representa a prova inteira.",
+    "source": "https://sistemas.institutoverbena.ufg.br/2022/ses-coreme/sistema/provas_gabaritos/prova/Areas%20basicas%20e%20especialidades%20de%20acesso%20direto%20R1.pdf",
+    "groups": [
+      [
+        "Cirurgia vascular e trombose",
+        [
+          1,
+          2
+        ]
+      ],
+      [
+        "Cirurgia digestiva, hepatobiliar e parede abdominal",
+        [
+          5,
+          6,
+          7
+        ]
+      ],
+      [
+        "Trauma, ortopedia e reanimação",
+        [
+          9,
+          10
+        ]
+      ],
+      [
+        "Oncologia cirúrgica",
+        [
+          8
+        ]
+      ],
+      [
+        "Nutrição perioperatória",
+        [
+          3,
+          4
+        ]
+      ]
+    ]
+  },
+  {
+    "exam": "ses-go",
+    "year": 2024,
+    "label": "SES-GO 2024 · questões 1–10",
+    "scope": "Classificação editorial do tema principal das dez primeiras questões. Inclui temas de itens anulados; o recorte não representa a prova inteira.",
+    "source": "https://sistemas.institutoverbena.ufg.br/2024/coreme-ses/sistema/provas_gabaritos/prova/CADERNO%20DE%20PROVA%20-%20COREME%20-%20Areas%20Basicas%20e%20Especialidades%20de%20Acesso%20Direto%20(R1)%202024.pdf",
+    "groups": [
+      [
+        "Cirurgia vascular e trombose",
+        [
+          1,
+          2
+        ]
+      ],
+      [
+        "Cirurgia digestiva, hepatobiliar e parede abdominal",
+        [
+          3,
+          4,
+          5,
+          8
+        ]
+      ],
+      [
+        "Trauma, ortopedia e reanimação",
+        [
+          6,
+          7,
+          9,
+          10
+        ]
+      ]
+    ]
+  },
+  {
+    "exam": "ses-go",
+    "year": 2025,
+    "label": "SES-GO 2025 · questões 1–10",
+    "scope": "Classificação editorial do tema principal das dez primeiras questões. Inclui temas de itens anulados; o recorte não representa a prova inteira.",
+    "source": "https://sistemas.institutoverbena.ufg.br/2025/coreme-ses/sistema/provas_gabaritos/prova/areas%20basicas%20e%20especialidades%20de%20acesso%20direto%20r1.pdf",
+    "groups": [
+      [
+        "Cirurgia vascular e trombose",
+        [
+          1,
+          2
+        ]
+      ],
+      [
+        "Cirurgia digestiva, hepatobiliar e parede abdominal",
+        [
+          5,
+          6,
+          8
+        ]
+      ],
+      [
+        "Anestesia e avaliação perioperatória",
+        [
+          7
+        ]
+      ],
+      [
+        "Trauma, ortopedia e reanimação",
+        [
+          3,
+          9,
+          10
+        ]
+      ],
+      [
+        "Oncologia cirúrgica",
+        [
+          4
+        ]
+      ]
+    ]
+  },
+  {
+    "exam": "ses-go",
+    "year": 2026,
+    "label": "SES-GO 2026 · questões 1–10 do Tipo A",
+    "scope": "Classificação editorial do tema principal das dez primeiras questões. Inclui temas de itens anulados; o recorte não representa a prova inteira.",
+    "source": "https://sistemas.institutoverbena.ufg.br/2026/coreme-ses/sistema/provas_gabaritos/provas/%C3%81REAS%20B%C3%81SICAS%20E%20ESPECIALIDADES%20DE%20ACESSO%20DIRETO%20(R1)%20TIPO%20A.pdf",
+    "groups": [
+      [
+        "Cirurgia vascular e trombose",
+        [
+          10
+        ]
+      ],
+      [
+        "Cirurgia digestiva, hepatobiliar e parede abdominal",
+        [
+          8,
+          9
+        ]
+      ],
+      [
+        "Anestesia e avaliação perioperatória",
+        [
+          1,
+          2,
+          3
+        ]
+      ],
+      [
+        "Trauma, ortopedia e reanimação",
+        [
+          7
+        ]
+      ],
+      [
+        "Cardiologia e arritmias",
+        [
+          4,
+          5,
+          6
+        ]
+      ]
+    ]
+  }
+]

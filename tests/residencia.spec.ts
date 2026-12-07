@@ -154,3 +154,14 @@ test('SUS-SP identifica ZIP, edital de recursos e separa organizadoras',async ({
  await page.getByRole('link',{name:'SUS-SP 2026 — Acesso Direto (Vunesp)',exact:true}).click();
  await expect(page.getByRole('link',{name:'Abrir caderno oficial'})).toHaveAttribute('href',/documento\.vunesp\.com\.br/);
 });
+
+test('Goiás não mistura SES-GO com PSU-GO e apresenta os respectivos cadernos',async({page})=>{
+ await page.goto('/residencia?uf=GO');
+ await expect(page.getByRole('link',{name:'PSU Goiás',exact:true})).toBeVisible();
+ await expect(page.getByRole('link',{name:'SES-GO — Residência Médica',exact:true})).toBeVisible();
+ await page.getByRole('link',{name:'SES-GO — Residência Médica',exact:true}).click();
+ await expect(page.getByText('Cirurgia digestiva, hepatobiliar e parede abdominal: 17/50',{exact:true})).toBeVisible();
+ await page.getByRole('link',{name:'Abrir cadernos e corrigir minhas respostas'}).click();
+ await expect(page.getByText('100 questões · Gabarito definitivo disponível')).toHaveCount(5);
+ await expect(page.getByRole('link',{name:'PSU-GO 2024 — Acesso Direto (Tipo 2)',exact:true})).toHaveCount(0);
+});

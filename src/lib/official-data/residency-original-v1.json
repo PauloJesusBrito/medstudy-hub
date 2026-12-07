@@ -328,5 +328,467 @@
         "url": "https://www.upenet.com.br/concursos/2026/26_RED_MED/provas-e-gab/PROVAS/GR%2001%20ACESSO.pdf"
       }
     ]
+  },
+  {
+    "id": "res-sus-sp-aorta-anti-impulso",
+    "area": "Clínica Médica",
+    "theme": "Síndrome aórtica aguda: controle do impulso",
+    "stem": "Em uma unidade com cirurgia cardiovascular, a tomografia de uma pessoa de 56 anos confirma dissecção limitada à aorta descendente. Não há malperfusão nem contraindicação a betabloqueador. Com dor já controlada, frequência cardíaca de 110 bpm e pressão de 190/105 mmHg, como começar o controle hemodinâmico?",
+    "options": [
+      "Vasodilatador isolado, antes de controlar a frequência.",
+      "Betabloqueador intravenoso primeiro; acrescentar vasodilatador se a pressão permanecer elevada.",
+      "Diurético intravenoso isolado, com meta definida apenas pela diurese.",
+      "Observar sem controle farmacológico enquanto aguarda avaliação especializada."
+    ],
+    "answer": 1,
+    "explanations": [
+      "Vasodilatação isolada pode provocar taquicardia reflexa e elevar o estresse na parede aórtica.",
+      "Controlar primeiro a frequência e a força de ejeção limita o impulso aórtico; pode-se acrescentar vasodilatador se necessário, preservando a perfusão orgânica.",
+      "Diurese não é o alvo do controle inicial da síndrome aórtica aguda.",
+      "A avaliação especializada e o controle hemodinâmico são concomitantes, não etapas mutuamente excludentes."
+    ],
+    "evidence": {
+      "title": "ACC/AHA Guideline for the Diagnosis and Management of Aortic Disease",
+      "url": "https://doi.org/10.1161/CIR.0000000000001106",
+      "year": 2022,
+      "section": "Seção 7.3.1: abordagem inicial da síndrome aórtica aguda"
+    },
+    "origins": [
+      {
+        "exam": "sus-sp",
+        "year": 2022,
+        "question": 1,
+        "url": "https://anexos.cdn.selecao.net.br/uploads/861/concursos/1216/anexos/56189dfe-908a-458c-92a5-a74f2ad3c359.zip"
+      }
+    ]
+  },
+  {
+    "id": "res-sus-sp-osteoporose-sequencia-anabolico",
+    "area": "Clínica Médica",
+    "theme": "Osteoporose grave: sequência após tratamento anabólico",
+    "stem": "Uma mulher de 67 anos, com duas fraturas vertebrais por fragilidade, conclui o curso planejado de teriparatida. Está assintomática e a densitometria melhorou. Não há contraindicação às opções antirreabsortivas. Qual decisão preserva melhor o ganho obtido?",
+    "options": [
+      "Manter apenas cálcio e vitamina D e reavaliar depois de cinco anos.",
+      "Trocar para calcitonina como primeira estratégia para manter os ganhos.",
+      "Fazer pausa obrigatória de dois anos antes de qualquer medicamento.",
+      "Iniciar tratamento antirreabsortivo após concluir a teriparatida."
+    ],
+    "answer": 3,
+    "explanations": [
+      "Cálcio e vitamina D são medidas de suporte e não substituem a estratégia de consolidação em alto risco.",
+      "Calcitonina fica reservada para situações em que alternativas mais eficazes não são apropriadas.",
+      "Não há pausa obrigatória após a teriparatida; sem tratamento subsequente, o ganho pode se perder.",
+      "A Endocrine Society recomenda terapia antirreabsortiva ao término da teriparatida ou abaloparatida para manter os ganhos de densidade óssea."
+    ],
+    "evidence": {
+      "title": "Endocrine Society – Pharmacological Management of Osteoporosis in Postmenopausal Women",
+      "url": "https://www.endocrine.org/clinical-practice-guidelines/osteoporosis-in-postmenopausal-women",
+      "year": 2020,
+      "section": "Recomendações 4.2 e 7.1: sequência após teriparatida e papel da calcitonina"
+    },
+    "origins": [
+      {
+        "exam": "sus-sp",
+        "year": 2023,
+        "question": 65,
+        "url": "https://anexos.cdn.selecao.net.br/uploads/861/concursos/1182/anexos/763b2f49-1479-49b8-bd9a-e420ff0edb6c.zip"
+      }
+    ]
+  },
+  {
+    "id": "res-sus-sp-tpsv-vagal-adenosina",
+    "area": "Clínica Médica",
+    "theme": "Taquicardia regular de QRS estreito",
+    "stem": "Em um pronto atendimento monitorado, uma pessoa de 39 anos tem palpitação de início súbito. O traçado registra taquicardia regular de QRS estreito a 184 bpm. Está alerta, normotensa, sem dor isquêmica ou sinais de insuficiência cardíaca; manobras vagais bem executadas não interromperam o ritmo. Não há asma grave, pré-excitação conhecida nem contraindicação relevante. Qual é a próxima intervenção?",
+    "options": [
+      "Administrar adenosina intravenosa em bolus rápido, sob monitorização.",
+      "Administrar adenosina lentamente em infusão contínua.",
+      "Aplicar choque não sincronizado como primeiro passo por causa da frequência.",
+      "Prescrever anticoagulação isolada e encaminhar para seguimento sem tratar a taquicardia."
+    ],
+    "answer": 0,
+    "explanations": [
+      "A adenosina em bolus, sob monitorização, é a próxima opção para essa taquicardia regular estreita, estável, persistente após manobras vagais.",
+      "A ação é muito breve, razão para uso em bolus rápido, e não em infusão lenta.",
+      "Na deterioração hemodinâmica atribuída à taquicardia, a estratégia elétrica é cardioversão sincronizada, não choque não sincronizado de rotina nesse caso.",
+      "Anticoagulação não termina essa taquicardia e não deve substituir a avaliação aguda."
+    ],
+    "evidence": {
+      "title": "ESC Guidelines for the Management of Patients with Supraventricular Tachycardia",
+      "url": "https://doi.org/10.1093/eurheartj/ehz467",
+      "year": 2019,
+      "section": "Seção 10.1.1.2, manejo agudo da taquicardia de QRS estreito estável"
+    },
+    "origins": [
+      {
+        "exam": "sus-sp",
+        "year": 2024,
+        "question": 2,
+        "url": "https://anexos.cdn.selecao.net.br/uploads/861/concursos/1129/anexos/3444ba86-2502-4a44-9815-32f6bc025917.zip"
+      }
+    ]
+  },
+  {
+    "id": "res-sus-sp-pbe-recorrencia",
+    "area": "Clínica Médica",
+    "theme": "Profilaxia secundária da peritonite bacteriana espontânea",
+    "stem": "Um homem de 59 anos com cirrose e ascite recebe alta após completar o tratamento do primeiro episódio de peritonite bacteriana espontânea. A infecção resolveu, não houve perfuração e permanece ascite. Que decisão abordar na alta para reduzir recorrência?",
+    "options": [
+      "Evitar profilaxia porque o primeiro episódio já foi tratado.",
+      "Instituir novo curso terapêutico intravenoso toda semana, independentemente de sintomas.",
+      "Planejar profilaxia antibiótica secundária, com regime definido pela equipe conforme tolerância, resistência local e acompanhamento.",
+      "Realizar paracentese programada como substituta de profilaxia antibiótica."
+    ],
+    "answer": 2,
+    "explanations": [
+      "Após um episódio, o risco de recorrência é alto, mesmo com resolução clínica.",
+      "Profilaxia secundária segue regimes próprios, e não repetição semanal de cursos de tratamento intravenoso.",
+      "AASLD aborda prevenção secundária após o primeiro episódio; escolha do agente deve considerar fatores individuais e resistência.",
+      "Paracentese pode ser útil no manejo da ascite, mas não substitui a prevenção secundária."
+    ],
+    "evidence": {
+      "title": "AASLD – Diagnosis, Evaluation, and Management of Ascites, Spontaneous Bacterial Peritonitis and Hepatorenal Syndrome",
+      "url": "https://doi.org/10.1002/hep.31884",
+      "year": 2021,
+      "section": "Seção Secondary prophylaxis: manejo depois de episódio prévio de PBE"
+    },
+    "origins": [
+      {
+        "exam": "sus-sp",
+        "year": 2025,
+        "question": 5,
+        "url": "https://anexos.cdn.selecao.net.br/uploads/861/concursos/1090/anexos/2211ef2f-1c3c-49f8-89f6-17c526818c8c.zip"
+      }
+    ]
+  },
+  {
+    "id": "res-sus-sp-hii-varfarina-reversao",
+    "area": "Clínica Médica",
+    "theme": "Hemorragia intracerebral associada à varfarina",
+    "stem": "Um homem de 74 anos em uso de varfarina tem hemiparesia súbita; a tomografia mostra hemorragia intracerebral espontânea e o INR é 3,6. A varfarina foi suspensa. O hospital tem concentrado de complexo protrombínico de quatro fatores. Qual intervenção acelera a reversão e reduz o risco de rebote do INR?",
+    "options": [
+      "Vitamina K oral isolada.",
+      "Plasma fresco congelado como primeira escolha, mesmo com o concentrado disponível.",
+      "Transfusão de plaquetas isolada para corrigir o INR.",
+      "Concentrado de complexo protrombínico de quatro fatores associado a vitamina K intravenosa."
+    ],
+    "answer": 3,
+    "explanations": [
+      "A vitamina K sozinha não repõe fatores com a rapidez necessária nesse sangramento crítico.",
+      "Para hemorragia intracerebral com INR elevado por antagonista da vitamina K, a diretriz prefere concentrado de quatro fatores ao plasma, quando disponível.",
+      "Plaquetas não repõem os fatores dependentes da vitamina K responsáveis pela elevação do INR.",
+      "O concentrado promove reversão rápida, e a vitamina K intravenosa permite síntese sustentada de fatores, reduzindo o rebote do INR."
+    ],
+    "evidence": {
+      "title": "AHA/ASA Guideline for the Management of Patients With Spontaneous Intracerebral Hemorrhage",
+      "url": "https://doi.org/10.1161/STR.0000000000000407",
+      "year": 2022,
+      "section": "Seção 5.2.1: reversão de anticoagulação por antagonistas da vitamina K"
+    },
+    "origins": [
+      {
+        "exam": "sus-sp",
+        "year": 2026,
+        "question": 1,
+        "url": "https://documento.vunesp.com.br/documento/stream/NzUyNTQ2Mw=="
+      }
+    ]
+  },
+  {
+    "id": "res-uepa-vpp-mudanca-populacao",
+    "area": "Medicina Preventiva e APS",
+    "theme": "Efeito da prevalência na interpretação de um teste",
+    "stem": "Um teste de triagem validado numa clínica especializada passa a ser usado em uma população assintomática em que a condição procurada é bem menos frequente. Para este exercício, admita que a sensibilidade e a especificidade permaneçam idênticas nos dois grupos. Como interpretar os resultados positivos na população de menor prevalência?",
+    "options": [
+      "A probabilidade de confirmação entre os positivos aumenta, pois a população tem menos pessoas doentes.",
+      "A proporção de verdadeiros positivos entre os positivos não muda se a especificidade for mantida.",
+      "A proporção de positivos que não têm a condição aumenta, mesmo com especificidade inalterada.",
+      "A taxa de falsos positivos entre todas as pessoas sem a condição aumenta, embora a especificidade seja a mesma."
+    ],
+    "answer": 2,
+    "explanations": [
+      "Menor probabilidade pré-teste reduz, sob as premissas propostas, a probabilidade de confirmação após um resultado positivo.",
+      "O valor preditivo positivo depende da prevalência além da sensibilidade e da especificidade.",
+      "Uma fração constante de falsos positivos entre mais pessoas sem a condição pesa mais no conjunto dos testes positivos.",
+      "Entre as pessoas sem a condição, a taxa de falso positivo é um menos a especificidade; ela não se altera neste exercício."
+    ],
+    "evidence": {
+      "title": "FDA – Statistical Guidance on Reporting Results from Studies Evaluating Diagnostic Tests",
+      "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/statistical-guidance-reporting-results-studies-evaluating-diagnostic-tests-guidance-industry-and-fda",
+      "year": 2007,
+      "section": "Glossário e tabelas diagnósticas 2×2: especificidade e valor preditivo positivo"
+    },
+    "origins": [
+      {
+        "exam": "uepa",
+        "year": 2022,
+        "question": 1,
+        "url": "https://daa.uepa.br/wp-content/uploads/2021/10/Boletim_-Quest_Grupo-A-Acesso-direto-PSURM_-2022.pdf"
+      }
+    ]
+  },
+  {
+    "id": "res-uepa-rotavirus-resgate-oportunidade",
+    "area": "Pediatria",
+    "theme": "Recuperação do esquema de vacina contra rotavírus",
+    "stem": "Uma criança de 9 meses retorna à UBS após interromper a puericultura e nunca recebeu vacina contra rotavírus. Não há antecedente de invaginação intestinal nem imunodeficiência grave. Pelo calendário vigente do Ministério da Saúde, qual conduta é adequada em relação a essa vacina?",
+    "options": [
+      "Considerar que perdeu definitivamente a idade para receber a primeira dose.",
+      "Aplicar as duas doses nesta consulta para compensar o atraso.",
+      "Ofertar a primeira dose hoje e programar a segunda com intervalo de 60 dias, respeitando o limite etário.",
+      "Aguardar completar 12 meses para aplicar a primeira dose."
+    ],
+    "answer": 2,
+    "explanations": [
+      "A janela vigente para a primeira dose é mais ampla que a adotada anteriormente: vai até 11 meses e 29 dias.",
+      "As doses não são administradas juntas; é necessário respeitar o intervalo do calendário.",
+      "Aos 9 meses a criança ainda está na janela da primeira dose. A segunda pode ser programada com intervalo de 60 dias, respeitando o limite de 23 meses e 29 dias.",
+      "Ao completar 12 meses, ela já terá ultrapassado o limite da primeira dose."
+    ],
+    "evidence": {
+      "title": "Ministério da Saúde – Calendário Nacional de Vacinação da Criança",
+      "url": "https://www.gov.br/saude/pt-br/vacinacao/calendario",
+      "year": 2026,
+      "section": "Criança: vacina rotavírus humano, janelas de resgate e intervalo entre as doses"
+    },
+    "origins": [
+      {
+        "exam": "uepa",
+        "year": 2024,
+        "question": 7,
+        "url": "https://daa.uepa.br/wp-content/uploads/2023/11/Grupo-A-Acesso-Direto2024.pdf"
+      }
+    ]
+  },
+  {
+    "id": "res-uepa-coord-rede",
+    "area": "Medicina Preventiva e APS",
+    "theme": "Atenção primária e coordenação após encaminhamento",
+    "stem": "Uma UBS encaminha uma paciente com insuficiência cardíaca para cardiologia. Depois da consulta especializada, a equipe recebe recomendações de ajuste terapêutico e conhece barreiras de acesso aos medicamentos. Qual organização melhor expressa a coordenação do cuidado pela atenção básica?",
+    "options": [
+      "Transferir integralmente o seguimento à cardiologia e encerrar o vínculo com a UBS.",
+      "Integrar a orientação especializada ao plano da UBS, reconciliar medicamentos e definir seguimento compartilhado.",
+      "Pedir que a paciente memorize as orientações, sem comunicação entre os serviços.",
+      "Restringir os próximos atendimentos na UBS apenas a manifestações agudas."
+    ],
+    "answer": 1,
+    "explanations": [
+      "Encaminhamento não extingue a responsabilidade da equipe de referência por continuidade.",
+      "A UBS coordena o cuidado, integra informações da rede e mantém seguimento longitudinal em articulação com a especialidade.",
+      "A comunicação entre pontos da rede não deve depender apenas da memória da pessoa atendida.",
+      "A atenção básica mantém cuidado continuado e preventivo, não se limita a queixas agudas."
+    ],
+    "evidence": {
+      "title": "Ministério da Saúde – Política Nacional de Atenção Básica",
+      "url": "https://bvsms.saude.gov.br/bvs/saudelegis/gm/2017/prt2436_22_09_2017.html",
+      "year": 2017,
+      "section": "Art. 2º, §1º, e Anexo: a atenção básica como coordenadora do cuidado na RAS"
+    },
+    "origins": [
+      {
+        "exam": "uepa",
+        "year": 2026,
+        "question": 8,
+        "url": "https://prosel.uepa.br/wp-content/uploads/Grupo-A-Acesso-Direto2026.pdf"
+      }
+    ]
+  },
+  {
+    "id": "res-amp-apendicite-rm-gestante",
+    "area": "Cirurgia",
+    "theme": "Imagem complementar na suspeita de apendicite na gestação",
+    "stem": "Uma gestante de 20 semanas está estável, mas tem dor progressiva em fossa ilíaca direita, febre e avaliação cirúrgica com suspeita de apendicite. O ultrassom inicial foi inconclusivo porque não visualizou o apêndice. Há acesso imediato a todos os métodos de imagem. Qual exame complementar é preferível?",
+    "options": [
+      "Ressonância magnética de abdome e pelve sem contraste intravenoso.",
+      "Ressonância magnética apenas se for possível injetar gadolínio.",
+      "Radiografia simples de abdome para excluir apendicite.",
+      "Tomografia eletiva com contraste como escolha preferencial mesmo havendo ressonância disponível de imediato."
+    ],
+    "answer": 0,
+    "explanations": [
+      "A ressonância sem contraste é apropriada para esclarecer a suspeita em gestantes e evita radiação ionizante.",
+      "Gadolínio não é necessário como condição para realizar ressonância nessa indicação.",
+      "Radiografia simples não exclui apendicite.",
+      "Tomografia pode ser necessária em circunstâncias específicas, mas não é a melhor próxima escolha quando a ressonância está prontamente disponível."
+    ],
+    "evidence": {
+      "title": "ACR Appropriateness Criteria – Right Lower Quadrant Pain",
+      "url": "https://acsearch.acr.org/docs/69357/narrative/",
+      "year": 2022,
+      "section": "Variante 3: suspeita de apendicite na gestação"
+    },
+    "origins": [
+      {
+        "exam": "amp",
+        "year": 2025,
+        "question": 72,
+        "url": "https://cms.amp.org.br/arquivos/bibliotecaarquivos/prova-geral_1762130132.pdf"
+      }
+    ]
+  },
+  {
+    "id": "res-amp-aaa-criterio-eletivo",
+    "area": "Cirurgia",
+    "theme": "Aneurisma de aorta abdominal: reparo eletivo",
+    "stem": "Durante vigilância de um aneurisma infrarrenal, o ultrassom de um homem de 71 anos mede 5,8 cm no diâmetro anteroposterior máximo, de borda interna a borda interna. Está sem dor e tem condição clínica para avaliação eletiva. Segundo o NICE NG156, o que discutir?",
+    "options": [
+      "Controle clínico isolado até ultrapassar 7 cm, se continuar assintomático.",
+      "Reparo emergencial imediato porque o diâmetro, sozinho, demonstra ruptura.",
+      "Encerrar a vigilância porque o aneurisma não causa sintomas.",
+      "Encaminhar à cirurgia vascular para discutir reparo eletivo e seus riscos e benefícios."
+    ],
+    "answer": 3,
+    "explanations": [
+      "O limiar usado pela recomendação para considerar reparo já foi atingido; esperar obrigatoriamente 7 cm não corresponde à diretriz.",
+      "O diâmetro permite discutir reparo, mas não representa, isoladamente, ruptura.",
+      "A ausência de sintomas não elimina o risco nem justifica alta da vigilância.",
+      "O NICE recomenda considerar reparo de aneurisma assintomático a partir de 5,5 cm na técnica ultrassonográfica especificada, após avaliar benefícios e riscos individuais."
+    ],
+    "evidence": {
+      "title": "NICE NG156 – Abdominal Aortic Aneurysm: Diagnosis and Management",
+      "url": "https://www.nice.org.uk/guidance/ng156/chapter/Recommendations#repairing-unruptured-aneurysms",
+      "year": 2020,
+      "section": "Recomendações 1.5.1–1.5.2: critérios e decisão compartilhada para reparo"
+    },
+    "origins": [
+      {
+        "exam": "amp",
+        "year": 2026,
+        "question": 62,
+        "url": "https://cms.amp.org.br/arquivos/bibliotecaarquivos/prova-geral_1793579147.pdf"
+      }
+    ]
+  },
+  {
+    "id": "res-enare-pbc-resposta-12-meses",
+    "area": "Clínica Médica",
+    "theme": "Colangite biliar primária: avaliação da resposta",
+    "stem": "Uma pessoa com colangite biliar primária iniciou ácido ursodesoxicólico há seis semanas e está aderente. A intensidade do prurido caiu, mas a equipe quer programar o marco para avaliar formalmente a resposta bioquímica e decidir se é necessária uma terapia de segunda linha. Segundo a AASLD, quando essa avaliação deve ser feita?",
+    "options": [
+      "Doze meses após o início do tratamento, usando marcadores hepáticos de resposta.",
+      "Na consulta de hoje, usando apenas a melhora do prurido.",
+      "Ao final da primeira semana, usando apenas sorologia antimitocôndria.",
+      "Somente cinco anos após o tratamento, independentemente da evolução clínica."
+    ],
+    "answer": 0,
+    "explanations": [
+      "A orientação AASLD usa 12 meses para avaliar a resposta bioquímica ao ácido ursodesoxicólico e julgar a necessidade de intensificação. Isso não impede seguimento laboratorial anterior.",
+      "Melhora do prurido não é substituto da resposta bioquímica.",
+      "O anticorpo antimitocôndria é útil no diagnóstico, mas não é o marcador principal para medir resposta ao esquema.",
+      "Esperar cinco anos pode atrasar o reconhecimento de resposta insuficiente; o marco recomendado é 12 meses."
+    ],
+    "evidence": {
+      "title": "AASLD Practice Guidance – Primary Biliary Cholangitis",
+      "url": "https://www.aasld.org/sites/default/files/2022-04/PracticeGuidelines-PBC-November2018_1.pdf#page=10",
+      "year": 2018,
+      "section": "Guidance Statement 7: avaliação bioquímica após 12 meses de ácido ursodesoxicólico"
+    },
+    "origins": [
+      {
+        "exam": "enare",
+        "year": 2024,
+        "question": 3,
+        "url": "https://mapa-vagas-enare-ebserh.conhecimento.fgv.br/provas-gabaritos/medica/acesso-direto/ACESSO%20DIRETO%20%28ADACEDIRT02%29%20-%20Tipo%202.pdf"
+      }
+    ]
+  },
+  {
+    "id": "res-enare-eoe-amostragem",
+    "area": "Clínica Médica",
+    "theme": "Esofagite eosinofílica: estratégia de biópsia",
+    "stem": "Uma pessoa de 32 anos tem episódios recorrentes de impactação alimentar. Na endoscopia eletiva para investigar esofagite eosinofílica, há sulcos discretos em alguns segmentos do esôfago. Considerando que a infiltração pode ser irregular, qual amostragem é mais adequada?",
+    "options": [
+      "Uma única biópsia distal, mesmo havendo áreas suspeitas em outros níveis.",
+      "Biópsias somente gástricas para confirmar inflamação de origem alérgica.",
+      "Pelo menos seis biópsias esofágicas distribuídas em dois níveis, priorizando áreas alteradas quando presentes.",
+      "Nenhuma biópsia se o endoscopista não encontrar uma estenose fixa."
+    ],
+    "answer": 2,
+    "explanations": [
+      "A distribuição irregular aumenta a chance de perda diagnóstica com amostra única.",
+      "A investigação histológica da doença exige amostras esofágicas.",
+      "A ACG recomenda pelo menos seis biópsias de dois níveis esofágicos para avaliação histológica.",
+      "A presença de estenose não é requisito para diagnóstico nem para colher biópsias diante da suspeita."
+    ],
+    "evidence": {
+      "title": "ACG Clinical Guideline: Diagnosis and Management of Eosinophilic Esophagitis",
+      "url": "https://doi.org/10.14309/ajg.0000000000003194",
+      "year": 2025,
+      "section": "Diagnóstico: amostragem de pelo menos seis biópsias em dois níveis"
+    },
+    "origins": [
+      {
+        "exam": "enare",
+        "year": 2024,
+        "question": 13,
+        "url": "https://mapa-vagas-enare-ebserh.conhecimento.fgv.br/provas-gabaritos/medica/acesso-direto/ACESSO%20DIRETO%20%28ADACEDIRT02%29%20-%20Tipo%202.pdf"
+      }
+    ]
+  },
+  {
+    "id": "res-enare-ectopica-cirurgia-primeira-linha",
+    "area": "Ginecologia e Obstetrícia",
+    "theme": "Gravidez ectópica: indicação de abordagem cirúrgica",
+    "stem": "Uma mulher de 30 anos tem gestação tubária confirmada, sem atividade cardíaca embrionária. A lesão mede 28 mm, mas há dor importante apesar de analgesia. Está hemodinamicamente estável e pode retornar para seguimento. Pelo NICE, qual é a primeira linha?",
+    "options": [
+      "Observação, porque não há batimentos embrionários.",
+      "Metotrexato, porque a massa é inferior a 35 mm, independentemente da intensidade da dor.",
+      "Repetir ultrassom em um mês e deixar o manejo para depois.",
+      "Oferecer abordagem cirúrgica, pois a dor importante é critério mesmo com massa menor que 35 mm."
+    ],
+    "answer": 3,
+    "explanations": [
+      "A ausência de batimentos não basta para manejo expectante quando existe dor significativa.",
+      "O tamanho não substitui os outros critérios; a ausência de dor significativa é condição para oferecer metotrexato nas situações habituais.",
+      "Aguardar um mês posterga tratamento de um diagnóstico já estabelecido e sintomático.",
+      "O NICE inclui dor significativa entre os motivos para oferecer cirurgia de primeira linha na gravidez ectópica tubária."
+    ],
+    "evidence": {
+      "title": "NICE NG126 – Ectopic Pregnancy and Miscarriage: Diagnosis and Initial Management",
+      "url": "https://www.nice.org.uk/guidance/ng126/chapter/management-of-tubal-ectopic-pregnancy",
+      "year": 2019,
+      "section": "Recomendações 1.6.8–1.6.9: metotrexato e cirurgia"
+    },
+    "origins": [
+      {
+        "exam": "enare",
+        "year": 2024,
+        "question": 32,
+        "url": "https://mapa-vagas-enare-ebserh.conhecimento.fgv.br/provas-gabaritos/medica/acesso-direto/ACESSO%20DIRETO%20%28ADACEDIRT02%29%20-%20Tipo%202.pdf"
+      }
+    ]
+  },
+  {
+    "id": "res-amp-hernia-mulher-reparo",
+    "area": "Cirurgia",
+    "theme": "Hérnia da virilha em mulher não gestante",
+    "stem": "Uma mulher de 64 anos, não gestante, tem hérnia da virilha direita redutível, confirmada durante avaliação cirúrgica. Refere pouco desconforto e não tem sinais de encarceramento. Qual é a melhor orientação, considerando as particularidades da hérnia da virilha em mulheres?",
+    "options": [
+      "Manter observação sem encaminhamento, usando o mesmo critério empregado para homens minimamente sintomáticos.",
+      "Discutir reparo eletivo oportuno com a equipe, considerando abordagem que também avalie o canal femoral quando houver experiência.",
+      "Indicar laparotomia de emergência, pois toda hérnia redutível numa mulher já está estrangulada.",
+      "Prescrever cinta como tratamento definitivo, dispensando reavaliação especializada."
+    ],
+    "answer": 1,
+    "explanations": [
+      "A estratégia de vigilância para alguns homens não deve ser aplicada automaticamente às mulheres; há maior chance de hérnia femoral e de complicações.",
+      "HerniaSurge recomenda considerar abordagem laparoendoscópica com experiência disponível para evitar deixar de reconhecer uma hérnia femoral e orientar o reparo oportuno.",
+      "Sem sinais de encarceramento ou estrangulamento, o reparo pode ser organizado eletivamente.",
+      "Cinta não corrige o defeito nem substitui avaliação especializada com discussão do risco."
+    ],
+    "evidence": {
+      "title": "HerniaSurge Group – International Guidelines for Groin Hernia Management",
+      "url": "https://doi.org/10.1007/s10029-017-1668-x",
+      "year": 2018,
+      "section": "Capítulos de indicação e de hérnia em mulheres: risco femoral e reparo em tempo oportuno"
+    },
+    "origins": [
+      {
+        "exam": "amp",
+        "year": 2026,
+        "question": 70,
+        "url": "https://cms.amp.org.br/arquivos/bibliotecaarquivos/prova-geral_1793579147.pdf"
+      }
+    ]
   }
 ]
