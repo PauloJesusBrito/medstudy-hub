@@ -12,7 +12,7 @@ describe('folhas oficiais AMB/AMRIGS',()=>{
    expect(exam).not.toHaveProperty('answers');
    expect(exam.questions).toBe(100);
    const key=findOfficialSheet(exam.id)!.answers;
-   expect(key.filter(x=>x!==null).every(x=>['A','B','C','D'].includes(x))).toBe(true);
+   expect(key.every(x=>x===null||(typeof x==='string'&&['A','B','C','D'].includes(x)))).toBe(true);
    expect(key.flatMap((x,i)=>x===null?[i+1]:[])).toEqual(answerVoids[index]);
   }
  });
