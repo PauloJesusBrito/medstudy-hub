@@ -2221,5 +2221,104 @@
         "url": "https://www.comvest.unicamp.br/residenciamedica/provas/dAD1.pdf"
       }
     ]
+  },
+  {
+    "id": "res-hcfmrp-isquemia-heparina",
+    "area": "Cirurgia",
+    "theme": "Anticoagulação na isquemia aguda de membro",
+    "stem": "A equipe vascular confirma isquemia aguda de membro inferior. O paciente não tem sangramento ativo, antecedente de trombocitopenia induzida por heparina ou outra contraindicação à anticoagulação. Enquanto a reperfusão urgente é organizada, qual conduta reduz a progressão do trombo?",
+    "options": [
+      "Iniciar heparina não fracionada sistêmica.",
+      "Aguardar a reperfusão para iniciar qualquer antitrombótico.",
+      "Usar antiagregante isolado em vez de anticoagulação.",
+      "Usar apenas dose profilática de anticoagulante."
+    ],
+    "answer": 0,
+    "explanations": [
+      "Na isquemia aguda de membro, recomenda-se anticoagulação sistêmica com heparina não fracionada ao diagnóstico, se não houver contraindicação.",
+      "A heparina é iniciada enquanto a reperfusão é organizada, sem atrasá-la.",
+      "Antiagregante isolado não substitui a anticoagulação sistêmica nessa situação.",
+      "Dose profilática não equivale à anticoagulação terapêutica indicada."
+    ],
+    "evidence": {
+      "title": "ACC/AHA · Guideline for Lower Extremity Peripheral Artery Disease",
+      "url": "https://www.jacc.org/doi/full/10.1016/j.jacc.2024.02.013",
+      "year": 2024,
+      "section": "Isquemia aguda de membro: anticoagulação sistêmica"
+    },
+    "origins": [
+      {
+        "exam": "hcfmrp",
+        "year": 2026,
+        "question": 2,
+        "url": "https://extranet.hcrp.usp.br/novorh/arquivos/3234/E32342011202518298.pdf"
+      }
+    ]
+  },
+  {
+    "id": "res-hcfmrp-ferro-intolerancia",
+    "area": "Ginecologia e Obstetrícia",
+    "theme": "Ferro na gestação: intolerância ao tratamento oral",
+    "stem": "Em consulta de pré-natal às 29 semanas, uma gestante está estável. A deficiência de ferro foi confirmada e há anemia. Ela vomita repetidamente após tomar o ferro prescrito e não consegue completar o tratamento oral. Qual opção é adequada após reavaliação?",
+    "options": [
+      "Adiar a reposição até o puerpério.",
+      "Trocar por ácido fólico isolado.",
+      "Considerar ferro parenteral.",
+      "Indicar concentrado de hemácias apenas por não tolerar o ferro oral."
+    ],
+    "answer": 2,
+    "explanations": [
+      "A intolerância justifica avaliar outra via, não adiar o tratamento.",
+      "Ácido fólico não repõe ferro.",
+      "Após o primeiro trimestre, intolerância ao ferro oral é uma indicação reconhecida para considerar ferro parenteral.",
+      "Intolerância oral isolada em paciente estável não é indicação de transfusão."
+    ],
+    "evidence": {
+      "title": "FIGO · Good practice recommendations on anemia in pregnancy",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12640178/",
+      "year": 2025,
+      "section": "Indicações de ferro parenteral após o primeiro trimestre"
+    },
+    "origins": [
+      {
+        "exam": "hcfmrp",
+        "year": 2027,
+        "question": 1,
+        "url": "https://extranet.hcrp.usp.br/novorh/arquivos/3650/E3650701820261120130009.pdf"
+      }
+    ]
+  },
+  {
+    "id": "res-hcfmrp-amniotomia-apresentacao-alta",
+    "area": "Ginecologia e Obstetrícia",
+    "theme": "Prevenção de prolapso de cordão",
+    "stem": "Na admissão para o parto, a bolsa está íntegra e a apresentação cefálica ainda está alta e móvel. A equipe avalia fazer amniotomia de rotina. Qual medida reduz o risco de prolapso de cordão?",
+    "options": [
+      "Fazer amniotomia de rotina assim que a bolsa for identificada.",
+      "Evitar amniotomia enquanto a apresentação está alta e móvel, salvo necessidade específica com condições para resposta imediata.",
+      "Fazer amniotomia após analgesia, pois a analgesia reduz esse risco.",
+      "Indicar amniotomia de rotina sempre que a apresentação for cefálica, independentemente da altura."
+    ],
+    "answer": 1,
+    "explanations": [
+      "A ruptura artificial da bolsa com apresentação alta e móvel pode facilitar a descida do cordão.",
+      "A diretriz aconselha evitar esse procedimento sempre que possível com apresentação alta ou móvel.",
+      "A analgesia não resolve a falta de aplicação da apresentação ao colo.",
+      "Apresentação cefálica por si só não elimina o risco quando a cabeça está alta e móvel."
+    ],
+    "evidence": {
+      "title": "RCOG · Umbilical Cord Prolapse, Green-top Guideline No. 50",
+      "url": "https://www.rcog.org.uk/media/3wykswng/gtg-50-umbilicalcordprolapse-2014.pdf#page=2",
+      "year": 2014,
+      "section": "Prevenção: ruptura artificial com apresentação alta ou móvel"
+    },
+    "origins": [
+      {
+        "exam": "hcfmrp",
+        "year": 2027,
+        "question": 5,
+        "url": "https://extranet.hcrp.usp.br/novorh/arquivos/3650/E3650701820261120130009.pdf"
+      }
+    ]
   }
 ]
