@@ -1,3 +1,5 @@
+import { amrigsParticipants } from './residency-participants';
+
 export const regions = [
  ['AC','Acre'],['AL','Alagoas'],['AP','Amapá'],['AM','Amazonas'],['BA','Bahia'],['CE','Ceará'],['DF','Distrito Federal'],['ES','Espírito Santo'],['GO','Goiás'],['MA','Maranhão'],['MT','Mato Grosso'],['MS','Mato Grosso do Sul'],['MG','Minas Gerais'],['PA','Pará'],['PB','Paraíba'],['PR','Paraná'],['PE','Pernambuco'],['PI','Piauí'],['RJ','Rio de Janeiro'],['RN','Rio Grande do Norte'],['RS','Rio Grande do Sul'],['RO','Rondônia'],['RR','Roraima'],['SC','Santa Catarina'],['SP','São Paulo'],['SE','Sergipe'],['TO','Tocantins'],
 ] as const;
@@ -31,6 +33,10 @@ export const exams = [
     type:'unificado', format:'Seleção regional unificada, com publicações por modalidade',
     source:'https://prosel.uepa.br/rm2027/', papers:null,
     model:null, coverage:'Base oficial cadastrada. Perfil editorial da prova ainda não calibrado.', seconds:180 },
+  { id:'amrigs', uf:'RS', name:'Prova AMB/AMRIGS', group:'Processo compartilhado por instituições de seis estados', board:'AMB / AMRIGS / Fundatec', edition:'2026',
+    type:'unificado', format:'Acesso direto · 100 questões das cinco grandes áreas, quatro alternativas nos cadernos de 2022 a 2025.',
+    source:'https://www.amrigs.org.br/prova/', papers:'https://www.amrigs.org.br/prova-edic-anter/',
+    model:null, coverage:'Correção oficial disponível para 2022–2025. O gabarito de 2026 disponível na conferência era preliminar; por isso a edição não tem correção habilitada.', seconds:180 },
 ] as const;
 
 export type ResidencyExam = (typeof exams)[number];
@@ -38,7 +44,7 @@ export type ModeledExam = Extract<ResidencyExam,{model: string}>;
 export function isModeled(e: ResidencyExam): e is ModeledExam { return e.model !== null; }
 
 export function examsFor(uf: string, type: string, board: string) {
-  return exams.filter(e => (!uf || uf===e.uf) && (!type || type===e.type) && (!board || board===e.board));
+  return exams.filter(e => (!uf || uf===e.uf || (e.id==='amrigs' && amrigsParticipants.some(([state])=>state===uf))) && (!type || type===e.type) && (!board || board===e.board));
 }
 
 type BankItem = { id: string; area: string; format?: string; };

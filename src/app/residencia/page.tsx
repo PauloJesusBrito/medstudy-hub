@@ -1,3 +1,4 @@
+import { amrigsAnnex, amrigsParticipants } from '@/lib/residency-participants';
 import { residencySamples, historicalNotes } from '@/lib/residency-analysis';
 import { residencyArchive, archiveLabels } from '@/lib/residency-archive';
 import { normalize } from '@/lib/areas';
@@ -17,7 +18,7 @@ export default async function ResidencyPage({searchParams}:{searchParams:Params}
   const q = await searchParams;
   const uf = queryValue(q.uf), type = queryValue(q.tipo), board = queryValue(q.banca);
   const term=queryValue(q.busca).trim().slice(0,150), year=queryValue(q.ano);
-  const filtered = examsFor(uf,type,board).filter(e=> normalize([e.name,e.group,e.board].join(" ")).includes(normalize(term)) && (!year || residencyArchive.some(r=>r.exam===e.id && String(r.year)===year)));
+  const filtered = examsFor(uf,type,board).filter(e=> normalize([e.name,e.group,e.board,...(e.id==='amrigs' ? amrigsParticipants.filter(([u])=>!uf||uf===u).map(([,i])=>i) : [])].join(" ")).includes(normalize(term)) && (!year || residencyArchive.some(r=>r.exam===e.id && String(r.year)===year)));
   const selected = filtered.find(e=>e.id===queryValue(q.selecao));
   const archives = residencyArchive.filter(r=>filtered.some(e=>e.id===r.exam) && (!selected||selected.id===r.exam) && (!year||String(r.year)===year));
   const mode = queryValue(q.modo);
@@ -39,9 +40,9 @@ export default async function ResidencyPage({searchParams}:{searchParams:Params}
     <p className="result-count" role="status">{filtered.length} {filtered.length===1 ? "seleção cadastrada" : "seleções cadastradas"}</p>
     {!filtered.length && <p>Nenhuma seleção cadastrada para esses filtros. <a href="/residencia">Ver todas</a>.</p>}
     {!!filtered.length && <ul className="area-grid">{filtered.map(e=><li key={e.id} className="area-card">
-      <small>{stateName(e.uf)} · Edição {e.edition}</small>
+      <small>{e.id==='amrigs' ? (uf ? stateName(uf) : 'Multiestadual') : stateName(e.uf)} · Edição {e.edition}</small>
       <h2><a href={path({selecao:e.id})+'#modelo'} aria-current={selected?.id===e.id?'page':undefined}>{e.name}</a></h2>
-      <p>{e.group} · {e.board}</p><span>{e.model ? 'Treino disponível' : 'Consulta ao edital'}</span>
+      <p>{e.group} · {e.board}</p><span>{e.model ? 'Treino disponível' : e.id==='amrigs' ? 'Caderno e correção oficial' : 'Consulta ao edital'}</span>
     </li>)}</ul>}
     <details className="area-section" open={!!selected || !!year}>
       <summary><strong>Editais, provas e gabaritos oficiais ({archives.length} registros)</strong></summary>
@@ -55,7 +56,14 @@ export default async function ResidencyPage({searchParams}:{searchParams:Params}
       <h2>Modelo: {selected.name}</h2><p>{selected.format}</p><p>{selected.coverage}</p>
       <p><a href={selected.source} target="_blank" rel="noopener noreferrer">Fonte oficial da edição</a>{selected.papers && <> · <a href={selected.papers} target="_blank" rel="noopener noreferrer">Publicações de provas e gabaritos</a></>}</p>
       {historicalNotes[selected.id] && <p>{historicalNotes[selected.id]}</p>}
-      {selected.id==='enare' && <p><a href="https://enare2026.conhecimento.fgv.br/instituicoes/medica-acesso-direto/" target="_blank" rel="noopener noreferrer">Instituições participantes — Anexo I oficial</a></p>}
+      {selected.id==='amrigs' && <>
+        <p><a className="button" href="/residencia/oficial">Abrir cadernos e corrigir minhas respostas</a></p>
+        <h3>Instituições com acesso direto (amostra verificada, 2026)</h3>
+        <p>Esses programas aparecem no Anexo VI de primeira oportunidade. Não são provas diferentes, nem confirmação de participação nas edições anteriores.</p>
+        <ul className="file-list">{amrigsParticipants.filter(([u])=>!uf||uf===u).map(([u,i])=><li key={u+i}>{u} · {i}</li>)}</ul>
+        <p><a href={amrigsAnnex} target="_blank" rel="noopener noreferrer">Consultar lista completa no anexo oficial</a></p>
+      </>}
+      {selected.id==='enare'  && <p><a href="https://enare2026.conhecimento.fgv.br/instituicoes/medica-acesso-direto/" target="_blank" rel="noopener noreferrer">Instituições participantes — Anexo I oficial</a></p>}
       {residencySamples.filter(a=>a.exam===selected.id && (!year || String(a.year)===year)).map(a=>{
         const n=a.groups.reduce((sum,[,items])=>sum+items.length,0);
         return <section className="area-section" key={a.label}>
