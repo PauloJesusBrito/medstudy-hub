@@ -3,7 +3,7 @@
 import { useEffect, useState } from 'react';
 import { gradeOfficialSheet, type OfficialMark, type OfficialLetter } from '@/lib/official-sheet';
 
-type Exam = {id:string; title:string; paper:string; answerSource:string; alternatives:4|5; questions:number; minutes:number; officialTime:boolean};
+type Exam = {id:string; title:string; paper:string; answerSource:string; alternatives:4|5; questions:number; minutes:number; officialTime:boolean; rectification?:string|null};
 type Result=ReturnType<typeof gradeOfficialSheet>;
 type Stored={marks:OfficialMark[]; starts:number; submitted?:Result;};
 const letters=['A','B','C','D','E'] as const;
@@ -67,7 +67,7 @@ export function OfficialSheetView({exam}:{exam:Exam}) {
         <h3>Resultado da folha</h3>
         <p>{saved.submitted.hits} corretas · {saved.submitted.wrong} erradas · {saved.submitted.blank} em branco · {saved.submitted.annulled} anuladas</p>
         <p>{saved.submitted.rate === null ? 'Sem percentual calculável.' : `${saved.submitted.rate}% de acerto nas ${saved.submitted.valid} questões válidas.`}</p>
-        <p><a href={exam.answerSource} target="_blank" rel="noreferrer">Gabarito definitivo oficial</a></p>
+        <p><a href={exam.answerSource} target="_blank" rel="noreferrer">Gabarito definitivo oficial</a>{exam.rectification && <> · <a href={exam.rectification} target="_blank" rel="noreferrer">Retificação posterior aplicada à correção</a></>}</p>
         <label>Filtrar resultado <select value={filter} onChange={e=>setFilter(e.target.value)}><option value="">Todos</option><option value="correta">Corretas</option><option value="errada">Erradas</option><option value="em-branco">Em branco</option><option value="anulada">Anuladas</option></select></label>
         <ul className="file-list">{saved.submitted.rows.filter(row=>!filter||row.verdict===filter).map(row=><li key={row.number}>
           <strong>{row.number}. {row.verdict.replaceAll('-',' ')}</strong><span>Sua resposta: {row.selected ?? '—'} · Gabarito: {officialAnswer(row.answer)}</span>

@@ -13,6 +13,8 @@ import fuvest2023 from './official-data/fuvest-2023-a1-gabarito-verificado.json'
 import fuvest2024 from './official-data/fuvest-2024-a1-gabarito-verificado.json';
 import fuvest2025 from './official-data/fuvest-2025-ad1-gabarito-verificado.json';
 
+import enare2024 from './official-data/enare-2024-tipo2-gabarito-verificado.json';
+
 const amrigs = [year2025, year2024, year2023, year2022].map((edition) => ({
   ...edition,
   alternatives: 4 as const,
@@ -36,10 +38,19 @@ const fmusp = [fuvest2025, fuvest2024, fuvest2023, fuvest2022].map(edition=>({
   officialTime: true,
   answers: edition.answers as OfficialKeyEntry[],
 }));
-const editions = [...amrigs, ...amp, ...fmusp];
+const enare = [{
+ ...enare2024,
+ alternatives:5 as const,
+ questions:enare2024.answers.length,
+ officialTime:true,
+ answers:enare2024.answers as OfficialKeyEntry[],
+}];
+const editions = [...amrigs, ...amp, ...fmusp, ...enare];
 export function findOfficialSheet(id: string) { return editions.find(e => e.id === id); }
-function toPublic({id,title,paper,answerSource,alternatives,questions,minutes,edition,exam,officialTime}:typeof editions[number]) {
-  return {id,title,paper,answerSource,alternatives,questions,minutes,edition,exam,officialTime};
+function toPublic(entry:typeof editions[number]) {
+  const {id,title,paper,answerSource,alternatives,questions,minutes,edition,exam,officialTime}=entry;
+  return {id,title,paper,answerSource,alternatives,questions,minutes,edition,exam,officialTime,
+   rectification:'rectification' in entry && typeof entry.rectification==='string' ? entry.rectification:null};
 }
 export function publicOfficialSheets(exam?:string){ return editions.filter(e=>!exam||exam===e.exam).map(toPublic); }
 export function publicOfficialSheet(id:string) {
