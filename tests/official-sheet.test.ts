@@ -2,7 +2,7 @@ import { describe, expect, test } from 'vitest';
 import { gradeOfficialSheet } from '../src/lib/official-sheet';
 import { findOfficialSheet, publicOfficialSheets } from '../src/lib/official-sheets-data';
 import { POST } from '../src/app/api/residencia/oficial/route';
-import { compareAmpSurgery } from '../src/lib/residency-analysis';
+import { compareAmpSurgery, compareUepaOpening } from '../src/lib/residency-analysis';
 import { examsFor } from '../src/lib/residency';
 
 describe('folhas oficiais AMB/AMRIGS',()=>{
@@ -58,4 +58,12 @@ describe('folhas oficiais AMB/AMRIGS',()=>{
   expect(result.status).toBe(200);
   expect(await result.json()).toMatchObject({hits:1,wrong:0,blank:96,annulled:3,valid:97});
  });
+});
+test('UEPA: cinco edições válidas de acesso direto e retificação 2026',()=>{
+ const exams=publicOfficialSheets('uepa');
+ expect(exams.map(x=>x.edition)).toEqual(['2026','2025','2024','2023','2022']);
+ for(const p of exams) expect(p).toMatchObject({minutes:240,alternatives:5,questions:100});
+ expect(findOfficialSheet('uepa-2026-grupo-a')?.answers[72]).toBe('D');
+ expect(compareUepaOpening().topics[0]).toEqual(['SUS, políticas e organização da atenção primária',15]);
+ expect(compareUepaOpening().total).toBe(50);
 });
