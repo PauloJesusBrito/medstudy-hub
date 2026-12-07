@@ -2,7 +2,7 @@ import { describe, expect, test } from 'vitest';
 import { gradeOfficialSheet } from '../src/lib/official-sheet';
 import { findOfficialSheet, publicOfficialSheets } from '../src/lib/official-sheets-data';
 import { POST } from '../src/app/api/residencia/oficial/route';
-import { compareAmpSurgery, compareHcpaOpening, compareHmtjSurgery, compareSesGoOpening, compareSusSpClinical, compareSusPeClinical, compareUepaOpening, residencySamples } from '../src/lib/residency-analysis';
+import { compareAmpSurgery, compareUnicampShortOpening, compareHcpaOpening, compareHmtjSurgery, compareSesGoOpening, compareSusSpClinical, compareSusPeClinical, compareUepaOpening, residencySamples } from '../src/lib/residency-analysis';
 import { examsFor } from '../src/lib/residency';
 
 describe('folhas oficiais AMB/AMRIGS',()=>{
@@ -166,4 +166,12 @@ test('HCPA liga cada caderno regular ao definitivo e separa o recorte histórico
  const changed=findOfficialSheet('hcpa-2024-acesso-direto-regular')!.answers;
  expect([changed[20],changed[39]]).toEqual(['A','A']);
  expect(compareHcpaOpening()).toMatchObject({total:25,years:[2023,2024,2025,2026,2027]});
+});
+
+test('Unicamp corrige apenas os cadernos W de múltipla escolha',()=>{
+ const sheets=publicOfficialSheets('unicamp');
+ expect(sheets.map(s=>s.edition)).toEqual(['2023','2022']);
+ for(const sheet of sheets)expect(sheet).toMatchObject({questions:80,minutes:240,officialTime:true,alternatives:4});
+ expect(sheets.map(s=>findOfficialSheet(s.id)!.answers.flatMap((a,i)=>a===null?[i+1]:[]))).toEqual([[27],[27,63]]);
+ expect(compareUnicampShortOpening()).toMatchObject({total:20,years:[2024,2025,2026,2027]});
 });

@@ -1,0 +1,102 @@
+[
+  {
+    "year": 2027,
+    "turn": "Manhã",
+    "format": "Respostas curtas",
+    "questions": 50,
+    "minutes": 240,
+    "paper": "https://www.comvest.unicamp.br/residenciamedica/provas/dAD1.pdf",
+    "key": "https://www.comvest.unicamp.br/residenciamedica/resp_esperadas/resp_ad1.pdf",
+    "note": "Espelho ampliado após recursos em 27/11/2026."
+  },
+  {
+    "year": 2027,
+    "turn": "Tarde",
+    "format": "Respostas curtas",
+    "questions": 50,
+    "minutes": 240,
+    "paper": "https://www.comvest.unicamp.br/residenciamedica/provas/dAD2.pdf",
+    "key": "https://www.comvest.unicamp.br/residenciamedica/resp_esperadas/resp_ad2.pdf",
+    "note": "Espelho ampliado após recursos em 27/11/2026."
+  },
+  {
+    "year": 2026,
+    "turn": "Manhã",
+    "format": "Respostas curtas",
+    "questions": 50,
+    "minutes": 240,
+    "paper": "https://www.comvest.unicamp.br/residenciamedica2026/provas/dAD1.pdf",
+    "key": "https://www.comvest.unicamp.br/residenciamedica2026/resp_esperadas/resp_ad1.pdf",
+    "note": "Espelho retificado em 01/12/2025."
+  },
+  {
+    "year": 2026,
+    "turn": "Tarde",
+    "format": "Respostas curtas",
+    "questions": 50,
+    "minutes": 240,
+    "paper": "https://www.comvest.unicamp.br/residenciamedica2026/provas/dAD2.pdf",
+    "key": "https://www.comvest.unicamp.br/residenciamedica2026/resp_esperadas/resp_ad2.pdf",
+    "note": "Espelho retificado em 01/12/2025."
+  },
+  {
+    "year": 2025,
+    "turn": "Manhã",
+    "format": "Respostas curtas",
+    "questions": 50,
+    "minutes": 240,
+    "paper": "https://www.comvest.unicamp.br/residenciamedica2025/provas/dAD1.pdf",
+    "key": "https://www.comvest.unicamp.br/residenciamedica2025/resp_esperadas/resp_ad1.pdf",
+    "note": "Espelho da Comvest com ampliações de respostas; o da tarde inclui a ampliação da questão 61."
+  },
+  {
+    "year": 2025,
+    "turn": "Tarde",
+    "format": "Respostas curtas",
+    "questions": 50,
+    "minutes": 240,
+    "paper": "https://www.comvest.unicamp.br/residenciamedica2025/provas/dAD2.pdf",
+    "key": "https://www.comvest.unicamp.br/residenciamedica2025/resp_esperadas/resp_ad2.pdf",
+    "note": "Espelho da Comvest com ampliações de respostas; o da tarde inclui a ampliação da questão 61."
+  },
+  {
+    "year": 2024,
+    "turn": "Manhã",
+    "format": "Respostas curtas",
+    "questions": 60,
+    "minutes": 240,
+    "paper": "https://www.comvest.unicamp.br/residenciamedica2024/provas/dAD1.pdf",
+    "key": "https://www.comvest.unicamp.br/residenciamedica2024/resp_esperadas/resp_ad1.pdf",
+    "note": "Espelho publicado no acervo da banca."
+  },
+  {
+    "year": 2024,
+    "turn": "Tarde",
+    "format": "Respostas curtas",
+    "questions": 60,
+    "minutes": 240,
+    "paper": "https://www.comvest.unicamp.br/residenciamedica2024/provas/dAD2.pdf",
+    "key": "https://www.comvest.unicamp.br/residenciamedica2024/resp_esperadas/resp_ad2.pdf",
+    "note": "Espelho publicado no acervo da banca."
+  },
+  {
+    "year": 2023,
+    "turn": "Tarde",
+    "format": "Dissertativa",
+    "questions": 60,
+    "minutes": 240,
+    "paper": "https://www.comvest.unicamp.br/residenciamedica2023/provas/dAD.pdf",
+    "key": "https://www.comvest.unicamp.br/residenciamedica2023/resp_esperadas/resp_ad.pdf",
+    "note": "Espelho retificado em 02/01/2023."
+  },
+  {
+    "year": 2022,
+    "turn": "Tarde",
+    "format": "Dissertativa",
+    "questions": 60,
+    "minutes": 240,
+    "paper": "https://www.comvest.unicamp.br/residenciamedica2022/provas/dAD.pdf",
+    "key": "https://www.comvest.unicamp.br/residenciamedica2022/resp_esperadas/resp_ad.pdf",
+    "note": "Espelho retificado em 03/01/2022."
+  }
+]
