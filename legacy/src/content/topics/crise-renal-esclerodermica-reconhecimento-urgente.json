@@ -1,0 +1,138 @@
+{
+  "schemaVersion": 1,
+  "id": "crise-renal-esclerodermica-reconhecimento-urgente",
+  "legacyIndex": null,
+  "area": "Clínica Médica",
+  "specialty": "Reumatologia e nefrologia",
+  "title": "Crise renal esclerodérmica: hipertensão nova com lesão renal aguda",
+  "subtitle": "Reconheça a mudança em relação ao basal e priorize avaliação urgente",
+  "summary": [
+    [
+      "Compare pressão e creatinina com o basal",
+      "Em pessoa com esclerose sistêmica, hipertensão de início recente ou aumento da pressão associado a lesão renal aguda exige suspeitar de crise renal. Cefaleia, alterações visuais, dispneia ou outros sinais de lesão de órgão-alvo podem acompanhar, mas não precisam aparecer todos."
+    ],
+    [
+      "Amplie o diagnóstico diferencial sem adiar cuidado",
+      "Avalie síndrome hipertensiva, medicações, outras causas de injúria renal e sinais de microangiopatia quando indicados. Um valor de pressão isolado não resume a evolução. Exposição a glicocorticoides é informação importante para revisar com a equipe e não justifica aumentar a dose por conta própria."
+    ],
+    [
+      "O tratamento da crise é decisão urgente da equipe",
+      "A EULAR recomenda inibidor da ECA imediatamente após o diagnóstico da crise, com acompanhamento especializado de pressão e função renal. Isso não equivale a usar a mesma indicação para toda pessoa com esclerose sistêmica e requer confirmação e monitorização no contexto clínico."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Compare pressão e creatinina com o basal",
+      "html": "<p>Em pessoa com esclerose sistêmica, hipertensão de início recente ou aumento da pressão associado a lesão renal aguda exige suspeitar de crise renal. Cefaleia, alterações visuais, dispneia ou outros sinais de lesão de órgão-alvo podem acompanhar, mas não precisam aparecer todos.</p>"
+    },
+    {
+      "title": "Amplie o diagnóstico diferencial sem adiar cuidado",
+      "html": "<p>Avalie síndrome hipertensiva, medicações, outras causas de injúria renal e sinais de microangiopatia quando indicados. Um valor de pressão isolado não resume a evolução. Exposição a glicocorticoides é informação importante para revisar com a equipe e não justifica aumentar a dose por conta própria.</p>"
+    },
+    {
+      "title": "O tratamento da crise é decisão urgente da equipe",
+      "html": "<p>A EULAR recomenda inibidor da ECA imediatamente após o diagnóstico da crise, com acompanhamento especializado de pressão e função renal. Isso não equivale a usar a mesma indicação para toda pessoa com esclerose sistêmica e requer confirmação e monitorização no contexto clínico.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "EULAR — recomendações para esclerose sistêmica, atualização 2023",
+      "url": "https://ard.bmj.com/content/early/2024/10/17/ard-2024-226430"
+    },
+    {
+      "title": "Doenças Inflamatórias do Tecido Conjuntivo I",
+      "url": "https://drive.google.com/file/d/11GaV6oW2pCaddPlkw6Mk3-AOeU3Zbl1E/view"
+    }
+  ],
+  "case": {
+    "title": "Pressão muito acima do habitual e creatinina em ascensão",
+    "presentation": "Pessoa com esclerose sistêmica apresenta pressão nova elevada e piora aguda da função renal.",
+    "question": "Qual é a prioridade?",
+    "options": [
+      "Avaliar crise renal esclerodérmica com urgência",
+      "Esperar várias semanas para confirmar hipertensão crônica",
+      "Aumentar corticoide empiricamente sem examinar",
+      "Presumir que toda creatinina elevada vem de desidratação"
+    ],
+    "answer": 0,
+    "explanation": "A combinação em pessoa com esclerose sistêmica exige avaliação imediata de complicação renal e diagnóstico diferencial.",
+    "reference": {
+      "title": "EULAR — recomendações para esclerose sistêmica, atualização 2023",
+      "url": "https://ard.bmj.com/content/early/2024/10/17/ard-2024-226430"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "crise-renal-esclerodermica-reconhecimento-urgente:f001",
+      "question": "O que diferencia a suspeita de crise de uma pressão isolada fora do alvo?",
+      "answer": "A elevação nova em relação ao basal, a alteração renal e os sinais de lesão de órgão-alvo pesam em conjunto."
+    },
+    {
+      "id": "crise-renal-esclerodermica-reconhecimento-urgente:f002",
+      "question": "Qual classe a EULAR recomenda após diagnóstico confirmado?",
+      "answer": "Inibidor da ECA, com manejo especializado e monitorização."
+    }
+  ],
+  "questions": [
+    {
+      "id": "crise-renal-esclerodermica-reconhecimento-urgente:q001",
+      "stem": "Uma mulher com esclerose sistêmica, pressão em geral normal, apresenta cefaleia nova e elevação importante da pressão arterial. A creatinina aumentou rapidamente em comparação com o último exame. Ela usa glicocorticoide sob acompanhamento. A equipe discute se deve aguardar exames ambulatoriais antes de considerá-la uma complicação da doença.\n\nQual plano é mais apropriado?",
+      "options": [
+        "Suspeitar de crise renal esclerodérmica e providenciar avaliação urgente",
+        "Aguardar para documentar hipertensão em várias consultas de rotina",
+        "Aumentar glicocorticoide por presunção de atividade e não avaliar a função renal",
+        "Atribuir a lesão renal apenas a desidratação sem verificar outros achados"
+      ],
+      "answer": 0,
+      "explanation": "Hipertensão nova e lesão renal em pessoa com esclerose sistêmica são sinais de alerta que exigem avaliação rápida de crise e diferenciais.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Uma mulher com esclerose sistêmica, pressão em geral normal, apresenta cefaleia nova e elevação importante da pressão arterial. A creatinina aumentou rapidamente em comparação com o último exame. Ela usa glicocorticoide sob acompanhamento. A equipe discute se deve aguardar exames ambulatoriais antes de considerá-la uma complicação da doença.\n\nQual plano é mais apropriado?",
+        "options": [
+          "Suspeitar de crise renal esclerodérmica e providenciar avaliação urgente",
+          "Aguardar para documentar hipertensão em várias consultas de rotina",
+          "Aumentar glicocorticoide por presunção de atividade e não avaliar a função renal",
+          "Atribuir a lesão renal apenas a desidratação sem verificar outros achados"
+        ],
+        "answer": 0,
+        "why": [
+          "Hipertensão nova e lesão renal em pessoa com esclerose sistêmica são sinais de alerta que exigem avaliação rápida de crise e diferenciais.",
+          "A associação com piora aguda da função renal não deve esperar confirmação de hipertensão crônica em consultas posteriores para ser avaliada.",
+          "Rever exposição a medicamentos é importante, mas aumentar corticoide não é tratamento empírico seguro para essa suspeita e pode atrasar a avaliação indicada.",
+          "Há várias causas de lesão renal aguda. Presumir desidratação sem integrar pressão, sedimento e contexto de esclerose pode perder uma complicação grave."
+        ],
+        "key": "Em esclerose sistêmica, pressão nova e creatinina subindo pedem resposta urgente.",
+        "ref": "EULAR — recomendações para esclerose sistêmica, atualização 2023",
+        "url": "https://ard.bmj.com/content/early/2024/10/17/ard-2024-226430",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese própria com leitura textual dirigida do acervo e confronto com referências oficiais. Nenhum enunciado ou imagem do acervo foi importado.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "EULAR — recomendações para esclerose sistêmica, atualização 2023",
+        "url": "https://ard.bmj.com/content/early/2024/10/17/ard-2024-226430",
+        "scope": "Reconhecimento da crise renal esclerodérmica e papel do inibidor da ECA após diagnóstico."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Doenças Inflamatórias do Tecido Conjuntivo I",
+        "url": "https://drive.google.com/file/d/11GaV6oW2pCaddPlkw6Mk3-AOeU3Zbl1E/view",
+        "scope": "Leitura dirigida do bloco sobre crise renal na esclerose sistêmica, apresentação e fatores associados; tratamento conferido na EULAR. Arquivo no grupo “Doenças inflamatórias do tecido conjuntivo I” da coleção “Reumatologia”; não equivale à leitura integral da pasta.",
+        "driveFileId": "11GaV6oW2pCaddPlkw6Mk3-AOeU3Zbl1E",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}

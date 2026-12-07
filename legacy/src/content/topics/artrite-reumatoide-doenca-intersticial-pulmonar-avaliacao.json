@@ -1,0 +1,147 @@
+{
+  "schemaVersion": 1,
+  "id": "artrite-reumatoide-doenca-intersticial-pulmonar-avaliacao",
+  "legacyIndex": null,
+  "area": "Clínica Médica",
+  "specialty": "Reumatologia e pneumologia",
+  "title": "Artrite reumatoide e doença pulmonar intersticial: quando investigar",
+  "subtitle": "Tosse seca, dispneia, função pulmonar e tomografia de alta resolução",
+  "summary": [
+    [
+      "Não atribua dispneia automaticamente à atividade articular",
+      "Tosse seca persistente, falta de ar ao esforço, crepitações e dessaturação merecem avaliação. Infecção, insuficiência cardíaca, alterações por medicamentos e outras doenças pulmonares também entram no diferencial."
+    ],
+    [
+      "Use exames complementares orientados pela probabilidade",
+      "Em pessoa de risco ou com sintomas compatíveis, provas de função pulmonar e tomografia de alta resolução podem esclarecer extensão e padrão. Radiografia simples sem alterações não exclui doença intersticial. A indicação não é igual para toda pessoa assintomática com artrite reumatoide."
+    ],
+    [
+      "Integre reumatologia e pneumologia no seguimento",
+      "A decisão considera quadro clínico, medicamentos, padrão de imagem e trajetória funcional. Dispneia abrupta, hipoxemia nova ou deterioração exigem avaliação urgente de causas agudas; não presuma progressão de fibrose sem investigação."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Não atribua dispneia automaticamente à atividade articular",
+      "html": "<p>Tosse seca persistente, falta de ar ao esforço, crepitações e dessaturação merecem avaliação. Infecção, insuficiência cardíaca, alterações por medicamentos e outras doenças pulmonares também entram no diferencial.</p>"
+    },
+    {
+      "title": "Use exames complementares orientados pela probabilidade",
+      "html": "<p>Em pessoa de risco ou com sintomas compatíveis, provas de função pulmonar e tomografia de alta resolução podem esclarecer extensão e padrão. Radiografia simples sem alterações não exclui doença intersticial. A indicação não é igual para toda pessoa assintomática com artrite reumatoide.</p>"
+    },
+    {
+      "title": "Integre reumatologia e pneumologia no seguimento",
+      "html": "<p>A decisão considera quadro clínico, medicamentos, padrão de imagem e trajetória funcional. Dispneia abrupta, hipoxemia nova ou deterioração exigem avaliação urgente de causas agudas; não presuma progressão de fibrose sem investigação.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "ACR/CHEST — rastreamento e monitorização de doença intersticial em doenças reumáticas",
+      "url": "https://doi.org/10.1002/art.42860"
+    },
+    {
+      "title": "ERS/EULAR — doença intersticial associada a doença do tecido conjuntivo",
+      "url": "https://doi.org/10.1183/13993003.02533-2024"
+    },
+    {
+      "title": "Material de Artrite Reumatoide, manifestações extra-articulares",
+      "url": "https://drive.google.com/file/d/1A6HzxvrwGFq-FGpLeRlohxmtMI_jdq40/view"
+    }
+  ],
+  "case": {
+    "title": "Sintomas respiratórios progridem entre consultas",
+    "presentation": "Pessoa com artrite reumatoide desenvolve tosse seca persistente, dispneia aos esforços e crepitações basais.",
+    "question": "Qual é a melhor estratégia geral?",
+    "options": [
+      "Considerar doença pulmonar intersticial e investigar em conjunto com outros diagnósticos",
+      "Atribuir aos remédios sem avaliação",
+      "Ignorar os sintomas enquanto não houver artrite ativa",
+      "Afastar alteração intersticial por radiografia isolada"
+    ],
+    "answer": 0,
+    "explanation": "Sintomas respiratórios nesse contexto justificam investigação clínica e funcional ou de imagem, sem suposição etiológica prematura.",
+    "reference": {
+      "title": "ACR/CHEST — rastreamento e monitorização de doença intersticial em doenças reumáticas",
+      "url": "https://doi.org/10.1002/art.42860"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "artrite-reumatoide-doenca-intersticial-pulmonar-avaliacao:f001",
+      "question": "Radiografia simples normal exclui doença intersticial na artrite reumatoide?",
+      "answer": "Não. A avaliação pode exigir tomografia de alta resolução e provas funcionais conforme o caso."
+    },
+    {
+      "id": "artrite-reumatoide-doenca-intersticial-pulmonar-avaliacao:f002",
+      "question": "Toda pessoa com artrite reumatoide precisa da mesma estratégia de rastreamento?",
+      "answer": "Não. Risco, sintomas e contexto de cada pessoa orientam a seleção."
+    }
+  ],
+  "questions": [
+    {
+      "id": "artrite-reumatoide-doenca-intersticial-pulmonar-avaliacao:q001",
+      "stem": "Uma mulher com artrite reumatoide relata tosse seca e falta de ar ao subir escadas, que aumentaram ao longo de meses. Ao exame tem crepitações basais. A radiografia inicial não mostrou alterações conclusivas, e a equipe discute se isso basta para atribuir o quadro a descondicionamento sem investigar outras causas.\n\nQual plano é mais adequado?",
+      "options": [
+        "Avaliar a hipótese de acometimento intersticial com provas funcionais e imagem dirigida, considerando outras causas",
+        "Encerrar investigação porque radiografia sem alteração exclui fibrose",
+        "Concluir toxicidade de qualquer medicamento apenas pela cronologia",
+        "Aguardar piora da artrite para reavaliar a queixa respiratória"
+      ],
+      "answer": 0,
+      "explanation": "O contexto reumatológico e a evolução respiratória justificam investigação direcionada, e função pulmonar e tomografia ajudam a avaliar uma hipótese não excluída.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Uma mulher com artrite reumatoide relata tosse seca e falta de ar ao subir escadas, que aumentaram ao longo de meses. Ao exame tem crepitações basais. A radiografia inicial não mostrou alterações conclusivas, e a equipe discute se isso basta para atribuir o quadro a descondicionamento sem investigar outras causas.\n\nQual plano é mais adequado?",
+        "options": [
+          "Avaliar a hipótese de acometimento intersticial com provas funcionais e imagem dirigida, considerando outras causas",
+          "Encerrar investigação porque radiografia sem alteração exclui fibrose",
+          "Concluir toxicidade de qualquer medicamento apenas pela cronologia",
+          "Aguardar piora da artrite para reavaliar a queixa respiratória"
+        ],
+        "answer": 0,
+        "why": [
+          "O contexto reumatológico e a evolução respiratória justificam investigação direcionada, e função pulmonar e tomografia ajudam a avaliar uma hipótese não excluída.",
+          "A radiografia simples tem limitações e pode não mostrar doença intersticial inicial, de modo que resultado inconclusivo não garante ausência de alteração.",
+          "Toxicidade medicamentosa é uma possibilidade, não um diagnóstico automático. História, imagem, função e investigação de causas concorrentes orientam a interpretação.",
+          "A atividade do pulmão não depende de piora articular simultânea e a dispneia progressiva já merece avaliação como problema próprio e relevante."
+        ],
+        "key": "Tosse e dispneia persistentes na artrite reumatoide merecem avaliação pulmonar dirigida.",
+        "ref": "ACR/CHEST — rastreamento e monitorização de doença intersticial em doenças reumáticas",
+        "url": "https://doi.org/10.1002/art.42860",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese própria com leitura textual dirigida do acervo e confronto com referências oficiais. Nenhum enunciado ou imagem do acervo foi importado.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "ACR/CHEST — rastreamento e monitorização de doença intersticial em doenças reumáticas",
+        "url": "https://doi.org/10.1002/art.42860",
+        "scope": "Seleção para investigação, valor das provas funcionais e da tomografia de alta resolução."
+      },
+      {
+        "title": "ERS/EULAR — doença intersticial associada a doença do tecido conjuntivo",
+        "url": "https://doi.org/10.1183/13993003.02533-2024",
+        "scope": "Avaliação de risco e investigação multidisciplinar de acometimento intersticial associado à autoimunidade."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Material de Artrite Reumatoide, manifestações extra-articulares",
+        "url": "https://drive.google.com/file/d/1A6HzxvrwGFq-FGpLeRlohxmtMI_jdq40/view",
+        "scope": "Leitura dirigida da seção que relaciona artrite reumatoide a manifestações pulmonares, incluindo doença intersticial. Exames e limites conferidos nas diretrizes. Arquivo no grupo “1. Artrite Reumatoide” da coleção “Reumatologia”; não equivale à leitura integral da pasta.",
+        "driveFileId": "1A6HzxvrwGFq-FGpLeRlohxmtMI_jdq40",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}

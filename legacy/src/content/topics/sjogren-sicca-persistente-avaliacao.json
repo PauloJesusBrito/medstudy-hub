@@ -1,0 +1,138 @@
+{
+  "schemaVersion": 1,
+  "id": "sjogren-sicca-persistente-avaliacao",
+  "legacyIndex": null,
+  "area": "Clínica Médica",
+  "specialty": "Reumatologia",
+  "title": "Doença de Sjögren: como investigar secura persistente",
+  "subtitle": "Olhos e boca secos, fatores alternativos e confirmação objetiva",
+  "summary": [
+    [
+      "Pergunte pela persistência e pelo impacto funcional",
+      "Avalie sensação de areia nos olhos, necessidade frequente de lubrificação, dificuldade para engolir alimentos secos e problemas odontológicos. Medicamentos, radioterapia e outras condições também podem causar secura, por isso valorize a evolução e o contexto."
+    ],
+    [
+      "Documente a disfunção e investigue autoimunidade de forma dirigida",
+      "Testes lacrimais ou salivares e sorologia como anti-Ro podem apoiar a investigação, conforme exame especializado. Um resultado isolado, positivo ou negativo, não substitui a interpretação do conjunto. A biópsia de glândula salivar menor pode ajudar quando a suspeita permanece e os dados não esclarecem o diagnóstico."
+    ],
+    [
+      "Procure manifestações além das glândulas",
+      "Investigue artralgia, neuropatia, sintomas respiratórios e aumento glandular persistente. Oriente cuidado ocular e odontológico e organize avaliação especializada conforme o quadro. Aumento glandular focal ou persistente merece investigação, não deve ser presumido benigno pelo diagnóstico de base."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Pergunte pela persistência e pelo impacto funcional",
+      "html": "<p>Avalie sensação de areia nos olhos, necessidade frequente de lubrificação, dificuldade para engolir alimentos secos e problemas odontológicos. Medicamentos, radioterapia e outras condições também podem causar secura, por isso valorize a evolução e o contexto.</p>"
+    },
+    {
+      "title": "Documente a disfunção e investigue autoimunidade de forma dirigida",
+      "html": "<p>Testes lacrimais ou salivares e sorologia como anti-Ro podem apoiar a investigação, conforme exame especializado. Um resultado isolado, positivo ou negativo, não substitui a interpretação do conjunto. A biópsia de glândula salivar menor pode ajudar quando a suspeita permanece e os dados não esclarecem o diagnóstico.</p>"
+    },
+    {
+      "title": "Procure manifestações além das glândulas",
+      "html": "<p>Investigue artralgia, neuropatia, sintomas respiratórios e aumento glandular persistente. Oriente cuidado ocular e odontológico e organize avaliação especializada conforme o quadro. Aumento glandular focal ou persistente merece investigação, não deve ser presumido benigno pelo diagnóstico de base.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "British Society for Rheumatology — diretriz de doença de Sjögren",
+      "url": "https://doi.org/10.1093/rheumatology/keae152"
+    },
+    {
+      "title": "Doenças Inflamatórias do Tecido Conjuntivo I",
+      "url": "https://drive.google.com/file/d/11GaV6oW2pCaddPlkw6Mk3-AOeU3Zbl1E/view"
+    }
+  ],
+  "case": {
+    "title": "Secura persistente em mais de um sítio",
+    "presentation": "Pessoa relata olhos e boca secos há meses e desenvolveu cáries recentes. Usa medicações que também podem ressecar.",
+    "question": "Qual plano é mais apropriado?",
+    "options": [
+      "Confirmar Sjögren apenas pelos sintomas",
+      "Rever causas alternativas e avaliar objetivamente disfunção e autoimunidade conforme indicação",
+      "Afastar Sjögren só porque há uma medicação com esse efeito",
+      "Pedir um exame isolado e encerrar avaliação se estiver normal"
+    ],
+    "answer": 1,
+    "explanation": "Sintomas persistentes justificam investigação dirigida, mas não definem diagnóstico sem contexto e avaliação objetiva.",
+    "reference": {
+      "title": "British Society for Rheumatology — diretriz de doença de Sjögren",
+      "url": "https://doi.org/10.1093/rheumatology/keae152"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "sjogren-sicca-persistente-avaliacao:f001",
+      "question": "Olho seco isolado confirma doença de Sjögren?",
+      "answer": "Não. Avalie duração, outros sintomas, medicamentos e possíveis achados objetivos."
+    },
+    {
+      "id": "sjogren-sicca-persistente-avaliacao:f002",
+      "question": "O acompanhamento se restringe a lágrimas e saliva?",
+      "answer": "Não. A doença pode ter manifestações sistêmicas e exige considerar sintomas e riscos adicionais."
+    }
+  ],
+  "questions": [
+    {
+      "id": "sjogren-sicca-persistente-avaliacao:q001",
+      "stem": "Uma mulher de 49 anos relata sensação persistente de areia nos olhos, boca seca e dificuldade para comer alimentos secos sem água. Teve cáries novas nos últimos meses e usa um medicamento com possível efeito anticolinérgico. Ainda não foram feitos testes objetivos nem sorologia. Ela pergunta se os sintomas já confirmam doença de Sjögren.\n\nQual é a melhor abordagem?",
+      "options": [
+        "Confirmar o diagnóstico pela combinação de sintomas e iniciar tratamento específico sem mais avaliação",
+        "Rever causas alternativas, documentar a disfunção e considerar investigação autoimune dirigida",
+        "Afastar a hipótese porque usa um medicamento que pode causar secura",
+        "Concluir que qualquer autoanticorpo positivo confirma doença mesmo sem correlação"
+      ],
+      "answer": 1,
+      "explanation": "Avaliar persistência, possíveis causas, testes objetivos e sinais sistêmicos orienta a investigação e permite decidir se é necessário encaminhamento especializado.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Uma mulher de 49 anos relata sensação persistente de areia nos olhos, boca seca e dificuldade para comer alimentos secos sem água. Teve cáries novas nos últimos meses e usa um medicamento com possível efeito anticolinérgico. Ainda não foram feitos testes objetivos nem sorologia. Ela pergunta se os sintomas já confirmam doença de Sjögren.\n\nQual é a melhor abordagem?",
+        "options": [
+          "Confirmar o diagnóstico pela combinação de sintomas e iniciar tratamento específico sem mais avaliação",
+          "Rever causas alternativas, documentar a disfunção e considerar investigação autoimune dirigida",
+          "Afastar a hipótese porque usa um medicamento que pode causar secura",
+          "Concluir que qualquer autoanticorpo positivo confirma doença mesmo sem correlação"
+        ],
+        "answer": 1,
+        "why": [
+          "Olho e boca secos podem sugerir Sjögren, mas também ocorrem por medicamentos e outras condições; história isolada não comprova o mecanismo.",
+          "Avaliar persistência, possíveis causas, testes objetivos e sinais sistêmicos orienta a investigação e permite decidir se é necessário encaminhamento especializado.",
+          "Medicamento pode contribuir e precisa ser revisto, mas não exclui doença coexistente em pessoa com sintomas persistentes e repercussão clínica relevante.",
+          "Um marcador deve ser interpretado com quadro clínico e outros exames; resultados isolados não substituem a avaliação dos diferenciais pertinentes."
+        ],
+        "key": "Investigue a secura persistente em contexto, com medidas objetivas quando indicadas.",
+        "ref": "British Society for Rheumatology — diretriz de doença de Sjögren",
+        "url": "https://doi.org/10.1093/rheumatology/keae152",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese própria com leitura textual dirigida do acervo e confronto com referências oficiais. Nenhum enunciado ou imagem do acervo foi importado.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "British Society for Rheumatology — diretriz de doença de Sjögren",
+        "url": "https://doi.org/10.1093/rheumatology/keae152",
+        "scope": "Avaliação clínica e laboratorial, investigação glandular e acompanhamento de manifestações sistêmicas."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Doenças Inflamatórias do Tecido Conjuntivo I",
+        "url": "https://drive.google.com/file/d/11GaV6oW2pCaddPlkw6Mk3-AOeU3Zbl1E/view",
+        "scope": "Leitura dirigida da seção de Sjögren, incluindo manifestações glandulares e extraglandulares; critérios de avaliação confrontados com a diretriz. Arquivo no grupo “Doenças inflamatórias do tecido conjuntivo I” da coleção “Reumatologia”; não equivale à leitura integral da pasta.",
+        "driveFileId": "11GaV6oW2pCaddPlkw6Mk3-AOeU3Zbl1E",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}

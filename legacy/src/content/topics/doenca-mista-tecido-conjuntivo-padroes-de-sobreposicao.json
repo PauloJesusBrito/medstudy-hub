@@ -1,0 +1,138 @@
+{
+  "schemaVersion": 1,
+  "id": "doenca-mista-tecido-conjuntivo-padroes-de-sobreposicao",
+  "legacyIndex": null,
+  "area": "Clínica Médica",
+  "specialty": "Reumatologia",
+  "title": "Doença mista do tecido conjuntivo: como reconhecer um padrão de sobreposição",
+  "subtitle": "Raynaud, mãos edemaciadas e limites do anti-U1-RNP isolado",
+  "summary": [
+    [
+      "Junte as manifestações em vez de escolher um rótulo cedo",
+      "Fenômeno de Raynaud, mãos edemaciadas, artrite e achados de outros tecidos podem coexistir em doenças autoimunes. A hipótese de doença mista ganha sentido quando a combinação sugere sobreposição e o fenótipo é avaliado ao longo da evolução."
+    ],
+    [
+      "O autoanticorpo é uma peça importante, mas não define o quadro sozinho",
+      "Anti-U1-RNP faz parte de estruturas diagnósticas propostas, porém também pode aparecer em outros contextos. Interprete título, método, sinais clínicos e alternativas com reumatologia. Diferentes conjuntos de critérios não substituem avaliação individual."
+    ],
+    [
+      "Investigue sintomas que sugerem envolvimento de órgãos",
+      "Dispneia, fraqueza muscular e queixas vasculares podem indicar complicações com prioridades diferentes. Reavalie o quadro periodicamente, pois manifestações podem surgir em momentos distintos. Evite suspender o seguimento porque um achado inicialmente não se encaixa em um rótulo único."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Junte as manifestações em vez de escolher um rótulo cedo",
+      "html": "<p>Fenômeno de Raynaud, mãos edemaciadas, artrite e achados de outros tecidos podem coexistir em doenças autoimunes. A hipótese de doença mista ganha sentido quando a combinação sugere sobreposição e o fenótipo é avaliado ao longo da evolução.</p>"
+    },
+    {
+      "title": "O autoanticorpo é uma peça importante, mas não define o quadro sozinho",
+      "html": "<p>Anti-U1-RNP faz parte de estruturas diagnósticas propostas, porém também pode aparecer em outros contextos. Interprete título, método, sinais clínicos e alternativas com reumatologia. Diferentes conjuntos de critérios não substituem avaliação individual.</p>"
+    },
+    {
+      "title": "Investigue sintomas que sugerem envolvimento de órgãos",
+      "html": "<p>Dispneia, fraqueza muscular e queixas vasculares podem indicar complicações com prioridades diferentes. Reavalie o quadro periodicamente, pois manifestações podem surgir em momentos distintos. Evite suspender o seguimento porque um achado inicialmente não se encaixa em um rótulo único.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "Comitê japonês de pesquisa — critérios clínicos para doença mista do tecido conjuntivo",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31903831/"
+    },
+    {
+      "title": "Doenças Inflamatórias do Tecido Conjuntivo I",
+      "url": "https://drive.google.com/file/d/11GaV6oW2pCaddPlkw6Mk3-AOeU3Zbl1E/view"
+    }
+  ],
+  "case": {
+    "title": "Raynaud, mãos edemaciadas e autoanticorpo",
+    "presentation": "Pessoa adulta tem Raynaud, edema das mãos, artralgia e anti-U1-RNP positivo.",
+    "question": "Como interpretar?",
+    "options": [
+      "Confirmar doença mista apenas pelo anticorpo",
+      "Considerar padrão de sobreposição e avaliar manifestações com reumatologia",
+      "Afastar autoimunidade porque as queixas são de órgãos diferentes",
+      "Diagnosticar esclerose sistêmica obrigatoriamente pelo Raynaud"
+    ],
+    "answer": 1,
+    "explanation": "A combinação justifica investigação, mas o autoanticorpo não determina sozinho o diagnóstico.",
+    "reference": {
+      "title": "Comitê japonês de pesquisa — critérios clínicos para doença mista do tecido conjuntivo",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31903831/"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "doenca-mista-tecido-conjuntivo-padroes-de-sobreposicao:f001",
+      "question": "Anti-U1-RNP positivo isolado é diagnóstico suficiente?",
+      "answer": "Não. O significado depende do quadro clínico, dos demais achados e das alternativas."
+    },
+    {
+      "id": "doenca-mista-tecido-conjuntivo-padroes-de-sobreposicao:f002",
+      "question": "Por que reavaliar ao longo do tempo?",
+      "answer": "Manifestações de sobreposição podem aparecer em momentos diferentes e mudar a classificação ou a prioridade de investigação."
+    }
+  ],
+  "questions": [
+    {
+      "id": "doenca-mista-tecido-conjuntivo-padroes-de-sobreposicao:q001",
+      "stem": "Uma mulher de 38 anos relata fenômeno de Raynaud há meses, mãos edemaciadas e dor inflamatória nas articulações. Apresenta anti-U1-RNP positivo, mas a avaliação de força muscular, sintomas respiratórios e outros critérios autoimunes ainda não foi concluída. Ela pergunta se o autoanticorpo já define doença mista do tecido conjuntivo.\n\nQual resposta é mais apropriada?",
+      "options": [
+        "Confirmar imediatamente pela presença do anticorpo",
+        "Integrar o padrão clínico, avaliar órgãos e diferenciais e encaminhar conforme indicação",
+        "Descartar a hipótese porque há manifestações diferentes no mesmo paciente",
+        "Ignorar os sintomas e acompanhar apenas níveis do anticorpo"
+      ],
+      "answer": 1,
+      "explanation": "A avaliação especializada caracteriza o padrão de sobreposição, busca complicações e integra exame clínico, trajetória e exames, sem reduzir tudo ao marcador.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Uma mulher de 38 anos relata fenômeno de Raynaud há meses, mãos edemaciadas e dor inflamatória nas articulações. Apresenta anti-U1-RNP positivo, mas a avaliação de força muscular, sintomas respiratórios e outros critérios autoimunes ainda não foi concluída. Ela pergunta se o autoanticorpo já define doença mista do tecido conjuntivo.\n\nQual resposta é mais apropriada?",
+        "options": [
+          "Confirmar imediatamente pela presença do anticorpo",
+          "Integrar o padrão clínico, avaliar órgãos e diferenciais e encaminhar conforme indicação",
+          "Descartar a hipótese porque há manifestações diferentes no mesmo paciente",
+          "Ignorar os sintomas e acompanhar apenas níveis do anticorpo"
+        ],
+        "answer": 1,
+        "why": [
+          "Anti-U1-RNP é uma pista relevante, mas o diagnóstico exige interpretar manifestações associadas e excluir outros contextos em que o marcador pode aparecer.",
+          "A avaliação especializada caracteriza o padrão de sobreposição, busca complicações e integra exame clínico, trajetória e exames, sem reduzir tudo ao marcador.",
+          "Doenças do tecido conjuntivo podem justamente combinar manifestações de sistemas distintos, portanto essa combinação não elimina a possibilidade diagnóstica nesse contexto.",
+          "A medida sérica isolada não revela o impacto em órgãos nem substitui acompanhamento clínico, especialmente se surgirem sintomas respiratórios ou musculares relevantes."
+        ],
+        "key": "O diagnóstico emerge do padrão e da trajetória clínica, não de um anticorpo sozinho.",
+        "ref": "Comitê japonês de pesquisa — critérios clínicos para doença mista do tecido conjuntivo",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/31903831/",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese própria com leitura textual dirigida do acervo e confronto com referências oficiais. Nenhum enunciado ou imagem do acervo foi importado.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "Comitê japonês de pesquisa — critérios clínicos para doença mista do tecido conjuntivo",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/31903831/",
+        "scope": "Integração de manifestações clínicas, anticorpo anti-U1-RNP e avaliação de sobreposição."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Doenças Inflamatórias do Tecido Conjuntivo I",
+        "url": "https://drive.google.com/file/d/11GaV6oW2pCaddPlkw6Mk3-AOeU3Zbl1E/view",
+        "scope": "Leitura dirigida do trecho de sobreposição na doença mista do tecido conjuntivo e da associação com anti-U1-RNP, com verificação em referência clínica. Arquivo no grupo “Doenças inflamatórias do tecido conjuntivo I” da coleção “Reumatologia”; não equivale à leitura integral da pasta.",
+        "driveFileId": "11GaV6oW2pCaddPlkw6Mk3-AOeU3Zbl1E",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}
