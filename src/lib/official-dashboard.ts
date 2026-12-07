@@ -1,4 +1,4 @@
-type Tally = { hits:number; wrong:number; blank:number; annulled:number; valid:number; rate:number|null };
+type Tally = { hits:number; wrong:number; blank:number; annulled:number; excluded?:number; valid:number; rate:number|null };
 export type PaperSummary = {id:string; title:string; exam:string; questions:number; edition:string};
 export type CompletedPaper = PaperSummary & Tally;
 
@@ -14,14 +14,16 @@ export function officialResultFromStorage(text:string|null|undefined,paper:Paper
     return typeof value==='number' && Number.isInteger(value) && value>=0 && value<=paper.questions ? value : null;
   }
   const hits=count('hits'), wrong=count('wrong'), blank=count('blank'), annulled=count('annulled');
-  if(hits===null||wrong===null||blank===null||annulled===null||hits+wrong+blank+annulled!==paper.questions)return null;
+  const excluded='excluded' in score ? count('excluded') : 0;
+  if(hits===null||wrong===null||blank===null||annulled===null||excluded===null||hits+wrong+blank+annulled+excluded!==paper.questions)return null;
   const valid=hits+wrong+blank;
-  return {...paper,hits,wrong,blank,annulled,valid,rate:valid ? Math.round(hits/valid*100) : null};
+  return {...paper,hits,wrong,blank,annulled,valid,...(excluded?{excluded}:{}),rate:valid ? Math.round(hits/valid*100) : null};
 }
 
 export function summarizeOfficialScores(results:CompletedPaper[]) {
   const count=(key:'hits'|'wrong'|'blank'|'annulled'|'valid')=>results.reduce((sum,row)=>sum+row[key],0);
   const valid=count('valid');
   const hits=count('hits');
-  return {valid,hits,wrong:count('wrong'),blank:count('blank'),annulled:count('annulled'),rate:valid?Math.round(100*hits/valid):null};
+  const excluded=results.reduce((sum,row)=>sum+(row.excluded??0),0);
+  return {valid,hits,wrong:count('wrong'),blank:count('blank'),annulled:count('annulled'),...(excluded?{excluded}:{}),rate:valid?Math.round(100*hits/valid):null};
 }

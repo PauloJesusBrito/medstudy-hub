@@ -187,3 +187,15 @@ test('SES-DF mostra RM-1 e RM-2 sem atribuir novos cadernos ao Acre',async({page
  await expect(page.getByRole('heading',{name:'Modelo: FUNDHACRE — Residência Médica do Acre'})).toBeVisible();
  await expect(page.getByRole('link',{name:'Abrir cadernos e corrigir minhas respostas'})).toHaveCount(0);
 });
+
+test('folha Enamed 2026 distingue anuladas de desconsideradas e preserva o painel',async({page})=>{
+ await page.goto('/residencia/oficial?banca=enare&prova=enamed-2026-caderno-1');
+ await page.getByRole('button',{name:'Iniciar folha'}).click();
+ await page.getByRole('button',{name:'Entregar folha'}).click();
+ await page.getByRole('button',{name:'Confirmar entrega'}).click();
+ await expect(page.getByText('0 corretas · 0 erradas · 94 em branco · 2 anuladas · 4 desconsideradas pelo Inep')).toBeVisible();
+ await page.getByLabel('Filtrar resultado').selectOption('desconsiderada');
+ await expect(page.locator('#folha .file-list li')).toHaveCount(4);
+ await page.getByRole('link',{name:'Ver desempenho nas provas oficiais'}).click();
+ await expect(page.getByText(/4 desconsideradas/)).toBeVisible();
+});

@@ -43,6 +43,9 @@ import psugo2024 from './official-data/psugo-2024-tipo2-gabarito-verificado.json
 import dfrm1 from './official-data/ses-df-2024-rm1-verificado.json';
 import dfrm2 from './official-data/ses-df-2024-rm2-verificado.json';
 
+import enamed2025 from './official-data/enamed-2025-caderno1-verificado.json';
+import enamed2026 from './official-data/enamed-2026-caderno1-verificado.json';
+
 const amrigs = [year2025, year2024, year2023, year2022].map((edition) => ({
   ...edition,
   alternatives: 4 as const,
@@ -86,11 +89,14 @@ const goias=[sesgo2026,sesgo2025,sesgo2024,sesgo2023,sesgo2022,psugo2024].map(ed
  ...edition, alternatives:4 as const, questions:edition.answers.length, officialTime:true, answers:edition.answers as OfficialKeyEntry[],
 }));
 const df=[dfrm1,dfrm2].map(edition=>({...edition,alternatives:4 as const,questions:edition.answers.length,officialTime:true,answers:edition.answers as OfficialKeyEntry[]}));
-const editions = [...amrigs, ...amp, ...fmusp, ...enare, ...uepa, ...suspe, ...sussp, ...goias, ...df];
+const enamed=[enamed2026,enamed2025].map(edition=>({...edition,alternatives:4 as const,questions:edition.answers.length,officialTime:true,answers:edition.answers as OfficialKeyEntry[]}));
+const editions = [...amrigs, ...amp, ...fmusp, ...enare, ...uepa, ...suspe, ...sussp, ...goias, ...df, ...enamed];
 export function findOfficialSheet(id: string) { return editions.find(e => e.id === id); }
 function toPublic(entry:typeof editions[number]) {
   const {id,title,paper,answerSource,alternatives,questions,minutes,edition,exam,officialTime}=entry;
   return {id,title,paper,answerSource,alternatives,questions,minutes,edition,exam,officialTime,
+   note:'note' in entry && typeof entry.note==='string' ? entry.note:null,
+   paperMirror:'paperMirror' in entry && typeof entry.paperMirror==='string' ? entry.paperMirror:null,
    paperFile:'paperFile' in entry && typeof entry.paperFile==='string' ? entry.paperFile:null,
    answerSourceLabel:'answerSourceLabel' in entry && typeof entry.answerSourceLabel==='string' ? entry.answerSourceLabel:'Gabarito definitivo oficial',
    rectificationLabel:'rectificationLabel' in entry && typeof entry.rectificationLabel==='string' ? entry.rectificationLabel:'Retificação posterior aplicada à correção',

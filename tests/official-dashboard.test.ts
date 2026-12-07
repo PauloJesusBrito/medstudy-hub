@@ -12,3 +12,9 @@ test('compara cadernos com denominadores diferentes sem fazer uma média simples
  expect(two.rate).toBe(51);
  expect(summarizeOfficialScores([one,two])).toEqual({hits:150,wrong:55,blank:8,annulled:7,valid:213,rate:70});
 });
+
+test('folhas com exclusão pelo Inep mantêm histórico válido e sem misturar anulações',()=>{
+ const x=officialResultFromStorage(JSON.stringify({submitted:{hits:70,wrong:16,blank:4,annulled:7,excluded:3}}),paper)!;
+ expect(x).toMatchObject({valid:90,rate:78,annulled:7,excluded:3});
+ expect(summarizeOfficialScores([x])).toMatchObject({valid:90,rate:78,annulled:7,excluded:3});
+});
