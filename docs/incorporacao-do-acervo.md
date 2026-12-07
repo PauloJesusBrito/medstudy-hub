@@ -1,5 +1,5 @@
-Warning: truncated output (original token count: 42159)
-Total output lines: 812
+Warning: truncated output (original token count: 42629)
+Total output lines: 824
 
 # Incorporação do conteúdo do Drive
 
@@ -372,12 +372,7 @@ A edição passa a 235 capítulos. As leituras abaixo são dirigidas, não abran
 
 | Área | Capítulo | Fonte do Drive | Escopo da leitura |
 |---|---|---|---|
-| Ginecologia e Obstetrícia | `primeira-consulta-pre-natal-na-aps` | [Estratégia MED — Assistência ao Pré-Natal, livro digital](https://drive.google.com/file/d/1Rp_H0kbZkmzSXLK60PzxodOfD41M9Sg8/view) | Leitura dirigida à primeira consulta, exames iniciais e estratificação …2159 tokens truncated…dirigida dos slides que situam a participação comunitária entre as diretrizes do SUS, sem reprodução de questões ou imagens. Arquivo no grupo “9 - Princípios e Diretrizes do SUS” da coleção “Medicina Preventiva”; não equivale à leitura integral da pasta. |
-| Clínica Médica | `disfonia-no-adulto-avaliacao-laringea` | [Livro Estratégico — Laringologia, Apneia do Sono na Infância e Síndrome do Respirador Oral](https://drive.google.com/file/d/1RbM9DQ2H2nF8r1GEjt3F2EI7kIiLzKJp/view) | Leitura dirigida da seção 1.3 para definição de disfonia e diagnósticos diferenciais; urgência e prazo conferidos na diretriz. Arquivo no grupo “5 - Cirurgia de Cabeça e Pescoço - Laringologia, Apneia do Sono e SRO” da coleção “Otorrinolaringologia e Cirurgia de Cabeça e Pescoço 👂”; não equivale à leitura integral da pasta. |
-| Clínica Médica | `doenca-de-paget-ossea-avaliacao` | [Livro Estratégico — Osteoporose e Doença de Paget do Osso](https://drive.google.com/file/d/1uI-2cT3TUDLhQ_IEzWV_5B6psYPxSc7J/view) | Leitura dirigida à parte de Paget: remodelamento, enzimas e papel complementar dos exames de imagem. Arquivo no grupo “18. Metabolismo Ósseo e Mineral - Osteoporose e Doença Óssea de Paget” da coleção “Endocrinologia-extensivo”; não equivale à leitura integral da pasta. |
-| Clínica Médica | `nefrite-intersticial-aguda-induzida-por-farmacos` | [Livro Estratégico — Túbulo-Interstício Renal](https://drive.google.com/file/d/1GZauaLuCV9yIkfYDDa-_EME-7MNdA-k-/view) | Leitura dirigida da seção 4.1 sobre exposição medicamentosa e diagnóstico diferencial. Arquivo no grupo “9. Túbulo-Interstício Renal” da coleção “Nefrologia - Extensivo 9”; não equivale à leitura integral da pasta. |
-
-## Lote de cardiologia, neurologia, endoscopia, epidemiologia e saúde ocupacional: cinco capítulos
+| Ginecologia e Obstetrícia | `primeira-consulta-pre-natal-na-aps` | [Estratégia MED — Assistência ao Pré-Natal, livro digital](https://drive.google.com/file/d/1Rp_H0kbZkmzSXLK60PzxodOfD41M9Sg8/view) | Leitura dirigida à primeira consulta, exames iniciais e estratificação …2629 tokens truncated…pítulos
 
 A edição passa a 255 capítulos. As leituras abaixo são dirigidas, não abrangem as questões, ilustrações ou o conjunto completo de arquivos dos grupos. Condutas ou gabaritos dos capítulos já revisados não foram alterados.
 
@@ -772,3 +767,15 @@ A edição passa a 415 capítulos. As leituras abaixo são dirigidas, não abran
 | Clínica Médica | `artrite-reumatoide-doenca-intersticial-pulmonar-avaliacao` | [Material de Artrite Reumatoide, manifestações extra-articulares](https://drive.google.com/file/d/1A6HzxvrwGFq-FGpLeRlohxmtMI_jdq40/view) | Leitura dirigida da seção que relaciona artrite reumatoide a manifestações pulmonares, incluindo doença intersticial. Exames e limites conferidos nas diretrizes. Arquivo no grupo “1. Artrite Reumatoide” da coleção “Reumatologia”; não equivale à leitura integral da pasta. |
 | Clínica Médica | `doenca-mista-tecido-conjuntivo-padroes-de-sobreposicao` | [Doenças Inflamatórias do Tecido Conjuntivo I](https://drive.google.com/file/d/11GaV6oW2pCaddPlkw6Mk3-AOeU3Zbl1E/view) | Leitura dirigida do trecho de sobreposição na doença mista do tecido conjuntivo e da associação com anti-U1-RNP, com verificação em referência clínica. Arquivo no grupo “Doenças inflamatórias do tecido conjuntivo I” da coleção “Reumatologia”; não equivale à leitura integral da pasta. |
 | Clínica Médica | `raynaud-isquemia-digital-sinais-de-alerta` | [Doenças Inflamatórias do Tecido Conjuntivo I](https://drive.google.com/file/d/11GaV6oW2pCaddPlkw6Mk3-AOeU3Zbl1E/view) | Leitura do trecho que relaciona Raynaud e vasculopatia digital na esclerose sistêmica; orientação de urgência conferida na diretriz. Arquivo no grupo “Doenças inflamatórias do tecido conjuntivo I” da coleção “Reumatologia”; não equivale à leitura integral da pasta. |
+
+## Lote de urgências hematológicas, microcitose e distúrbios ácido-base: cinco capítulos
+
+A edição passa a 420 capítulos. As leituras abaixo são dirigidas, não abrangem as questões, ilustrações ou o conjunto completo de arquivos dos grupos. Condutas ou gabaritos dos capítulos já revisados não foram alterados.
+
+| Área | Capítulo | Fonte do Drive | Escopo da leitura |
+|---|---|---|---|
+| Clínica Médica | `trombocitopenia-induzida-por-heparina-avaliacao-4ts` | Sem leitura textual: Hematologia - Extensivo / 9. Hemostasia IConceitos Básicos e Anticoagulantes | A apostila e o resumo consultados não retornaram texto utilizável. A síntese usa a diretriz da ASH, sem crédito de leitura no Drive. |
+| Clínica Médica | `ptt-suspeita-clinica-e-adamts13` | Sem leitura textual: Hematologia - Extensivo / 4. Anemias Hemolíticas | Resumo e slide verificados não retornaram texto utilizável. O capítulo usa diretrizes oficiais e não atribui leitura à pasta. |
+| Clínica Médica | `hemolise-aglutininas-frias-interpretacao-do-dat` | Sem leitura textual: Hematologia - Extensivo / 4. Anemias Hemolíticas | Candidatos consultados não retornaram texto utilizável. Foram utilizados consenso clínico e referências oficiais, sem atribuir leitura à pasta. |
+| Fundamentos e habilidades médicas | `acidose-metabolica-anion-gap-e-albumina` | Sem leitura textual: Nefrologia - Extensivo 9 / 5. Distúrbios Ácido-Base | Apostila, resumo e slide verificados têm marcas explícitas de republicação não autorizada. A síntese segue diretriz clínica. |
+| Clínica Médica | `traco-talassemico-microcitose-com-ferro-preservado` | Sem leitura textual: Hematologia - Extensivo / 2. Anemias Microcíticas | A apostila, o resumo e o slide não retornaram texto utilizável no conector. O capítulo usa o guia internacional e não atribui leitura ao grupo. |

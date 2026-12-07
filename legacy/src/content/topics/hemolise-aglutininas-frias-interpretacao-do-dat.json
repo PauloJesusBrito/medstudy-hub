@@ -1,0 +1,135 @@
+{
+  "schemaVersion": 1,
+  "id": "hemolise-aglutininas-frias-interpretacao-do-dat",
+  "legacyIndex": null,
+  "area": "Clínica Médica",
+  "specialty": "Hematologia",
+  "title": "Hemólise por aglutininas frias: o que o DAT C3d realmente informa",
+  "subtitle": "Hemólise documentada, padrão de complemento e confirmação especializada",
+  "summary": [
+    [
+      "Confirme se houve hemólise antes de classificar o mecanismo",
+      "Use trajetória da hemoglobina, reticulócitos, bilirrubina indireta, LDH e haptoglobina como conjunto. Aglutinação pode interferir em medidas do hemograma; discuta com laboratório quando houver discrepância em vez de interpretar todo resultado literalmente."
+    ],
+    [
+      "DAT com C3d predominante é uma pista, não um diagnóstico definitivo",
+      "Em contexto de hemólise, positividade para complemento e ausência ou baixa positividade para IgG pode sugerir mecanismo por anticorpos frios. A interpretação requer clínica e testes adicionais, que podem incluir título de aglutininas frias e avaliação de outra doença associada."
+    ],
+    [
+      "Use a investigação para distinguir condição primária de fenômeno secundário",
+      "Infecções, doenças linfoproliferativas e outros mecanismos podem fazer parte do diferencial. A equipe de hematologia integra duração, sintomas desencadeados pelo frio e exames. Instabilidade ou queda importante de hemoglobina muda a prioridade e exige avaliação imediata."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Confirme se houve hemólise antes de classificar o mecanismo",
+      "html": "<p>Use trajetória da hemoglobina, reticulócitos, bilirrubina indireta, LDH e haptoglobina como conjunto. Aglutinação pode interferir em medidas do hemograma; discuta com laboratório quando houver discrepância em vez de interpretar todo resultado literalmente.</p>"
+    },
+    {
+      "title": "DAT com C3d predominante é uma pista, não um diagnóstico definitivo",
+      "html": "<p>Em contexto de hemólise, positividade para complemento e ausência ou baixa positividade para IgG pode sugerir mecanismo por anticorpos frios. A interpretação requer clínica e testes adicionais, que podem incluir título de aglutininas frias e avaliação de outra doença associada.</p>"
+    },
+    {
+      "title": "Use a investigação para distinguir condição primária de fenômeno secundário",
+      "html": "<p>Infecções, doenças linfoproliferativas e outros mecanismos podem fazer parte do diferencial. A equipe de hematologia integra duração, sintomas desencadeados pelo frio e exames. Instabilidade ou queda importante de hemoglobina muda a prioridade e exige avaliação imediata.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "Consenso internacional — diagnóstico e tratamento da anemia hemolítica autoimune em adultos",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31839434/"
+    },
+    {
+      "title": "Consenso Delphi — abordagem diagnóstica da doença por aglutininas frias",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42475661/"
+    }
+  ],
+  "case": {
+    "title": "Hemólise com DAT predominantemente C3d",
+    "presentation": "Pessoa com anemia e marcadores de hemólise tem DAT positivo para C3d; não há caracterização complementar.",
+    "question": "Qual interpretação é mais apropriada?",
+    "options": [
+      "O resultado sozinho confirma doença primária por aglutininas frias",
+      "O padrão orienta suspeita, mas a equipe precisa confirmar o mecanismo e avaliar causas",
+      "O exame exclui hemólise imune",
+      "Toda positividade para complemento indica deficiência de ferro"
+    ],
+    "answer": 1,
+    "explanation": "O padrão apoia a investigação, mas não distingue, isoladamente, causa primária, secundária ou outra etiologia.",
+    "reference": {
+      "title": "Consenso internacional — diagnóstico e tratamento da anemia hemolítica autoimune em adultos",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31839434/"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "hemolise-aglutininas-frias-interpretacao-do-dat:f001",
+      "question": "DAT C3d positivo isolado confirma doença por aglutininas frias?",
+      "answer": "Não. Correlacione com hemólise, clínica e exames complementares."
+    },
+    {
+      "id": "hemolise-aglutininas-frias-interpretacao-do-dat:f002",
+      "question": "Repetir apenas o hemograma esclarece o mecanismo?",
+      "answer": "Não. Combine evidências de hemólise, imunologia e contexto clínico."
+    }
+  ],
+  "questions": [
+    {
+      "id": "hemolise-aglutininas-frias-interpretacao-do-dat:q001",
+      "stem": "Um adulto tem queda de hemoglobina, bilirrubina indireta elevada e haptoglobina reduzida. O teste direto de antiglobulina é positivo para C3d e negativo para IgG. A equipe ainda não avaliou fatores associados nem fez teste adicional para aglutininas frias, mas considera fechar a forma primária de doença pelo DAT isolado.\n\nQual é a leitura correta?",
+      "options": [
+        "Confirmar a condição primária apenas pelo padrão do DAT",
+        "Usar o resultado como pista de hemólise por anticorpo frio e completar investigação de mecanismo e causas",
+        "Afastar hemólise imune porque IgG é negativo",
+        "Ignorar a queda de hemoglobina porque o teste já informa a gravidade"
+      ],
+      "answer": 1,
+      "explanation": "A avaliação combina marcadores de hemólise, história, imunologia e exames complementares, distinguindo doença primária de quadros secundários ou outros diagnósticos.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Um adulto tem queda de hemoglobina, bilirrubina indireta elevada e haptoglobina reduzida. O teste direto de antiglobulina é positivo para C3d e negativo para IgG. A equipe ainda não avaliou fatores associados nem fez teste adicional para aglutininas frias, mas considera fechar a forma primária de doença pelo DAT isolado.\n\nQual é a leitura correta?",
+        "options": [
+          "Confirmar a condição primária apenas pelo padrão do DAT",
+          "Usar o resultado como pista de hemólise por anticorpo frio e completar investigação de mecanismo e causas",
+          "Afastar hemólise imune porque IgG é negativo",
+          "Ignorar a queda de hemoglobina porque o teste já informa a gravidade"
+        ],
+        "answer": 1,
+        "why": [
+          "Um padrão de complemento dá informação sobre o mecanismo possível, porém não prova que a doença seja primária ou descarta causas associadas.",
+          "A avaliação combina marcadores de hemólise, história, imunologia e exames complementares, distinguindo doença primária de quadros secundários ou outros diagnósticos.",
+          "A positividade de complemento pode ocorrer em hemólise mediada por anticorpos, portanto IgG negativo não exclui um mecanismo imune no caso descrito.",
+          "O DAT não quantifica gravidade clínica. Trajetória da hemoglobina, sintomas e repercussão hemodinâmica precisam ser acompanhados independentemente do padrão imunológico."
+        ],
+        "key": "DAT orienta a hipótese de mecanismo; a investigação clínica define o diagnóstico.",
+        "ref": "Consenso internacional — diagnóstico e tratamento da anemia hemolítica autoimune em adultos",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/31839434/",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Candidatos consultados não retornaram texto utilizável. Foram utilizados consenso clínico e referências oficiais, sem atribuir leitura à pasta.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": false,
+    "externalReview": [
+      {
+        "title": "Consenso internacional — diagnóstico e tratamento da anemia hemolítica autoimune em adultos",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/31839434/",
+        "scope": "Classificação de hemólise autoimune e interpretação do teste de antiglobulina direta."
+      },
+      {
+        "title": "Consenso Delphi — abordagem diagnóstica da doença por aglutininas frias",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42475661/",
+        "scope": "Avaliação combinada de hemólise, DAT e exames complementares, com diagnóstico diferencial."
+      }
+    ],
+    "sourceCoverage": []
+  }
+}

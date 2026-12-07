@@ -1,0 +1,126 @@
+{
+  "schemaVersion": 1,
+  "id": "acidose-metabolica-anion-gap-e-albumina",
+  "legacyIndex": null,
+  "area": "Fundamentos e habilidades médicas",
+  "specialty": "Gasometria e eletrólitos",
+  "title": "Acidose metabólica: quando albumina baixa mascara o ânion gap",
+  "subtitle": "Correção pela albumina, referência do laboratório e investigação de ácidos não medidos",
+  "summary": [
+    [
+      "Confirme primeiro que o bicarbonato baixo reflete acidose metabólica",
+      "A história, o pH e a pressão de dióxido de carbono ajudam a distinguir acidose metabólica de compensação de outro distúrbio. Leia eletrólitos e gasometria no contexto clínico e avalie se há um distúrbio misto."
+    ],
+    [
+      "A albumina baixa pode reduzir o ânion gap medido",
+      "Uma forma comum de calcular o gap é sódio menos cloro e bicarbonato. Quando a albumina está baixa, pode-se estimar o gap corrigido somando cerca de 2,5 mEq/L para cada 1 g/dL abaixo de 4 g/dL. Use a referência do laboratório e não confunda g/L com g/dL."
+    ],
+    [
+      "O número corrigido orienta novas perguntas, não confirma uma etiologia",
+      "Um gap corrigido elevado sugere ácidos não medidos e justifica pesquisar causas compatíveis, como lactato ou cetonas, sem excluir contribuições simultâneas. A correção não substitui avaliação clínica, nem deve atrasar cuidado de uma pessoa instável."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Confirme primeiro que o bicarbonato baixo reflete acidose metabólica",
+      "html": "<p>A história, o pH e a pressão de dióxido de carbono ajudam a distinguir acidose metabólica de compensação de outro distúrbio. Leia eletrólitos e gasometria no contexto clínico e avalie se há um distúrbio misto.</p>"
+    },
+    {
+      "title": "A albumina baixa pode reduzir o ânion gap medido",
+      "html": "<p>Uma forma comum de calcular o gap é sódio menos cloro e bicarbonato. Quando a albumina está baixa, pode-se estimar o gap corrigido somando cerca de 2,5 mEq/L para cada 1 g/dL abaixo de 4 g/dL. Use a referência do laboratório e não confunda g/L com g/dL.</p>"
+    },
+    {
+      "title": "O número corrigido orienta novas perguntas, não confirma uma etiologia",
+      "html": "<p>Um gap corrigido elevado sugere ácidos não medidos e justifica pesquisar causas compatíveis, como lactato ou cetonas, sem excluir contribuições simultâneas. A correção não substitui avaliação clínica, nem deve atrasar cuidado de uma pessoa instável.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "SRLF/SFMU — diretriz sobre diagnóstico e manejo de acidose metabólica",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6695455/"
+    }
+  ],
+  "case": {
+    "title": "Gap medido normal e albumina baixa",
+    "presentation": "Paciente tem acidose metabólica confirmada, gap de 10 mEq/L, albumina de 2 g/dL e limite superior do laboratório de 12 mEq/L.",
+    "question": "Qual interpretação é mais apropriada?",
+    "options": [
+      "Corrigir pela albumina e considerar ácidos não medidos",
+      "Tratar como gap normal com certeza",
+      "Usar apenas o cloro sérico para definir a etiologia",
+      "Presumir que a correção substitui dosar lactato"
+    ],
+    "answer": 0,
+    "explanation": "O gap estimado após correção é cerca de 15 mEq/L; isso orienta investigação sem identificar a causa isoladamente.",
+    "reference": {
+      "title": "SRLF/SFMU — diretriz sobre diagnóstico e manejo de acidose metabólica",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6695455/"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "acidose-metabolica-anion-gap-e-albumina:f001",
+      "question": "Por que albumina baixa pode mascarar um gap elevado?",
+      "answer": "A albumina é um ânion não medido importante; sua redução diminui o gap observado."
+    },
+    {
+      "id": "acidose-metabolica-anion-gap-e-albumina:f002",
+      "question": "A correção indica qual ácido está elevado?",
+      "answer": "Não. Ela ajuda a detectar uma possibilidade que deve ser investigada com dados clínicos e exames dirigidos."
+    }
+  ],
+  "questions": [
+    {
+      "id": "acidose-metabolica-anion-gap-e-albumina:q001",
+      "stem": "Uma pessoa internada tem acidose metabólica confirmada na gasometria. Sódio, cloro e bicarbonato resultam em ânion gap medido de 10 mEq/L, em laboratório cujo limite superior é 12 mEq/L. A albumina é de 2 g/dL. A equipe quer excluir acúmulo de ácidos não medidos pelo gap medido aparentemente normal.\n\nQual interpretação é adequada?",
+      "options": [
+        "A correção pela albumina eleva o gap estimado e indica pesquisar causas compatíveis",
+        "O gap sempre é interpretado sem albumina, portanto confirma acidose sem aumento do gap",
+        "Albumina baixa garante que lactato está normal",
+        "A correção confirma, por si só, a causa exata do distúrbio"
+      ],
+      "answer": 0,
+      "explanation": "Com dois gramas por decilitro abaixo da referência de quatro, a correção acrescenta cerca de cinco, mostrando que ácidos não medidos ainda são possíveis.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Uma pessoa internada tem acidose metabólica confirmada na gasometria. Sódio, cloro e bicarbonato resultam em ânion gap medido de 10 mEq/L, em laboratório cujo limite superior é 12 mEq/L. A albumina é de 2 g/dL. A equipe quer excluir acúmulo de ácidos não medidos pelo gap medido aparentemente normal.\n\nQual interpretação é adequada?",
+        "options": [
+          "A correção pela albumina eleva o gap estimado e indica pesquisar causas compatíveis",
+          "O gap sempre é interpretado sem albumina, portanto confirma acidose sem aumento do gap",
+          "Albumina baixa garante que lactato está normal",
+          "A correção confirma, por si só, a causa exata do distúrbio"
+        ],
+        "answer": 0,
+        "why": [
+          "Com dois gramas por decilitro abaixo da referência de quatro, a correção acrescenta cerca de cinco, mostrando que ácidos não medidos ainda são possíveis.",
+          "A albumina contribui para o gap fisiológico; ignorar sua queda pode ocultar aumento associado de ânions não medidos neste cenário clínico.",
+          "A concentração de albumina não mede lactato; quando houver suspeita, avalie lactato e outros marcadores apropriados sem substituir o exame pelo cálculo.",
+          "O cálculo identifica uma pista de mecanismo, mas não distingue lactato, cetonas ou outras causas nem substitui a avaliação de distúrbios simultâneos."
+        ],
+        "key": "Corrija pela albumina quando pertinente e use o resultado como pista, não como etiologia.",
+        "ref": "SRLF/SFMU — diretriz sobre diagnóstico e manejo de acidose metabólica",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6695455/",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Apostila, resumo e slide verificados têm marcas explícitas de republicação não autorizada. A síntese segue diretriz clínica.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": false,
+    "externalReview": [
+      {
+        "title": "SRLF/SFMU — diretriz sobre diagnóstico e manejo de acidose metabólica",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6695455/",
+        "scope": "Correção do ânion gap pela albumina e interpretação do mecanismo da acidose metabólica."
+      }
+    ],
+    "sourceCoverage": []
+  }
+}

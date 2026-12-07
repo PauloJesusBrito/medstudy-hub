@@ -1,0 +1,126 @@
+{
+  "schemaVersion": 1,
+  "id": "trombocitopenia-induzida-por-heparina-avaliacao-4ts",
+  "legacyIndex": null,
+  "area": "Clínica Médica",
+  "specialty": "Hematologia",
+  "title": "Trombocitopenia induzida por heparina: quando usar o escore 4Ts",
+  "subtitle": "Intensidade da queda, tempo, trombose e causas alternativas",
+  "summary": [
+    [
+      "Avalie a queda relativa e o tempo desde a exposição",
+      "Uma redução importante da contagem pode ser relevante mesmo que o número não esteja extremamente baixo. O escore 4Ts integra intensidade da queda, tempo, trombose ou outras manifestações e presença de causas alternativas. Recupere datas de exposições anteriores e valores seriados."
+    ],
+    [
+      "Use a probabilidade para orientar exame e proteção contra trombose",
+      "Em probabilidade baixa bem fundamentada, teste e tratamento empírico geralmente não são indicados. Em probabilidade intermediária ou alta, a ASH orienta interromper heparina e organizar investigação, com avaliação de anticoagulação não heparínica conforme probabilidade, sangramento e indicação clínica."
+    ],
+    [
+      "Não interprete teste laboratorial fora do cenário",
+      "Um imunoensaio positivo não é diagnóstico em qualquer contexto e pode precisar de confirmação funcional. Se faltam dados para calcular o escore, tente obtê-los e reavalie quando houver novas informações. Trombose suspeita deve ser tratada como achado de relevância clínica."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Avalie a queda relativa e o tempo desde a exposição",
+      "html": "<p>Uma redução importante da contagem pode ser relevante mesmo que o número não esteja extremamente baixo. O escore 4Ts integra intensidade da queda, tempo, trombose ou outras manifestações e presença de causas alternativas. Recupere datas de exposições anteriores e valores seriados.</p>"
+    },
+    {
+      "title": "Use a probabilidade para orientar exame e proteção contra trombose",
+      "html": "<p>Em probabilidade baixa bem fundamentada, teste e tratamento empírico geralmente não são indicados. Em probabilidade intermediária ou alta, a ASH orienta interromper heparina e organizar investigação, com avaliação de anticoagulação não heparínica conforme probabilidade, sangramento e indicação clínica.</p>"
+    },
+    {
+      "title": "Não interprete teste laboratorial fora do cenário",
+      "html": "<p>Um imunoensaio positivo não é diagnóstico em qualquer contexto e pode precisar de confirmação funcional. Se faltam dados para calcular o escore, tente obtê-los e reavalie quando houver novas informações. Trombose suspeita deve ser tratada como achado de relevância clínica.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "ASH — diretriz de trombocitopenia induzida por heparina",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6258919/"
+    }
+  ],
+  "case": {
+    "title": "Queda de plaquetas e nova trombose durante heparina",
+    "presentation": "Pessoa internada tem queda superior a metade do valor basal, no intervalo compatível, e trombose nova sem causa alternativa clara.",
+    "question": "Qual é a prioridade?",
+    "options": [
+      "Estimar 4Ts e organizar conduta e investigação urgentes conforme a probabilidade",
+      "Manter heparina até a contagem chegar a zero",
+      "Afastar HIT porque há trombose e não sangramento",
+      "Confirmar HIT apenas pelo número absoluto das plaquetas"
+    ],
+    "answer": 0,
+    "explanation": "A queda no tempo compatível e a trombose elevam probabilidade e exigem avaliação e conduta antes de esperar uma contagem menor.",
+    "reference": {
+      "title": "ASH — diretriz de trombocitopenia induzida por heparina",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6258919/"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "trombocitopenia-induzida-por-heparina-avaliacao-4ts:f001",
+      "question": "A contagem absoluta ainda moderada exclui HIT?",
+      "answer": "Não. A queda relativa e o tempo em relação à exposição fazem parte da avaliação."
+    },
+    {
+      "id": "trombocitopenia-induzida-por-heparina-avaliacao-4ts:f002",
+      "question": "O escore 4Ts substitui todos os testes?",
+      "answer": "Não. Ele estima probabilidade pré-teste e ajuda a selecionar quando investigar ou agir."
+    }
+  ],
+  "questions": [
+    {
+      "id": "trombocitopenia-induzida-por-heparina-avaliacao-4ts:q001",
+      "stem": "Um homem internado recebeu heparina há uma semana. A contagem de plaquetas caiu de 270 mil para 118 mil e surgiu trombose venosa documentada. As causas alternativas não esclarecem a queda. A equipe discute se deve manter heparina até a confirmação laboratorial porque a contagem não está extremamente baixa.\n\nQual abordagem segue o raciocínio da ASH?",
+      "options": [
+        "Considerar a queda relativa e o tempo, estimar 4Ts e iniciar conduta pela probabilidade sem depender da confirmação tardia",
+        "Descartar HIT se a contagem permanece acima de 100 mil",
+        "Manter heparina em todo caso até um teste funcional positivo",
+        "Afastar a hipótese porque houve trombose em vez de sangramento"
+      ],
+      "answer": 0,
+      "explanation": "O padrão combina achados que podem elevar muito a probabilidade, justificando reavaliação da heparina e investigação urgente sem se apoiar apenas na contagem absoluta.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Um homem internado recebeu heparina há uma semana. A contagem de plaquetas caiu de 270 mil para 118 mil e surgiu trombose venosa documentada. As causas alternativas não esclarecem a queda. A equipe discute se deve manter heparina até a confirmação laboratorial porque a contagem não está extremamente baixa.\n\nQual abordagem segue o raciocínio da ASH?",
+        "options": [
+          "Considerar a queda relativa e o tempo, estimar 4Ts e iniciar conduta pela probabilidade sem depender da confirmação tardia",
+          "Descartar HIT se a contagem permanece acima de 100 mil",
+          "Manter heparina em todo caso até um teste funcional positivo",
+          "Afastar a hipótese porque houve trombose em vez de sangramento"
+        ],
+        "answer": 0,
+        "why": [
+          "O padrão combina achados que podem elevar muito a probabilidade, justificando reavaliação da heparina e investigação urgente sem se apoiar apenas na contagem absoluta.",
+          "Quedas relevantes podem ocorrer com plaquetas ainda acima desse valor. A interpretação depende do percentual, cronologia, eventos associados e causas alternativas possíveis.",
+          "Em probabilidade significativa, aguardar confirmação funcional para decidir se mantém heparina pode aumentar risco; a diretriz prevê conduta conforme probabilidade clínica.",
+          "Trombose nova é um componente do escore e um alerta importante, não um motivo para excluir trombocitopenia induzida pela exposição à heparina."
+        ],
+        "key": "Em suspeita de HIT, comece pela probabilidade clínica bem documentada.",
+        "ref": "ASH — diretriz de trombocitopenia induzida por heparina",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6258919/",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "A apostila e o resumo consultados não retornaram texto utilizável. A síntese usa a diretriz da ASH, sem crédito de leitura no Drive.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": false,
+    "externalReview": [
+      {
+        "title": "ASH — diretriz de trombocitopenia induzida por heparina",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6258919/",
+        "scope": "Uso do escore 4Ts, manejo conforme probabilidade clínica e interpretação de exames."
+      }
+    ],
+    "sourceCoverage": []
+  }
+}
