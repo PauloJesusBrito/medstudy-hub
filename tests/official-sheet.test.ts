@@ -2,7 +2,7 @@ import { describe, expect, test } from 'vitest';
 import { gradeOfficialSheet } from '../src/lib/official-sheet';
 import { findOfficialSheet, publicOfficialSheets } from '../src/lib/official-sheets-data';
 import { POST } from '../src/app/api/residencia/oficial/route';
-import { compareAmpSurgery, compareUepaOpening } from '../src/lib/residency-analysis';
+import { compareAmpSurgery, compareSusPeClinical, compareUepaOpening } from '../src/lib/residency-analysis';
 import { examsFor } from '../src/lib/residency';
 
 describe('folhas oficiais AMB/AMRIGS',()=>{
@@ -66,4 +66,13 @@ test('UEPA: cinco edições válidas de acesso direto e retificação 2026',()=>
  expect(findOfficialSheet('uepa-2026-grupo-a')?.answers[72]).toBe('D');
  expect(compareUepaOpening().topics[0]).toEqual(['SUS, políticas e organização da atenção primária',15]);
  expect(compareUepaOpening().total).toBe(50);
+});
+
+test('SUS-PE identifica cinco provas e um recorte de 100 itens de Clínica',()=>{
+ const exams=publicOfficialSheets('sus-pe');
+ expect(exams).toHaveLength(5);
+ for(const p of exams) expect(p).toMatchObject({officialTime:false,alternatives:5,questions:100});
+ expect(findOfficialSheet('suspe-2026-grupo1')?.answers[11]).toBeNull();
+ expect(compareSusPeClinical().total).toBe(100);
+ expect(compareSusPeClinical().topics[0]).toEqual(['Endocrinologia e metabolismo',15]);
 });

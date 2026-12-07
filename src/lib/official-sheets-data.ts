@@ -21,6 +21,12 @@ import uepa2024 from './official-data/uepa-2024-grupo-a-gabarito-verificado.json
 import uepa2025 from './official-data/uepa-2025-grupo-a-gabarito-verificado.json';
 import uepa2026 from './official-data/uepa-2026-grupo-a-gabarito-verificado.json';
 
+import suspe2022 from './official-data/suspe-2022-grupo1-gabarito-verificado.json';
+import suspe2023 from './official-data/suspe-2023-grupo1-gabarito-verificado.json';
+import suspe2024 from './official-data/suspe-2024-grupo1-gabarito-verificado.json';
+import suspe2025 from './official-data/suspe-2025-grupo1-gabarito-verificado.json';
+import suspe2026 from './official-data/suspe-2026-grupo1-gabarito-verificado.json';
+
 const amrigs = [year2025, year2024, year2023, year2022].map((edition) => ({
   ...edition,
   alternatives: 4 as const,
@@ -54,7 +60,10 @@ const enare = [{
 const uepa = [uepa2026,uepa2025,uepa2024,uepa2023,uepa2022].map(edition=>({
   ...edition, alternatives:5 as const, questions:edition.answers.length, officialTime:true, answers:edition.answers as OfficialKeyEntry[],
 }));
-const editions = [...amrigs, ...amp, ...fmusp, ...enare, ...uepa];
+const suspe=[suspe2026,suspe2025,suspe2024,suspe2023,suspe2022].map(edition=>({
+ ...edition, alternatives:5 as const, questions:edition.answers.length, officialTime:false, answers:edition.answers as OfficialKeyEntry[],
+}));
+const editions = [...amrigs, ...amp, ...fmusp, ...enare, ...uepa, ...suspe];
 export function findOfficialSheet(id: string) { return editions.find(e => e.id === id); }
 function toPublic(entry:typeof editions[number]) {
   const {id,title,paper,answerSource,alternatives,questions,minutes,edition,exam,officialTime}=entry;

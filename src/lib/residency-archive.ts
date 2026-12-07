@@ -42,5 +42,13 @@ export const residencyArchive: readonly ArchiveRow[] = [
   {exam:'amp',year:2026,edition:'Ingresso 2027',kind:'edital',link:'https://ucamp.org.br/residencia-medica/531',notes:'Edital do Exame AMP de 2026; consulte retificações no portal.'},
   {exam:'fmusp',year:2026,edition:'Ingresso 2027',kind:'prova',link:'https://www.fuvest.br/wp-content/uploads/rm2027-prova-AD1-areasbasicas-acessodireto.pdf',notes:'Grupo AD1; caderno oficial, sem correção no Hub até conferir o gabarito definitivo.'},
   {exam:'amp',year:2026,edition:'Ingresso 2027',kind:'acervo',link:'https://ucamp.org.br/residencia-medica/539',notes:'Prova Geral, provas específicas e publicações oficiais da edição.'},
+
+  ...([
+    [2022,'https://www.upenet.com.br/concursos/22_Residencia%20Medica/RM_22_Provas_Gab.html'],
+    [2023,'https://www.upenet.com.br/concursos/23_Resid_Med/RM_23_Provas_Gab.html'],
+    [2024,'https://www.upenet.com.br/concursos/24_Resid_Med/'],
+    [2025,'https://www.upenet.com.br/concursos/25_RED_MED/'],
+    [2026,'https://www.upenet.com.br/concursos/2026/26_RED_MED/'],
+  ] as const).map(([year,link]):ArchiveRow=>({exam:'sus-pe',year,edition:`Ingresso ${year}`,kind:'acervo',link,notes:'Arquivo oficial do processo principal. Ano de ingresso pode diferir do ano em que a prova foi aplicada.'})),
 ];
 export const archiveLabels = {prova:'Caderno de prova',edital:'Edital',gabarito:'Gabarito',acervo:'Publicações da edição',anexo:'Anexo institucional',retificacao:'Retificação oficial'};
