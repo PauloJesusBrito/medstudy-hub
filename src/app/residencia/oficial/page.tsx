@@ -5,7 +5,7 @@ export const metadata = { title: 'Cadernos oficiais de Residência' };
 type Params = Promise<{ prova?: string | string[]; banca?: string | string[] }>;
 export default async function OfficialResidencyPage({searchParams}:{searchParams:Params}) {
   const {prova,banca}=await searchParams;
-  const board=banca==='amp'||banca==='amrigs'||banca==='fmusp'||banca==='enare'||banca==='uepa'||banca==='sus-pe' ? banca : '';
+  const board=banca==='amp'||banca==='amrigs'||banca==='fmusp'||banca==='enare'||banca==='uepa'||banca==='sus-pe'||banca==='sus-sp' ? banca : '';
   const selected=typeof prova==='string' && publicOfficialSheet(prova);
   return <>
     <p><a href={board ? '/residencia?selecao='+board+'#modelo' : '/residencia'}>Voltar ao acervo de Residência</a></p>
@@ -20,11 +20,12 @@ export default async function OfficialResidencyPage({searchParams}:{searchParams
       <a href="/residencia/oficial?banca=enare" aria-current={board==='enare'?'page':undefined}>ENARE</a>
       <a href="/residencia/oficial?banca=uepa" aria-current={board==='uepa'?'page':undefined}>UEPA/PSU Pará</a>
       <a href="/residencia/oficial?banca=sus-pe" aria-current={board==='sus-pe'?'page':undefined}>SUS Pernambuco</a>
+      <a href="/residencia/oficial?banca=sus-sp" aria-current={board==='sus-sp'?'page':undefined}>SUS-SP</a>
       <a href="/residencia/oficial?banca=amp" aria-current={board==='amp'?'page':undefined}>Exame AMP</a>
     </nav>
     <ul className="file-list">{publicOfficialSheets(board).map(sheet=><li key={sheet.id}>
       <a href={'/residencia/oficial?banca='+sheet.exam+'&prova='+sheet.id+'#folha'} aria-current={selected && selected.id===sheet.id?'page':undefined}>{sheet.title}</a>
-      <small>{sheet.questions} questões · Gabarito definitivo disponível</small>
+      <small>{sheet.questions} questões · {sheet.answerSourceLabel==='Gabarito definitivo oficial' ? 'Gabarito definitivo disponível' : 'Correção oficial após recursos'}</small>
     </li>)}</ul>
     {selected && <div id="folha"><OfficialSheetView key={selected.id} exam={selected} /></div>}
   </>;

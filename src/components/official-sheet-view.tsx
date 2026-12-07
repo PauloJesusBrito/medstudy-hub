@@ -3,7 +3,7 @@
 import { useEffect, useState } from 'react';
 import { gradeOfficialSheet, type OfficialMark, type OfficialLetter } from '@/lib/official-sheet';
 
-type Exam = {id:string; title:string; paper:string; answerSource:string; alternatives:4|5; questions:number; minutes:number; officialTime:boolean; rectification?:string|null};
+type Exam = {id:string; title:string; paper:string; answerSource:string; alternatives:4|5; questions:number; minutes:number; officialTime:boolean; rectification?:string|null; paperFile?:string|null; answerSourceLabel?:string; rectificationLabel?:string};
 type Result=ReturnType<typeof gradeOfficialSheet>;
 type Stored={marks:OfficialMark[]; starts:number; submitted?:Result;};
 const letters=['A','B','C','D','E'] as const;
@@ -55,7 +55,8 @@ export function OfficialSheetView({exam}:{exam:Exam}) {
   return <section className="practice-panel">
     <h2>Folha de respostas: {exam.title}</h2>
     <p>Abra o caderno oficial em outra aba. Aqui você marca as letras e vê a correção ao entregar. {exam.officialTime ? "O cronômetro segue o tempo total indicado na capa da prova." : "O cronômetro de estudo não representa necessariamente o tempo do edital."} Esta folha não reproduz enunciados e não calcula a nota oficial do processo seletivo.</p>
-    <a href={exam.paper} target="_blank" rel="noreferrer">Abrir caderno oficial</a>
+    <a href={exam.paper} target="_blank" rel="noreferrer">{exam.paperFile ? 'Baixar ZIP oficial da banca' : 'Abrir caderno oficial'}</a>
+    {exam.paperFile && <p>No ZIP, abra <code>{exam.paperFile}</code>.</p>}
     {error && <p role="alert">{error}</p>}
     {saved && (resetConfirm ? <p><button className="button secondary" disabled={busy} onClick={()=>{
       try{localStorage.removeItem(key);}catch{/* State still resets. */}
@@ -67,7 +68,7 @@ export function OfficialSheetView({exam}:{exam:Exam}) {
         <h3>Resultado da folha</h3>
         <p>{saved.submitted.hits} corretas · {saved.submitted.wrong} erradas · {saved.submitted.blank} em branco · {saved.submitted.annulled} anuladas</p>
         <p>{saved.submitted.rate === null ? 'Sem percentual calculável.' : `${saved.submitted.rate}% de acerto nas ${saved.submitted.valid} questões válidas.`}</p>
-        <p><a href={exam.answerSource} target="_blank" rel="noreferrer">Gabarito definitivo oficial</a>{exam.rectification && <> · <a href={exam.rectification} target="_blank" rel="noreferrer">Retificação posterior aplicada à correção</a></>}</p>
+        <p><a href={exam.answerSource} target="_blank" rel="noreferrer">{exam.answerSourceLabel ?? 'Gabarito definitivo oficial'}</a>{exam.rectification && <> · <a href={exam.rectification} target="_blank" rel="noreferrer">{exam.rectificationLabel ?? 'Retificação posterior aplicada à correção'}</a></>}</p>
         <label>Filtrar resultado <select value={filter} onChange={e=>setFilter(e.target.value)}><option value="">Todos</option><option value="correta">Corretas</option><option value="errada">Erradas</option><option value="em-branco">Em branco</option><option value="anulada">Anuladas</option></select></label>
         <ul className="file-list">{saved.submitted.rows.filter(row=>!filter||row.verdict===filter).map(row=><li key={row.number}>
           <strong>{row.number}. {row.verdict.replaceAll('-',' ')}</strong><span>Sua resposta: {row.selected ?? '—'} · Gabarito: {officialAnswer(row.answer)}</span>

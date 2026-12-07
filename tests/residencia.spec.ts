@@ -126,3 +126,18 @@ test('Pernambuco lista cinco cadernos e compara o bloco de Clínica por cinco an
  await page.getByRole('button',{name:'Confirmar entrega'}).click();
  await expect(page.getByText('1 corretas · 0 erradas · 95 em branco · 4 anuladas')).toBeVisible();
 });
+test('SUS-SP identifica ZIP, edital de recursos e separa organizadoras',async ({page})=>{
+ await page.goto('/residencia?uf=SP&busca=Emilio+Ribas');
+ await expect(page.getByRole('link',{name:'SUS-SP — Residência Médica',exact:true})).toBeVisible();
+ await page.goto('/residencia?uf=SP&ano=2025&busca=Emilio+Ribas');
+ await expect(page.getByRole('link',{name:'SUS-SP — Residência Médica',exact:true})).toHaveCount(0);
+ await page.goto('/residencia?uf=SP&selecao=sus-sp');
+ await expect(page.getByRole('heading',{name:'Temas observados no SUS-SP · Quadrix'})).toBeVisible();
+ await expect(page.getByRole('heading',{name:/SUS-SP 2026 · Vunesp · abertura de Clínica Médica/})).toBeVisible();
+ await page.getByRole('link',{name:'Abrir cadernos e corrigir minhas respostas'}).click();
+ await page.getByRole('link',{name:'SUS-SP 2025 — Acesso Direto (Quadrix)',exact:true}).click();
+ await expect(page.getByRole('link',{name:'Baixar ZIP oficial da banca'})).toHaveAttribute('href',/selecao\.net\.br.*\.zip$/);
+ await expect(page.locator('#folha code')).toHaveText('100-122_Especialidades_Acesso_Direto_Selecao_Publica_RM-2025_SES-SP_SUS-SP.pdf');
+ await page.getByRole('link',{name:'SUS-SP 2026 — Acesso Direto (Vunesp)',exact:true}).click();
+ await expect(page.getByRole('link',{name:'Abrir caderno oficial'})).toHaveAttribute('href',/documento\.vunesp\.com\.br/);
+});

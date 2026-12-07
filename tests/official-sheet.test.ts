@@ -2,7 +2,7 @@ import { describe, expect, test } from 'vitest';
 import { gradeOfficialSheet } from '../src/lib/official-sheet';
 import { findOfficialSheet, publicOfficialSheets } from '../src/lib/official-sheets-data';
 import { POST } from '../src/app/api/residencia/oficial/route';
-import { compareAmpSurgery, compareSusPeClinical, compareUepaOpening } from '../src/lib/residency-analysis';
+import { compareAmpSurgery, compareSusSpClinical, compareSusPeClinical, compareUepaOpening } from '../src/lib/residency-analysis';
 import { examsFor } from '../src/lib/residency';
 
 describe('folhas oficiais AMB/AMRIGS',()=>{
@@ -75,4 +75,19 @@ test('SUS-PE identifica cinco provas e um recorte de 100 itens de Clínica',()=>
  expect(findOfficialSheet('suspe-2026-grupo1')?.answers[11]).toBeNull();
  expect(compareSusPeClinical().total).toBe(100);
  expect(compareSusPeClinical().topics[0]).toEqual(['Endocrinologia e metabolismo',15]);
+});
+
+test('SUS-SP separa Quadrix de Vunesp e aplica as anulações oficiais',()=>{
+ const metadata=publicOfficialSheets('sus-sp');
+ expect(metadata.map(x=>x.edition)).toEqual(['2026','2025','2024','2023','2022']);
+ expect(metadata.every(x=>x.questions===100&&x.alternatives===5)).toBe(true);
+ expect(metadata.slice(1).every(x=>x.paper.endsWith('.zip')&&x.paperFile?.endsWith('.pdf'))).toBe(true);
+ expect(metadata[0]).toMatchObject({officialTime:true,minutes:300,answerSourceLabel:'Gabarito inicialmente publicado'});
+ expect(metadata[0].rectification).toContain('vunesp.com.br');
+ const keys=metadata.map(x=>findOfficialSheet(x.id)!.answers);
+ expect(keys.map(k=>k.flatMap((a,i)=>a===null?[i+1]:[]))).toEqual([[4,21,23,36],[78],[12,24,28,42,54,81],[5,9,15,24,33,34,46,95,98],[94,97]]);
+ expect(keys[2][76]).toBe('D');
+ expect(keys[3][91]).toBe('C');
+ expect(compareSusSpClinical()).toMatchObject({total:20,years:[2022,2023,2024,2025]});
+ expect(compareSusSpClinical().topics[0]).toEqual(['Cardiologia, vascular e ressuscitação',7]);
 });
