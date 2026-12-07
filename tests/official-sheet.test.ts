@@ -3,7 +3,7 @@ import { describe, expect, test } from 'vitest';
 import { gradeOfficialSheet } from '../src/lib/official-sheet';
 import { findOfficialSheet, publicOfficialSheets } from '../src/lib/official-sheets-data';
 import { POST } from '../src/app/api/residencia/oficial/route';
-import { compareAmpSurgery, compareUnicampShortOpening, compareHcpaOpening, compareHmtjSurgery, compareSesGoOpening, compareSusSpClinical, compareSusPeClinical, compareUepaOpening, residencySamples } from '../src/lib/residency-analysis';
+import { compareFmuspSurgery, compareAmpSurgery, compareUnicampShortOpening, compareHcpaOpening, compareHmtjSurgery, compareSesGoOpening, compareSusSpClinical, compareSusPeClinical, compareUepaOpening, residencySamples } from '../src/lib/residency-analysis';
 import { examsFor } from '../src/lib/residency';
 
 describe('folhas oficiais AMB/AMRIGS',()=>{
@@ -203,4 +203,14 @@ test('USP Ribeirão Preto confirma duas chaves pós-recursos sem criar folhas se
   expect(findOfficialSheet(sheet.id)!.answers.every(a=>a!==null)).toBe(true);
  }
  expect(residencyArchive.filter(r=>r.exam==='hcfmrp'&&r.kind==='gabarito').map(r=>r.year).sort()).toEqual([2022,2023,2024,2025,2026,2027]);
+});
+
+test('FMUSP compara apenas os blocos cirúrgicos dos cinco cadernos de acesso direto',()=>{
+ expect(compareFmuspSurgery()).toMatchObject({total:112,years:[2022,2023,2024,2025,2026]});
+ const bounds=[[1,20],[25,48],[49,72],[25,48],[1,20]];
+ for(const [i,row] of residencySamples.filter(s=>s.exam==='fmusp').entries()) {
+  const [start,end]=bounds[i];
+  expect(row.groups.flatMap(([,numbers])=>numbers).sort((a,b)=>a-b)).toEqual(Array.from({length:end-start+1},(_,pos)=>start+pos));
+ }
+ expect(publicOfficialSheets('fmusp').map(s=>s.edition).sort()).toEqual(['2022','2023','2024','2025']);
 });

@@ -54,6 +54,7 @@ export const residencyArchive: readonly ArchiveRow[] = [
   ...[2022,2023,2024,2025].map((year):ArchiveRow=>({exam:'amp',year,edition:`Ingresso ${year+1}`,kind:'edital',link:`https://ucamp.org.br/pdf/editais/edital-${year}.pdf`,notes:'Edital arquivado no portal UCAMP. As instituições podem variar por edição.'})),
   {exam:'amp',year:2026,edition:'Ingresso 2027',kind:'edital',link:'https://ucamp.org.br/residencia-medica/531',notes:'Edital do Exame AMP de 2026; consulte retificações no portal.'},
   {exam:'fmusp',year:2026,edition:'Ingresso 2027',kind:'prova',link:'https://www.fuvest.br/wp-content/uploads/rm2027-prova-AD1-areasbasicas-acessodireto.pdf',notes:'Grupo AD1; caderno oficial, sem correção no Hub até conferir o gabarito definitivo.'},
+  {exam:'fmusp',year:2026,edition:'Ingresso 2027',kind:'gabarito',link:'https://www.fuvest.br/residencia-medica-fmusp-fuvest-divulga-gabarito-da-prova-em-07-12/',notes:'Chave pré-recursos, apenas para consulta no portal FUVEST; não usada para corrigir no Hub.'},
   {exam:'amp',year:2026,edition:'Ingresso 2027',kind:'acervo',link:'https://ucamp.org.br/residencia-medica/539',notes:'Prova Geral, provas específicas e publicações oficiais da edição.'},
 
   {exam:'sus-sp',year:2022,edition:'Ingresso 2022',kind:'edital',link:'https://ses.saude.sp.gov.br/resources/crh/gsdrh/doe01-12-2021pp125-130residenciamedica.pdf',notes:'Abertura publicada no Diário Oficial do Estado.'},

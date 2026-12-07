@@ -1,0 +1,389 @@
+[
+  {
+    "exam": "fmusp",
+    "year": 2022,
+    "label": "FMUSP ingresso 2023 · A · questões 1–20",
+    "scope": "Classificação de 20 itens do bloco cirúrgico do caderno oficial. Não representa os 120 itens nem a frequência na prova inteira.",
+    "source": "https://www.fuvest.br/wp-content/uploads/rm2023_prova_residencia_A.pdf",
+    "groups": [
+      [
+        "Trauma e ressuscitação",
+        [
+          9,
+          10,
+          14,
+          18
+        ]
+      ],
+      [
+        "Abdome agudo e perfuração",
+        [
+          1,
+          3,
+          15
+        ]
+      ],
+      [
+        "Procedimentos e pós-operatório",
+        [
+          2,
+          5,
+          8
+        ]
+      ],
+      [
+        "Coloproctologia e oncologia",
+        [
+          4,
+          16
+        ]
+      ],
+      [
+        "Parede abdominal e hérnias",
+        [
+          6,
+          7
+        ]
+      ],
+      [
+        "Ortopedia e dor musculoesquelética",
+        [
+          19,
+          20
+        ]
+      ],
+      [
+        "Hepatobiliopancreática e hemorragia digestiva",
+        [
+          11
+        ]
+      ],
+      [
+        "Cirurgia pediátrica e urológica",
+        [
+          12
+        ]
+      ],
+      [
+        "Cirurgia de cabeça e pescoço",
+        [
+          13
+        ]
+      ],
+      [
+        "Vascular",
+        [
+          17
+        ]
+      ]
+    ]
+  },
+  {
+    "exam": "fmusp",
+    "year": 2023,
+    "label": "FMUSP ingresso 2024 · A1 · questões 25–48",
+    "scope": "Classificação de 24 itens do bloco cirúrgico do caderno oficial, com o número e o tema de cada item conferidos nas páginas 10 a 18. Não representa as demais áreas do caderno.",
+    "source": "https://www.fuvest.br/wp-content/uploads/rm_2024_a1.pdf",
+    "groups": [
+      [
+        "Procedimentos e pós-operatório",
+        [
+          29,
+          37,
+          39,
+          41,
+          47
+        ]
+      ],
+      [
+        "Coloproctologia e oncologia",
+        [
+          25,
+          26,
+          32,
+          42
+        ]
+      ],
+      [
+        "Hepatobiliopancreática e hemorragia digestiva",
+        [
+          27,
+          40,
+          43,
+          44
+        ]
+      ],
+      [
+        "Trauma e ressuscitação",
+        [
+          30,
+          31,
+          34,
+          35
+        ]
+      ],
+      [
+        "Parede abdominal e hérnias",
+        [
+          28
+        ]
+      ],
+      [
+        "Ortopedia e dor musculoesquelética",
+        [
+          33
+        ]
+      ],
+      [
+        "Oncologia de partes moles",
+        [
+          36
+        ]
+      ],
+      [
+        "Abdome agudo e perfuração",
+        [
+          38
+        ]
+      ],
+      [
+        "Oncologia cutânea",
+        [
+          45
+        ]
+      ],
+      [
+        "Cirurgia de cabeça e pescoço",
+        [
+          46
+        ]
+      ],
+      [
+        "Vascular",
+        [
+          48
+        ]
+      ]
+    ]
+  },
+  {
+    "exam": "fmusp",
+    "year": 2024,
+    "label": "FMUSP ingresso 2025 · A1 · questões 49–72",
+    "scope": "Classificação de 24 itens do bloco cirúrgico do caderno oficial. Não representa os 120 itens nem a frequência na prova inteira.",
+    "source": "https://www.fuvest.br/wp-content/uploads/2024-12-01_rm2025_prova-areasbasicasedeacessodireto_grupo-a1.pdf",
+    "groups": [
+      [
+        "Hepatobiliopancreática e hemorragia digestiva",
+        [
+          52,
+          57,
+          58,
+          67,
+          68
+        ]
+      ],
+      [
+        "Trauma e ressuscitação",
+        [
+          49,
+          53,
+          59,
+          60
+        ]
+      ],
+      [
+        "Procedimentos e pós-operatório",
+        [
+          54,
+          61,
+          65
+        ]
+      ],
+      [
+        "Abdome agudo e perfuração",
+        [
+          56,
+          63,
+          70
+        ]
+      ],
+      [
+        "Parede abdominal e hérnias",
+        [
+          50,
+          51
+        ]
+      ],
+      [
+        "Cirurgia pediátrica e urológica",
+        [
+          64,
+          72
+        ]
+      ],
+      [
+        "Oncologia cutânea",
+        [
+          55
+        ]
+      ],
+      [
+        "Ortopedia e dor musculoesquelética",
+        [
+          62
+        ]
+      ],
+      [
+        "Coloproctologia e oncologia",
+        [
+          66
+        ]
+      ],
+      [
+        "Vascular",
+        [
+          69
+        ]
+      ],
+      [
+        "Cirurgia de cabeça e pescoço",
+        [
+          71
+        ]
+      ]
+    ]
+  },
+  {
+    "exam": "fmusp",
+    "year": 2025,
+    "label": "FMUSP ingresso 2026 · AD1 · questões 25–48",
+    "scope": "Recorte de 24 itens do trecho cirúrgico do caderno de 120 questões. Temas classificados por questão; não corresponde à abertura nem à prova inteira.",
+    "source": "https://www.fuvest.br/wp-content/uploads/rm2026-prova-AD1-areasbasicas-acessodireto.pdf",
+    "groups": [
+      [
+        "Hepatobiliopancreática e hemorragia digestiva",
+        [
+          35,
+          36,
+          41,
+          42,
+          43
+        ]
+      ],
+      [
+        "Abdome agudo e perfuração",
+        [
+          33,
+          37,
+          40,
+          47
+        ]
+      ],
+      [
+        "Procedimentos e pós-operatório",
+        [
+          26,
+          28,
+          34,
+          46
+        ]
+      ],
+      [
+        "Trauma e ressuscitação",
+        [
+          27,
+          38,
+          44,
+          45
+        ]
+      ],
+      [
+        "Coloproctologia e oncologia",
+        [
+          25,
+          30,
+          31
+        ]
+      ],
+      [
+        "Cirurgia pediátrica e urológica",
+        [
+          29,
+          32
+        ]
+      ],
+      [
+        "Ortopedia e dor musculoesquelética",
+        [
+          39,
+          48
+        ]
+      ]
+    ]
+  },
+  {
+    "exam": "fmusp",
+    "year": 2026,
+    "label": "FMUSP ingresso 2027 · AD1 · questões 1–20",
+    "scope": "Classificação temática dos 20 primeiros itens do AD1, aplicado em dezembro de 2026. Não representa o caderno completo ou outros anos. Correção automática ainda indisponível; a chave publicada inicialmente era pré-recursos.",
+    "source": "https://www.fuvest.br/wp-content/uploads/rm2027-prova-AD1-areasbasicas-acessodireto.pdf",
+    "groups": [
+      [
+        "Abdome agudo e perfuração",
+        [
+          1,
+          3,
+          14,
+          20
+        ]
+      ],
+      [
+        "Hepatobiliopancreática e hemorragia digestiva",
+        [
+          5,
+          8,
+          9,
+          10
+        ]
+      ],
+      [
+        "Parede abdominal e hérnias",
+        [
+          4,
+          11,
+          13
+        ]
+      ],
+      [
+        "Procedimentos e pós-operatório",
+        [
+          12,
+          18,
+          19
+        ]
+      ],
+      [
+        "Cirurgia pediátrica e urológica",
+        [
+          2,
+          15
+        ]
+      ],
+      [
+        "Trauma e ressuscitação",
+        [
+          6,
+          7
+        ]
+      ],
+      [
+        "Vascular",
+        [
+          16,
+          17
+        ]
+      ]
+    ]
+  }
+]

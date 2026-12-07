@@ -2617,5 +2617,137 @@
         "url": "https://prosel.uepa.br/wp-content/uploads/PSS_RM_2026_Grupo-A-Acesso-Direto.pdf"
       }
     ]
+  },
+  {
+    "id": "res-fmusp-2027-endoscopia-varizes-tempo",
+    "area": "Clínica Médica",
+    "theme": "Momento da endoscopia na suspeita de hemorragia varicosa",
+    "stem": "Em um hospital com endoscopista de plantão, uma pessoa com cirrose chega às 14h com suspeita de sangramento varicoso. Após a reanimação inicial está estável, com proteção adequada das vias aéreas. Segundo o consenso Baveno VII, até quando é recomendado realizar a endoscopia digestiva alta?",
+    "options": [
+      "Até 2h da madrugada seguinte, contando 12 horas desde a apresentação.",
+      "Até 14h do dia seguinte, contando 24 horas desde a apresentação.",
+      "Até 8h da manhã seguinte, contando 18 horas desde a apresentação.",
+      "Até 20h do dia seguinte, contando 30 horas desde a apresentação."
+    ],
+    "answer": 0,
+    "explanations": [
+      "O consenso recomenda endoscopia em até 12 horas da apresentação após a reanimação hemodinâmica, quando segura.",
+      "O alvo no sangramento varicoso suspeito é mais precoce que 24 horas.",
+      "Dezoito horas ultrapassam a janela recomendada após estabilização.",
+      "Trinta horas ultrapassam a janela recomendada para suspeita de sangramento varicoso."
+    ],
+    "evidence": {
+      "title": "Baveno VII · Consenso em hipertensão portal",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11090185/",
+      "year": 2022,
+      "section": "Recomendação 6.17"
+    },
+    "origins": [
+      {
+        "exam": "fmusp",
+        "year": 2026,
+        "question": 8,
+        "url": "https://www.fuvest.br/wp-content/uploads/rm2027-prova-AD1-areasbasicas-acessodireto.pdf"
+      }
+    ]
+  },
+  {
+    "id": "res-fmusp-2027-aorta-vigilancia-anual",
+    "area": "Cirurgia",
+    "theme": "Vigilância de aneurisma de aorta abdominal",
+    "stem": "Um homem de 69 anos tem aneurisma infrarrenal assintomático de 4,4 cm, sem crescimento acelerado, bem visualizado no ultrassom. Segundo a diretriz ACC/AHA, qual intervalo de vigilância é usual nesta faixa?",
+    "options": [
+      "Ultrassom em três anos.",
+      "Ultrassom a cada 12 meses.",
+      "Ultrassom a cada seis meses.",
+      "Ultrassom a cada dois anos."
+    ],
+    "answer": 1,
+    "explanations": [
+      "O intervalo de três anos é reservado a diâmetros menores, de 3,0 a 3,9 cm.",
+      "Para homens com 4,0 a 4,9 cm, recomenda-se ultrassonografia anual.",
+      "Essa vigilância mais próxima é recomendada em homens a partir de 5,0 cm, não aos 4,4 cm.",
+      "A diretriz não recomenda intervalo bienal para homens nessa faixa de diâmetro."
+    ],
+    "evidence": {
+      "title": "ACC/AHA · Diretriz de doenças da aorta",
+      "url": "https://doi.org/10.1161/CIR.0000000000001106",
+      "year": 2022,
+      "section": "Seção 6.4.3.2 · vigilância de aneurisma de aorta abdominal"
+    },
+    "origins": [
+      {
+        "exam": "fmusp",
+        "year": 2026,
+        "question": 17,
+        "url": "https://www.fuvest.br/wp-content/uploads/rm2027-prova-AD1-areasbasicas-acessodireto.pdf"
+      }
+    ]
+  },
+  {
+    "id": "res-fmusp-2024-hernia-cobertura-femoral",
+    "area": "Cirurgia",
+    "theme": "Cobertura femoral na cirurgia de hérnia da virilha",
+    "stem": "Uma mulher com hérnia da virilha sintomática fará reparo eletivo. A equipe planeja acesso pré-peritoneal para não deixar passar um defeito femoral concomitante. Além dos orifícios inguinais, que abertura a prótese deve cobrir nesse planejamento?",
+    "options": [
+      "Somente a abertura do canal obturatório.",
+      "Somente o anel umbilical.",
+      "O orifício femoral.",
+      "Somente a linha semilunar."
+    ],
+    "answer": 2,
+    "explanations": [
+      "O canal obturatório não substitui a cobertura do defeito femoral.",
+      "O anel umbilical não faz parte do campo da hérnia da virilha.",
+      "A abordagem pré-peritoneal facilita avaliar e cobrir os orifícios inguinais e o femoral, evitando um defeito despercebido.",
+      "A linha semilunar está relacionada a outro local de defeito da parede abdominal."
+    ],
+    "evidence": {
+      "title": "HerniaSurge · Diretriz internacional de hérnias da virilha",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5809582/",
+      "year": 2018,
+      "section": "Capítulo 16 · Hérnias da virilha em mulheres"
+    },
+    "origins": [
+      {
+        "exam": "fmusp",
+        "year": 2023,
+        "question": 28,
+        "url": "https://www.fuvest.br/wp-content/uploads/rm_2024_a1.pdf"
+      }
+    ]
+  },
+  {
+    "id": "res-fmusp-2025-pancreatite-necrose-esteril-antibiotico",
+    "area": "Cirurgia",
+    "theme": "Antibióticos na necrose pancreática estéril",
+    "stem": "Na segunda semana de pancreatite aguda biliar, uma tomografia mostra necrose pancreática sem gás. A paciente melhora com o suporte, não tem evidências clínicas de infecção e não tem outro foco. Qual estratégia de antibióticos é recomendada neste momento?",
+    "options": [
+      "Iniciar carbapenêmico até a resolução radiológica da necrose.",
+      "Iniciar ceftriaxona e metronidazol por cinco dias para prevenir infecção.",
+      "Iniciar ciprofloxacino profilático e manter até a alta.",
+      "Não usar antibiótico profilático; reavaliar se surgirem sinais de infecção."
+    ],
+    "answer": 3,
+    "explanations": [
+      "Carbapenêmico profilático não está indicado na necrose estéril.",
+      "Um curso curto não altera a indicação: não há recomendação de profilaxia na necrose estéril.",
+      "A capacidade de penetração tecidual não justifica o uso profilático na ausência de infecção.",
+      "A diretriz não recomenda profilaxia na pancreatite grave ou na necrose estéril; suspeita de infecção muda a avaliação."
+    ],
+    "evidence": {
+      "title": "American College of Gastroenterology · Diretriz de pancreatite aguda",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13221274/",
+      "year": 2024,
+      "section": "Tabela 2, recomendação 8, e conceitos-chave sobre antibióticos"
+    },
+    "origins": [
+      {
+        "exam": "fmusp",
+        "year": 2024,
+        "question": 58,
+        "url": "https://www.fuvest.br/wp-content/uploads/2024-12-01_rm2025_prova-areasbasicasedeacessodireto_grupo-a1.pdf"
+      }
+    ]
   }
 ]

@@ -1,3 +1,4 @@
+import fmuspSurgery from './official-data/fmusp-2022-2026-cirurgia.json';
 import hcfmrpSamples from './official-data/hcfmrp-2026-2027-amostras-iniciais.json';
 import unicampSamples from './official-data/unicamp-2023-2027-amostras-manha.json';
 import hcpaSamples from './official-data/hcpa-2022-2027-analise-inicial.json';
@@ -21,7 +22,7 @@ export const residencySamples:readonly Sample[]=[{
  groups:[
   ['Infecções e uso de antimicrobianos',[2,4,6,7,8,16,19]],['Neurologia e saúde mental',[3,12,13,20]],['Endocrinologia e metabolismo',[1,5,9]],['Doenças respiratórias crônicas',[15,18]],['Cardiologia',[17]],['Nefrologia',[14]],['Reumatologia',[11]],['Imunização',[10]],
  ],
-},...[enareClinica,enareCirurgia,...ampSamples,...uepaSamples,...uepaSupplemental,...suspeSamples,...susspSamples,...sesgoSamples,...dfSamples,...enamedSamples,...ceSamples,...hmtjSamples,...hcpaSamples,...unicampSamples,...hcfmrpSamples].map(s=>({...s,groups:s.groups.filter(g=>(g[1] as number[]).length) as [string, number[]][] }))];
+},...[enareClinica,enareCirurgia,...ampSamples,...uepaSamples,...uepaSupplemental,...suspeSamples,...susspSamples,...sesgoSamples,...dfSamples,...enamedSamples,...ceSamples,...hmtjSamples,...hcpaSamples,...unicampSamples,...hcfmrpSamples,...fmuspSurgery].map(s=>({...s,groups:s.groups.filter(g=>(g[1] as number[]).length) as [string, number[]][] }))];
 
 export const historicalNotes:Record<string,string> = {
  enare:'Compare Enamed 2025/2026 com Enamed; as edições anteriores do Enare têm banca e matriz próprias. Não agregamos os dois períodos num ranking único.',
@@ -32,9 +33,10 @@ export const historicalNotes:Record<string,string> = {
  'sus-pe':'O gabarito oficial identifica em todas as cinco edições as cinco grandes áreas, com 20 questões por bloco. Classificamos os 100 itens de Clínica Médica ao longo das cinco edições, não as 500 questões totais.',
  uepa:'As cinco edições analisadas são do Grupo A de acesso direto, não dos grupos de pré-requisito ou dos certames suplementares. As questões anuladas podem contar como tema que apareceu, mas não afetam a nota da folha.',
  amp:'A prova geral não é a prova de pré-requisito. A análise abaixo usa apenas os blocos de Cirurgia das provas gerais de 2025 e 2026, com 20 questões de cada ano.',
- fmusp:'Os acervos separam a prova objetiva por grupos e modalidades. As cinco edições estão catalogadas, mas ainda falta classificar as questões antes de indicar incidência por tema.',
+ fmusp:'A análise usa um caderno de acesso direto por edição de ingresso (2023–2027). A posição de Cirurgia muda entre os cadernos; confira a numeração e o tamanho de cada recorte.',
 };
 
+export function compareFmuspSurgery() { return compareSamples('fmusp'); }
 export function compareHmtjSurgery() { return compareSamples('hmtj'); }
 export function compareHcpaOpening() { return compareSamples('hcpa', s=>s.year>=2023); }
 export function compareUnicampShortOpening() { return compareSamples('unicamp',s=>s.year>=2024); }
