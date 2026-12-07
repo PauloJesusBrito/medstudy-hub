@@ -445,7 +445,12 @@
     "estado-hiperglicemico-hiperosmolar-osmolalidade",
     "retinopatia-diabetica-rastreamento-assintomatico",
     "pe-diabetico-monofilamento-protecao-e-risco",
-    "prematuro-menos-34-semanas-termoprotecao"
+    "prematuro-menos-34-semanas-termoprotecao",
+    "tuberculose-pediatrica-escore-na-suspeita-pulmonar",
+    "cefaleia-pediatrica-quando-investigar-sinais-alarme",
+    "violencia-sexual-acolhimento-primeiro-atendimento",
+    "ulcera-genital-avaliacao-sifilis-herpes",
+    "crianca-rebaixamento-consciencia-avaliacao-inicial"
   ],
   "areas": [
     [

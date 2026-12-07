@@ -1,0 +1,144 @@
+{
+  "schemaVersion": 1,
+  "id": "violencia-sexual-acolhimento-primeiro-atendimento",
+  "legacyIndex": null,
+  "area": "Ginecologia e Obstetrícia",
+  "specialty": "Ginecologia",
+  "title": "Violência sexual: o atendimento de saúde não exige boletim de ocorrência",
+  "subtitle": "Acolhimento, prevenção oportuna e continuidade do cuidado no SUS",
+  "summary": [
+    [
+      "Ofereça segurança, privacidade e escolha",
+      "Acolha sem responsabilizar a pessoa, escute sem exigir detalhes desnecessários e explique cada etapa. Não condicione o cuidado a boletim de ocorrência ou a lesão visível. Explique sigilo e fluxos legais de proteção ou notificação quando aplicáveis."
+    ],
+    [
+      "Avalie medidas que têm janela de oportunidade",
+      "Aborde lesões e riscos imediatos. Conforme situação, avalie PEP ao HIV o quanto antes e no máximo em 72 horas quando indicada, manejo de hepatite B e outras ISTs e anticoncepção de emergência. A decisão se baseia em avaliação clínica e protocolo vigente."
+    ],
+    [
+      "Garanta continuidade mesmo fora das janelas iniciais",
+      "Pessoa que chega depois ainda deve receber cuidado. Ofereça testagem e reavaliações indicadas, suporte psicossocial, medidas de segurança e orientação de retorno. Registre de forma cuidadosa, com respeito à privacidade e ao consentimento."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Ofereça segurança, privacidade e escolha",
+      "html": "<p>Acolha sem responsabilizar a pessoa, escute sem exigir detalhes desnecessários e explique cada etapa. Não condicione o cuidado a boletim de ocorrência ou a lesão visível. Explique sigilo e fluxos legais de proteção ou notificação quando aplicáveis.</p>"
+    },
+    {
+      "title": "Avalie medidas que têm janela de oportunidade",
+      "html": "<p>Aborde lesões e riscos imediatos. Conforme situação, avalie PEP ao HIV o quanto antes e no máximo em 72 horas quando indicada, manejo de hepatite B e outras ISTs e anticoncepção de emergência. A decisão se baseia em avaliação clínica e protocolo vigente.</p>"
+    },
+    {
+      "title": "Garanta continuidade mesmo fora das janelas iniciais",
+      "html": "<p>Pessoa que chega depois ainda deve receber cuidado. Ofereça testagem e reavaliações indicadas, suporte psicossocial, medidas de segurança e orientação de retorno. Registre de forma cuidadosa, com respeito à privacidade e ao consentimento.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "Ministério da Saúde — orientações de atenção à violência sexual",
+      "url": "https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/s/saude-da-mulher/saude-sexual-e-reprodutiva/violencia-sexual/violencia-sexual"
+    },
+    {
+      "title": "Ministério da Saúde — PCDT de profilaxia pós-exposição",
+      "url": "https://www.gov.br/saude/pt-br/assuntos/pcdt/p/profilaxia-pos-exposicao-de-risco-pep-a-infeccao-pelo-hiv/view"
+    },
+    {
+      "title": "Ministério da Saúde — Nota Técnica 7/2026 sobre PEP em casos de violência sexual",
+      "url": "https://esppe.saude.pe.gov.br/pluginfile.php/279056/mod_folder/content/0/Nota%20Te%CC%81cnica%20n%C2%BA%207.2026%20-%20atualiza%20recomendac%CC%A7o%CC%83es%20de%20PEP%20em%20casos%20de%20viole%CC%82ncia%20sexual.pdf?forcedownload=1"
+    }
+  ],
+  "case": {
+    "title": "Pessoa procura assistência sem registro policial",
+    "presentation": "Pessoa adulta chega 24 horas após situação de violência sexual e pergunta se precisa registrar boletim antes de ser atendida.",
+    "question": "Qual resposta orienta o cuidado?",
+    "options": [
+      "Acolher de imediato e avaliar medidas indicadas sem exigir boletim",
+      "Orientar que volte somente após boletim",
+      "Aguardar lesões aparecerem para oferecer cuidados",
+      "Adiar até todos os resultados não urgentes ficarem prontos"
+    ],
+    "answer": 0,
+    "explanation": "No SUS, o atendimento não depende do registro policial e as medidas com janela de tempo devem ser avaliadas prontamente.",
+    "reference": {
+      "title": "Ministério da Saúde — orientações de atenção à violência sexual",
+      "url": "https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/s/saude-da-mulher/saude-sexual-e-reprodutiva/violencia-sexual/violencia-sexual"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "violencia-sexual-acolhimento-primeiro-atendimento:f001",
+      "question": "O atendimento pode ser oferecido sem boletim?",
+      "answer": "Sim. A pessoa não deve ter o cuidado condicionado a boletim de ocorrência."
+    },
+    {
+      "id": "violencia-sexual-acolhimento-primeiro-atendimento:f002",
+      "question": "E após 72 horas?",
+      "answer": "O atendimento continua indicado, mesmo quando a janela para iniciar PEP ao HIV tenha passado."
+    }
+  ],
+  "questions": [
+    {
+      "id": "violencia-sexual-acolhimento-primeiro-atendimento:q001",
+      "stem": "Uma pessoa adulta procura o serviço de saúde cerca de 30 horas após uma situação de violência sexual. Ela não fez boletim de ocorrência, tem receio de ser julgada e ainda não conversou com equipe de saúde. A unidade pode acolher e avaliar medidas preventivas, mas um profissional sugere pedir registro policial primeiro.\n\nQual resposta deve orientar o atendimento?",
+      "options": [
+        "Aguardar boletim para começar a avaliação clínica",
+        "Acolher com privacidade e avaliar logo as medidas de prevenção e cuidado, independentemente de boletim",
+        "Oferecer atendimento somente se houver lesões visíveis",
+        "Encerrar o cuidado após a primeira avaliação, sem orientar seguimento"
+      ],
+      "answer": 1,
+      "explanation": "O acolhimento e a avaliação clínica não dependem de boletim e devem incluir medidas indicadas, consentimento, informação e orientação para seguimento.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Uma pessoa adulta procura o serviço de saúde cerca de 30 horas após uma situação de violência sexual. Ela não fez boletim de ocorrência, tem receio de ser julgada e ainda não conversou com equipe de saúde. A unidade pode acolher e avaliar medidas preventivas, mas um profissional sugere pedir registro policial primeiro.\n\nQual resposta deve orientar o atendimento?",
+        "options": [
+          "Aguardar boletim para começar a avaliação clínica",
+          "Acolher com privacidade e avaliar logo as medidas de prevenção e cuidado, independentemente de boletim",
+          "Oferecer atendimento somente se houver lesões visíveis",
+          "Encerrar o cuidado após a primeira avaliação, sem orientar seguimento"
+        ],
+        "answer": 1,
+        "why": [
+          "Exigir registro policial como condição para assistência cria uma barreira indevida e pode atrasar medidas preventivas em uma janela particularmente importante.",
+          "O acolhimento e a avaliação clínica não dependem de boletim e devem incluir medidas indicadas, consentimento, informação e orientação para seguimento.",
+          "Ausência de lesão visível não exclui necessidade de cuidado, prevenção ou suporte, e não é critério de elegibilidade para atendimento no SUS.",
+          "O atendimento inicial é apenas parte do cuidado. Testagem, reavaliação e apoio psicossocial podem ser necessários conforme o cenário e preferências."
+        ],
+        "key": "Cuidado oportuno, privacidade e seguimento não dependem de registro policial.",
+        "ref": "Ministério da Saúde — orientações de atenção à violência sexual",
+        "url": "https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/s/saude-da-mulher/saude-sexual-e-reprodutiva/violencia-sexual/violencia-sexual",
+        "checkedOn": "2026-12-07",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Os candidatos examinados foram excluídos por marca explícita de republicação não autorizada. Síntese temática com documentos oficiais, sem crédito de leitura.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-07",
+    "acervoConsultado": false,
+    "externalReview": [
+      {
+        "title": "Ministério da Saúde — orientações de atenção à violência sexual",
+        "url": "https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/s/saude-da-mulher/saude-sexual-e-reprodutiva/violencia-sexual/violencia-sexual",
+        "scope": "Atendimento integral, acesso sem boletim e componentes do cuidado."
+      },
+      {
+        "title": "Ministério da Saúde — PCDT de profilaxia pós-exposição",
+        "url": "https://www.gov.br/saude/pt-br/assuntos/pcdt/p/profilaxia-pos-exposicao-de-risco-pep-a-infeccao-pelo-hiv/view",
+        "scope": "Avaliação oportuna de indicação de PEP para HIV e outras medidas conforme exposição."
+      },
+      {
+        "title": "Ministério da Saúde — Nota Técnica 7/2026 sobre PEP em casos de violência sexual",
+        "url": "https://esppe.saude.pe.gov.br/pluginfile.php/279056/mod_folder/content/0/Nota%20Te%CC%81cnica%20n%C2%BA%207.2026%20-%20atualiza%20recomendac%CC%A7o%CC%83es%20de%20PEP%20em%20casos%20de%20viole%CC%82ncia%20sexual.pdf?forcedownload=1",
+        "scope": "Atualização operacional sobre medidas de prevenção na rede de saúde."
+      }
+    ],
+    "sourceCoverage": []
+  }
+}

@@ -1,5 +1,5 @@
-Warning: truncated output (original token count: 45780)
-Total output lines: 884
+Warning: truncated output (original token count: 46296)
+Total output lines: 896
 
 # Incorporação do conteúdo do Drive
 
@@ -372,11 +372,7 @@ A edição passa a 235 capítulos. As leituras abaixo são dirigidas, não abran
 
 | Área | Capítulo | Fonte do Drive | Escopo da leitura |
 |---|---|---|---|
-| Ginecologia e Obstetrícia | `primeira-consulta-pre-natal-na-aps` | [Estratégia MED — Assistência ao Pré-Natal, livro digital](https://drive.google.com/file/d/1Rp_H0kbZkmzSXLK60PzxodOfD41M9Sg8/view) | Leitura dirigida à primeira consulta, exames iniciais e estratificação …5780 tokens truncated…dirigida da seção 6.2 do exemplar canônico Pneumologia-extensivo / 9. Derrame pleural. Limiares e decisão atualizados pela BTS; não somar leitura ao espelho. Arquivo no grupo “9. Derrame pleural” da coleção “Pneumologia-extensivo”; não equivale à leitura integral da pasta. |
-| Clínica Médica | `hidradenite-supurativa-identificacao` | [Livro Estratégico — Miscelânea Dermatologia](https://drive.google.com/file/d/1XRZgTORuxNhHH5sp6Fzq6dThM9USMeDI/view) | Leitura dirigida da seção 11 sobre a distribuição das lesões, recorrência e cicatrizes. Arquivo no grupo “09. Miscelânea” da coleção “Dermatologia- Extensivo”; não equivale à leitura integral da pasta. |
-| Clínica Médica | `hiperparatireoidismo-primario-calcio-e-pth` | [Livro Estratégico — Metabolismo Ósseo e Mineral, Princípios e Fisiologia](https://drive.google.com/file/d/1kmmDUTyGksWiZfbWyGwQBZn8kFgfw8ej/view) | Leitura dirigida da seção 5.1.1 sobre resposta fisiológica do PTH ao cálcio. A confirmação diagnóstica e a avaliação de órgãos-alvo seguem a diretriz. Arquivo no grupo “12. Metabolismo Ósseo e Mineral - Princípios e Fisiologia” da coleção “Endocrinologia-extensivo”; não equivale à leitura integral da pasta. |
-| Clínica Médica | `angioectasia-colonica-sangramento-e-anemia` | [Livro Estratégico — Hemorragia Digestiva Baixa](https://drive.google.com/file/d/1mxg2R-M6ySaScQi_FWfMO3ZcCyemuSsJ/view) | Leitura dirigida da seção 1.2 sobre angiectasias, apresentação crônica e localização colônica. Arquivo no grupo “3 Hemorragia Digestiva Baixa” da coleção “Gastroenterologia - Extensivo”; não equivale à leitura integral da pasta. |
-| Clínica Médica | `asma-relacionada-ao-trabalho-investigacao` | [Livro Estratégico — Asma Brônquica](https://drive.google.com/file/d/1SCf6SCvr3gCVS8pJGYn2tCu4I5cs8nHb/view) | Leitura dirigida do quadro de situações especiais: distinção entre asma ocupacional e asma agravada pelo trabalho. Arquivo no grupo “6. Asma” da coleção “Pneumologia-extensivo”; não equivale à leitura integral da pasta. |
+| Ginecologia e Obstetrícia | `primeira-consulta-pre-natal-na-aps` | [Estratégia MED — Assistência ao Pré-Natal, livro digital](https://drive.google.com/file/d/1Rp_H0kbZkmzSXLK60PzxodOfD41M9Sg8/view) | Leitura dirigida à primeira consulta, exames iniciais e estratificação …6296 tokens truncated…a-extensivo”; não equivale à leitura integral da pasta. |
 
 ## Lote de classificação do diabetes, gestão do SUS, adrenal, proctologia e vertigem: cinco capítulos
 
@@ -773,3 +769,15 @@ A edição passa a 445 capítulos. As leituras abaixo são dirigidas, não abran
 | Clínica Médica | `retinopatia-diabetica-rastreamento-assintomatico` | [2. Complicações crônicas do diabetes.pdf](https://drive.google.com/file/d/1Sw6e3Jso-G9kOLrJhqohiV44s67KBR4t/view) | Leitura dirigida das seções iniciais de retinopatia e indicação de rastreamento; confrontada com SBD e ADA. Arquivo no grupo “(raiz da coleção)” da coleção “Endocrinologia-extensivo”; não equivale à leitura integral da pasta. |
 | Clínica Médica | `pe-diabetico-monofilamento-protecao-e-risco` | [2. Complicações crônicas do diabetes.pdf](https://drive.google.com/file/d/1Sw6e3Jso-G9kOLrJhqohiV44s67KBR4t/view) | Leitura dirigida das seções de rastreamento da neuropatia periférica e monofilamento; interpretação atual confrontada com SBD e ADA. Arquivo no grupo “(raiz da coleção)” da coleção “Endocrinologia-extensivo”; não equivale à leitura integral da pasta. |
 | Pediatria | `prematuro-menos-34-semanas-termoprotecao` | [1. Mapa mental - Reanimação neonatal.pdf](https://drive.google.com/file/d/1azRTNMuR6AcBcERgwFCtwPT7M8KZB__B/view) | Página 1: identificação do ramo de prematuridade e menção a plástico, touca e fonte de calor; OCR e conferência visual. Recomendações atuais vêm da SBP. Arquivo no grupo “27. Reanimação Neonatal” da coleção “Pediatria - Extensivo”; não equivale à leitura integral da pasta. |
+
+## Lote de atenção pediátrica e saúde sexual: cinco capítulos
+
+A edição passa a 450 capítulos. As leituras abaixo são dirigidas, não abrangem as questões, ilustrações ou o conjunto completo de arquivos dos grupos. Condutas ou gabaritos dos capítulos já revisados não foram alterados.
+
+| Área | Capítulo | Fonte do Drive | Escopo da leitura |
+|---|---|---|---|
+| Pediatria | `tuberculose-pediatrica-escore-na-suspeita-pulmonar` | Sem leitura textual: Pediatria - Extensivo / 45. Tuberculose na Infância | Os candidatos examinados foram excluídos por marca explícita de republicação não autorizada. Síntese temática com materiais oficiais, sem crédito de leitura. |
+| Pediatria | `cefaleia-pediatrica-quando-investigar-sinais-alarme` | Sem leitura textual: Pediatria - Extensivo / 37. Cefaleias na Infância | Os candidatos examinados foram excluídos por marca explícita de republicação não autorizada. Síntese temática com diretriz oficial, sem crédito de leitura. |
+| Ginecologia e Obstetrícia | `violencia-sexual-acolhimento-primeiro-atendimento` | Sem leitura textual: Ginecologia - Extensivo / 20. Assistência à Vítima de Violência Sexual | Os candidatos examinados foram excluídos por marca explícita de republicação não autorizada. Síntese temática com documentos oficiais, sem crédito de leitura. |
+| Ginecologia e Obstetrícia | `ulcera-genital-avaliacao-sifilis-herpes` | Sem leitura textual: Ginecologia - Extensivo / 19. Úlceras Genitais | Os candidatos examinados foram excluídos por marca explícita de republicação não autorizada. Síntese própria a partir do PCDT, sem crédito de leitura. |
+| Pediatria | `crianca-rebaixamento-consciencia-avaliacao-inicial` | Sem leitura textual: Pediatria - Extensivo / 43. Emergências Pediátricas; Neurologia-Extensivo / 1. Coma e Alterações da Consciência | Os candidatos examinados foram excluídos por marca explícita de republicação não autorizada. Síntese temática do cenário pediátrico com diretrizes oficiais, sem crédito de leitura. |
