@@ -41,6 +41,10 @@ export const exams = [
     type:'unificado', format:'Prova Geral para acesso direto: 100 questões de cinco alternativas, quatro horas de prova e 15 minutos de marcação nas edições verificadas.',
     source:'https://ucamp.org.br/residencia-medica/539', papers:'https://ucamp.org.br/residencia-medica',
     model:null, coverage:'Correção disponível para as edições 2023, 2025 e 2026. O catálogo reúne editais de 2022 a 2026; não confirma todos os cadernos dessas cinco edições.', seconds:180 },
+  { id:'sus-pe', uf:'PE', name:'SUS Pernambuco — Residência Médica', group:'SES-PE e instituições participantes', board:'IAUPE / UPENET', edition:'2026',
+    type:'unificado', format:'Grupo 01 de acesso direto: 100 questões, cinco alternativas e 20 itens por grande área nas edições verificadas.',
+    source:'https://www.upenet.com.br/concursos/2026/26_RED_MED/', papers:'https://www.upenet.com.br/concursos/2026/26_RED_MED/',
+    model:null, coverage:'Cinco edições de ingresso, 2022 a 2026, com cadernos e gabaritos definitivos. Não inclui seleções suplementares ou grupos de pré-requisito.', seconds:180 },
 ] as const;
 
 export type ResidencyExam = (typeof exams)[number];

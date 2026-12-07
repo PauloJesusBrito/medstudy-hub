@@ -113,3 +113,16 @@ test('UEPA filtra cinco cadernos e usa a resposta retificada da questão 73',asy
  await page.getByRole('button',{name:'Confirmar entrega'}).click();
  await expect(page.getByText('1 corretas · 0 erradas · 90 em branco · 9 anuladas')).toBeVisible();
 });
+
+test('Pernambuco lista cinco cadernos e compara o bloco de Clínica por cinco anos',async({page})=>{
+ await page.goto('/residencia?uf=PE&selecao=sus-pe');
+ await expect(page.getByText('Endocrinologia e metabolismo: 15/100',{exact:true})).toBeVisible();
+ await page.getByRole('link',{name:'Abrir cadernos e corrigir minhas respostas'}).click();
+ await expect(page.getByText('100 questões · Gabarito definitivo disponível')).toHaveCount(5);
+ await page.getByRole('link',{name:'SUS Pernambuco 2026 — Grupo 01, Acesso Direto',exact:true}).click();
+ await page.getByRole('button',{name:'Iniciar folha'}).click();
+ await page.getByLabel('Questão 1',{exact:true}).selectOption('B');
+ await page.getByRole('button',{name:'Entregar folha'}).click();
+ await page.getByRole('button',{name:'Confirmar entrega'}).click();
+ await expect(page.getByText('1 corretas · 0 erradas · 95 em branco · 4 anuladas')).toBeVisible();
+});

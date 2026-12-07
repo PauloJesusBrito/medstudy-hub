@@ -1,0 +1,402 @@
+[
+  {
+    "exam": "sus-pe",
+    "year": 2022,
+    "label": "SUS Pernambuco 2022 — Clínica Médica (1–20)",
+    "scope": "Bloco completo de Clínica Médica do Grupo 01, classificado pelo assunto principal. Não inclui outras áreas. As anuladas continuam visíveis como tema observado: 13.",
+    "source": "https://www.upenet.com.br/concursos/22_Residencia%20Medica/Prof_Gab/GR%2001%20AREAS%20BASICAS%20COM%20ACESSO%20DIRETO%202022.pdf",
+    "groups": [
+      [
+        "Cardiologia e risco cardiovascular",
+        [
+          10,
+          20
+        ]
+      ],
+      [
+        "Endocrinologia e metabolismo",
+        [
+          2,
+          6
+        ]
+      ],
+      [
+        "Gastroenterologia e hepatologia",
+        [
+          3,
+          15
+        ]
+      ],
+      [
+        "Nefrologia e distúrbios hidroeletrolíticos",
+        [
+          7,
+          11
+        ]
+      ],
+      [
+        "Infectologia e imunização",
+        [
+          14,
+          16,
+          19
+        ]
+      ],
+      [
+        "Pneumologia e insuficiência respiratória",
+        [
+          1
+        ]
+      ],
+      [
+        "Neurologia, saúde mental e geriatria cognitiva",
+        [
+          9
+        ]
+      ],
+      [
+        "Reumatologia e imunologia clínica",
+        [
+          8,
+          17
+        ]
+      ],
+      [
+        "Hematologia, coagulação e transfusão",
+        [
+          12
+        ]
+      ],
+      [
+        "Oncologia",
+        [
+          5,
+          13
+        ]
+      ],
+      [
+        "Terapia intensiva, urgências e toxicologia",
+        [
+          4,
+          18
+        ]
+      ]
+    ]
+  },
+  {
+    "exam": "sus-pe",
+    "year": 2023,
+    "label": "SUS Pernambuco 2023 — Clínica Médica (1–20)",
+    "scope": "Bloco completo de Clínica Médica do Grupo 01, classificado pelo assunto principal. Não inclui outras áreas.",
+    "source": "https://www.upenet.com.br/concursos/23_Resid_Med/Provas_Gab/GR%2001%20AREAS%20BASICAS%20COM%20ACESSO%20DIRETO%202023.pdf",
+    "groups": [
+      [
+        "Cardiologia e risco cardiovascular",
+        [
+          1,
+          3
+        ]
+      ],
+      [
+        "Endocrinologia e metabolismo",
+        [
+          6,
+          16
+        ]
+      ],
+      [
+        "Gastroenterologia e hepatologia",
+        [
+          4,
+          12,
+          13
+        ]
+      ],
+      [
+        "Infectologia e imunização",
+        [
+          11,
+          17,
+          20
+        ]
+      ],
+      [
+        "Pneumologia e insuficiência respiratória",
+        [
+          15,
+          19
+        ]
+      ],
+      [
+        "Neurologia, saúde mental e geriatria cognitiva",
+        [
+          7,
+          8
+        ]
+      ],
+      [
+        "Reumatologia e imunologia clínica",
+        [
+          5,
+          14,
+          18
+        ]
+      ],
+      [
+        "Hematologia, coagulação e transfusão",
+        [
+          10
+        ]
+      ],
+      [
+        "Comunicação clínica e documentação",
+        [
+          2
+        ]
+      ],
+      [
+        "Terapia intensiva, urgências e toxicologia",
+        [
+          9
+        ]
+      ]
+    ]
+  },
+  {
+    "exam": "sus-pe",
+    "year": 2024,
+    "label": "SUS Pernambuco 2024 — Clínica Médica (1–20)",
+    "source": "https://www.upenet.com.br/concursos/24_Resid_Med/PROVAS/GR%2001%20-%20%C3%81REAS%20B%C3%81SICAS%20COM%20ACESSO%20DIRETO%20%202024.pdf",
+    "groups": [
+      [
+        "Cardiologia e risco cardiovascular",
+        [
+          4
+        ]
+      ],
+      [
+        "Endocrinologia e metabolismo",
+        [
+          1,
+          5,
+          19
+        ]
+      ],
+      [
+        "Gastroenterologia e hepatologia",
+        [
+          9,
+          18
+        ]
+      ],
+      [
+        "Nefrologia e distúrbios hidroeletrolíticos",
+        [
+          3
+        ]
+      ],
+      [
+        "Infectologia e imunização",
+        [
+          6,
+          8,
+          16
+        ]
+      ],
+      [
+        "Pneumologia e insuficiência respiratória",
+        [
+          14
+        ]
+      ],
+      [
+        "Neurologia, saúde mental e geriatria cognitiva",
+        [
+          7,
+          15
+        ]
+      ],
+      [
+        "Reumatologia e imunologia clínica",
+        [
+          10,
+          13
+        ]
+      ],
+      [
+        "Hematologia, coagulação e transfusão",
+        [
+          20
+        ]
+      ],
+      [
+        "Oncologia",
+        [
+          2
+        ]
+      ],
+      [
+        "Comunicação clínica e documentação",
+        [
+          11,
+          17
+        ]
+      ],
+      [
+        "Prevenção e cuidado geriátrico",
+        [
+          12
+        ]
+      ]
+    ],
+    "scope": "Bloco completo de Clínica Médica do Grupo 01, classificado pelo assunto principal. Não inclui outras áreas. As anuladas continuam visíveis como tema observado: 20."
+  },
+  {
+    "exam": "sus-pe",
+    "year": 2025,
+    "label": "SUS Pernambuco 2025 — Clínica Médica (1–20)",
+    "scope": "Bloco completo de Clínica Médica do Grupo 01, classificado pelo assunto principal. Não inclui outras áreas.",
+    "source": "https://www.upenet.com.br/concursos/25_RED_MED/PROVAS/GR%2001%20ACESSO.pdf",
+    "groups": [
+      [
+        "Cardiologia e risco cardiovascular",
+        [
+          10,
+          16
+        ]
+      ],
+      [
+        "Endocrinologia e metabolismo",
+        [
+          2,
+          3,
+          7,
+          8,
+          11
+        ]
+      ],
+      [
+        "Gastroenterologia e hepatologia",
+        [
+          19
+        ]
+      ],
+      [
+        "Nefrologia e distúrbios hidroeletrolíticos",
+        [
+          13,
+          18
+        ]
+      ],
+      [
+        "Infectologia e imunização",
+        [
+          14,
+          15,
+          17
+        ]
+      ],
+      [
+        "Pneumologia e insuficiência respiratória",
+        [
+          4,
+          20
+        ]
+      ],
+      [
+        "Reumatologia e imunologia clínica",
+        [
+          5,
+          9
+        ]
+      ],
+      [
+        "Hematologia, coagulação e transfusão",
+        [
+          1,
+          6,
+          12
+        ]
+      ]
+    ]
+  },
+  {
+    "exam": "sus-pe",
+    "year": 2026,
+    "label": "SUS Pernambuco 2026 — Clínica Médica (1–20)",
+    "scope": "Bloco completo de Clínica Médica do Grupo 01, classificado pelo assunto principal. Não inclui outras áreas. As anuladas continuam visíveis como tema observado: 12.",
+    "source": "https://www.upenet.com.br/concursos/2026/26_RED_MED/provas-e-gab/PROVAS/GR%2001%20ACESSO.pdf",
+    "groups": [
+      [
+        "Cardiologia e risco cardiovascular",
+        [
+          10,
+          11
+        ]
+      ],
+      [
+        "Endocrinologia e metabolismo",
+        [
+          3,
+          7,
+          8
+        ]
+      ],
+      [
+        "Gastroenterologia e hepatologia",
+        [
+          4
+        ]
+      ],
+      [
+        "Nefrologia e distúrbios hidroeletrolíticos",
+        [
+          1,
+          13,
+          19
+        ]
+      ],
+      [
+        "Infectologia e imunização",
+        [
+          15,
+          17
+        ]
+      ],
+      [
+        "Pneumologia e insuficiência respiratória",
+        [
+          16,
+          20
+        ]
+      ],
+      [
+        "Neurologia, saúde mental e geriatria cognitiva",
+        [
+          5,
+          14,
+          18
+        ]
+      ],
+      [
+        "Reumatologia e imunologia clínica",
+        [
+          9
+        ]
+      ],
+      [
+        "Hematologia, coagulação e transfusão",
+        [
+          6,
+          12
+        ]
+      ],
+      [
+        "Oncologia",
+        [
+          2
+        ]
+      ]
+    ]
+  }
+]
