@@ -13,3 +13,13 @@ export const amrigsParticipants = [
   ['RO','Hospital Regional de Cacoal'], ['RO','Hospital de Base Dr. Ary Pinheiro'],
   ['RJ','Hospital Santa Cecília (Volta Redonda)'], ['ES','Vila Velha Hospital'],
 ] as const;
+
+export const ampCoremes='https://ucamp.org.br/residencia-medica/530';
+// A COREME listing is a source for that edition, not proof of a place in every modality.
+export const ampParticipants=[
+ 'Universidade Estadual do Oeste do Paraná — Francisco Beltrão (UNIOESTE)',
+ 'Universidade Estadual do Centro-Oeste (UNICENTRO)',
+ 'Hospital Vita Curitiba','Hospital São Vicente — Curitiba','Hospital São Lucas de Pato Branco',
+ 'Hospital Santa Casa de Ponta Grossa','Hospital Regional do Litoral','Hospital Santa Casa de Curitiba',
+ 'Hospital Evangélico de Londrina','Hospital Erasto Gaertner','Hospital do Rocio','Hospital Adauto Botelho',
+] as const;

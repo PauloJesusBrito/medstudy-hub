@@ -3,7 +3,7 @@
 import { useEffect, useState } from 'react';
 import { gradeOfficialSheet, type OfficialMark, type OfficialLetter } from '@/lib/official-sheet';
 
-type Exam = {id:string; title:string; paper:string; answerSource:string; alternatives:4|5; questions:number; minutes:number};
+type Exam = {id:string; title:string; paper:string; answerSource:string; alternatives:4|5; questions:number; minutes:number; officialTime:boolean};
 type Result=ReturnType<typeof gradeOfficialSheet>;
 type Stored={marks:OfficialMark[]; starts:number; submitted?:Result;};
 const letters=['A','B','C','D','E'] as const;
@@ -52,7 +52,7 @@ export function OfficialSheetView({exam}:{exam:Exam}) {
   }
   return <section className="practice-panel">
     <h2>Folha de respostas: {exam.title}</h2>
-    <p>Abra o caderno oficial em outra aba. Aqui você marca as letras e vê a correção ao entregar. O cronômetro de estudo não representa necessariamente o tempo do edital. Esta folha não reproduz enunciados e não calcula a nota oficial do processo seletivo.</p>
+    <p>Abra o caderno oficial em outra aba. Aqui você marca as letras e vê a correção ao entregar. {exam.officialTime ? "O cronômetro inclui o tempo de marcação previsto na capa da prova." : "O cronômetro de estudo não representa necessariamente o tempo do edital."} Esta folha não reproduz enunciados e não calcula a nota oficial do processo seletivo.</p>
     <a href={exam.paper} target="_blank" rel="noreferrer">Abrir caderno oficial</a>
     {error && <p role="alert">{error}</p>}
     {saved && (resetConfirm ? <p><button className="button secondary" disabled={busy} onClick={()=>{

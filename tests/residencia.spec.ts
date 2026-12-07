@@ -54,3 +54,17 @@ test('acha instituição AMRIGS por UF e corrige caderno sem mostrar o gabarito 
  await expect(rows).toHaveCount(3);
  await expect(rows.first()).toContainText('14. anulada');
 });
+
+test('AMP separa cadernos e mostra o recorte de cirurgia de duas edições',async({page})=>{
+ await page.goto('/residencia?uf=PR');
+ await page.getByRole('link',{name:'Exame AMP — Paraná',exact:true}).click();
+ await expect(page.getByText('Cirurgia digestiva e parede abdominal não oncológica: 15/40',{exact:true})).toBeVisible();
+ await page.getByRole('link',{name:'Abrir cadernos e corrigir minhas respostas'}).click();
+ await expect(page.getByRole('link',{name:/AMB\/AMRIGS 2022/})).toHaveCount(0);
+ await page.getByRole('link',{name:'AMP 2025 — Prova Geral (ingresso 2026)',exact:true}).click();
+ await page.getByRole('button',{name:'Iniciar folha'}).click();
+ await page.getByLabel('Questão 1',{exact:true}).selectOption('E');
+ await page.getByRole('button',{name:'Entregar folha'}).click();
+ await page.getByRole('button',{name:'Confirmar entrega'}).click();
+ await expect(page.getByText('1 corretas · 0 erradas · 95 em branco · 4 anuladas')).toBeVisible();
+});
