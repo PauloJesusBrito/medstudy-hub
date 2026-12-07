@@ -1,0 +1,138 @@
+{
+  "schemaVersion": 1,
+  "id": "tetralogia-fallot-crise-hipercianotica",
+  "legacyIndex": null,
+  "area": "Pediatria",
+  "specialty": "Cardiologia Pediátrica",
+  "title": "Tetralogia de Fallot: como reconhecer a crise hipercianótica",
+  "subtitle": "Mudança súbita do padrão de cianose em criança com cardiopatia",
+  "summary": [
+    [
+      "Compare com o padrão habitual",
+      "Em uma criança com tetralogia ainda não corrigida, cianose abruptamente mais intensa que a basal, respiração rápida e agitação ou prostração sugerem crise. Frequentemente há choro ou alimentação pouco antes. Alteração da consciência é sinal de gravidade."
+    ],
+    [
+      "Entenda o fluxo, não apenas o número",
+      "A redução do fluxo pulmonar e o aumento do desvio da direita para a esquerda reduzem a oxigenação sistêmica. O sopro pode ficar mais fraco porque diminui o fluxo pela via de saída pulmonar; isso não significa melhora."
+    ],
+    [
+      "Peça ajuda e evite aumentar a agitação",
+      "Acione a equipe de emergência, minimize manuseio e mantenha a criança calma. A posição joelhos ao peito pode ajudar quando tolerada. Oxigênio, monitorização e demais intervenções são coordenados pela equipe conforme evolução e protocolo local."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Compare com o padrão habitual",
+      "html": "<p>Em uma criança com tetralogia ainda não corrigida, cianose abruptamente mais intensa que a basal, respiração rápida e agitação ou prostração sugerem crise. Frequentemente há choro ou alimentação pouco antes. Alteração da consciência é sinal de gravidade.</p>"
+    },
+    {
+      "title": "Entenda o fluxo, não apenas o número",
+      "html": "<p>A redução do fluxo pulmonar e o aumento do desvio da direita para a esquerda reduzem a oxigenação sistêmica. O sopro pode ficar mais fraco porque diminui o fluxo pela via de saída pulmonar; isso não significa melhora.</p>"
+    },
+    {
+      "title": "Peça ajuda e evite aumentar a agitação",
+      "html": "<p>Acione a equipe de emergência, minimize manuseio e mantenha a criança calma. A posição joelhos ao peito pode ajudar quando tolerada. Oxigênio, monitorização e demais intervenções são coordenados pela equipe conforme evolução e protocolo local.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "Royal Children's Hospital — episódios cianóticos em cardiopatias congênitas",
+      "url": "https://www.rch.org.au/clinicalguide/guideline_index/Cyanotic_Episodes_in_Congenital_Heart_Disease/"
+    },
+    {
+      "title": "1. Mapas - Cardiopatias Congênitas.pdf",
+      "url": "https://drive.google.com/file/d/1lt6Gs560ouzlJnzSelHqv1sr9dxoiQes/view"
+    }
+  ],
+  "case": {
+    "title": "Cianose que piora após o choro",
+    "presentation": "Lactente com Fallot não corrigida piora subitamente após chorar e torna-se sonolento.",
+    "question": "Qual é a prioridade?",
+    "options": [
+      "Observar até a próxima consulta",
+      "Acionar a equipe de emergência, minimizar agitação e iniciar avaliação imediata",
+      "Prolongar a ausculta antes de chamar ajuda",
+      "Usar o sopro mais fraco como sinal de melhora"
+    ],
+    "answer": 1,
+    "explanation": "A piora abrupta com alteração do nível de consciência torna a hipótese de crise uma emergência.",
+    "reference": {
+      "title": "Royal Children's Hospital — episódios cianóticos em cardiopatias congênitas",
+      "url": "https://www.rch.org.au/clinicalguide/guideline_index/Cyanotic_Episodes_in_Congenital_Heart_Disease/"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "tetralogia-fallot-crise-hipercianotica:f001",
+      "question": "A crise exige que a cianose nunca tenha ocorrido antes?",
+      "answer": "Não. O achado é a piora aguda em relação ao padrão basal, especialmente com alteração da respiração ou do comportamento."
+    },
+    {
+      "id": "tetralogia-fallot-crise-hipercianotica:f002",
+      "question": "Por que o sopro pode ficar mais fraco?",
+      "answer": "Porque menos sangue passa pela via de saída pulmonar; a intensidade do sopro não mede estabilidade do paciente."
+    }
+  ],
+  "questions": [
+    {
+      "id": "tetralogia-fallot-crise-hipercianotica:q001",
+      "stem": "Um lactente com tetralogia de Fallot ainda não corrigida chora durante a punção venosa. De repente fica muito mais cianótico que o habitual, respira rapidamente e parece menos responsivo. O sopro previamente audível fica discreto e a equipe não tem o valor exato da saturação basal no prontuário.\n\nQual interpretação orienta a resposta mais segura?",
+      "options": [
+        "Ausculta mais silenciosa significa que o episódio já passou",
+        "Suspeitar de crise hipercianótica e acionar manejo de emergência com mínimo estímulo",
+        "Esperar medir a saturação basal em outra visita para definir urgência",
+        "Assumir que choro explica tudo e manter a punção sem reavaliação"
+      ],
+      "answer": 1,
+      "explanation": "A mudança abrupta em criança com Fallot não corrigida é compatível com crise e a alteração da responsividade exige resposta imediata.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Um lactente com tetralogia de Fallot ainda não corrigida chora durante a punção venosa. De repente fica muito mais cianótico que o habitual, respira rapidamente e parece menos responsivo. O sopro previamente audível fica discreto e a equipe não tem o valor exato da saturação basal no prontuário.\n\nQual interpretação orienta a resposta mais segura?",
+        "options": [
+          "Ausculta mais silenciosa significa que o episódio já passou",
+          "Suspeitar de crise hipercianótica e acionar manejo de emergência com mínimo estímulo",
+          "Esperar medir a saturação basal em outra visita para definir urgência",
+          "Assumir que choro explica tudo e manter a punção sem reavaliação"
+        ],
+        "answer": 1,
+        "why": [
+          "Menor intensidade do sopro pode refletir fluxo pulmonar ainda menor, por isso não indica recuperação quando há piora da cianose e da responsividade.",
+          "A mudança abrupta em criança com Fallot não corrigida é compatível com crise e a alteração da responsividade exige resposta imediata.",
+          "A ausência do número basal não invalida a piora clínica observada e não justifica adiar a avaliação emergencial do lactente sintomático.",
+          "O choro pode preceder uma crise verdadeira, portanto insistir em estímulos e procedimentos não urgentes pode agravar a situação."
+        ],
+        "key": "Piora súbita, e não o sopro isolado, orienta a urgência.",
+        "ref": "Royal Children's Hospital — episódios cianóticos em cardiopatias congênitas",
+        "url": "https://www.rch.org.au/clinicalguide/guideline_index/Cyanotic_Episodes_in_Congenital_Heart_Disease/",
+        "checkedOn": "2026-12-07",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese própria com leitura textual dirigida do acervo e confronto com referências oficiais. Nenhum enunciado ou imagem do acervo foi importado.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-07",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "Royal Children's Hospital — episódios cianóticos em cardiopatias congênitas",
+        "url": "https://www.rch.org.au/clinicalguide/guideline_index/Cyanotic_Episodes_in_Congenital_Heart_Disease/",
+        "scope": "Reconhecimento da crise, primeiros cuidados e escalonamento."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "1. Mapas - Cardiopatias Congênitas.pdf",
+        "url": "https://drive.google.com/file/d/1lt6Gs560ouzlJnzSelHqv1sr9dxoiQes/view",
+        "scope": "Páginas 3–4: tetralogia, mecanismo de fluxo pulmonar reduzido e sinais de crise; leitura parcial por OCR e conferência visual. Arquivo no grupo “32. Cardiopatias Congênitas” da coleção “Pediatria - Extensivo”; não equivale à leitura integral da pasta.",
+        "driveFileId": "1lt6Gs560ouzlJnzSelHqv1sr9dxoiQes",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}

@@ -1,0 +1,147 @@
+{
+  "schemaVersion": 1,
+  "id": "cia-ostium-secundum-seguimento-pediatrico",
+  "legacyIndex": null,
+  "area": "Pediatria",
+  "specialty": "Cardiologia Pediátrica",
+  "title": "Comunicação interatrial ostium secundum: por que acompanhar mesmo sem sintomas",
+  "subtitle": "Pistas da ausculta, sobrecarga direita e ecocardiograma",
+  "summary": [
+    [
+      "Ausculta pode oferecer uma pista, não um diagnóstico",
+      "Desdobramento amplo e relativamente fixo da segunda bulha, junto de sopro ejetivo no foco pulmonar, pode sugerir comunicação interatrial. O sopro se relaciona com aumento de fluxo pela via pulmonar, não simplesmente com a passagem pelo defeito."
+    ],
+    [
+      "Câmaras direitas ajudam a estimar repercussão",
+      "O ecocardiograma diferencia defeito septal de forame oval patente e avalia características anatômicas e tamanho das câmaras direitas. Crianças bem adaptadas podem não apresentar limitação percebida apesar de sobrecarga de volume."
+    ],
+    [
+      "Evite extremos de alta automática ou intervenção de rotina",
+      "O seguimento depende de idade, anatomia e repercussão; nem todo defeito requer exames anuais nem fechamento. Converse com a cardiologia pediátrica sobre o intervalo e sobre reavaliação se surgirem sintomas."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Ausculta pode oferecer uma pista, não um diagnóstico",
+      "html": "<p>Desdobramento amplo e relativamente fixo da segunda bulha, junto de sopro ejetivo no foco pulmonar, pode sugerir comunicação interatrial. O sopro se relaciona com aumento de fluxo pela via pulmonar, não simplesmente com a passagem pelo defeito.</p>"
+    },
+    {
+      "title": "Câmaras direitas ajudam a estimar repercussão",
+      "html": "<p>O ecocardiograma diferencia defeito septal de forame oval patente e avalia características anatômicas e tamanho das câmaras direitas. Crianças bem adaptadas podem não apresentar limitação percebida apesar de sobrecarga de volume.</p>"
+    },
+    {
+      "title": "Evite extremos de alta automática ou intervenção de rotina",
+      "html": "<p>O seguimento depende de idade, anatomia e repercussão; nem todo defeito requer exames anuais nem fechamento. Converse com a cardiologia pediátrica sobre o intervalo e sobre reavaliação se surgirem sintomas.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "American College of Cardiology — seguimento da comunicação interatrial ostium secundum",
+      "url": "https://www.acc.org/latest-in-cardiology/articles/2022/03/08/19/34/clinical-practice-algorithm-for-the-follow-up-of-unrepaired-and-repaired-sasd"
+    },
+    {
+      "title": "American College of Cardiology — lesões isoladas com desvio esquerda-direita em pediatria",
+      "url": "https://www.jacc.org/doi/full/10.1016/j.jacc.2025.11.020"
+    },
+    {
+      "title": "1. Mapas - Cardiopatias Congênitas.pdf",
+      "url": "https://drive.google.com/file/d/1lt6Gs560ouzlJnzSelHqv1sr9dxoiQes/view"
+    }
+  ],
+  "case": {
+    "title": "Criança assintomática com dilatação de ventrículo direito",
+    "presentation": "Escolar tem comunicação interatrial ostium secundum e relato de dilatação direita no ecocardiograma, mas brinca sem limitação.",
+    "question": "Qual é o próximo passo?",
+    "options": [
+      "Dar alta porque nunca houve sintomas",
+      "Encaminhar para avaliação cardiológica do significado do desvio e do plano de seguimento",
+      "Indicar dispositivo apenas pela ausculta",
+      "Repetir exame só diante de cianose espontânea"
+    ],
+    "answer": 1,
+    "explanation": "A repercussão pode ser detectada pelo ecocardiograma antes que a criança perceba sintomas.",
+    "reference": {
+      "title": "American College of Cardiology — seguimento da comunicação interatrial ostium secundum",
+      "url": "https://www.acc.org/latest-in-cardiology/articles/2022/03/08/19/34/clinical-practice-algorithm-for-the-follow-up-of-unrepaired-and-repaired-sasd"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "cia-ostium-secundum-seguimento-pediatrico:f001",
+      "question": "Forame oval patente incidental equivale a comunicação interatrial ostium secundum?",
+      "answer": "Não. O ecocardiograma distingue anatomias que podem implicar condutas diferentes."
+    },
+    {
+      "id": "cia-ostium-secundum-seguimento-pediatrico:f002",
+      "question": "Ausência de sintomas elimina repercussão?",
+      "answer": "Não. Volume de câmaras direitas e anatomia do defeito informam seguimento mesmo quando a criança não relata limitação."
+    }
+  ],
+  "questions": [
+    {
+      "id": "cia-ostium-secundum-seguimento-pediatrico:q001",
+      "stem": "Em uma consulta de rotina, uma criança em idade escolar sem limitação relata brincar e correr como os colegas. O exame sugere desdobramento amplo da segunda bulha. O ecocardiograma identifica comunicação interatrial ostium secundum e dilatação das câmaras direitas. A família pergunta se não ter sintomas dispensa acompanhamento.\n\nQual orientação é mais adequada?",
+      "options": [
+        "Dispensar seguimento porque a criança tolera exercício",
+        "Indicar fechamento automaticamente pelo desdobramento da segunda bulha",
+        "Avaliar repercussão ecocardiográfica e discutir estratégia individualizada com cardiologia pediátrica",
+        "Considerar o achado idêntico ao de qualquer forame oval patente incidental"
+      ],
+      "answer": 2,
+      "explanation": "O conjunto de anatomia, carga sobre câmaras direitas e dados clínicos fundamenta decisão especializada, ainda que a criança não descreva sintomas.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Em uma consulta de rotina, uma criança em idade escolar sem limitação relata brincar e correr como os colegas. O exame sugere desdobramento amplo da segunda bulha. O ecocardiograma identifica comunicação interatrial ostium secundum e dilatação das câmaras direitas. A família pergunta se não ter sintomas dispensa acompanhamento.\n\nQual orientação é mais adequada?",
+        "options": [
+          "Dispensar seguimento porque a criança tolera exercício",
+          "Indicar fechamento automaticamente pelo desdobramento da segunda bulha",
+          "Avaliar repercussão ecocardiográfica e discutir estratégia individualizada com cardiologia pediátrica",
+          "Considerar o achado idêntico ao de qualquer forame oval patente incidental"
+        ],
+        "answer": 2,
+        "why": [
+          "A tolerância a brincadeiras não exclui sobrecarga de volume silenciosa, especialmente se o ecocardiograma já demonstra aumento de câmaras direitas.",
+          "A ausculta é uma pista de fluxo e não substitui avaliação anatômica e hemodinâmica para escolher a estratégia de acompanhamento ou intervenção.",
+          "O conjunto de anatomia, carga sobre câmaras direitas e dados clínicos fundamenta decisão especializada, ainda que a criança não descreva sintomas.",
+          "Forame oval patente incidental e defeito verdadeiro do septo atrial não são equivalentes em anatomia, repercussão potencial nem decisão de seguimento."
+        ],
+        "key": "Na comunicação interatrial, ausência de queixa não descarta sobrecarga direita.",
+        "ref": "American College of Cardiology — seguimento da comunicação interatrial ostium secundum",
+        "url": "https://www.acc.org/latest-in-cardiology/articles/2022/03/08/19/34/clinical-practice-algorithm-for-the-follow-up-of-unrepaired-and-repaired-sasd",
+        "checkedOn": "2026-12-07",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese própria com leitura textual dirigida do acervo e confronto com referências oficiais. Nenhum enunciado ou imagem do acervo foi importado.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-07",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "American College of Cardiology — seguimento da comunicação interatrial ostium secundum",
+        "url": "https://www.acc.org/latest-in-cardiology/articles/2022/03/08/19/34/clinical-practice-algorithm-for-the-follow-up-of-unrepaired-and-repaired-sasd",
+        "scope": "Avaliação e periodicidade individualizada da cardiopatia pediátrica."
+      },
+      {
+        "title": "American College of Cardiology — lesões isoladas com desvio esquerda-direita em pediatria",
+        "url": "https://www.jacc.org/doi/full/10.1016/j.jacc.2025.11.020",
+        "scope": "Ecocardiograma, significado hemodinâmico e seguimento."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "1. Mapas - Cardiopatias Congênitas.pdf",
+        "url": "https://drive.google.com/file/d/1lt6Gs560ouzlJnzSelHqv1sr9dxoiQes/view",
+        "scope": "Páginas 3 e 5: comunicação interatrial, desdobramento da segunda bulha e elementos de ausculta; leitura parcial por OCR e conferência visual. Arquivo no grupo “32. Cardiopatias Congênitas” da coleção “Pediatria - Extensivo”; não equivale à leitura integral da pasta.",
+        "driveFileId": "1lt6Gs560ouzlJnzSelHqv1sr9dxoiQes",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}
