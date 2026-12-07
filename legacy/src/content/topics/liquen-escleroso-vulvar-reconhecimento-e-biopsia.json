@@ -1,0 +1,135 @@
+{
+  "schemaVersion": 1,
+  "id": "liquen-escleroso-vulvar-reconhecimento-e-biopsia",
+  "legacyIndex": null,
+  "area": "Ginecologia e Obstetrícia",
+  "specialty": "Ginecologia",
+  "title": "Líquen escleroso vulvar: reconhecimento, lesões suspeitas e seguimento",
+  "subtitle": "Prurido persistente, alterações de arquitetura e indicação seletiva de biópsia",
+  "summary": [
+    [
+      "Observe pele e arquitetura, em vez de tratar prurido empiricamente repetidas vezes",
+      "Prurido persistente, placas esbranquiçadas, fissuras, dor e mudanças de arquitetura vulvar podem sugerir líquen escleroso. Diferenciais incluem outras dermatoses e infecções. Faça exame cuidadoso, com privacidade e consentimento, e documente áreas focais atípicas."
+    ],
+    [
+      "A biópsia é especialmente importante quando o quadro não é típico ou há alerta",
+      "Diagnóstico pode ser clínico em quadro típico. Lesão persistente ulcerada, hiperqueratótica, nodular, com alteração suspeita ou sem resposta esperada requer reavaliação e pode indicar biópsia dirigida, em vez de repetir tratamento empírico sem esclarecer a causa."
+    ],
+    [
+      "Cuidado é também acompanhamento, não só alívio do prurido",
+      "Corticoide tópico potente ou ultrapotente, sob orientação adequada, é tratamento de primeira linha em muitos casos. O plano inclui revisão de resposta, orientação sobre mudanças que exigem retorno e vigilância de complicações ou lesões suspeitas; melhora do prurido não encerra o acompanhamento."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Observe pele e arquitetura, em vez de tratar prurido empiricamente repetidas vezes",
+      "html": "<p>Prurido persistente, placas esbranquiçadas, fissuras, dor e mudanças de arquitetura vulvar podem sugerir líquen escleroso. Diferenciais incluem outras dermatoses e infecções. Faça exame cuidadoso, com privacidade e consentimento, e documente áreas focais atípicas.</p>"
+    },
+    {
+      "title": "A biópsia é especialmente importante quando o quadro não é típico ou há alerta",
+      "html": "<p>Diagnóstico pode ser clínico em quadro típico. Lesão persistente ulcerada, hiperqueratótica, nodular, com alteração suspeita ou sem resposta esperada requer reavaliação e pode indicar biópsia dirigida, em vez de repetir tratamento empírico sem esclarecer a causa.</p>"
+    },
+    {
+      "title": "Cuidado é também acompanhamento, não só alívio do prurido",
+      "html": "<p>Corticoide tópico potente ou ultrapotente, sob orientação adequada, é tratamento de primeira linha em muitos casos. O plano inclui revisão de resposta, orientação sobre mudanças que exigem retorno e vigilância de complicações ou lesões suspeitas; melhora do prurido não encerra o acompanhamento.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "EuroGuiDerm — diretriz internacional sobre líquen escleroso",
+      "url": "https://onlinelibrary.wiley.com/doi/full/10.1111/jdv.20082"
+    },
+    {
+      "title": "BASHH — diretriz de condições vulvares",
+      "url": "https://www.bashh.org/_userfiles/pages/files/bashh_vulval_guidelines_2024.pdf#page=17"
+    }
+  ],
+  "case": {
+    "title": "Lesão focal que persiste apesar de melhora do prurido",
+    "presentation": "Pessoa com suspeita de líquen escleroso tem prurido menor, mas permanece com placa focal espessada e ulcerada.",
+    "question": "Qual conduta é mais apropriada?",
+    "options": [
+      "Ignorar porque o prurido melhorou",
+      "Reavaliar a lesão suspeita e considerar biópsia dirigida",
+      "Tratar sempre como candidíase, sem exame",
+      "Considerar a aparência prova isolada de câncer"
+    ],
+    "answer": 1,
+    "explanation": "Um sinal focal persistente muda a prioridade de investigação mesmo quando outros sintomas melhoraram.",
+    "reference": {
+      "title": "EuroGuiDerm — diretriz internacional sobre líquen escleroso",
+      "url": "https://onlinelibrary.wiley.com/doi/full/10.1111/jdv.20082"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "liquen-escleroso-vulvar-reconhecimento-e-biopsia:f001",
+      "question": "A presença de prurido vulvar basta para confirmar líquen escleroso?",
+      "answer": "Não. Examine pele, arquitetura e lesões e considere outras causas antes de confirmar a hipótese."
+    },
+    {
+      "id": "liquen-escleroso-vulvar-reconhecimento-e-biopsia:f002",
+      "question": "Que mudança deve motivar reavaliação além de uma consulta programada?",
+      "answer": "Nova lesão focal persistente, ulcerada, espessada ou nodular, ou ausência de resposta esperada."
+    }
+  ],
+  "questions": [
+    {
+      "id": "liquen-escleroso-vulvar-reconhecimento-e-biopsia:q001",
+      "stem": "Uma mulher de 61 anos tem placas esbranquiçadas na vulva e prurido crônico. Depois de tratamento orientado, o prurido diminuiu, mas surgiu uma área focal ulcerada e espessada que permanece no mesmo local em duas avaliações. A equipe discute se basta renovar a prescrição e manter apenas observação.\n\nQual é a melhor conduta?",
+      "options": [
+        "Atribuir a mudança focal ao líquen e não examiná-la novamente",
+        "Avaliar a lesão persistente com especialista e considerar biópsia dirigida",
+        "Concluir que é candidíase apenas pela presença de prurido prévio",
+        "Confirmar câncer invasivo só pela aparência e dispensar avaliação tecidual"
+      ],
+      "answer": 1,
+      "explanation": "Lesão atípica, focal e persistente precisa ser caracterizada, e a avaliação especializada orienta biópsia para esclarecer diagnóstico e afastar malignidade.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Uma mulher de 61 anos tem placas esbranquiçadas na vulva e prurido crônico. Depois de tratamento orientado, o prurido diminuiu, mas surgiu uma área focal ulcerada e espessada que permanece no mesmo local em duas avaliações. A equipe discute se basta renovar a prescrição e manter apenas observação.\n\nQual é a melhor conduta?",
+        "options": [
+          "Atribuir a mudança focal ao líquen e não examiná-la novamente",
+          "Avaliar a lesão persistente com especialista e considerar biópsia dirigida",
+          "Concluir que é candidíase apenas pela presença de prurido prévio",
+          "Confirmar câncer invasivo só pela aparência e dispensar avaliação tecidual"
+        ],
+        "answer": 1,
+        "why": [
+          "Mesmo em uma pessoa com diagnóstico provável de líquen, uma mudança focal persistente pode ter outra causa e não deve ser desconsiderada.",
+          "Lesão atípica, focal e persistente precisa ser caracterizada, e a avaliação especializada orienta biópsia para esclarecer diagnóstico e afastar malignidade.",
+          "Prurido pode ocorrer em várias condições; o padrão de pele e a lesão atual não são explicados apenas por uma hipótese infecciosa.",
+          "Aspecto clínico suspeito justifica investigação, mas não substitui avaliação histológica quando necessária para distinguir dermatoses, lesões precursoras e câncer."
+        ],
+        "key": "Melhora de um sintoma não dispensa investigar uma lesão nova ou persistente.",
+        "ref": "EuroGuiDerm — diretriz internacional sobre líquen escleroso",
+        "url": "https://onlinelibrary.wiley.com/doi/full/10.1111/jdv.20082",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Apostila, resumo e slide verificados apresentaram marcas de republicação não autorizada e não foram usados.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": false,
+    "externalReview": [
+      {
+        "title": "EuroGuiDerm — diretriz internacional sobre líquen escleroso",
+        "url": "https://onlinelibrary.wiley.com/doi/full/10.1111/jdv.20082",
+        "scope": "Características diagnósticas, indicação de biópsia e acompanhamento."
+      },
+      {
+        "title": "BASHH — diretriz de condições vulvares",
+        "url": "https://www.bashh.org/_userfiles/pages/files/bashh_vulval_guidelines_2024.pdf#page=17",
+        "scope": "Avaliação clínica, tratamento tópico de primeira linha e sinais que pedem avaliação específica."
+      }
+    ],
+    "sourceCoverage": []
+  }
+}

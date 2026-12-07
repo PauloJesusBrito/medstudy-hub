@@ -1,0 +1,135 @@
+{
+  "schemaVersion": 1,
+  "id": "fibrose-cistica-triagem-neonatal-e-teste-do-suor",
+  "legacyIndex": null,
+  "area": "Pediatria",
+  "specialty": "Pneumologia pediátrica",
+  "title": "Fibrose cística: da triagem neonatal ao teste do suor",
+  "subtitle": "Resultado intermediário, critérios de confirmação e acompanhamento",
+  "summary": [
+    [
+      "Triagem alterada aumenta suspeita, mas não fecha diagnóstico",
+      "O teste do pezinho voltado à fibrose cística pode detectar bebês que precisam de avaliação, antes de aparecerem sintomas. Siga o encaminhamento da triagem e não conclua o diagnóstico apenas pelo resultado inicial ou pela ausência de sintomas."
+    ],
+    [
+      "Interprete o teste do suor quantitativo com a qualidade da amostra",
+      "A faixa de cloreto de 30 a 59 mmol/L é intermediária. Um resultado de qualidade adequada nessa faixa pede avaliação adicional no centro de referência, que pode incluir repetição do teste e análise de CFTR. Amostra insuficiente não equivale a resultado negativo."
+    ],
+    [
+      "Organize cuidado enquanto a classificação é esclarecida",
+      "Considerar família, sintomas respiratórios, esteatorreia ou ganho ponderal inadequado ajuda a orientar urgência e investigação. O seguimento de um caso inconclusivo deve ter plano explícito e não se resume a esperar que os sintomas definam o diagnóstico."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Triagem alterada aumenta suspeita, mas não fecha diagnóstico",
+      "html": "<p>O teste do pezinho voltado à fibrose cística pode detectar bebês que precisam de avaliação, antes de aparecerem sintomas. Siga o encaminhamento da triagem e não conclua o diagnóstico apenas pelo resultado inicial ou pela ausência de sintomas.</p>"
+    },
+    {
+      "title": "Interprete o teste do suor quantitativo com a qualidade da amostra",
+      "html": "<p>A faixa de cloreto de 30 a 59 mmol/L é intermediária. Um resultado de qualidade adequada nessa faixa pede avaliação adicional no centro de referência, que pode incluir repetição do teste e análise de CFTR. Amostra insuficiente não equivale a resultado negativo.</p>"
+    },
+    {
+      "title": "Organize cuidado enquanto a classificação é esclarecida",
+      "html": "<p>Considerar família, sintomas respiratórios, esteatorreia ou ganho ponderal inadequado ajuda a orientar urgência e investigação. O seguimento de um caso inconclusivo deve ter plano explícito e não se resume a esperar que os sintomas definam o diagnóstico.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "Ministério da Saúde — PCDT de fibrose cística",
+      "url": "https://www.gov.br/saude/pt-br/assuntos/pcdt/f/fibrose-cistica/view"
+    },
+    {
+      "title": "Cystic Fibrosis Foundation — diretriz de diagnóstico da fibrose cística",
+      "url": "https://www.cff.org/medical-professionals/cf-diagnosis-clinical-care-guidelines"
+    }
+  ],
+  "case": {
+    "title": "Teste do suor intermediário após triagem alterada",
+    "presentation": "Recém-nascido sem queixas tem triagem alterada e cloreto de 42 mmol/L em amostra adequada.",
+    "question": "Qual é a leitura apropriada?",
+    "options": [
+      "Normal, dispensando novo acompanhamento",
+      "Intermediário, com avaliação de referência e confirmação adicional conforme protocolo",
+      "Confirmatório isoladamente em toda criança",
+      "Amostra insuficiente por definição"
+    ],
+    "answer": 1,
+    "explanation": "O valor está na faixa intermediária e exige investigação em contexto, sem diagnóstico ou descarte pela medida isolada.",
+    "reference": {
+      "title": "Ministério da Saúde — PCDT de fibrose cística",
+      "url": "https://www.gov.br/saude/pt-br/assuntos/pcdt/f/fibrose-cistica/view"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "fibrose-cistica-triagem-neonatal-e-teste-do-suor:f001",
+      "question": "Teste do pezinho alterado confirma fibrose cística?",
+      "answer": "Não. Indica investigação confirmatória conforme o protocolo."
+    },
+    {
+      "id": "fibrose-cistica-triagem-neonatal-e-teste-do-suor:f002",
+      "question": "Como interpretar 30 a 59 mmol/L de cloreto no suor?",
+      "answer": "Faixa intermediária que precisa de avaliação adicional dirigida."
+    }
+  ],
+  "questions": [
+    {
+      "id": "fibrose-cistica-triagem-neonatal-e-teste-do-suor:q001",
+      "stem": "Um recém-nascido assintomático foi encaminhado por triagem neonatal alterada para fibrose cística. O teste quantitativo do suor foi feito em serviço habilitado e mostrou cloreto de 43 mmol/L com amostra adequada. A família pergunta se o valor é normal ou se, por ser intermediário, já pode confirmar a doença.\n\nQual é a melhor resposta?",
+      "options": [
+        "Considerar resultado intermediário e seguir avaliação no centro de referência",
+        "Dar alta como resultado normal pela ausência de sintomas",
+        "Confirmar fibrose cística apenas pelo número e dispensar confirmação",
+        "Esperar o aparecimento de sintomas antes de organizar qualquer retorno"
+      ],
+      "answer": 0,
+      "explanation": "O resultado está na faixa intermediária e pede avaliação adicional, que pode incluir repetição e testes de CFTR conforme protocolo e contexto.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Um recém-nascido assintomático foi encaminhado por triagem neonatal alterada para fibrose cística. O teste quantitativo do suor foi feito em serviço habilitado e mostrou cloreto de 43 mmol/L com amostra adequada. A família pergunta se o valor é normal ou se, por ser intermediário, já pode confirmar a doença.\n\nQual é a melhor resposta?",
+        "options": [
+          "Considerar resultado intermediário e seguir avaliação no centro de referência",
+          "Dar alta como resultado normal pela ausência de sintomas",
+          "Confirmar fibrose cística apenas pelo número e dispensar confirmação",
+          "Esperar o aparecimento de sintomas antes de organizar qualquer retorno"
+        ],
+        "answer": 0,
+        "why": [
+          "O resultado está na faixa intermediária e pede avaliação adicional, que pode incluir repetição e testes de CFTR conforme protocolo e contexto.",
+          "Um bebê pode estar sem sintomas com triagem alterada, e o valor intermediário não deve ser convertido em resultado normal pela aparência clínica.",
+          "Uma medida intermediária não estabelece confirmação isoladamente e o esclarecimento depende da avaliação conjunta em serviço habilitado para completar o fluxo diagnóstico.",
+          "O propósito da triagem é investigar cedo; adiar o retorno até surgirem sintomas pode atrasar o diagnóstico e o acompanhamento apropriado."
+        ],
+        "key": "Intermediário não é normal nem confirmatório isoladamente.",
+        "ref": "Ministério da Saúde — PCDT de fibrose cística",
+        "url": "https://www.gov.br/saude/pt-br/assuntos/pcdt/f/fibrose-cistica/view",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "O resumo e os flashcards verificados exibem marcas de republicação não autorizada. A síntese usa protocolo oficial e não atribui leitura à pasta.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": false,
+    "externalReview": [
+      {
+        "title": "Ministério da Saúde — PCDT de fibrose cística",
+        "url": "https://www.gov.br/saude/pt-br/assuntos/pcdt/f/fibrose-cistica/view",
+        "scope": "Fluxo diagnóstico brasileiro, uso do teste quantitativo do suor e avaliação em centro de referência."
+      },
+      {
+        "title": "Cystic Fibrosis Foundation — diretriz de diagnóstico da fibrose cística",
+        "url": "https://www.cff.org/medical-professionals/cf-diagnosis-clinical-care-guidelines",
+        "scope": "Interpretação de cloreto no suor, faixa intermediária e papel da avaliação de CFTR."
+      }
+    ],
+    "sourceCoverage": []
+  }
+}

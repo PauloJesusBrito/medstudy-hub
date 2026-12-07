@@ -1,0 +1,126 @@
+{
+  "schemaVersion": 1,
+  "id": "massa-anexial-ultrassom-estratificacao-inicial",
+  "legacyIndex": null,
+  "area": "Ginecologia e Obstetrícia",
+  "specialty": "Ginecologia",
+  "title": "Massa anexial: como usar o ultrassom para estratificar risco",
+  "subtitle": "Morfologia, contexto clínico e encaminhamento sem inferir histologia",
+  "summary": [
+    [
+      "Comece pelo contexto antes de ler uma categoria",
+      "Gestação possível, dor aguda, sinais de instabilidade e história de câncer mudam a prioridade. O-RADS ajuda a estimar risco de malignidade em lesão anexial caracterizada, mas não deve substituir avaliação de uma possível emergência, como torção."
+    ],
+    [
+      "A descrição da lesão é mais útil que a palavra massa",
+      "Observe tamanho, loculações, parede, septos, projeções papilares, componente sólido, vascularização e achados associados. Lesão simples e lesão com componente sólido irregular não têm o mesmo risco. Ultrassom bem documentado orienta se é preciso exame complementar ou encaminhamento."
+    ],
+    [
+      "Não trate marcador ou categoria como histologia",
+      "Um achado isolado, incluindo marcador tumoral, não garante benignidade nem confirma câncer. Menopausa, sintomas, qualidade da imagem e risco individual influenciam a decisão. Se o laudo é indeterminado, esclareça características e defina seguimento ou referência em vez de supor o menor risco."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Comece pelo contexto antes de ler uma categoria",
+      "html": "<p>Gestação possível, dor aguda, sinais de instabilidade e história de câncer mudam a prioridade. O-RADS ajuda a estimar risco de malignidade em lesão anexial caracterizada, mas não deve substituir avaliação de uma possível emergência, como torção.</p>"
+    },
+    {
+      "title": "A descrição da lesão é mais útil que a palavra massa",
+      "html": "<p>Observe tamanho, loculações, parede, septos, projeções papilares, componente sólido, vascularização e achados associados. Lesão simples e lesão com componente sólido irregular não têm o mesmo risco. Ultrassom bem documentado orienta se é preciso exame complementar ou encaminhamento.</p>"
+    },
+    {
+      "title": "Não trate marcador ou categoria como histologia",
+      "html": "<p>Um achado isolado, incluindo marcador tumoral, não garante benignidade nem confirma câncer. Menopausa, sintomas, qualidade da imagem e risco individual influenciam a decisão. Se o laudo é indeterminado, esclareça características e defina seguimento ou referência em vez de supor o menor risco.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "ACR — sistema O-RADS de ultrassonografia",
+      "url": "https://www.acr.org/Clinical-Resources/Clinical-Tools-and-Reference/Reporting-and-Data-Systems/O-RADS/Ultrasound"
+    }
+  ],
+  "case": {
+    "title": "Laudo de massa sólida e indeterminada",
+    "presentation": "Pessoa pós-menopausa tem laudo com massa anexial de componente sólido e características não completamente descritas.",
+    "question": "Qual próximo passo é apropriado?",
+    "options": [
+      "Atribuir malignidade definitiva pela menopausa",
+      "Completar caracterização e organizar avaliação especializada conforme o risco",
+      "Dar alta se não houver dor aguda",
+      "Tratar como cisto simples mesmo sem descrição compatível"
+    ],
+    "answer": 1,
+    "explanation": "A lesão não pode ser considerada simples nem diagnosticada histologicamente só pela descrição; precisa de avaliação dirigida.",
+    "reference": {
+      "title": "ACR — sistema O-RADS de ultrassonografia",
+      "url": "https://www.acr.org/Clinical-Resources/Clinical-Tools-and-Reference/Reporting-and-Data-Systems/O-RADS/Ultrasound"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "massa-anexial-ultrassom-estratificacao-inicial:f001",
+      "question": "O-RADS é um diagnóstico histológico?",
+      "answer": "Não. Estima risco por características de imagem e ajuda a orientar manejo e encaminhamento."
+    },
+    {
+      "id": "massa-anexial-ultrassom-estratificacao-inicial:f002",
+      "question": "Uma categoria de imagem dispensa investigar dor súbita com suspeita de torção?",
+      "answer": "Não. A urgência segue o quadro clínico, não uma categoria de risco de malignidade."
+    }
+  ],
+  "questions": [
+    {
+      "id": "massa-anexial-ultrassom-estratificacao-inicial:q001",
+      "stem": "Uma mulher pós-menopausa recebeu ultrassom que descreve lesão anexial com componente sólido irregular e vascularização, sem caracterização conclusiva. Ela está estável, sem dor aguda, e pergunta se o achado pode ser tratado como cisto simples. A equipe ainda não definiu a categoria de risco nem o seguimento.\n\nQual plano é mais apropriado?",
+      "options": [
+        "Considerar a lesão simples porque não há dor",
+        "Planejar caracterização adequada e encaminhamento conforme risco, sem presumir histologia",
+        "Confirmar câncer apenas pela presença de componente sólido",
+        "Adiar toda avaliação até um marcador sérico determinar a natureza da lesão"
+      ],
+      "answer": 1,
+      "explanation": "A descrição justifica investigação dirigida e avaliação especializada; a estimativa depende de imagem adequada em conjunto com idade, menopausa e quadro clínico.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Uma mulher pós-menopausa recebeu ultrassom que descreve lesão anexial com componente sólido irregular e vascularização, sem caracterização conclusiva. Ela está estável, sem dor aguda, e pergunta se o achado pode ser tratado como cisto simples. A equipe ainda não definiu a categoria de risco nem o seguimento.\n\nQual plano é mais apropriado?",
+        "options": [
+          "Considerar a lesão simples porque não há dor",
+          "Planejar caracterização adequada e encaminhamento conforme risco, sem presumir histologia",
+          "Confirmar câncer apenas pela presença de componente sólido",
+          "Adiar toda avaliação até um marcador sérico determinar a natureza da lesão"
+        ],
+        "answer": 1,
+        "why": [
+          "A ausência de dor aguda não transforma uma lesão de morfologia complexa em cisto simples e não dispensa avaliação do risco de malignidade.",
+          "A descrição justifica investigação dirigida e avaliação especializada; a estimativa depende de imagem adequada em conjunto com idade, menopausa e quadro clínico.",
+          "A presença de tecido sólido pode aumentar suspeita, mas imagem isolada não confirma um diagnóstico histológico nem um subtipo de câncer específico.",
+          "Um marcador sérico pode complementar a análise quando indicado, mas não substitui caracterização da lesão nem deve atrasar encaminhamento necessário."
+        ],
+        "key": "Morfologia e contexto orientam o risco; um marcador isolado não decide a natureza da lesão.",
+        "ref": "ACR — sistema O-RADS de ultrassonografia",
+        "url": "https://www.acr.org/Clinical-Resources/Clinical-Tools-and-Reference/Reporting-and-Data-Systems/O-RADS/Ultrasound",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Resumo e slide verificados exibiram marcas de republicação não autorizada. A síntese segue o ACR e não registra leitura da pasta.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": false,
+    "externalReview": [
+      {
+        "title": "ACR — sistema O-RADS de ultrassonografia",
+        "url": "https://www.acr.org/Clinical-Resources/Clinical-Tools-and-Reference/Reporting-and-Data-Systems/O-RADS/Ultrasound",
+        "scope": "Vocabulário de imagem, categorias de risco e escopo de recomendações."
+      }
+    ],
+    "sourceCoverage": []
+  }
+}

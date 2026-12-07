@@ -1,0 +1,135 @@
+{
+  "schemaVersion": 1,
+  "id": "coarctacao-aorta-neonato-pulsos-femorais",
+  "legacyIndex": null,
+  "area": "Pediatria",
+  "specialty": "Cardiologia pediátrica",
+  "title": "Coarctação da aorta: por que reavaliar os pulsos femorais",
+  "subtitle": "Limites da oximetria e reconhecimento de baixa perfusão no recém-nascido",
+  "summary": [
+    [
+      "Oximetria normal não exclui toda cardiopatia crítica",
+      "O teste do coraçãozinho detecta algumas causas de dessaturação, mas lesões obstrutivas como coarctação podem não ser identificadas pelo teste. A avaliação do recém-nascido incorpora história, exame e acompanhamento dos sintomas."
+    ],
+    [
+      "Compare pulsos centrais e femorais quando avaliar a perfusão",
+      "Pulsos femorais reduzidos em comparação com os dos membros superiores, extremidades inferiores frias ou sinais de má perfusão são pistas. Dificuldade para mamar, respiração rápida, letargia e deterioração nos primeiros dias precisam de avaliação e não se explicam pela oximetria prévia."
+    ],
+    [
+      "Priorize atendimento de instabilidade e investigação dirigida",
+      "Quando houver suspeita clínica, organize avaliação pediátrica e cardiológica e confirmação por ecocardiograma conforme urgência. Se a criança estiver instável, suporte e avaliação de causas concorrentes, como sepse, ocorrem em paralelo. Não use a triagem normal para postergar reavaliação."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Oximetria normal não exclui toda cardiopatia crítica",
+      "html": "<p>O teste do coraçãozinho detecta algumas causas de dessaturação, mas lesões obstrutivas como coarctação podem não ser identificadas pelo teste. A avaliação do recém-nascido incorpora história, exame e acompanhamento dos sintomas.</p>"
+    },
+    {
+      "title": "Compare pulsos centrais e femorais quando avaliar a perfusão",
+      "html": "<p>Pulsos femorais reduzidos em comparação com os dos membros superiores, extremidades inferiores frias ou sinais de má perfusão são pistas. Dificuldade para mamar, respiração rápida, letargia e deterioração nos primeiros dias precisam de avaliação e não se explicam pela oximetria prévia.</p>"
+    },
+    {
+      "title": "Priorize atendimento de instabilidade e investigação dirigida",
+      "html": "<p>Quando houver suspeita clínica, organize avaliação pediátrica e cardiológica e confirmação por ecocardiograma conforme urgência. Se a criança estiver instável, suporte e avaliação de causas concorrentes, como sepse, ocorrem em paralelo. Não use a triagem normal para postergar reavaliação.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "AAP — triagem neonatal para cardiopatia congênita crítica",
+      "url": "https://publications.aap.org/pediatrics/article/155/1/e2024069667/200337/"
+    },
+    {
+      "title": "CDC — triagem e investigação de cardiopatias congênitas críticas",
+      "url": "https://www.cdc.gov/heart-defects/hcp/screening/index.html"
+    }
+  ],
+  "case": {
+    "title": "Pulsos femorais muito reduzidos em neonato",
+    "presentation": "Recém-nascido com teste do coraçãozinho normal na maternidade volta com sucção ruim e pulsos femorais fracos.",
+    "question": "Qual é a conduta mais apropriada?",
+    "options": [
+      "Descartar cardiopatia pela triagem normal",
+      "Avaliar prontamente perfusão e considerar cardiopatia obstrutiva com investigação dirigida",
+      "Orientar observação sem reavaliação até a puericultura de rotina",
+      "Solicitar apenas repetição do teste neonatal e adiar a avaliação clínica"
+    ],
+    "answer": 1,
+    "explanation": "O teste normal não exclui coarctação ou outra cardiopatia crítica diante de sinais clínicos.",
+    "reference": {
+      "title": "AAP — triagem neonatal para cardiopatia congênita crítica",
+      "url": "https://publications.aap.org/pediatrics/article/155/1/e2024069667/200337/"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "coarctacao-aorta-neonato-pulsos-femorais:f001",
+      "question": "Coarctação pode ocorrer após triagem por oximetria normal?",
+      "answer": "Sim. Algumas obstruções sistêmicas podem não gerar dessaturação detectada no rastreio."
+    },
+    {
+      "id": "coarctacao-aorta-neonato-pulsos-femorais:f002",
+      "question": "Que achado de exame ajuda a suspeitar de obstrução sistêmica?",
+      "answer": "Pulsos femorais diminuídos em relação aos dos braços ou sinais de menor perfusão nas extremidades inferiores."
+    }
+  ],
+  "questions": [
+    {
+      "id": "coarctacao-aorta-neonato-pulsos-femorais:q001",
+      "stem": "Um recém-nascido de oito dias, cuja oximetria de triagem foi normal na maternidade, passa a mamar menos e respirar mais rápido. No atendimento, os pulsos femorais estão marcadamente mais fracos que os braquiais e os pés estão frios. A equipe discute se o resultado anterior permite aguardar a próxima consulta.\n\nQual é o melhor próximo passo?",
+      "options": [
+        "Avaliar com urgência a perfusão e investigar cardiopatia obstrutiva e outras causas relevantes",
+        "Aguardar a puericultura porque o teste excluiu cardiopatia crítica",
+        "Atribuir a diferença de pulsos ao choro e orientar alta sem reavaliação",
+        "Repetir apenas a oximetria e descartar coarctação se estiver normal"
+      ],
+      "answer": 0,
+      "explanation": "A diferença de pulsos com sinais de má perfusão justifica reavaliação urgente e investigação de coarctação, sem deixar de considerar causas concomitantes.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Um recém-nascido de oito dias, cuja oximetria de triagem foi normal na maternidade, passa a mamar menos e respirar mais rápido. No atendimento, os pulsos femorais estão marcadamente mais fracos que os braquiais e os pés estão frios. A equipe discute se o resultado anterior permite aguardar a próxima consulta.\n\nQual é o melhor próximo passo?",
+        "options": [
+          "Avaliar com urgência a perfusão e investigar cardiopatia obstrutiva e outras causas relevantes",
+          "Aguardar a puericultura porque o teste excluiu cardiopatia crítica",
+          "Atribuir a diferença de pulsos ao choro e orientar alta sem reavaliação",
+          "Repetir apenas a oximetria e descartar coarctação se estiver normal"
+        ],
+        "answer": 0,
+        "why": [
+          "A diferença de pulsos com sinais de má perfusão justifica reavaliação urgente e investigação de coarctação, sem deixar de considerar causas concomitantes.",
+          "A oximetria não identifica todas as formas de cardiopatia crítica e não prevalece sobre achados clínicos novos de má perfusão no recém-nascido.",
+          "Os achados são preocupantes no conjunto e requerem confirmação, em vez de atribuição precipitada a uma condição benigna sem avaliação apropriada.",
+          "Mesmo uma segunda oximetria normal não confirma normalidade do fluxo sistêmico e não dispensa exame dirigido e investigação quando há suspeita clínica."
+        ],
+        "key": "O exame dos pulsos complementa a triagem, sobretudo quando surgem sintomas depois da alta.",
+        "ref": "AAP — triagem neonatal para cardiopatia congênita crítica",
+        "url": "https://publications.aap.org/pediatrics/article/155/1/e2024069667/200337/",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "O resumo verificado tem marcas explícitas de republicação não autorizada. O capítulo baseia-se nas diretrizes oficiais e não atribui leitura ao grupo.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": false,
+    "externalReview": [
+      {
+        "title": "AAP — triagem neonatal para cardiopatia congênita crítica",
+        "url": "https://publications.aap.org/pediatrics/article/155/1/e2024069667/200337/",
+        "scope": "Oximetria neonatal, limitações para detectar algumas cardiopatias e necessidade de exame clínico."
+      },
+      {
+        "title": "CDC — triagem e investigação de cardiopatias congênitas críticas",
+        "url": "https://www.cdc.gov/heart-defects/hcp/screening/index.html",
+        "scope": "Interpretação da triagem e acompanhamento de achados sugestivos após resultado normal."
+      }
+    ],
+    "sourceCoverage": []
+  }
+}

@@ -1,0 +1,135 @@
+{
+  "schemaVersion": 1,
+  "id": "linfocitose-persistente-suspeita-de-llc",
+  "legacyIndex": null,
+  "area": "Clínica Médica",
+  "specialty": "Hematologia",
+  "title": "Linfocitose persistente: quando suspeitar de leucemia linfocítica crônica",
+  "subtitle": "Contagem de células B clonais, citometria e diferença entre diagnóstico e necessidade de tratar",
+  "summary": [
+    [
+      "Confirme se há persistência e se a linfocitose é absoluta",
+      "Revise exames prévios e avalie infecção recente, medicamentos, sintomas, linfonodos e baço. O esfregaço pode orientar o padrão, mas não confirma um clone. Linfocitose inesperada que permanece pode exigir investigação com citometria de fluxo."
+    ],
+    [
+      "Conte a população correta, não apenas o total de leucócitos",
+      "O critério usual do iwCLL é pelo menos 5 × 10⁹ linfócitos B clonais por litro de sangue por pelo menos três meses, com imunofenótipo compatível. Contagem menor sem outras manifestações pode se enquadrar em linfocitose B monoclonal, enquanto alterações teciduais e citopenias mudam a interpretação especializada."
+    ],
+    [
+      "Diagnosticar a doença não significa tratar imediatamente",
+      "Na ausência de critérios de doença ativa, a equipe pode indicar acompanhamento. Sinais como citopenias progressivas atribuíveis à doença, sintomas constitucionais ou aumento importante e sintomático de órgãos exigem avaliação dirigida. A indicação não se baseia apenas na contagem total de linfócitos."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Confirme se há persistência e se a linfocitose é absoluta",
+      "html": "<p>Revise exames prévios e avalie infecção recente, medicamentos, sintomas, linfonodos e baço. O esfregaço pode orientar o padrão, mas não confirma um clone. Linfocitose inesperada que permanece pode exigir investigação com citometria de fluxo.</p>"
+    },
+    {
+      "title": "Conte a população correta, não apenas o total de leucócitos",
+      "html": "<p>O critério usual do iwCLL é pelo menos 5 × 10⁹ linfócitos B clonais por litro de sangue por pelo menos três meses, com imunofenótipo compatível. Contagem menor sem outras manifestações pode se enquadrar em linfocitose B monoclonal, enquanto alterações teciduais e citopenias mudam a interpretação especializada.</p>"
+    },
+    {
+      "title": "Diagnosticar a doença não significa tratar imediatamente",
+      "html": "<p>Na ausência de critérios de doença ativa, a equipe pode indicar acompanhamento. Sinais como citopenias progressivas atribuíveis à doença, sintomas constitucionais ou aumento importante e sintomático de órgãos exigem avaliação dirigida. A indicação não se baseia apenas na contagem total de linfócitos.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "iwCLL — critérios de diagnóstico e indicação de tratamento na LLC",
+      "url": "https://ashpublications.org/blood/article/131/25/2745/37141/"
+    },
+    {
+      "title": "NCI — abordagem da leucemia linfocítica crônica para profissionais",
+      "url": "https://www.cancer.gov/types/leukemia/hp/cll-treatment-pdq"
+    }
+  ],
+  "case": {
+    "title": "Elevação de linfócitos em vários exames",
+    "presentation": "Adulto idoso tem linfocitose persistente e hemoglobina e plaquetas preservadas. Não há citometria feita.",
+    "question": "O que ajuda a esclarecer se há LLC?",
+    "options": [
+      "Supor LLC pelo total de leucócitos",
+      "Investigar população B clonal e imunofenótipo, com avaliação clínica",
+      "Iniciar tratamento porque o hemograma repetiu alterado",
+      "Afastar LLC porque não há sintomas"
+    ],
+    "answer": 1,
+    "explanation": "Persistência orienta investigar, mas o diagnóstico depende de demonstrar população B clonal com critérios compatíveis.",
+    "reference": {
+      "title": "iwCLL — critérios de diagnóstico e indicação de tratamento na LLC",
+      "url": "https://ashpublications.org/blood/article/131/25/2745/37141/"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "linfocitose-persistente-suspeita-de-llc:f001",
+      "question": "O limiar usual se refere aos linfócitos totais?",
+      "answer": "Não. Refere-se ao número de linfócitos B clonais no sangue, no contexto diagnóstico apropriado."
+    },
+    {
+      "id": "linfocitose-persistente-suspeita-de-llc:f002",
+      "question": "Toda LLC diagnosticada precisa de tratamento imediato?",
+      "answer": "Não. A decisão considera critérios de doença ativa e avaliação hematológica."
+    }
+  ],
+  "questions": [
+    {
+      "id": "linfocitose-persistente-suspeita-de-llc:q001",
+      "stem": "Um homem de 68 anos apresenta linfocitose absoluta persistente em hemogramas dos últimos cinco meses. Está assintomático, com plaquetas e hemoglobina preservadas. Ainda não foi feita citometria de fluxo, e a equipe pergunta se pode confirmar leucemia linfocítica crônica e indicar tratamento com base apenas no total de linfócitos.\n\nQual é a melhor resposta?",
+      "options": [
+        "Confirmar LLC apenas pelo número total de linfócitos e tratar de imediato",
+        "Caracterizar a população B clonal, relacionar ao quadro e avaliar indicação de tratamento separadamente",
+        "Afastar LLC porque não há sintomas nem citopenias",
+        "Iniciar tratamento antes de conhecer o imunofenótipo em todo caso persistente"
+      ],
+      "answer": 1,
+      "explanation": "A citometria e a avaliação clínica esclarecem a hipótese; mesmo com diagnóstico confirmado, tratar depende da atividade da doença e não acontece automaticamente.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Um homem de 68 anos apresenta linfocitose absoluta persistente em hemogramas dos últimos cinco meses. Está assintomático, com plaquetas e hemoglobina preservadas. Ainda não foi feita citometria de fluxo, e a equipe pergunta se pode confirmar leucemia linfocítica crônica e indicar tratamento com base apenas no total de linfócitos.\n\nQual é a melhor resposta?",
+        "options": [
+          "Confirmar LLC apenas pelo número total de linfócitos e tratar de imediato",
+          "Caracterizar a população B clonal, relacionar ao quadro e avaliar indicação de tratamento separadamente",
+          "Afastar LLC porque não há sintomas nem citopenias",
+          "Iniciar tratamento antes de conhecer o imunofenótipo em todo caso persistente"
+        ],
+        "answer": 1,
+        "why": [
+          "Linfocitose persistente aumenta a suspeita, mas o limiar diagnóstico se refere à população B clonal, não apenas à contagem total do hemograma.",
+          "A citometria e a avaliação clínica esclarecem a hipótese; mesmo com diagnóstico confirmado, tratar depende da atividade da doença e não acontece automaticamente.",
+          "Pessoas com LLC podem estar assintomáticas, inclusive com hemoglobina e plaquetas normais, e ainda assim merecer esclarecimento de uma linfocitose persistente.",
+          "Começar terapia antes de definir o diagnóstico e a indicação pode expor a pessoa a riscos sem benefício em formas iniciais sem doença ativa."
+        ],
+        "key": "Separe linfocitose, confirmação do clone e decisão de tratamento.",
+        "ref": "iwCLL — critérios de diagnóstico e indicação de tratamento na LLC",
+        "url": "https://ashpublications.org/blood/article/131/25/2745/37141/",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Os candidatos do grupo inicialmente consultados não forneceram texto utilizável para esta síntese. O capítulo segue os critérios oficiais sem atribuir leitura à pasta.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": false,
+    "externalReview": [
+      {
+        "title": "iwCLL — critérios de diagnóstico e indicação de tratamento na LLC",
+        "url": "https://ashpublications.org/blood/article/131/25/2745/37141/",
+        "scope": "Confirmação por imunofenótipo, contagem de linfócitos B clonais e critérios de doença ativa."
+      },
+      {
+        "title": "NCI — abordagem da leucemia linfocítica crônica para profissionais",
+        "url": "https://www.cancer.gov/types/leukemia/hp/cll-treatment-pdq",
+        "scope": "Avaliação inicial e observação em casos selecionados sem indicação de tratamento."
+      }
+    ],
+    "sourceCoverage": []
+  }
+}
