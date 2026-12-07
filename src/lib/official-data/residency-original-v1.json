@@ -2320,5 +2320,137 @@
         "url": "https://extranet.hcrp.usp.br/novorh/arquivos/3650/E3650701820261120130009.pdf"
       }
     ]
+  },
+  {
+    "id": "res-sussp-cetoacidose-resolucao",
+    "area": "Clínica Médica",
+    "theme": "Critérios de resolução de cetoacidose diabética",
+    "stem": "Após algumas horas de tratamento de cetoacidose diabética, a glicemia é 186 mg/dL, o pH venoso é 7,27, o bicarbonato é 15 mmol/L e o β-hidroxibutirato plasmático é 2,2 mmol/L. A equipe considera a cetoacidose resolvida pela glicemia. Qual avaliação é correta?",
+    "options": [
+      "Ainda não resolveu: a cetonemia e a acidose persistem.",
+      "Resolveu porque a glicemia ficou abaixo de 200 mg/dL.",
+      "Resolveu desde que não haja cetonas na urina.",
+      "A resolução é confirmada apenas pelo potássio sérico normal."
+    ],
+    "answer": 0,
+    "explanations": [
+      "O beta-hidroxibutirato deve estar abaixo de 0,6 mmol/L e o pH venoso atingir 7,3 ou o bicarbonato, 18 mmol/L.",
+      "A glicemia pode normalizar antes da resolução da cetonemia e da acidose.",
+      "Cetonúria não deve ser usada para definir resolução.",
+      "A monitorização do potássio é importante, mas não define resolução da cetoacidose."
+    ],
+    "evidence": {
+      "title": "ADA/EASD e sociedades parceiras · Hyperglycaemic crises in adults with diabetes",
+      "url": "https://doi.org/10.1007/s00125-024-06183-8",
+      "year": 2024,
+      "section": "Criteria for resolution of DKA and HHS"
+    },
+    "origins": [
+      {
+        "exam": "sus-sp",
+        "year": 2022,
+        "question": 6,
+        "url": "https://anexos.cdn.selecao.net.br/uploads/861/concursos/1216/anexos/56189dfe-908a-458c-92a5-a74f2ad3c359.zip"
+      }
+    ]
+  },
+  {
+    "id": "res-sussp-tev-fator-transitorio",
+    "area": "Clínica Médica",
+    "theme": "Reavaliação após tromboembolismo venoso provocado",
+    "stem": "Uma paciente teve seu primeiro episódio de tromboembolismo venoso após imobilização temporária por cirurgia ortopédica. A mobilidade voltou ao basal, ela concluiu o tratamento primário e não tem câncer, fator persistente ou recorrência. Qual princípio orienta a decisão sobre a terapia de manutenção?",
+    "options": [
+      "Anticoagulação indefinida é obrigatória em todo primeiro episódio.",
+      "A suspensão costuma ser apropriada após o tratamento primário quando o único fator desencadeante foi transitório e se resolveu.",
+      "A terapia só pode ser suspensa se uma tomografia mostrar desaparecimento do trombo.",
+      "O fato de ser tromboembolismo venoso torna necessário trocar a anticoagulação por aspirina em todos os casos."
+    ],
+    "answer": 1,
+    "explanations": [
+      "Tratamento indefinido é considerado em outros perfis, como fatores persistentes ou certos casos sem desencadeante, não em todos.",
+      "A maioria dos pacientes com primeiro evento provocado por um fator transitório interrompe após tratamento primário, com avaliação individual.",
+      "O exame de imagem de controle não é condição universal para interromper.",
+      "Aspirina não é substituição obrigatória nem se indica automaticamente nesse cenário."
+    ],
+    "evidence": {
+      "title": "American Society of Hematology · Treatment of DVT and PE",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7556153/",
+      "year": 2020,
+      "section": "Recomendações 12–14: tratamento primário e fatores transitórios"
+    },
+    "origins": [
+      {
+        "exam": "sus-sp",
+        "year": 2023,
+        "question": 70,
+        "url": "https://anexos.cdn.selecao.net.br/uploads/861/concursos/1182/anexos/763b2f49-1479-49b8-bd9a-e420ff0edb6c.zip"
+      }
+    ]
+  },
+  {
+    "id": "res-sussp-dress-medicamento-suspeito",
+    "area": "Clínica Médica",
+    "theme": "Suspensão imediata do fármaco suspeito no DRESS",
+    "stem": "Uma paciente inicia alopurinol e quatro semanas depois apresenta febre, edema facial, exantema difuso, eosinofilia e transaminases elevadas. Diante da suspeita de DRESS, qual medida é prioritária enquanto se avalia a gravidade?",
+    "options": [
+      "Manter o alopurinol até confirmar o diagnóstico por teste cutâneo.",
+      "Reduzir o alopurinol pela metade e tratar apenas o prurido.",
+      "Suspender imediatamente o fármaco suspeito e avaliar o acometimento de órgãos.",
+      "Fazer reexposição supervisionada ao fármaco ainda na fase aguda."
+    ],
+    "answer": 2,
+    "explanations": [
+      "A retirada do fármaco não deve esperar o teste cutâneo.",
+      "Reduzir a dose mantém exposição ao possível fármaco causador.",
+      "A retirada imediata do suspeito e a avaliação de órgãos são medidas centrais no consenso internacional.",
+      "A reexposição na fase aguda não é indicada e pode agravar a reação."
+    ],
+    "evidence": {
+      "title": "Brüggen et al. · International Consensus on Management of DRESS",
+      "url": "https://jamanetwork.com/journals/jamadermatology/fullarticle/2812063",
+      "year": 2024,
+      "section": "Drug management and assessment of organ involvement"
+    },
+    "origins": [
+      {
+        "exam": "sus-sp",
+        "year": 2024,
+        "question": 13,
+        "url": "https://anexos.cdn.selecao.net.br/uploads/861/concursos/1129/anexos/3444ba86-2502-4a44-9815-32f6bc025917.zip"
+      }
+    ]
+  },
+  {
+    "id": "res-sussp-saf-persistencia-apl",
+    "area": "Clínica Médica",
+    "theme": "Persistência de anticorpos nos critérios de classificação de SAF",
+    "stem": "Após uma trombose objetivamente confirmada, uma paciente tem anticardiolipina IgG em título alto na primeira coleta. Para documentar a persistência desse anticorpo segundo os critérios classificatórios do ACR/EULAR, qual intervalo mínimo deve separar as duas coletas positivas?",
+    "options": [
+      "48 horas.",
+      "Duas semanas.",
+      "Seis semanas.",
+      "Doze semanas."
+    ],
+    "answer": 3,
+    "explanations": [
+      "Não é suficiente para definir positividade persistente.",
+      "Essa janela é menor do que o mínimo classificatório.",
+      "Seis semanas ainda não satisfazem a definição de persistência.",
+      "Os critérios classificatórios consideram persistência em duas coletas consecutivas positivas separadas por pelo menos 12 semanas."
+    ],
+    "evidence": {
+      "title": "ACR/EULAR · Antiphospholipid syndrome classification criteria",
+      "url": "https://ard.bmj.com/content/82/10/1258",
+      "year": 2023,
+      "section": "Domínios laboratoriais: definição de persistência dos anticorpos"
+    },
+    "origins": [
+      {
+        "exam": "sus-sp",
+        "year": 2025,
+        "question": 19,
+        "url": "https://anexos.cdn.selecao.net.br/uploads/861/concursos/1090/anexos/2211ef2f-1c3c-49f8-89f6-17c526818c8c.zip"
+      }
+    ]
   }
 ]

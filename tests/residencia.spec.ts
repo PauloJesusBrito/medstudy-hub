@@ -146,6 +146,8 @@ test('SUS-SP identifica ZIP, edital de recursos e separa organizadoras',async ({
  await expect(page.getByRole('link',{name:'SUS-SP — Residência Médica',exact:true})).toHaveCount(0);
  await page.goto('/residencia?uf=SP&selecao=sus-sp');
  await expect(page.getByRole('heading',{name:'Temas observados no SUS-SP · Quadrix'})).toBeVisible();
+ await expect(page.getByText(/80 questões classificadas: 20 de cada bloco/)).toBeVisible();
+ await expect(page.getByText('Cardiologia, vascular e ressuscitação: 21/80',{exact:true})).toBeVisible();
  await expect(page.getByRole('heading',{name:/SUS-SP 2026 · Vunesp · abertura de Clínica Médica/})).toBeVisible();
  await page.getByRole('link',{name:'Abrir cadernos e corrigir minhas respostas'}).click();
  await page.getByRole('link',{name:'SUS-SP 2025 — Acesso Direto (Quadrix)',exact:true}).click();

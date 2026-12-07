@@ -89,8 +89,15 @@ test('SUS-SP separa Quadrix de Vunesp e aplica as anulações oficiais',()=>{
  expect(keys.map(k=>k.flatMap((a,i)=>a===null?[i+1]:[]))).toEqual([[4,21,23,36],[78],[12,24,28,42,54,81],[5,9,15,24,33,34,46,95,98],[94,97]]);
  expect(keys[2][76]).toBe('D');
  expect(keys[3][91]).toBe('C');
- expect(compareSusSpClinical()).toMatchObject({total:20,years:[2022,2023,2024,2025]});
- expect(compareSusSpClinical().topics[0]).toEqual(['Cardiologia, vascular e ressuscitação',7]);
+ expect(compareSusSpClinical()).toMatchObject({total:80,years:[2022,2023,2024,2025]});
+ expect(compareSusSpClinical().topics[0]).toEqual(['Cardiologia, vascular e ressuscitação',21]);
+ expect(compareSusSpClinical().topics[1]).toEqual(['Infecções e antimicrobianos',12]);
+ for(const s of residencySamples.filter(s=>s.exam==='sus-sp')) {
+  const start=s.year===2023?61:1;
+  expect(s.groups.flatMap(([,ids])=>ids).sort((a,b)=>a-b)).toEqual(
+   Array.from({length:s.year===2026?5:20},(_,i)=>start+i)
+  );
+ }
 });
 
 test('Goiás separa duas seleções e retificações de acesso direto',()=>{

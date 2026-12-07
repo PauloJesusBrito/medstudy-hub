@@ -132,7 +132,7 @@ export default async function ResidencyPage({searchParams}:{searchParams:Params}
       </section>}
       {susspComparison && <section className="area-section">
         <h3>Temas observados no SUS-SP · Quadrix</h3>
-        <p>{susspComparison.total} questões dos quatro cadernos Quadrix (2022–2025), cinco primeiras de Clínica Médica por ano. O recorte Vunesp de 2026 aparece separado abaixo.</p>
+        <p>{susspComparison.total} questões classificadas: 20 de cada bloco de Clínica Médica nos quatro cadernos Quadrix, de 2022 a 2025. O recorte não representa outras áreas. Vunesp 2026 aparece separada, com cinco itens.</p>
         <ul className="area-grid">{susspComparison.topics.map(([name,count])=><li key={name} className="area-card"><strong>{name}: {count}/{susspComparison.total}</strong><progress aria-label={name} value={count} max={susspComparison.total}/></li>)}</ul>
       </section>}
       {suspeComparison && <section className="area-section">
