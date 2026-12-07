@@ -1,4 +1,4 @@
-import { amrigsAnnex, amrigsParticipants, ampCoremes, ampParticipants, susSp2024Annex, susSp2024Participants, sesGo2022Annex, sesGo2022Participants } from '@/lib/residency-participants';
+import { resmedCe20242Annex, resmedCe20242Participant, amrigsAnnex, amrigsParticipants, ampCoremes, ampParticipants, susSp2024Annex, susSp2024Participants, sesGo2022Annex, sesGo2022Participants } from '@/lib/residency-participants';
 import { compareAmpSurgery, compareSesGoOpening, compareSusSpClinical, compareSusPeClinical, compareUepaOpening, residencySamples, historicalNotes } from '@/lib/residency-analysis';
 import { residencyArchive, archiveLabels } from '@/lib/residency-archive';
 import { normalize } from '@/lib/areas';
@@ -15,7 +15,7 @@ export default async function ResidencyPage({searchParams}:{searchParams:Params}
   const q = await searchParams;
   const uf = queryValue(q.uf), type = queryValue(q.tipo), board = queryValue(q.banca);
   const term=queryValue(q.busca).trim().slice(0,150), year=queryValue(q.ano);
-  const filtered = examsFor(uf,type,board).filter(e=> normalize([e.name,e.group,e.board,...(e.id==='amrigs' ? amrigsParticipants.filter(([u])=>!uf||uf===u).map(([,i])=>i) : e.id==='amp' ? ampParticipants : e.id==='sus-sp' && (!year||year==='2024') ? susSp2024Participants : e.id==='ses-go' && (!year||year==='2022') ? sesGo2022Participants : [])].join(" ")).includes(normalize(term)) && (!year || residencyArchive.some(r=>r.exam===e.id && String(r.year)===year)));
+  const filtered = examsFor(uf,type,board).filter(e=> normalize([e.name,e.group,e.board,...(e.id==='amrigs' ? amrigsParticipants.filter(([u])=>!uf||uf===u).map(([,i])=>i) : e.id==='amp' ? ampParticipants : e.id==='sus-sp' && (!year||year==='2024') ? susSp2024Participants : e.id==='ses-go' && (!year||year==='2022') ? sesGo2022Participants : e.id==='resmed-ce' && (!year||year==='2024') ? [resmedCe20242Participant,'Genética Médica'] : [])].join(" ")).includes(normalize(term)) && (!year || residencyArchive.some(r=>r.exam===e.id && String(r.year)===year)));
   const selected = filtered.find(e=>e.id===queryValue(q.selecao));
   const archives = residencyArchive.filter(r=>filtered.some(e=>e.id===r.exam) && (!selected||selected.id===r.exam) && (!year||String(r.year)===year));
   const trainingBoards=new Set(publicResidencyTraining().flatMap(q=>q.origins.map(o=>o.exam)));
@@ -58,7 +58,7 @@ export default async function ResidencyPage({searchParams}:{searchParams:Params}
       <h2>Modelo: {selected.name}</h2><p>{selected.format}</p><p>{selected.coverage}</p>
       <p><a href={selected.source} target="_blank" rel="noopener noreferrer">Fonte oficial da edição</a>{selected.papers && <> · <a href={selected.papers} target="_blank" rel="noopener noreferrer">Publicações de provas e gabaritos</a></>}</p>
       {historicalNotes[selected.id] && <p>{historicalNotes[selected.id]}</p>}
-      {(selected.id==='amrigs'||selected.id==='amp'||selected.id==='fmusp'||selected.id==='enare'||selected.id==='uepa'||selected.id==='sus-pe'||selected.id==='sus-sp'||selected.id==='ses-go'||selected.id==='psu-go'||selected.id==='ses-df') && <p><a className="button" href={'/residencia/oficial?banca='+selected.id}>Abrir cadernos e corrigir minhas respostas</a></p>}
+      {(selected.id==='amrigs'||selected.id==='amp'||selected.id==='fmusp'||selected.id==='enare'||selected.id==='uepa'||selected.id==='sus-pe'||selected.id==='sus-sp'||selected.id==='ses-go'||selected.id==='psu-go'||selected.id==='ses-df'||selected.id==='resmed-ce') && <p><a className="button" href={'/residencia/oficial?banca='+selected.id}>Abrir cadernos e corrigir minhas respostas</a></p>}
       {selected.id==='fmusp' && <p>Folhas oficiais disponíveis para A (2022), A1 (2023–2024) e AD1 (2025), conforme o ano de aplicação. Não são versões de pré-requisito. A prova de 2026 está no acervo; sem correção no Hub até o gabarito definitivo ser conferido.</p>}
       {selected.id==='amp' && (!year||year==='2026') && <>
         <h3>Instituições com edital no portal UCAMP (amostra, 2026)</h3>
@@ -84,6 +84,7 @@ export default async function ResidencyPage({searchParams}:{searchParams:Params}
         <ul className="file-list">{sesGo2022Participants.map(name=><li key={name}>{name}</li>)}</ul>
         <p><a href={sesGo2022Annex} target="_blank" rel="noopener noreferrer">Conferir relação oficial da edição</a></p>
       </details>}
+      {selected.id==='resmed-ce' && (!year||year==='2024') && <p>Ceará · 2024.2: {resmedCe20242Participant}, para Genética Médica. <a href={resmedCe20242Annex} target="_blank" rel="noopener noreferrer">Conferir Anexo II do edital</a>. Esse vínculo é da edição suplementar, não da prova regular.</p>}
       {selected.id==='enare'  && <p><a href="https://enare2026.conhecimento.fgv.br/instituicoes/medica-acesso-direto/" target="_blank" rel="noopener noreferrer">Conferir o Anexo I oficial</a></p>}
       {ampComparison && <section className="area-section">
         <h3>O que apareceu mais em Cirurgia na AMP</h3>

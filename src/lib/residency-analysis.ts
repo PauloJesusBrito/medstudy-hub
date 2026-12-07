@@ -1,3 +1,4 @@
+import ceSamples from './official-data/resmed-ce-2024-2-classificacao.json';
 import enamedSamples from './official-data/enamed-2025-2026-amostras-iniciais.json';
 import dfSamples from './official-data/ses-df-2024-analise-inicial.json';
 import sesgoSamples from './official-data/sesgo-2022-2026-amostras-iniciais.json';
@@ -15,10 +16,11 @@ export const residencySamples:readonly Sample[]=[{
  groups:[
   ['Infecções e uso de antimicrobianos',[2,4,6,7,8,16,19]],['Neurologia e saúde mental',[3,12,13,20]],['Endocrinologia e metabolismo',[1,5,9]],['Doenças respiratórias crônicas',[15,18]],['Cardiologia',[17]],['Nefrologia',[14]],['Reumatologia',[11]],['Imunização',[10]],
  ],
-},...[enareClinica,enareCirurgia,...ampSamples,...uepaSamples,...suspeSamples,...susspSamples,...sesgoSamples,...dfSamples,...enamedSamples].map(s=>({...s,groups:s.groups.filter(g=>(g[1] as number[]).length) as [string, number[]][] }))];
+},...[enareClinica,enareCirurgia,...ampSamples,...uepaSamples,...suspeSamples,...susspSamples,...sesgoSamples,...dfSamples,...enamedSamples,...ceSamples].map(s=>({...s,groups:s.groups.filter(g=>(g[1] as number[]).length) as [string, number[]][] }))];
 
 export const historicalNotes:Record<string,string> = {
  enare:'Compare Enamed 2025/2026 com Enamed; as edições anteriores do Enare têm banca e matriz próprias. Não agregamos os dois períodos num ranking único.',
+ 'resmed-ce':'As frequências descrevem apenas o caderno suplementar 2024.2. O exame regular e a seleção multiprofissional são processos distintos.',
  palmas:'O edital vigente distribui 20 questões em cada uma das cinco áreas; a amostra abaixo descreve questões observadas, não a previsão do próximo edital.',
  'ses-go':'O recorte acompanha as dez primeiras questões de cada caderno regular SES-GO/UFG, não as cinco áreas em proporções fixas. Não cruza o PSU-GO da AGRM.',
  'sus-sp':'Compare as edições Quadrix (2022–2025) separadamente da Vunesp (2026). O recorte apresenta cinco itens de Clínica por ano, não a frequência da prova inteira.',

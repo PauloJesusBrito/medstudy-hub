@@ -211,3 +211,16 @@ test('folha Enamed 2025 usa versão V2 do Inep e exclui três itens sem chamá-l
  await expect(page.locator('#folha .file-list li')).toHaveCount(3);
  await expect(page.getByText('2. desconsiderada',{exact:true})).toBeVisible();
 });
+
+test('Ceará filtra pela instituição e separa caderno externo do treino inédito',async({page})=>{
+ await page.goto('/residencia?uf=CE&ano=2024&busca=Gen%C3%A9tica+M%C3%A9dica&selecao=resmed-ce');
+ await expect(page.getByRole('heading',{name:'Modelo: PSU-RESMED/CE — Ceará'})).toBeVisible();
+ await expect(page.getByRole('link',{name:'Conferir Anexo II do edital'})).toHaveAttribute('href',/#page=28$/);
+ await expect(page.getByRole('heading',{name:/Temas observados: PSU-RESMED\/CE 2024.2/})).toBeVisible();
+ await page.getByRole('link',{name:'Abrir cadernos e corrigir minhas respostas'}).click();
+ await expect(page.getByRole('link',{name:'PSU-RESMED/CE 2024.2 — Acesso direto suplementar',exact:true})).toBeVisible();
+ await expect(page.locator('ul.file-list')).not.toContainText('Acesso direto regular');
+ await page.goto('/residencia/treino?selecao=resmed-ce');
+ await expect(page.getByRole('heading',{name:'Questões inéditas de Residência'})).toBeVisible();
+ await expect(page.getByText(/5 questões elegíveis/)).toBeVisible();
+});

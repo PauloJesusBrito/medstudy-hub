@@ -13,7 +13,7 @@ export default async function TrainingPage({searchParams}:{searchParams:Params})
  const initialMode=typeof modo==='string'&&['simulado','erros','duvidas'].includes(modo)?modo as ResidencyTrainingMode:'treino';
  return <><p><a href="/residencia">Voltar a Residência Médica</a></p>
   <h1>Questões inéditas de Residência</h1>
-  <p className="lede">{questions.length} questões inéditas neste primeiro lote, a partir de temas identificados nas provas catalogadas. Vínculo com a banca por tema, não reprodução do caderno nem cobertura integral de cinco anos. Correção e desempenho separados do banco geral e dos cadernos oficiais.</p>
+  <p className="lede">{questions.length} questões inéditas disponíveis, a partir de temas identificados nas provas catalogadas. Vínculo com a banca por tema, não reprodução do caderno nem cobertura integral de cinco anos. Correção e desempenho separados do banco geral e dos cadernos oficiais.</p>
   {typeof selecao==='string'&&!initialBoard&&<p>Esta seleção ainda não tem questões inéditas rastreadas. Abaixo você pode estudar os lotes disponíveis.</p>}
   <p><a className="button secondary" href="/residencia/desempenho">Meu desempenho nestas questões</a></p>
   <ResidencyTraining questions={questions} boards={boards} initialBoard={initialBoard} initialMode={initialMode}/>

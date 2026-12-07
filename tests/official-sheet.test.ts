@@ -2,7 +2,7 @@ import { describe, expect, test } from 'vitest';
 import { gradeOfficialSheet } from '../src/lib/official-sheet';
 import { findOfficialSheet, publicOfficialSheets } from '../src/lib/official-sheets-data';
 import { POST } from '../src/app/api/residencia/oficial/route';
-import { compareAmpSurgery, compareSesGoOpening, compareSusSpClinical, compareSusPeClinical, compareUepaOpening } from '../src/lib/residency-analysis';
+import { compareAmpSurgery, compareSesGoOpening, compareSusSpClinical, compareSusPeClinical, compareUepaOpening, residencySamples } from '../src/lib/residency-analysis';
 import { examsFor } from '../src/lib/residency';
 
 describe('folhas oficiais AMB/AMRIGS',()=>{
@@ -131,4 +131,19 @@ test('Enamed distingue anulação de exclusão do cálculo, respeita ano e cader
  const r25=gradeOfficialSheet(p25.answers,Array(100).fill(null),p25.excluded);
  expect(r25).toMatchObject({valid:90,blank:90,excluded:3,annulled:7});
  expect(r25.rows[1]).toMatchObject({verdict:'desconsiderada',answer:null});
+});
+
+test('Ceará habilita apenas o caderno suplementar verificado e classifica os 20 itens uma vez',()=>{
+ const sheets=publicOfficialSheets('resmed-ce');
+ expect(sheets).toHaveLength(1);
+ const sheet=sheets[0];
+ expect(sheet).toMatchObject({id:'resmed-ce-2024-2-acesso-direto',questions:20,minutes:120,alternatives:4,officialTime:true});
+ expect(sheet.note).toContain('Não use o caderno da aplicação regular');
+ expect(sheet.answerSource).toContain('FINAL-POS-RECURSO-ACESSO-DIRETO-2024.2');
+ const key=findOfficialSheet(sheet.id)!.answers;
+ expect(key).toEqual('B A D C D C B A D B C A D C B A A D C B'.split(' '));
+ expect(gradeOfficialSheet(key,Array(20).fill(null))).toMatchObject({valid:20,blank:20,annulled:0});
+ const sample=residencySamples.find(s=>s.exam==='resmed-ce')!;
+ expect(sample.source).toBe(sheet.paper);
+ expect(sample.groups.flatMap(([,nums])=>nums).sort((a,b)=>a-b)).toEqual(Array.from({length:20},(_,i)=>i+1));
 });
