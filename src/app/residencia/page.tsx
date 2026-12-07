@@ -16,7 +16,7 @@ export default async function ResidencyPage({searchParams}:{searchParams:Params}
   const q = await searchParams;
   const uf = queryValue(q.uf), type = queryValue(q.tipo), board = queryValue(q.banca);
   const term=queryValue(q.busca).trim().slice(0,150), year=queryValue(q.ano);
-  const filtered = examsFor(uf,type,board).filter(e=> normalize([e.name,e.group,e.board,...(e.id==='amrigs' ? amrigsParticipants.filter(([u])=>!uf||uf===u).map(([,i])=>i) : e.id==='amp' ? ampParticipants : e.id==='sus-sp' && (!year||year==='2024') ? susSp2024Participants : e.id==='ses-go' && (!year||year==='2022') ? sesGo2022Participants : e.id==='resmed-ce' && (!year||year==='2024') ? [resmedCe20242Participant,'Genética Médica'] : [])].join(" ")).includes(normalize(term)) && (!year || residencyArchive.some(r=>r.exam===e.id && String(r.year)===year)));
+  const filtered = examsFor(uf,type,board).filter(e=> normalize([e.name,e.group,e.board,...(e.id==='amrigs' && (!year||year==='2026') ? amrigsParticipants.filter(([u])=>!uf||uf===u).map(([,i,c])=>i+' '+c) : e.id==='amp' ? ampParticipants : e.id==='sus-sp' && (!year||year==='2024') ? susSp2024Participants : e.id==='ses-go' && (!year||year==='2022') ? sesGo2022Participants : e.id==='resmed-ce' && (!year||year==='2024') ? [resmedCe20242Participant,'Genética Médica'] : [])].join(" ")).includes(normalize(term)) && (!year || residencyArchive.some(r=>r.exam===e.id && String(r.year)===year)));
   const selected = filtered.find(e=>e.id===queryValue(q.selecao));
   const archives = residencyArchive.filter(r=>filtered.some(e=>e.id===r.exam) && (!selected||selected.id===r.exam) && (!year||String(r.year)===year));
   const trainingBoards=new Set(publicResidencyTraining().flatMap(q=>q.origins.map(o=>o.exam)));
@@ -62,7 +62,7 @@ export default async function ResidencyPage({searchParams}:{searchParams:Params}
       <h2>Modelo: {selected.name}</h2><p>{selected.format}</p><p>{selected.coverage}</p>
       <p><a href={selected.source} target="_blank" rel="noopener noreferrer">Fonte oficial da edição</a>{selected.papers && <> · <a href={selected.papers} target="_blank" rel="noopener noreferrer">Publicações de provas e gabaritos</a></>}</p>
       {historicalNotes[selected.id] && <p>{historicalNotes[selected.id]}</p>}
-      {(selected.id==='amrigs'||selected.id==='amp'||selected.id==='fmusp'||selected.id==='enare'||selected.id==='uepa'||selected.id==='sus-pe'||selected.id==='sus-sp'||selected.id==='ses-go'||selected.id==='psu-go'||selected.id==='ses-df'||selected.id==='resmed-ce'||selected.id==='hmtj'||selected.id==='hcpa'||selected.id==='unicamp'||selected.id==='hcfmrp') && <p><a className="button" href={'/residencia/oficial?banca='+selected.id}>{selected.id==='unicamp' ? 'Corrigir os cadernos de múltipla escolha de 2022 e 2023' : 'Abrir cadernos e corrigir minhas respostas'}</a></p>}
+      {(selected.id==='amrigs'||selected.id==='amp'||selected.id==='fmusp'||selected.id==='enare'||selected.id==='uepa'||selected.id==='uepa-supl'||selected.id==='sus-pe'||selected.id==='sus-sp'||selected.id==='ses-go'||selected.id==='psu-go'||selected.id==='ses-df'||selected.id==='resmed-ce'||selected.id==='hmtj'||selected.id==='hcpa'||selected.id==='unicamp'||selected.id==='hcfmrp') && <p><a className="button" href={'/residencia/oficial?banca='+selected.id}>{selected.id==='unicamp' ? 'Corrigir os cadernos de múltipla escolha de 2022 e 2023' : 'Abrir cadernos e corrigir minhas respostas'}</a></p>}
       {selected.id==='fmusp' && <p>Folhas oficiais disponíveis para A (2022), A1 (2023–2024) e AD1 (2025), conforme o ano de aplicação. Não são versões de pré-requisito. A prova de 2026 está no acervo; sem correção no Hub até o gabarito definitivo ser conferido.</p>}
       {selected.id==='amp' && (!year||year==='2026') && <>
         <h3>Instituições com edital no portal UCAMP (amostra, 2026)</h3>
@@ -70,12 +70,12 @@ export default async function ResidencyPage({searchParams}:{searchParams:Params}
         <ul className="file-list">{ampParticipants.map(i=><li key={i}>PR · {i}</li>)}</ul>
         <p><a href={ampCoremes} target="_blank" rel="noopener noreferrer">Consultar os editais das instituições</a></p>
       </>}
-      {selected.id==='amrigs' && <>
-        <h3>Instituições com acesso direto (amostra verificada, 2026)</h3>
-        <p>Esses programas aparecem no Anexo VI de primeira oportunidade. Não são provas diferentes, nem confirmação de participação nas edições anteriores.</p>
-        <ul className="file-list">{amrigsParticipants.filter(([u])=>!uf||uf===u).map(([u,i])=><li key={u+i}>{u} · {i}</li>)}</ul>
+      {selected.id==='amrigs' && (!year||year==='2026') && <details open={Boolean(uf||term)}>
+        <summary>Instituições com acesso direto (amostra verificada, 2026)</summary>
+        <p>Instituições e locais de programa identificados no Anexo VI de primeira oportunidade. Não são provas diferentes, nem confirmação de participação nas edições anteriores.</p>
+        <ul className="file-list">{amrigsParticipants.filter(([u])=>!uf||uf===u).map(([u,i,c])=><li key={u+c+i}>{u} · {c} · {i}</li>)}</ul>
         <p><a href={amrigsAnnex} target="_blank" rel="noopener noreferrer">Consultar lista completa no anexo oficial</a></p>
-      </>}
+      </details>}
       {selected.id==='uepa' && (!year||year==='2026') && <p>Instituições do edital de ingresso 2026: UEPA, Hospital Ophir Loyola, Fundação Hospital de Clínicas Gaspar Vianna, Fundação Santa Casa de Misericórdia do Pará, Hospital Metropolitano de Urgência e Emergência e Secretaria Municipal de Saúde de Belém. <a href="https://prosel.uepa.br/wp-content/uploads/edital1162025.pdf#page=1" target="_blank" rel="noopener noreferrer">Conferir edital e vagas por instituição</a>.</p>}
       {selected.id==='sus-sp' && (!year||year==='2024') && <details>
         <summary>{susSp2024Participants.length} instituições listadas pela Quadrix para ingresso em 2024</summary>

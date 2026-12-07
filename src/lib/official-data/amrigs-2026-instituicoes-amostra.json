@@ -1,0 +1,352 @@
+[
+  [
+    "ES",
+    "Vila Velha Hospital",
+    "Vitória"
+  ],
+  [
+    "MS",
+    "FUNSAU — Fundação em Serviços de Saúde MS",
+    "Campo Grande"
+  ],
+  [
+    "MS",
+    "Hospital São Julião - Associação de Auxílio e Recuperação Hansenianos",
+    "Campo Grande"
+  ],
+  [
+    "RJ",
+    "Hospital de Clínicas Nossa Senhora da Conceição",
+    "Três Rios"
+  ],
+  [
+    "RJ",
+    "Hospital Santa Cecília (Volta Redonda)",
+    "Volta Redonda"
+  ],
+  [
+    "RO",
+    "Hospital Regional de Cacoal",
+    "Cacoal"
+  ],
+  [
+    "RO",
+    "Hospital de Base Dr. Ary Pinheiro",
+    "Porto Velho"
+  ],
+  [
+    "RS",
+    "Santa Casa de Alegrete",
+    "Alegrete"
+  ],
+  [
+    "RS",
+    "Secretaria Municipal de Saúde de Alegrete",
+    "Alegrete"
+  ],
+  [
+    "RS",
+    "Hospital Santa Casa de Caridade de Bagé",
+    "Bagé"
+  ],
+  [
+    "RS",
+    "Hospital Nossa Senhora das Graças",
+    "Canoas"
+  ],
+  [
+    "RS",
+    "Hospital de Aeronáutica de Canoas",
+    "Canoas"
+  ],
+  [
+    "RS",
+    "Hospital de Clínicas de Carazinho (UFFS)",
+    "Carazinho"
+  ],
+  [
+    "RS",
+    "Hospital Geral de Caxias do Sul",
+    "Caxias do Sul"
+  ],
+  [
+    "RS",
+    "Hospital Pompéia",
+    "Caxias do Sul"
+  ],
+  [
+    "RS",
+    "Hospital Virvi Ramos",
+    "Caxias do Sul"
+  ],
+  [
+    "RS",
+    "Hospital São Vicente de Paulo de Cruz Alta",
+    "Cruz Alta"
+  ],
+  [
+    "RS",
+    "Hospital Santa Terezinha de Erechim",
+    "Erechim"
+  ],
+  [
+    "RS",
+    "Hospital UNIMED Erechim",
+    "Erechim"
+  ],
+  [
+    "RS",
+    "UNISINOS - Gravataí",
+    "Gravataí"
+  ],
+  [
+    "RS",
+    "Associação Hospital de Caridade de Ijuí",
+    "Ijuí"
+  ],
+  [
+    "RS",
+    "Hospital Bruno Born",
+    "Lajeado"
+  ],
+  [
+    "RS",
+    "Universidade do Vale do Taquari - UNIVATES",
+    "Lajeado"
+  ],
+  [
+    "RS",
+    "Hospital São Vicente de Paulo (UFFS)",
+    "Passo Fundo"
+  ],
+  [
+    "RS",
+    "Hospital de Clínicas de Passo Fundo (UFFS)",
+    "Passo Fundo"
+  ],
+  [
+    "RS",
+    "Santa Casa de Pelotas",
+    "Pelotas"
+  ],
+  [
+    "RS",
+    "Universidade Católica de Pelotas",
+    "Pelotas"
+  ],
+  [
+    "RS",
+    "UNISINOS - Picada Café",
+    "Picada Café"
+  ],
+  [
+    "RS",
+    "Associação Hospitalar Vila Nova",
+    "Porto Alegre"
+  ],
+  [
+    "RS",
+    "Fundação Mário Martins",
+    "Porto Alegre"
+  ],
+  [
+    "RS",
+    "Hospital Cristo Redentor",
+    "Porto Alegre"
+  ],
+  [
+    "RS",
+    "Hospital Ernesto Dornelles",
+    "Porto Alegre"
+  ],
+  [
+    "RS",
+    "Hospital Fêmina",
+    "Porto Alegre"
+  ],
+  [
+    "RS",
+    "Hospital Materno Infantil Presidente Vargas",
+    "Porto Alegre"
+  ],
+  [
+    "RS",
+    "Hospital Mãe de Deus",
+    "Porto Alegre"
+  ],
+  [
+    "RS",
+    "Hospital Nossa Senhora da Conceição",
+    "Porto Alegre"
+  ],
+  [
+    "RS",
+    "Hospital São Lucas da PUCRS",
+    "Porto Alegre"
+  ],
+  [
+    "RS",
+    "Hospital da Criança Conceição",
+    "Porto Alegre"
+  ],
+  [
+    "RS",
+    "Hospital de Pronto Socorro",
+    "Porto Alegre"
+  ],
+  [
+    "RS",
+    "IC/FUC - Instituto de Cardiologia do Rio Grande do Sul - Fundação Universitária de Cardiologia",
+    "Porto Alegre"
+  ],
+  [
+    "RS",
+    "Instituto Ivo Corrêa Meyer",
+    "Porto Alegre"
+  ],
+  [
+    "RS",
+    "UNISINOS - Porto Alegre",
+    "Porto Alegre"
+  ],
+  [
+    "RS",
+    "Associação Pró Ensino em Santa Cruz (APESC)",
+    "Santa Cruz do Sul"
+  ],
+  [
+    "RS",
+    "Universidade Federal de Santa Maria",
+    "Santa Maria"
+  ],
+  [
+    "RS",
+    "Universidade Franciscana",
+    "Santa Maria"
+  ],
+  [
+    "RS",
+    "Grupo Hospitalar Santiago",
+    "Santiago"
+  ],
+  [
+    "RS",
+    "Hospital Municipal Getúlio Vargas",
+    "Sapucaia do Sul"
+  ],
+  [
+    "RS",
+    "Hospital Santo Antônio de Tenente Portela",
+    "Tenente Portela"
+  ],
+  [
+    "RS",
+    "Hospital de Tramandaí",
+    "Tramandaí"
+  ],
+  [
+    "SC",
+    "Hospital Santa Isabel Blumenau",
+    "Blumenau"
+  ],
+  [
+    "SC",
+    "Hospital Santo Antônio Blumenau",
+    "Blumenau"
+  ],
+  [
+    "SC",
+    "Hospital UNIMED Blumenau",
+    "Blumenau"
+  ],
+  [
+    "SC",
+    "Hospital de Olhos de Blumenau",
+    "Blumenau"
+  ],
+  [
+    "SC",
+    "Hospital Maicé",
+    "Caçador"
+  ],
+  [
+    "SC",
+    "Hospital Unimed Chapecó",
+    "Chapecó"
+  ],
+  [
+    "SC",
+    "Universidade Federal da Fronteira Sul",
+    "Chapecó"
+  ],
+  [
+    "SC",
+    "Hospital São Francisco",
+    "Concórdia"
+  ],
+  [
+    "SC",
+    "Hospital São José Criciúma",
+    "Criciúma"
+  ],
+  [
+    "SC",
+    "Universidade do Extremo Sul Catarinense (UNESC)",
+    "Criciúma"
+  ],
+  [
+    "SC",
+    "Hospital Infantil Joana de Gusmão - HIJG - SES/SC (Florianópolis)",
+    "Florianópolis"
+  ],
+  [
+    "SC",
+    "Secretaria Municipal de Saúde Florianópolis",
+    "Florianópolis"
+  ],
+  [
+    "SC",
+    "Universidade Federal de Santa Catarina - UFSC",
+    "Florianópolis"
+  ],
+  [
+    "SC",
+    "Hospital Santa Clara - Pequeno Anjo",
+    "Itajaí"
+  ],
+  [
+    "SC",
+    "Hospital e Maternidade de Jaraguá (Comunidade Evangélica de Saúde)",
+    "Jaraguá do Sul"
+  ],
+  [
+    "SC",
+    "Hospital Municipal São José",
+    "Joinville"
+  ],
+  [
+    "SC",
+    "Hospital Infantil Seara do Bem",
+    "Lages"
+  ],
+  [
+    "SC",
+    "Hospital Tereza Ramos - HTR - SES/SC (Lages)",
+    "Lages"
+  ],
+  [
+    "SC",
+    "Hospital de Laguna",
+    "Laguna"
+  ],
+  [
+    "SC",
+    "Hospital Regional Alto Vale",
+    "Rio do Sul"
+  ],
+  [
+    "SC",
+    "Instituto de Cardiologia (ICSC) (SES)",
+    "São José"
+  ]
+]

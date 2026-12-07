@@ -1,0 +1,86 @@
+[
+  {
+    "exam": "uepa-supl",
+    "year": 2026,
+    "label": "UEPA suplementar 2026 · Grupo A · 50 itens",
+    "scope": "Classificação dos 50 itens de acesso direto do certame suplementar. Não entra na comparação das edições regulares. O item 3 foi anulado e aparece apenas como tema observado.",
+    "source": "https://prosel.uepa.br/wp-content/uploads/PSS_RM_2026_Grupo-A-Acesso-Direto.pdf",
+    "groups": [
+      [
+        "Saúde Coletiva e APS",
+        [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ]
+      ],
+      [
+        "Clínica Médica",
+        [
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ]
+      ],
+      [
+        "Cirurgia Geral",
+        [
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30
+        ]
+      ],
+      [
+        "Ginecologia e Obstetrícia",
+        [
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40
+        ]
+      ],
+      [
+        "Pediatria",
+        [
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50
+        ]
+      ]
+    ]
+  }
+]

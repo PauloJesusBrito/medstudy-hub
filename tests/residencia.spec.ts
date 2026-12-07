@@ -51,7 +51,7 @@ test('acha instituição AMRIGS por UF e corrige caderno sem mostrar o gabarito 
  await page.goto('/residencia?uf=RO&busca=Ary+Pinheiro');
  await expect(page.getByRole('status')).toHaveText('1 seleção cadastrada');
  await page.getByRole('link',{name:'Prova AMB/AMRIGS',exact:true}).click();
- await expect(page.getByText('RO · Hospital de Base Dr. Ary Pinheiro')).toBeVisible();
+ await expect(page.getByText('RO · Porto Velho · Hospital de Base Dr. Ary Pinheiro')).toBeVisible();
  await page.getByRole('link',{name:'Abrir cadernos e corrigir minhas respostas'}).click();
  await page.getByRole('link',{name:'AMB/AMRIGS 2022 — Acesso Direto',exact:true}).click();
  await page.getByRole('button',{name:'Iniciar folha'}).click();
@@ -262,4 +262,12 @@ test('USP Ribeirão Preto oferece duas folhas e não inclui FMUSP na mesma banca
  await expect(page.getByRole('link',{name:'USP Ribeirão Preto 2027 — Acesso direto',exact:true})).toBeVisible();
  await expect(page.getByRole('link',{name:'USP Ribeirão Preto 2026 — Acesso direto',exact:true})).toBeVisible();
  await expect(page.locator('ul.file-list')).not.toContainText('FUVEST');
+});
+
+test('Pará separa o caderno suplementar dos cinco regulares',async({page})=>{
+ await page.goto('/residencia?uf=PA&selecao=uepa-supl&ano=2026');
+ await expect(page.getByRole('heading',{name:'Temas observados: UEPA suplementar 2026 · Grupo A · 50 itens'})).toBeVisible();
+ await page.getByRole('link',{name:'Abrir cadernos e corrigir minhas respostas'}).click();
+ await expect(page.getByText('50 questões · Gabarito definitivo disponível')).toHaveCount(1);
+ await expect(page.getByText('100 questões · Gabarito definitivo disponível')).toHaveCount(0);
 });
