@@ -1,0 +1,147 @@
+{
+  "schemaVersion": 1,
+  "id": "mastoidite-aguda-sinais-pos-auriculares",
+  "legacyIndex": null,
+  "area": "Pediatria",
+  "specialty": "Otorrinolaringologia pediátrica",
+  "title": "Mastoidite aguda: quando a otite vira urgência",
+  "subtitle": "Edema retroauricular, deslocamento do pavilhão e avaliação hospitalar",
+  "summary": [
+    [
+      "Procure sinais fora do conduto auditivo",
+      "Dor, calor, vermelhidão e edema atrás da orelha depois de otite podem sugerir mastoidite. A protrusão ou mudança de posição do pavilhão reforça a suspeita. Dor ao tocar trago isoladamente não explica edema retroauricular progressivo."
+    ],
+    [
+      "A suspeita muda o local e a urgência do cuidado",
+      "Organize avaliação hospitalar e otorrinolaringológica rápida. Febre persistente, aspecto tóxico, cefaleia intensa, rigidez cervical ou déficits novos aumentam a preocupação com complicações e não devem aguardar consulta de rotina."
+    ],
+    [
+      "Use exames para esclarecer extensão quando indicados",
+      "O quadro é avaliado clinicamente e a equipe define necessidade de imagem, antimicrobianos e avaliação cirúrgica. Não adie encaminhamento necessário por esperar exame ambulatorial, e não trate o achado como otite comum sem examinar a região posterior à orelha."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Procure sinais fora do conduto auditivo",
+      "html": "<p>Dor, calor, vermelhidão e edema atrás da orelha depois de otite podem sugerir mastoidite. A protrusão ou mudança de posição do pavilhão reforça a suspeita. Dor ao tocar trago isoladamente não explica edema retroauricular progressivo.</p>"
+    },
+    {
+      "title": "A suspeita muda o local e a urgência do cuidado",
+      "html": "<p>Organize avaliação hospitalar e otorrinolaringológica rápida. Febre persistente, aspecto tóxico, cefaleia intensa, rigidez cervical ou déficits novos aumentam a preocupação com complicações e não devem aguardar consulta de rotina.</p>"
+    },
+    {
+      "title": "Use exames para esclarecer extensão quando indicados",
+      "html": "<p>O quadro é avaliado clinicamente e a equipe define necessidade de imagem, antimicrobianos e avaliação cirúrgica. Não adie encaminhamento necessário por esperar exame ambulatorial, e não trate o achado como otite comum sem examinar a região posterior à orelha.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "Royal Children's Hospital — otite média aguda e complicações",
+      "url": "https://www.rch.org.au/clinicalguide/guideline_index/Acute_otitis_media/"
+    },
+    {
+      "title": "OMS — guia de atenção primária a crianças e adolescentes",
+      "url": "https://www.paho.org/sites/default/files/who_2022_phc_children_adolescents_1.pdf#page=240"
+    },
+    {
+      "title": "Cartões didáticos — Infecções de Vias Aéreas Superiores, parte 2",
+      "url": "https://drive.google.com/file/d/1PGvR5-13UM0cndLkyPXhD_4B1vaErzt5/view"
+    }
+  ],
+  "case": {
+    "title": "Orelha deslocada após quadro de otite",
+    "presentation": "Criança com otite recente desenvolve febre e edema doloroso atrás da orelha, com pavilhão mais proeminente.",
+    "question": "Qual é a orientação?",
+    "options": [
+      "Reavaliar apenas em alguns dias se continuar febril",
+      "Avaliar com urgência para possível mastoidite e complicações",
+      "Prescrever somente gotas locais sem novo exame",
+      "Atribuir a mudança do pavilhão a posição de dormir"
+    ],
+    "answer": 1,
+    "explanation": "O conjunto de sinais retroauriculares levanta suspeita de complicação que precisa de avaliação hospitalar.",
+    "reference": {
+      "title": "Royal Children's Hospital — otite média aguda e complicações",
+      "url": "https://www.rch.org.au/clinicalguide/guideline_index/Acute_otitis_media/"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "mastoidite-aguda-sinais-pos-auriculares:f001",
+      "question": "Edema retroauricular doloroso e protrusão do pavilhão após otite sugerem o quê?",
+      "answer": "Possível mastoidite aguda, conforme exame e evolução."
+    },
+    {
+      "id": "mastoidite-aguda-sinais-pos-auriculares:f002",
+      "question": "A imagem ambulatorial deve atrasar o encaminhamento quando a suspeita é forte?",
+      "answer": "Não. A avaliação urgente vem primeiro, e a equipe decide exames necessários conforme gravidade."
+    }
+  ],
+  "questions": [
+    {
+      "id": "mastoidite-aguda-sinais-pos-auriculares:q001",
+      "stem": "Uma criança de cinco anos é atendida por febre que voltou após diagnóstico de otite média aguda. Tem dor atrás da orelha, edema retroauricular progressivo e pavilhão auricular proeminente comparado ao outro lado. A família pergunta se pode continuar observando apenas em casa até a próxima consulta de revisão.\n\nQual é a melhor orientação?",
+      "options": [
+        "Encaminhar imediatamente para avaliação de possível mastoidite e complicações",
+        "Manter acompanhamento de rotina sem avaliar a região mastoidea",
+        "Considerar otite externa simples porque há dor de ouvido",
+        "Aguardar imagem eletiva antes de decidir qualquer encaminhamento"
+      ],
+      "answer": 0,
+      "explanation": "Mudança do pavilhão, edema retroauricular e febre após otite são sinais típicos de alerta e justificam avaliação rápida em local com recursos apropriados.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Uma criança de cinco anos é atendida por febre que voltou após diagnóstico de otite média aguda. Tem dor atrás da orelha, edema retroauricular progressivo e pavilhão auricular proeminente comparado ao outro lado. A família pergunta se pode continuar observando apenas em casa até a próxima consulta de revisão.\n\nQual é a melhor orientação?",
+        "options": [
+          "Encaminhar imediatamente para avaliação de possível mastoidite e complicações",
+          "Manter acompanhamento de rotina sem avaliar a região mastoidea",
+          "Considerar otite externa simples porque há dor de ouvido",
+          "Aguardar imagem eletiva antes de decidir qualquer encaminhamento"
+        ],
+        "answer": 0,
+        "why": [
+          "Mudança do pavilhão, edema retroauricular e febre após otite são sinais típicos de alerta e justificam avaliação rápida em local com recursos apropriados.",
+          "Em infecção de ouvido, o surgimento de sinais atrás da orelha muda o risco e não deve ser reduzido a uma consulta programada de revisão.",
+          "Dor de ouvido é inespecífica, mas edema retroauricular progressivo e protrusão do pavilhão são incompatíveis com presumir uma inflamação simples do conduto sem avaliar.",
+          "Exames podem esclarecer extensão conforme indicação, porém não substituem avaliação hospitalar urgente em uma criança com suspeita clínica de complicação da otite."
+        ],
+        "key": "Depois de uma otite, sempre examine o que mudou atrás da orelha.",
+        "ref": "Royal Children's Hospital — otite média aguda e complicações",
+        "url": "https://www.rch.org.au/clinicalguide/guideline_index/Acute_otitis_media/",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese própria com leitura textual dirigida do acervo e confronto com referências oficiais. Nenhum enunciado ou imagem do acervo foi importado.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "Royal Children's Hospital — otite média aguda e complicações",
+        "url": "https://www.rch.org.au/clinicalguide/guideline_index/Acute_otitis_media/",
+        "scope": "Reconhecimento de mastoidite, urgência e avaliação com otorrinolaringologia."
+      },
+      {
+        "title": "OMS — guia de atenção primária a crianças e adolescentes",
+        "url": "https://www.paho.org/sites/default/files/who_2022_phc_children_adolescents_1.pdf#page=240",
+        "scope": "Sinais de mastoidite e necessidade de encaminhamento urgente."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Cartões didáticos — Infecções de Vias Aéreas Superiores, parte 2",
+        "url": "https://drive.google.com/file/d/1PGvR5-13UM0cndLkyPXhD_4B1vaErzt5/view",
+        "scope": "Leitura factual da associação entre otite média e mastoidite e das pistas retroauriculares. A síntese não importa perguntas nem reproduz material. Arquivo no grupo “2 - Infecções das Vias Aéreas Superiores - Parte II” da coleção “Otorrinolaringologia e Cirurgia de Cabeça e Pescoço 👂”; não equivale à leitura integral da pasta.",
+        "driveFileId": "1PGvR5-13UM0cndLkyPXhD_4B1vaErzt5",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}

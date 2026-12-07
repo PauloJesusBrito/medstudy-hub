@@ -1,0 +1,138 @@
+{
+  "schemaVersion": 1,
+  "id": "otite-externa-aguda-tragus-e-seguranca-da-gota",
+  "legacyIndex": null,
+  "area": "Clínica Médica",
+  "specialty": "Otorrinolaringologia",
+  "title": "Otite externa aguda: diferencie o conduto e proteja a membrana timpânica",
+  "subtitle": "Dor à mobilização, terapia local e reavaliação de casos atípicos",
+  "summary": [
+    [
+      "Localize a dor no conduto auditivo externo",
+      "Otalgia que piora ao tocar o trago ou mobilizar o pavilhão, junto com edema ou secreção no conduto, favorece otite externa. Avalie membrana timpânica, sintomas associados e diagnósticos alternativos, evitando instrumentação que machuque o conduto."
+    ],
+    [
+      "Na forma difusa não complicada, a abordagem é principalmente tópica",
+      "A escolha da preparação leva em conta integridade da membrana, fatores do paciente e protocolo. Quando houver perfuração suspeita ou conhecida, ou tubo de ventilação, use opção não ototóxica. Antibiótico sistêmico não é rotina na forma localizada sem fatores que indiquem outra conduta."
+    ],
+    [
+      "Reavalie uma evolução ruim",
+      "Se não há melhora inicial, confira diagnóstico, técnica de aplicação, edema intenso e possibilidade de complicações. Diabetes ou imunossupressão com dor profunda desproporcional, progressão ou sinais neurológicos pedem atenção urgente para otite externa complicada."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Localize a dor no conduto auditivo externo",
+      "html": "<p>Otalgia que piora ao tocar o trago ou mobilizar o pavilhão, junto com edema ou secreção no conduto, favorece otite externa. Avalie membrana timpânica, sintomas associados e diagnósticos alternativos, evitando instrumentação que machuque o conduto.</p>"
+    },
+    {
+      "title": "Na forma difusa não complicada, a abordagem é principalmente tópica",
+      "html": "<p>A escolha da preparação leva em conta integridade da membrana, fatores do paciente e protocolo. Quando houver perfuração suspeita ou conhecida, ou tubo de ventilação, use opção não ototóxica. Antibiótico sistêmico não é rotina na forma localizada sem fatores que indiquem outra conduta.</p>"
+    },
+    {
+      "title": "Reavalie uma evolução ruim",
+      "html": "<p>Se não há melhora inicial, confira diagnóstico, técnica de aplicação, edema intenso e possibilidade de complicações. Diabetes ou imunossupressão com dor profunda desproporcional, progressão ou sinais neurológicos pedem atenção urgente para otite externa complicada.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "AAO-HNSF — diretriz para otite externa aguda",
+      "url": "https://www.entnet.org/quality-practice/quality-products/clinical-practice-guidelines/aoe/"
+    },
+    {
+      "title": "Cartões didáticos — Infecções de Vias Aéreas Superiores, parte 2",
+      "url": "https://drive.google.com/file/d/1PGvR5-13UM0cndLkyPXhD_4B1vaErzt5/view"
+    }
+  ],
+  "case": {
+    "title": "Conduto doloroso com tubo de ventilação",
+    "presentation": "Pessoa com dor ao mobilizar o pavilhão tem inflamação no conduto e tubo de ventilação.",
+    "question": "Qual cuidado muda a escolha do tratamento local?",
+    "options": [
+      "Usar qualquer gota, sem considerar a membrana",
+      "Escolher preparação não ototóxica e orientar acompanhamento",
+      "Usar sempre antibiótico sistêmico como única abordagem",
+      "Irrigar o conduto vigorosamente em todos os casos"
+    ],
+    "answer": 1,
+    "explanation": "A passagem possível para a orelha média exige preparação apropriada, e não qualquer gota disponível.",
+    "reference": {
+      "title": "AAO-HNSF — diretriz para otite externa aguda",
+      "url": "https://www.entnet.org/quality-practice/quality-products/clinical-practice-guidelines/aoe/"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "otite-externa-aguda-tragus-e-seguranca-da-gota:f001",
+      "question": "Dor no trago favorece qual localização?",
+      "answer": "Conduto auditivo externo, quando acompanhada de achados compatíveis no exame."
+    },
+    {
+      "id": "otite-externa-aguda-tragus-e-seguranca-da-gota:f002",
+      "question": "Se há perfuração suspeita, que característica deve ter o tratamento tópico?",
+      "answer": "A preparação deve ser não ototóxica."
+    }
+  ],
+  "questions": [
+    {
+      "id": "otite-externa-aguda-tragus-e-seguranca-da-gota:q001",
+      "stem": "Um adulto apresenta otalgia há dois dias, pior ao pressionar o trago, e conduto auditivo edemaciado com secreção. Não há sinais de extensão para além do conduto. Ele tem histórico de tubo de ventilação e a membrana não pode ser inteiramente visualizada. A equipe discute como escolher tratamento inicial.\n\nQual princípio é mais apropriado?",
+      "options": [
+        "Selecionar terapia tópica apropriada e não ototóxica diante da possível comunicação com a orelha média",
+        "Usar qualquer gota disponível porque o conduto é o local inicial da inflamação",
+        "Prescrever antibiótico sistêmico de rotina como primeira e única medida",
+        "Autorizar irrigação domiciliar vigorosa para melhorar a passagem do medicamento"
+      ],
+      "answer": 0,
+      "explanation": "Se existe possibilidade de membrana não íntegra, a preparação deve ser segura para essa situação; o quadro localizado permite considerar abordagem tópica orientada.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Um adulto apresenta otalgia há dois dias, pior ao pressionar o trago, e conduto auditivo edemaciado com secreção. Não há sinais de extensão para além do conduto. Ele tem histórico de tubo de ventilação e a membrana não pode ser inteiramente visualizada. A equipe discute como escolher tratamento inicial.\n\nQual princípio é mais apropriado?",
+        "options": [
+          "Selecionar terapia tópica apropriada e não ototóxica diante da possível comunicação com a orelha média",
+          "Usar qualquer gota disponível porque o conduto é o local inicial da inflamação",
+          "Prescrever antibiótico sistêmico de rotina como primeira e única medida",
+          "Autorizar irrigação domiciliar vigorosa para melhorar a passagem do medicamento"
+        ],
+        "answer": 0,
+        "why": [
+          "Se existe possibilidade de membrana não íntegra, a preparação deve ser segura para essa situação; o quadro localizado permite considerar abordagem tópica orientada.",
+          "Produtos tópicos não são intercambiáveis quando há risco de passagem para a orelha média; a história de tubo muda a seleção segura.",
+          "Antibiótico sistêmico não é rotina na forma difusa localizada e sem fatores de complicação, e não substitui avaliação adequada do ouvido.",
+          "Irrigação não supervisionada pode agravar dor, traumar o conduto ou ser inadequada diante da suspeita de comunicação com a orelha média."
+        ],
+        "key": "Avalie o conduto e a segurança da preparação antes de tratar.",
+        "ref": "AAO-HNSF — diretriz para otite externa aguda",
+        "url": "https://www.entnet.org/quality-practice/quality-products/clinical-practice-guidelines/aoe/",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese própria com leitura textual dirigida do acervo e confronto com referências oficiais. Nenhum enunciado ou imagem do acervo foi importado.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "AAO-HNSF — diretriz para otite externa aguda",
+        "url": "https://www.entnet.org/quality-practice/quality-products/clinical-practice-guidelines/aoe/",
+        "scope": "Critérios clínicos, tratamento tópico inicial, precauções com membrana não íntegra e reavaliação."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Cartões didáticos — Infecções de Vias Aéreas Superiores, parte 2",
+        "url": "https://drive.google.com/file/d/1PGvR5-13UM0cndLkyPXhD_4B1vaErzt5/view",
+        "scope": "Leitura factual dirigida do trecho que relaciona dor à palpação do trago com inflamação do conduto. Não foram copiados enunciados; a conduta vem da diretriz. Arquivo no grupo “2 - Infecções das Vias Aéreas Superiores - Parte II” da coleção “Otorrinolaringologia e Cirurgia de Cabeça e Pescoço 👂”; não equivale à leitura integral da pasta.",
+        "driveFileId": "1PGvR5-13UM0cndLkyPXhD_4B1vaErzt5",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}

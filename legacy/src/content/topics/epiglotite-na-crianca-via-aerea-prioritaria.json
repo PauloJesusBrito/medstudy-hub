@@ -1,0 +1,147 @@
+{
+  "schemaVersion": 1,
+  "id": "epiglotite-na-crianca-via-aerea-prioritaria",
+  "legacyIndex": null,
+  "area": "Urgência e Emergência",
+  "specialty": "Otorrinolaringologia pediátrica",
+  "title": "Suspeita de epiglotite na criança: não atrase o cuidado da via aérea",
+  "subtitle": "Sialorreia, disfagia, posição de conforto e avaliação especializada",
+  "summary": [
+    [
+      "Reconheça o conjunto e observe a posição que facilita respirar",
+      "Febre, dificuldade de engolir, sialorreia, voz abafada e postura inclinada para a frente são sinais preocupantes de obstrução alta. Estridor e desconforto podem se agravar rapidamente; a ausência de um elemento não tranquiliza se a criança parece doente ou ventila mal."
+    ],
+    [
+      "Minimize agitação e acione ajuda experiente",
+      "Mantenha a criança na posição de conforto e com cuidador quando seguro, evite inspeção forçada da orofaringe e chame imediatamente equipe com experiência em via aérea pediátrica. Não faça exames ou manobras que atrasem assistência ou agravem a obstrução."
+    ],
+    [
+      "Diferencie da apresentação habitual do crupe sem depender de um sinal solto",
+      "Tosse ladrante e rouquidão favorecem crupe típico; sialorreia e disfagia acentuada colocam epiglotite e outros diagnósticos graves em consideração. A prioridade é gravidade da via aérea, não provar a etiologia antes de buscar ajuda."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Reconheça o conjunto e observe a posição que facilita respirar",
+      "html": "<p>Febre, dificuldade de engolir, sialorreia, voz abafada e postura inclinada para a frente são sinais preocupantes de obstrução alta. Estridor e desconforto podem se agravar rapidamente; a ausência de um elemento não tranquiliza se a criança parece doente ou ventila mal.</p>"
+    },
+    {
+      "title": "Minimize agitação e acione ajuda experiente",
+      "html": "<p>Mantenha a criança na posição de conforto e com cuidador quando seguro, evite inspeção forçada da orofaringe e chame imediatamente equipe com experiência em via aérea pediátrica. Não faça exames ou manobras que atrasem assistência ou agravem a obstrução.</p>"
+    },
+    {
+      "title": "Diferencie da apresentação habitual do crupe sem depender de um sinal solto",
+      "html": "<p>Tosse ladrante e rouquidão favorecem crupe típico; sialorreia e disfagia acentuada colocam epiglotite e outros diagnósticos graves em consideração. A prioridade é gravidade da via aérea, não provar a etiologia antes de buscar ajuda.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "Royal Children's Hospital — obstrução aguda de via aérea superior",
+      "url": "https://www.rch.org.au/clinicalguide/guideline_index/Acute_Upper_Airway_Obstruction/"
+    },
+    {
+      "title": "British Columbia Emergency Health Services — crupe e epiglotite",
+      "url": "https://handbook.bcehs.ca/clinical-practice-guidelines/b-airway-and-breathing/b04-croup-and-epiglottitis/"
+    },
+    {
+      "title": "Cartões didáticos — Infecções de Vias Aéreas Superiores, parte 2",
+      "url": "https://drive.google.com/file/d/1PGvR5-13UM0cndLkyPXhD_4B1vaErzt5/view"
+    }
+  ],
+  "case": {
+    "title": "Sialorreia, febre e estridor com posição de tripé",
+    "presentation": "Menina de seis anos está febril, tem dificuldade para engolir, saliva acumulada e se inclina para respirar.",
+    "question": "Qual é a melhor ação inicial?",
+    "options": [
+      "Forçar exame de garganta com abaixador de língua",
+      "Mantê-la confortável e acionar equipe de via aérea de emergência",
+      "Mandar deitar para exame completo antes de avisar a equipe",
+      "Aguardar teste ambulatorial infeccioso"
+    ],
+    "answer": 1,
+    "explanation": "O conjunto sugere obstrução de via aérea superior potencialmente crítica; o atendimento não deve começar com manipulação que aumente agitação.",
+    "reference": {
+      "title": "Royal Children's Hospital — obstrução aguda de via aérea superior",
+      "url": "https://www.rch.org.au/clinicalguide/guideline_index/Acute_Upper_Airway_Obstruction/"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "epiglotite-na-crianca-via-aerea-prioritaria:f001",
+      "question": "Por que evitar exame forçado de orofaringe nessa suspeita?",
+      "answer": "Pode aumentar agitação e precipitar piora respiratória; avaliação deve ser coordenada por equipe apta a manejar via aérea."
+    },
+    {
+      "id": "epiglotite-na-crianca-via-aerea-prioritaria:f002",
+      "question": "Sialorreia e disfagia acentuadas são típicas do crupe simples?",
+      "answer": "Não. Devem ampliar a hipótese e aumentar a atenção para obstrução potencialmente grave."
+    }
+  ],
+  "questions": [
+    {
+      "id": "epiglotite-na-crianca-via-aerea-prioritaria:q001",
+      "stem": "Uma criança de seis anos chega febril, com voz abafada, dificuldade intensa para engolir, salivação e esforço respiratório. Fica inclinada para a frente e se agita quando a equipe tenta colocá-la deitada. A hipótese é epiglotite, e um profissional propõe examinar a garganta à força antes de chamar ajuda.\n\nQual plano é mais seguro?",
+      "options": [
+        "Forçar a inspeção e só avisar a equipe se observar alterações",
+        "Evitar agitação e manipulação, manter posição de conforto e acionar ajuda experiente imediatamente",
+        "Aguardar radiografia eletiva em outra sala antes de contatar a equipe",
+        "Tratar como crupe leve com orientação de retorno domiciliar"
+      ],
+      "answer": 1,
+      "explanation": "Manter conforto e acionar avaliação experiente protege a via aérea enquanto se organiza o atendimento urgente, sem exigir confirmação antes dessa resposta.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Uma criança de seis anos chega febril, com voz abafada, dificuldade intensa para engolir, salivação e esforço respiratório. Fica inclinada para a frente e se agita quando a equipe tenta colocá-la deitada. A hipótese é epiglotite, e um profissional propõe examinar a garganta à força antes de chamar ajuda.\n\nQual plano é mais seguro?",
+        "options": [
+          "Forçar a inspeção e só avisar a equipe se observar alterações",
+          "Evitar agitação e manipulação, manter posição de conforto e acionar ajuda experiente imediatamente",
+          "Aguardar radiografia eletiva em outra sala antes de contatar a equipe",
+          "Tratar como crupe leve com orientação de retorno domiciliar"
+        ],
+        "answer": 1,
+        "why": [
+          "A visualização forçada pode piorar a obstrução e não deve atrasar a ajuda especializada em uma criança com sinais de gravidade respiratória.",
+          "Manter conforto e acionar avaliação experiente protege a via aérea enquanto se organiza o atendimento urgente, sem exigir confirmação antes dessa resposta.",
+          "Exames podem ser selecionados após avaliação adequada, mas não devem atrasar a assistência quando há sinais clínicos relevantes de ameaça à via aérea.",
+          "Disfagia, sialorreia e posição de conforto incomum não se encaixam em uma apresentação tranquilizadora e exigem avaliação urgente de diferentes causas graves."
+        ],
+        "key": "Na suspeita de epiglotite, a prioridade é a via aérea, não a inspeção.",
+        "ref": "Royal Children's Hospital — obstrução aguda de via aérea superior",
+        "url": "https://www.rch.org.au/clinicalguide/guideline_index/Acute_Upper_Airway_Obstruction/",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese própria com leitura textual dirigida do acervo e confronto com referências oficiais. Nenhum enunciado ou imagem do acervo foi importado.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "Royal Children's Hospital — obstrução aguda de via aérea superior",
+        "url": "https://www.rch.org.au/clinicalguide/guideline_index/Acute_Upper_Airway_Obstruction/",
+        "scope": "Sinais de gravidade, minimização de agitação e priorização de equipe experiente em via aérea."
+      },
+      {
+        "title": "British Columbia Emergency Health Services — crupe e epiglotite",
+        "url": "https://handbook.bcehs.ca/clinical-practice-guidelines/b-airway-and-breathing/b04-croup-and-epiglottitis/",
+        "scope": "Padrão de alerta de epiglotite e encaminhamento de emergência."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Cartões didáticos — Infecções de Vias Aéreas Superiores, parte 2",
+        "url": "https://drive.google.com/file/d/1PGvR5-13UM0cndLkyPXhD_4B1vaErzt5/view",
+        "scope": "Leitura dirigida do bloco factual de apresentação clínica de epiglotite, sem reutilizar enunciados. A sequência de proteção vem das diretrizes. Arquivo no grupo “2 - Infecções das Vias Aéreas Superiores - Parte II” da coleção “Otorrinolaringologia e Cirurgia de Cabeça e Pescoço 👂”; não equivale à leitura integral da pasta.",
+        "driveFileId": "1PGvR5-13UM0cndLkyPXhD_4B1vaErzt5",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}

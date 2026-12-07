@@ -1,0 +1,147 @@
+{
+  "schemaVersion": 1,
+  "id": "otite-externa-necrosante-alertas-e-referencia",
+  "legacyIndex": null,
+  "area": "Urgência e Emergência",
+  "specialty": "Otorrinolaringologia",
+  "title": "Otite externa necrosante: não confunda dor profunda com doença localizada",
+  "subtitle": "Pessoa de risco, progressão clínica e encaminhamento especializado urgente",
+  "summary": [
+    [
+      "Reavalie dor desproporcional e curso desfavorável",
+      "Em adulto com diabetes ou imunossupressão, dor profunda persistente, secreção e resposta ruim ao tratamento inicial podem sugerir infecção invasiva além do conduto. Hiperemia isolada não estabelece extensão. Observe fatores de risco, estado clínico e tendência."
+    ],
+    [
+      "Déficits neurológicos mudam a prioridade",
+      "Fraqueza facial ou outro comprometimento de nervos cranianos, dor intensa e tecido de granulação podem acompanhar formas complicadas. Encaminhe rapidamente para avaliação otorrinolaringológica e do estado geral. Não aguarde repetir sucessivamente tratamentos tópicos se a suspeita de extensão é importante."
+    ],
+    [
+      "Confirmação e tratamento são passos especializados",
+      "A equipe pode precisar investigar extensão por imagem, obter amostras quando apropriado e planejar tratamento sistêmico dirigido. O diagnóstico diferencial inclui outras causas de lesão do conduto; reconhecer sinais de alerta serve para acelerar avaliação, não para confirmar sozinho."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Reavalie dor desproporcional e curso desfavorável",
+      "html": "<p>Em adulto com diabetes ou imunossupressão, dor profunda persistente, secreção e resposta ruim ao tratamento inicial podem sugerir infecção invasiva além do conduto. Hiperemia isolada não estabelece extensão. Observe fatores de risco, estado clínico e tendência.</p>"
+    },
+    {
+      "title": "Déficits neurológicos mudam a prioridade",
+      "html": "<p>Fraqueza facial ou outro comprometimento de nervos cranianos, dor intensa e tecido de granulação podem acompanhar formas complicadas. Encaminhe rapidamente para avaliação otorrinolaringológica e do estado geral. Não aguarde repetir sucessivamente tratamentos tópicos se a suspeita de extensão é importante.</p>"
+    },
+    {
+      "title": "Confirmação e tratamento são passos especializados",
+      "html": "<p>A equipe pode precisar investigar extensão por imagem, obter amostras quando apropriado e planejar tratamento sistêmico dirigido. O diagnóstico diferencial inclui outras causas de lesão do conduto; reconhecer sinais de alerta serve para acelerar avaliação, não para confirmar sozinho.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "NHS — orientações de encaminhamento em otorrinolaringologia de adultos",
+      "url": "https://gettingitrightfirsttime.co.uk/wp-content/uploads/2026/08/ENT-Referral-Guidelines-Adult-July-2026.pdf"
+    },
+    {
+      "title": "Consenso clínico britânico — definições de otite externa necrosante",
+      "url": "https://bmjopen.bmj.com/content/13/2/e061349"
+    },
+    {
+      "title": "Cartões didáticos — Infecções de Vias Aéreas Superiores, parte 2",
+      "url": "https://drive.google.com/file/d/1PGvR5-13UM0cndLkyPXhD_4B1vaErzt5/view"
+    }
+  ],
+  "case": {
+    "title": "Otalgia profunda persiste apesar de cuidado tópico",
+    "presentation": "Pessoa diabética tem dor de ouvido profunda noturna, secreção persistente e pouca melhora após tratamento inicial.",
+    "question": "Qual conduta é mais apropriada?",
+    "options": [
+      "Somente repetir gotas em casa até a dor ceder",
+      "Organizar avaliação especializada urgente para possível otite externa complicada",
+      "Considerar quadro curado porque a febre está ausente",
+      "Aguardar déficit facial para encaminhar"
+    ],
+    "answer": 1,
+    "explanation": "Fator de risco, dor desproporcional e falha da evolução justificam investigação urgente de extensão.",
+    "reference": {
+      "title": "NHS — orientações de encaminhamento em otorrinolaringologia de adultos",
+      "url": "https://gettingitrightfirsttime.co.uk/wp-content/uploads/2026/08/ENT-Referral-Guidelines-Adult-July-2026.pdf"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "otite-externa-necrosante-alertas-e-referencia:f001",
+      "question": "A ausência de febre exclui otite externa necrosante?",
+      "answer": "Não. É necessário interpretar dor, curso, fatores de risco e possíveis sinais de extensão."
+    },
+    {
+      "id": "otite-externa-necrosante-alertas-e-referencia:f002",
+      "question": "Um déficit facial novo é compatível com otite externa simples?",
+      "answer": "Não deve ser tratado como simples: exige avaliação urgente de possíveis complicações ou outras causas."
+    }
+  ],
+  "questions": [
+    {
+      "id": "otite-externa-necrosante-alertas-e-referencia:q001",
+      "stem": "Um homem com diabetes relata dor de ouvido profunda e progressiva, mais intensa à noite, com secreção persistente. Foi tratado como otite externa localizada, mas segue piorando e ao exame há tecido de granulação no conduto. Ele não tem febre no momento e pergunta se pode repetir o tratamento local por mais uma semana.\n\nQual orientação é mais apropriada?",
+      "options": [
+        "Encaminhar com urgência para avaliação de otite externa complicada e sua possível extensão",
+        "Repetir gotas indefinidamente enquanto não surgir febre",
+        "Considerar granulação de conduto como confirmação de melhora",
+        "Adiar avaliação até desenvolver paralisia facial"
+      ],
+      "answer": 0,
+      "explanation": "A dor profunda e a falha de resposta em pessoa com diabetes levantam suspeita de extensão, que requer avaliação especializada em tempo oportuno.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Um homem com diabetes relata dor de ouvido profunda e progressiva, mais intensa à noite, com secreção persistente. Foi tratado como otite externa localizada, mas segue piorando e ao exame há tecido de granulação no conduto. Ele não tem febre no momento e pergunta se pode repetir o tratamento local por mais uma semana.\n\nQual orientação é mais apropriada?",
+        "options": [
+          "Encaminhar com urgência para avaliação de otite externa complicada e sua possível extensão",
+          "Repetir gotas indefinidamente enquanto não surgir febre",
+          "Considerar granulação de conduto como confirmação de melhora",
+          "Adiar avaliação até desenvolver paralisia facial"
+        ],
+        "answer": 0,
+        "why": [
+          "A dor profunda e a falha de resposta em pessoa com diabetes levantam suspeita de extensão, que requer avaliação especializada em tempo oportuno.",
+          "Ausência de febre não exclui processo invasivo e repetir tratamentos tópicos sem investigar pode atrasar a intervenção necessária quando há piora clínica.",
+          "Granulação no contexto de evolução desfavorável é um achado de alerta, não evidência de cura nem prova isolada de um diagnóstico.",
+          "Fraqueza facial é sinal de possível complicação, mas o conjunto já exige avaliação. Não se deve aguardar deterioração neurológica para encaminhar."
+        ],
+        "key": "Em pessoa de risco, dor desproporcional e progressiva pedem outra avaliação.",
+        "ref": "NHS — orientações de encaminhamento em otorrinolaringologia de adultos",
+        "url": "https://gettingitrightfirsttime.co.uk/wp-content/uploads/2026/08/ENT-Referral-Guidelines-Adult-July-2026.pdf",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese própria com leitura textual dirigida do acervo e confronto com referências oficiais. Nenhum enunciado ou imagem do acervo foi importado.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "NHS — orientações de encaminhamento em otorrinolaringologia de adultos",
+        "url": "https://gettingitrightfirsttime.co.uk/wp-content/uploads/2026/08/ENT-Referral-Guidelines-Adult-July-2026.pdf",
+        "scope": "Sinais de suspeita e indicação de avaliação urgente em otite externa complicada."
+      },
+      {
+        "title": "Consenso clínico britânico — definições de otite externa necrosante",
+        "url": "https://bmjopen.bmj.com/content/13/2/e061349",
+        "scope": "Fatores de risco, sinais de extensão e critérios para avaliação diagnóstica."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Cartões didáticos — Infecções de Vias Aéreas Superiores, parte 2",
+        "url": "https://drive.google.com/file/d/1PGvR5-13UM0cndLkyPXhD_4B1vaErzt5/view",
+        "scope": "Leitura dirigida do trecho que descreve associação com fatores de risco e distinção da otite externa invasiva. O manejo segue orientação clínica independente. Arquivo no grupo “2 - Infecções das Vias Aéreas Superiores - Parte II” da coleção “Otorrinolaringologia e Cirurgia de Cabeça e Pescoço 👂”; não equivale à leitura integral da pasta.",
+        "driveFileId": "1PGvR5-13UM0cndLkyPXhD_4B1vaErzt5",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}

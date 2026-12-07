@@ -1,0 +1,147 @@
+{
+  "schemaVersion": 1,
+  "id": "crupe-gravidade-estridor-em-repouso",
+  "legacyIndex": null,
+  "area": "Pediatria",
+  "specialty": "Urgência pediátrica",
+  "title": "Crupe: o que muda quando há estridor em repouso",
+  "subtitle": "Classificação clínica, sinais de fadiga e observação após tratamento de resgate",
+  "summary": [
+    [
+      "Diferencie estridor só com agitação de estridor em repouso",
+      "Tosse ladrante, rouquidão e estridor podem surgir no crupe. Observe a criança tranquila, o esforço respiratório, cor, nível de alerta e capacidade de manejar secreções. Estridor em repouso e retrações indicam quadro diferente do estridor apenas durante choro."
+    ],
+    [
+      "A intensidade do ruído não mede sozinha a gravidade",
+      "Criança cansada, sonolenta ou com pouco movimento de ar pode ter estridor mais fraco e ainda assim estar em pior situação. Salivação, disfagia importante, aspecto tóxico ou apresentação incomum pedem considerar outros diagnósticos e não aplicar automaticamente a rotina de crupe leve."
+    ],
+    [
+      "Após melhora, confirme estabilidade e organize retorno",
+      "O tratamento segue o protocolo e a gravidade. Depois do resgate com adrenalina nebulizada quando indicada, observe por tempo apropriado porque o alívio pode diminuir. Considere alta somente quando a criança estiver estável após observação, sem novos sinais de gravidade, e a família souber quando retornar."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Diferencie estridor só com agitação de estridor em repouso",
+      "html": "<p>Tosse ladrante, rouquidão e estridor podem surgir no crupe. Observe a criança tranquila, o esforço respiratório, cor, nível de alerta e capacidade de manejar secreções. Estridor em repouso e retrações indicam quadro diferente do estridor apenas durante choro.</p>"
+    },
+    {
+      "title": "A intensidade do ruído não mede sozinha a gravidade",
+      "html": "<p>Criança cansada, sonolenta ou com pouco movimento de ar pode ter estridor mais fraco e ainda assim estar em pior situação. Salivação, disfagia importante, aspecto tóxico ou apresentação incomum pedem considerar outros diagnósticos e não aplicar automaticamente a rotina de crupe leve.</p>"
+    },
+    {
+      "title": "Após melhora, confirme estabilidade e organize retorno",
+      "html": "<p>O tratamento segue o protocolo e a gravidade. Depois do resgate com adrenalina nebulizada quando indicada, observe por tempo apropriado porque o alívio pode diminuir. Considere alta somente quando a criança estiver estável após observação, sem novos sinais de gravidade, e a família souber quando retornar.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "Canadian Paediatric Society — manejo agudo do crupe na emergência",
+      "url": "https://cps.ca/en/documents/position/acute-management-of-croup"
+    },
+    {
+      "title": "Royal Children's Hospital — crupe, laringotraqueobronquite",
+      "url": "https://www.rch.org.au/clinicalguide/guideline_index/croup_laryngotracheobronchitis/"
+    },
+    {
+      "title": "Cartões didáticos — Infecções de Vias Aéreas Superiores, parte 2",
+      "url": "https://drive.google.com/file/d/1PGvR5-13UM0cndLkyPXhD_4B1vaErzt5/view"
+    }
+  ],
+  "case": {
+    "title": "Melhora inicial após resgate",
+    "presentation": "Criança com crupe moderado melhora rapidamente após o tratamento inicial e a família pede alta imediata.",
+    "question": "Qual ponto precisa ser considerado?",
+    "options": [
+      "Melhora inicial basta para alta em todos os casos",
+      "Observar pelo tempo indicado e confirmar estabilidade antes de decidir alta",
+      "Ignorar retorno de estridor em repouso",
+      "Usar intensidade da tosse como único critério"
+    ],
+    "answer": 1,
+    "explanation": "O efeito do resgate pode ser transitório; observação e reavaliação de sinais em repouso orientam decisão segura.",
+    "reference": {
+      "title": "Canadian Paediatric Society — manejo agudo do crupe na emergência",
+      "url": "https://cps.ca/en/documents/position/acute-management-of-croup"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "crupe-gravidade-estridor-em-repouso:f001",
+      "question": "Estridor que fica mais baixo sempre indica melhora?",
+      "answer": "Não. Fadiga e fluxo de ar reduzido podem deixar o ruído menos evidente apesar de piora."
+    },
+    {
+      "id": "crupe-gravidade-estridor-em-repouso:f002",
+      "question": "Por que observar depois de adrenalina nebulizada quando indicada?",
+      "answer": "Porque a melhora pode ser transitória e precisa se manter sem recorrência importante antes da alta."
+    }
+  ],
+  "questions": [
+    {
+      "id": "crupe-gravidade-estridor-em-repouso:q001",
+      "stem": "Uma criança de três anos tem tosse ladrante, rouquidão, estridor em repouso e retrações. Recebe tratamento de resgate conforme o protocolo, melhora inicialmente e fica mais confortável. Quinze minutos depois, os responsáveis pedem liberação imediata porque o ruído diminuiu e ela está aceitando contato com a família.\n\nQual é a conduta mais apropriada?",
+      "options": [
+        "Liberar imediatamente qualquer criança após melhora inicial",
+        "Observar por tempo apropriado e decidir após confirmar estabilidade sem retorno de gravidade",
+        "Desconsiderar esforço respiratório e usar apenas intensidade do estridor para decidir",
+        "Manter a criança agitada para medir quanto estridor ainda existe"
+      ],
+      "answer": 1,
+      "explanation": "Observar a evolução e a estabilidade em repouso reduz risco de deixar passar recorrência de obstrução e permite orientar retorno seguro à família.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Uma criança de três anos tem tosse ladrante, rouquidão, estridor em repouso e retrações. Recebe tratamento de resgate conforme o protocolo, melhora inicialmente e fica mais confortável. Quinze minutos depois, os responsáveis pedem liberação imediata porque o ruído diminuiu e ela está aceitando contato com a família.\n\nQual é a conduta mais apropriada?",
+        "options": [
+          "Liberar imediatamente qualquer criança após melhora inicial",
+          "Observar por tempo apropriado e decidir após confirmar estabilidade sem retorno de gravidade",
+          "Desconsiderar esforço respiratório e usar apenas intensidade do estridor para decidir",
+          "Manter a criança agitada para medir quanto estridor ainda existe"
+        ],
+        "answer": 1,
+        "why": [
+          "A melhora após o resgate pode ser temporária, portanto alta imediata não é sustentada apenas por uma primeira resposta positiva ao tratamento.",
+          "Observar a evolução e a estabilidade em repouso reduz risco de deixar passar recorrência de obstrução e permite orientar retorno seguro à família.",
+          "A intensidade do ruído pode diminuir mesmo com piora por fadiga; avalie esforço, consciência, cor e fluxo de ar de forma combinada.",
+          "O exame em repouso é mais informativo e a agitação pode piorar obstrução. Não se deve provocá-la apenas para observar sintomas."
+        ],
+        "key": "A alta exige estabilidade sustentada, não só melhora nos primeiros minutos.",
+        "ref": "Canadian Paediatric Society — manejo agudo do crupe na emergência",
+        "url": "https://cps.ca/en/documents/position/acute-management-of-croup",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese própria com leitura textual dirigida do acervo e confronto com referências oficiais. Nenhum enunciado ou imagem do acervo foi importado.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "Canadian Paediatric Society — manejo agudo do crupe na emergência",
+        "url": "https://cps.ca/en/documents/position/acute-management-of-croup",
+        "scope": "Estratificação dos sintomas e observação após tratamento para prevenir alta inadequada."
+      },
+      {
+        "title": "Royal Children's Hospital — crupe, laringotraqueobronquite",
+        "url": "https://www.rch.org.au/clinicalguide/guideline_index/croup_laryngotracheobronchitis/",
+        "scope": "Sinais de gravidade, manejo conforme protocolo e critérios clínicos para alta."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Cartões didáticos — Infecções de Vias Aéreas Superiores, parte 2",
+        "url": "https://drive.google.com/file/d/1PGvR5-13UM0cndLkyPXhD_4B1vaErzt5/view",
+        "scope": "Leitura dirigida dos conceitos factuais de laringite viral e sintomas. Conduta e observação foram conferidas em diretrizes próprias e nenhum enunciado foi copiado. Arquivo no grupo “2 - Infecções das Vias Aéreas Superiores - Parte II” da coleção “Otorrinolaringologia e Cirurgia de Cabeça e Pescoço 👂”; não equivale à leitura integral da pasta.",
+        "driveFileId": "1PGvR5-13UM0cndLkyPXhD_4B1vaErzt5",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}
