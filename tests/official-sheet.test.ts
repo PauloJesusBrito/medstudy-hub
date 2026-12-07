@@ -2,7 +2,7 @@ import { describe, expect, test } from 'vitest';
 import { gradeOfficialSheet } from '../src/lib/official-sheet';
 import { findOfficialSheet, publicOfficialSheets } from '../src/lib/official-sheets-data';
 import { POST } from '../src/app/api/residencia/oficial/route';
-import { compareAmpSurgery, compareHmtjSurgery, compareSesGoOpening, compareSusSpClinical, compareSusPeClinical, compareUepaOpening, residencySamples } from '../src/lib/residency-analysis';
+import { compareAmpSurgery, compareHcpaOpening, compareHmtjSurgery, compareSesGoOpening, compareSusSpClinical, compareSusPeClinical, compareUepaOpening, residencySamples } from '../src/lib/residency-analysis';
 import { examsFor } from '../src/lib/residency';
 
 describe('folhas oficiais AMB/AMRIGS',()=>{
@@ -156,4 +156,14 @@ test('HMTJ separa editais próprios regulares do caderno de Dermatologia e do PS
  expect(publicOfficialSheets('psu-mg')).toHaveLength(0);
  expect(compareHmtjSurgery()).toMatchObject({total:40,years:[2024,2025]});
  for(const row of residencySamples.filter(s=>s.exam==='hmtj'))expect(row.groups.flatMap(([,positions])=>positions).sort((a,b)=>a-b)).toEqual(Array.from({length:20},(_,i)=>i+1));
+});
+
+test('HCPA liga cada caderno regular ao definitivo e separa o recorte histórico',()=>{
+ const sheets=publicOfficialSheets('hcpa');
+ expect(sheets.map(s=>s.edition)).toEqual(['2027','2026','2025','2024','2023','2022']);
+ for(const sheet of sheets)expect(sheet).toMatchObject({questions:100,minutes:300,officialTime:true,alternatives:4});
+ expect(sheets.map(s=>findOfficialSheet(s.id)!.answers.flatMap((a,i)=>a===null?[i+1]:[]))).toEqual([[11,40,55,58,78,99,100],[19,25,91,95,96],[39,50],[44,59],[44,60,63,70],[11,15,94]]);
+ const changed=findOfficialSheet('hcpa-2024-acesso-direto-regular')!.answers;
+ expect([changed[20],changed[39]]).toEqual(['A','A']);
+ expect(compareHcpaOpening()).toMatchObject({total:25,years:[2023,2024,2025,2026,2027]});
 });

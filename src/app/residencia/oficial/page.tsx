@@ -5,7 +5,7 @@ export const metadata = { title: 'Cadernos oficiais de Residência' };
 type Params = Promise<{ prova?: string | string[]; banca?: string | string[] }>;
 export default async function OfficialResidencyPage({searchParams}:{searchParams:Params}) {
   const {prova,banca}=await searchParams;
-  const board=banca==='amp'||banca==='amrigs'||banca==='fmusp'||banca==='enare'||banca==='uepa'||banca==='sus-pe'||banca==='sus-sp'||banca==='ses-go'||banca==='psu-go'||banca==='ses-df'||banca==='resmed-ce'||banca==='hmtj' ? banca : '';
+  const board=banca==='amp'||banca==='amrigs'||banca==='fmusp'||banca==='enare'||banca==='uepa'||banca==='sus-pe'||banca==='sus-sp'||banca==='ses-go'||banca==='psu-go'||banca==='ses-df'||banca==='resmed-ce'||banca==='hmtj'||banca==='hcpa' ? banca : '';
   const selected=typeof prova==='string' && publicOfficialSheet(prova);
   return <>
     <p><a href={board ? '/residencia?selecao='+board+'#modelo' : '/residencia'}>Voltar ao acervo de Residência</a></p>
@@ -26,6 +26,7 @@ export default async function OfficialResidencyPage({searchParams}:{searchParams
       <a href="/residencia/oficial?banca=ses-df" aria-current={board==='ses-df'?'page':undefined}>SES-DF</a>
       <a href="/residencia/oficial?banca=resmed-ce" aria-current={board==='resmed-ce'?'page':undefined}>PSU-RESMED/CE</a>
       <a href="/residencia/oficial?banca=hmtj" aria-current={board==='hmtj'?'page':undefined}>HMTJ — Juiz de Fora</a>
+      <a href="/residencia/oficial?banca=hcpa" aria-current={board==='hcpa'?'page':undefined}>HCPA — Porto Alegre</a>
       <a href="/residencia/oficial?banca=amp" aria-current={board==='amp'?'page':undefined}>Exame AMP</a>
     </nav>
     <ul className="file-list">{publicOfficialSheets(board).map(sheet=><li key={sheet.id}>

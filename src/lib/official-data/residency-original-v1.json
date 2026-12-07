@@ -1924,5 +1924,137 @@
         "url": "https://hmtj.org.br/wp-content/uploads/2024/01/PROVA-ACESSO-DIRETO-2024.pdf"
       }
     ]
+  },
+  {
+    "id": "res-hcpa-triagem-atrasada",
+    "area": "Pediatria",
+    "theme": "Coleta fora da janela do teste do pezinho",
+    "stem": "Na primeira consulta da UBS, a família de um bebê saudável de 8 dias informa que não conseguiu colher o teste do pezinho. Qual orientação segue o Programa Nacional de Triagem Neonatal?",
+    "options": [
+      "Colher assim que possível, mesmo após a janela ideal.",
+      "Aguardar completar 30 dias para obter uma amostra confiável.",
+      "Substituir o teste por hemograma e glicemia.",
+      "Deixar de colher porque os resultados não são válidos após o quinto dia."
+    ],
+    "answer": 0,
+    "explanations": [
+      "O período recomendado começa após 48 horas e vai até o quinto dia, mas o atraso não impede a coleta.",
+      "Aguardar mais pode atrasar a identificação de condições que se beneficiam de intervenção precoce.",
+      "Esses exames não substituem o painel de triagem neonatal biológica.",
+      "O quinto dia encerra a janela preferencial, não a possibilidade de realizar o exame."
+    ],
+    "evidence": {
+      "title": "Ministério da Saúde · Programa Nacional de Triagem Neonatal",
+      "url": "https://www.gov.br/saude/pt-br/composicao/saes/triagem-neonatal/perguntas-frequentes-faq/quando-deve-ser-realizada-a-coleta-do-teste-do-pezinho",
+      "year": 2025,
+      "section": "Período recomendado de coleta e conduta quando a janela foi perdida"
+    },
+    "origins": [
+      {
+        "exam": "hcpa",
+        "year": 2022,
+        "question": 1,
+        "url": "https://fundmed.org.br/website/wp-content/uploads/2024/04/2022-HCPA-Residencia-Medica-Acesso-Direto.pdf"
+      }
+    ]
+  },
+  {
+    "id": "res-hcpa-clampeamento-beneficio",
+    "area": "Pediatria",
+    "theme": "Benefício do clampeamento oportuno do cordão",
+    "stem": "Na preparação para o parto, uma gestante pergunta à equipe por que o clampeamento do cordão pode aguardar em recém-nascido vigoroso e sem contraindicações. Qual benefício deve constar na orientação?",
+    "options": [
+      "Menor necessidade de observar a icterícia nos dias seguintes.",
+      "Melhores reservas de ferro nos primeiros meses de vida.",
+      "Prevenção da policitemia em todos os recém-nascidos.",
+      "Fim da necessidade de suplementação posterior quando ela estiver indicada."
+    ],
+    "answer": 1,
+    "explanations": [
+      "O clampeamento oportuno não elimina a vigilância de icterícia.",
+      "A transfusão placentária associada ao clampeamento oportuno pode melhorar as reservas de ferro nos primeiros meses.",
+      "A frequência de policitemia pode aumentar, embora esse não seja o objetivo.",
+      "A indicação de suplementação futura depende do perfil individual e não é abolida pelo clampeamento."
+    ],
+    "evidence": {
+      "title": "SBP · Reanimação do recém-nascido ≥34 semanas em sala de parto",
+      "url": "https://www.sbp.com.br/wp-content/uploads/2026/06/PRN-SBP-Diretrizes-2026-Reanimacao-RN-igual-maior-34-semanas-12junho2026.pdf",
+      "year": 2026,
+      "section": "Clampeamento do cordão em recém-nascido com boa vitalidade: ferritina e acompanhamento de icterícia"
+    },
+    "origins": [
+      {
+        "exam": "hcpa",
+        "year": 2023,
+        "question": 1,
+        "url": "https://fundmed.org.br/website/wp-content/uploads/2024/04/2023-HCPA-Residencia-Medica-Acesso-Direto.pdf"
+      }
+    ]
+  },
+  {
+    "id": "res-hcpa-dermatite-barreira",
+    "area": "Pediatria",
+    "theme": "Manutenção de barreira na dermatite atópica",
+    "stem": "Após uma exacerbação de dermatite atópica, uma criança de 3 anos está sem lesões inflamadas, mas ainda apresenta pele seca. Qual cuidado deve continuar no período entre as crises?",
+    "options": [
+      "Tomar banhos prolongados e muito quentes para hidratar a pele.",
+      "Usar antibiótico tópico todos os dias nas áreas previamente afetadas.",
+      "Aplicar emoliente sem fragrância regularmente, inclusive após o banho.",
+      "Suspender toda hidratação até o retorno das lesões."
+    ],
+    "answer": 2,
+    "explanations": [
+      "Banhos muito quentes e prolongados podem aumentar o ressecamento e o desconforto.",
+      "Antibiótico tópico não é cuidado de manutenção de rotina sem infecção.",
+      "O emoliente regular ajuda a manter a barreira cutânea, inclusive fora das crises.",
+      "A manutenção da hidratação não precisa esperar por uma exacerbação."
+    ],
+    "evidence": {
+      "title": "AAP · Atopic Dermatitis: Update on Skin-Directed Management",
+      "url": "https://publications.aap.org/pediatrics/article/155/6/e2025071812/201952/",
+      "year": 2025,
+      "section": "Moisturization e manutenção da barreira cutânea"
+    },
+    "origins": [
+      {
+        "exam": "hcpa",
+        "year": 2027,
+        "question": 3,
+        "url": "https://fundmed.org.br/website/wp-content/uploads/2026/08/HCPA-MEDICA-ACESSO-DIRETO.pdf"
+      }
+    ]
+  },
+  {
+    "id": "res-hcpa-suspeita-comunicacao",
+    "area": "Pediatria",
+    "theme": "Comunicação de suspeita de maus-tratos",
+    "stem": "Uma criança atendida em pronto-socorro está clinicamente estável e apresenta lesões incompatíveis com a explicação inicial. A equipe considera maus-tratos uma hipótese, mas ainda não há confirmação. De acordo com o ECA, qual conduta é exigida?",
+    "options": [
+      "Aguardar laudo pericial antes de comunicar.",
+      "Comunicar apenas se a pessoa responsável autorizar.",
+      "Registrar a suspeita sem comunicação enquanto não houver confirmação.",
+      "Comunicar a suspeita ao Conselho Tutelar, sem prejuízo das demais medidas de proteção."
+    ],
+    "answer": 3,
+    "explanations": [
+      "O ECA não condiciona a comunicação a um laudo.",
+      "A obrigação não depende de autorização da pessoa responsável.",
+      "O registro é importante, mas não substitui a comunicação obrigatória.",
+      "O art. 13 prevê comunicação diante de suspeita ou confirmação."
+    ],
+    "evidence": {
+      "title": "Estatuto da Criança e do Adolescente · Lei nº 8.069/1990",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/l8069compilado.htm",
+      "year": 1990,
+      "section": "Art. 13"
+    },
+    "origins": [
+      {
+        "exam": "hcpa",
+        "year": 2027,
+        "question": 5,
+        "url": "https://fundmed.org.br/website/wp-content/uploads/2026/08/HCPA-MEDICA-ACESSO-DIRETO.pdf"
+      }
+    ]
   }
 ]

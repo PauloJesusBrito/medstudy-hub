@@ -1,5 +1,5 @@
 import { resmedCe20242Annex, resmedCe20242Participant, amrigsAnnex, amrigsParticipants, ampCoremes, ampParticipants, susSp2024Annex, susSp2024Participants, sesGo2022Annex, sesGo2022Participants } from '@/lib/residency-participants';
-import { compareHmtjSurgery, compareAmpSurgery, compareSesGoOpening, compareSusSpClinical, compareSusPeClinical, compareUepaOpening, residencySamples, historicalNotes } from '@/lib/residency-analysis';
+import { compareHcpaOpening, compareHmtjSurgery, compareAmpSurgery, compareSesGoOpening, compareSusSpClinical, compareSusPeClinical, compareUepaOpening, residencySamples, historicalNotes } from '@/lib/residency-analysis';
 import { residencyArchive, archiveLabels } from '@/lib/residency-archive';
 import { normalize } from '@/lib/areas';
 import { exams, examsFor, regions } from '@/lib/residency';
@@ -23,6 +23,7 @@ export default async function ResidencyPage({searchParams}:{searchParams:Params}
   const susspComparison = selected?.id==='sus-sp' && !year ? compareSusSpClinical() : null;
   const suspeComparison = selected?.id==='sus-pe' && !year ? compareSusPeClinical() : null;
   const uepaComparison = selected?.id==='uepa' && !year ? compareUepaOpening() : null;
+  const hcpaComparison = selected?.id==='hcpa' && !year ? compareHcpaOpening() : null;
   const hmtjComparison = selected?.id==='hmtj' && !year ? compareHmtjSurgery() : null;
   const ampComparison = selected?.id==='amp' && !year ? compareAmpSurgery() : null;
   const state = {...(uf?{uf}:{}), ...(type?{tipo:type}:{}), ...(board?{banca:board}:{}),...(term?{busca:term}:{}),...(year?{ano:year}:{})};
@@ -37,7 +38,7 @@ export default async function ResidencyPage({searchParams}:{searchParams:Params}
       <label>Organizadora<select name="banca" defaultValue={board}><option value="">Todas</option>{boards.map(b=><option key={b} value={b}>{b}</option>)}</select></label>
       <label>Tipo de seleção<select name="tipo" defaultValue={type}><option value="">Todos</option><option value="institucional">Institucional</option><option value="unificado">Unificado</option></select></label>
       <label>Instituição, seleção ou programa<input type="search" name="busca" defaultValue={term} maxLength={150} placeholder="Ex.: UF, hospital ou USP" /></label>
-      <label>Ano da edição ou da prova<select name="ano" defaultValue={year}><option value="">Todos</option>{[2026,2025,2024,2023,2022].map(n=><option key={n}>{n}</option>)}</select></label>
+      <label>Ano da edição ou da prova<select name="ano" defaultValue={year}><option value="">Todos</option>{[2027,2026,2025,2024,2023,2022].map(n=><option key={n}>{n}</option>)}</select></label>
       <button className="button secondary">Filtrar seleções</button>
     </form>
     <p className="result-count" role="status">{filtered.length} {filtered.length===1 ? "seleção cadastrada" : "seleções cadastradas"}</p>
@@ -45,11 +46,11 @@ export default async function ResidencyPage({searchParams}:{searchParams:Params}
     {!!filtered.length && <ul className="area-grid">{filtered.map(e=><li key={e.id} className="area-card">
       <small>{e.id==='amrigs' ? (uf ? stateName(uf) : 'Multiestadual') : stateName(e.uf)} · Edição {e.edition}</small>
       <h2><a href={path({selecao:e.id})+'#modelo'} aria-current={selected?.id===e.id?'page':undefined}>{e.name}</a></h2>
-      <p>{e.group} · {e.board}</p><span>{trainingBoards.has(e.id) ? 'Questões inéditas disponíveis' : (e.id==='amrigs'||e.id==='amp'||e.id==='uepa'||e.id==='sus-pe'||e.id==='sus-sp'||e.id==='ses-go'||e.id==='psu-go'||e.id==='ses-df'||e.id==='hmtj') ? 'Caderno e correção oficial' : 'Consulta ao edital'}</span>
+      <p>{e.group} · {e.board}</p><span>{trainingBoards.has(e.id) ? 'Questões inéditas disponíveis' : (e.id==='amrigs'||e.id==='amp'||e.id==='uepa'||e.id==='sus-pe'||e.id==='sus-sp'||e.id==='ses-go'||e.id==='psu-go'||e.id==='ses-df'||e.id==='hmtj'||e.id==='hcpa') ? 'Caderno e correção oficial' : 'Consulta ao edital'}</span>
     </li>)}</ul>}
     <details className="area-section" open={!!selected || !!year}>
       <summary><strong>Editais, provas e gabaritos oficiais ({archives.length} registros)</strong></summary>
-      <p>Levantamento inicial de 2022 a 2026. O ano do documento pode ser diferente do ano de ingresso. Cobertura desigual: uma seleção cadastrada não significa cinco edições encontradas ou analisadas.</p>
+      <p>Levantamento das edições recentes, com cobertura indicada por seleção. O ano do documento pode ser diferente do ano de ingresso. Cobertura desigual: uma seleção cadastrada não significa cinco edições encontradas ou analisadas.</p>
       {!archives.length && <p>Nenhum documento confirmado neste recorte.</p>}
       <ul className="file-list">{archives.map(row=><li key={row.link+row.exam+row.year+row.kind}>
         <a href={row.link} target="_blank" rel="noopener noreferrer">{exams.find(e=>e.id===row.exam)?.name} · {row.edition} · {archiveLabels[row.kind]}</a><small>{row.year} · {row.notes}</small>
@@ -59,7 +60,7 @@ export default async function ResidencyPage({searchParams}:{searchParams:Params}
       <h2>Modelo: {selected.name}</h2><p>{selected.format}</p><p>{selected.coverage}</p>
       <p><a href={selected.source} target="_blank" rel="noopener noreferrer">Fonte oficial da edição</a>{selected.papers && <> · <a href={selected.papers} target="_blank" rel="noopener noreferrer">Publicações de provas e gabaritos</a></>}</p>
       {historicalNotes[selected.id] && <p>{historicalNotes[selected.id]}</p>}
-      {(selected.id==='amrigs'||selected.id==='amp'||selected.id==='fmusp'||selected.id==='enare'||selected.id==='uepa'||selected.id==='sus-pe'||selected.id==='sus-sp'||selected.id==='ses-go'||selected.id==='psu-go'||selected.id==='ses-df'||selected.id==='resmed-ce'||selected.id==='hmtj') && <p><a className="button" href={'/residencia/oficial?banca='+selected.id}>Abrir cadernos e corrigir minhas respostas</a></p>}
+      {(selected.id==='amrigs'||selected.id==='amp'||selected.id==='fmusp'||selected.id==='enare'||selected.id==='uepa'||selected.id==='sus-pe'||selected.id==='sus-sp'||selected.id==='ses-go'||selected.id==='psu-go'||selected.id==='ses-df'||selected.id==='resmed-ce'||selected.id==='hmtj'||selected.id==='hcpa') && <p><a className="button" href={'/residencia/oficial?banca='+selected.id}>Abrir cadernos e corrigir minhas respostas</a></p>}
       {selected.id==='fmusp' && <p>Folhas oficiais disponíveis para A (2022), A1 (2023–2024) e AD1 (2025), conforme o ano de aplicação. Não são versões de pré-requisito. A prova de 2026 está no acervo; sem correção no Hub até o gabarito definitivo ser conferido.</p>}
       {selected.id==='amp' && (!year||year==='2026') && <>
         <h3>Instituições com edital no portal UCAMP (amostra, 2026)</h3>
@@ -87,6 +88,11 @@ export default async function ResidencyPage({searchParams}:{searchParams:Params}
       </details>}
       {selected.id==='resmed-ce' && (!year||year==='2024') && <p>Ceará · 2024.2: {resmedCe20242Participant}, para Genética Médica. <a href={resmedCe20242Annex} target="_blank" rel="noopener noreferrer">Conferir Anexo II do edital</a>. Esse vínculo é da edição suplementar, não da prova regular.</p>}
       {selected.id==='enare'  && <p><a href="https://enare2026.conhecimento.fgv.br/instituicoes/medica-acesso-direto/" target="_blank" rel="noopener noreferrer">Conferir o Anexo I oficial</a></p>}
+      {hcpaComparison && <section className="area-section">
+        <h3>Temas na abertura dos cadernos regulares do HCPA</h3>
+        <p>{hcpaComparison.total} questões: cinco de cada edição de ingresso de 2023 a 2027. A prova histórica de 2022 aparece separadamente. A concentração em Neonatologia e Pediatria neste recorte não informa o peso dessas áreas nas provas completas.</p>
+        <ul className="area-grid">{hcpaComparison.topics.map(([name,count])=><li key={name} className="area-card"><strong>{name}: {count}/{hcpaComparison.total}</strong><progress aria-label={name} value={count} max={hcpaComparison.total}/></li>)}</ul>
+      </section>}
       {hmtjComparison && <section className="area-section">
         <h3>Temas de Cirurgia nos cadernos regulares do HMTJ</h3>
         <p>{hmtjComparison.total} questões: 20 por prova regular, em 2024 e 2025. Não inclui o caderno de Dermatologia nem representa outras áreas ou edições.</p>

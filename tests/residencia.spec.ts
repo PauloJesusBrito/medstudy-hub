@@ -233,3 +233,12 @@ test('HMTJ exibe as provas próprias e o denominador do recorte de Cirurgia',asy
  await expect(page.getByRole('link',{name:'HMTJ 2024 — Acesso direto, edital de Dermatologia'})).toBeVisible();
  await expect(page.getByRole('link',{name:'HMTJ 2025 — Acesso direto regular'})).toBeVisible();
 });
+
+test('HCPA oferece ingresso 2027 e acervo regular separado da AMRIGS',async({page})=>{
+ await page.goto('/residencia?uf=RS&ano=2027&selecao=hcpa');
+ await expect(page.getByRole('heading',{name:'Modelo: HCPA — Porto Alegre'})).toBeVisible();
+ await page.getByRole('link',{name:'Abrir cadernos e corrigir minhas respostas'}).click();
+ await expect(page.getByRole('link',{name:'HCPA 2027 — Acesso direto regular',exact:true})).toBeVisible();
+ await expect(page.getByRole('link',{name:'HCPA 2022 — Acesso direto regular',exact:true})).toBeVisible();
+ await expect(page.locator('ul.file-list')).not.toContainText('AMRIGS');
+});
