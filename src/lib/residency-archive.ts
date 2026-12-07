@@ -1,5 +1,5 @@
 import { publicOfficialSheets } from './official-sheets-data';
-import { amrigsAnnex } from './residency-participants';
+import { amrigsAnnex, susSp2024Annex } from './residency-participants';
 type ArchiveRow = {exam:string;year:number;edition:string;notes:string;link:string;kind:'prova'|'edital'|'gabarito'|'acervo'|'anexo'|'retificacao'};
 const enareRoot='https://www.gov.br/hubrasil/pt-br/ensino-e-pesquisa/exame-nacional-de-residencia-enare/edicoes-anteriores';
 const enamed='https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enamed/provas-e-gabaritos';
@@ -30,8 +30,8 @@ export const residencyArchive: readonly ArchiveRow[] = [
   {exam:'uepa',year:2024,edition:'Ingresso 2024',kind:'acervo',link:'https://daa.uepa.br/processo-seletivo-unificado-para-os-programas-de-residencia-medica-do-estado-do-para-2024/',notes:'Acervo do edital e da prova de acesso direto do PSU 2024.'},
   {exam:'uepa',year:2025,edition:'Ingresso 2025',kind:'acervo',link:'https://prosel.uepa.br/rm2025/',notes:'Processo regular de acesso direto e pré-requisito; não confundir com o suplementar.'},
   ...publicOfficialSheets().flatMap((sheet):ArchiveRow[] => [
-    {exam:sheet.exam,year:Number(sheet.edition),edition:sheet.edition,kind:'prova',link:sheet.paper,notes:sheet.exam==='fmusp'?sheet.title:'Caderno de acesso direto.'},
-    {exam:sheet.exam,year:Number(sheet.edition),edition:sheet.edition,kind:'gabarito',link:sheet.answerSource,notes:sheet.exam==='fmusp'?sheet.title:'Gabarito definitivo de acesso direto.'},
+    {exam:sheet.exam,year:Number(sheet.edition),edition:sheet.edition,kind:'prova',link:sheet.paper,notes:sheet.paperFile ? 'ZIP da banca. Abra o arquivo '+sheet.paperFile : sheet.exam==='fmusp'?sheet.title:'Caderno de acesso direto.'},
+    {exam:sheet.exam,year:Number(sheet.edition),edition:sheet.edition,kind:'gabarito',link:sheet.answerSource,notes:sheet.exam==='sus-sp'?sheet.answerSourceLabel:sheet.exam==='fmusp'?sheet.title:'Gabarito definitivo de acesso direto.'},
   ]),
   {exam:'amrigs',year:2026,edition:'2026',kind:'acervo',link:'https://www.amrigs.org.br/prova/',notes:'Publicações, cadernos e gabaritos preliminares da edição. Sem correção no Hub enquanto não houver gabarito definitivo conferido.'},
   {exam:'amrigs',year:2026,edition:'2026',kind:'anexo',link:amrigsAnnex,notes:'Anexo VI: instituições e especialidades de acesso direto em primeira oportunidade, atualizado em 23/11/2026.'},
@@ -42,6 +42,13 @@ export const residencyArchive: readonly ArchiveRow[] = [
   {exam:'amp',year:2026,edition:'Ingresso 2027',kind:'edital',link:'https://ucamp.org.br/residencia-medica/531',notes:'Edital do Exame AMP de 2026; consulte retificações no portal.'},
   {exam:'fmusp',year:2026,edition:'Ingresso 2027',kind:'prova',link:'https://www.fuvest.br/wp-content/uploads/rm2027-prova-AD1-areasbasicas-acessodireto.pdf',notes:'Grupo AD1; caderno oficial, sem correção no Hub até conferir o gabarito definitivo.'},
   {exam:'amp',year:2026,edition:'Ingresso 2027',kind:'acervo',link:'https://ucamp.org.br/residencia-medica/539',notes:'Prova Geral, provas específicas e publicações oficiais da edição.'},
+
+  {exam:'sus-sp',year:2022,edition:'Ingresso 2022',kind:'edital',link:'https://ses.saude.sp.gov.br/resources/crh/gsdrh/doe01-12-2021pp125-130residenciamedica.pdf',notes:'Abertura publicada no Diário Oficial do Estado.'},
+  {exam:'sus-sp',year:2023,edition:'Ingresso 2023',kind:'edital',link:'https://saude.sp.gov.br/resources/crh/gsdrh/residencia-medica-cerm/ses-sp_rm_2023_edital_1_abertura11.pdf',notes:'Edital Quadrix e SES-SP; o cronograma foi retificado posteriormente.'},
+  {exam:'sus-sp',year:2024,edition:'Ingresso 2024',kind:'edital',link:'https://quadrix.org.br/uploads/861/concursos/1129/anexos/3a35d987fe95b984adf9fca64df63da3.pdf',notes:'Edital de abertura atualizado.'},
+  {exam:'sus-sp',year:2024,edition:'Ingresso 2024',kind:'anexo',link:susSp2024Annex,notes:'Lista oficial de instituições e programas de ingresso 2024; não vale automaticamente para outros anos.'},
+  {exam:'sus-sp',year:2026,edition:'Ingresso 2026',kind:'edital',link:'https://doe.sp.gov.br/executivo/secretaria-da-saude/selecao-publica-para-residencia-medica-2026-2025093014341061374382',notes:'Edital oficial de ingresso 2026 organizado pela Vunesp.'},
+  {exam:'sus-sp',year:2026,edition:'Ingresso 2026',kind:'retificacao',link:'https://documento.vunesp.com.br/documento/stream/NzU5MTQ4OA%3D%3D#page=1',notes:'Recursos oficiais do código 001, versão 1: anulações das questões 4, 21, 23 e 36.'},
 
   ...([
     [2022,'https://www.upenet.com.br/concursos/22_Residencia%20Medica/RM_22_Provas_Gab.html'],

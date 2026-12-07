@@ -1,0 +1,167 @@
+[
+  {
+    "exam": "sus-sp",
+    "year": 2022,
+    "label": "SUS-SP 2022 · Quadrix · abertura de Clínica Médica",
+    "scope": "Cinco primeiros itens do bloco de Clínica Médica; não representa o bloco completo. Abra o arquivo QUADRIX_001_SES-SP-RM-2022_Prova_Objetiva_ACESSO DIRETO-AREAS BASICAS_.pdf dentro do ZIP da banca.",
+    "source": "https://anexos.cdn.selecao.net.br/uploads/861/concursos/1216/anexos/56189dfe-908a-458c-92a5-a74f2ad3c359.zip",
+    "groups": [
+      [
+        "Cardiologia, vascular e ressuscitação",
+        [
+          1,
+          2,
+          4
+        ]
+      ],
+      [
+        "Pneumologia e tromboembolismo pulmonar",
+        [
+          3
+        ]
+      ],
+      [
+        "Neurologia",
+        [
+          5
+        ]
+      ]
+    ]
+  },
+  {
+    "exam": "sus-sp",
+    "year": 2023,
+    "label": "SUS-SP 2023 · Quadrix · abertura de Clínica Médica",
+    "scope": "Cinco primeiros itens do bloco de Clínica Médica; não representa o bloco completo. Abra o arquivo 100-121_PROGRAMAS DE ACESSO DIRETO_prova_objetiva_SES-SP_RM_2023_QUADRIX.pdf dentro do ZIP da banca.",
+    "source": "https://anexos.cdn.selecao.net.br/uploads/861/concursos/1182/anexos/763b2f49-1479-49b8-bd9a-e420ff0edb6c.zip",
+    "groups": [
+      [
+        "Cardiologia, vascular e ressuscitação",
+        [
+          61,
+          64
+        ]
+      ],
+      [
+        "Geriatria e segurança medicamentosa",
+        [
+          62,
+          63
+        ]
+      ],
+      [
+        "Endocrinologia e metabolismo ósseo",
+        [
+          65
+        ]
+      ]
+    ]
+  },
+  {
+    "exam": "sus-sp",
+    "year": 2024,
+    "label": "SUS-SP 2024 · Quadrix · abertura de Clínica Médica",
+    "scope": "Cinco primeiros itens do bloco de Clínica Médica; não representa o bloco completo. Abra o arquivo 100-121_ACESSO_DIRETO_Selecao_Publica_RM-2024_SES-SP_SUS-SP.pdf dentro do ZIP da banca.",
+    "source": "https://anexos.cdn.selecao.net.br/uploads/861/concursos/1129/anexos/3444ba86-2502-4a44-9815-32f6bc025917.zip",
+    "groups": [
+      [
+        "Infectologia e sepse",
+        [
+          1,
+          5
+        ]
+      ],
+      [
+        "Cardiologia, vascular e ressuscitação",
+        [
+          2
+        ]
+      ],
+      [
+        "Hematologia e anticoagulação",
+        [
+          3
+        ]
+      ],
+      [
+        "Gastroenterologia e hepatologia",
+        [
+          4
+        ]
+      ]
+    ]
+  },
+  {
+    "exam": "sus-sp",
+    "year": 2025,
+    "label": "SUS-SP 2025 · Quadrix · abertura de Clínica Médica",
+    "scope": "Cinco primeiros itens do bloco de Clínica Médica; não representa o bloco completo. Abra o arquivo 100-122_Especialidades_Acesso_Direto_Selecao_Publica_RM-2025_SES-SP_SUS-SP.pdf dentro do ZIP da banca.",
+    "source": "https://anexos.cdn.selecao.net.br/uploads/861/concursos/1090/anexos/2211ef2f-1c3c-49f8-89f6-17c526818c8c.zip",
+    "groups": [
+      [
+        "Cardiologia, vascular e ressuscitação",
+        [
+          1
+        ]
+      ],
+      [
+        "Neurologia",
+        [
+          2
+        ]
+      ],
+      [
+        "Nefrologia e distúrbios hidroeletrolíticos",
+        [
+          3,
+          4
+        ]
+      ],
+      [
+        "Gastroenterologia e hepatologia",
+        [
+          5
+        ]
+      ]
+    ]
+  },
+  {
+    "exam": "sus-sp",
+    "year": 2026,
+    "label": "SUS-SP 2026 · Vunesp · abertura de Clínica Médica",
+    "scope": "Cinco primeiros itens do bloco de Clínica Médica; não representa o bloco completo. Os itens anulados contam apenas como tema observado.",
+    "source": "https://documento.vunesp.com.br/documento/stream/NzUyNTQ2Mw==",
+    "groups": [
+      [
+        "Hematologia e anticoagulação",
+        [
+          1
+        ]
+      ],
+      [
+        "Endocrinologia e metabolismo ósseo",
+        [
+          2
+        ]
+      ],
+      [
+        "Pneumologia e tromboembolismo pulmonar",
+        [
+          3
+        ]
+      ],
+      [
+        "Infectologia e sepse",
+        [
+          4
+        ]
+      ],
+      [
+        "Reumatologia",
+        [
+          5
+        ]
+      ]
+    ]
+  }
+]

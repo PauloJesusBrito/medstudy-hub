@@ -45,6 +45,10 @@ export const exams = [
     type:'unificado', format:'Grupo 01 de acesso direto: 100 questões, cinco alternativas e 20 itens por grande área nas edições verificadas.',
     source:'https://www.upenet.com.br/concursos/2026/26_RED_MED/', papers:'https://www.upenet.com.br/concursos/2026/26_RED_MED/',
     model:null, coverage:'Cinco edições de ingresso, 2022 a 2026, com cadernos e gabaritos definitivos. Não inclui seleções suplementares ou grupos de pré-requisito.', seconds:180 },
+  { id:'sus-sp', uf:'SP', name:'SUS-SP — Residência Médica', group:'SES-SP e instituições participantes', board:'Quadrix (2022–2025) / Vunesp (2026)', edition:'2026',
+    type:'unificado', format:'Acesso direto: 100 questões de cinco alternativas. O caderno Vunesp de 2026 prevê cinco horas.',
+    source:'https://doe.sp.gov.br/executivo/secretaria-da-saude/selecao-publica-para-residencia-medica-2026-2025093014341061374382', papers:'https://www.vunesp.com.br/SESA2504',
+    model:null, coverage:'Cinco edições de ingresso de 2022 a 2026. Em 2026, a correção considera o gabarito original e o edital de recursos, com quatro anulações. Pré-requisitos não incluídos.', seconds:180 },
 ] as const;
 
 export type ResidencyExam = (typeof exams)[number];

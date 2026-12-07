@@ -1,3 +1,4 @@
+import susspSamples from './official-data/sussp-2022-2026-amostras-clinica-medica.json';
 import suspeSamples from './official-data/suspe-2022-2026-amostras-clinica-medica.json';
 import uepaSamples from './official-data/uepa-2022-2026-amostras-questoes-iniciais.json';
 import enareClinica from './official-data/enare-2024-tipo2-amostra-clinica.json';
@@ -11,11 +12,12 @@ export const residencySamples:readonly Sample[]=[{
  groups:[
   ['Infecções e uso de antimicrobianos',[2,4,6,7,8,16,19]],['Neurologia e saúde mental',[3,12,13,20]],['Endocrinologia e metabolismo',[1,5,9]],['Doenças respiratórias crônicas',[15,18]],['Cardiologia',[17]],['Nefrologia',[14]],['Reumatologia',[11]],['Imunização',[10]],
  ],
-},...[enareClinica,enareCirurgia,...ampSamples,...uepaSamples,...suspeSamples].map(s=>({...s,groups:s.groups.filter(g=>(g[1] as number[]).length) as [string, number[]][] }))];
+},...[enareClinica,enareCirurgia,...ampSamples,...uepaSamples,...suspeSamples,...susspSamples].map(s=>({...s,groups:s.groups.filter(g=>(g[1] as number[]).length) as [string, number[]][] }))];
 
 export const historicalNotes:Record<string,string> = {
  enare:'Compare Enamed 2025/2026 com Enamed; as edições anteriores do Enare têm banca e matriz próprias. Não agregamos os dois períodos num ranking único.',
  palmas:'O edital vigente distribui 20 questões em cada uma das cinco áreas; a amostra abaixo descreve questões observadas, não a previsão do próximo edital.',
+ 'sus-sp':'Compare as edições Quadrix (2022–2025) separadamente da Vunesp (2026). O recorte apresenta cinco itens de Clínica por ano, não a frequência da prova inteira.',
  'sus-pe':'O gabarito oficial identifica em todas as cinco edições as cinco grandes áreas, com 20 questões por bloco. Classificamos os 100 itens de Clínica Médica ao longo das cinco edições, não as 500 questões totais.',
  uepa:'As cinco edições analisadas são do Grupo A de acesso direto, não dos grupos de pré-requisito ou dos certames suplementares. As questões anuladas podem contar como tema que apareceu, mas não afetam a nota da folha.',
  amp:'A prova geral não é a prova de pré-requisito. A análise abaixo usa apenas os blocos de Cirurgia das provas gerais de 2025 e 2026, com 20 questões de cada ano.',
@@ -23,10 +25,11 @@ export const historicalNotes:Record<string,string> = {
 };
 
 export function compareAmpSurgery() { return compareSamples('amp'); }
+export function compareSusSpClinical() { return compareSamples('sus-sp', s=>s.year<=2025); }
 export function compareSusPeClinical() { return compareSamples('sus-pe'); }
 export function compareUepaOpening() { return compareSamples('uepa'); }
-function compareSamples(exam:string) {
- const samples=residencySamples.filter(s=>s.exam===exam);
+function compareSamples(exam:string,filter:(s:Sample)=>boolean=()=>true) {
+ const samples=residencySamples.filter(s=>s.exam===exam && filter(s));
  const counts=new Map<string,number>();
  let total=0;
  for(const sample of samples) for(const [topic,numbers] of sample.groups) {

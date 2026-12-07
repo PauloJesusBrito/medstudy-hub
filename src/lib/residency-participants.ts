@@ -1,3 +1,7 @@
+import susSp2024Data from './official-data/sussp-2024-instituicoes.json';
+
+export const susSp2024Participants:readonly string[]=susSp2024Data;
+export const susSp2024Annex='https://quadrix.org.br/uploads/861/concursos/1129/anexos/da342949129156fd63e0f06f5eb66895.pdf';
 export const amrigsAnnex = 'https://concursos-publicacoes.s3.amazonaws.com/1111/publico/Anexo_edital23.11.2026_6b0440df3bfd0.pdf';
 // Selected institutions manually confirmed in access-direct Annex VI, first opportunity.
 // A reference is to the same process, not an additional exam or a history of participation.

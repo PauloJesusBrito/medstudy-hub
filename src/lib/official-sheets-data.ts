@@ -27,6 +27,12 @@ import suspe2024 from './official-data/suspe-2024-grupo1-gabarito-verificado.jso
 import suspe2025 from './official-data/suspe-2025-grupo1-gabarito-verificado.json';
 import suspe2026 from './official-data/suspe-2026-grupo1-gabarito-verificado.json';
 
+import sussp2022 from './official-data/sussp-2022-acesso-direto-gabarito-verificado.json';
+import sussp2023 from './official-data/sussp-2023-acesso-direto-gabarito-verificado.json';
+import sussp2024 from './official-data/sussp-2024-acesso-direto-gabarito-verificado.json';
+import sussp2025 from './official-data/sussp-2025-acesso-direto-gabarito-verificado.json';
+import sussp2026 from './official-data/sussp-2026-acesso-direto-gabarito-verificado.json';
+
 const amrigs = [year2025, year2024, year2023, year2022].map((edition) => ({
   ...edition,
   alternatives: 4 as const,
@@ -63,11 +69,17 @@ const uepa = [uepa2026,uepa2025,uepa2024,uepa2023,uepa2022].map(edition=>({
 const suspe=[suspe2026,suspe2025,suspe2024,suspe2023,suspe2022].map(edition=>({
  ...edition, alternatives:5 as const, questions:edition.answers.length, officialTime:false, answers:edition.answers as OfficialKeyEntry[],
 }));
-const editions = [...amrigs, ...amp, ...fmusp, ...enare, ...uepa, ...suspe];
+const sussp = [sussp2026,sussp2025,sussp2024,sussp2023,sussp2022].map(edition=>({
+ ...edition, alternatives:5 as const, questions:edition.answers.length, officialTime:edition.id==='sus-sp-2026-acesso-direto' || edition.id==='sus-sp-2023-acesso-direto', answers:edition.answers as OfficialKeyEntry[],
+}));
+const editions = [...amrigs, ...amp, ...fmusp, ...enare, ...uepa, ...suspe, ...sussp];
 export function findOfficialSheet(id: string) { return editions.find(e => e.id === id); }
 function toPublic(entry:typeof editions[number]) {
   const {id,title,paper,answerSource,alternatives,questions,minutes,edition,exam,officialTime}=entry;
   return {id,title,paper,answerSource,alternatives,questions,minutes,edition,exam,officialTime,
+   paperFile:'paperFile' in entry && typeof entry.paperFile==='string' ? entry.paperFile:null,
+   answerSourceLabel:'answerSourceLabel' in entry && typeof entry.answerSourceLabel==='string' ? entry.answerSourceLabel:'Gabarito definitivo oficial',
+   rectificationLabel:'rectificationLabel' in entry && typeof entry.rectificationLabel==='string' ? entry.rectificationLabel:'Retificação posterior aplicada à correção',
    rectification:'rectification' in entry && typeof entry.rectification==='string' ? entry.rectification:null};
 }
 export function publicOfficialSheets(exam?:string){ return editions.filter(e=>!exam||exam===e.exam).map(toPublic); }
