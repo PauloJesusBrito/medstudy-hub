@@ -2,17 +2,23 @@ import { OfficialSheetView } from '@/components/official-sheet-view';
 import { publicOfficialSheet, publicOfficialSheets } from '@/lib/official-sheets-data';
 
 export const metadata = { title: 'Cadernos oficiais de Residência' };
-type Params = Promise<{ prova?: string | string[] }>;
+type Params = Promise<{ prova?: string | string[]; banca?: string | string[] }>;
 export default async function OfficialResidencyPage({searchParams}:{searchParams:Params}) {
-  const {prova}=await searchParams;
+  const {prova,banca}=await searchParams;
+  const board=banca==='amp'||banca==='amrigs' ? banca : '';
   const selected=typeof prova==='string' && publicOfficialSheet(prova);
   return <>
-    <p><a href="/residencia?selecao=amrigs#modelo">Voltar ao acervo de Residência</a></p>
+    <p><a href={board ? '/residencia?selecao='+board+'#modelo' : '/residencia'}>Voltar ao acervo de Residência</a></p>
     <h1>Provas oficiais: caderno e folha de respostas</h1>
     <p className="lede">Resolva no PDF da organizadora e corrija pelas respostas definitivas. O resultado fica neste navegador, separado do treino autoral, e não entra na nota oficial nem no backup do Hub.</p>
     {!selected && prova && <p role="status">Caderno não encontrado. Escolha entre as edições disponíveis.</p>}
-    <ul className="file-list">{publicOfficialSheets().map(sheet=><li key={sheet.id}>
-      <a href={'/residencia/oficial?prova='+sheet.id+'#folha'} aria-current={selected && selected.id===sheet.id?'page':undefined}>{sheet.title}</a>
+    <nav aria-label="Seleção do caderno" className="pagination">
+      <a href="/residencia/oficial" aria-current={!board?'page':undefined}>Todas</a>
+      <a href="/residencia/oficial?banca=amrigs" aria-current={board==='amrigs'?'page':undefined}>AMB/AMRIGS</a>
+      <a href="/residencia/oficial?banca=amp" aria-current={board==='amp'?'page':undefined}>Exame AMP</a>
+    </nav>
+    <ul className="file-list">{publicOfficialSheets(board).map(sheet=><li key={sheet.id}>
+      <a href={'/residencia/oficial?banca='+sheet.exam+'&prova='+sheet.id+'#folha'} aria-current={selected && selected.id===sheet.id?'page':undefined}>{sheet.title}</a>
       <small>{sheet.questions} questões · Gabarito definitivo disponível</small>
     </li>)}</ul>
     {selected && <div id="folha"><OfficialSheetView key={selected.id} exam={selected} /></div>}

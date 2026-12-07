@@ -1,0 +1,118 @@
+[
+  {
+    "exam": "amp",
+    "year": 2025,
+    "label": "AMP 2025 · Cirurgia (61–80)",
+    "scope": "Amostra: bloco de Cirurgia da Prova Geral (20 de 100 questões). Uma etiqueta editorial por questão, pelo assunto principal. Não extrapolar para toda a prova.",
+    "source": "https://cms.amp.org.br/arquivos/bibliotecaarquivos/prova-geral_1762130132.pdf",
+    "groups": [
+      [
+        "Trauma agudo e queimaduras",
+        [
+          73,
+          76,
+          77,
+          78,
+          79,
+          80
+        ]
+      ],
+      [
+        "Cuidados perioperatórios e terapia intensiva",
+        [
+          61,
+          64,
+          66,
+          67,
+          68
+        ]
+      ],
+      [
+        "Hemostasia e transfusão",
+        [
+          62,
+          63
+        ]
+      ],
+      [
+        "Cirurgia digestiva e parede abdominal não oncológica",
+        [
+          71,
+          72,
+          74,
+          75
+        ]
+      ],
+      [
+        "Lesões suspeitas, neoplasias e oncologia cirúrgica",
+        [
+          65,
+          69,
+          70
+        ]
+      ],
+      [
+        "Doença vascular não traumática",
+        []
+      ]
+    ]
+  },
+  {
+    "exam": "amp",
+    "year": 2026,
+    "label": "AMP 2026 · Cirurgia (61–80)",
+    "scope": "Amostra: bloco de Cirurgia da Prova Geral (20 de 100 questões). Uma etiqueta editorial por questão, pelo assunto principal. Não extrapolar para toda a prova.",
+    "source": "https://cms.amp.org.br/arquivos/bibliotecaarquivos/prova-geral_1793579147.pdf",
+    "groups": [
+      [
+        "Trauma agudo e queimaduras",
+        [
+          61,
+          75
+        ]
+      ],
+      [
+        "Cuidados perioperatórios e terapia intensiva",
+        [
+          63,
+          68,
+          69
+        ]
+      ],
+      [
+        "Hemostasia e transfusão",
+        []
+      ],
+      [
+        "Cirurgia digestiva e parede abdominal não oncológica",
+        [
+          64,
+          65,
+          66,
+          67,
+          70,
+          71,
+          72,
+          73,
+          74,
+          76,
+          79
+        ]
+      ],
+      [
+        "Lesões suspeitas, neoplasias e oncologia cirúrgica",
+        [
+          77,
+          78,
+          80
+        ]
+      ],
+      [
+        "Doença vascular não traumática",
+        [
+          62
+        ]
+      ]
+    ]
+  }
+]

@@ -37,6 +37,10 @@ export const exams = [
     type:'unificado', format:'Acesso direto · 100 questões das cinco grandes áreas, quatro alternativas nos cadernos de 2022 a 2025.',
     source:'https://www.amrigs.org.br/prova/', papers:'https://www.amrigs.org.br/prova-edic-anter/',
     model:null, coverage:'Correção oficial disponível para 2022–2025. O gabarito de 2026 disponível na conferência era preliminar; por isso a edição não tem correção habilitada.', seconds:180 },
+  { id:'amp', uf:'PR', name:'Exame AMP — Paraná', group:'Associação Médica do Paraná / UCAMP e COREME participantes', board:'AMP / UCAMP', edition:'2026/27',
+    type:'unificado', format:'Prova Geral para acesso direto: 100 questões de cinco alternativas, quatro horas de prova e 15 minutos de marcação nas edições verificadas.',
+    source:'https://ucamp.org.br/residencia-medica/539', papers:'https://ucamp.org.br/residencia-medica',
+    model:null, coverage:'Correção disponível para as edições 2023, 2025 e 2026. O catálogo reúne editais de 2022 a 2026; não confirma todos os cadernos dessas cinco edições.', seconds:180 },
 ] as const;
 
 export type ResidencyExam = (typeof exams)[number];
