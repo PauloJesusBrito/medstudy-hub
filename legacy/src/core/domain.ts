@@ -47,8 +47,8 @@ namespace MSHCore {
       .forEach(a=>lastChoices.set(a.key,a.correct));
     return { topic, latest, total: lastChoices.size, correct: [...lastChoices.values()].filter(Boolean).length };
   }
-  const properties: Record<string, string> = {'cmA_quiz_v2':'quizState','cmA_read_v2':'readState','cmA_fav_v1':'favoriteState','cmA_notes_v1':'noteState','cmA_card_progress_v1':'cardProgress','cmA_exam_history_v1':'examHistory','cmA_topic_requests_v1':'topicRequests','msh_attempts_3':'attempts3','msh_flags_3':'flags3','msh_last_chapter':'lastChapter','msh_study_run':'studyRun'};
-  const kinds: Record<string,string> = {'cmA_quiz_v2':'question','msh_flags_3':'question','cmA_read_v2':'topic','cmA_fav_v1':'topic','cmA_notes_v1':'topic','cmA_card_progress_v1':'card','msh_attempts_3':'attempts','msh_last_chapter':'last'};
+  const properties: Record<string, string> = {'cmA_quiz_v2':'quizState','cmA_read_v2':'readState','cmA_fav_v1':'favoriteState','cmA_notes_v1':'noteState','cmA_card_progress_v1':'cardProgress','cmA_exam_history_v1':'examHistory','cmA_topic_requests_v1':'topicRequests','msh_attempts_3':'attempts3','msh_flags_3':'flags3','msh_doubts':'doubts','msh_guesses':'guesses','msh_last_chapter':'lastChapter','msh_study_run':'studyRun'};
+  const kinds: Record<string,string> = {'cmA_quiz_v2':'question','msh_flags_3':'question','msh_doubts':'question','msh_guesses':'question','cmA_read_v2':'topic','cmA_fav_v1':'topic','cmA_notes_v1':'topic','cmA_card_progress_v1':'card','msh_attempts_3':'attempts','msh_last_chapter':'last'};
   const oldOrder=[1,2,3,6,7,8,9,10,11];
   type Dict=Record<string,any>;
   const object=(x:any):x is Dict=>!!x&&typeof x==='object'&&!Array.isArray(x);

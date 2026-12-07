@@ -1,4 +1,5 @@
 import { notFound } from 'next/navigation';
+import { ReviewBank } from '@/components/review-bank';
 import { Practice } from '@/components/practice';
 import { PracticeFilter } from '@/components/practice-filter';
 import { practiceQuestions, topicById, topics, topicsForSelection } from '@/lib/content';
@@ -10,6 +11,10 @@ type Params = Promise<{ tema?: string | string[]; area?: string | string[]; espe
 export default async function PracticePage({ searchParams }: { searchParams: Params }) {
   const { tema, area, especialidade, formato, retomar } = await searchParams;
   if (Array.isArray(tema) || Array.isArray(area) || Array.isArray(especialidade) || Array.isArray(formato)) notFound();
+  if (retomar === 'revisar') return <>
+    <a href='/pratica' className='back-link'>Banco de Questões</a>
+    <ReviewBank questions={practiceQuestions()} />
+  </>;
   const selected = tema ? topicById.get(tema) : undefined;
   if (tema && !selected) notFound();
   if (area && !studyAreas.some(entry => entry.id === area)) notFound();
@@ -29,6 +34,7 @@ export default async function PracticePage({ searchParams }: { searchParams: Par
     <p className="lede">Monte seu treino por área, especialidade, capítulo e dificuldade. Depois de responder, confira a justificativa de cada alternativa.</p>
     <p><a href={formato ? '/pratica' : '/pratica?formato=casos'}>{formato ? 'Mostrar todo o banco' : `Treinar os ${revised} casos reformulados`}</a></p>
     <p><a href="/cientifica/acervo?tipo=questoes">Consultar provas e questões do Drive</a></p>
+    <p><a href="/pratica?retomar=revisar">Revisar erros e dúvidas</a></p>
     <PracticeFilter key={key} initial={selection} initialFormat={formato} chapters={topics.filter(topic => topic.questions.length > 0).map(({ id, title, area, specialty }) => ({ id, title, area, specialty }))} />
     {scope && <p className="result-count">Treino selecionado · <b>{scope}</b></p>}
     {questions.length > 0
