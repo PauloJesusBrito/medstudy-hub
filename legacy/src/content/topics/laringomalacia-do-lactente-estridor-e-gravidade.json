@@ -1,0 +1,147 @@
+{
+  "schemaVersion": 1,
+  "id": "laringomalacia-do-lactente-estridor-e-gravidade",
+  "legacyIndex": null,
+  "area": "Pediatria",
+  "specialty": "Otorrinolaringologia pediátrica",
+  "title": "Laringomalácia do lactente: quando o estridor precisa de avaliação rápida",
+  "subtitle": "Ruído inspiratório, sinais de gravidade e acompanhamento da alimentação",
+  "summary": [
+    [
+      "Identifique a origem provável do ruído",
+      "Estridor inspiratório de início nas primeiras semanas, que pode aumentar com choro ou alimentação, levanta a hipótese. Ruído não é diagnóstico: diferencie de sibilância e avalie início, duração, progressão, voz e sinais respiratórios associados."
+    ],
+    [
+      "Pergunte sobre mamadas, crescimento e eventos de alarme",
+      "Apneia, cianose, esforço respiratório importante, dificuldade para alimentar-se e ganho ponderal inadequado mudam a prioridade. Apresente orientações sobre quando procurar atendimento imediato. Evite tratar alteração de crescimento como detalhe secundário do antecedente respiratório."
+    ],
+    [
+      "Indique avaliação especializada conforme a evolução",
+      "Otorrinolaringologia pode confirmar ou refinar a hipótese, frequentemente com avaliação laríngea flexível quando indicada. Casos leves podem ser acompanhados, mas sintomas progressivos ou repercussão respiratória e alimentar precisam de abordagem dirigida. Não recomende posições de sono inseguras para reduzir o ruído."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Identifique a origem provável do ruído",
+      "html": "<p>Estridor inspiratório de início nas primeiras semanas, que pode aumentar com choro ou alimentação, levanta a hipótese. Ruído não é diagnóstico: diferencie de sibilância e avalie início, duração, progressão, voz e sinais respiratórios associados.</p>"
+    },
+    {
+      "title": "Pergunte sobre mamadas, crescimento e eventos de alarme",
+      "html": "<p>Apneia, cianose, esforço respiratório importante, dificuldade para alimentar-se e ganho ponderal inadequado mudam a prioridade. Apresente orientações sobre quando procurar atendimento imediato. Evite tratar alteração de crescimento como detalhe secundário do antecedente respiratório.</p>"
+    },
+    {
+      "title": "Indique avaliação especializada conforme a evolução",
+      "html": "<p>Otorrinolaringologia pode confirmar ou refinar a hipótese, frequentemente com avaliação laríngea flexível quando indicada. Casos leves podem ser acompanhados, mas sintomas progressivos ou repercussão respiratória e alimentar precisam de abordagem dirigida. Não recomende posições de sono inseguras para reduzir o ruído.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "Children's Hospital of Philadelphia — laringomalácia",
+      "url": "https://www.chop.edu/conditions-diseases/laryngomalacia"
+    },
+    {
+      "title": "Children's Hospital of Philadelphia — estridor infantil",
+      "url": "https://www.chop.edu/conditions-diseases/stridor-noisy-breathing"
+    },
+    {
+      "title": "Livro Estratégico — Laringologia, apneia do sono na infância e síndrome do respirador oral",
+      "url": "https://drive.google.com/file/d/1RbM9DQ2H2nF8r1GEjt3F2EI7kIiLzKJp/view"
+    }
+  ],
+  "case": {
+    "title": "Estridor acompanhado de dificuldade de ganho de peso",
+    "presentation": "Lactente tem estridor inspiratório e agora apresenta dificuldade nas mamadas e desaceleração do ganho ponderal.",
+    "question": "Qual plano é mais apropriado?",
+    "options": [
+      "Aguardar resolução espontânea sem reavaliar o crescimento",
+      "Organizar avaliação clínica e otorrinolaringológica prioritária",
+      "Dar alta sem orientação porque não há febre",
+      "Presumir sibilância e tratar como asma"
+    ],
+    "answer": 1,
+    "explanation": "Repercussão na alimentação e no crescimento faz o padrão deixar de ser apenas um ruído aparentemente leve.",
+    "reference": {
+      "title": "Children's Hospital of Philadelphia — laringomalácia",
+      "url": "https://www.chop.edu/conditions-diseases/laryngomalacia"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "laringomalacia-do-lactente-estridor-e-gravidade:f001",
+      "question": "Todo estridor do lactente é manifestação de laringomalácia?",
+      "answer": "Não. Há outras causas e a avaliação integra ruído, alimentação, crescimento e exame."
+    },
+    {
+      "id": "laringomalacia-do-lactente-estridor-e-gravidade:f002",
+      "question": "Que sinais aumentam a urgência?",
+      "answer": "Cianose, apneia, esforço importante, dificuldade alimentar ou piora do ganho de peso conforme a avaliação."
+    }
+  ],
+  "questions": [
+    {
+      "id": "laringomalacia-do-lactente-estridor-e-gravidade:q001",
+      "stem": "Um lactente de dois meses tem ruído inspiratório desde as primeiras semanas, mais perceptível durante choro e mamadas. Nas últimas semanas demora a mamar, faz pausas frequentes e seu ganho de peso desacelerou. Não tem febre. A família ouviu que a laringomalácia costuma melhorar sozinha e pergunta se pode apenas esperar.\n\nQual orientação é mais adequada?",
+      "options": [
+        "Aguardar sem avaliação porque o quadro começou cedo",
+        "Organizar avaliação prioritária dos sintomas respiratórios, alimentação e crescimento e considerar otorrinolaringologia",
+        "Tratar como asma com base no ruído apenas",
+        "Alterar a posição de sono para uma posição não segura como única medida"
+      ],
+      "answer": 1,
+      "explanation": "A trajetória de ganho de peso e os sintomas durante mamadas aumentam a prioridade e justificam avaliação dirigida sem presumir uma evolução benigna.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Um lactente de dois meses tem ruído inspiratório desde as primeiras semanas, mais perceptível durante choro e mamadas. Nas últimas semanas demora a mamar, faz pausas frequentes e seu ganho de peso desacelerou. Não tem febre. A família ouviu que a laringomalácia costuma melhorar sozinha e pergunta se pode apenas esperar.\n\nQual orientação é mais adequada?",
+        "options": [
+          "Aguardar sem avaliação porque o quadro começou cedo",
+          "Organizar avaliação prioritária dos sintomas respiratórios, alimentação e crescimento e considerar otorrinolaringologia",
+          "Tratar como asma com base no ruído apenas",
+          "Alterar a posição de sono para uma posição não segura como única medida"
+        ],
+        "answer": 1,
+        "why": [
+          "Alguns casos leves melhoram espontaneamente, mas dificuldade alimentar e desaceleração de peso são sinais de repercussão que exigem investigação e orientação apropriadas.",
+          "A trajetória de ganho de peso e os sintomas durante mamadas aumentam a prioridade e justificam avaliação dirigida sem presumir uma evolução benigna.",
+          "Estridor inspiratório e sibilância são padrões diferentes; o ruído isolado não permite estabelecer asma nem dispensa avaliar vias aéreas superiores.",
+          "Posição de sono não segura acrescenta risco e não substitui a avaliação da causa do estridor e da dificuldade alimentar no lactente."
+        ],
+        "key": "Em estridor persistente, observe o impacto na respiração, na alimentação e no crescimento.",
+        "ref": "Children's Hospital of Philadelphia — laringomalácia",
+        "url": "https://www.chop.edu/conditions-diseases/laryngomalacia",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese própria com leitura textual dirigida do acervo e confronto com referências oficiais. Nenhum enunciado ou imagem do acervo foi importado.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "Children's Hospital of Philadelphia — laringomalácia",
+        "url": "https://www.chop.edu/conditions-diseases/laryngomalacia",
+        "scope": "Apresentação típica, sintomas relacionados a respiração e alimentação e avaliação especializada."
+      },
+      {
+        "title": "Children's Hospital of Philadelphia — estridor infantil",
+        "url": "https://www.chop.edu/conditions-diseases/stridor-noisy-breathing",
+        "scope": "Importância da evolução, diferenciais de estridor e papel da avaliação laríngea."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Livro Estratégico — Laringologia, apneia do sono na infância e síndrome do respirador oral",
+        "url": "https://drive.google.com/file/d/1RbM9DQ2H2nF8r1GEjt3F2EI7kIiLzKJp/view",
+        "scope": "Leitura do trecho que situa a laringomalácia no diferencial de estridor da infância. Sinais de gravidade e abordagem foram conferidos nas referências clínicas. Arquivo no grupo “5 - Cirurgia de Cabeça e Pescoço - Laringologia, Apneia do Sono e SRO” da coleção “Otorrinolaringologia e Cirurgia de Cabeça e Pescoço 👂”; não equivale à leitura integral da pasta.",
+        "driveFileId": "1RbM9DQ2H2nF8r1GEjt3F2EI7kIiLzKJp",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}

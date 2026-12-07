@@ -1,0 +1,138 @@
+{
+  "schemaVersion": 1,
+  "id": "uveite-anterior-aguda-na-espondiloartrite",
+  "legacyIndex": null,
+  "area": "Clínica Médica",
+  "specialty": "Reumatologia e oftalmologia",
+  "title": "Espondiloartrite e olho vermelho doloroso: suspeita de uveíte anterior",
+  "subtitle": "Fotofobia, baixa visual e avaliação oftalmológica no mesmo dia",
+  "summary": [
+    [
+      "O tipo de desconforto diferencia prioridades",
+      "Dor ocular, fotofobia e visão turva com olho vermelho em pessoa com espondiloartrite podem indicar uveíte anterior. O padrão não confirma etiologia sozinho, e sinais de baixa visão ou dor também ocorrem em outras urgências oculares."
+    ],
+    [
+      "Acione avaliação oftalmológica no mesmo dia",
+      "A avaliação deve confirmar inflamação anterior e considerar diagnósticos que exigem outra conduta. Evite usar colírio com corticoide por conta própria ou repetir prescrição antiga como substituto do exame."
+    ],
+    [
+      "Garanta continuidade do plano quando a urgência for avaliada",
+      "Depois da abordagem ocular, se houver recorrências, comunique a equipe que acompanha a espondiloartrite para integrar o cuidado. A ausência de piora articular naquela semana não exclui atividade ocular."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "O tipo de desconforto diferencia prioridades",
+      "html": "<p>Dor ocular, fotofobia e visão turva com olho vermelho em pessoa com espondiloartrite podem indicar uveíte anterior. O padrão não confirma etiologia sozinho, e sinais de baixa visão ou dor também ocorrem em outras urgências oculares.</p>"
+    },
+    {
+      "title": "Acione avaliação oftalmológica no mesmo dia",
+      "html": "<p>A avaliação deve confirmar inflamação anterior e considerar diagnósticos que exigem outra conduta. Evite usar colírio com corticoide por conta própria ou repetir prescrição antiga como substituto do exame.</p>"
+    },
+    {
+      "title": "Garanta continuidade do plano quando a urgência for avaliada",
+      "html": "<p>Depois da abordagem ocular, se houver recorrências, comunique a equipe que acompanha a espondiloartrite para integrar o cuidado. A ausência de piora articular naquela semana não exclui atividade ocular.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "NICE — diagnóstico e manejo das espondiloartrites",
+      "url": "https://www.nice.org.uk/guidance/ng65/chapter/recommendations"
+    },
+    {
+      "title": "Resumo Estratégico — Espondiloartrites",
+      "url": "https://drive.google.com/file/d/1VSFNmxR1eoGkFy5xohCXPZOUNrA3mDfj/view"
+    }
+  ],
+  "case": {
+    "title": "Espondiloartrite estável, mas olho doloroso e fotofobia",
+    "presentation": "Adulto que acompanha espondiloartrite tem olho vermelho com dor, fotofobia e visão turva desde a manhã.",
+    "question": "Qual é a prioridade?",
+    "options": [
+      "Aguardar a próxima consulta de reumatologia",
+      "Avaliação oftalmológica no mesmo dia para suspeita de uveíte",
+      "Usar colírio antigo por alguns dias sem exame",
+      "Presumir conjuntivite simples e não reavaliar"
+    ],
+    "answer": 1,
+    "explanation": "O padrão ocular de alerta requer avaliação especializada imediata, mesmo sem atividade articular aparente.",
+    "reference": {
+      "title": "NICE — diagnóstico e manejo das espondiloartrites",
+      "url": "https://www.nice.org.uk/guidance/ng65/chapter/recommendations"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "uveite-anterior-aguda-na-espondiloartrite:f001",
+      "question": "Atividade articular estável exclui uveíte em espondiloartrite?",
+      "answer": "Não. A manifestação ocular pode ocorrer mesmo quando as articulações estão sem piora recente."
+    },
+    {
+      "id": "uveite-anterior-aguda-na-espondiloartrite:f002",
+      "question": "Que sinais em olho vermelho motivam avaliação urgente nesse contexto?",
+      "answer": "Dor ocular, fotofobia e visão turva ou reduzida, especialmente quando aparecem de forma aguda."
+    }
+  ],
+  "questions": [
+    {
+      "id": "uveite-anterior-aguda-na-espondiloartrite:q001",
+      "stem": "Uma pessoa de 34 anos com espondiloartrite estável em seguimento ambulatorial acorda com olho vermelho unilateral, dor ao olhar para a luz e piora da visão. Não há secreção purulenta e a próxima consulta de reumatologia é apenas no mês seguinte. Ela guardou um colírio antigo e considera usá-lo primeiro.\n\nQual orientação é mais apropriada?",
+      "options": [
+        "Usar o colírio antigo e aguardar alguns dias antes de buscar serviço",
+        "Acionar avaliação oftalmológica no mesmo dia, considerando uveíte anterior e outros diagnósticos urgentes",
+        "Aguardar consulta de reumatologia porque não houve piora articular",
+        "Tratar como conjuntivite simples apenas pela vermelhidão"
+      ],
+      "answer": 1,
+      "explanation": "A associação clínica exige avaliação urgente capaz de esclarecer uveíte e outros diagnósticos, mesmo quando o quadro articular está controlado na ocasião.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Uma pessoa de 34 anos com espondiloartrite estável em seguimento ambulatorial acorda com olho vermelho unilateral, dor ao olhar para a luz e piora da visão. Não há secreção purulenta e a próxima consulta de reumatologia é apenas no mês seguinte. Ela guardou um colírio antigo e considera usá-lo primeiro.\n\nQual orientação é mais apropriada?",
+        "options": [
+          "Usar o colírio antigo e aguardar alguns dias antes de buscar serviço",
+          "Acionar avaliação oftalmológica no mesmo dia, considerando uveíte anterior e outros diagnósticos urgentes",
+          "Aguardar consulta de reumatologia porque não houve piora articular",
+          "Tratar como conjuntivite simples apenas pela vermelhidão"
+        ],
+        "answer": 1,
+        "why": [
+          "Automedicação pode mascarar sinais ou agravar condições específicas. Visão turva e fotofobia aguda exigem avaliação, não tentativa domiciliar com colírio antigo.",
+          "A associação clínica exige avaliação urgente capaz de esclarecer uveíte e outros diagnósticos, mesmo quando o quadro articular está controlado na ocasião.",
+          "O comprometimento ocular pode surgir sem crise articular e merece um fluxo de atendimento mais rápido que a consulta de rotina de reumatologia.",
+          "Dor, fotofobia e baixa visão ultrapassam um padrão simples de irritação conjuntival; a prioridade é avaliação oftalmológica do diagnóstico diferencial urgente."
+        ],
+        "key": "Olho vermelho doloroso com baixa visual em espondiloartrite deve ser avaliado no mesmo dia.",
+        "ref": "NICE — diagnóstico e manejo das espondiloartrites",
+        "url": "https://www.nice.org.uk/guidance/ng65/chapter/recommendations",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese própria com leitura textual dirigida do acervo e confronto com referências oficiais. Nenhum enunciado ou imagem do acervo foi importado.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "NICE — diagnóstico e manejo das espondiloartrites",
+        "url": "https://www.nice.org.uk/guidance/ng65/chapter/recommendations",
+        "scope": "Reconhecimento de sintomas de uveíte anterior aguda e indicação de avaliação oftalmológica no mesmo dia."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Resumo Estratégico — Espondiloartrites",
+        "url": "https://drive.google.com/file/d/1VSFNmxR1eoGkFy5xohCXPZOUNrA3mDfj/view",
+        "scope": "Leitura dirigida da seção de manifestação extra-articular, especificamente associação com uveíte anterior aguda. A via de encaminhamento segue a diretriz. Arquivo no grupo “4. Espondiloartrite” da coleção “Reumatologia”; não equivale à leitura integral da pasta.",
+        "driveFileId": "1VSFNmxR1eoGkFy5xohCXPZOUNrA3mDfj",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}

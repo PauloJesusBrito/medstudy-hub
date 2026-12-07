@@ -1,0 +1,138 @@
+{
+  "schemaVersion": 1,
+  "id": "nem2-feocromocitoma-antes-da-tireoidectomia",
+  "legacyIndex": null,
+  "area": "Clínica Médica",
+  "specialty": "Endocrinologia",
+  "title": "NEM2: por que investigar feocromocitoma antes da tireoidectomia",
+  "subtitle": "Carcinoma medular, predisposição hereditária e sequência segura do planejamento",
+  "summary": [
+    [
+      "Carcinoma medular pode ser pista de predisposição hereditária",
+      "Em avaliação de carcinoma medular, história familiar e investigação de variante germinativa em RET ajudam a reconhecer NEM2 e orientar cuidados familiares. A associação com feocromocitoma é relevante para o planejamento cirúrgico e pode estar presente mesmo sem sintomas clássicos."
+    ],
+    [
+      "Exclua feocromocitoma antes da tireoidectomia quando houver suspeita de NEM2",
+      "Avaliação apropriada para feocromocitoma deve preceder a cirurgia tireoidiana nesse contexto, porque tumor secretor não reconhecido aumenta o risco perioperatório. Sintomas ou pressão normal na consulta não são suficientes para descartar a condição."
+    ],
+    [
+      "Se coexistirem, coordene a sequência com a equipe especializada",
+      "Se feocromocitoma for confirmado, seu preparo e tratamento geralmente são priorizados antes da operação tireoidiana. O plano envolve endocrinologia, cirurgia e anestesia e não deve ser escolhido pela pessoa com base apenas num teste isolado ou no tamanho do nódulo."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Carcinoma medular pode ser pista de predisposição hereditária",
+      "html": "<p>Em avaliação de carcinoma medular, história familiar e investigação de variante germinativa em RET ajudam a reconhecer NEM2 e orientar cuidados familiares. A associação com feocromocitoma é relevante para o planejamento cirúrgico e pode estar presente mesmo sem sintomas clássicos.</p>"
+    },
+    {
+      "title": "Exclua feocromocitoma antes da tireoidectomia quando houver suspeita de NEM2",
+      "html": "<p>Avaliação apropriada para feocromocitoma deve preceder a cirurgia tireoidiana nesse contexto, porque tumor secretor não reconhecido aumenta o risco perioperatório. Sintomas ou pressão normal na consulta não são suficientes para descartar a condição.</p>"
+    },
+    {
+      "title": "Se coexistirem, coordene a sequência com a equipe especializada",
+      "html": "<p>Se feocromocitoma for confirmado, seu preparo e tratamento geralmente são priorizados antes da operação tireoidiana. O plano envolve endocrinologia, cirurgia e anestesia e não deve ser escolhido pela pessoa com base apenas num teste isolado ou no tamanho do nódulo.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "American Thyroid Association — diretriz de carcinoma medular da tireoide",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4490627/"
+    },
+    {
+      "title": "Mapa mental — Neoplasias Endócrinas Múltiplas",
+      "url": "https://drive.google.com/file/d/16ibvUYiiGqtcCQkxmbYj93cdzGThjatm/view"
+    }
+  ],
+  "case": {
+    "title": "Carcinoma medular hereditário em preparo cirúrgico",
+    "presentation": "Pessoa com carcinoma medular e variante germinativa em RET está programando tireoidectomia e ainda não foi avaliada para feocromocitoma.",
+    "question": "Qual etapa deve ser revisada antes da cirurgia?",
+    "options": [
+      "Excluir feocromocitoma apropriada e previamente",
+      "Aguardar palpitações para decidir se pesquisa",
+      "Proceder à cirurgia, porque não existe risco se a pressão estiver normal",
+      "Investigar apenas hipotireoidismo"
+    ],
+    "answer": 0,
+    "explanation": "Na suspeita ou confirmação de NEM2, a avaliação de feocromocitoma precede a tireoidectomia.",
+    "reference": {
+      "title": "American Thyroid Association — diretriz de carcinoma medular da tireoide",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4490627/"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "nem2-feocromocitoma-antes-da-tireoidectomia:f001",
+      "question": "Pressão normal em uma consulta exclui feocromocitoma em NEM2?",
+      "answer": "Não. Avaliação apropriada é necessária mesmo sem manifestações típicas."
+    },
+    {
+      "id": "nem2-feocromocitoma-antes-da-tireoidectomia:f002",
+      "question": "Qual tumor é geralmente priorizado se coexistir com carcinoma medular?",
+      "answer": "Feocromocitoma, com preparo e tratamento coordenados pela equipe especializada antes de operar a tireoide."
+    }
+  ],
+  "questions": [
+    {
+      "id": "nem2-feocromocitoma-antes-da-tireoidectomia:q001",
+      "stem": "Uma mulher com carcinoma medular da tireoide e variante germinativa patogênica em RET está programando tireoidectomia eletiva. Nunca teve crises de palpitações e sua pressão está normal na consulta. A família pergunta se pode dispensar investigação adrenal e prosseguir com a cirurgia na data prevista.\n\nQual é a orientação mais apropriada?",
+      "options": [
+        "A pressão normal basta para descartar feocromocitoma",
+        "Avaliar feocromocitoma antes da tireoidectomia e planejar a sequência com a equipe",
+        "Investigar só se surgirem crises hipertensivas no pós-operatório",
+        "Operar primeiro a tireoide em todo caso, mesmo se a investigação confirmar feocromocitoma"
+      ],
+      "answer": 1,
+      "explanation": "O reconhecimento pré-operatório de tumor secretor permite evitar risco perioperatório e definir uma sequência de manejo adequada com a equipe especializada.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Uma mulher com carcinoma medular da tireoide e variante germinativa patogênica em RET está programando tireoidectomia eletiva. Nunca teve crises de palpitações e sua pressão está normal na consulta. A família pergunta se pode dispensar investigação adrenal e prosseguir com a cirurgia na data prevista.\n\nQual é a orientação mais apropriada?",
+        "options": [
+          "A pressão normal basta para descartar feocromocitoma",
+          "Avaliar feocromocitoma antes da tireoidectomia e planejar a sequência com a equipe",
+          "Investigar só se surgirem crises hipertensivas no pós-operatório",
+          "Operar primeiro a tireoide em todo caso, mesmo se a investigação confirmar feocromocitoma"
+        ],
+        "answer": 1,
+        "why": [
+          "Feocromocitoma na NEM2 não é excluído por pressão ocasionalmente normal nem pela ausência de sintomas clássicos no momento da consulta.",
+          "O reconhecimento pré-operatório de tumor secretor permite evitar risco perioperatório e definir uma sequência de manejo adequada com a equipe especializada.",
+          "Adiar a pesquisa para depois da cirurgia perde a oportunidade de reduzir um risco relevante em quem já tem predisposição hereditária conhecida.",
+          "Quando ambos coexistem, o feocromocitoma geralmente exige preparo e tratamento antes da tireoidectomia, salvo decisão clínica individual cuidadosamente justificada pela equipe."
+        ],
+        "key": "Em NEM2, examine o risco adrenal antes de planejar a intervenção tireoidiana.",
+        "ref": "American Thyroid Association — diretriz de carcinoma medular da tireoide",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4490627/",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese própria com leitura textual dirigida do acervo e confronto com referências oficiais. Nenhum enunciado ou imagem do acervo foi importado.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "American Thyroid Association — diretriz de carcinoma medular da tireoide",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4490627/",
+        "scope": "Avaliação de NEM2, pesquisa de feocromocitoma antes de intervenções e priorização quando coexistem tumores."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Mapa mental — Neoplasias Endócrinas Múltiplas",
+        "url": "https://drive.google.com/file/d/16ibvUYiiGqtcCQkxmbYj93cdzGThjatm/view",
+        "scope": "Leitura dirigida da associação entre RET, carcinoma medular e feocromocitoma, diferenciando subtipos de NEM2. A sequência pré-operatória foi conferida na diretriz. Arquivo no grupo “27. Neoplasias Endócrinas Múltiplas” da coleção “Endocrinologia-extensivo”; não equivale à leitura integral da pasta.",
+        "driveFileId": "16ibvUYiiGqtcCQkxmbYj93cdzGThjatm",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}

@@ -1,0 +1,147 @@
+{
+  "schemaVersion": 1,
+  "id": "hipocalcemia-pos-tireoidectomia-monitorizacao",
+  "legacyIndex": null,
+  "area": "Cirurgia",
+  "specialty": "Pós-operatório",
+  "title": "Hipocalcemia após tireoidectomia: sintomas, cálcio e PTH",
+  "subtitle": "Reconheça o risco cedo e garanta seguimento após a alta",
+  "summary": [
+    [
+      "Reconheça sintomas e mantenha um diferencial no pós-operatório",
+      "Formigamento ao redor da boca, parestesias nos dedos e cãibras após tireoidectomia podem indicar hipocalcemia. Espasmos, arritmia, convulsão ou comprometimento respiratório são sinais de gravidade. Outras complicações cirúrgicas também precisam ser consideradas conforme a apresentação."
+    ],
+    [
+      "Avalie cálcio e contexto, usando PTH precoce conforme protocolo",
+      "Cálcio ionizado ou medida sérica interpretada adequadamente, medidas seriadas e PTH precoce podem orientar risco e seguimento. Considere magnésio quando pertinente. Um valor isolado, especialmente muito cedo, não substitui observar evolução e sintomas."
+    ],
+    [
+      "Planeje alta com orientação de retorno",
+      "Conforme risco e evolução, a equipe define monitorização e eventual reposição. Pessoas com sintomas importantes precisam de avaliação pronta. Se houver alta, explique sinais de alerta e confirme quem acompanhará cálcio e recuperação da função paratireoidiana."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Reconheça sintomas e mantenha um diferencial no pós-operatório",
+      "html": "<p>Formigamento ao redor da boca, parestesias nos dedos e cãibras após tireoidectomia podem indicar hipocalcemia. Espasmos, arritmia, convulsão ou comprometimento respiratório são sinais de gravidade. Outras complicações cirúrgicas também precisam ser consideradas conforme a apresentação.</p>"
+    },
+    {
+      "title": "Avalie cálcio e contexto, usando PTH precoce conforme protocolo",
+      "html": "<p>Cálcio ionizado ou medida sérica interpretada adequadamente, medidas seriadas e PTH precoce podem orientar risco e seguimento. Considere magnésio quando pertinente. Um valor isolado, especialmente muito cedo, não substitui observar evolução e sintomas.</p>"
+    },
+    {
+      "title": "Planeje alta com orientação de retorno",
+      "html": "<p>Conforme risco e evolução, a equipe define monitorização e eventual reposição. Pessoas com sintomas importantes precisam de avaliação pronta. Se houver alta, explique sinais de alerta e confirme quem acompanhará cálcio e recuperação da função paratireoidiana.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "American Thyroid Association — hipoparatireoidismo no pós-operatório de adultos",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29848235/"
+    },
+    {
+      "title": "Grupo internacional — recomendações para avaliação e manejo do hipoparatireoidismo",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36054621/"
+    },
+    {
+      "title": "Resumo Estratégico — Manejo dos Nódulos de Tireoide, Câncer de Tireoide e Tireoidectomia",
+      "url": "https://drive.google.com/file/d/10b3vQbGTmzCrDR9X5VnHis7AdHEo6HcM/view"
+    }
+  ],
+  "case": {
+    "title": "Parestesias novas depois de cirurgia",
+    "presentation": "No primeiro dia após tireoidectomia, pessoa que estava bem passa a ter parestesias periorais e cãibras.",
+    "question": "O que deve ser feito?",
+    "options": [
+      "Atribuir automaticamente ao estresse e liberar sem avaliação",
+      "Avaliar hipocalcemia e gravidade com exames apropriados e protocolo clínico",
+      "Confirmar hipoparatireoidismo permanente sem exames",
+      "Aguardar o fim de semana para medir cálcio apesar da progressão"
+    ],
+    "answer": 1,
+    "explanation": "Sintomas novos após a cirurgia devem motivar avaliação de cálcio e outras causas, com urgência conforme o quadro.",
+    "reference": {
+      "title": "American Thyroid Association — hipoparatireoidismo no pós-operatório de adultos",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29848235/"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "hipocalcemia-pos-tireoidectomia-monitorizacao:f001",
+      "question": "PTH pós-operatório precoce pode ajudar a prever risco?",
+      "answer": "Sim. O valor complementa cálcio e sintomas no planejamento conforme protocolo."
+    },
+    {
+      "id": "hipocalcemia-pos-tireoidectomia-monitorizacao:f002",
+      "question": "Hipocalcemia logo após a cirurgia confirma forma permanente?",
+      "answer": "Não. É preciso observar evolução e recuperação, sem extrapolar a partir de um resultado agudo."
+    }
+  ],
+  "questions": [
+    {
+      "id": "hipocalcemia-pos-tireoidectomia-monitorizacao:q001",
+      "stem": "Uma paciente no primeiro dia após tireoidectomia relata formigamento perioral e nas mãos, além de cãibras novas. O primeiro cálcio colhido logo depois da cirurgia não estava reduzido. A equipe discute se basta confiar nesse resultado inicial e manter alta sem nova avaliação clínica ou laboratorial.\n\nQual é a melhor conduta?",
+      "options": [
+        "Confirmar alta porque o primeiro cálcio foi normal",
+        "Reexaminar sintomas, verificar cálcio atual e usar PTH e outras medidas conforme protocolo",
+        "Concluir que se trata de hipoparatireoidismo permanente pelo padrão dos sintomas",
+        "Aguardar apenas o retorno ambulatorial, mesmo se ocorrerem espasmos"
+      ],
+      "answer": 1,
+      "explanation": "Sintomas compatíveis justificam verificar alteração atual, estimar gravidade e integrar cálcio, PTH e evolução ao plano clínico e à decisão de alta.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Uma paciente no primeiro dia após tireoidectomia relata formigamento perioral e nas mãos, além de cãibras novas. O primeiro cálcio colhido logo depois da cirurgia não estava reduzido. A equipe discute se basta confiar nesse resultado inicial e manter alta sem nova avaliação clínica ou laboratorial.\n\nQual é a melhor conduta?",
+        "options": [
+          "Confirmar alta porque o primeiro cálcio foi normal",
+          "Reexaminar sintomas, verificar cálcio atual e usar PTH e outras medidas conforme protocolo",
+          "Concluir que se trata de hipoparatireoidismo permanente pelo padrão dos sintomas",
+          "Aguardar apenas o retorno ambulatorial, mesmo se ocorrerem espasmos"
+        ],
+        "answer": 1,
+        "why": [
+          "Uma medida isolada muito precoce não garante que níveis posteriores se mantiveram normais e não explica sintomas novos após uma cirurgia de risco.",
+          "Sintomas compatíveis justificam verificar alteração atual, estimar gravidade e integrar cálcio, PTH e evolução ao plano clínico e à decisão de alta.",
+          "A permanência não pode ser definida nessa fase. É necessário confirmar a causa e observar evolução com a equipe especializada ao longo do acompanhamento.",
+          "Piora, espasmos e sinais respiratórios merecem avaliação imediata; esperar uma consulta de rotina pode atrasar o reconhecimento de complicação importante pós-operatória."
+        ],
+        "key": "Sintomas novos pedem reavaliação, mesmo se o primeiro cálcio foi tranquilizador.",
+        "ref": "American Thyroid Association — hipoparatireoidismo no pós-operatório de adultos",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/29848235/",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese própria com leitura textual dirigida do acervo e confronto com referências oficiais. Nenhum enunciado ou imagem do acervo foi importado.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "American Thyroid Association — hipoparatireoidismo no pós-operatório de adultos",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/29848235/",
+        "scope": "Reconhecimento pós-tireoidectomia, PTH precoce e monitorização de cálcio e sintomas."
+      },
+      {
+        "title": "Grupo internacional — recomendações para avaliação e manejo do hipoparatireoidismo",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/36054621/",
+        "scope": "Definições, interpretação no pós-operatório e seguimento de hipoparatireoidismo."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Resumo Estratégico — Manejo dos Nódulos de Tireoide, Câncer de Tireoide e Tireoidectomia",
+        "url": "https://drive.google.com/file/d/10b3vQbGTmzCrDR9X5VnHis7AdHEo6HcM/view",
+        "scope": "Leitura dirigida do trecho sobre complicações relacionadas às paratireoides e sintomas de hipocalcemia. Monitorização e orientações seguem as diretrizes externas. Arquivo no grupo “6 - Cirurgia de Cabeça e Pescoço - Manejo dos Nódulos de Tireoide, Câncer de Tireoide e Tireoidectomia” da coleção “Otorrinolaringologia e Cirurgia de Cabeça e Pescoço 👂”; não equivale à leitura integral da pasta.",
+        "driveFileId": "10b3vQbGTmzCrDR9X5VnHis7AdHEo6HcM",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}

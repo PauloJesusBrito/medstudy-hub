@@ -1,0 +1,138 @@
+{
+  "schemaVersion": 1,
+  "id": "hipertensao-pulmonar-suspeita-eco-e-confirmacao",
+  "legacyIndex": null,
+  "area": "Clínica Médica",
+  "specialty": "Pneumologia",
+  "title": "Hipertensão pulmonar: da suspeita à confirmação hemodinâmica",
+  "subtitle": "O ecocardiograma estima probabilidade; o cateterismo direito responde outra pergunta",
+  "summary": [
+    [
+      "Suspeite diante de sintomas progressivos e contexto compatível",
+      "Dispneia aos esforços, redução de tolerância, síncope ou sinais de repercussão direita podem levantar a hipótese. Várias doenças cardíacas e pulmonares causam sintomas parecidos; medo de perder um diagnóstico não justifica classificar toda dispneia como hipertensão pulmonar."
+    ],
+    [
+      "Ecocardiograma orienta a investigação, não confirma sozinho",
+      "O ecocardiograma estima a probabilidade de hipertensão pulmonar a partir de sinais combinados. Se a suspeita é relevante, a equipe avalia causas associadas e necessidade de encaminhar para confirmação por cateterismo direito, que fornece pressões e outros parâmetros necessários a uma classificação apropriada."
+    ],
+    [
+      "Não trate toda hipertensão pulmonar como hipertensão arterial pulmonar",
+      "Hipertensão da circulação pulmonar reúne mecanismos diversos. Diferenciar doença de coração esquerdo, doença pulmonar, tromboembolia crônica e outras causas tem implicações terapêuticas. Não inicie terapia específica de hipertensão arterial pulmonar apenas pela estimativa do eco."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Suspeite diante de sintomas progressivos e contexto compatível",
+      "html": "<p>Dispneia aos esforços, redução de tolerância, síncope ou sinais de repercussão direita podem levantar a hipótese. Várias doenças cardíacas e pulmonares causam sintomas parecidos; medo de perder um diagnóstico não justifica classificar toda dispneia como hipertensão pulmonar.</p>"
+    },
+    {
+      "title": "Ecocardiograma orienta a investigação, não confirma sozinho",
+      "html": "<p>O ecocardiograma estima a probabilidade de hipertensão pulmonar a partir de sinais combinados. Se a suspeita é relevante, a equipe avalia causas associadas e necessidade de encaminhar para confirmação por cateterismo direito, que fornece pressões e outros parâmetros necessários a uma classificação apropriada.</p>"
+    },
+    {
+      "title": "Não trate toda hipertensão pulmonar como hipertensão arterial pulmonar",
+      "html": "<p>Hipertensão da circulação pulmonar reúne mecanismos diversos. Diferenciar doença de coração esquerdo, doença pulmonar, tromboembolia crônica e outras causas tem implicações terapêuticas. Não inicie terapia específica de hipertensão arterial pulmonar apenas pela estimativa do eco.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "ESC/ERS — diretriz de diagnóstico e tratamento da hipertensão pulmonar",
+      "url": "https://academic.oup.com/eurheartj/article/43/38/3618/6673929"
+    },
+    {
+      "title": "Mapa mental — Hipertensão Pulmonar",
+      "url": "https://drive.google.com/file/d/1fzTUA8JMax-xv76ifu8SWJEs1G584Vdy/view"
+    }
+  ],
+  "case": {
+    "title": "Probabilidade elevada ao eco",
+    "presentation": "Pessoa com dispneia tem exame ecocardiográfico de alta probabilidade para hipertensão pulmonar.",
+    "question": "Qual interpretação é correta?",
+    "options": [
+      "Confirmar o grupo de hipertensão arterial pulmonar só pelo eco",
+      "Encaminhar para esclarecer etiologia e confirmar hemodinâmica quando indicada",
+      "Prescrever tratamento específico sem avaliar outras causas",
+      "Descartar a hipótese se a saturação estiver normal no repouso"
+    ],
+    "answer": 1,
+    "explanation": "Probabilidade elevada orienta investigação, mas a confirmação hemodinâmica e a classificação etiológica são etapas distintas.",
+    "reference": {
+      "title": "ESC/ERS — diretriz de diagnóstico e tratamento da hipertensão pulmonar",
+      "url": "https://academic.oup.com/eurheartj/article/43/38/3618/6673929"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "hipertensao-pulmonar-suspeita-eco-e-confirmacao:f001",
+      "question": "Ecocardiograma e cateterismo direito são equivalentes para confirmar o diagnóstico?",
+      "answer": "Não. O eco estima probabilidade, enquanto a confirmação se apoia em hemodinâmica invasiva quando indicada."
+    },
+    {
+      "id": "hipertensao-pulmonar-suspeita-eco-e-confirmacao:f002",
+      "question": "Toda hipertensão pulmonar pertence ao grupo de hipertensão arterial pulmonar?",
+      "answer": "Não. Doenças do coração esquerdo, pulmonares e tromboembólicas, entre outras, também podem apresentar pressão pulmonar aumentada."
+    }
+  ],
+  "questions": [
+    {
+      "id": "hipertensao-pulmonar-suspeita-eco-e-confirmacao:q001",
+      "stem": "Uma mulher de 58 anos apresenta dispneia progressiva e redução da tolerância ao esforço. O ecocardiograma mostra alterações que sugerem alta probabilidade de hipertensão pulmonar. Ainda não foi definida etiologia, e a família pergunta se a estimativa ecocardiográfica permite iniciar tratamento específico para hipertensão arterial pulmonar.\n\nQual é a resposta mais apropriada?",
+      "options": [
+        "Iniciar terapia específica somente pela pressão estimada no ecocardiograma",
+        "Organizar avaliação especializada de causa e confirmação hemodinâmica conforme indicação",
+        "Afastar a hipótese se a saturação em repouso estiver preservada",
+        "Concluir que toda hipertensão pulmonar resulta de uma única etiologia"
+      ],
+      "answer": 1,
+      "explanation": "A hipótese merece avaliação dirigida e, quando indicada, confirmação por cateterismo direito para caracterização hemodinâmica antes de decisões terapêuticas de maior consequência.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Uma mulher de 58 anos apresenta dispneia progressiva e redução da tolerância ao esforço. O ecocardiograma mostra alterações que sugerem alta probabilidade de hipertensão pulmonar. Ainda não foi definida etiologia, e a família pergunta se a estimativa ecocardiográfica permite iniciar tratamento específico para hipertensão arterial pulmonar.\n\nQual é a resposta mais apropriada?",
+        "options": [
+          "Iniciar terapia específica somente pela pressão estimada no ecocardiograma",
+          "Organizar avaliação especializada de causa e confirmação hemodinâmica conforme indicação",
+          "Afastar a hipótese se a saturação em repouso estiver preservada",
+          "Concluir que toda hipertensão pulmonar resulta de uma única etiologia"
+        ],
+        "answer": 1,
+        "why": [
+          "O ecocardiograma estima probabilidade e não substitui a investigação de mecanismos diferentes, que podem exigir tratamentos distintos e até contraindicar uma terapia específica.",
+          "A hipótese merece avaliação dirigida e, quando indicada, confirmação por cateterismo direito para caracterização hemodinâmica antes de decisões terapêuticas de maior consequência.",
+          "Saturação preservada em repouso não exclui hipertensão pulmonar e deve ser interpretada junto com sintomas, exame e demais resultados já disponíveis.",
+          "Diversas doenças podem elevar as pressões pulmonares, e a classificação etiológica ajuda a distinguir quem se beneficia de cada abordagem de tratamento."
+        ],
+        "key": "O eco levanta probabilidade; confirmação e etiologia orientam a conduta.",
+        "ref": "ESC/ERS — diretriz de diagnóstico e tratamento da hipertensão pulmonar",
+        "url": "https://academic.oup.com/eurheartj/article/43/38/3618/6673929",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese própria com leitura textual dirigida do acervo e confronto com referências oficiais. Nenhum enunciado ou imagem do acervo foi importado.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "ESC/ERS — diretriz de diagnóstico e tratamento da hipertensão pulmonar",
+        "url": "https://academic.oup.com/eurheartj/article/43/38/3618/6673929",
+        "scope": "Rastreamento de suspeita, probabilidade ecocardiográfica, encaminhamento e confirmação hemodinâmica."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Mapa mental — Hipertensão Pulmonar",
+        "url": "https://drive.google.com/file/d/1fzTUA8JMax-xv76ifu8SWJEs1G584Vdy/view",
+        "scope": "Leitura factual dirigida dos trechos que distinguem rastreamento ecocardiográfico de confirmação hemodinâmica. Síntese original com critérios conferidos na diretriz. Arquivo no grupo “7 Miscelânea” da coleção “Pneumologia 🫁”; não equivale à leitura integral da pasta.",
+        "driveFileId": "1fzTUA8JMax-xv76ifu8SWJEs1G584Vdy",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}
