@@ -1,0 +1,138 @@
+{
+  "schemaVersion": 1,
+  "id": "neoplasia-endocrina-multipla-tipo-1-suspeita",
+  "legacyIndex": null,
+  "area": "Clínica Médica",
+  "specialty": "Endocrinologia",
+  "title": "Neoplasia endócrina múltipla tipo 1: quando suspeitar",
+  "subtitle": "Combinação de tumores, história familiar e avaliação genética especializada",
+  "summary": [
+    [
+      "Considere o conjunto, não apenas um achado isolado",
+      "A NEM1 pode reunir hiperparatireoidismo primário, tumores neuroendócrinos duodenopancreáticos e adenomas hipofisários. A combinação de manifestações em uma pessoa ou família merece atenção. Um tumor isolado e comum não confirma a síndrome."
+    ],
+    [
+      "Reúna idades, tipos de acometimento e informações da família",
+      "Hiperparatireoidismo jovem, multiglandular ou recorrente e mais de um tumor endócrino são pistas que ajudam a selecionar avaliação. Confirme a natureza das lesões prévias e procure história familiar concreta; ausência de história conhecida não elimina a possibilidade."
+    ],
+    [
+      "Organize a investigação e o acompanhamento em equipe",
+      "A avaliação endocrinológica e o aconselhamento genético ajudam a decidir sobre teste germinativo, interpretação dos resultados e acompanhamento de familiares quando indicado. O plano de vigilância depende da confirmação, das manifestações e dos riscos individuais."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Considere o conjunto, não apenas um achado isolado",
+      "html": "<p>A NEM1 pode reunir hiperparatireoidismo primário, tumores neuroendócrinos duodenopancreáticos e adenomas hipofisários. A combinação de manifestações em uma pessoa ou família merece atenção. Um tumor isolado e comum não confirma a síndrome.</p>"
+    },
+    {
+      "title": "Reúna idades, tipos de acometimento e informações da família",
+      "html": "<p>Hiperparatireoidismo jovem, multiglandular ou recorrente e mais de um tumor endócrino são pistas que ajudam a selecionar avaliação. Confirme a natureza das lesões prévias e procure história familiar concreta; ausência de história conhecida não elimina a possibilidade.</p>"
+    },
+    {
+      "title": "Organize a investigação e o acompanhamento em equipe",
+      "html": "<p>A avaliação endocrinológica e o aconselhamento genético ajudam a decidir sobre teste germinativo, interpretação dos resultados e acompanhamento de familiares quando indicado. O plano de vigilância depende da confirmação, das manifestações e dos riscos individuais.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "AACE — consenso sobre neoplasia endócrina múltipla tipo 1 de 2025",
+      "url": "https://pro.aace.com/clinical-guidance/2025-consensus-statement-management-multiple-endocrine-neoplasia-type-1"
+    },
+    {
+      "title": "Resumo Estratégico — Neoplasias Endócrinas Múltiplas",
+      "url": "https://drive.google.com/file/d/1KAGlUuJvxAE291ycin5u0_S7yoY25Ddp/view"
+    }
+  ],
+  "case": {
+    "title": "Dois tipos de tumores endócrinos em adulto jovem",
+    "presentation": "Pessoa de 28 anos tem hiperparatireoidismo primário multiglandular e tumor neuroendócrino pancreático confirmado.",
+    "question": "Qual hipótese muda o plano de investigação?",
+    "options": [
+      "Nenhuma; os achados devem ser avaliados sem relação",
+      "NEM1, com encaminhamento para avaliação endocrinológica e genética",
+      "NEM2 confirmada pelo tumor de pâncreas",
+      "Doença familiar excluída porque ninguém informou diagnóstico"
+    ],
+    "answer": 1,
+    "explanation": "O conjunto de lesões cardinais em pessoa jovem sustenta investigar NEM1 e discutir orientação familiar.",
+    "reference": {
+      "title": "AACE — consenso sobre neoplasia endócrina múltipla tipo 1 de 2025",
+      "url": "https://pro.aace.com/clinical-guidance/2025-consensus-statement-management-multiple-endocrine-neoplasia-type-1"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "neoplasia-endocrina-multipla-tipo-1-suspeita:f001",
+      "question": "Quais grupos de tumores são mais característicos da NEM1?",
+      "answer": "Paratireoides, tumores neuroendócrinos duodenopancreáticos e adenomas hipofisários."
+    },
+    {
+      "id": "neoplasia-endocrina-multipla-tipo-1-suspeita:f002",
+      "question": "História familiar negativa exclui a síndrome?",
+      "answer": "Não. A história pode ser incompleta e não substitui avaliação quando há combinação de achados sugestivos."
+    }
+  ],
+  "questions": [
+    {
+      "id": "neoplasia-endocrina-multipla-tipo-1-suspeita:q001",
+      "stem": "Uma mulher de 31 anos tem hiperparatireoidismo primário comprovado, com acometimento de mais de uma glândula. Na investigação de outro sintoma, foi confirmado um tumor neuroendócrino pancreático. Ela desconhece diagnósticos semelhantes na família. A equipe questiona se deve considerar uma síndrome hereditária que unifique os achados.\n\nQual encaminhamento é mais apropriado?",
+      "options": [
+        "Não investigar, porque falta história familiar positiva",
+        "Considerar NEM1 e coordenar avaliação endocrinológica e aconselhamento genético",
+        "Confirmar NEM2 com base somente no acometimento pancreático",
+        "Tratar cada achado isoladamente e só reavaliar se surgir tumor de hipófise"
+      ],
+      "answer": 1,
+      "explanation": "A combinação justifica investigação de NEM1, revisão dos diagnósticos e discussão de teste e seguimento individualizados com as equipes especializadas.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Uma mulher de 31 anos tem hiperparatireoidismo primário comprovado, com acometimento de mais de uma glândula. Na investigação de outro sintoma, foi confirmado um tumor neuroendócrino pancreático. Ela desconhece diagnósticos semelhantes na família. A equipe questiona se deve considerar uma síndrome hereditária que unifique os achados.\n\nQual encaminhamento é mais apropriado?",
+        "options": [
+          "Não investigar, porque falta história familiar positiva",
+          "Considerar NEM1 e coordenar avaliação endocrinológica e aconselhamento genético",
+          "Confirmar NEM2 com base somente no acometimento pancreático",
+          "Tratar cada achado isoladamente e só reavaliar se surgir tumor de hipófise"
+        ],
+        "answer": 1,
+        "why": [
+          "A ausência de familiares diagnosticados não exclui uma predisposição hereditária quando a manifestação pessoal reúne dois grupos de tumores característicos.",
+          "A combinação justifica investigação de NEM1, revisão dos diagnósticos e discussão de teste e seguimento individualizados com as equipes especializadas.",
+          "Um tumor neuroendócrino pancreático não confirma NEM2; a distribuição dos tumores e os testes apropriados devem orientar o diagnóstico sindrômico.",
+          "Não é necessário aguardar que todas as manifestações cardinais ocorram para reconhecer um padrão sugestivo e iniciar investigação especializada."
+        ],
+        "key": "A associação de manifestações endócrinas pode mudar a avaliação da pessoa e da família.",
+        "ref": "AACE — consenso sobre neoplasia endócrina múltipla tipo 1 de 2025",
+        "url": "https://pro.aace.com/clinical-guidance/2025-consensus-statement-management-multiple-endocrine-neoplasia-type-1",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese própria com leitura textual dirigida do acervo e confronto com referências oficiais. Nenhum enunciado ou imagem do acervo foi importado.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "AACE — consenso sobre neoplasia endócrina múltipla tipo 1 de 2025",
+        "url": "https://pro.aace.com/clinical-guidance/2025-consensus-statement-management-multiple-endocrine-neoplasia-type-1",
+        "scope": "Manifestações cardinais, indicação de avaliação genética e planejamento de vigilância."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Resumo Estratégico — Neoplasias Endócrinas Múltiplas",
+        "url": "https://drive.google.com/file/d/1KAGlUuJvxAE291ycin5u0_S7yoY25Ddp/view",
+        "scope": "Leitura dirigida dos trechos sobre NEM1 e associação entre paratireoide, tumores neuroendócrinos duodenopancreáticos e hipófise. Sem copiar tabelas ou questões. Arquivo no grupo “27. Neoplasias Endócrinas Múltiplas” da coleção “Endocrinologia-extensivo”; não equivale à leitura integral da pasta.",
+        "driveFileId": "1KAGlUuJvxAE291ycin5u0_S7yoY25Ddp",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}

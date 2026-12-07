@@ -1,0 +1,138 @@
+{
+  "schemaVersion": 1,
+  "id": "acolhimento-e-nome-social-na-aps",
+  "legacyIndex": null,
+  "area": "Medicina Preventiva e APS",
+  "specialty": "Equidade no SUS",
+  "title": "Nome social e segurança clínica na APS",
+  "subtitle": "Como acolher pessoas trans e preservar informações relevantes sem exposição desnecessária",
+  "summary": [
+    [
+      "Pergunte em particular como a pessoa quer ser chamada",
+      "Use o nome social e o pronome indicados. Evite perguntar em voz alta, diante de outras pessoas, sobre nome civil ou assuntos que não são necessários naquele momento. Se houver divergência no registro, organize a correção pelo fluxo da unidade sem criar exposição."
+    ],
+    [
+      "Separe identificação administrativa de necessidade clínica",
+      "O cuidado é individualizado: quando informações de história, anatomia relevante, medicamentos ou cirurgias forem necessárias para uma decisão, explique o motivo e pergunte em ambiente privado. Não faça inferências clínicas apenas pelo nome, pela aparência ou pelo campo de cadastro."
+    ],
+    [
+      "Registre com finalidade clara e mantenha continuidade",
+      "Use os campos apropriados do prontuário e compartilhe com a equipe apenas as informações necessárias ao cuidado. A APS pode acompanhar necessidades gerais de saúde e coordenar eventual encaminhamento, sem transformar acolhimento básico em uma exigência de atendimento especializado prévio."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Pergunte em particular como a pessoa quer ser chamada",
+      "html": "<p>Use o nome social e o pronome indicados. Evite perguntar em voz alta, diante de outras pessoas, sobre nome civil ou assuntos que não são necessários naquele momento. Se houver divergência no registro, organize a correção pelo fluxo da unidade sem criar exposição.</p>"
+    },
+    {
+      "title": "Separe identificação administrativa de necessidade clínica",
+      "html": "<p>O cuidado é individualizado: quando informações de história, anatomia relevante, medicamentos ou cirurgias forem necessárias para uma decisão, explique o motivo e pergunte em ambiente privado. Não faça inferências clínicas apenas pelo nome, pela aparência ou pelo campo de cadastro.</p>"
+    },
+    {
+      "title": "Registre com finalidade clara e mantenha continuidade",
+      "html": "<p>Use os campos apropriados do prontuário e compartilhe com a equipe apenas as informações necessárias ao cuidado. A APS pode acompanhar necessidades gerais de saúde e coordenar eventual encaminhamento, sem transformar acolhimento básico em uma exigência de atendimento especializado prévio.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "Ministério da Saúde — Nota Técnica nº 10/2026, nome social e segurança clínica",
+      "url": "https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/notas-tecnicas/2026/nota-tecnica-no-10-2026-cgaeq-desf-saps-ms.pdf/view"
+    },
+    {
+      "title": "Resumo Estratégico — Incongruência de Gênero",
+      "url": "https://drive.google.com/file/d/1_GP6rGipx66hH51LIKigmebEjy7glpps/view"
+    }
+  ],
+  "case": {
+    "title": "Divergência de nomes no sistema da unidade",
+    "presentation": "Pessoa adulta informa na recepção que usa outro nome. O cadastro exibe o nome civil, e outras pessoas podem ouvir a chamada.",
+    "question": "Como proceder?",
+    "options": [
+      "Chamar publicamente pelos dois nomes para confirmar",
+      "Usar o nome indicado e tratar eventual divergência de registro com privacidade",
+      "Exigir avaliação de especialista antes de usar o nome social",
+      "Ignorar a informação até uma nova consulta"
+    ],
+    "answer": 1,
+    "explanation": "A comunicação respeitosa e o trato reservado de divergências reduzem exposição sem comprometer a identificação segura.",
+    "reference": {
+      "title": "Ministério da Saúde — Nota Técnica nº 10/2026, nome social e segurança clínica",
+      "url": "https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/notas-tecnicas/2026/nota-tecnica-no-10-2026-cgaeq-desf-saps-ms.pdf/view"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "acolhimento-e-nome-social-na-aps:f001",
+      "question": "Quando informações anatômicas devem ser solicitadas?",
+      "answer": "Quando forem pertinentes à decisão clínica, em ambiente privado e com explicação do motivo."
+    },
+    {
+      "id": "acolhimento-e-nome-social-na-aps:f002",
+      "question": "É preciso esperar atendimento especializado para acolher a pessoa na UBS?",
+      "answer": "Não. A APS pode acolher e coordenar o cuidado desde o primeiro contato."
+    }
+  ],
+  "questions": [
+    {
+      "id": "acolhimento-e-nome-social-na-aps:q001",
+      "stem": "Em uma UBS, uma pessoa adulta solicita que a equipe utilize seu nome social durante o atendimento. O cadastro inicial mostra outro nome, e a recepção está cheia. A equipe precisa confirmar que o registro pertence à pessoa sem expor dados pessoais aos demais usuários.\n\nQual abordagem concilia respeito e segurança clínica?",
+      "options": [
+        "Chamar a pessoa publicamente pelo nome civil e perguntar se deseja retificá-lo",
+        "Usar o nome indicado para a comunicação e resolver a conferência de identidade em particular, conforme o fluxo da UBS",
+        "Dispensar toda confirmação de identidade em qualquer etapa",
+        "Condicionar o uso do nome social a um laudo especializado"
+      ],
+      "answer": 1,
+      "explanation": "A abordagem separa o nome utilizado no atendimento da conferência reservada de dados, preservando tanto a segurança clínica quanto a privacidade.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Em uma UBS, uma pessoa adulta solicita que a equipe utilize seu nome social durante o atendimento. O cadastro inicial mostra outro nome, e a recepção está cheia. A equipe precisa confirmar que o registro pertence à pessoa sem expor dados pessoais aos demais usuários.\n\nQual abordagem concilia respeito e segurança clínica?",
+        "options": [
+          "Chamar a pessoa publicamente pelo nome civil e perguntar se deseja retificá-lo",
+          "Usar o nome indicado para a comunicação e resolver a conferência de identidade em particular, conforme o fluxo da UBS",
+          "Dispensar toda confirmação de identidade em qualquer etapa",
+          "Condicionar o uso do nome social a um laudo especializado"
+        ],
+        "answer": 1,
+        "why": [
+          "A confirmação de identidade é importante, mas pode ser feita em ambiente reservado sem expor o nome civil na chamada pública.",
+          "A abordagem separa o nome utilizado no atendimento da conferência reservada de dados, preservando tanto a segurança clínica quanto a privacidade.",
+          "O uso de nome social não elimina a necessidade de identificação segura, especialmente em procedimentos, coleta de amostras ou administração de medicamentos.",
+          "O acolhimento respeitoso não precisa aguardar avaliação especializada, e a equipe pode adaptar a comunicação e a rotina administrativa imediatamente."
+        ],
+        "key": "Respeite como a pessoa quer ser chamada e confirme dados sensíveis com privacidade.",
+        "ref": "Ministério da Saúde — Nota Técnica nº 10/2026, nome social e segurança clínica",
+        "url": "https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/notas-tecnicas/2026/nota-tecnica-no-10-2026-cgaeq-desf-saps-ms.pdf/view",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese própria com leitura textual dirigida do acervo e confronto com referências oficiais. Nenhum enunciado ou imagem do acervo foi importado.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "Ministério da Saúde — Nota Técnica nº 10/2026, nome social e segurança clínica",
+        "url": "https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/notas-tecnicas/2026/nota-tecnica-no-10-2026-cgaeq-desf-saps-ms.pdf/view",
+        "scope": "Uso de nome social, comunicação respeitosa, identificação e informações clínicas necessárias no SUS."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Resumo Estratégico — Incongruência de Gênero",
+        "url": "https://drive.google.com/file/d/1_GP6rGipx66hH51LIKigmebEjy7glpps/view",
+        "scope": "Leitura dos trechos sobre acolhimento na atenção básica, nome social e coordenação do cuidado. A orientação operacional foi atualizada pela nota técnica federal de 2026. Arquivo no grupo “29. Incongruência de Gênero” da coleção “Endocrinologia-extensivo”; não equivale à leitura integral da pasta.",
+        "driveFileId": "1_GP6rGipx66hH51LIKigmebEjy7glpps",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}

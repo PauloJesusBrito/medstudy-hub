@@ -1,0 +1,138 @@
+{
+  "schemaVersion": 1,
+  "id": "disturbio-mineral-osseo-drc-avaliacao",
+  "legacyIndex": null,
+  "area": "Clínica Médica",
+  "specialty": "Nefrologia",
+  "title": "Distúrbio mineral e ósseo da DRC: interpretar cálcio, fósforo e PTH",
+  "subtitle": "Tendências laboratoriais e causas modificáveis antes de tratar um valor isolado",
+  "summary": [
+    [
+      "Pense em uma alteração sistêmica, não só em densidade óssea",
+      "A DRC pode alterar regulação do cálcio, fósforo e paratormônio (PTH), além do metabolismo ósseo. Estágio renal, progressão e resultados anteriores ajudam a escolher a frequência de monitorização. Fenótipos variam entre quem está ou não em diálise."
+    ],
+    [
+      "Interprete tendências em conjunto",
+      "Na DRC, avaliar cálcio, fósforo e PTH juntos é mais informativo que reagir automaticamente a um resultado. Em pessoas sem diálise, não existe um alvo único de PTH bem estabelecido para todos os estágios. Se o PTH aumenta progressivamente ou está persistentemente elevado, avalie fatores modificáveis como hiperfosfatemia, hipocalcemia, ingestão de fosfato e deficiência de vitamina D."
+    ],
+    [
+      "Diferencie avaliação de indicação de tratamento",
+      "Os achados precisam ser interpretados com sintomas, estágio e contexto. Não se deve iniciar calcitriol de rotina em todo adulto sem diálise que tem PTH alto; a diretriz reserva essa discussão para contextos selecionados, como hiperparatireoidismo grave e progressivo. Alterações importantes merecem avaliação nefrológica."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Pense em uma alteração sistêmica, não só em densidade óssea",
+      "html": "<p>A DRC pode alterar regulação do cálcio, fósforo e paratormônio (PTH), além do metabolismo ósseo. Estágio renal, progressão e resultados anteriores ajudam a escolher a frequência de monitorização. Fenótipos variam entre quem está ou não em diálise.</p>"
+    },
+    {
+      "title": "Interprete tendências em conjunto",
+      "html": "<p>Na DRC, avaliar cálcio, fósforo e PTH juntos é mais informativo que reagir automaticamente a um resultado. Em pessoas sem diálise, não existe um alvo único de PTH bem estabelecido para todos os estágios. Se o PTH aumenta progressivamente ou está persistentemente elevado, avalie fatores modificáveis como hiperfosfatemia, hipocalcemia, ingestão de fosfato e deficiência de vitamina D.</p>"
+    },
+    {
+      "title": "Diferencie avaliação de indicação de tratamento",
+      "html": "<p>Os achados precisam ser interpretados com sintomas, estágio e contexto. Não se deve iniciar calcitriol de rotina em todo adulto sem diálise que tem PTH alto; a diretriz reserva essa discussão para contextos selecionados, como hiperparatireoidismo grave e progressivo. Alterações importantes merecem avaliação nefrológica.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "KDIGO — atualização sobre distúrbio mineral e ósseo da DRC",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6340919/"
+    },
+    {
+      "title": "Resumo Estratégico — Doença Renal Crônica, Parte II",
+      "url": "https://drive.google.com/file/d/1vqJkciFHT1lUb_Wcv_auTy_iQhrX8Gfu/view"
+    }
+  ],
+  "case": {
+    "title": "PTH discretamente elevado em um único exame",
+    "presentation": "Adulto com DRC sem diálise apresenta primeira dosagem de PTH acima da faixa de referência, sem cálcio e fósforo recentes.",
+    "question": "Que conduta vem antes de uma terapia específica?",
+    "options": [
+      "Rever tendências e avaliar cálcio, fósforo e fatores reversíveis",
+      "Iniciar calcitriol obrigatório na primeira alteração",
+      "Interpretar como hiperparatireoidismo primário sem outras medidas",
+      "Afastar relação com a DRC pelo valor isolado"
+    ],
+    "answer": 0,
+    "explanation": "A avaliação precisa considerar o conjunto e o estágio da DRC antes de indicar tratamento específico.",
+    "reference": {
+      "title": "KDIGO — atualização sobre distúrbio mineral e ósseo da DRC",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6340919/"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "disturbio-mineral-osseo-drc-avaliacao:f001",
+      "question": "Há um alvo único bem estabelecido de PTH para todos os adultos com DRC sem diálise?",
+      "answer": "Não. A trajetória e as outras alterações do metabolismo mineral orientam a avaliação."
+    },
+    {
+      "id": "disturbio-mineral-osseo-drc-avaliacao:f002",
+      "question": "Que resultados devem ser analisados em conjunto?",
+      "answer": "Cálcio, fósforo e PTH, integrados ao estágio e à evolução da DRC."
+    }
+  ],
+  "questions": [
+    {
+      "id": "disturbio-mineral-osseo-drc-avaliacao:q001",
+      "stem": "Um homem com DRC estágio G4, sem diálise, apresenta PTH em elevação nas últimas três consultas. O fósforo também aumentou e a equipe ainda não reviu ingestão de fosfato, cálcio nem vitamina D. Não houve decisão sobre tratamento específico do hiperparatireoidismo.\n\nQual é a melhor abordagem inicial?",
+      "options": [
+        "Interpretar PTH isoladamente e iniciar calcitriol em todos os casos",
+        "Avaliar cálcio, fósforo e PTH em conjunto e investigar fatores modificáveis antes de definir tratamento",
+        "Diagnosticar hiperparatireoidismo primário apenas pela elevação do PTH",
+        "Ignorar o PTH até iniciar diálise, independentemente da evolução"
+      ],
+      "answer": 1,
+      "explanation": "A tendência de subida justifica identificar fatores modificáveis e integrar resultados antes de decidir se é necessária intervenção adicional ou referência especializada.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Um homem com DRC estágio G4, sem diálise, apresenta PTH em elevação nas últimas três consultas. O fósforo também aumentou e a equipe ainda não reviu ingestão de fosfato, cálcio nem vitamina D. Não houve decisão sobre tratamento específico do hiperparatireoidismo.\n\nQual é a melhor abordagem inicial?",
+        "options": [
+          "Interpretar PTH isoladamente e iniciar calcitriol em todos os casos",
+          "Avaliar cálcio, fósforo e PTH em conjunto e investigar fatores modificáveis antes de definir tratamento",
+          "Diagnosticar hiperparatireoidismo primário apenas pela elevação do PTH",
+          "Ignorar o PTH até iniciar diálise, independentemente da evolução"
+        ],
+        "answer": 1,
+        "why": [
+          "Na DRC sem diálise, a elevação não implica uso universal de calcitriol e pede avaliação das alterações associadas e do estágio.",
+          "A tendência de subida justifica identificar fatores modificáveis e integrar resultados antes de decidir se é necessária intervenção adicional ou referência especializada.",
+          "PTH elevado na DRC não estabelece causa primária. O padrão mineral, exames complementares e o contexto clínico são essenciais para o diferencial.",
+          "A monitorização faz sentido antes da diálise; mudanças persistentes ou progressivas podem orientar investigação e medidas de cuidado ainda no tratamento conservador."
+        ],
+        "key": "Cuide da trajetória laboratorial e dos fatores reversíveis, não de um PTH isolado.",
+        "ref": "KDIGO — atualização sobre distúrbio mineral e ósseo da DRC",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6340919/",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese própria com leitura textual dirigida do acervo e confronto com referências oficiais. Nenhum enunciado ou imagem do acervo foi importado.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "KDIGO — atualização sobre distúrbio mineral e ósseo da DRC",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6340919/",
+        "scope": "Monitorização por estágio, interpretação conjunta e investigação de fatores modificáveis quando o PTH está em elevação progressiva ou persistente."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Resumo Estratégico — Doença Renal Crônica, Parte II",
+        "url": "https://drive.google.com/file/d/1vqJkciFHT1lUb_Wcv_auTy_iQhrX8Gfu/view",
+        "scope": "Leitura parcial dos trechos sobre hiperfosfatemia e hiperparatireoidismo secundário na DRC. Recomendações confrontadas com a diretriz KDIGO, sem importar tabelas ou perguntas. Arquivo no grupo “04. Doença Renal Crônica (DRC) - Parte II” da coleção “Nefrologia - Extensivo 9”; não equivale à leitura integral da pasta.",
+        "driveFileId": "1vqJkciFHT1lUb_Wcv_auTy_iQhrX8Gfu",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}
