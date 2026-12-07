@@ -738,3 +738,15 @@ A edição passa a 385 capítulos. As leituras abaixo são dirigidas, não abran
 | Pediatria | `toxoplasmose-congenita-avaliacao-do-lactente-exposto` | Sem leitura textual: Pediatria - Extensivo / 15. Infecções Congênitas | Os slides e o resumo verificados exibiram marcas explícitas de republicação não autorizada e não foram usados. A síntese usa protocolo brasileiro. |
 | Urgência e Emergência | `ferimento-labial-borda-do-vermelhao-avaliacao` | Sem leitura textual: CURSO PRÁTICO 2023 / 6.Ferimento de Face | O único slide no inventário tem marca de republicação não autorizada e foi excluído. O capítulo se baseia nas diretrizes clínicas oficiais. |
 | Medicina Preventiva e APS | `diferenca-clinicamente-importante-estudos-ortopedicos` | Sem leitura textual: Ortopedia - Extensivo / 19. Estatísticas em Ortopedia | A única apostila observada tem marca explícita de republicação não autorizada. Síntese original de leitura crítica, sem crédito de leitura à pasta. |
+
+## Lote de diagnósticos em pediatria, ginecologia e hematologia: cinco capítulos
+
+A edição passa a 390 capítulos. As leituras abaixo são dirigidas, não abrangem as questões, ilustrações ou o conjunto completo de arquivos dos grupos. Condutas ou gabaritos dos capítulos já revisados não foram alterados.
+
+| Área | Capítulo | Fonte do Drive | Escopo da leitura |
+|---|---|---|---|
+| Pediatria | `fibrose-cistica-triagem-neonatal-e-teste-do-suor` | Sem leitura textual: Pediatria - Extensivo / 46. Fibrose Cística | O resumo e os flashcards verificados exibem marcas de republicação não autorizada. A síntese usa protocolo oficial e não atribui leitura à pasta. |
+| Pediatria | `coarctacao-aorta-neonato-pulsos-femorais` | Sem leitura textual: Pediatria - Extensivo / 32. Cardiopatias Congênitas | O resumo verificado tem marcas explícitas de republicação não autorizada. O capítulo baseia-se nas diretrizes oficiais e não atribui leitura ao grupo. |
+| Ginecologia e Obstetrícia | `massa-anexial-ultrassom-estratificacao-inicial` | Sem leitura textual: Ginecologia - Extensivo / 14. Tumores Anexiais e Câncer de Ovário | Resumo e slide verificados exibiram marcas de republicação não autorizada. A síntese segue o ACR e não registra leitura da pasta. |
+| Ginecologia e Obstetrícia | `liquen-escleroso-vulvar-reconhecimento-e-biopsia` | Sem leitura textual: Ginecologia - Extensivo / 15. Doenças de Vulva e Vagina | Apostila, resumo e slide verificados apresentaram marcas de republicação não autorizada e não foram usados. |
+| Clínica Médica | `linfocitose-persistente-suspeita-de-llc` | Sem leitura textual: Hematologia - Extensivo / 7. Leucemias Crônicas Linfomas Mielodisplasias e Mieloproliferações | Os candidatos do grupo inicialmente consultados não forneceram texto utilizável para esta síntese. O capítulo segue os critérios oficiais sem atribuir leitura à pasta. |
