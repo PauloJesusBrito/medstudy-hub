@@ -20,7 +20,7 @@ export function ReviewBank({ questions }: {questions: PracticeQuestion[]}) {
   return <section className="area-section">
     <h2>Revisar erros e dúvidas</h2>
     <p>{first.size ? `${Array.from(first.values()).filter(Boolean).length} de ${first.size} corretas na primeira tentativa registrada · ${recovered} questões recuperadas` : 'Seu desempenho aparece após as primeiras tentativas registradas.'}</p>
-    <label className="single-filter">Rever<select value={mode} onChange={event=>setMode(event.target.value)}><option value="todas">Erros e marcações</option><option value="erros">Erros na última tentativa</option><option value="duvidas">Dúvidas e acertos no chute</option></select></label>
+    <div className="single-filter"><label htmlFor="recorte-de-revisao">Filtrar revisão</label><select id="recorte-de-revisao" value={mode} onChange={event=>setMode(event.target.value)}><option value="todas">Erros e marcações</option><option value="erros">Erros na última tentativa</option><option value="duvidas">Dúvidas e acertos no chute</option></select></div>
     {list.length?<Practice key={mode} questions={list} allowSize />:<p>Nenhuma questão nesta fila. Erre uma questão ou marque uma para rever durante o treino.</p>}
   </section>;
 }

@@ -29,6 +29,7 @@ test('marcação de revisão usa histórico compartilhado e sobrevive a recarga'
  await page.getByRole('button',{name:'Quero rever'}).click();
  await expect(page.getByRole('button',{name:'Quero rever'})).toHaveAttribute('aria-pressed','true');
  await page.goto('/pratica?retomar=revisar');
- await page.getByLabel('Rever',{exact:true}).selectOption('duvidas');
+ await expect(page.getByRole('heading',{name:'Revisar erros e dúvidas'})).toBeVisible();
+ await page.getByLabel('Filtrar revisão').selectOption('duvidas');
  await expect(page.getByText('1 questão disponível',{exact:true})).toBeVisible();
 });
