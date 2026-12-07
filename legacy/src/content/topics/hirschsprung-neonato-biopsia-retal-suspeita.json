@@ -1,0 +1,126 @@
+{
+  "schemaVersion": 1,
+  "id": "hirschsprung-neonato-biopsia-retal-suspeita",
+  "legacyIndex": null,
+  "area": "Pediatria",
+  "specialty": "Cirurgia Pediátrica",
+  "title": "Doença de Hirschsprung: o que confirma a suspeita neonatal",
+  "subtitle": "História de mecônio, distensão e histologia retal",
+  "summary": [
+    [
+      "Relacione sintomas e cronologia",
+      "Retardo na primeira eliminação de mecônio em recém-nascido a termo, distensão e vômitos biliosos sugerem obstrução distal e podem ocorrer em Hirschsprung. Nenhum achado isolado estabelece o diagnóstico; outras causas e gravidade são avaliadas em paralelo."
+    ],
+    [
+      "A confirmação é histológica",
+      "Enema contrastado pode informar a anatomia, mas não confirma nem exclui sozinho. Biópsia retal com amostra adequada é usada para diagnóstico especializado. Criança com achados persistentes merece reavaliação mesmo se o exame de imagem for inconclusivo."
+    ],
+    [
+      "Reconheça deterioração e suspeita de enterocolite",
+      "Distensão com febre, letargia, diarreia ou sinais sistêmicos aumenta a urgência e exige avaliação hospitalar imediata. Documente alimentação, evacuações e evolução antes de comunicar o caso à equipe cirúrgica."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Relacione sintomas e cronologia",
+      "html": "<p>Retardo na primeira eliminação de mecônio em recém-nascido a termo, distensão e vômitos biliosos sugerem obstrução distal e podem ocorrer em Hirschsprung. Nenhum achado isolado estabelece o diagnóstico; outras causas e gravidade são avaliadas em paralelo.</p>"
+    },
+    {
+      "title": "A confirmação é histológica",
+      "html": "<p>Enema contrastado pode informar a anatomia, mas não confirma nem exclui sozinho. Biópsia retal com amostra adequada é usada para diagnóstico especializado. Criança com achados persistentes merece reavaliação mesmo se o exame de imagem for inconclusivo.</p>"
+    },
+    {
+      "title": "Reconheça deterioração e suspeita de enterocolite",
+      "html": "<p>Distensão com febre, letargia, diarreia ou sinais sistêmicos aumenta a urgência e exige avaliação hospitalar imediata. Documente alimentação, evacuações e evolução antes de comunicar o caso à equipe cirúrgica.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "ERNICA — diretriz atualizada para doença de Hirschsprung retossigmoide",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13342790/"
+    }
+  ],
+  "case": {
+    "title": "Distensão e mecônio tardio",
+    "presentation": "Recém-nascido a termo tem distensão e eliminou o primeiro mecônio tardiamente. Enema é sugestivo, mas não conclusivo.",
+    "question": "Qual método confirma a hipótese de Hirschsprung?",
+    "options": [
+      "Repetição da descrição da primeira evacuação",
+      "Biópsia retal adequada com avaliação histológica",
+      "Resposta temporária à descompressão como critério único",
+      "Um exame de imagem isolado sem correlação"
+    ],
+    "answer": 1,
+    "explanation": "A confirmação requer avaliação histológica de amostra retal adequada; imagem e história ajudam a selecionar quem investigar.",
+    "reference": {
+      "title": "ERNICA — diretriz atualizada para doença de Hirschsprung retossigmoide",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13342790/"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "hirschsprung-neonato-biopsia-retal-suspeita:f001",
+      "question": "Enema sem zona de transição exclui Hirschsprung?",
+      "answer": "Não. A interpretação depende de idade e contexto; persistência da suspeita exige investigação especializada."
+    },
+    {
+      "id": "hirschsprung-neonato-biopsia-retal-suspeita:f002",
+      "question": "Febre com distensão conta como sinal de alerta?",
+      "answer": "Sim. A combinação pode indicar complicação como enterocolite e requer resposta hospitalar imediata."
+    }
+  ],
+  "questions": [
+    {
+      "id": "hirschsprung-neonato-biopsia-retal-suspeita:q001",
+      "stem": "Um recém-nascido a termo foi encaminhado após distensão abdominal, vômitos e primeira eliminação de mecônio tardiamente. O estudo contrastado não mostrou de forma convincente uma zona de transição. O bebê foi estabilizado e a equipe considera doença de Hirschsprung entre os diagnósticos possíveis.\n\nQual decisão é mais adequada?",
+      "options": [
+        "Descartar Hirschsprung por ausência de zona de transição",
+        "Confirmar a doença apenas pela história, sem examinar tecido",
+        "Discutir biópsia retal com equipe especializada porque a confirmação é histológica",
+        "Considerar o quadro resolvido se houver uma evacuação após descompressão"
+      ],
+      "answer": 2,
+      "explanation": "Conforme a diretriz, confirmação depende do exame histológico de amostra retal adequada obtida e interpretada por profissionais com experiência na técnica.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Um recém-nascido a termo foi encaminhado após distensão abdominal, vômitos e primeira eliminação de mecônio tardiamente. O estudo contrastado não mostrou de forma convincente uma zona de transição. O bebê foi estabilizado e a equipe considera doença de Hirschsprung entre os diagnósticos possíveis.\n\nQual decisão é mais adequada?",
+        "options": [
+          "Descartar Hirschsprung por ausência de zona de transição",
+          "Confirmar a doença apenas pela história, sem examinar tecido",
+          "Discutir biópsia retal com equipe especializada porque a confirmação é histológica",
+          "Considerar o quadro resolvido se houver uma evacuação após descompressão"
+        ],
+        "answer": 2,
+        "why": [
+          "A imagem contrastada pode apoiar a suspeita ou orientar avaliação anatômica, mas achado inconclusivo não exclui a condição se a história permanece sugestiva.",
+          "Retardo do mecônio e distensão podem ocorrer em outras doenças e devem levar a investigação, não ser usados como confirmação isolada.",
+          "Conforme a diretriz, confirmação depende do exame histológico de amostra retal adequada obtida e interpretada por profissionais com experiência na técnica.",
+          "Evacuação após descompressão pode aliviar sintomas sem corrigir a alteração subjacente e não afasta necessidade de seguimento diagnóstico quando há suspeita persistente."
+        ],
+        "key": "Na suspeita de Hirschsprung, a confirmação depende da histologia retal.",
+        "ref": "ERNICA — diretriz atualizada para doença de Hirschsprung retossigmoide",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13342790/",
+        "checkedOn": "2026-12-07",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Os candidatos em PDF desta pasta foram excluídos por marca explícita de republicação não autorizada. Equivalente temático geral baseado nas referências oficiais, sem confirmar a distribuição dos temas entre as aulas e sem atribuir crédito de leitura ao Drive.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-07",
+    "acervoConsultado": false,
+    "externalReview": [
+      {
+        "title": "ERNICA — diretriz atualizada para doença de Hirschsprung retossigmoide",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13342790/",
+        "scope": "Achados que motivam investigação e papel confirmatório da biópsia retal."
+      }
+    ],
+    "sourceCoverage": []
+  }
+}

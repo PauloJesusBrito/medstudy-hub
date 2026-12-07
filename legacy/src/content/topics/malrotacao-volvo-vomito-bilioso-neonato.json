@@ -1,0 +1,135 @@
+{
+  "schemaVersion": 1,
+  "id": "malrotacao-volvo-vomito-bilioso-neonato",
+  "legacyIndex": null,
+  "area": "Pediatria",
+  "specialty": "Cirurgia Pediátrica",
+  "title": "Vômito bilioso neonatal: não perder malrotação com volvo",
+  "subtitle": "Urgência cirúrgica possível apesar de exame ou radiografia pouco exuberantes",
+  "summary": [
+    [
+      "Confirme a cor e trate o achado como relevante",
+      "Vômito verde verdadeiro no recém-nascido motiva avaliação imediata de obstrução, entre outros diagnósticos. A aparência aparentemente tranquila no começo não exclui malrotação ou evolução para volvo."
+    ],
+    [
+      "Organize avaliação cirúrgica em paralelo aos exames",
+      "Interrompa alimentação enquanto a equipe avalia e estabiliza o bebê. Acione cirurgia pediátrica e organize o transporte se a estrutura local for insuficiente. Imagem e suporte não devem adiar resposta a deterioração ou sinais de isquemia."
+    ],
+    [
+      "Uma radiografia não explicativa não exclui malrotação",
+      "A estratégia de imagem depende de idade, radiografia inicial e estabilidade. Em cenários apropriados de suspeita de malrotação, estudo contrastado do trato superior é uma opção usual, com ultrassom em centros habilitados segundo o fluxo local."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Confirme a cor e trate o achado como relevante",
+      "html": "<p>Vômito verde verdadeiro no recém-nascido motiva avaliação imediata de obstrução, entre outros diagnósticos. A aparência aparentemente tranquila no começo não exclui malrotação ou evolução para volvo.</p>"
+    },
+    {
+      "title": "Organize avaliação cirúrgica em paralelo aos exames",
+      "html": "<p>Interrompa alimentação enquanto a equipe avalia e estabiliza o bebê. Acione cirurgia pediátrica e organize o transporte se a estrutura local for insuficiente. Imagem e suporte não devem adiar resposta a deterioração ou sinais de isquemia.</p>"
+    },
+    {
+      "title": "Uma radiografia não explicativa não exclui malrotação",
+      "html": "<p>A estratégia de imagem depende de idade, radiografia inicial e estabilidade. Em cenários apropriados de suspeita de malrotação, estudo contrastado do trato superior é uma opção usual, com ultrassom em centros habilitados segundo o fluxo local.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "British Association of Perinatal Medicine — manejo do vômito bilioso neonatal",
+      "url": "https://www.bapm.org/resources/management-of-bilious-vomiting-in-the-newborn-period"
+    },
+    {
+      "title": "American College of Radiology — critérios de adequação para vômitos em lactentes",
+      "url": "https://acsearch.acr.org/docs/69445/Narrative/"
+    }
+  ],
+  "case": {
+    "title": "Vômito verde com radiografia inespecífica",
+    "presentation": "Recém-nascido a termo apresenta vômito verde confirmado. A radiografia inicial não mostra causa definida.",
+    "question": "Qual é o próximo passo prioritário?",
+    "options": [
+      "Rotular como refluxo fisiológico",
+      "Avaliar em conjunto com cirurgia pediátrica e prosseguir investigação urgente",
+      "Aguardar alterações radiográficas típicas em consulta futura",
+      "Retomar mamadas e usar cor como dado irrelevante"
+    ],
+    "answer": 1,
+    "explanation": "Imagem inicial inespecífica não afasta uma causa cirúrgica ou risco de volvo.",
+    "reference": {
+      "title": "British Association of Perinatal Medicine — manejo do vômito bilioso neonatal",
+      "url": "https://www.bapm.org/resources/management-of-bilious-vomiting-in-the-newborn-period"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "malrotacao-volvo-vomito-bilioso-neonato:f001",
+      "question": "Qual cor levanta suspeita de vômito bilioso verdadeiro?",
+      "answer": "Verde. Se houver dúvida, confirme a descrição e procure correlacionar com o material observado sem atrasar avaliação."
+    },
+    {
+      "id": "malrotacao-volvo-vomito-bilioso-neonato:f002",
+      "question": "É preciso haver distensão importante para investigar volvo?",
+      "answer": "Não. A avaliação se baseia no sinal de alerta e na evolução; um abdome pouco distendido não oferece exclusão segura."
+    }
+  ],
+  "questions": [
+    {
+      "id": "malrotacao-volvo-vomito-bilioso-neonato:q001",
+      "stem": "Um recém-nascido de quatro dias previamente bem apresenta dois episódios de vômito verde confirmados pela equipe. Está alerta, com abdome pouco distendido e radiografia inicial sem padrão claro de obstrução. No hospital há suporte neonatal, mas a cirurgia pediátrica precisa ser acionada de outro serviço.\n\nQual decisão é mais segura?",
+      "options": [
+        "Iniciar dieta e aguardar apenas se aparecer sangue nas fezes",
+        "Adiar a avaliação para consulta ambulatorial pois a criança está alerta",
+        "Coordenar avaliação urgente e investigação de obstrução sem usar a radiografia isolada para excluir malrotação",
+        "Descartar etiologia cirúrgica por ausência de distensão evidente"
+      ],
+      "answer": 2,
+      "explanation": "A possibilidade de volvo muda a urgência; suporte, comunicação com cirurgia e escolha da imagem apropriada devem ser organizados conforme a estabilidade.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Um recém-nascido de quatro dias previamente bem apresenta dois episódios de vômito verde confirmados pela equipe. Está alerta, com abdome pouco distendido e radiografia inicial sem padrão claro de obstrução. No hospital há suporte neonatal, mas a cirurgia pediátrica precisa ser acionada de outro serviço.\n\nQual decisão é mais segura?",
+        "options": [
+          "Iniciar dieta e aguardar apenas se aparecer sangue nas fezes",
+          "Adiar a avaliação para consulta ambulatorial pois a criança está alerta",
+          "Coordenar avaliação urgente e investigação de obstrução sem usar a radiografia isolada para excluir malrotação",
+          "Descartar etiologia cirúrgica por ausência de distensão evidente"
+        ],
+        "answer": 2,
+        "why": [
+          "Sangramento pode aparecer quando há comprometimento intestinal e não deve ser aguardado para valorizar vômito bilioso verdadeiro em um recém-nascido.",
+          "Uma fase inicial com boa aparência não afasta obstrução potencialmente grave e não justifica postergar a avaliação e coordenação especializada.",
+          "A possibilidade de volvo muda a urgência; suporte, comunicação com cirurgia e escolha da imagem apropriada devem ser organizados conforme a estabilidade.",
+          "O grau de distensão varia conforme local e tempo da obstrução, portanto ausência de distensão importante não exclui uma ameaça cirúrgica."
+        ],
+        "key": "Vômito verde neonatal merece avaliação urgente mesmo com radiografia inespecífica.",
+        "ref": "British Association of Perinatal Medicine — manejo do vômito bilioso neonatal",
+        "url": "https://www.bapm.org/resources/management-of-bilious-vomiting-in-the-newborn-period",
+        "checkedOn": "2026-12-07",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Os candidatos em PDF desta pasta foram excluídos por marca explícita de republicação não autorizada. Equivalente temático geral baseado nas referências oficiais, sem confirmar a distribuição dos temas entre as aulas e sem atribuir crédito de leitura ao Drive.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-07",
+    "acervoConsultado": false,
+    "externalReview": [
+      {
+        "title": "British Association of Perinatal Medicine — manejo do vômito bilioso neonatal",
+        "url": "https://www.bapm.org/resources/management-of-bilious-vomiting-in-the-newborn-period",
+        "scope": "Triagem, investigação e escalonamento de causas cirúrgicas."
+      },
+      {
+        "title": "American College of Radiology — critérios de adequação para vômitos em lactentes",
+        "url": "https://acsearch.acr.org/docs/69445/Narrative/",
+        "scope": "Interpretação da radiografia inicial e escolha de imagem conforme cenário e idade."
+      }
+    ],
+    "sourceCoverage": []
+  }
+}

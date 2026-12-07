@@ -1,5 +1,5 @@
-Warning: truncated output (original token count: 43305)
-Total output lines: 836
+Warning: truncated output (original token count: 44062)
+Total output lines: 848
 
 # Incorporação do conteúdo do Drive
 
@@ -372,24 +372,7 @@ A edição passa a 235 capítulos. As leituras abaixo são dirigidas, não abran
 
 | Área | Capítulo | Fonte do Drive | Escopo da leitura |
 |---|---|---|---|
-| Ginecologia e Obstetrícia | `primeira-consulta-pre-natal-na-aps` | [Estratégia MED — Assistência ao Pré-Natal, livro digital](https://drive.google.com/file/d/1Rp_H0kbZkmzSXLK60PzxodOfD41M9Sg8/view) | Leitura dirigida à primeira consulta, exames iniciais e estratificação …3305 tokens truncated…Condutas ou gabaritos dos capítulos já revisados não foram alterados.
-
-| Área | Capítulo | Fonte do Drive | Escopo da leitura |
-|---|---|---|---|
-| Clínica Médica | `pitiriase-rosea-reconhecimento-e-diferenciais` | [Livro Estratégico — Dermatoses Papuloescamosas](https://drive.google.com/file/d/1vTLfr_noAjgSTORyMB2Xjab7AMEoZDnH/view) | Leitura dirigida da seção de pitiríase rósea, com ênfase em morfologia, distribuição e diferenciais. Arquivo no grupo “7. Dermatoses Papuloescamosas” da coleção “Dermatologia- Extensivo”; não equivale à leitura integral da pasta. |
-| Clínica Médica | `demencia-com-corpos-de-lewy-pistas-clinicas` | [Livro Estratégico — Demências](https://drive.google.com/file/d/1OXtajetXEj9Ot7W2mBKRRS6eHYoIUiho/view) | Leitura dirigida da seção 7: perfil cognitivo, flutuação e manifestações associadas à demência com corpos de Lewy. Arquivo no grupo “4. Demências” da coleção “Neurologia-Extensivo”; não equivale à leitura integral da pasta. |
-| Ginecologia e Obstetrícia | `adenomiose-sangramento-e-imagem` | Sem leitura textual: Ginecologia - Extensivo / 6. Adenomiose | Os slides localizados não foram utilizados. O capítulo é apoiado nas diretrizes oficiais, sem atribuir leitura do grupo. |
-| Clínica Médica | `anemia-hemolitica-investigacao-inicial` | Sem leitura textual: Hematologia - Extensivo / 4. Anemias Hemolíticas | O candidato de slides não retornou texto utilizável; a síntese usa as referências laboratoriais e de sociedade acima. |
-| Clínica Médica | `acidose-tubular-renal-distal-pistas` | [Livro Estratégico — Túbulo-Interstício Renal](https://drive.google.com/file/d/1GZauaLuCV9yIkfYDDa-_EME-7MNdA-k-/view) | Leitura dirigida do quadro de tubulopatias hipocalêmicas para contraste entre acidose e alcalose; critérios de acidificação urinária vêm das referências externas. O arquivo já foi registrado para outro recorte. Arquivo no grupo “9. Túbulo-Interstício Renal” da coleção “Nefrologia - Extensivo 9”; não equivale à leitura integral da pasta. |
-
-## Lote de pele e mucosa, nefrologia, urgências e saúde do idoso: cinco capítulos
-
-A edição passa a 265 capítulos. As leituras abaixo são dirigidas, não abrangem as questões, ilustrações ou o conjunto completo de arquivos dos grupos. Condutas ou gabaritos dos capítulos já revisados não foram alterados.
-
-| Área | Capítulo | Fonte do Drive | Escopo da leitura |
-|---|---|---|---|
-| Clínica Médica | `liquen-plano-cutaneo-e-oral-reconhecimento` | [Livro Estratégico — Dermatoses Papuloescamosas](https://drive.google.com/file/d/1vTLfr_noAjgSTORyMB2Xjab7AMEoZDnH/view) | Leitura dirigida da seção 4, sobre lesões cutâneas e mucosas. Documento já registrado para outro recorte. Arquivo no grupo “7. Dermatoses Papuloescamosas” da coleção “Dermatologia- Extensivo”; não equivale à leitura integral da pasta. |
-| Clínica Médica | `gitelman-hipocalemia-e-alcalose` | [Livro Estratégico — Túbulo-Interstício Renal](https://drive.google.com/file/d/1GZauaLuCV9yIkfYDDa-_EME-7MNdA-k-/view) | Leitura dirigida do quadro de diferenciação das tubulopatias hipocalêmicas, com foco em Gitelman; mesma fonte já registrada em outros recortes. Arquivo no grupo “9. Túbulo-Interstício Renal” da coleção “Nefrologia - Extensivo 9”; não equivale à leitura integral da pasta. |
+| Ginecologia e Obstetrícia | `primeira-consulta-pre-natal-na-aps` | [Estratégia MED — Assistência ao Pré-Natal, livro digital](https://drive.google.com/file/d/1Rp_H0kbZkmzSXLK60PzxodOfD41M9Sg8/view) | Leitura dirigida à primeira consulta, exames iniciais e estratificação …4062 tokens truncated…-Interstício Renal](https://drive.google.com/file/d/1GZauaLuCV9yIkfYDDa-_EME-7MNdA-k-/view) | Leitura dirigida do quadro de diferenciação das tubulopatias hipocalêmicas, com foco em Gitelman; mesma fonte já registrada em outros recortes. Arquivo no grupo “9. Túbulo-Interstício Renal” da coleção “Nefrologia - Extensivo 9”; não equivale à leitura integral da pasta. |
 | Urgência e Emergência | `epistaxe-no-adulto-avaliacao-inicial` | Sem leitura textual: Otorrinolaringologia e Cirurgia de Cabeça e Pescoço — lacuna de epistaxe | Nenhum grupo temático dedicado à epistaxe identificado nesta coleção; sem leitura atribuída. |
 | Medicina Preventiva e APS | `revisao-de-medicamentos-na-pessoa-idosa` | [Saúde do idoso — slides](https://drive.google.com/file/d/1u9-8s7zwiYIj7mn4VDbH4nvpyCcqR8rB/view) | Leitura dirigida da seção de iatrogenia, efeitos adversos e polifarmácia; sem atribuir leitura de toda a pasta. Arquivo no grupo “19 - Saúde do idoso” da coleção “Medicina Preventiva”; não equivale à leitura integral da pasta. |
 | Urgência e Emergência | `suspeita-de-rotura-e-descolamento-da-retina` | Sem leitura textual: Oftalmologia - Extensivo / 9. Doenças do Polo Posterior | A cópia de slides localizada não foi usada; não há leitura textual do grupo creditada a este capítulo. |
@@ -777,3 +760,15 @@ A edição passa a 425 capítulos. As leituras abaixo são dirigidas, não abran
 | Pediatria | `civ-lactente-sintomas-apos-queda-resistencia-pulmonar` | [1. Mapas - Cardiopatias Congênitas.pdf](https://drive.google.com/file/d/1lt6Gs560ouzlJnzSelHqv1sr9dxoiQes/view) | Páginas 3–4: comunicação interventricular e sinais gerais de insuficiência cardíaca no lactente; leitura parcial por OCR e conferência visual. Arquivo no grupo “32. Cardiopatias Congênitas” da coleção “Pediatria - Extensivo”; não equivale à leitura integral da pasta. |
 | Pediatria | `cia-ostium-secundum-seguimento-pediatrico` | [1. Mapas - Cardiopatias Congênitas.pdf](https://drive.google.com/file/d/1lt6Gs560ouzlJnzSelHqv1sr9dxoiQes/view) | Páginas 3 e 5: comunicação interatrial, desdobramento da segunda bulha e elementos de ausculta; leitura parcial por OCR e conferência visual. Arquivo no grupo “32. Cardiopatias Congênitas” da coleção “Pediatria - Extensivo”; não equivale à leitura integral da pasta. |
 | Pediatria | `canal-arterial-prematuro-ecocardiografia-repercussao` | [1. Mapas - Cardiopatias Congênitas.pdf](https://drive.google.com/file/d/1lt6Gs560ouzlJnzSelHqv1sr9dxoiQes/view) | Páginas 1 e 3: transição ductal e associação com prematuridade; leitura parcial por OCR e conferência visual. A conduta contemporânea vem do relatório da AAP. Arquivo no grupo “32. Cardiopatias Congênitas” da coleção “Pediatria - Extensivo”; não equivale à leitura integral da pasta. |
+
+## Lote de cirurgia infantil e obstrução intestinal: cinco capítulos
+
+A edição passa a 430 capítulos. As leituras abaixo são dirigidas, não abrangem as questões, ilustrações ou o conjunto completo de arquivos dos grupos. Condutas ou gabaritos dos capítulos já revisados não foram alterados.
+
+| Área | Capítulo | Fonte do Drive | Escopo da leitura |
+|---|---|---|---|
+| Pediatria | `estenose-pilorica-estabilizacao-antes-da-cirurgia` | Sem leitura textual: Cirurgia - Extensivo / 24. Cirurgia Infantil - Parte I; Cirurgia - Extensivo / 25. Cirurgia Infantil - Parte II; Cirurgia - Extensivo / 26. Cirurgia Infantil - Parte III | Os candidatos em PDF desta pasta foram excluídos por marca explícita de republicação não autorizada. Equivalente temático geral baseado nas referências oficiais, sem confirmar a distribuição dos temas entre as aulas e sem atribuir crédito de leitura ao Drive. |
+| Pediatria | `malrotacao-volvo-vomito-bilioso-neonato` | Sem leitura textual: Cirurgia - Extensivo / 24. Cirurgia Infantil - Parte I; Cirurgia - Extensivo / 25. Cirurgia Infantil - Parte II; Cirurgia - Extensivo / 26. Cirurgia Infantil - Parte III | Os candidatos em PDF desta pasta foram excluídos por marca explícita de republicação não autorizada. Equivalente temático geral baseado nas referências oficiais, sem confirmar a distribuição dos temas entre as aulas e sem atribuir crédito de leitura ao Drive. |
+| Pediatria | `invaginacao-ileocolica-sem-triade-classica` | Sem leitura textual: Cirurgia - Extensivo / 24. Cirurgia Infantil - Parte I; Cirurgia - Extensivo / 25. Cirurgia Infantil - Parte II; Cirurgia - Extensivo / 26. Cirurgia Infantil - Parte III | Os candidatos em PDF desta pasta foram excluídos por marca explícita de republicação não autorizada. Equivalente temático geral baseado nas referências oficiais, sem confirmar a distribuição dos temas entre as aulas e sem atribuir crédito de leitura ao Drive. |
+| Pediatria | `hirschsprung-neonato-biopsia-retal-suspeita` | Sem leitura textual: Cirurgia - Extensivo / 24. Cirurgia Infantil - Parte I; Cirurgia - Extensivo / 25. Cirurgia Infantil - Parte II; Cirurgia - Extensivo / 26. Cirurgia Infantil - Parte III | Os candidatos em PDF desta pasta foram excluídos por marca explícita de republicação não autorizada. Equivalente temático geral baseado nas referências oficiais, sem confirmar a distribuição dos temas entre as aulas e sem atribuir crédito de leitura ao Drive. |
+| Pediatria | `gastrosquise-protecao-intestinal-primeiras-horas` | Sem leitura textual: Cirurgia - Extensivo / 24. Cirurgia Infantil - Parte I; Cirurgia - Extensivo / 25. Cirurgia Infantil - Parte II; Cirurgia - Extensivo / 26. Cirurgia Infantil - Parte III | Os candidatos em PDF desta pasta foram excluídos por marca explícita de republicação não autorizada. Equivalente temático geral baseado nas referências oficiais, sem confirmar a distribuição dos temas entre as aulas e sem atribuir crédito de leitura ao Drive. |

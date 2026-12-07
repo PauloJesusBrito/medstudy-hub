@@ -1,0 +1,126 @@
+{
+  "schemaVersion": 1,
+  "id": "estenose-pilorica-estabilizacao-antes-da-cirurgia",
+  "legacyIndex": null,
+  "area": "Pediatria",
+  "specialty": "Cirurgia Pediátrica",
+  "title": "Estenose hipertrófica do piloro: por que estabilizar antes da cirurgia",
+  "subtitle": "Vômito não bilioso, ultrassom e correção de distúrbios metabólicos",
+  "summary": [
+    [
+      "Reconheça o padrão sem exigir todos os achados clássicos",
+      "Vômitos não biliosos progressivos em um lactente jovem, muitas vezes após as mamadas, levantam suspeita. A palpação da oliva pilórica pode ser difícil e distúrbios laboratoriais típicos não aparecem em todo caso, sobretudo no início."
+    ],
+    [
+      "Confirme a suspeita e reavalie resultados equívocos",
+      "Ultrassom abdominal costuma ser o exame inicial. Se os achados são equívocos e a história continua sugestiva, discuta nova avaliação ou repetição do exame em vez de concluir por refluxo. Vômito verde verdadeiro pede outra via urgente."
+    ],
+    [
+      "Acione cirurgia e corrija alterações em paralelo",
+      "Com diagnóstico provável ou confirmado, organize avaliação cirúrgica e manejo de hidratação, eletrólitos e equilíbrio ácido-base. Alcalose persistente aumenta risco respiratório perioperatório; o tratamento definitivo não deve preceder estabilização adequada."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Reconheça o padrão sem exigir todos os achados clássicos",
+      "html": "<p>Vômitos não biliosos progressivos em um lactente jovem, muitas vezes após as mamadas, levantam suspeita. A palpação da oliva pilórica pode ser difícil e distúrbios laboratoriais típicos não aparecem em todo caso, sobretudo no início.</p>"
+    },
+    {
+      "title": "Confirme a suspeita e reavalie resultados equívocos",
+      "html": "<p>Ultrassom abdominal costuma ser o exame inicial. Se os achados são equívocos e a história continua sugestiva, discuta nova avaliação ou repetição do exame em vez de concluir por refluxo. Vômito verde verdadeiro pede outra via urgente.</p>"
+    },
+    {
+      "title": "Acione cirurgia e corrija alterações em paralelo",
+      "html": "<p>Com diagnóstico provável ou confirmado, organize avaliação cirúrgica e manejo de hidratação, eletrólitos e equilíbrio ácido-base. Alcalose persistente aumenta risco respiratório perioperatório; o tratamento definitivo não deve preceder estabilização adequada.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "Royal Children's Hospital — estenose pilórica",
+      "url": "https://www.rch.org.au/clinicalguide/guideline_index/Pyloric_Stenosis/"
+    }
+  ],
+  "case": {
+    "title": "Vômitos após mamadas e hipocloremia",
+    "presentation": "Lactente jovem apresenta vômitos não biliosos, desidratação e alcalose metabólica. O ultrassom é compatível com estenose pilórica.",
+    "question": "O que fazer antes do tratamento definitivo?",
+    "options": [
+      "Encaminhar para estabilização e correção de distúrbios em paralelo à avaliação cirúrgica",
+      "Operar antes de corrigir alcalose",
+      "Tratar como refluxo por não haver bile",
+      "Repetir palpação por dias antes de acionar a equipe"
+    ],
+    "answer": 0,
+    "explanation": "A resolução definitiva é cirúrgica, mas o preparo deve corrigir desidratação e alterações metabólicas.",
+    "reference": {
+      "title": "Royal Children's Hospital — estenose pilórica",
+      "url": "https://www.rch.org.au/clinicalguide/guideline_index/Pyloric_Stenosis/"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "estenose-pilorica-estabilizacao-antes-da-cirurgia:f001",
+      "question": "A ausência de oliva palpável exclui estenose pilórica?",
+      "answer": "Não. A história e o ultrassom ganham importância quando não há massa claramente palpável."
+    },
+    {
+      "id": "estenose-pilorica-estabilizacao-antes-da-cirurgia:f002",
+      "question": "Vômito verde é típico de estenose pilórica?",
+      "answer": "Não. Vômito bilioso em lactente exige avaliar outras causas urgentes de obstrução."
+    }
+  ],
+  "questions": [
+    {
+      "id": "estenose-pilorica-estabilizacao-antes-da-cirurgia:q001",
+      "stem": "Um lactente de cinco semanas apresenta vômitos progressivos não biliosos após mamadas, mucosas secas e ganho insuficiente de peso. O ultrassom confirma estenose hipertrófica do piloro. Os exames mostram hipocloremia e alcalose metabólica, e a equipe precisa decidir o que priorizar antes do procedimento definitivo.\n\nQual plano é mais apropriado?",
+      "options": [
+        "Operar imediatamente sem corrigir a alcalose porque a obstrução é confirmada",
+        "Corrigir volume e alterações metabólicas com acompanhamento especializado antes da cirurgia",
+        "Trocar a fórmula e adiar avaliação cirúrgica até novo ganho de peso",
+        "Descartar a necessidade de estabilização porque não houve vômito bilioso"
+      ],
+      "answer": 1,
+      "explanation": "A estabilização de volume e eletrólitos e a correção de distúrbios ácido-base vêm antes da cirurgia, com coordenação com a equipe especializada.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Um lactente de cinco semanas apresenta vômitos progressivos não biliosos após mamadas, mucosas secas e ganho insuficiente de peso. O ultrassom confirma estenose hipertrófica do piloro. Os exames mostram hipocloremia e alcalose metabólica, e a equipe precisa decidir o que priorizar antes do procedimento definitivo.\n\nQual plano é mais apropriado?",
+        "options": [
+          "Operar imediatamente sem corrigir a alcalose porque a obstrução é confirmada",
+          "Corrigir volume e alterações metabólicas com acompanhamento especializado antes da cirurgia",
+          "Trocar a fórmula e adiar avaliação cirúrgica até novo ganho de peso",
+          "Descartar a necessidade de estabilização porque não houve vômito bilioso"
+        ],
+        "answer": 1,
+        "why": [
+          "A confirmação anatômica não elimina o risco perioperatório da desidratação e da alcalose, que devem ser abordadas antes do tratamento definitivo.",
+          "A estabilização de volume e eletrólitos e a correção de distúrbios ácido-base vêm antes da cirurgia, com coordenação com a equipe especializada.",
+          "Diante de obstrução confirmada, tratamento alimentar isolado não resolve o problema e pode atrasar correção da desidratação e avaliação cirúrgica.",
+          "A ausência de bile é compatível com obstrução na saída gástrica e não informa, isoladamente, a gravidade da desidratação nem da alcalose."
+        ],
+        "key": "Estenose pilórica tem tratamento definitivo cirúrgico, depois de estabilização adequada.",
+        "ref": "Royal Children's Hospital — estenose pilórica",
+        "url": "https://www.rch.org.au/clinicalguide/guideline_index/Pyloric_Stenosis/",
+        "checkedOn": "2026-12-07",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Os candidatos em PDF desta pasta foram excluídos por marca explícita de republicação não autorizada. Equivalente temático geral baseado nas referências oficiais, sem confirmar a distribuição dos temas entre as aulas e sem atribuir crédito de leitura ao Drive.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-07",
+    "acervoConsultado": false,
+    "externalReview": [
+      {
+        "title": "Royal Children's Hospital — estenose pilórica",
+        "url": "https://www.rch.org.au/clinicalguide/guideline_index/Pyloric_Stenosis/",
+        "scope": "Apresentação, ecografia e estabilização antes do tratamento cirúrgico."
+      }
+    ],
+    "sourceCoverage": []
+  }
+}
