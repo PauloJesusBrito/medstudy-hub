@@ -1,0 +1,147 @@
+{
+  "schemaVersion": 1,
+  "id": "vitamina-k-profilaxia-neonatal-sangramento",
+  "legacyIndex": null,
+  "area": "Pediatria",
+  "specialty": "Neonatologia",
+  "title": "Vitamina K no recém-nascido: prevenção de sangramento",
+  "subtitle": "Por que indicar a profilaxia mesmo em recém-nascidos que parecem saudáveis",
+  "summary": [
+    [
+      "O recém-nascido de baixo risco aparente ainda pode sangrar",
+      "A vitamina K é necessária para a função de fatores da coagulação. O bebê nasce com reserva limitada, e a hemorragia por deficiência pode aparecer dias ou semanas depois, inclusive sem pequeno sangramento prévio e sem sinais visíveis no momento da alta."
+    ],
+    [
+      "A profilaxia faz parte do cuidado rotineiro ao nascer",
+      "A via intramuscular é a estratégia preferida para prevenir apresentações precoces e tardias. Explique que a medida não substitui nem interrompe o aleitamento, e que alternativa por via oral não deve ser tratada como equivalente de rotina. A equipe registra a administração conforme protocolo local."
+    ],
+    [
+      "Se não houve profilaxia, não espere sintomas para discutir o risco",
+      "Explique a indicação sem culpabilizar a família, documente a decisão e coordene orientação conforme o serviço. Qualquer suspeita de sangramento, prostração ou sintoma neurológico exige avaliação, sem presumir que todos os sangramentos tenham a mesma causa."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "O recém-nascido de baixo risco aparente ainda pode sangrar",
+      "html": "<p>A vitamina K é necessária para a função de fatores da coagulação. O bebê nasce com reserva limitada, e a hemorragia por deficiência pode aparecer dias ou semanas depois, inclusive sem pequeno sangramento prévio e sem sinais visíveis no momento da alta.</p>"
+    },
+    {
+      "title": "A profilaxia faz parte do cuidado rotineiro ao nascer",
+      "html": "<p>A via intramuscular é a estratégia preferida para prevenir apresentações precoces e tardias. Explique que a medida não substitui nem interrompe o aleitamento, e que alternativa por via oral não deve ser tratada como equivalente de rotina. A equipe registra a administração conforme protocolo local.</p>"
+    },
+    {
+      "title": "Se não houve profilaxia, não espere sintomas para discutir o risco",
+      "html": "<p>Explique a indicação sem culpabilizar a família, documente a decisão e coordene orientação conforme o serviço. Qualquer suspeita de sangramento, prostração ou sintoma neurológico exige avaliação, sem presumir que todos os sangramentos tenham a mesma causa.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "American Academy of Pediatrics — vitamina K e o recém-nascido",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35190810/"
+    },
+    {
+      "title": "CDC — prevenção de sangramento por deficiência de vitamina K",
+      "url": "https://www.cdc.gov/vitamin-k-deficiency/hcp/fact-sheet/"
+    },
+    {
+      "title": "Mapa mental — Deficiências Vitamínicas e Profilaxias",
+      "url": "https://drive.google.com/file/d/1kzOoHi_F51djDO5TaOqgDUmYaCNhzb68/view"
+    }
+  ],
+  "case": {
+    "title": "Família pede para decidir só se houver sintomas",
+    "presentation": "Recém-nascido saudável ainda não recebeu vitamina K e a família pergunta se pode aguardar sinal de sangramento.",
+    "question": "O que orientar?",
+    "options": [
+      "Esperar porque bebês saudáveis não correm risco",
+      "Explicar a profilaxia intramuscular de rotina, inclusive para prevenir sangramento tardio sem aviso",
+      "Substituir a profilaxia pela interrupção da amamentação",
+      "Orientar uso caseiro de suplemento sem avaliação da equipe"
+    ],
+    "answer": 1,
+    "explanation": "A prevenção é feita antes de precisar tratar hemorragia e não pressupõe doença visível ao nascer.",
+    "reference": {
+      "title": "American Academy of Pediatrics — vitamina K e o recém-nascido",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35190810/"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "vitamina-k-profilaxia-neonatal-sangramento:f001",
+      "question": "Por que o exame normal ao nascimento não elimina a indicação?",
+      "answer": "Porque a deficiência pode causar hemorragia posteriormente, inclusive como primeiro sinal de problema."
+    },
+    {
+      "id": "vitamina-k-profilaxia-neonatal-sangramento:f002",
+      "question": "A profilaxia com vitamina K exige suspender aleitamento?",
+      "answer": "Não. A explicação deve apoiar a amamentação e prevenir sangramento por deficiência."
+    }
+  ],
+  "questions": [
+    {
+      "id": "vitamina-k-profilaxia-neonatal-sangramento:q001",
+      "stem": "Na maternidade, a família de uma recém-nascida a termo e sem intercorrências está indecisa sobre a vitamina K. A criança mama bem, não tem sangramento e fará seguimento na atenção primária. Os responsáveis dizem que poderiam retornar apenas se notassem uma pequena hemorragia em casa.\n\nQual é a melhor resposta da equipe?",
+      "options": [
+        "Explicar por que a profilaxia intramuscular é indicada mesmo em criança saudável e por que pode não haver aviso prévio",
+        "Aguardar sintomas, porque a ausência de risco obstétrico exclui deficiência",
+        "Evitar amamentação para reduzir risco hemorrágico, em vez de oferecer profilaxia",
+        "Informar que o seguimento de rotina tem a mesma eficácia que administrar a profilaxia"
+      ],
+      "answer": 0,
+      "explanation": "A hemorragia por deficiência pode aparecer mais tarde e sem aviso, e a via intramuscular é a estratégia de prevenção recomendada.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Na maternidade, a família de uma recém-nascida a termo e sem intercorrências está indecisa sobre a vitamina K. A criança mama bem, não tem sangramento e fará seguimento na atenção primária. Os responsáveis dizem que poderiam retornar apenas se notassem uma pequena hemorragia em casa.\n\nQual é a melhor resposta da equipe?",
+        "options": [
+          "Explicar por que a profilaxia intramuscular é indicada mesmo em criança saudável e por que pode não haver aviso prévio",
+          "Aguardar sintomas, porque a ausência de risco obstétrico exclui deficiência",
+          "Evitar amamentação para reduzir risco hemorrágico, em vez de oferecer profilaxia",
+          "Informar que o seguimento de rotina tem a mesma eficácia que administrar a profilaxia"
+        ],
+        "answer": 0,
+        "why": [
+          "A hemorragia por deficiência pode aparecer mais tarde e sem aviso, e a via intramuscular é a estratégia de prevenção recomendada.",
+          "A reserva limitada de vitamina K acontece também em recém-nascidos sem intercorrências, de modo que um exame normal não exclui a indicação.",
+          "A medida de prevenção é suplementação neonatal adequada, não interromper a amamentação, que deve continuar sendo apoiada pela equipe de saúde.",
+          "Seguimento é importante, mas não substitui uma medida preventiva capaz de reduzir o risco antes de qualquer manifestação hemorrágica na criança."
+        ],
+        "key": "Profilaxia ao nascer previne um evento que pode surgir sem sinal de aviso.",
+        "ref": "American Academy of Pediatrics — vitamina K e o recém-nascido",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/35190810/",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese própria com leitura textual dirigida do acervo e confronto com referências oficiais. Nenhum enunciado ou imagem do acervo foi importado.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "American Academy of Pediatrics — vitamina K e o recém-nascido",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/35190810/",
+        "scope": "Risco de hemorragia por deficiência de vitamina K e preferência pela profilaxia intramuscular."
+      },
+      {
+        "title": "CDC — prevenção de sangramento por deficiência de vitamina K",
+        "url": "https://www.cdc.gov/vitamin-k-deficiency/hcp/fact-sheet/",
+        "scope": "Orientação a famílias, risco tardio e casos sem sangramento prévio de aviso."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Mapa mental — Deficiências Vitamínicas e Profilaxias",
+        "url": "https://drive.google.com/file/d/1kzOoHi_F51djDO5TaOqgDUmYaCNhzb68/view",
+        "scope": "Leitura dirigida da página sobre vitamina K e alterações da coagulação. A estratégia neonatal vem das recomendações oficiais, não do mapa. Arquivo no grupo “25. Deficiências Vitamínicas e Profilaxias” da coleção “Pediatria - Extensivo”; não equivale à leitura integral da pasta.",
+        "driveFileId": "1kzOoHi_F51djDO5TaOqgDUmYaCNhzb68",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}

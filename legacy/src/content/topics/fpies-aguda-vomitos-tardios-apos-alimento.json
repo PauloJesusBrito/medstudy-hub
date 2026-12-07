@@ -1,0 +1,138 @@
+{
+  "schemaVersion": 1,
+  "id": "fpies-aguda-vomitos-tardios-apos-alimento",
+  "legacyIndex": null,
+  "area": "Pediatria",
+  "specialty": "Alergia e gastroenterologia pediátrica",
+  "title": "FPIES aguda: vômitos repetidos horas após um alimento",
+  "subtitle": "Padrão temporal, diferenciais e segurança na confirmação",
+  "summary": [
+    [
+      "O intervalo entre alimento e vômitos faz parte da hipótese",
+      "Na FPIES aguda, vômitos repetidos podem começar cerca de uma a quatro horas após a ingestão do alimento associado. Palidez, letargia e, em alguns casos, diarreia posterior podem acompanhar. A ausência de urticária ou sintomas respiratórios imediatos ajuda a diferenciar o padrão clássico de reações mediadas por IgE."
+    ],
+    [
+      "Primeiro avalie gravidade e alternativas",
+      "Prostração, vômitos intensos e baixa perfusão podem indicar desidratação ou choque e exigem cuidado imediato. Gastroenterite, sepse, obstrução e outras causas de vômitos devem ser consideradas conforme o exame. Evite atribuir todo episódio tardio de vômitos a um alimento sem avaliar o quadro atual."
+    ],
+    [
+      "Não confirme por provocação caseira após reação preocupante",
+      "Documente alimento, tempo, sintomas, recorrência e atendimento recebido. O especialista pode orientar exclusão dirigida e decidir sobre eventual provocação oral em ambiente com suporte apropriado. Teste alérgico isolado e retirada indiscriminada de alimentos não confirmam a síndrome."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "O intervalo entre alimento e vômitos faz parte da hipótese",
+      "html": "<p>Na FPIES aguda, vômitos repetidos podem começar cerca de uma a quatro horas após a ingestão do alimento associado. Palidez, letargia e, em alguns casos, diarreia posterior podem acompanhar. A ausência de urticária ou sintomas respiratórios imediatos ajuda a diferenciar o padrão clássico de reações mediadas por IgE.</p>"
+    },
+    {
+      "title": "Primeiro avalie gravidade e alternativas",
+      "html": "<p>Prostração, vômitos intensos e baixa perfusão podem indicar desidratação ou choque e exigem cuidado imediato. Gastroenterite, sepse, obstrução e outras causas de vômitos devem ser consideradas conforme o exame. Evite atribuir todo episódio tardio de vômitos a um alimento sem avaliar o quadro atual.</p>"
+    },
+    {
+      "title": "Não confirme por provocação caseira após reação preocupante",
+      "html": "<p>Documente alimento, tempo, sintomas, recorrência e atendimento recebido. O especialista pode orientar exclusão dirigida e decidir sobre eventual provocação oral em ambiente com suporte apropriado. Teste alérgico isolado e retirada indiscriminada de alimentos não confirmam a síndrome.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "AAAAI — consenso internacional de síndrome de enterocolite induzida por proteína alimentar",
+      "url": "https://education.aaaai.org/sites/default/files/International%20FPIES%20Guidelines.pdf"
+    },
+    {
+      "title": "Mapa mental — Alergia alimentar",
+      "url": "https://drive.google.com/file/d/1gAxbwSYH23-hzZC1Vcg5bFqK0HCizAh_/view"
+    }
+  ],
+  "case": {
+    "title": "Vômitos tardios após alimento novo",
+    "presentation": "Lactente tem vômitos repetidos, palidez e letargia duas horas após alimento novo, sem urticária.",
+    "question": "Qual é o passo inicial mais seguro?",
+    "options": [
+      "Reoferecer o alimento em casa para confirmar",
+      "Avaliar gravidade e diferenciais e considerar FPIES",
+      "Afastar a hipótese por não haver urticária",
+      "Tratar como intolerância leve sem avaliação"
+    ],
+    "answer": 1,
+    "explanation": "O intervalo e o padrão são compatíveis, mas o estado clínico precisa ser avaliado antes de qualquer confirmação.",
+    "reference": {
+      "title": "AAAAI — consenso internacional de síndrome de enterocolite induzida por proteína alimentar",
+      "url": "https://education.aaaai.org/sites/default/files/International%20FPIES%20Guidelines.pdf"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "fpies-aguda-vomitos-tardios-apos-alimento:f001",
+      "question": "Qual intervalo típico orienta a suspeita de FPIES aguda?",
+      "answer": "Vômitos aproximadamente uma a quatro horas após o alimento associado."
+    },
+    {
+      "id": "fpies-aguda-vomitos-tardios-apos-alimento:f002",
+      "question": "A ausência de urticária exclui FPIES?",
+      "answer": "Não. O padrão clássico não inclui manifestações imediatas típicas de reações cutâneas ou respiratórias mediadas por IgE."
+    }
+  ],
+  "questions": [
+    {
+      "id": "fpies-aguda-vomitos-tardios-apos-alimento:q001",
+      "stem": "Um lactente de sete meses apresenta vômitos repetidos e palidez cerca de duas horas após comer um alimento introduzido recentemente. Já teve quadro semelhante horas depois do mesmo alimento. Não houve urticária nem chiado, mas agora está prostrado e aceita pouco líquido. A família pensa em repetir o alimento em casa para ter certeza.\n\nQual orientação é mais apropriada?",
+      "options": [
+        "Procurar avaliação imediata pela gravidade, considerar FPIES e não fazer nova exposição por conta própria",
+        "Filmar uma nova exposição em casa antes de procurar avaliação",
+        "Descartar FPIES porque não houve manifestações cutâneas",
+        "Confirmar alergia apenas com dosagem de IgE e dispensar avaliação dos vômitos"
+      ],
+      "answer": 0,
+      "explanation": "O padrão temporal com recorrência sustenta a hipótese, mas prostração e baixa ingestão exigem avaliação imediata da hidratação e de outros diagnósticos.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Um lactente de sete meses apresenta vômitos repetidos e palidez cerca de duas horas após comer um alimento introduzido recentemente. Já teve quadro semelhante horas depois do mesmo alimento. Não houve urticária nem chiado, mas agora está prostrado e aceita pouco líquido. A família pensa em repetir o alimento em casa para ter certeza.\n\nQual orientação é mais apropriada?",
+        "options": [
+          "Procurar avaliação imediata pela gravidade, considerar FPIES e não fazer nova exposição por conta própria",
+          "Filmar uma nova exposição em casa antes de procurar avaliação",
+          "Descartar FPIES porque não houve manifestações cutâneas",
+          "Confirmar alergia apenas com dosagem de IgE e dispensar avaliação dos vômitos"
+        ],
+        "answer": 0,
+        "why": [
+          "O padrão temporal com recorrência sustenta a hipótese, mas prostração e baixa ingestão exigem avaliação imediata da hidratação e de outros diagnósticos.",
+          "Uma nova exposição não supervisionada pode produzir outra reação relevante e não deve ser usada para adiar o atendimento da criança prostrada.",
+          "Manifestações cutâneas imediatas não são necessárias para FPIES; a ausência delas não invalida um padrão gastrointestinal tardio compatível com a síndrome.",
+          "Uma dosagem isolada de IgE não confirma o mecanismo da FPIES nem avalia gravidade, desidratação e causas alternativas dos vômitos."
+        ],
+        "key": "A queixa aguda vem antes de testar ou rotular a alergia.",
+        "ref": "AAAAI — consenso internacional de síndrome de enterocolite induzida por proteína alimentar",
+        "url": "https://education.aaaai.org/sites/default/files/International%20FPIES%20Guidelines.pdf",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese própria com leitura textual dirigida do acervo e confronto com referências oficiais. Nenhum enunciado ou imagem do acervo foi importado.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "AAAAI — consenso internacional de síndrome de enterocolite induzida por proteína alimentar",
+        "url": "https://education.aaaai.org/sites/default/files/International%20FPIES%20Guidelines.pdf",
+        "scope": "Critérios clínicos para FPIES aguda, reconhecimento de gravidade e confirmação em ambiente apropriado."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Mapa mental — Alergia alimentar",
+        "url": "https://drive.google.com/file/d/1gAxbwSYH23-hzZC1Vcg5bFqK0HCizAh_/view",
+        "scope": "Leitura dirigida do bloco de enterocolite alimentar não mediada por IgE, confirmado visualmente. O intervalo típico e a conduta diagnóstica vêm do consenso. Arquivo no grupo “4. Alergia Alimentar” da coleção “Pediatria - Extensivo”; não equivale à leitura integral da pasta.",
+        "driveFileId": "1gAxbwSYH23-hzZC1Vcg5bFqK0HCizAh_",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}
