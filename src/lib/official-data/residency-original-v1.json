@@ -2452,5 +2452,104 @@
         "url": "https://anexos.cdn.selecao.net.br/uploads/861/concursos/1090/anexos/2211ef2f-1c3c-49f8-89f6-17c526818c8c.zip"
       }
     ]
+  },
+  {
+    "id": "res-uepa-esquema-vacinal-atrasado",
+    "area": "Pediatria",
+    "theme": "Atualização de esquema vacinal atrasado",
+    "stem": "Na UBS, a família apresenta a caderneta de uma criança com duas doses válidas registradas de uma vacina de rotina. A próxima dose atrasou vários meses. Não há contraindicação e a criança ainda está na faixa etária indicada. Como atualizar o esquema?",
+    "options": [
+      "Desconsiderar as doses anteriores se o prazo previsto foi ultrapassado.",
+      "Contar as doses válidas e completar as faltantes respeitando os intervalos e a idade recomendados.",
+      "Recomeçar a série porque os intervalos mínimos também são intervalos máximos.",
+      "Aguardar teste de anticorpos antes de completar qualquer esquema de rotina."
+    ],
+    "answer": 1,
+    "explanations": [
+      "Doses válidas e registradas continuam a contar após atraso.",
+      "O PNI orienta atualizar o esquema sem reiniciar as doses corretamente administradas.",
+      "Intervalo mínimo não significa prazo máximo para manter a validade de toda a série.",
+      "Teste de anticorpos não é pré-requisito geral para atualizar um esquema rotineiro documentado."
+    ],
+    "evidence": {
+      "title": "Ministério da Saúde · Manual de Normas e Procedimentos para Vacinação",
+      "url": "https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/guias-e-manuais/2024/manual-de-normas-e-procedimentos-para-vacinacao.pdf#page=114",
+      "year": 2024,
+      "section": "Atualização de esquemas registrados"
+    },
+    "origins": [
+      {
+        "exam": "uepa",
+        "year": 2022,
+        "question": 20,
+        "url": "https://daa.uepa.br/wp-content/uploads/2021/10/Boletim_-Quest_Grupo-A-Acesso-direto-PSURM_-2022.pdf"
+      }
+    ]
+  },
+  {
+    "id": "res-uepa-oncologia-paliacao-precoce",
+    "area": "Clínica Médica",
+    "theme": "Integração precoce de cuidados paliativos na oncologia",
+    "stem": "Uma paciente com neoplasia avançada está prestes a iniciar tratamento antineoplásico, mas segue com sintomas difíceis de controlar. Ela entende que só poderá ser atendida pela equipe de cuidados paliativos quando não houver mais opção oncológica. O que orientar?",
+    "options": [
+      "É preciso suspender o tratamento antineoplásico para iniciar qualquer cuidado paliativo.",
+      "O encaminhamento só deve ocorrer quando se estimarem dias de vida.",
+      "O acompanhamento especializado pode começar precocemente, em paralelo ao tratamento antineoplásico.",
+      "O encaminhamento só é possível se ela já estiver internada."
+    ],
+    "answer": 2,
+    "explanations": [
+      "As equipes podem atuar em paralelo.",
+      "O alívio de sintomas e a discussão de objetivos podem começar antes dos últimos dias de vida.",
+      "A ASCO recomenda integrar precocemente cuidados paliativos especializados no câncer avançado, junto com o tratamento ativo.",
+      "O cuidado paliativo especializado pode ser oferecido também em ambulatório."
+    ],
+    "evidence": {
+      "title": "ASCO · Palliative Care for Patients With Cancer",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38748941/",
+      "year": 2024,
+      "section": "Integração precoce ao tratamento ativo"
+    },
+    "origins": [
+      {
+        "exam": "uepa",
+        "year": 2023,
+        "question": 13,
+        "url": "https://daa.uepa.br/wp-content/uploads/2022/09/GrupoA-AcessoDireto2023.pdf"
+      }
+    ]
+  },
+  {
+    "id": "res-uepa-caso-controle-odds-calculo",
+    "area": "Medicina Preventiva e APS",
+    "theme": "Cálculo da razão de chances em caso-controle",
+    "stem": "Um estudo selecionou 100 casos e 100 controles. Entre os casos, 60 tinham a exposição investigada; entre os controles, 30 tinham a mesma exposição. Qual é a razão de chances de exposição entre casos e controles?",
+    "options": [
+      "2,0.",
+      "2,5.",
+      "1,5.",
+      "3,5."
+    ],
+    "answer": 3,
+    "explanations": [
+      "60/30 compara contagens, não as chances nos dois grupos.",
+      "Dividir 60/40 por 30/70 dá 3,5. O valor 2,5 não corresponde à razão entre essas duas chances.",
+      "60/40 é apenas a chance de exposição entre casos.",
+      "As chances são 60/40 entre casos e 30/70 entre controles; sua razão é 3,5."
+    ],
+    "evidence": {
+      "title": "CDC · Field Epidemiology Manual",
+      "url": "https://www.cdc.gov/field-epi-manual/php/chapters/analyze-interpret-data.html",
+      "year": 2025,
+      "section": "Seção Odds Ratio"
+    },
+    "origins": [
+      {
+        "exam": "uepa",
+        "year": 2026,
+        "question": 18,
+        "url": "https://prosel.uepa.br/wp-content/uploads/Grupo-A-Acesso-Direto2026.pdf"
+      }
+    ]
   }
 ]

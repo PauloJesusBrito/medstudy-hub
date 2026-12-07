@@ -25,7 +25,7 @@ export const residencyArchive: readonly ArchiveRow[] = [
   {exam:'psu-go',year:2026,edition:'Ingresso 2027',kind:'gabarito',link:'https://www.aremg.org.br/detalhes-do-processo/gabarito-preliminar-de-prova--psu-go-2027/2420',notes:'Publicação preliminar, com tipos distintos de provas.'},
   {exam:'acm',year:2026,edition:'Edição 2026',kind:'edital',link:'https://www.acm.org.br/prova-e-exame-residencia-medica-2026-acm/',notes:'Portal oficial com as publicações da edição.'},
   {exam:'acm',year:2025,edition:'Edição 2025',kind:'acervo',link:'https://sc.acm.org.br/prova-e-exame-residencia-medica-acm/',notes:'Arquivo oficial das publicações da edição.'},
-  {exam:'uepa',year:2026,edition:'Ingresso 2027',kind:'edital',link:'https://prosel.uepa.br/rm2027/',notes:'Edital e documentação do processo unificado do Pará.'},
+  {exam:'uepa',year:2026,edition:'Ingresso 2027',kind:'edital',link:'https://prosel.uepa.br/rm2027/',notes:'Grupo A: 100 questões nas cinco áreas básicas. Prova em 17/01/2027 e gabarito definitivo previsto para 05/02/2027, segundo o cronograma do edital; confira as atualizações no portal.'},
   {exam:'uepa',year:2026,edition:'Ingresso 2026',kind:'acervo',link:'https://prosel.uepa.br/rm2026/',notes:'Publicações por modalidade, incluindo cadernos/gabaritos.'},
   {exam:'uepa',year:2022,edition:'Ingresso 2022',kind:'acervo',link:'https://daa.uepa.br/3327/',notes:'Acervo do edital, provas e gabaritos do PSU 2022.'},
   {exam:'uepa',year:2023,edition:'Ingresso 2023',kind:'acervo',link:'https://daa.uepa.br/processo-seletivo-unificado-para-os-programas-de-residencia-medica-do-estado-do-para-2023/',notes:'Acervo do edital e da prova de acesso direto do PSU 2023.'},

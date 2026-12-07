@@ -115,7 +115,7 @@ test('ENARE aplica retificação posterior e agrega somente folhas oficiais entr
 
 test('UEPA filtra cinco cadernos e usa a resposta retificada da questão 73',async({page})=>{
  await page.goto('/residencia?uf=PA&selecao=uepa');
- await expect(page.getByText('SUS, políticas e organização da atenção primária: 15/50',{exact:true})).toBeVisible();
+ await expect(page.getByText('SUS, políticas e organização da atenção primária: 23/100',{exact:true})).toBeVisible();
  await page.getByRole('link',{name:'Abrir cadernos e corrigir minhas respostas'}).click();
  await expect(page.getByText('100 questões · Gabarito definitivo disponível')).toHaveCount(5);
  await page.getByRole('link',{name:'UEPA/PSU 2026 — Grupo A, Acesso Direto',exact:true}).click();

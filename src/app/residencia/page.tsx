@@ -122,7 +122,7 @@ export default async function ResidencyPage({searchParams}:{searchParams:Params}
       </section>}
       {uepaComparison && <section className="area-section">
         <h3>Temas nas primeiras questões da UEPA</h3>
-        <p>{uepaComparison.total} questões classificadas: as dez primeiras de cada prova Grupo A, de 2022 a 2026. Inclui temas de questões anuladas que apareceram nos cadernos; o recorte não representa as provas inteiras.</p>
+        <p>{uepaComparison.total} questões classificadas: as 20 primeiras de cada prova Grupo A, de 2022 a 2026. Inclui temas de questões anuladas que apareceram nos cadernos; o recorte não representa as provas inteiras.</p>
         <ul className="area-grid">{uepaComparison.topics.map(([name,count])=><li key={name} className="area-card"><strong>{name}: {count}/{uepaComparison.total}</strong><progress aria-label={name} value={count} max={uepaComparison.total}/></li>)}</ul>
       </section>}
       {sesgoComparison && <section className="area-section">
