@@ -1,0 +1,126 @@
+{
+  "schemaVersion": 1,
+  "id": "alta-apos-exacerbacao-de-asma-na-crianca",
+  "legacyIndex": null,
+  "area": "Pediatria",
+  "specialty": "Pneumologia pediátrica",
+  "title": "Alta após exacerbação de asma na criança: o que não pode faltar",
+  "subtitle": "Tratamento controlador, técnica inalatória, plano escrito e retorno",
+  "summary": [
+    [
+      "Melhora no atendimento não é o único requisito para alta",
+      "Confirme estabilidade clínica sustentada e possibilidade de cuidado em casa conforme a idade e a resposta ao tratamento. Considere histórico de exacerbações graves e acesso a medicações ou retorno. Se persistirem sinais de gravidade, siga avaliação e manejo no serviço."
+    ],
+    [
+      "Transforme a prescrição num plano que a família consiga usar",
+      "Revise o esquema com controlador que inclua corticoide inalatório conforme a faixa etária e a indicação. Demonstre a técnica do dispositivo e peça que a família mostre de volta, incluindo espaçador quando indicado. Diferencie controle de rotina e alívio de sintomas."
+    ],
+    [
+      "Planeje o que fazer se piorar e quando reavaliar",
+      "Forneça plano escrito com orientações e sinais de alerta, verifique disponibilidade das medicações e organize seguimento precoce. Na reavaliação, explore fatores que contribuíram para a crise, adesão, controle, técnica e barreiras de acesso."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Melhora no atendimento não é o único requisito para alta",
+      "html": "<p>Confirme estabilidade clínica sustentada e possibilidade de cuidado em casa conforme a idade e a resposta ao tratamento. Considere histórico de exacerbações graves e acesso a medicações ou retorno. Se persistirem sinais de gravidade, siga avaliação e manejo no serviço.</p>"
+    },
+    {
+      "title": "Transforme a prescrição num plano que a família consiga usar",
+      "html": "<p>Revise o esquema com controlador que inclua corticoide inalatório conforme a faixa etária e a indicação. Demonstre a técnica do dispositivo e peça que a família mostre de volta, incluindo espaçador quando indicado. Diferencie controle de rotina e alívio de sintomas.</p>"
+    },
+    {
+      "title": "Planeje o que fazer se piorar e quando reavaliar",
+      "html": "<p>Forneça plano escrito com orientações e sinais de alerta, verifique disponibilidade das medicações e organize seguimento precoce. Na reavaliação, explore fatores que contribuíram para a crise, adesão, controle, técnica e barreiras de acesso.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "GINA — guia resumido de asma de 2026",
+      "url": "https://ginasthma.org/wp-content/uploads/2026/07/GINA-Summary-Guide-2026-WEB-WMS.pdf#page=37"
+    }
+  ],
+  "case": {
+    "title": "Criança melhorou, mas não consegue usar o inalador",
+    "presentation": "Criança de oito anos está clinicamente melhor e tem alta considerada. A família demonstra técnica incorreta e não sabe quando retornar.",
+    "question": "Qual preparação é mais apropriada?",
+    "options": [
+      "Apenas entregar a receita e encerrar",
+      "Treinar técnica, revisar controlador, fornecer plano escrito e marcar retorno",
+      "Orientar só o medicamento de alívio em toda circunstância",
+      "Adiar qualquer explicação para uma consulta futura"
+    ],
+    "answer": 1,
+    "explanation": "A família precisa conseguir seguir o plano e reconhecer piora antes de sair; não basta uma melhora temporária no serviço.",
+    "reference": {
+      "title": "GINA — guia resumido de asma de 2026",
+      "url": "https://ginasthma.org/wp-content/uploads/2026/07/GINA-Summary-Guide-2026-WEB-WMS.pdf#page=37"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "alta-apos-exacerbacao-de-asma-na-crianca:f001",
+      "question": "Qual é uma forma de confirmar que a técnica foi aprendida?",
+      "answer": "Depois de demonstrar, peça que a criança ou o cuidador mostre como vai usar o dispositivo."
+    },
+    {
+      "id": "alta-apos-exacerbacao-de-asma-na-crianca:f002",
+      "question": "Por que agendar reavaliação após exacerbação?",
+      "answer": "Para revisar recuperação, controle, barreiras de acesso, técnica e plano de prevenção de nova crise."
+    }
+  ],
+  "questions": [
+    {
+      "id": "alta-apos-exacerbacao-de-asma-na-crianca:q001",
+      "stem": "Um menino de nove anos melhora após tratamento de uma exacerbação de asma e a equipe considera que há condições clínicas de alta. A família relata uso irregular do controlador, não sabe diferenciar os inaladores e erra a técnica com o espaçador durante a demonstração. A unidade ainda não definiu retorno.\n\nQual plano de alta é mais apropriado?",
+      "options": [
+        "Revisar o esquema, ensinar a técnica com verificação, entregar plano escrito e organizar retorno precoce",
+        "Prescrever sempre apenas o medicamento de alívio e dispensar retorno",
+        "Entregar a receita e adiar todos os esclarecimentos para eventual nova crise",
+        "Suspender a prevenção porque os sintomas melhoraram no atendimento"
+      ],
+      "answer": 0,
+      "explanation": "A alta inclui tornar o tratamento e as orientações executáveis, revisar controlador, técnica e barreiras, e planejar reavaliação para reduzir novas crises.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Um menino de nove anos melhora após tratamento de uma exacerbação de asma e a equipe considera que há condições clínicas de alta. A família relata uso irregular do controlador, não sabe diferenciar os inaladores e erra a técnica com o espaçador durante a demonstração. A unidade ainda não definiu retorno.\n\nQual plano de alta é mais apropriado?",
+        "options": [
+          "Revisar o esquema, ensinar a técnica com verificação, entregar plano escrito e organizar retorno precoce",
+          "Prescrever sempre apenas o medicamento de alívio e dispensar retorno",
+          "Entregar a receita e adiar todos os esclarecimentos para eventual nova crise",
+          "Suspender a prevenção porque os sintomas melhoraram no atendimento"
+        ],
+        "answer": 0,
+        "why": [
+          "A alta inclui tornar o tratamento e as orientações executáveis, revisar controlador, técnica e barreiras, e planejar reavaliação para reduzir novas crises.",
+          "Um plano centrado apenas no alívio não aborda o controle e risco futuro, sobretudo em uma criança que já teve exacerbação recente.",
+          "A família precisa saber utilizar o dispositivo e reconhecer sinais de piora antes de sair, e não apenas quando precisar retornar com urgência.",
+          "Melhora aguda não elimina a inflamação subjacente nem o risco de recorrência; planejamento preventivo deve ser revisado, não abandonado na alta."
+        ],
+        "key": "A alta só funciona se a família compreender e conseguir executar o plano.",
+        "ref": "GINA — guia resumido de asma de 2026",
+        "url": "https://ginasthma.org/wp-content/uploads/2026/07/GINA-Summary-Guide-2026-WEB-WMS.pdf#page=37",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "O único slide textual do grupo tem marca explícita de republicação não autorizada. A síntese alternativa segue GINA 2026, sem atribuir leitura ao grupo.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": false,
+    "externalReview": [
+      {
+        "title": "GINA — guia resumido de asma de 2026",
+        "url": "https://ginasthma.org/wp-content/uploads/2026/07/GINA-Summary-Guide-2026-WEB-WMS.pdf#page=37",
+        "scope": "Condições de alta, orientações e reavaliação precoce depois de exacerbação."
+      }
+    ],
+    "sourceCoverage": []
+  }
+}

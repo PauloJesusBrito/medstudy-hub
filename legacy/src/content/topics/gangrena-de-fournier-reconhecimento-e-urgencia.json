@@ -1,0 +1,126 @@
+{
+  "schemaVersion": 1,
+  "id": "gangrena-de-fournier-reconhecimento-e-urgencia",
+  "legacyIndex": null,
+  "area": "Urgência e Emergência",
+  "specialty": "Infecções graves",
+  "title": "Gangrena de Fournier: quando acionar a equipe cirúrgica",
+  "subtitle": "Dor perineal desproporcional, sinais discretos iniciais e necessidade de controle do foco",
+  "summary": [
+    [
+      "O exame da pele pode subestimar a gravidade",
+      "Dor perineal ou genital intensa e progressiva, edema, febre ou deterioração sistêmica levantam suspeita. Diabetes e imunossupressão são fatores associados, mas a ausência deles não exclui doença. Necrose, bolhas e crepitação podem surgir mais tarde ou nem estar presentes no início."
+    ],
+    [
+      "Acione cirurgia e suporte em paralelo quando a suspeita é alta",
+      "Trate como emergência e coordene reanimação conforme o quadro, avaliação para sepse e antimicrobianos conforme protocolo. A equipe cirúrgica precisa avaliar prontamente o controle do foco; exames complementares úteis não devem adiar uma resposta necessária diante de instabilidade ou alta suspeita."
+    ],
+    [
+      "Reavalie a evolução durante todo o atendimento",
+      "A progressão rápida e sinais de hipoperfusão exigem monitorização e comunicação clara. Antimicrobiano isolado não substitui avaliação do foco. O ensino deste capítulo é reconhecimento e escalonamento, não técnica cirúrgica."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "O exame da pele pode subestimar a gravidade",
+      "html": "<p>Dor perineal ou genital intensa e progressiva, edema, febre ou deterioração sistêmica levantam suspeita. Diabetes e imunossupressão são fatores associados, mas a ausência deles não exclui doença. Necrose, bolhas e crepitação podem surgir mais tarde ou nem estar presentes no início.</p>"
+    },
+    {
+      "title": "Acione cirurgia e suporte em paralelo quando a suspeita é alta",
+      "html": "<p>Trate como emergência e coordene reanimação conforme o quadro, avaliação para sepse e antimicrobianos conforme protocolo. A equipe cirúrgica precisa avaliar prontamente o controle do foco; exames complementares úteis não devem adiar uma resposta necessária diante de instabilidade ou alta suspeita.</p>"
+    },
+    {
+      "title": "Reavalie a evolução durante todo o atendimento",
+      "html": "<p>A progressão rápida e sinais de hipoperfusão exigem monitorização e comunicação clara. Antimicrobiano isolado não substitui avaliação do foco. O ensino deste capítulo é reconhecimento e escalonamento, não técnica cirúrgica.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "European Association of Urology — diretriz de infecções urológicas",
+      "url": "https://uroweb.org/guidelines/urological-infections/chapter/the-guideline"
+    }
+  ],
+  "case": {
+    "title": "Dor perineal e sinais sistêmicos com pele pouco alterada",
+    "presentation": "Pessoa com diabetes apresenta dor perineal que piorou rapidamente, taquicardia e edema discreto. Ainda não há necrose visível.",
+    "question": "Qual ação é mais apropriada?",
+    "options": [
+      "Esperar necrose para discutir com cirurgia",
+      "Acionar avaliação cirúrgica urgente e medidas iniciais conforme o quadro",
+      "Prescrever observação domiciliar por dois dias",
+      "Afastar infecção grave porque não há crepitação"
+    ],
+    "answer": 1,
+    "explanation": "A aparência da pele não exclui acometimento profundo e atrasar avaliação do foco pode agravar o quadro.",
+    "reference": {
+      "title": "European Association of Urology — diretriz de infecções urológicas",
+      "url": "https://uroweb.org/guidelines/urological-infections/chapter/the-guideline"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "gangrena-de-fournier-reconhecimento-e-urgencia:f001",
+      "question": "Necrose visível é necessária para suspeitar de Fournier?",
+      "answer": "Não. Dor e deterioração podem preceder alterações cutâneas marcantes."
+    },
+    {
+      "id": "gangrena-de-fournier-reconhecimento-e-urgencia:f002",
+      "question": "Antimicrobiano isolado substitui avaliação para controle cirúrgico de foco?",
+      "answer": "Não. Suporte, antimicrobianos e avaliação cirúrgica urgente devem ser coordenados conforme o quadro."
+    }
+  ],
+  "questions": [
+    {
+      "id": "gangrena-de-fournier-reconhecimento-e-urgencia:q001",
+      "stem": "Um homem de 57 anos com diabetes apresenta dor perineal intensa que progrediu nas últimas horas, febre e taquicardia. O exame mostra edema e eritema discretos, sem necrose evidente. A equipe considera esperar imagem antes de notificar cirurgia, embora a dor e o estado geral tenham piorado durante a avaliação.\n\nQual é a conduta mais apropriada?",
+      "options": [
+        "Acionar avaliação cirúrgica urgente e suporte imediato, sem esperar sinais cutâneos tardios",
+        "Descartar a hipótese por ausência de necrose visível",
+        "Esperar a imagem mesmo diante de piora, sem começar avaliação de sepse",
+        "Tratar apenas a dor e programar retorno ambulatorial"
+      ],
+      "answer": 0,
+      "explanation": "Dor desproporcional e deterioração podem refletir infecção profunda; suporte e avaliação rápida do foco são apropriados quando a suspeita clínica é alta.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Um homem de 57 anos com diabetes apresenta dor perineal intensa que progrediu nas últimas horas, febre e taquicardia. O exame mostra edema e eritema discretos, sem necrose evidente. A equipe considera esperar imagem antes de notificar cirurgia, embora a dor e o estado geral tenham piorado durante a avaliação.\n\nQual é a conduta mais apropriada?",
+        "options": [
+          "Acionar avaliação cirúrgica urgente e suporte imediato, sem esperar sinais cutâneos tardios",
+          "Descartar a hipótese por ausência de necrose visível",
+          "Esperar a imagem mesmo diante de piora, sem começar avaliação de sepse",
+          "Tratar apenas a dor e programar retorno ambulatorial"
+        ],
+        "answer": 0,
+        "why": [
+          "Dor desproporcional e deterioração podem refletir infecção profunda; suporte e avaliação rápida do foco são apropriados quando a suspeita clínica é alta.",
+          "A extensão visível da lesão pode subestimar a infecção, especialmente no início, e a falta de necrose não afasta a hipótese.",
+          "Métodos de imagem podem ajudar em situações selecionadas, mas não devem atrasar reavaliação à beira do leito nem resposta urgente à deterioração.",
+          "A progressão rápida com sinais sistêmicos exige abordagem de urgência e não é compatível com encaminhamento de rotina apenas para analgesia."
+        ],
+        "key": "Reconheça a discrepância entre dor intensa e alterações superficiais discretas.",
+        "ref": "European Association of Urology — diretriz de infecções urológicas",
+        "url": "https://uroweb.org/guidelines/urological-infections/chapter/the-guideline",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "O slide encontrado tem marca explícita de republicação não autorizada e não foi usado. A síntese é baseada na diretriz oficial.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": false,
+    "externalReview": [
+      {
+        "title": "European Association of Urology — diretriz de infecções urológicas",
+        "url": "https://uroweb.org/guidelines/urological-infections/chapter/the-guideline",
+        "scope": "Reconhecimento, envolvimento da equipe cirúrgica, suporte inicial e controle de foco na gangrena de Fournier."
+      }
+    ],
+    "sourceCoverage": []
+  }
+}

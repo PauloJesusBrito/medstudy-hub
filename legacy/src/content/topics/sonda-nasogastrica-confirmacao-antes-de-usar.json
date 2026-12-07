@@ -1,0 +1,135 @@
+{
+  "schemaVersion": 1,
+  "id": "sonda-nasogastrica-confirmacao-antes-de-usar",
+  "legacyIndex": null,
+  "area": "Fundamentos e habilidades médicas",
+  "specialty": "Segurança do paciente",
+  "title": "Sonda nasogástrica: confirme a posição antes do primeiro uso",
+  "subtitle": "Por que ausculta e aparência não bastam e como agir diante de dúvida",
+  "summary": [
+    [
+      "Antes do primeiro uso, confirme a posição de forma aceita pelo protocolo",
+      "A ponta pode estar em local incorreto mesmo sem tosse ou desconforto. Para sonda destinada ao estômago, um protocolo validado prevê pH do aspirado em faixa segura ou radiografia interpretada por profissional competente, conforme o cenário local."
+    ],
+    [
+      "Se o resultado não confirma a posição, não use a sonda",
+      "Não use ausculta após injeção de ar, aparência do aspirado ou ausência de sintomas como confirmação. Se não houver aspirado, se o pH exceder o limite do protocolo ou se a informação for incerta, faça a etapa de confirmação indicada antes de administrar dieta, medicamentos ou água."
+    ],
+    [
+      "Documente quem, quando e com qual evidência",
+      "Registre o método, resultado e liberação para uso no prontuário. Se houver suspeita de deslocamento, reavalie segundo a rotina institucional antes de reutilizar. O capítulo trata de verificação de segurança depois da passagem, não de instrução de inserção."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Antes do primeiro uso, confirme a posição de forma aceita pelo protocolo",
+      "html": "<p>A ponta pode estar em local incorreto mesmo sem tosse ou desconforto. Para sonda destinada ao estômago, um protocolo validado prevê pH do aspirado em faixa segura ou radiografia interpretada por profissional competente, conforme o cenário local.</p>"
+    },
+    {
+      "title": "Se o resultado não confirma a posição, não use a sonda",
+      "html": "<p>Não use ausculta após injeção de ar, aparência do aspirado ou ausência de sintomas como confirmação. Se não houver aspirado, se o pH exceder o limite do protocolo ou se a informação for incerta, faça a etapa de confirmação indicada antes de administrar dieta, medicamentos ou água.</p>"
+    },
+    {
+      "title": "Documente quem, quando e com qual evidência",
+      "html": "<p>Registre o método, resultado e liberação para uso no prontuário. Se houver suspeita de deslocamento, reavalie segundo a rotina institucional antes de reutilizar. O capítulo trata de verificação de segurança depois da passagem, não de instrução de inserção.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "NHS England — padrões de segurança para dispositivos médicos",
+      "url": "https://www.england.nhs.uk/patient-safety/patient-safety-insight/patient-safety-alerts/enduring-standards/standards-that-remain-valid/medical-device-safety/"
+    },
+    {
+      "title": "NHS England — alerta de segurança para posicionamento de sonda nasogástrica",
+      "url": "https://www.england.nhs.uk/2013/12/psa-ng-tube/"
+    }
+  ],
+  "case": {
+    "title": "Sonda nova sem confirmação",
+    "presentation": "Pessoa internada tem sonda nasogástrica recém-passada. Não houve tosse, mas não se obteve aspirado para teste.",
+    "question": "Qual é a conduta mais segura antes da dieta?",
+    "options": [
+      "Confirmar por ausculta de ar e iniciar dieta",
+      "Usar volume pequeno de água para testar",
+      "Não usar até confirmar por método aceito pelo protocolo",
+      "Presumir posição gástrica por ausência de sintomas"
+    ],
+    "answer": 2,
+    "explanation": "Sem confirmação apropriada, deve-se manter a sonda sem uso e seguir o fluxo institucional, que pode exigir radiografia.",
+    "reference": {
+      "title": "NHS England — padrões de segurança para dispositivos médicos",
+      "url": "https://www.england.nhs.uk/patient-safety/patient-safety-insight/patient-safety-alerts/enduring-standards/standards-that-remain-valid/medical-device-safety/"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "sonda-nasogastrica-confirmacao-antes-de-usar:f001",
+      "question": "Ausculta de ar é confirmação segura da posição da sonda?",
+      "answer": "Não. Siga os métodos validados no protocolo local."
+    },
+    {
+      "id": "sonda-nasogastrica-confirmacao-antes-de-usar:f002",
+      "question": "Pode administrar água para testar antes de confirmar a posição?",
+      "answer": "Não. Não administre água, dieta ou medicamentos enquanto houver dúvida sobre posição."
+    }
+  ],
+  "questions": [
+    {
+      "id": "sonda-nasogastrica-confirmacao-antes-de-usar:q001",
+      "stem": "Uma paciente hospitalizada recebeu sonda nasogástrica para dieta. A equipe não obteve aspirado para medir pH, mas durante a avaliação ouviu um ruído abdominal após insuflação de ar. Não houve tosse. A dieta já foi preparada e há pressão para iniciar a administração.\n\nQual decisão reduz o risco de uso incorreto?",
+      "options": [
+        "Iniciar dieta lenta porque a ausculta indicou posição gástrica",
+        "Não usar a sonda até obter confirmação por método apropriado conforme o protocolo",
+        "Testar a tolerância com uma dose de água e, se não houver tosse, usar",
+        "Registrar apenas o comprimento externo e presumir que a ponta está no estômago"
+      ],
+      "answer": 1,
+      "explanation": "A ausência de aspirado ou um resultado não confirmatório exige a próxima etapa prevista no protocolo, antes de usar a sonda.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Uma paciente hospitalizada recebeu sonda nasogástrica para dieta. A equipe não obteve aspirado para medir pH, mas durante a avaliação ouviu um ruído abdominal após insuflação de ar. Não houve tosse. A dieta já foi preparada e há pressão para iniciar a administração.\n\nQual decisão reduz o risco de uso incorreto?",
+        "options": [
+          "Iniciar dieta lenta porque a ausculta indicou posição gástrica",
+          "Não usar a sonda até obter confirmação por método apropriado conforme o protocolo",
+          "Testar a tolerância com uma dose de água e, se não houver tosse, usar",
+          "Registrar apenas o comprimento externo e presumir que a ponta está no estômago"
+        ],
+        "answer": 1,
+        "why": [
+          "Ausculta com ar não é método seguro de confirmação e não autoriza administrar dieta quando a localização ainda não foi demonstrada.",
+          "A ausência de aspirado ou um resultado não confirmatório exige a próxima etapa prevista no protocolo, antes de usar a sonda.",
+          "Água pela sonda também expõe a paciente se a ponta estiver em local inadequado, e não haver tosse durante o teste não comprova posição.",
+          "Comprimento externo pode ajudar a reconhecer deslocamento, mas não comprova por si só a localização anatômica inicial da ponta da sonda."
+        ],
+        "key": "Sem confirmação validada e registrada, não use a sonda.",
+        "ref": "NHS England — padrões de segurança para dispositivos médicos",
+        "url": "https://www.england.nhs.uk/patient-safety/patient-safety-insight/patient-safety-alerts/enduring-standards/standards-that-remain-valid/medical-device-safety/",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "O slide exibiu marca explícita de republicação não autorizada. A síntese usa fonte oficial de segurança e não atribui leitura à pasta.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": false,
+    "externalReview": [
+      {
+        "title": "NHS England — padrões de segurança para dispositivos médicos",
+        "url": "https://www.england.nhs.uk/patient-safety/patient-safety-insight/patient-safety-alerts/enduring-standards/standards-that-remain-valid/medical-device-safety/",
+        "scope": "Confirmação inicial da posição, métodos aceitos e práticas que não são seguras."
+      },
+      {
+        "title": "NHS England — alerta de segurança para posicionamento de sonda nasogástrica",
+        "url": "https://www.england.nhs.uk/2013/12/psa-ng-tube/",
+        "scope": "Necessidade de confirmar e documentar a posição antes de alimentação, medicamentos ou líquidos."
+      }
+    ],
+    "sourceCoverage": []
+  }
+}
