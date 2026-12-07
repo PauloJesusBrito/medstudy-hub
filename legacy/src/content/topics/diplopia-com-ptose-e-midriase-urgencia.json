@@ -1,0 +1,135 @@
+{
+  "schemaVersion": 1,
+  "id": "diplopia-com-ptose-e-midriase-urgencia",
+  "legacyIndex": null,
+  "area": "Urgência e Emergência",
+  "specialty": "Neuroftalmologia",
+  "title": "Diplopia aguda com ptose e midríase: reconheça a urgência",
+  "subtitle": "Suspeita de terceiro nervo craniano e avaliação neurovascular sem atraso",
+  "summary": [
+    [
+      "Reconheça o padrão antes de atribuir uma causa",
+      "Diplopia binocular aguda com ptose e limitação de movimentos oculares pode indicar disfunção do nervo oculomotor. Uma pupila mais dilatada e pouco reativa, especialmente com cefaleia nova, eleva a preocupação com causa compressiva e exige avaliação urgente."
+    ],
+    [
+      "Não atribua a neuropatia a diabetes apenas pelo antecedente",
+      "Fatores vasculares podem coexistir com outras causas. A suspeita de aneurisma ou outra condição neurovascular deve ser avaliada prontamente, conforme exame e protocolo de imagem da equipe. A presença de dor também não resolve o mecanismo sozinha."
+    ],
+    [
+      "Organize suporte e avaliação neurológica do quadro agudo",
+      "Avalie déficits associados, tempo de início e condição geral. Alteração de consciência, cefaleia importante ou déficit novo mudam prioridade. Encaminhe rapidamente para serviço com capacidade de neuroimagem e avaliação especializada, em vez de aguardar consulta ambulatorial."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Reconheça o padrão antes de atribuir uma causa",
+      "html": "<p>Diplopia binocular aguda com ptose e limitação de movimentos oculares pode indicar disfunção do nervo oculomotor. Uma pupila mais dilatada e pouco reativa, especialmente com cefaleia nova, eleva a preocupação com causa compressiva e exige avaliação urgente.</p>"
+    },
+    {
+      "title": "Não atribua a neuropatia a diabetes apenas pelo antecedente",
+      "html": "<p>Fatores vasculares podem coexistir com outras causas. A suspeita de aneurisma ou outra condição neurovascular deve ser avaliada prontamente, conforme exame e protocolo de imagem da equipe. A presença de dor também não resolve o mecanismo sozinha.</p>"
+    },
+    {
+      "title": "Organize suporte e avaliação neurológica do quadro agudo",
+      "html": "<p>Avalie déficits associados, tempo de início e condição geral. Alteração de consciência, cefaleia importante ou déficit novo mudam prioridade. Encaminhe rapidamente para serviço com capacidade de neuroimagem e avaliação especializada, em vez de aguardar consulta ambulatorial.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "American Academy of Ophthalmology — avaliação de paralisia adquirida do III par",
+      "url": "https://www.aao.org/eyenet/article/acquired-isolated-third-nerve-palsy"
+    },
+    {
+      "title": "ACR — critérios de imagem para órbitas, visão e perda visual",
+      "url": "https://acsearch.acr.org/docs/69486/Narrative"
+    }
+  ],
+  "case": {
+    "title": "Ptose aguda em pessoa com diabetes",
+    "presentation": "Pessoa com diabetes tem diplopia binocular súbita, ptose e pupila maior e pouco reativa no mesmo lado.",
+    "question": "Qual é a prioridade?",
+    "options": [
+      "Diagnosticar neuropatia diabética e observar sem imagem",
+      "Acionar avaliação urgente de causa neurovascular ou compressiva",
+      "Orientar óculos e reavaliar em seis meses",
+      "Afastar gravidade porque ainda enxerga com o outro olho"
+    ],
+    "answer": 1,
+    "explanation": "O padrão exige esclarecer uma causa compressiva, sem ancorar no diabetes.",
+    "reference": {
+      "title": "American Academy of Ophthalmology — avaliação de paralisia adquirida do III par",
+      "url": "https://www.aao.org/eyenet/article/acquired-isolated-third-nerve-palsy"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "diplopia-com-ptose-e-midriase-urgencia:f001",
+      "question": "Por que midríase importa nesse conjunto?",
+      "answer": "Pode apontar comprometimento pupilar associado e aumenta a suspeita de uma causa compressiva que merece avaliação urgente."
+    },
+    {
+      "id": "diplopia-com-ptose-e-midriase-urgencia:f002",
+      "question": "Diabetes garante uma paralisia de causa microvascular?",
+      "answer": "Não. A causa precisa ser avaliada conforme o padrão e a evolução, especialmente com sinais de alerta."
+    }
+  ],
+  "questions": [
+    {
+      "id": "diplopia-com-ptose-e-midriase-urgencia:q001",
+      "stem": "Um adulto com diabetes apresenta diplopia binocular de início agudo e ptose direita. O exame mostra dificuldade de mover o olho direito em várias direções, pupila direita dilatada e pouco reativa e cefaleia nova. A família pergunta se é razoável esperar porque ele já teve sintomas atribuídos à glicemia.\n\nQual conduta é mais apropriada?",
+      "options": [
+        "Atribuir a neuropatia ao diabetes e rever em consulta de rotina",
+        "Encaminhar para avaliação neurovascular urgente, considerando causa compressiva",
+        "Solicitar apenas exame refrativo antes de decidir se o quadro é neurológico",
+        "Esperar que a pupila volte ao normal antes de procurar serviço"
+      ],
+      "answer": 1,
+      "explanation": "O conjunto sugere déficit do terceiro par com sinal de alerta e exige investigação urgente, inclusive neuroimagem conforme avaliação do serviço.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Um adulto com diabetes apresenta diplopia binocular de início agudo e ptose direita. O exame mostra dificuldade de mover o olho direito em várias direções, pupila direita dilatada e pouco reativa e cefaleia nova. A família pergunta se é razoável esperar porque ele já teve sintomas atribuídos à glicemia.\n\nQual conduta é mais apropriada?",
+        "options": [
+          "Atribuir a neuropatia ao diabetes e rever em consulta de rotina",
+          "Encaminhar para avaliação neurovascular urgente, considerando causa compressiva",
+          "Solicitar apenas exame refrativo antes de decidir se o quadro é neurológico",
+          "Esperar que a pupila volte ao normal antes de procurar serviço"
+        ],
+        "answer": 1,
+        "why": [
+          "Ter diabetes aumenta a plausibilidade de algumas causas, mas não exclui mecanismo compressivo em quadro agudo com pupila comprometida e cefaleia.",
+          "O conjunto sugere déficit do terceiro par com sinal de alerta e exige investigação urgente, inclusive neuroimagem conforme avaliação do serviço.",
+          "Exame refrativo não esclarece o déficit motor ocular com alteração pupilar e não deve substituir investigação neurovascular apropriada quando há sinais de alerta.",
+          "Esperar resolução espontânea pode atrasar um diagnóstico urgente; o padrão observado precisa ser avaliado no momento em que está presente."
+        ],
+        "key": "Reconheça o conjunto ptose, diplopia e pupila alterada, e não presuma causa microvascular.",
+        "ref": "American Academy of Ophthalmology — avaliação de paralisia adquirida do III par",
+        "url": "https://www.aao.org/eyenet/article/acquired-isolated-third-nerve-palsy",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Os candidatos verificados (apostila e slide) tinham marcas explícitas de republicação não autorizada. O conteúdo segue fontes clínicas oficiais.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": false,
+    "externalReview": [
+      {
+        "title": "American Academy of Ophthalmology — avaliação de paralisia adquirida do III par",
+        "url": "https://www.aao.org/eyenet/article/acquired-isolated-third-nerve-palsy",
+        "scope": "Reconhecimento de sinais de compressão, prioridade de investigação e risco de atribuir a causa sem avaliação."
+      },
+      {
+        "title": "ACR — critérios de imagem para órbitas, visão e perda visual",
+        "url": "https://acsearch.acr.org/docs/69486/Narrative",
+        "scope": "Seleção de neuroimagem considerando diplopia, oftalmoplegia e contexto clínico."
+      }
+    ],
+    "sourceCoverage": []
+  }
+}

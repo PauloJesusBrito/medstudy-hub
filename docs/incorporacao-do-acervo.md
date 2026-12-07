@@ -762,3 +762,15 @@ A edição passa a 395 capítulos. As leituras abaixo são dirigidas, não abran
 | Urgência e Emergência | `suspeita-de-globo-ocular-aberto-protecao-inicial` | Sem leitura textual: Oftalmologia - Extensivo / 6. Traumatismos Oculares | O resumo verificado tem marca explícita de republicação não autorizada e não foi usado. Síntese clínica a partir de diretriz oficial. |
 | Clínica Médica | `colangite-biliar-primaria-colestase-e-ama` | Sem leitura textual: Hepatologia - Extensivo / 3. Hepatopatias Autoimunes | Resumo e slide verificados exibiram marcas de republicação não autorizada. A síntese segue diretrizes clínicas oficiais e não registra leitura da pasta. |
 | Urgência e Emergência | `insuficiencia-hepatica-aguda-encefalopatia-e-inr` | Sem leitura textual: Hepatologia - Extensivo / 9. Transplante Hepático e Hepatite Fulminante | Resumo e slide consultados na triagem têm marcas explícitas de republicação não autorizada. A síntese usa orientações oficiais. |
+
+## Lote de alertas visuais, ortopedia pediátrica e cuidados neonatais: cinco capítulos
+
+A edição passa a 400 capítulos. As leituras abaixo são dirigidas, não abrangem as questões, ilustrações ou o conjunto completo de arquivos dos grupos. Condutas ou gabaritos dos capítulos já revisados não foram alterados.
+
+| Área | Capítulo | Fonte do Drive | Escopo da leitura |
+|---|---|---|---|
+| Pediatria | `leucocoria-na-infancia-encaminhamento` | Sem leitura textual: Oftalmologia - Extensivo / 7. Tumores Oculares Malignos | Apostila, resumo e slide verificados têm marcas de republicação não autorizada. Não foram usados; as fontes clínicas são oficiais. |
+| Urgência e Emergência | `diplopia-com-ptose-e-midriase-urgencia` | Sem leitura textual: Oftalmologia - Extensivo / 5. Neuroftalmologia | Os candidatos verificados (apostila e slide) tinham marcas explícitas de republicação não autorizada. O conteúdo segue fontes clínicas oficiais. |
+| Ortopedia e Traumatologia | `avulsao-espinha-tibial-na-crianca-apos-trauma` | Sem leitura textual: Ortopedia - Extensivo / 9. Ombro e Joelho Pediátrico | Resumo e slide verificados exibiram marcas de republicação não autorizada e foram excluídos. O capítulo usa diretriz oficial. |
+| Pediatria | `enterocolite-necrosante-alertas-no-prematuro` | Sem leitura textual: Pediatria - Extensivo / 23. Cuidados Neonatais | Resumo e slide verificados têm marcas explícitas de republicação não autorizada. Este resumo segue referências oficiais, sem crédito de leitura no Drive. |
+| Pediatria | `retinopatia-prematuridade-triagem-e-retorno` | Sem leitura textual: Oftalmologia - Extensivo / 9. Doenças do Polo Posterior | O resumo e o slide verificados exibem marcas de republicação não autorizada. A síntese se baseia nas referências oficiais. |

@@ -1,0 +1,135 @@
+{
+  "schemaVersion": 1,
+  "id": "retinopatia-prematuridade-triagem-e-retorno",
+  "legacyIndex": null,
+  "area": "Pediatria",
+  "specialty": "Neonatologia e oftalmologia",
+  "title": "Retinopatia da prematuridade: não perca a triagem depois da alta",
+  "subtitle": "Elegibilidade, idade pós-menstrual e acompanhamento até liberação especializada",
+  "summary": [
+    [
+      "Exame externo do olho não substitui o rastreamento da retina",
+      "A retinopatia da prematuridade pode evoluir sem sinais visíveis pela família. Peso ao nascer, idade gestacional e curso neonatal ajudam a decidir elegibilidade conforme protocolo. Reflexo vermelho normal não substitui exame apropriado da retina em criança de risco."
+    ],
+    [
+      "O primeiro exame depende de maturidade e protocolo",
+      "Organize a triagem em tempo oportuno com neonatologia e oftalmologia, utilizando idade pós-menstrual ou pós-natal conforme a orientação do serviço. Não marque pelo mesmo calendário fixo para todos os prematuros nem espere que apareça queixa visual."
+    ],
+    [
+      "A alta não encerra o rastreamento",
+      "Se a criança sair antes de concluir o seguimento, a equipe deve registrar a indicação, a data planejada, o local e a referência responsável. Exames subsequentes são definidos pelos achados especializados. A unidade de atenção primária pode conferir a realização do retorno e ajudar a evitar perda de seguimento."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Exame externo do olho não substitui o rastreamento da retina",
+      "html": "<p>A retinopatia da prematuridade pode evoluir sem sinais visíveis pela família. Peso ao nascer, idade gestacional e curso neonatal ajudam a decidir elegibilidade conforme protocolo. Reflexo vermelho normal não substitui exame apropriado da retina em criança de risco.</p>"
+    },
+    {
+      "title": "O primeiro exame depende de maturidade e protocolo",
+      "html": "<p>Organize a triagem em tempo oportuno com neonatologia e oftalmologia, utilizando idade pós-menstrual ou pós-natal conforme a orientação do serviço. Não marque pelo mesmo calendário fixo para todos os prematuros nem espere que apareça queixa visual.</p>"
+    },
+    {
+      "title": "A alta não encerra o rastreamento",
+      "html": "<p>Se a criança sair antes de concluir o seguimento, a equipe deve registrar a indicação, a data planejada, o local e a referência responsável. Exames subsequentes são definidos pelos achados especializados. A unidade de atenção primária pode conferir a realização do retorno e ajudar a evitar perda de seguimento.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "Ministério da Saúde — Manual do Método Canguru: seguimento compartilhado",
+      "url": "https://bvsms.saude.gov.br/bvs/publicacoes/manual_metodo_canguru_seguimento_compartilhado.pdf#page=213"
+    },
+    {
+      "title": "AAP — triagem para retinopatia da prematuridade",
+      "url": "https://publications.aap.org/pediatrics/article-abstract/142/6/e20183061/37478"
+    }
+  ],
+  "case": {
+    "title": "Prematuro de risco recebe alta antes de completar os exames",
+    "presentation": "A equipe prepara alta de prematuro que precisa repetir avaliação de retina. A família não percebe alterações nos olhos.",
+    "question": "Qual deve ser a prioridade?",
+    "options": [
+      "Planejar retorno oftalmológico com data, serviço e responsabilidade definidos",
+      "Suspender seguimento porque não há alteração aparente",
+      "Substituir acompanhamento por reflexo vermelho normal na UBS",
+      "Adiar agendamento até a família relatar queixa visual"
+    ],
+    "answer": 0,
+    "explanation": "A triagem seriada precisa continuar no tempo indicado mesmo se a criança estiver clinicamente bem e não houver sinal externo.",
+    "reference": {
+      "title": "Ministério da Saúde — Manual do Método Canguru: seguimento compartilhado",
+      "url": "https://bvsms.saude.gov.br/bvs/publicacoes/manual_metodo_canguru_seguimento_compartilhado.pdf#page=213"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "retinopatia-prematuridade-triagem-e-retorno:f001",
+      "question": "O teste do reflexo vermelho substitui o exame de retina do prematuro de risco?",
+      "answer": "Não. São exames diferentes e um reflexo normal não libera do rastreamento indicado."
+    },
+    {
+      "id": "retinopatia-prematuridade-triagem-e-retorno:f002",
+      "question": "O que documentar na alta se o rastreamento ainda não terminou?",
+      "answer": "Data prevista, serviço responsável e plano para garantir o retorno."
+    }
+  ],
+  "questions": [
+    {
+      "id": "retinopatia-prematuridade-triagem-e-retorno:q001",
+      "stem": "Um recém-nascido pré-termo elegível para rastreamento de retinopatia sairá da unidade neonatal antes da próxima avaliação de retina. O teste do reflexo vermelho é normal, o bebê ganha peso e os responsáveis não percebem alterações visuais. Na reunião de alta, ainda não há retorno oftalmológico confirmado.\n\nQual é a medida mais apropriada?",
+      "options": [
+        "Agendar e comunicar o retorno conforme calendário especializado e garantir continuidade após a alta",
+        "Interromper o rastreio porque o reflexo vermelho foi normal",
+        "Aguardar que a família note dificuldade visual para encaminhar",
+        "Marcar avaliação indiferenciada para todos os prematuros muitos meses depois da alta"
+      ],
+      "answer": 0,
+      "explanation": "Um plano com data, serviço e acompanhamento reduz perdas de janela e permite completar avaliações conforme maturidade e evolução da retina da criança.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Um recém-nascido pré-termo elegível para rastreamento de retinopatia sairá da unidade neonatal antes da próxima avaliação de retina. O teste do reflexo vermelho é normal, o bebê ganha peso e os responsáveis não percebem alterações visuais. Na reunião de alta, ainda não há retorno oftalmológico confirmado.\n\nQual é a medida mais apropriada?",
+        "options": [
+          "Agendar e comunicar o retorno conforme calendário especializado e garantir continuidade após a alta",
+          "Interromper o rastreio porque o reflexo vermelho foi normal",
+          "Aguardar que a família note dificuldade visual para encaminhar",
+          "Marcar avaliação indiferenciada para todos os prematuros muitos meses depois da alta"
+        ],
+        "answer": 0,
+        "why": [
+          "Um plano com data, serviço e acompanhamento reduz perdas de janela e permite completar avaliações conforme maturidade e evolução da retina da criança.",
+          "Reflexo vermelho normal não substitui o exame especializado da retina nem indica que a criança elegível já completou seguimento indicado pelo protocolo.",
+          "A retinopatia pode não gerar queixa observável pela família, de modo que aguardar sintomas pode atrasar diagnóstico e cuidado em período crítico.",
+          "O calendário depende da idade, do risco e dos achados. Uma data tardia e uniforme não substitui seguimento planejado pela equipe neonatal."
+        ],
+        "key": "Na alta, garanta o próximo exame, não apenas a orientação genérica de acompanhamento.",
+        "ref": "Ministério da Saúde — Manual do Método Canguru: seguimento compartilhado",
+        "url": "https://bvsms.saude.gov.br/bvs/publicacoes/manual_metodo_canguru_seguimento_compartilhado.pdf#page=213",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "O resumo e o slide verificados exibem marcas de republicação não autorizada. A síntese se baseia nas referências oficiais.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": false,
+    "externalReview": [
+      {
+        "title": "Ministério da Saúde — Manual do Método Canguru: seguimento compartilhado",
+        "url": "https://bvsms.saude.gov.br/bvs/publicacoes/manual_metodo_canguru_seguimento_compartilhado.pdf#page=213",
+        "scope": "Rastreamento e continuidade do cuidado ocular no prematuro após a alta."
+      },
+      {
+        "title": "AAP — triagem para retinopatia da prematuridade",
+        "url": "https://publications.aap.org/pediatrics/article-abstract/142/6/e20183061/37478",
+        "scope": "Critérios de elegibilidade e planejamento de exames conforme idade e achados."
+      }
+    ],
+    "sourceCoverage": []
+  }
+}
