@@ -1,0 +1,138 @@
+{
+  "schemaVersion": 1,
+  "id": "raynaud-isquemia-digital-sinais-de-alerta",
+  "legacyIndex": null,
+  "area": "Clínica Médica",
+  "specialty": "Reumatologia",
+  "title": "Raynaud ou isquemia digital persistente: quando não é só uma crise habitual",
+  "subtitle": "Dor contínua, lesão de pele e prioridade de avaliação vascular",
+  "summary": [
+    [
+      "Pergunte se o dedo recupera cor e função depois da crise",
+      "Crises de Raynaud podem ser episódicas e reversíveis. Dor persistente, mudança de cor que não regride, assimetria marcada, ferida ou necrose sugerem comprometimento diferente de uma simples crise transitória. Compare com o padrão habitual."
+    ],
+    [
+      "Considere mais de uma causa de redução aguda do fluxo",
+      "Em esclerose sistêmica e outras condições, o quadro vascular pode ser complexo. Examine perfusão, cor, temperatura, pulsos acessíveis e lesões de pele. Em caso de suspeita de isquemia ou infecção, organize avaliação urgente, sem depender apenas de aquecimento."
+    ],
+    [
+      "Diferencie autocuidado de prevenção e avaliação de uma urgência",
+      "Medidas para evitar frio fazem parte do cuidado de episódios leves, mas não substituem atendimento quando há alteração persistente ou ameaça tecidual. A equipe avalia necessidade de exames, suporte e tratamento direcionado conforme causa e gravidade."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Pergunte se o dedo recupera cor e função depois da crise",
+      "html": "<p>Crises de Raynaud podem ser episódicas e reversíveis. Dor persistente, mudança de cor que não regride, assimetria marcada, ferida ou necrose sugerem comprometimento diferente de uma simples crise transitória. Compare com o padrão habitual.</p>"
+    },
+    {
+      "title": "Considere mais de uma causa de redução aguda do fluxo",
+      "html": "<p>Em esclerose sistêmica e outras condições, o quadro vascular pode ser complexo. Examine perfusão, cor, temperatura, pulsos acessíveis e lesões de pele. Em caso de suspeita de isquemia ou infecção, organize avaliação urgente, sem depender apenas de aquecimento.</p>"
+    },
+    {
+      "title": "Diferencie autocuidado de prevenção e avaliação de uma urgência",
+      "html": "<p>Medidas para evitar frio fazem parte do cuidado de episódios leves, mas não substituem atendimento quando há alteração persistente ou ameaça tecidual. A equipe avalia necessidade de exames, suporte e tratamento direcionado conforme causa e gravidade.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "British Society for Rheumatology — diretriz de esclerose sistêmica",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11534099/"
+    },
+    {
+      "title": "Doenças Inflamatórias do Tecido Conjuntivo I",
+      "url": "https://drive.google.com/file/d/11GaV6oW2pCaddPlkw6Mk3-AOeU3Zbl1E/view"
+    }
+  ],
+  "case": {
+    "title": "Mudança em relação a crises anteriores",
+    "presentation": "Pessoa com Raynaud relata que um dedo permanece doloroso e escurecido por horas, diferente dos episódios prévios que revertiam com aquecimento.",
+    "question": "Qual orientação é mais apropriada?",
+    "options": [
+      "Avaliar com urgência para possível isquemia digital",
+      "Tratar como crise habitual e aguardar dias",
+      "Usar somente fotografia para descartar gravidade",
+      "Afastar complicação porque outros dedos estão normais"
+    ],
+    "answer": 0,
+    "explanation": "Uma alteração persistente em um dedo pode indicar isquemia, mesmo com os outros dedos preservados.",
+    "reference": {
+      "title": "British Society for Rheumatology — diretriz de esclerose sistêmica",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11534099/"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "raynaud-isquemia-digital-sinais-de-alerta:f001",
+      "question": "Qual aspecto separa uma crise típica de um sinal de alerta?",
+      "answer": "Persistência, dor importante, assimetria ou dano tecidual, em vez de reversão como ocorreu nos episódios habituais."
+    },
+    {
+      "id": "raynaud-isquemia-digital-sinais-de-alerta:f002",
+      "question": "Medidas de aquecimento substituem avaliação de dedo doloroso e escurecido persistentemente?",
+      "answer": "Não. Esse padrão exige reavaliação da perfusão e do risco de lesão."
+    }
+  ],
+  "questions": [
+    {
+      "id": "raynaud-isquemia-digital-sinais-de-alerta:q001",
+      "stem": "Uma mulher com esclerose sistêmica tem episódios conhecidos de Raynaud que geralmente melhoram logo após se aquecer. Hoje, um dedo está intensamente doloroso, frio e com coloração escura que não regride há horas. Os outros dedos se recuperaram normalmente e não há história de trauma recente.\n\nQual é o próximo passo mais apropriado?",
+      "options": [
+        "Orientar somente aquecimento e nova consulta em alguns dias",
+        "Acionar avaliação urgente para possível isquemia digital e ameaça tecidual",
+        "Presumir crise benigna porque os outros dedos melhoraram",
+        "Considerar cor isoladamente e não avaliar dor ou perfusão"
+      ],
+      "answer": 1,
+      "explanation": "O padrão persistente e focal em pessoa com risco vascular levanta preocupação de isquemia e justifica avaliação rápida, sem presumir apenas vasoespasmo transitório.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Uma mulher com esclerose sistêmica tem episódios conhecidos de Raynaud que geralmente melhoram logo após se aquecer. Hoje, um dedo está intensamente doloroso, frio e com coloração escura que não regride há horas. Os outros dedos se recuperaram normalmente e não há história de trauma recente.\n\nQual é o próximo passo mais apropriado?",
+        "options": [
+          "Orientar somente aquecimento e nova consulta em alguns dias",
+          "Acionar avaliação urgente para possível isquemia digital e ameaça tecidual",
+          "Presumir crise benigna porque os outros dedos melhoraram",
+          "Considerar cor isoladamente e não avaliar dor ou perfusão"
+        ],
+        "answer": 1,
+        "why": [
+          "A ausência de reversão e o desconforto intenso distinguem este episódio dos anteriores e não devem aguardar vários dias para avaliação adequada.",
+          "O padrão persistente e focal em pessoa com risco vascular levanta preocupação de isquemia e justifica avaliação rápida, sem presumir apenas vasoespasmo transitório.",
+          "Melhora dos demais dedos não exclui redução importante de fluxo no dedo que permaneceu doloroso e escurecido, especialmente diante da mudança de padrão.",
+          "A avaliação de perfusão e lesão tecidual precisa combinar cor, temperatura, dor, evolução e outros achados clínicos; a cor isolada não basta."
+        ],
+        "key": "Compare com o padrão habitual e trate persistência dolorosa como sinal de alerta.",
+        "ref": "British Society for Rheumatology — diretriz de esclerose sistêmica",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11534099/",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese própria com leitura textual dirigida do acervo e confronto com referências oficiais. Nenhum enunciado ou imagem do acervo foi importado.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "British Society for Rheumatology — diretriz de esclerose sistêmica",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11534099/",
+        "scope": "Reconhecimento de vasculopatia digital, lesão tecidual e necessidade de atenção urgente."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Doenças Inflamatórias do Tecido Conjuntivo I",
+        "url": "https://drive.google.com/file/d/11GaV6oW2pCaddPlkw6Mk3-AOeU3Zbl1E/view",
+        "scope": "Leitura do trecho que relaciona Raynaud e vasculopatia digital na esclerose sistêmica; orientação de urgência conferida na diretriz. Arquivo no grupo “Doenças inflamatórias do tecido conjuntivo I” da coleção “Reumatologia”; não equivale à leitura integral da pasta.",
+        "driveFileId": "11GaV6oW2pCaddPlkw6Mk3-AOeU3Zbl1E",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}
