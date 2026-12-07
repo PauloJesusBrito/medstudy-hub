@@ -104,3 +104,14 @@ test('Goiás separa duas seleções e retificações de acesso direto',()=>{
  expect(compareSesGoOpening()).toMatchObject({total:50,years:[2022,2023,2024,2025,2026]});
  expect(compareSesGoOpening().topics[0]).toEqual(['Cirurgia digestiva, hepatobiliar e parede abdominal',17]);
 });
+
+test('SES-DF separa seleção regular e vagas remanescentes de 2024',()=>{
+ const sheets=publicOfficialSheets('ses-df');
+ expect(sheets.map(s=>[s.edition,s.questions,s.alternatives,s.minutes])).toEqual([['2024',100,4,240],['2024',100,4,240]]);
+ const keys=sheets.map(s=>findOfficialSheet(s.id)!.answers);
+ expect(keys.map(k=>k.flatMap((x,i)=>x===null?[i+1]:[]))).toEqual([[13,34,38,72,76,80,99],[6]]);
+ expect(keys[0][23]).toBe('A');
+ expect(sheets[0].rectification).toContain('2024010981958595');
+ expect(examsFor('AC','','').map(e=>e.id)).toContain('fundhacre');
+ expect(publicOfficialSheets('fundhacre')).toHaveLength(0);
+});

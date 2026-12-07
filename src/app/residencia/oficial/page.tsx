@@ -5,7 +5,7 @@ export const metadata = { title: 'Cadernos oficiais de Residência' };
 type Params = Promise<{ prova?: string | string[]; banca?: string | string[] }>;
 export default async function OfficialResidencyPage({searchParams}:{searchParams:Params}) {
   const {prova,banca}=await searchParams;
-  const board=banca==='amp'||banca==='amrigs'||banca==='fmusp'||banca==='enare'||banca==='uepa'||banca==='sus-pe'||banca==='sus-sp'||banca==='ses-go'||banca==='psu-go' ? banca : '';
+  const board=banca==='amp'||banca==='amrigs'||banca==='fmusp'||banca==='enare'||banca==='uepa'||banca==='sus-pe'||banca==='sus-sp'||banca==='ses-go'||banca==='psu-go'||banca==='ses-df' ? banca : '';
   const selected=typeof prova==='string' && publicOfficialSheet(prova);
   return <>
     <p><a href={board ? '/residencia?selecao='+board+'#modelo' : '/residencia'}>Voltar ao acervo de Residência</a></p>
@@ -23,6 +23,7 @@ export default async function OfficialResidencyPage({searchParams}:{searchParams
       <a href="/residencia/oficial?banca=sus-sp" aria-current={board==='sus-sp'?'page':undefined}>SUS-SP</a>
       <a href="/residencia/oficial?banca=ses-go" aria-current={board==='ses-go'?'page':undefined}>SES-GO (UFG)</a>
       <a href="/residencia/oficial?banca=psu-go" aria-current={board==='psu-go'?'page':undefined}>PSU Goiás (AGRM)</a>
+      <a href="/residencia/oficial?banca=ses-df" aria-current={board==='ses-df'?'page':undefined}>SES-DF</a>
       <a href="/residencia/oficial?banca=amp" aria-current={board==='amp'?'page':undefined}>Exame AMP</a>
     </nav>
     <ul className="file-list">{publicOfficialSheets(board).map(sheet=><li key={sheet.id}>

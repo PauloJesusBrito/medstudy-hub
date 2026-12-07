@@ -53,6 +53,14 @@ export const exams = [
     type:'unificado', format:'Acesso direto: 100 questões, quatro alternativas e quatro horas nos cinco editais conferidos.',
     source:'https://sistemas.institutoverbena.ufg.br/2026/coreme-ses/', papers:'https://sistemas.institutoverbena.ufg.br/2026/coreme-ses/sistema/provas_gabaritos/Provas_gabaritos_finais_COREME_SES-2026-%23%24%23%24R.html',
     model:null, coverage:'Cinco edições de ingresso de 2022 a 2026. Em 2026, a folha corresponde apenas ao caderno Tipo A da seleção regular. O SES-GO não é o processo PSU-GO da AGRM.', seconds:180 },
+  { id:'ses-df', uf:'DF', name:'SES-DF — Residência Médica', group:'Secretaria de Saúde do Distrito Federal / ESP-DF', board:'IADES', edition:'2026',
+    type:'unificado', format:'No ingresso 2024, os dois cadernos verificados têm 100 questões, quatro alternativas e quatro horas.',
+    source:'https://www.iades.com.br/inscricao/ProcessoSeletivo.aspx?id=6cd9442a18', papers:'https://www.iades.com.br/inscricao/ProcessoSeletivo.aspx?id=73e05dc0b0',
+    model:null, coverage:'Em 2024, a prova regular RM-1 Tipo A e a de vagas remanescentes RM-2 Tipo U são processos distintos. O caderno regular de 2026 está no Ambiente do Candidato. Gabarito separado não habilita correção.', seconds:180 },
+  { id:'fundhacre', uf:'AC', name:'FUNDHACRE — Residência Médica do Acre', group:'Fundação Hospital Estadual do Acre / SESACRE', board:'COREME / FUNDHACRE', edition:'2027',
+    type:'institucional', format:'A seleção local usa nota do ENARE/Enamed no acesso direto dos ingressos 2026 e 2027; não é outro caderno.',
+    source:'https://estado.ac.gov.br/acre/chamadas-publicas-e-editais/', papers:null,
+    model:null, coverage:'Editais de 2022 a 2027 e gabaritos pós-recursos de 2022, 2023 e 2025. Os cadernos locais correspondentes não foram confirmados. Uso da nota Enamed em seleção própria não significa constar no Anexo I da FGV.', seconds:180 },
 ] as const;
 
 export type ResidencyExam = (typeof exams)[number];
