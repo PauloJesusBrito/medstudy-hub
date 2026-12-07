@@ -1,0 +1,973 @@
+{
+  "edition": "2026/27",
+  "year": 2026,
+  "modality": "acesso direto",
+  "checkedThrough": "2026-08-31",
+  "source": "https://enare2026.conhecimento.fgv.br/instituicoes/medica-acesso-direto/",
+  "states": {
+    "AL": [
+      [
+        "Maceió",
+        "Universidade Estadual de Ciências da Saúde de Alagoas"
+      ],
+      [
+        "Maceió",
+        "Universidade Federal de Alagoas"
+      ]
+    ],
+    "AM": [
+      [
+        "Manaus",
+        "Fundação Universidade do Amazonas - FUA"
+      ]
+    ],
+    "AP": [
+      [
+        "Macapá",
+        "FUNDAÇÃO UNIVERSIDADE FEDERAL DO AMAPÁ"
+      ]
+    ],
+    "BA": [
+      [
+        "Barreiras",
+        "HOSPITAL DO OESTE"
+      ],
+      [
+        "Feira de Santana",
+        "Hospital Geral Cleriston Andrade"
+      ],
+      [
+        "Guanambi",
+        "HOSPITAL GERAL DE GUANAMBI"
+      ],
+      [
+        "Ilhéus",
+        "Hospital Regional Costa do Cacau"
+      ],
+      [
+        "Irecê",
+        "Hospital Regional Dr. Mário Dourado Sobrinho"
+      ],
+      [
+        "Jequié",
+        "Hospital Geral Prado Valadares"
+      ],
+      [
+        "Juazeiro",
+        "FUNDO MUNICIPAL DE SAÚDE DE JUAZEIRO BAHIA"
+      ],
+      [
+        "Juazeiro",
+        "HOSPITAL REGIONAL DE JUAZEIRO"
+      ],
+      [
+        "Lauro de Freitas",
+        "HOSPITAL METROPOLITANO - SA"
+      ],
+      [
+        "Salvador",
+        "CENTRO ESTADUAL DE PREVENÇÃO E REABILITAÇÃO DA PESSOA COM DEFICIÊNCIA"
+      ],
+      [
+        "Salvador",
+        "Fundação ABM de Pesquisa e Extensão na Área da Saúde FABAMED / Hospital Estadual 2 de julho"
+      ],
+      [
+        "Salvador",
+        "Fundação Estatal de Saúde da Família"
+      ],
+      [
+        "Salvador",
+        "Fundo Estadual de Saúde - Secretaria da Saúde do Estado da Bahia"
+      ],
+      [
+        "Salvador",
+        "Hospital Ana Nery"
+      ],
+      [
+        "Salvador",
+        "Hospital da Mulher Maria Luzia Costa dos Santos"
+      ],
+      [
+        "Salvador",
+        "Hospital do Subúrbio / Prodal Saude"
+      ],
+      [
+        "Salvador",
+        "Hospital Geral Ernesto Simões Filho"
+      ],
+      [
+        "Salvador",
+        "HOSPITAL GERAL ROBERTO SANTOS"
+      ],
+      [
+        "Salvador",
+        "Hospital Juliano Moreira"
+      ],
+      [
+        "Salvador",
+        "Hospital Ortopedico do Estado da Bahia"
+      ],
+      [
+        "Salvador",
+        "Instituto de Ensino e Saude S/A"
+      ],
+      [
+        "Salvador",
+        "INSTITUTO DE PERINATOLOGIA DA BAHIA"
+      ],
+      [
+        "Salvador",
+        "INSTUTUTO COUTO MAIA"
+      ],
+      [
+        "Salvador",
+        "Universidade Federal da Bahia"
+      ],
+      [
+        "Santo Antônio de Jesus",
+        "Hospital Regional de Santo Antônio de Jesus"
+      ],
+      [
+        "Teixeira de Freitas",
+        "Hospital Estadual Costa das Baleias"
+      ],
+      [
+        "Vitória da Conquista",
+        "COMPLEXO HOSPITALAR DE VITÓRIA DA CONQUISTA"
+      ]
+    ],
+    "CE": [
+      [
+        "Barbalha",
+        "Universidade Federal do Cariri"
+      ],
+      [
+        "Brejo Santo",
+        "INSTITUTO MADRE TERESA DE APOIO A VIDA"
+      ],
+      [
+        "Crato",
+        "Hospital e Maternidade São Francisco de Assis"
+      ],
+      [
+        "Fortaleza",
+        "Escola de Saúde Pública do Ceará"
+      ],
+      [
+        "Fortaleza",
+        "FUNCIPE - FUNDAÇÃO DE CIÊNCIAS E PESQUISA MARIA IONE XEREZ VASCONCELOS"
+      ],
+      [
+        "Fortaleza",
+        "Instituto do Câncer do Ceará"
+      ],
+      [
+        "Fortaleza",
+        "Instituto Dr Jose Frota"
+      ],
+      [
+        "Fortaleza",
+        "Secretaria da Saúde do Estado do Ceará"
+      ],
+      [
+        "Fortaleza",
+        "Secretaria Municipal de Saúde de Fortaleza"
+      ],
+      [
+        "Fortaleza",
+        "Universidade Federal do Ceará"
+      ],
+      [
+        "Sobral",
+        "ASSOCIAÇÃO IGREJA ADVENTISTA MISSIONÁRIA"
+      ],
+      [
+        "Sobral",
+        "Santa Casa de Misericórdia de Sobral/ Universidade Federal do Ceará"
+      ],
+      [
+        "Sobral",
+        "Secretaria Municipal da Saúde"
+      ],
+      [
+        "Tianguá",
+        "ASSOCIACAO IGREJA ADVENTISTA MISSIONARIA - AIAMIS"
+      ]
+    ],
+    "DF": [
+      [
+        "Brasília",
+        "FUNDAÇÃO UNIVERSITÁRIA DE CARDIOLOGIA - INSTITUTO DE CARDIOLOGIA E TRANSPLANTES DO DISTRITO FEDERAL"
+      ],
+      [
+        "Brasília",
+        "Hospital das Forças Armadas"
+      ],
+      [
+        "Brasília",
+        "HOSPITAL DE FORÇA AÉREA DE BRASÍLIA"
+      ],
+      [
+        "Brasília",
+        "ISMEP (Instituto Santa Marta de Ensino e Pesquisa)"
+      ],
+      [
+        "Brasília",
+        "Universidade de Brasília"
+      ]
+    ],
+    "ES": [
+      [
+        "Cachoeiro de Itapemirim",
+        "CENTRO DE ATENDIMENTO PSIQUIÁTRICO \"DR. ARISTIDES ALEXANDRE CAMPOS\""
+      ],
+      [
+        "Cachoeiro de Itapemirim",
+        "HOSPITAL EVANGÉLICO DE CACHOEIRO DE ITAPEMIRIM"
+      ],
+      [
+        "Colatina",
+        "Fundação Social Rural de Colatina"
+      ],
+      [
+        "Vila Velha",
+        "Sociedade Educação e Gestão de Excelência S.A."
+      ],
+      [
+        "Vitória",
+        "AFECC-Hospital Santa Rita de Cássia"
+      ],
+      [
+        "Vitória",
+        "EMPRESA BRASILEIRA DE ENSINO PESQUISA E EXTENSÃO S/A – MULTIVIX"
+      ],
+      [
+        "Vitória",
+        "HOSPITAL ESTADUAL INFANTIL NOSSA SENHORA DA GLÓRIA"
+      ],
+      [
+        "Vitória",
+        "Instituto Capixaba de Ensino, Pesquisa e Inovação em Saúde"
+      ],
+      [
+        "Vitória",
+        "INSTITUTO DO DESENVOLVIMENTO SUSTENTÁVEL, EDUCAÇÃO, GESTÃO E SAÚDE IDEGES"
+      ],
+      [
+        "Vitória",
+        "Universidade Federal do Espírito Santo"
+      ]
+    ],
+    "GO": [
+      [
+        "Itumbiara",
+        "FACULDADE DE MEDICINA DE ITUMBIARA LTDA"
+      ]
+    ],
+    "MA": [
+      [
+        "Imperatriz",
+        "Hospital Macrorregional Dr. Ruth Noleto"
+      ],
+      [
+        "Imperatriz",
+        "Maternidade de Alto Risco de Imperatriz"
+      ],
+      [
+        "São Luís",
+        "Hospital de Oncologia do Maranhão Dr. Tarquínio Lopes Filho"
+      ],
+      [
+        "São Luís",
+        "HOSPITAL DE REFERENCIA ESTADUAL DE ALTA COMPLEXIDADE DR CARLOS MACIEIRA"
+      ],
+      [
+        "São Luís",
+        "HOSPITAL DR. JUVÊNCIO MATTOS"
+      ],
+      [
+        "São Luís",
+        "Hospital Nina Rodrigues"
+      ],
+      [
+        "São Luís",
+        "Hospital Universitário do Maranhão"
+      ],
+      [
+        "São Luís",
+        "Maternidade de Alta Complexidade do Maranhão"
+      ],
+      [
+        "São Luís",
+        "UNIVERSIDADE ESTADUAL DO MARANHÃO"
+      ]
+    ],
+    "MG": [
+      [
+        "Alfenas",
+        "FUNDACAO DE ENSINO E TECNOLOGIA DE ALFENAS"
+      ],
+      [
+        "Barbacena",
+        "Hospital Regional de Barbacena Dr. José Américo"
+      ],
+      [
+        "Belo Horizonte",
+        "Fundação Hospitalar São Francisco de Assis"
+      ],
+      [
+        "Belo Horizonte",
+        "FUNDO MUNICIPAL DE SAÚDE - SECRETARIA MUNICIPAL DE SAÚDE DE BELO HORIZONTE"
+      ],
+      [
+        "Belo Horizonte",
+        "Hospital Alberto Cavalcanti"
+      ],
+      [
+        "Belo Horizonte",
+        "HOSPITAL DA POLÍCIA MILITAR DE MINAS GERAIS"
+      ],
+      [
+        "Belo Horizonte",
+        "Hospital Eduardo de Menezes"
+      ],
+      [
+        "Belo Horizonte",
+        "Hospital Infantil João Paulo II"
+      ],
+      [
+        "Belo Horizonte",
+        "Hospital João XXIII"
+      ],
+      [
+        "Belo Horizonte",
+        "Hospital Julia Kubitscheck"
+      ],
+      [
+        "Belo Horizonte",
+        "Hospital Metropolitano Odilon Behrens"
+      ],
+      [
+        "Belo Horizonte",
+        "Instituto Raul Soares"
+      ],
+      [
+        "Belo Horizonte",
+        "Maternidade Odete Valadares"
+      ],
+      [
+        "Belo Horizonte",
+        "Universidade Federal de Minas Gerais"
+      ],
+      [
+        "Ipatinga",
+        "Fundo Municipal de Saúde - Prefeitura Municipal de Ipatinga"
+      ],
+      [
+        "Juiz de Fora",
+        "Hospital Regional João Penido"
+      ],
+      [
+        "Juiz de Fora",
+        "Universidade Federal de Juiz de Fora (UFJF)"
+      ],
+      [
+        "Lavras",
+        "Universidade Federal de Lavras"
+      ],
+      [
+        "Montes Claros",
+        "Universidade Estadual de Montes Claros / Hospital Universitário Clemente de Faria"
+      ],
+      [
+        "Muriaé",
+        "Hospital do Câncer de Muriaé - Fundação Cristiano Varella"
+      ],
+      [
+        "Patos de Minas",
+        "Fundação Educacional de Patos de Minas"
+      ],
+      [
+        "Patos de Minas",
+        "Hospital Regional Antônio Dias"
+      ],
+      [
+        "Uberaba",
+        "Universidade Federal do Triângulo Mineiro"
+      ],
+      [
+        "Uberlândia",
+        "UNIVERSIDADE FEDERAL DE UBERLÂNDIA - UFU"
+      ]
+    ],
+    "MS": [
+      [
+        "Campo Grande",
+        "Associação Beneficente Santa Casa de Campo Grande"
+      ],
+      [
+        "Campo Grande",
+        "Caixa de Assistência dos Servidores do Estado de Mato Grosso do Sul"
+      ],
+      [
+        "Campo Grande",
+        "FUNDAÇÃO UNIVERSIDADE FEDERAL DE MATO GROSSO DO SUL - UFMS"
+      ],
+      [
+        "Campo Grande",
+        "SECRETARIA MUNICIPAL DE SAÚDE"
+      ],
+      [
+        "Chapadão do Sul",
+        "Secretaria Municipal de Saúde de Chapadão do Sul"
+      ],
+      [
+        "Dourados",
+        "Hospital Universitário da Universidade Federal da Grande Dourados"
+      ],
+      [
+        "Dourados",
+        "Secretaria Municipal de Saúde"
+      ]
+    ],
+    "MT": [
+      [
+        "Cuiabá",
+        "Centro Integrado de Assistência Psicossocial Adauto Botelho"
+      ],
+      [
+        "Cuiabá",
+        "UNIVERSIDADE FEDERAL DE MATO GROSSO"
+      ],
+      [
+        "Cáceres",
+        "HOSPITAL REGIONAL DE CÁCERES"
+      ],
+      [
+        "Cáceres",
+        "Universidade do Estado de Mato Grosso"
+      ],
+      [
+        "Lucas do Rio Verde",
+        "FUNDO MUNICIPAL DE SAUDE DE LUCAS DO RIO VERDE"
+      ],
+      [
+        "Rondonópolis",
+        "Santa Casa de Misericórdia e Maternidade de Rondonópolis"
+      ],
+      [
+        "Rondonópolis",
+        "Universidade Federal de Rondonópolis"
+      ],
+      [
+        "Sinop",
+        "FUNDACAO DE SAUDE COMUNITARIA DE SINOP"
+      ],
+      [
+        "Sinop",
+        "Prefeitura Municipal de Sinop"
+      ],
+      [
+        "Várzea Grande",
+        "HOSPITAL ESTADUAL LOUSITE FERREIRA DA SILVA"
+      ]
+    ],
+    "PA": [
+      [
+        "Belém",
+        "Universidade Federal do Pará"
+      ],
+      [
+        "Redenção",
+        "Hospital Regional Público do Araguaia - HRPA"
+      ]
+    ],
+    "PB": [
+      [
+        "Cabedelo",
+        "FUNDO MUNICIPAL DE SAUDE DE CABEDELO"
+      ],
+      [
+        "Cajazeiras",
+        "CENTRO DE FORMAÇÃO DE PROFESSORES DA UNIVERSIDADE FEDERAL DE CAMPINA GRANDE"
+      ],
+      [
+        "Cajazeiras",
+        "HOSPITAL UNIVERSITÁRIO JÚLIO BANDEIRA"
+      ],
+      [
+        "Campina Grande",
+        "Centro de Ensino Superior e Desenvolvimento LTDA"
+      ],
+      [
+        "Campina Grande",
+        "Fundação Pedro Américo"
+      ],
+      [
+        "Campina Grande",
+        "Secretaria de Saúde de Campina Grande"
+      ],
+      [
+        "Campina Grande",
+        "UNIVERSIDADE FEDERAL DE CAMPINA GRANDE"
+      ],
+      [
+        "João Pessoa",
+        "Escola de Saúde Pública da Paraíba ESP-PB"
+      ],
+      [
+        "João Pessoa",
+        "UNIVERSIDADE FEDERAL DA PARAIBA UFPB"
+      ],
+      [
+        "Mamanguape",
+        "FUNDO MUNICIPAL DE SAUDE DE MAMANGUAPE"
+      ]
+    ],
+    "PE": [
+      [
+        "Petrolina",
+        "Fundação Americo Mota (Instituto AMMO)"
+      ],
+      [
+        "Petrolina",
+        "Universidade Federal do Vale do São Francisco - UNIVASF"
+      ],
+      [
+        "Recife",
+        "Universidade Federal de Pernambuco"
+      ]
+    ],
+    "PI": [
+      [
+        "Teresina",
+        "Associação Piauiense de Combate ao Câncer Alcenor Almeida"
+      ],
+      [
+        "Teresina",
+        "Hospital de Urgência de Teresina (HUT)"
+      ],
+      [
+        "Teresina",
+        "HOSPITAL INFANTIL LUCÍDIO PORTELLA"
+      ],
+      [
+        "Teresina",
+        "Hospital Universitário da Universidade Federal do Piauí"
+      ]
+    ],
+    "PR": [
+      [
+        "Apucarana",
+        "Autarquia Municipal de Saúde de Apucarana"
+      ],
+      [
+        "Cascavel",
+        "Fundo Municippal de Saúde de Cascavel - Paraná"
+      ],
+      [
+        "Curitiba",
+        "Universidade Federal do Paraná"
+      ],
+      [
+        "Foz do Iguaçu",
+        "PREFEITURA MUNICIPAL DE FOZ DO IGUAÇU"
+      ],
+      [
+        "Guarapuava",
+        "Hospital de Caridade São Vicente de Paulo"
+      ],
+      [
+        "Guarapuava",
+        "MUNICIPIO DE GUARAPUAVA"
+      ],
+      [
+        "Londrina",
+        "Fundo Municipal de Saúde de Londrina"
+      ],
+      [
+        "Maringá",
+        "UNIDADE DE ENSINO SUPERIOR INGA LTDA"
+      ],
+      [
+        "Pato Branco",
+        "Fundo Municipal de Saúde de Pato Branco"
+      ],
+      [
+        "Toledo",
+        "SECRETARIA MUNICIPAL DE SAUDE DE TOLEDO"
+      ]
+    ],
+    "RJ": [
+      [
+        "Barra Mansa",
+        "SANTA CASA DE MISERICORDIA DE BARRA MANSA"
+      ],
+      [
+        "Macaé",
+        "Fundo Municipal de Saúde de Macaé"
+      ],
+      [
+        "Niterói",
+        "HOSPITAL DA POLÍCIA MILITAR DE NITERÓI"
+      ],
+      [
+        "Niterói",
+        "Universidade Federal Fluminense/Hospital Universitário Antonio Pedro"
+      ],
+      [
+        "Nova Iguaçu",
+        "Hospital Geral de Nova Iguaçu"
+      ],
+      [
+        "Petrópolis",
+        "ASSOCIAÇÃO CONGREGAÇÃO DE SANTA CATARINA"
+      ],
+      [
+        "Petrópolis",
+        "FUNDAÇÃO OCTACÍLIO GUALBERTO - UNIFASE/FMP"
+      ],
+      [
+        "Petrópolis",
+        "HOSPITAL DE OLHOS DR TANNURE LTDA"
+      ],
+      [
+        "Rio de Janeiro",
+        "Escola Nacional de Saúde Pública/Fiocruz"
+      ],
+      [
+        "Rio de Janeiro",
+        "HOSPITAL CENTRAL DA AERONÁUTICA"
+      ],
+      [
+        "Rio de Janeiro",
+        "HOSPITAL CENTRAL DA POLÍCIA MILITAR"
+      ],
+      [
+        "Rio de Janeiro",
+        "Hospital Central do Exército"
+      ],
+      [
+        "Rio de Janeiro",
+        "Hospital de Aeronáutica dos Afonsos"
+      ],
+      [
+        "Rio de Janeiro",
+        "Hospital de Força Aérea do Galeão"
+      ],
+      [
+        "Rio de Janeiro",
+        "HOSPITAL FEDERAL DA LAGOA"
+      ],
+      [
+        "Rio de Janeiro",
+        "Hospital Federal de Bonsucesso"
+      ],
+      [
+        "Rio de Janeiro",
+        "HOSPITAL FEDERAL DE IPANEMA"
+      ],
+      [
+        "Rio de Janeiro",
+        "Hospital Universitário dos Servidores do Estado"
+      ],
+      [
+        "Rio de Janeiro",
+        "Hospital Universitário Pedro Ernesto (HUPE/UERJ)"
+      ],
+      [
+        "Rio de Janeiro",
+        "Instituto Nacional da Saúde da Mulher da Criança e do Adolescente Fernandes Figueira"
+      ],
+      [
+        "Rio de Janeiro",
+        "Instituto Nacional de Cardiologia"
+      ],
+      [
+        "Rio de Janeiro",
+        "Instituto Nacional de Câncer"
+      ],
+      [
+        "Rio de Janeiro",
+        "Instituto Nacional de Infectologia Evandro Chagas"
+      ],
+      [
+        "Rio de Janeiro",
+        "Instituto Nacional de Traumatologia e Ortopedia - INTO"
+      ],
+      [
+        "Rio de Janeiro",
+        "Secretaria Municipal de Saúde do Rio de Janeiro"
+      ],
+      [
+        "Rio de Janeiro",
+        "Universidade Federal do Estado do Rio de Janeiro"
+      ],
+      [
+        "Rio de Janeiro",
+        "Universidade Federal do Rio de Janeiro"
+      ],
+      [
+        "Teresópolis",
+        "Fundação Educacional Serra dos Órgãos"
+      ],
+      [
+        "Valença",
+        "Hospital Escola Luiz Gioseffi Jannuzzi"
+      ],
+      [
+        "Volta Redonda",
+        "H.FOA - ECOSSISTEMA EM SAÚDE E EDUCAÇÃO ESCOLA MÉDICA"
+      ],
+      [
+        "Volta Redonda",
+        "Hospital Municipal Dr. Munir Rafful"
+      ],
+      [
+        "Volta Redonda",
+        "HOSPITAL SÃO JOÃO BATISTA"
+      ]
+    ],
+    "RN": [
+      [
+        "Mossoró",
+        "Universidade Federal Rural do Semi-Árido"
+      ],
+      [
+        "Natal",
+        "Hospital Geral Dr. joão Machado"
+      ],
+      [
+        "Natal",
+        "HOSPITAL INFANTIL VARELA SANTIAGO"
+      ],
+      [
+        "Natal",
+        "Hospital Memorial São Francisco"
+      ],
+      [
+        "Natal",
+        "HOSPITAL MONSENHOR WALFREDO GURGEL"
+      ],
+      [
+        "Natal",
+        "LIGA NORTE-RIOGRANDENSE CONTRA O CÂNCER"
+      ],
+      [
+        "Natal",
+        "Sociedade Professor Heitor Carrilho"
+      ],
+      [
+        "Natal",
+        "Universidade Federal do Rio Grande do Norte"
+      ]
+    ],
+    "RO": [
+      [
+        "Porto Velho",
+        "Fundação Pio XII"
+      ]
+    ],
+    "RR": [
+      [
+        "Boa Vista",
+        "Universidade Federal de Roraima"
+      ]
+    ],
+    "RS": [
+      [
+        "Bagé",
+        "UNIPAMPA"
+      ],
+      [
+        "Ijuí",
+        "FUNDACAO DE INTEGRACAO, DESENVOLVIMENTO E EDUCACAO DO NOROESTE DO ESTADO DO RIO GRANDE DO SUL - FIDENE"
+      ],
+      [
+        "Passo Fundo",
+        "Universidade Federal da Fronteira Sul"
+      ],
+      [
+        "Pelotas",
+        "Prefeitura Municipal de Pelotas"
+      ],
+      [
+        "Pelotas",
+        "UNIVERSIDADE FEDERAL DE PELOTAS"
+      ],
+      [
+        "Porto Alegre",
+        "Hospital Militar de Área de Porto Alegre"
+      ],
+      [
+        "Rio Grande",
+        "Universidade Federal do Rio Grande"
+      ],
+      [
+        "Santa Rosa",
+        "Associação Hospitalar de Caridade Santa Rosa - Hospital Vida e Saúde - RS"
+      ],
+      [
+        "Sapiranga",
+        "HOSPITAL SAPIRANGA - SOCIEDADE BENEFICENTE"
+      ]
+    ],
+    "SC": [
+      [
+        "Curitibanos",
+        "Fundação Hospitalar de Curitibanos"
+      ],
+      [
+        "Mafra",
+        "Hospital São Vicente de Paulo"
+      ]
+    ],
+    "SE": [
+      [
+        "Aracaju",
+        "Associação Aracajuana de Beneficência"
+      ],
+      [
+        "Aracaju",
+        "Unit - Universidade Tiradentes (SE)"
+      ],
+      [
+        "São Cristóvão",
+        "Universidade Federal de Sergipe"
+      ]
+    ],
+    "SP": [
+      [
+        "Araras",
+        "Hospital São Leopoldo Mandic"
+      ],
+      [
+        "Barretos",
+        "Fundação Pio XII - Hospital de Câncer de Barretos"
+      ],
+      [
+        "Barretos",
+        "Santa Casa de Misericórdia de Barretos"
+      ],
+      [
+        "Campinas",
+        "Prefeitura Municipal de Campinas"
+      ],
+      [
+        "Cubatão",
+        "Fundo Municipal de Saúde de Cubatão"
+      ],
+      [
+        "Guarujá",
+        "Prefeitura Municipal de Guarujá"
+      ],
+      [
+        "Indaiatuba",
+        "Hospital Augusto de Oliveira Camargo"
+      ],
+      [
+        "Itatiba",
+        "Santa Casa de Itatiba"
+      ],
+      [
+        "Jaú",
+        "Fundação Doutor Amaral Carvalho"
+      ],
+      [
+        "Marília",
+        "IRMANDADE DA SANTA CASA DE MISERICORDIA DE MARILIA"
+      ],
+      [
+        "Mogi das Cruzes",
+        "Fundação de Amparo ao Ensino e Pesquisa - Universidade de Mogi das Cruzes"
+      ],
+      [
+        "Paulínia",
+        "Município de Paulínia"
+      ],
+      [
+        "Piracicaba",
+        "MUNICIPIO DE PIRACICABA"
+      ],
+      [
+        "Praia Grande",
+        "Prefeitura Municipal da Estacia Balneária de Praia Grande"
+      ],
+      [
+        "Ribeirão Preto",
+        "Universidade de Ribeirão Preto"
+      ],
+      [
+        "Santos",
+        "SECRETARIA MUNICIPAL DE SAÚDE - MUNICIPIO DE SANTOS"
+      ],
+      [
+        "Sorocaba",
+        "Prefeitura Municipal de Sorocaba"
+      ],
+      [
+        "São Carlos",
+        "Universidade Federal de São Carlos"
+      ],
+      [
+        "São José do Rio Preto",
+        "Associação Portuguesa de Beneficência - Hospital Infante Dom Henrique de São José do Rio Preto/SP"
+      ],
+      [
+        "São Paulo",
+        "Hospital do Servidor Público Municipal"
+      ],
+      [
+        "São Paulo",
+        "Hospital Municipal Dr Cármino Caricchio"
+      ],
+      [
+        "São Paulo",
+        "HOSPITAL MUNICIPAL DR. FERNANDO MAURO PIRES DA ROCHA"
+      ],
+      [
+        "São Paulo",
+        "Hospital Municipal Infantil Menino Jesus"
+      ],
+      [
+        "São Paulo",
+        "Hospital Municipal Maternidade Escola Dr. Mário de Moraes Altenfelder Silva"
+      ],
+      [
+        "São Paulo",
+        "Hospital Municipal Professor Doutor Alípio Corrêa Netto"
+      ],
+      [
+        "São Paulo",
+        "Instituto do Câncer Arnaldo Vieira de Carvalho"
+      ],
+      [
+        "São Paulo",
+        "Secretaria Municipal de Saúde - Residência Médica em Rede - 8ª Coreme"
+      ],
+      [
+        "São Paulo",
+        "União Social Camiliana"
+      ],
+      [
+        "São Vicente",
+        "FUNDO MUNICIPAL DE SAÚDE"
+      ],
+      [
+        "Votuporanga",
+        "Santa Casa de Misericórdia de Votuporanga"
+      ]
+    ],
+    "TO": [
+      [
+        "Araguaína",
+        "Universidade Federal do Norte do Tocantins"
+      ],
+      [
+        "Palmas",
+        "Fundação Universidade Federal do Tocantins"
+      ]
+    ]
+  }
+}

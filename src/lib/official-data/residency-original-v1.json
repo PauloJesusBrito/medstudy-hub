@@ -790,5 +790,434 @@
         "url": "https://cms.amp.org.br/arquivos/bibliotecaarquivos/prova-geral_1793579147.pdf"
       }
     ]
+  },
+  {
+    "id": "res-ses-go-ulcera-mista-compressao",
+    "area": "Cirurgia",
+    "theme": "Segurança da compressão em úlcera de perna",
+    "stem": "Uma aposentada de 73 anos usa curativos para uma úlcera distal de perna com edema e hiperpigmentação. A enfermagem propõe compressão sustentada. No exame, o pé está frio, os pulsos distais não são palpáveis e o índice tornozelo-braquial é 0,41. Na ausência de sinais de isquemia aguda, qual plano é mais prudente?",
+    "options": [
+      "Aplicar compressão sustentada de rotina porque o edema indica mecanismo venoso.",
+      "Evitar compressão sustentada e encaminhar para avaliação arterial, mantendo cuidados locais.",
+      "Ignorar o índice se a lesão estiver abaixo do joelho.",
+      "Substituir o estudo arterial por antibiótico sistêmico mesmo sem evidência de infecção."
+    ],
+    "answer": 1,
+    "explanations": [
+      "Insuficiência arterial relevante pode coexistir com sinais venosos; compressão sustentada pode agravar a hipoperfusão.",
+      "A ESVS recomenda evitar compressão sustentada quando o índice tornozelo-braquial está abaixo de 0,6. É necessário esclarecer o componente arterial.",
+      "A localização da lesão não invalida a evidência de perfusão arterial ruim.",
+      "Antibiótico não corrige isquemia e não é indicado apenas pela presença de uma úlcera."
+    ],
+    "evidence": {
+      "title": "ESVS Clinical Practice Guidelines on the Management of Chronic Venous Disease of the Lower Limbs",
+      "url": "https://doi.org/10.1016/j.ejvs.2021.12.024",
+      "year": 2022,
+      "section": "Recomendação 71: segurança da compressão em úlcera de perna"
+    },
+    "origins": [
+      {
+        "exam": "ses-go",
+        "year": 2022,
+        "question": 1,
+        "url": "https://centrodeselecao.ufg.br/2022/coreme-ses/sistema/provas_gabaritos/provas/ACESSO_DIRETO.pdf"
+      }
+    ]
+  },
+  {
+    "id": "res-ses-go-coagulacao-cirurgia-menor",
+    "area": "Cirurgia",
+    "theme": "Exames de coagulação no pré-operatório",
+    "stem": "Um homem de 34 anos sem comorbidades fará excisão ambulatorial eletiva de um lipoma superficial sob anestesia local. Não usa anticoagulante, não tem doença hepática e nunca teve sangramento anormal, inclusive após procedimentos dentários. Em relação ao coagulograma, qual conduta é adequada?",
+    "options": [
+      "Pedir TP e TTPa obrigatoriamente, pois qualquer cirurgia exige exames de hemostasia.",
+      "Pedir apenas TTPa para todo adulto saudável antes da incisão.",
+      "Adiar a cirurgia até medir os fatores de coagulação específicos.",
+      "Não solicitar exames de hemostasia rotineiramente; reavaliar se houver novos achados ou história sugestiva."
+    ],
+    "answer": 3,
+    "explanations": [
+      "Em pessoa saudável e cirurgia menor, a NICE não indica exames de hemostasia por rotina.",
+      "O TTPa isolado também não deve ser automaticamente pedido por causa de uma cirurgia menor.",
+      "Não há indício que sustente investigação de fatores específicos neste caso.",
+      "A avaliação clínica e a história hemorrágica orientam a necessidade de testes; o coagulograma não é obrigatório para esse cenário."
+    ],
+    "evidence": {
+      "title": "NICE NG45 – Routine Preoperative Tests for Elective Surgery",
+      "url": "https://www.nice.org.uk/guidance/ng45/chapter/recommendations",
+      "year": 2016,
+      "section": "Tabela 1: cirurgia menor, ASA 1, exames de hemostasia"
+    },
+    "origins": [
+      {
+        "exam": "ses-go",
+        "year": 2022,
+        "question": 3,
+        "url": "https://centrodeselecao.ufg.br/2022/coreme-ses/sistema/provas_gabaritos/provas/ACESSO_DIRETO.pdf"
+      }
+    ]
+  },
+  {
+    "id": "res-ses-go-abscesso-perianal-drenagem",
+    "area": "Cirurgia",
+    "theme": "Abscesso anorretal superficial: drenagem e antibiótico",
+    "stem": "Um rapaz de 27 anos, sem imunossupressão, consulta por dor ao sentar. Ao exame há coleção superficial perianal pequena e francamente flutuante, sem celulite extensa, febre ou instabilidade. Não há suspeita de doença de Crohn ou de coleção profunda. Qual abordagem inicial é preferível?",
+    "options": [
+      "Drenar prontamente; não indicar antibiótico sistêmico por rotina após uma drenagem adequada neste caso.",
+      "Prescrever antibiótico isolado e dispensar drenagem enquanto o paciente estiver afebril.",
+      "Solicitar ressonância para todo abscesso superficial antes de indicar drenagem.",
+      "Orientar observação até surgir celulite extensa ou drenagem espontânea."
+    ],
+    "answer": 0,
+    "explanations": [
+      "O tratamento do abscesso é a drenagem. Antibióticos ficam reservados para situações como celulite relevante, sinais sistêmicos ou imunossupressão.",
+      "A ausência de febre não dispensa controle da coleção já formada.",
+      "Imagem não é exigência rotineira para um abscesso superficial evidente e não complicado.",
+      "Esperar complicações posterga o tratamento de uma coleção que já está clinicamente identificada."
+    ],
+    "evidence": {
+      "title": "ASCRS Clinical Practice Guidelines for the Management of Anorectal Abscess and Fistula-in-Ano",
+      "url": "https://doi.org/10.1097/DCR.0000000000002473",
+      "year": 2022,
+      "section": "Anorectal Abscess: drenagem precoce, imagem seletiva e antibióticos"
+    },
+    "origins": [
+      {
+        "exam": "ses-go",
+        "year": 2022,
+        "question": 8,
+        "url": "https://centrodeselecao.ufg.br/2022/coreme-ses/sistema/provas_gabaritos/provas/ACESSO_DIRETO.pdf"
+      }
+    ]
+  },
+  {
+    "id": "res-ses-go-nutricao-preoperatoria-risco-grave",
+    "area": "Cirurgia",
+    "theme": "Suporte nutricional antes de grande operação eletiva",
+    "stem": "Uma mulher com neoplasia colorretal aguarda operação eletiva. Perdeu 16% do peso em quatro meses e a avaliação nutricional documenta desnutrição grave. Não há obstrução, sangramento ativo ou urgência oncológica imediata; o trato gastrointestinal funciona. Qual conduta é mais adequada?",
+    "options": [
+      "Manter a data da grande operação e abordar a desnutrição somente após alta.",
+      "Iniciar nutrição parenteral como primeira escolha, mesmo com via oral ou enteral viável.",
+      "Organizar terapia nutricional pré-operatória por via oral ou enteral, com período de otimização antes da operação quando for seguro.",
+      "Prescrever apenas reposição de micronutrientes, sem estabelecer metas de energia e proteína."
+    ],
+    "answer": 2,
+    "explanations": [
+      "Em desnutrição grave, preparar o paciente antes de cirurgia eletiva pode reduzir complicações; não se deve postergar a terapia nutricional até a alta.",
+      "A via oral ou enteral é preferível quando factível. A via parenteral é usada se a estratégia oral ou enteral for inviável ou insuficiente conforme o plano.",
+      "A ESPEN recomenda preparação nutricional no alto risco; pode ser apropriado postergar a grande operação eletiva para realizar essa otimização.",
+      "Micronutrientes podem ser necessários, mas não substituem o atendimento das necessidades energéticas e proteicas."
+    ],
+    "evidence": {
+      "title": "ESPEN Guideline on Clinical Nutrition in Surgery – Update 2025",
+      "url": "https://clinicalnutrition.espen.org/files/ESPEN-Guidelines/ESPEN-guideline-on-clinical-nutrition-in-surgery-Update-2025.pdf",
+      "year": 2025,
+      "section": "Algoritmo pré-operatório de risco nutricional alto e recomendações 24 a 27"
+    },
+    "origins": [
+      {
+        "exam": "ses-go",
+        "year": 2023,
+        "question": 4,
+        "url": "https://sistemas.institutoverbena.ufg.br/2022/ses-coreme/sistema/provas_gabaritos/prova/Areas%20basicas%20e%20especialidades%20de%20acesso%20direto%20R1.pdf"
+      }
+    ]
+  },
+  {
+    "id": "res-ses-go-ulcera-ressangramento-endoscopia",
+    "area": "Cirurgia",
+    "theme": "Ressangramento de úlcera após hemostasia endoscópica",
+    "stem": "Uma mulher de 64 anos teve hemostasia endoscópica bem-sucedida de uma úlcera gástrica. No dia seguinte, apresenta nova hematêmese e queda de hemoglobina. A equipe repõe volume, obtém estabilidade e confirma suspeita de ressangramento. Há endoscopia terapêutica disponível de imediato. Qual opção é preferencial nesta fase?",
+    "options": [
+      "Observar até uma terceira exteriorização, sem nova avaliação endoscópica.",
+      "Repetir a endoscopia com tentativa de nova hemostasia.",
+      "Realizar gastrectomia imediata sem tentar repetir a endoscopia.",
+      "Preferir embolização como regra antes de uma segunda tentativa endoscópica em todo paciente já estável."
+    ],
+    "answer": 1,
+    "explanations": [
+      "O ressangramento após hemostasia demanda avaliação ativa, não expectativa de um evento adicional.",
+      "A diretriz ACG sugere avaliação endoscópica e nova hemostasia quando ocorre recorrência após a primeira intervenção.",
+      "Cirurgia pode ser necessária em casos selecionados, mas não é o próximo passo rotineiro neste cenário com endoscopia disponível.",
+      "A embolização costuma ser considerada quando o tratamento endoscópico falha, e não como substituta automática da segunda tentativa."
+    ],
+    "evidence": {
+      "title": "ACG Clinical Guideline: Upper Gastrointestinal and Ulcer Bleeding",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33929377/",
+      "year": 2021,
+      "section": "Recurrent bleeding after endoscopic treatment e embolização após falha endoscópica"
+    },
+    "origins": [
+      {
+        "exam": "ses-go",
+        "year": 2023,
+        "question": 5,
+        "url": "https://sistemas.institutoverbena.ufg.br/2022/ses-coreme/sistema/provas_gabaritos/prova/Areas%20basicas%20e%20especialidades%20de%20acesso%20direto%20R1.pdf"
+      }
+    ]
+  },
+  {
+    "id": "res-ses-go-isquemia-membro-heparina",
+    "area": "Cirurgia",
+    "theme": "Isquemia aguda de membro: medida inicial",
+    "stem": "Uma paciente de 62 anos com fibrilação atrial interrompeu a anticoagulação há semanas. Apresenta dor súbita na perna direita, moteamento, frialdade e perda de sinal arterial ao Doppler. A equipe vascular confirma isquemia aguda e está organizando revascularização urgente. Não há hemorragia ativa, histórico de trombocitopenia por heparina ou outra contraindicação. O que associar já no diagnóstico?",
+    "options": [
+      "Heparina não fracionada intravenosa, sem atrasar a avaliação para revascularização.",
+      "Iniciar ácido acetilsalicílico isolado e esperar regressão clínica antes de chamar a equipe vascular.",
+      "Adiar a anticoagulação até depois da revascularização, como regra.",
+      "Iniciar compressão elástica graduada para evitar propagação do trombo."
+    ],
+    "answer": 0,
+    "explanations": [
+      "Sem contraindicação, anticoagulação sistêmica precoce com heparina não fracionada limita a propagação do trombo e não substitui a revascularização indicada.",
+      "Antiagregante isolado não é a anticoagulação recomendada; não se deve atrasar avaliação vascular.",
+      "A diretriz recomenda anticoagulação ao diagnóstico, não apenas após a intervenção.",
+      "Compressão não trata oclusão arterial aguda e pode piorar a perfusão."
+    ],
+    "evidence": {
+      "title": "ACC/AHA Guideline for the Management of Lower Extremity Peripheral Artery Disease",
+      "url": "https://doi.org/10.1016/j.jacc.2024.02.013",
+      "year": 2024,
+      "section": "Acute Limb Ischemia: anticoagulação sistêmica na apresentação"
+    },
+    "origins": [
+      {
+        "exam": "ses-go",
+        "year": 2024,
+        "question": 1,
+        "url": "https://sistemas.institutoverbena.ufg.br/2024/coreme-ses/sistema/provas_gabaritos/prova/CADERNO%20DE%20PROVA%20-%20COREME%20-%20Areas%20Basicas%20e%20Especialidades%20de%20Acesso%20Direto%20(R1)%202024.pdf"
+      }
+    ]
+  },
+  {
+    "id": "res-ses-go-colangite-drenagem-endoscopica",
+    "area": "Cirurgia",
+    "theme": "Colangite obstrutiva: controle do foco",
+    "stem": "Uma mulher chega com calafrios, icterícia, colestase e imagem mostrando cálculo no colédoco com dilatação a montante. Após ressuscitação inicial, está estável, já recebeu antimicrobianos intravenosos e o hospital tem equipe de CPRE disponível. Qual plano é mais adequado para o controle do foco?",
+    "options": [
+      "Aguardar o fim de todo o curso antimicrobiano antes de avaliar drenagem.",
+      "Indicar drenagem percutânea obrigatoriamente, mesmo quando a via endoscópica é factível.",
+      "Transferir a drenagem para seguimento eletivo, desde que a febre melhore inicialmente.",
+      "Providenciar descompressão biliar endoscópica precoce, individualizando a extração do cálculo conforme estabilidade e viabilidade."
+    ],
+    "answer": 3,
+    "explanations": [
+      "Na colangite obstrutiva, antimicrobiano não substitui o controle da obstrução.",
+      "A ASGE prefere drenagem endoscópica quando disponível e factível; a via percutânea é alternativa quando indicada.",
+      "Melhora inicial da febre não garante resolução da obstrução nem afasta a necessidade de descompressão precoce.",
+      "A ASGE recomenda descompressão precoce, em geral em até 48 horas, e sugere tratar o cálculo no mesmo procedimento se o estado clínico permitir."
+    ],
+    "evidence": {
+      "title": "ASGE Guideline on the Management of Cholangitis",
+      "url": "https://www.asge.org/home/resources/publications/guidelines/asge-guideline-on-the-management-of-cholangitis",
+      "year": 2021,
+      "section": "Recomendações sobre via de drenagem, tempo e extensão da CPRE"
+    },
+    "origins": [
+      {
+        "exam": "ses-go",
+        "year": 2024,
+        "question": 5,
+        "url": "https://sistemas.institutoverbena.ufg.br/2024/coreme-ses/sistema/provas_gabaritos/prova/CADERNO%20DE%20PROVA%20-%20COREME%20-%20Areas%20Basicas%20e%20Especialidades%20de%20Acesso%20Direto%20(R1)%202024.pdf"
+      }
+    ]
+  },
+  {
+    "id": "res-ses-go-quadril-crianca-artrite",
+    "area": "Pediatria",
+    "theme": "Derrame do quadril na criança: suspeita de artrite bacteriana",
+    "stem": "Uma criança de 7 anos procura emergência por febre de 39 °C e recusa súbita de apoiar a perna. A mobilização passiva do quadril é muito dolorosa, a proteína C reativa está elevada e o ultrassom mostra derrame. A equipe suspeita de artrite bacteriana e consegue obter amostra articular prontamente. Qual coleta ajuda a confirmar a causa?",
+    "options": [
+      "Apenas um novo ultrassom em 48 horas, aguardando resolução espontânea.",
+      "Líquido sinovial para contagem celular, diferencial e cultura bacteriana.",
+      "Sorologia para autoimunidade como exame confirmatório isolado.",
+      "Apenas radiografia simples, pois derrame no ultrassom exclui infecção articular."
+    ],
+    "answer": 1,
+    "explanations": [
+      "Derrame em criança febril que recusa apoio exige avaliação urgente, não observação isolada.",
+      "A artrocentese permite análise celular e microbiológica do líquido e ajuda a distinguir artrite bacteriana de diagnósticos alternativos.",
+      "Autoanticorpos não confirmam nem excluem infecção articular nesse quadro agudo.",
+      "Ultrassom identifica derrame, mas não define se ele é infeccioso."
+    ],
+    "evidence": {
+      "title": "PIDS/IDSA Guidelines for Diagnosing and Managing Acute Bacterial Arthritis in Pediatrics",
+      "url": "https://www.idsociety.org/practice-guideline/acute-bacterial-arthritis-in-pediatrics2/",
+      "year": 2023,
+      "section": "Seções II–III: ultrassom e exames do líquido obtido por artrocentese"
+    },
+    "origins": [
+      {
+        "exam": "ses-go",
+        "year": 2024,
+        "question": 9,
+        "url": "https://sistemas.institutoverbena.ufg.br/2024/coreme-ses/sistema/provas_gabaritos/prova/CADERNO%20DE%20PROVA%20-%20COREME%20-%20Areas%20Basicas%20e%20Especialidades%20de%20Acesso%20Direto%20(R1)%202024.pdf"
+      }
+    ]
+  },
+  {
+    "id": "res-ses-go-adenoma-suspender-estrogenio",
+    "area": "Clínica Médica",
+    "theme": "Adenoma hepatocelular pequeno associado a estrogênio",
+    "stem": "Uma mulher de 35 anos, sem hepatopatia crônica, usa contraceptivo combinado. A ressonância caracteriza um adenoma hepatocelular único de 3,6 cm, sem sangramento ou outros achados de alto risco. Ela está assintomática e consegue manter o acompanhamento. Qual estratégia inicial é mais apropriada?",
+    "options": [
+      "Manter estrogênio e encerrar a vigilância por o adenoma ser pequeno.",
+      "Prescrever ressecção imediata para todo adenoma associado a estrogênio, independentemente do tamanho.",
+      "Rever a contracepção, interromper o estrogênio exógeno e programar acompanhamento por imagem.",
+      "Indicar quimioterapia porque todo adenoma é maligno até prova em contrário."
+    ],
+    "answer": 2,
+    "explanations": [
+      "Retirar a exposição hormonal e acompanhar o tamanho são componentes do manejo conservador; o diâmetro pequeno não justifica alta.",
+      "Em mulher com lesão menor que 5 cm sem complicação, a diretriz permite estratégia inicial conservadora, em vez de ressecção universal.",
+      "A retirada do estrogênio e a vigilância por imagem permitem reconhecer regressão, estabilidade ou necessidade de mudar a conduta.",
+      "Adenoma hepatocelular é uma neoplasia benigna com riscos selecionados, e não indicação automática de quimioterapia."
+    ],
+    "evidence": {
+      "title": "ACG Clinical Guideline: Focal Liver Lesions",
+      "url": "https://doi.org/10.14309/ajg.0000000000002857",
+      "year": 2024,
+      "section": "Management of hepatocellular adenoma in females with lesions smaller than 5 cm"
+    },
+    "origins": [
+      {
+        "exam": "ses-go",
+        "year": 2025,
+        "question": 4,
+        "url": "https://sistemas.institutoverbena.ufg.br/2025/coreme-ses/sistema/provas_gabaritos/prova/areas%20basicas%20e%20especialidades%20de%20acesso%20direto%20r1.pdf"
+      }
+    ]
+  },
+  {
+    "id": "res-ses-go-colecistectomia-visao-incerta",
+    "area": "Cirurgia",
+    "theme": "Segurança na colecistectomia difícil",
+    "stem": "Durante colecistectomia laparoscópica por inflamação intensa, a equipe experiente não obtém a visão crítica de segurança. Mesmo após medidas adicionais, a anatomia biliar não pôde ser definida por imagem. O paciente está estável. De acordo com a diretriz multissocietária SAGES, qual opção é preferível a forçar uma colecistectomia total?",
+    "options": [
+      "Clampear e seccionar a primeira estrutura tubular visível, presumindo tratar-se do ducto cístico.",
+      "Completar a dissecção profunda até identificar a estrutura pela orientação esperada.",
+      "Continuar com colecistectomia total por via do fundo, mesmo que a anatomia permaneça indeterminada.",
+      "Considerar colecistectomia subtotal como estratégia de segurança, sem dividir estruturas não identificadas."
+    ],
+    "answer": 3,
+    "explanations": [
+      "A estrutura pode não ser o ducto cístico; identificação insegura é um mecanismo de lesão biliar.",
+      "Mais dissecção em área inflamada não é obrigatoriamente mais segura quando as relações anatômicas permanecem indefinidas.",
+      "A diretriz multissocietária sugere subtotal em vez de insistir na total do fundo para o hilo neste cenário específico.",
+      "A subtotal é uma estratégia de resgate para reduzir exposição a dissecção perigosa quando não se obtém a visão crítica nem se delimita a anatomia por outros meios."
+    ],
+    "evidence": {
+      "title": "SAGES Safe Cholecystectomy Multi-Society Practice Guideline",
+      "url": "https://www.sages.org/publications/guidelines/safe-cholecystectomy-multi-society-practice-guideline/",
+      "year": 2020,
+      "section": "Question 2: decisão quando a visão crítica de segurança e a definição anatômica por imagem não são alcançáveis"
+    },
+    "origins": [
+      {
+        "exam": "ses-go",
+        "year": 2025,
+        "question": 5,
+        "url": "https://sistemas.institutoverbena.ufg.br/2025/coreme-ses/sistema/provas_gabaritos/prova/areas%20basicas%20e%20especialidades%20de%20acesso%20direto%20r1.pdf"
+      }
+    ]
+  },
+  {
+    "id": "res-ses-go-vacinas-esplenectomia-eletiva",
+    "area": "Medicina Preventiva e APS",
+    "theme": "Planejamento vacinal antes de esplenectomia eletiva",
+    "stem": "Uma pessoa estável aguarda esplenectomia eletiva programada para daqui a cinco semanas. A equipe de imunização identifica doses pneumocócicas, meningocócicas e de Hib indicadas e ainda pendentes. Segundo o CDC, como programar essas doses em relação à cirurgia?",
+    "options": [
+      "Aplicar as doses indicadas, quando possível, pelo menos 14 dias antes do procedimento.",
+      "Reservar todas para o momento imediatamente anterior à anestesia.",
+      "Aguardar obrigatoriamente seis meses após a cirurgia, mesmo com tempo antes do procedimento.",
+      "Dispensar as vacinas se for prescrito antibiótico profilático."
+    ],
+    "answer": 0,
+    "explanations": [
+      "Este é o intervalo mínimo recomendado quando a esplenectomia é eletiva e há tempo para vacinar previamente.",
+      "Vacinar na hora da anestesia não permite o intervalo recomendado para uma resposta anterior ao procedimento.",
+      "Não há obrigação de esperar seis meses; se não foi possível antes, o CDC orienta administrar as doses depois que o paciente se estabilizar.",
+      "Antibióticos não substituem as vacinas indicadas em asplenia ou risco de asplenia."
+    ],
+    "evidence": {
+      "title": "CDC – General Best Practice Guidelines for Immunization: Altered Immunocompetence",
+      "url": "https://www.cdc.gov/vaccines/hcp/imz-best-practices/altered-immunocompetence.html",
+      "year": 2024,
+      "section": "Anatomic and Functional Asplenia: vacinação ao menos 14 dias antes de esplenectomia eletiva"
+    },
+    "origins": [
+      {
+        "exam": "ses-go",
+        "year": 2025,
+        "question": 7,
+        "url": "https://sistemas.institutoverbena.ufg.br/2025/coreme-ses/sistema/provas_gabaritos/prova/areas%20basicas%20e%20especialidades%20de%20acesso%20direto%20r1.pdf"
+      }
+    ]
+  },
+  {
+    "id": "res-ses-go-tof-extubacao",
+    "area": "Cirurgia",
+    "theme": "Bloqueio neuromuscular residual e extubação",
+    "stem": "Após cirurgia eletiva, todos os demais critérios de extubação estão preenchidos. Foi usado rocurônio. Embora haja quatro respostas visíveis à estimulação, a monitorização quantitativa no adutor do polegar mostra razão entre a quarta e a primeira resposta de 0,78. Qual conduta é mais segura?",
+    "options": [
+      "Extubar porque a simples presença de quatro respostas afasta bloqueio residual.",
+      "Extubar a partir de uma razão de 0,7, desde que o paciente abra os olhos.",
+      "Adiantar a extubação apenas com base em elevação da cabeça, ignorando a medição quantitativa.",
+      "Adiar a extubação, tratar o bloqueio residual conforme a avaliação anestésica e confirmar razão de pelo menos 0,9."
+    ],
+    "answer": 3,
+    "explanations": [
+      "A contagem de quatro respostas não garante recuperação suficiente; a intensidade relativa pode continuar reduzida.",
+      "Razão de 0,7 ainda está abaixo do limiar aceito e abertura dos olhos não exclui bloqueio residual.",
+      "Testes clínicos isolados não substituem a monitorização quantitativa para comprovar recuperação adequada.",
+      "A ASA recomenda confirmar quantitativamente razão de pelo menos 0,9 antes da extubação."
+    ],
+    "evidence": {
+      "title": "ASA Practice Guidelines for Monitoring and Antagonism of Neuromuscular Blockade",
+      "url": "https://doi.org/10.1097/ALN.0000000000004379",
+      "year": 2023,
+      "section": "Monitorização no adutor do polegar e confirmação de razão train-of-four ≥0,9 antes de extubar"
+    },
+    "origins": [
+      {
+        "exam": "ses-go",
+        "year": 2026,
+        "question": 3,
+        "url": "https://sistemas.institutoverbena.ufg.br/2026/coreme-ses/sistema/provas_gabaritos/provas/%C3%81REAS%20B%C3%81SICAS%20E%20ESPECIALIDADES%20DE%20ACESSO%20DIRETO%20(R1)%20TIPO%20A.pdf"
+      }
+    ]
+  },
+  {
+    "id": "res-ses-go-fa-permanente-decisao",
+    "area": "Clínica Médica",
+    "theme": "Classificação clínica da fibrilação atrial",
+    "stem": "Um homem com fibrilação atrial contínua participa de consulta para rever objetivos do tratamento. Após discutir opções, ele e a cardiologista decidem não fazer novas tentativas de restabelecer ou manter o ritmo sinusal. Qual anotação descreve essa decisão sem confundi-la com o risco tromboembólico?",
+    "options": [
+      "Fibrilação atrial paroxística, porque a frequência ventricular está controlada.",
+      "Fibrilação atrial permanente; a decisão sobre prevenção tromboembólica continua separada.",
+      "A arritmia deixa de ser fibrilação atrial a partir da decisão de não cardioverter.",
+      "Fibrilação atrial permanente significa que não é mais necessário avaliar anticoagulação."
+    ],
+    "answer": 1,
+    "explanations": [
+      "Esquema de controle da frequência não define paroxismo; a descrição do episódio e a decisão terapêutica são coisas distintas.",
+      "Permanente descreve uma decisão conjunta de não buscar mais ritmo sinusal. O risco de AVC continua exigindo avaliação independente.",
+      "Mudar a estratégia de tratamento não extingue a arritmia.",
+      "A prevenção tromboembólica não é decidida apenas pela categoria temporal ou pela intenção de cardioverter."
+    ],
+    "evidence": {
+      "title": "ACC/AHA/ACCP/HRS Guideline for the Diagnosis and Management of Atrial Fibrillation",
+      "url": "https://doi.org/10.1016/j.jacc.2023.08.017",
+      "year": 2023,
+      "section": "Tabela 4: definições de fibrilação atrial; seção 6.2: prevenção de AVC baseada no risco"
+    },
+    "origins": [
+      {
+        "exam": "ses-go",
+        "year": 2026,
+        "question": 5,
+        "url": "https://sistemas.institutoverbena.ufg.br/2026/coreme-ses/sistema/provas_gabaritos/provas/%C3%81REAS%20B%C3%81SICAS%20E%20ESPECIALIDADES%20DE%20ACESSO%20DIRETO%20(R1)%20TIPO%20A.pdf"
+      }
+    ]
   }
 ]

@@ -165,3 +165,14 @@ test('Goiás não mistura SES-GO com PSU-GO e apresenta os respectivos cadernos'
  await expect(page.getByText('100 questões · Gabarito definitivo disponível')).toHaveCount(5);
  await expect(page.getByRole('link',{name:'PSU-GO 2024 — Acesso Direto (Tipo 2)',exact:true})).toHaveCount(0);
 });
+
+test('lista ENARE usa a edição correta e permite filtrar por estado e cidade',async({page})=>{
+ await page.goto('/residencia');
+ await page.getByRole('link',{name:'Buscar instituições do ENARE 2026/27 por estado'}).click();
+ await expect(page.getByRole('status')).toHaveText('228 instituições encontradas');
+ await page.getByLabel('Estado').selectOption('TO');
+ await page.getByLabel('Instituição ou cidade').fill('araguaina');
+ await page.getByRole('button',{name:'Filtrar instituições'}).click();
+ await expect(page.getByRole('status')).toHaveText('1 instituição encontrada');
+ await expect(page.getByText('Universidade Federal do Norte do Tocantins',{exact:true})).toBeVisible();
+});
