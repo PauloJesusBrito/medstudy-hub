@@ -1,0 +1,126 @@
+{
+  "schemaVersion": 1,
+  "id": "avulsao-espinha-tibial-na-crianca-apos-trauma",
+  "legacyIndex": null,
+  "area": "Ortopedia e Traumatologia",
+  "specialty": "Ortopedia pediátrica",
+  "title": "Avulsão da espinha tibial: hemartrose e perda de extensão no joelho infantil",
+  "subtitle": "Suspeita clínica, radiografia e necessidade de avaliação ortopédica",
+  "summary": [
+    [
+      "Considere uma lesão intra-articular quando há derrame rápido",
+      "Em criança ou adolescente com trauma no joelho, hemartrose, dor e dificuldade de estender pedem investigação de lesão intra-articular. Avulsão da espinha tibial pode se apresentar com sinais semelhantes aos de lesão do ligamento cruzado anterior em adultos."
+    ],
+    [
+      "Use radiografia apropriada e não force a extensão",
+      "Quando há suspeita de fratura ou hemartrose, radiografias ajudam a reconhecer a lesão, especialmente com incidência lateral apropriada. Evite tentar completar o arco de movimento sob força. Um exame doloroso não exclui lesão importante e deve ser complementado conforme a situação."
+    ],
+    [
+      "Avalie perfusão, apoio e necessidade de ortopedia",
+      "Documente avaliação neurovascular, dor, bloqueio e capacidade de apoio. Lesão suspeita ou confirmada com limitação relevante exige orientação ortopédica e proteção conforme o protocolo. Não dê alta para retorno imediato ao esporte apenas porque o exame inicial é difícil."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Considere uma lesão intra-articular quando há derrame rápido",
+      "html": "<p>Em criança ou adolescente com trauma no joelho, hemartrose, dor e dificuldade de estender pedem investigação de lesão intra-articular. Avulsão da espinha tibial pode se apresentar com sinais semelhantes aos de lesão do ligamento cruzado anterior em adultos.</p>"
+    },
+    {
+      "title": "Use radiografia apropriada e não force a extensão",
+      "html": "<p>Quando há suspeita de fratura ou hemartrose, radiografias ajudam a reconhecer a lesão, especialmente com incidência lateral apropriada. Evite tentar completar o arco de movimento sob força. Um exame doloroso não exclui lesão importante e deve ser complementado conforme a situação.</p>"
+    },
+    {
+      "title": "Avalie perfusão, apoio e necessidade de ortopedia",
+      "html": "<p>Documente avaliação neurovascular, dor, bloqueio e capacidade de apoio. Lesão suspeita ou confirmada com limitação relevante exige orientação ortopédica e proteção conforme o protocolo. Não dê alta para retorno imediato ao esporte apenas porque o exame inicial é difícil.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "Royal Children's Hospital — lesões agudas de joelho no pronto atendimento",
+      "url": "https://www.rch.org.au/clinicalguide/guideline_index/fractures/Acute_Knee_Injuries_-_Emergency_Department/"
+    }
+  ],
+  "case": {
+    "title": "Hemartrose e limitação de extensão em adolescente",
+    "presentation": "Adolescente após trauma esportivo apresenta derrame rápido e não consegue estender plenamente o joelho pela dor.",
+    "question": "Qual é o próximo passo?",
+    "options": [
+      "Forçar extensão até completar o exame",
+      "Avaliar neurovascular, pedir radiografias apropriadas e considerar lesão intra-articular",
+      "Tratar como entorse leve sem exame porque não há ferida",
+      "Autorizar retorno ao esporte após aplicação de gelo"
+    ],
+    "answer": 1,
+    "explanation": "Hemartrose e perda de extensão podem indicar lesão intra-articular com necessidade de imagem.",
+    "reference": {
+      "title": "Royal Children's Hospital — lesões agudas de joelho no pronto atendimento",
+      "url": "https://www.rch.org.au/clinicalguide/guideline_index/fractures/Acute_Knee_Injuries_-_Emergency_Department/"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "avulsao-espinha-tibial-na-crianca-apos-trauma:f001",
+      "question": "Avulsão da espinha tibial pode simular uma lesão ligamentar?",
+      "answer": "Sim. Ela envolve a região de inserção e pode causar hemartrose e sinais de instabilidade."
+    },
+    {
+      "id": "avulsao-espinha-tibial-na-crianca-apos-trauma:f002",
+      "question": "Que incidência radiográfica pode ajudar a visualizar a avulsão?",
+      "answer": "A incidência lateral apropriada, integrada às outras projeções e ao contexto clínico."
+    }
+  ],
+  "questions": [
+    {
+      "id": "avulsao-espinha-tibial-na-crianca-apos-trauma:q001",
+      "stem": "Uma criança de 11 anos chega após trauma esportivo no joelho, com aumento rápido de volume e dificuldade de extensão. Não há ferida aberta nem deformidade externa evidente. O exame da estabilidade é limitado pela dor. A família pergunta se a falta de deformidade visível basta para voltar ao treino após repouso.\n\nQual é a conduta mais apropriada?",
+      "options": [
+        "Considerar lesão intra-articular, avaliar perfusão e solicitar radiografias antes de orientar retorno",
+        "Descartar fratura pela ausência de deformidade externa",
+        "Forçar a extensão até alcançar a amplitude do lado oposto",
+        "Autorizar treino se a dor diminuir parcialmente enquanto aguarda consulta"
+      ],
+      "answer": 0,
+      "explanation": "Derrame rápido e perda de extensão podem refletir lesão importante, mesmo sem deformidade externa, justificando avaliação neurovascular e imagem apropriada conforme o quadro.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Uma criança de 11 anos chega após trauma esportivo no joelho, com aumento rápido de volume e dificuldade de extensão. Não há ferida aberta nem deformidade externa evidente. O exame da estabilidade é limitado pela dor. A família pergunta se a falta de deformidade visível basta para voltar ao treino após repouso.\n\nQual é a conduta mais apropriada?",
+        "options": [
+          "Considerar lesão intra-articular, avaliar perfusão e solicitar radiografias antes de orientar retorno",
+          "Descartar fratura pela ausência de deformidade externa",
+          "Forçar a extensão até alcançar a amplitude do lado oposto",
+          "Autorizar treino se a dor diminuir parcialmente enquanto aguarda consulta"
+        ],
+        "answer": 0,
+        "why": [
+          "Derrame rápido e perda de extensão podem refletir lesão importante, mesmo sem deformidade externa, justificando avaliação neurovascular e imagem apropriada conforme o quadro.",
+          "Fraturas intra-articulares ou pequenas avulsões podem não deformar externamente o joelho; o exame clínico e a imagem devem guiar a avaliação.",
+          "Forçar o movimento pode aumentar dor e não substitui investigação segura, especialmente se houver suspeita de bloqueio ou de fratura associada.",
+          "Melhora parcial da dor não estabelece estabilidade ou integridade estrutural e não permite retorno esportivo seguro antes de esclarecer a lesão."
+        ],
+        "key": "Derrame agudo e perda de extensão merecem investigação mesmo sem deformidade.",
+        "ref": "Royal Children's Hospital — lesões agudas de joelho no pronto atendimento",
+        "url": "https://www.rch.org.au/clinicalguide/guideline_index/fractures/Acute_Knee_Injuries_-_Emergency_Department/",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Resumo e slide verificados exibiram marcas de republicação não autorizada e foram excluídos. O capítulo usa diretriz oficial.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": false,
+    "externalReview": [
+      {
+        "title": "Royal Children's Hospital — lesões agudas de joelho no pronto atendimento",
+        "url": "https://www.rch.org.au/clinicalguide/guideline_index/fractures/Acute_Knee_Injuries_-_Emergency_Department/",
+        "scope": "Reconhecimento de hemartrose, avulsão da espinha tibial, radiografias e encaminhamento."
+      }
+    ],
+    "sourceCoverage": []
+  }
+}

@@ -1,0 +1,135 @@
+{
+  "schemaVersion": 1,
+  "id": "enterocolite-necrosante-alertas-no-prematuro",
+  "legacyIndex": null,
+  "area": "Pediatria",
+  "specialty": "Neonatologia",
+  "title": "Enterocolite necrosante: quando a distensão no prematuro muda a prioridade",
+  "subtitle": "Sinais abdominais e sistêmicos, pneumatose e avaliação neonatal urgente",
+  "summary": [
+    [
+      "Não interprete sinais isolados sem a evolução geral",
+      "Intolerância alimentar isolada pode ser inespecífica. Distensão progressiva, sangue nas fezes, vômitos biliosos, episódios de apneia ou instabilidade em prematuro elevam a suspeita e exigem exame e avaliação neonatal em conjunto."
+    ],
+    [
+      "Imagem ajuda, mas não substitui o quadro clínico",
+      "Radiografia abdominal pode mostrar pneumatose intestinal. Suspeita de perfuração ou deterioração exige avaliação imediata. Exame inicial sem achados típicos não exclui evolução incipiente, e pode ser necessário repetir avaliação e imagem conforme a equipe."
+    ],
+    [
+      "Organize suporte e avaliação da equipe sem esperar confirmação tardia",
+      "Na suspeita importante, siga a rotina neonatal para interromper alimentação enteral, avaliar outras causas, monitorar e acionar suporte e cirurgia pediátrica quando indicado. A intensidade do cuidado depende da estabilidade e dos achados, não apenas de uma única radiografia."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Não interprete sinais isolados sem a evolução geral",
+      "html": "<p>Intolerância alimentar isolada pode ser inespecífica. Distensão progressiva, sangue nas fezes, vômitos biliosos, episódios de apneia ou instabilidade em prematuro elevam a suspeita e exigem exame e avaliação neonatal em conjunto.</p>"
+    },
+    {
+      "title": "Imagem ajuda, mas não substitui o quadro clínico",
+      "html": "<p>Radiografia abdominal pode mostrar pneumatose intestinal. Suspeita de perfuração ou deterioração exige avaliação imediata. Exame inicial sem achados típicos não exclui evolução incipiente, e pode ser necessário repetir avaliação e imagem conforme a equipe.</p>"
+    },
+    {
+      "title": "Organize suporte e avaliação da equipe sem esperar confirmação tardia",
+      "html": "<p>Na suspeita importante, siga a rotina neonatal para interromper alimentação enteral, avaliar outras causas, monitorar e acionar suporte e cirurgia pediátrica quando indicado. A intensidade do cuidado depende da estabilidade e dos achados, não apenas de uma única radiografia.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "Ministério da Saúde — atenção ao recém-nascido pré-termo",
+      "url": "https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/s/saude-da-crianca/publicacoes/atencao-a-saude-do-recem-nascido-guia-para-os-profissionais-de-saude-vol-iv#page=98"
+    },
+    {
+      "title": "HU Brasil — protocolo clínico de enterocolite necrosante",
+      "url": "https://www.gov.br/hubrasil/pt-br/hospitais-universitarios/regiao-sudeste/hc-ufmg/saude/protocolos-assistenciais-hc-ufmg-ebserh/copy_of_PR_172_Enterocolitenecrosante_V01.pdf#page=6"
+    }
+  ],
+  "case": {
+    "title": "Distensão e sinais sistêmicos em prematuro",
+    "presentation": "Prematuro apresenta distensão abdominal progressiva, sangue nas fezes e apneias recentes.",
+    "question": "Qual é a prioridade?",
+    "options": [
+      "Manter dieta e observar a próxima evacuação",
+      "Acionar avaliação neonatal urgente e seguir protocolo de suspeita",
+      "Afastar enterocolite porque ainda não há confirmação radiológica",
+      "Classificar como cólica sem examinar"
+    ],
+    "answer": 1,
+    "explanation": "A combinação de sinais sistêmicos e abdominais precisa de avaliação rápida; a investigação não deve esperar uma confirmação tardia.",
+    "reference": {
+      "title": "Ministério da Saúde — atenção ao recém-nascido pré-termo",
+      "url": "https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/s/saude-da-crianca/publicacoes/atencao-a-saude-do-recem-nascido-guia-para-os-profissionais-de-saude-vol-iv#page=98"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "enterocolite-necrosante-alertas-no-prematuro:f001",
+      "question": "Uma radiografia inicial sem pneumatose exclui enterocolite necrosante?",
+      "answer": "Não. A suspeita depende da evolução e pode exigir avaliação seriada."
+    },
+    {
+      "id": "enterocolite-necrosante-alertas-no-prematuro:f002",
+      "question": "Que achado de imagem sugere pneumatoses intestinais?",
+      "answer": "Presença de gás na parede intestinal, interpretada pela equipe junto ao quadro clínico."
+    }
+  ],
+  "questions": [
+    {
+      "id": "enterocolite-necrosante-alertas-no-prematuro:q001",
+      "stem": "Um recém-nascido prematuro internado começa a apresentar distensão abdominal que progride rapidamente, resíduo alimentar aumentado e raias de sangue nas fezes. Surgem episódios de apneia e piora da perfusão. A primeira avaliação radiológica não descreveu pneumatose. A equipe discute se deve manter a dieta e esperar outro exame.\n\nQual é a conduta mais adequada?",
+      "options": [
+        "Manter a dieta até a pneumatose aparecer na radiografia",
+        "Acionar assistência neonatal urgente, seguir protocolo de suspeita e reavaliar em série",
+        "Afastar enterocolite porque os achados iniciais não são completos",
+        "Considerar intolerância alimentar isolada e ignorar a piora sistêmica"
+      ],
+      "answer": 1,
+      "explanation": "O conjunto sugere doença potencialmente grave, justificando avaliação e suporte conforme protocolo, mesmo com imagem inicial inespecífica, e escalonamento conforme evolução.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Um recém-nascido prematuro internado começa a apresentar distensão abdominal que progride rapidamente, resíduo alimentar aumentado e raias de sangue nas fezes. Surgem episódios de apneia e piora da perfusão. A primeira avaliação radiológica não descreveu pneumatose. A equipe discute se deve manter a dieta e esperar outro exame.\n\nQual é a conduta mais adequada?",
+        "options": [
+          "Manter a dieta até a pneumatose aparecer na radiografia",
+          "Acionar assistência neonatal urgente, seguir protocolo de suspeita e reavaliar em série",
+          "Afastar enterocolite porque os achados iniciais não são completos",
+          "Considerar intolerância alimentar isolada e ignorar a piora sistêmica"
+        ],
+        "answer": 1,
+        "why": [
+          "Ausência de pneumatose inicial não tranquiliza quando há progressão abdominal e sistêmica; a equipe precisa responder à suspeita clínica sem esperar um sinal tardio.",
+          "O conjunto sugere doença potencialmente grave, justificando avaliação e suporte conforme protocolo, mesmo com imagem inicial inespecífica, e escalonamento conforme evolução.",
+          "Na fase inicial alguns achados podem não estar presentes. A deterioração da perfusão e as apneias aumentam a urgência da reavaliação.",
+          "Piora sistêmica muda a prioridade e não deve ser tratada como intolerância alimentar isolada, especialmente em um recém-nascido prematuro."
+        ],
+        "key": "Em prematuro, deterioração abdominal e sistêmica não deve aguardar confirmação radiológica tardia.",
+        "ref": "Ministério da Saúde — atenção ao recém-nascido pré-termo",
+        "url": "https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/s/saude-da-crianca/publicacoes/atencao-a-saude-do-recem-nascido-guia-para-os-profissionais-de-saude-vol-iv#page=98",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Resumo e slide verificados têm marcas explícitas de republicação não autorizada. Este resumo segue referências oficiais, sem crédito de leitura no Drive.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": false,
+    "externalReview": [
+      {
+        "title": "Ministério da Saúde — atenção ao recém-nascido pré-termo",
+        "url": "https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/s/saude-da-crianca/publicacoes/atencao-a-saude-do-recem-nascido-guia-para-os-profissionais-de-saude-vol-iv#page=98",
+        "scope": "Apresentação, reconhecimento de gravidade e avaliação da enterocolite necrosante."
+      },
+      {
+        "title": "HU Brasil — protocolo clínico de enterocolite necrosante",
+        "url": "https://www.gov.br/hubrasil/pt-br/hospitais-universitarios/regiao-sudeste/hc-ufmg/saude/protocolos-assistenciais-hc-ufmg-ebserh/copy_of_PR_172_Enterocolitenecrosante_V01.pdf#page=6",
+        "scope": "Sinais de suspeita, papel da imagem e escalonamento de cuidados conforme gravidade."
+      }
+    ],
+    "sourceCoverage": []
+  }
+}

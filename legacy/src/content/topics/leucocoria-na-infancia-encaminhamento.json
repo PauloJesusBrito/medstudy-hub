@@ -1,0 +1,135 @@
+{
+  "schemaVersion": 1,
+  "id": "leucocoria-na-infancia-encaminhamento",
+  "legacyIndex": null,
+  "area": "Pediatria",
+  "specialty": "Oftalmologia pediátrica",
+  "title": "Leucocoria na infância: reconheça o sinal e encaminhe sem demora",
+  "subtitle": "Reflexo pupilar branco, diagnóstico diferencial e avaliação oftalmológica urgente",
+  "summary": [
+    [
+      "Leucocoria é sinal de alerta, não um diagnóstico",
+      "Um reflexo branco na pupila pode ser percebido pela família, em fotografias ou no exame. Catarata e outras alterações podem causar o sinal, mas retinoblastoma precisa ser considerado cedo. A criança pode não queixar de dor ou de perda visual."
+    ],
+    [
+      "Examine o reflexo vermelho e valorize assimetrias ou relato convincente",
+      "A inspeção e a comparação dos olhos ajudam a reconhecer anormalidade, mas uma avaliação inconclusiva na unidade não encerra o caso. Um teste neonatal normal não exclui alteração que apareceu depois."
+    ],
+    [
+      "Encaminhe com prioridade e confirme o circuito de cuidado",
+      "Oriente avaliação oftalmológica urgente para esclarecer a causa e registre o sinal observado. Evite aguardar que seja notado em várias consultas ou orientar somente nova foto em casa. Combine retorno de informação e ajude a organizar o acesso ao serviço de referência."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Leucocoria é sinal de alerta, não um diagnóstico",
+      "html": "<p>Um reflexo branco na pupila pode ser percebido pela família, em fotografias ou no exame. Catarata e outras alterações podem causar o sinal, mas retinoblastoma precisa ser considerado cedo. A criança pode não queixar de dor ou de perda visual.</p>"
+    },
+    {
+      "title": "Examine o reflexo vermelho e valorize assimetrias ou relato convincente",
+      "html": "<p>A inspeção e a comparação dos olhos ajudam a reconhecer anormalidade, mas uma avaliação inconclusiva na unidade não encerra o caso. Um teste neonatal normal não exclui alteração que apareceu depois.</p>"
+    },
+    {
+      "title": "Encaminhe com prioridade e confirme o circuito de cuidado",
+      "html": "<p>Oriente avaliação oftalmológica urgente para esclarecer a causa e registre o sinal observado. Evite aguardar que seja notado em várias consultas ou orientar somente nova foto em casa. Combine retorno de informação e ajude a organizar o acesso ao serviço de referência.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "INCA — retinoblastoma para profissionais de saúde",
+      "url": "https://www.gov.br/inca/pt-br/assuntos/cancer/tipos/infantojuvenil/especificos/retinoblastoma/versao-para-profissionais-de-saude/"
+    },
+    {
+      "title": "Sociedade Brasileira de Pediatria — retinoblastoma e exame precoce",
+      "url": "https://www.sbp.com.br/fileadmin/user_upload/23359b-NotaEspecial_-_Retinoblastoma_e_exame_precoce.pdf"
+    }
+  ],
+  "case": {
+    "title": "Reflexo branco unilateral em criança pequena",
+    "presentation": "Familiares mostram imagens repetidas com reflexo branco no mesmo olho. A criança não demonstra dor.",
+    "question": "Qual é a conduta apropriada?",
+    "options": [
+      "Aguardar aparecimento de dor para investigar",
+      "Organizar avaliação oftalmológica urgente, considerando causas potencialmente graves",
+      "Concluir retinoblastoma somente pela fotografia",
+      "Desconsiderar porque o teste do olhinho foi normal ao nascer"
+    ],
+    "answer": 1,
+    "explanation": "Leucocoria é um sinal de alerta que exige avaliação; uma fotografia não define sua causa.",
+    "reference": {
+      "title": "INCA — retinoblastoma para profissionais de saúde",
+      "url": "https://www.gov.br/inca/pt-br/assuntos/cancer/tipos/infantojuvenil/especificos/retinoblastoma/versao-para-profissionais-de-saude/"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "leucocoria-na-infancia-encaminhamento:f001",
+      "question": "Leucocoria confirma retinoblastoma sozinha?",
+      "answer": "Não. Há outras causas; a urgência é esclarecer o sinal com avaliação especializada."
+    },
+    {
+      "id": "leucocoria-na-infancia-encaminhamento:f002",
+      "question": "Reflexo vermelho neonatal normal exclui uma anormalidade descoberta meses depois?",
+      "answer": "Não. Um achado novo deve ser avaliado mesmo após triagem anterior normal."
+    }
+  ],
+  "questions": [
+    {
+      "id": "leucocoria-na-infancia-encaminhamento:q001",
+      "stem": "Uma criança de dois anos tem reflexo branco visível repetidamente no olho direito em fotografias recentes. Os responsáveis não identificaram dor nem mudança clara no brincar. O teste do reflexo vermelho havia sido normal ao nascimento. Na consulta, o exame com a criança agitada é inconclusivo e ainda não há diagnóstico.\n\nQual orientação é mais apropriada?",
+      "options": [
+        "Providenciar avaliação oftalmológica urgente para esclarecer leucocoria",
+        "Aguardar até surgir perda visual percebida pela família",
+        "Afirmar que é retinoblastoma sem exame adicional",
+        "Dispensar encaminhamento porque o teste neonatal foi normal"
+      ],
+      "answer": 0,
+      "explanation": "O reflexo branco repetido pode sinalizar lesão importante, e o exame inconclusivo na unidade não justifica adiar avaliação oftalmológica especializada.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Uma criança de dois anos tem reflexo branco visível repetidamente no olho direito em fotografias recentes. Os responsáveis não identificaram dor nem mudança clara no brincar. O teste do reflexo vermelho havia sido normal ao nascimento. Na consulta, o exame com a criança agitada é inconclusivo e ainda não há diagnóstico.\n\nQual orientação é mais apropriada?",
+        "options": [
+          "Providenciar avaliação oftalmológica urgente para esclarecer leucocoria",
+          "Aguardar até surgir perda visual percebida pela família",
+          "Afirmar que é retinoblastoma sem exame adicional",
+          "Dispensar encaminhamento porque o teste neonatal foi normal"
+        ],
+        "answer": 0,
+        "why": [
+          "O reflexo branco repetido pode sinalizar lesão importante, e o exame inconclusivo na unidade não justifica adiar avaliação oftalmológica especializada.",
+          "Crianças pequenas podem compensar com o outro olho e não manifestar queixa clara. Esperar sintomas pode atrasar diagnóstico e tratamento oportunos.",
+          "Leucocoria não define causa única; retinoblastoma e outros diagnósticos precisam ser investigados antes de concluir a etiologia a partir das fotografias.",
+          "A triagem anterior avalia um momento específico e não elimina a relevância de um novo sinal ocular que apareceu meses depois."
+        ],
+        "key": "Leucocoria nova pede encaminhamento, mesmo sem queixas e com triagem anterior normal.",
+        "ref": "INCA — retinoblastoma para profissionais de saúde",
+        "url": "https://www.gov.br/inca/pt-br/assuntos/cancer/tipos/infantojuvenil/especificos/retinoblastoma/versao-para-profissionais-de-saude/",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Apostila, resumo e slide verificados têm marcas de republicação não autorizada. Não foram usados; as fontes clínicas são oficiais.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": false,
+    "externalReview": [
+      {
+        "title": "INCA — retinoblastoma para profissionais de saúde",
+        "url": "https://www.gov.br/inca/pt-br/assuntos/cancer/tipos/infantojuvenil/especificos/retinoblastoma/versao-para-profissionais-de-saude/",
+        "scope": "Sinais precoces, suspeita diante de leucocoria e encaminhamento."
+      },
+      {
+        "title": "Sociedade Brasileira de Pediatria — retinoblastoma e exame precoce",
+        "url": "https://www.sbp.com.br/fileadmin/user_upload/23359b-NotaEspecial_-_Retinoblastoma_e_exame_precoce.pdf",
+        "scope": "Reconhecimento do reflexo vermelho alterado e importância do exame especializado rápido."
+      }
+    ],
+    "sourceCoverage": []
+  }
+}
