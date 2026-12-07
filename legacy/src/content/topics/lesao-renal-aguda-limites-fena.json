@@ -1,0 +1,147 @@
+{
+  "schemaVersion": 1,
+  "id": "lesao-renal-aguda-limites-fena",
+  "legacyIndex": null,
+  "area": "Clínica Médica",
+  "specialty": "Nefrologia",
+  "title": "Lesão renal aguda: o que a fração de excreção de sódio não resolve",
+  "subtitle": "Quando a FENa ajuda e por que diuréticos e doença renal crônica mudam sua interpretação",
+  "summary": [
+    [
+      "Use o índice para responder uma pergunta específica, não para rotular toda lesão renal",
+      "A FENa expressa a fração do sódio filtrado que é excretada. Em contexto selecionado ela pode ajudar a distinguir retenção renal de sódio de disfunção tubular, mas a lesão renal aguda pode envolver mecanismos simultâneos e o resultado não define a causa sozinho."
+    ],
+    [
+      "Diuréticos e doença renal crônica limitam o significado",
+      "Diuréticos podem aumentar a excreção urinária de sódio e reduzir a especificidade de um valor elevado. Doença renal crônica também modifica o desempenho do índice. Não use um corte único como prova de lesão tubular nem como indicação automática de reposição de volume."
+    ],
+    [
+      "Integre história, sedimento e evolução clínica",
+      "Avalie sinais de volume e perfusão, drogas recentes, sedimento urinário, tendência de creatinina e diurese e possível obstrução. Se houver complicações como suspeita de hiperpotassemia grave, edema pulmonar ou instabilidade, trate a urgência em paralelo à investigação da causa."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Use o índice para responder uma pergunta específica, não para rotular toda lesão renal",
+      "html": "<p>A FENa expressa a fração do sódio filtrado que é excretada. Em contexto selecionado ela pode ajudar a distinguir retenção renal de sódio de disfunção tubular, mas a lesão renal aguda pode envolver mecanismos simultâneos e o resultado não define a causa sozinho.</p>"
+    },
+    {
+      "title": "Diuréticos e doença renal crônica limitam o significado",
+      "html": "<p>Diuréticos podem aumentar a excreção urinária de sódio e reduzir a especificidade de um valor elevado. Doença renal crônica também modifica o desempenho do índice. Não use um corte único como prova de lesão tubular nem como indicação automática de reposição de volume.</p>"
+    },
+    {
+      "title": "Integre história, sedimento e evolução clínica",
+      "html": "<p>Avalie sinais de volume e perfusão, drogas recentes, sedimento urinário, tendência de creatinina e diurese e possível obstrução. Se houver complicações como suspeita de hiperpotassemia grave, edema pulmonar ou instabilidade, trate a urgência em paralelo à investigação da causa.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "CJASN — revisão sistemática sobre FENa na lesão renal aguda",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9269645/"
+    },
+    {
+      "title": "KDIGO — lesão renal aguda e doença renal aguda",
+      "url": "https://kdigo.org/guidelines/acute-kidney-injury/"
+    },
+    {
+      "title": "Nota de estudo — LRA",
+      "url": "https://drive.google.com/file/d/1g-InPX1nDWzCr4cgOFn2odY6ECfK9rsZ/view"
+    }
+  ],
+  "case": {
+    "title": "FENa elevada após diurético",
+    "presentation": "Adulto com DRC desenvolve piora aguda da função renal, e a FENa foi obtida após diurético de alça.",
+    "question": "Qual é a interpretação mais apropriada?",
+    "options": [
+      "Confirmar necrose tubular por índice isolado",
+      "Integrar o contexto porque DRC e diurético limitam a interpretação",
+      "Excluir qualquer causa hemodinâmica com a amostra",
+      "Administrar fluidos com base apenas no valor calculado"
+    ],
+    "answer": 1,
+    "explanation": "A DRC e o diurético alteram o desempenho da FENa; a hipótese deve ser fundamentada por outros dados.",
+    "reference": {
+      "title": "CJASN — revisão sistemática sobre FENa na lesão renal aguda",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9269645/"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "lesao-renal-aguda-limites-fena:f001",
+      "question": "O que um diurético de alça pode fazer com a excreção de sódio?",
+      "answer": "Aumentar a excreção e prejudicar a interpretação do índice como discriminador de mecanismo."
+    },
+    {
+      "id": "lesao-renal-aguda-limites-fena:f002",
+      "question": "O índice substitui exame clínico e urinálise?",
+      "answer": "Não. Pode complementar a avaliação em contexto selecionado."
+    }
+  ],
+  "questions": [
+    {
+      "id": "lesao-renal-aguda-limites-fena:q001",
+      "stem": "Uma pessoa internada por insuficiência cardíaca apresenta aumento de creatinina após ajuste de diurético. Tem doença renal crônica prévia e recebeu diurético de alça pouco antes da amostra. A FENa veio acima de 1%, e a equipe discute se esse valor prova lesão tubular e exclui alteração hemodinâmica.\n\nQual interpretação é mais adequada?",
+      "options": [
+        "Confirmar necrose tubular aguda pelo ponto de corte isolado",
+        "Reconhecer as limitações da FENa e integrar exame, medicações, urina e trajetória clínica",
+        "Determinar oferta de volume somente com base no índice",
+        "Ignorar qualquer alteração aguda porque já havia doença renal crônica"
+      ],
+      "answer": 1,
+      "explanation": "A exposição a diurético e o contexto da DRC exigem interpretação integrada, sem excluir precipitantes hemodinâmicos ou coexistência de lesão tubular.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Uma pessoa internada por insuficiência cardíaca apresenta aumento de creatinina após ajuste de diurético. Tem doença renal crônica prévia e recebeu diurético de alça pouco antes da amostra. A FENa veio acima de 1%, e a equipe discute se esse valor prova lesão tubular e exclui alteração hemodinâmica.\n\nQual interpretação é mais adequada?",
+        "options": [
+          "Confirmar necrose tubular aguda pelo ponto de corte isolado",
+          "Reconhecer as limitações da FENa e integrar exame, medicações, urina e trajetória clínica",
+          "Determinar oferta de volume somente com base no índice",
+          "Ignorar qualquer alteração aguda porque já havia doença renal crônica"
+        ],
+        "answer": 1,
+        "why": [
+          "O ponto de corte tem desempenho variável, particularmente com doença renal crônica e diuréticos, e não confirma mecanismo de forma isolada.",
+          "A exposição a diurético e o contexto da DRC exigem interpretação integrada, sem excluir precipitantes hemodinâmicos ou coexistência de lesão tubular.",
+          "Um índice urinário não determina por si só se há hipovolemia, congestão ou necessidade de fluido, especialmente em insuficiência cardíaca.",
+          "Doença renal crônica não impede uma lesão renal aguda sobreposta e torna mais importante usar a trajetória de função e outros dados."
+        ],
+        "key": "Use a FENa como parte da investigação, não como veredito.",
+        "ref": "CJASN — revisão sistemática sobre FENa na lesão renal aguda",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9269645/",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese própria com leitura textual dirigida do acervo e confronto com referências oficiais. Nenhum enunciado ou imagem do acervo foi importado.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "CJASN — revisão sistemática sobre FENa na lesão renal aguda",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9269645/",
+        "scope": "Utilidade em contextos selecionados e limitação importante com diuréticos ou doença renal crônica."
+      },
+      {
+        "title": "KDIGO — lesão renal aguda e doença renal aguda",
+        "url": "https://kdigo.org/guidelines/acute-kidney-injury/",
+        "scope": "Avaliação da lesão renal aguda por contexto, evolução da função renal e investigação da causa."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Nota de estudo — LRA",
+        "url": "https://drive.google.com/file/d/1g-InPX1nDWzCr4cgOFn2odY6ECfK9rsZ/view",
+        "scope": "Leitura parcial dos trechos que distinguem causas hemodinâmicas e lesão tubular. Nota simples da pasta de apoio, sem autor ou revisão confirmados; as limitações da FENa foram verificadas separadamente na literatura. Arquivo no grupo “com~apple~CloudDocs” da coleção “Nefrologia - Extensivo 9”; não equivale à leitura integral da pasta.",
+        "driveFileId": "1g-InPX1nDWzCr4cgOFn2odY6ECfK9rsZ",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}

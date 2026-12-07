@@ -1,0 +1,126 @@
+{
+  "schemaVersion": 1,
+  "id": "diferenca-clinicamente-importante-estudos-ortopedicos",
+  "legacyIndex": null,
+  "area": "Medicina Preventiva e APS",
+  "specialty": "Leitura crítica",
+  "title": "Diferença clinicamente importante em estudos ortopédicos",
+  "subtitle": "Como comparar resultado, intervalo de confiança e benefício percebido",
+  "summary": [
+    [
+      "A pergunta clínica não termina com um valor de p",
+      "Uma diferença média pode ser estatisticamente detectável e ainda assim pequena para a maioria dos pacientes. Procure qual medida foi usada, a direção de melhora e o que representa uma mudança importante em função, dor ou outro desfecho relevante."
+    ],
+    [
+      "Compare estimativa e intervalo com um limiar justificável",
+      "A diferença clinicamente importante não é um número universal: varia com instrumento, população e contexto. Se o intervalo inteiro indica benefício menor que o limiar, a evidência não apoia um benefício médio importante por esse critério. Se cruza o limiar, a relevância é incerta ainda que não cruze o efeito nulo."
+    ],
+    [
+      "Integre benefícios, ônus e preferências",
+      "Uma média não descreve todas as respostas individuais. Compare magnitude, precisão, eventos adversos e esforço de implementação. Verifique se o limiar foi definido ou justificado antes de conhecer o resultado e como se aplica aos pacientes da sua prática."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "A pergunta clínica não termina com um valor de p",
+      "html": "<p>Uma diferença média pode ser estatisticamente detectável e ainda assim pequena para a maioria dos pacientes. Procure qual medida foi usada, a direção de melhora e o que representa uma mudança importante em função, dor ou outro desfecho relevante.</p>"
+    },
+    {
+      "title": "Compare estimativa e intervalo com um limiar justificável",
+      "html": "<p>A diferença clinicamente importante não é um número universal: varia com instrumento, população e contexto. Se o intervalo inteiro indica benefício menor que o limiar, a evidência não apoia um benefício médio importante por esse critério. Se cruza o limiar, a relevância é incerta ainda que não cruze o efeito nulo.</p>"
+    },
+    {
+      "title": "Integre benefícios, ônus e preferências",
+      "html": "<p>Uma média não descreve todas as respostas individuais. Compare magnitude, precisão, eventos adversos e esforço de implementação. Verifique se o limiar foi definido ou justificado antes de conhecer o resultado e como se aplica aos pacientes da sua prática.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "CONSORT 2025 — explicação e elaboração para leitura de ensaios randomizados",
+      "url": "https://www.bmj.com/content/389/bmj-2024-081124"
+    }
+  ],
+  "case": {
+    "title": "Melhora detectável, mas pequena",
+    "presentation": "Em escala de função, estudo encontrou ganho médio de 3 pontos, com intervalo de 1 a 5. O estudo justificou diferença importante de 10 pontos.",
+    "question": "Qual interpretação é mais adequada?",
+    "options": [
+      "Concluir que houve benefício médio clinicamente importante sempre que o intervalo não cruza zero",
+      "Identificar benefício médio pequeno para o limiar definido, embora diferente de zero pelo intervalo",
+      "Dizer que o efeito não pode ser diferente de zero",
+      "Aplicar automaticamente o mesmo limiar a qualquer escala"
+    ],
+    "answer": 1,
+    "explanation": "Todo o intervalo está abaixo do limiar de relevância clínica estabelecido, embora não inclua efeito nulo.",
+    "reference": {
+      "title": "CONSORT 2025 — explicação e elaboração para leitura de ensaios randomizados",
+      "url": "https://www.bmj.com/content/389/bmj-2024-081124"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "diferenca-clinicamente-importante-estudos-ortopedicos:f001",
+      "question": "Excluir zero do intervalo garante benefício importante ao paciente?",
+      "answer": "Não. A magnitude e a precisão devem ser comparadas com um limiar clinicamente justificado."
+    },
+    {
+      "id": "diferenca-clinicamente-importante-estudos-ortopedicos:f002",
+      "question": "O mesmo número de pontos vale em qualquer escala ou população?",
+      "answer": "Não. Instrumento, contexto e pacientes avaliados influenciam o limiar."
+    }
+  ],
+  "questions": [
+    {
+      "id": "diferenca-clinicamente-importante-estudos-ortopedicos:q001",
+      "stem": "Um estudo sobre reabilitação após cirurgia do joelho estima benefício médio de 4 pontos numa escala de função e um intervalo de confiança de 95% entre 2 e 7 pontos. Os autores justificaram antes do estudo que uma diferença média de 10 pontos seria importante nessa escala e população.\n\nQual interpretação é mais apropriada?",
+      "options": [
+        "O intervalo sugere diferença média acima de zero, mas abaixo do limiar de importância definido",
+        "O resultado comprova ganho de 10 pontos porque o intervalo exclui zero",
+        "O intervalo inclui um benefício médio maior que 10 pontos, logo a relevância é certa",
+        "O valor médio de quatro pontos informa exatamente quanto cada paciente vai melhorar"
+      ],
+      "answer": 0,
+      "explanation": "O intervalo inteiro está acima de zero e abaixo de dez, distinguindo a presença de efeito da relevância média definida para o estudo.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Um estudo sobre reabilitação após cirurgia do joelho estima benefício médio de 4 pontos numa escala de função e um intervalo de confiança de 95% entre 2 e 7 pontos. Os autores justificaram antes do estudo que uma diferença média de 10 pontos seria importante nessa escala e população.\n\nQual interpretação é mais apropriada?",
+        "options": [
+          "O intervalo sugere diferença média acima de zero, mas abaixo do limiar de importância definido",
+          "O resultado comprova ganho de 10 pontos porque o intervalo exclui zero",
+          "O intervalo inclui um benefício médio maior que 10 pontos, logo a relevância é certa",
+          "O valor médio de quatro pontos informa exatamente quanto cada paciente vai melhorar"
+        ],
+        "answer": 0,
+        "why": [
+          "O intervalo inteiro está acima de zero e abaixo de dez, distinguindo a presença de efeito da relevância média definida para o estudo.",
+          "Excluir zero não equivale a alcançar dez pontos, e a importância clínica depende de magnitude avaliada em relação ao limiar proposto.",
+          "O limite superior do intervalo é sete pontos e não inclui dez; por esse critério, a diferença média importante não é sustentada.",
+          "Médias estimam diferenças entre grupos e não descrevem com exatidão a resposta de cada indivíduo, que pode variar conforme vários fatores."
+        ],
+        "key": "Compare a estimativa com o que é clinicamente importante, além de perguntar se ela difere de zero.",
+        "ref": "CONSORT 2025 — explicação e elaboração para leitura de ensaios randomizados",
+        "url": "https://www.bmj.com/content/389/bmj-2024-081124",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "A única apostila observada tem marca explícita de republicação não autorizada. Síntese original de leitura crítica, sem crédito de leitura à pasta.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": false,
+    "externalReview": [
+      {
+        "title": "CONSORT 2025 — explicação e elaboração para leitura de ensaios randomizados",
+        "url": "https://www.bmj.com/content/389/bmj-2024-081124",
+        "scope": "Interpretação de estimativas de efeito, precisão, relevância clínica e relato de diferenças importantes."
+      }
+    ],
+    "sourceCoverage": []
+  }
+}
