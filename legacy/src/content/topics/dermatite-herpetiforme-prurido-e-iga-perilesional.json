@@ -1,0 +1,138 @@
+{
+  "schemaVersion": 1,
+  "id": "dermatite-herpetiforme-prurido-e-iga-perilesional",
+  "legacyIndex": null,
+  "area": "Clínica Médica",
+  "specialty": "Dermatologia",
+  "title": "Dermatite herpetiforme: prurido extensor e IgA na pele perilesional",
+  "subtitle": "Padrão cutâneo, técnica de confirmação e relação com doença celíaca",
+  "summary": [
+    [
+      "Procure distribuição e intensidade do prurido",
+      "Pápulas e pequenas vesículas intensamente pruriginosas em distribuição simétrica, especialmente superfícies extensoras e nádegas, podem sugerir dermatite herpetiforme. Escoriações podem esconder vesículas intactas. Ausência de diarreia não exclui a associação com doença celíaca."
+    ],
+    [
+      "Escolha área apropriada para imunofluorescência direta",
+      "A imunofluorescência direta de pele perilesional de aspecto aparentemente normal, colhida adequadamente, ajuda a demonstrar depósitos granulares de IgA. Uma escoriação antiga não responde à mesma pergunta. Histologia, sorologia e contexto complementam a avaliação conforme a equipe."
+    ],
+    [
+      "A pele não é o único componente a acompanhar",
+      "Considere a avaliação da doença celíaca e suporte nutricional especializado. Quando possível, não inicie uma exclusão prolongada e não supervisionada de glúten antes da investigação planejada, porque isso pode interferir nos testes. O tratamento deve ser individualizado e acompanhado."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Procure distribuição e intensidade do prurido",
+      "html": "<p>Pápulas e pequenas vesículas intensamente pruriginosas em distribuição simétrica, especialmente superfícies extensoras e nádegas, podem sugerir dermatite herpetiforme. Escoriações podem esconder vesículas intactas. Ausência de diarreia não exclui a associação com doença celíaca.</p>"
+    },
+    {
+      "title": "Escolha área apropriada para imunofluorescência direta",
+      "html": "<p>A imunofluorescência direta de pele perilesional de aspecto aparentemente normal, colhida adequadamente, ajuda a demonstrar depósitos granulares de IgA. Uma escoriação antiga não responde à mesma pergunta. Histologia, sorologia e contexto complementam a avaliação conforme a equipe.</p>"
+    },
+    {
+      "title": "A pele não é o único componente a acompanhar",
+      "html": "<p>Considere a avaliação da doença celíaca e suporte nutricional especializado. Quando possível, não inicie uma exclusão prolongada e não supervisionada de glúten antes da investigação planejada, porque isso pode interferir nos testes. O tratamento deve ser individualizado e acompanhado.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "EADV — diretriz de dermatite herpetiforme",
+      "url": "https://doi.org/10.1111/jdv.17183"
+    },
+    {
+      "title": "Cartões didáticos — Dermatoses Vesicobolhosas",
+      "url": "https://drive.google.com/file/d/1dkcC2MHqagvfyCo18DnwnPaN8FUI-csR/view"
+    }
+  ],
+  "case": {
+    "title": "Vesículas com prurido em superfícies extensoras",
+    "presentation": "Pessoa com prurido intenso, lesões simétricas em cotovelos e escoriações não relata sintomas intestinais.",
+    "question": "Qual método ajuda a confirmar a hipótese cutânea?",
+    "options": [
+      "Raspado superficial como único teste",
+      "Imunofluorescência direta da pele perilesional apropriada",
+      "Contagem de eosinófilos isolada",
+      "Afastar a hipótese pela ausência de sintomas intestinais"
+    ],
+    "answer": 1,
+    "explanation": "A localização da amostra e o padrão de depósitos ajudam na confirmação; sintomas intestinais podem estar ausentes.",
+    "reference": {
+      "title": "EADV — diretriz de dermatite herpetiforme",
+      "url": "https://doi.org/10.1111/jdv.17183"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "dermatite-herpetiforme-prurido-e-iga-perilesional:f001",
+      "question": "Qual padrão imunológico é típico na dermatite herpetiforme?",
+      "answer": "Depósitos granulares de IgA na pele perilesional, interpretados no contexto."
+    },
+    {
+      "id": "dermatite-herpetiforme-prurido-e-iga-perilesional:f002",
+      "question": "Ausência de diarreia exclui associação com doença celíaca?",
+      "answer": "Não. A manifestação cutânea pode ocorrer sem queixa gastrointestinal típica."
+    }
+  ],
+  "questions": [
+    {
+      "id": "dermatite-herpetiforme-prurido-e-iga-perilesional:q001",
+      "stem": "Uma pessoa adulta tem prurido intenso e lesões bilaterais em cotovelos e nádegas, com muitas escoriações e algumas vesículas pequenas. O hemograma não esclareceu a causa e a pessoa não refere diarreia. A equipe considera dermatite herpetiforme e quer escolher a amostra para investigação adequada.\n\nQual é a melhor estratégia?",
+      "options": [
+        "Afastar dermatite herpetiforme porque não há sintomas intestinais",
+        "Solicitar avaliação dermatológica com imunofluorescência direta em pele perilesional apropriada",
+        "Usar apenas o centro de uma escoriação antiga em formol para todos os exames",
+        "Orientar exclusão prolongada autônoma de glúten como prova diagnóstica definitiva"
+      ],
+      "answer": 1,
+      "explanation": "Pele perilesional e acondicionamento adequados ajudam a identificar depósitos de IgA na imunofluorescência, sem confundir o exame com histologia de rotina.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Uma pessoa adulta tem prurido intenso e lesões bilaterais em cotovelos e nádegas, com muitas escoriações e algumas vesículas pequenas. O hemograma não esclareceu a causa e a pessoa não refere diarreia. A equipe considera dermatite herpetiforme e quer escolher a amostra para investigação adequada.\n\nQual é a melhor estratégia?",
+        "options": [
+          "Afastar dermatite herpetiforme porque não há sintomas intestinais",
+          "Solicitar avaliação dermatológica com imunofluorescência direta em pele perilesional apropriada",
+          "Usar apenas o centro de uma escoriação antiga em formol para todos os exames",
+          "Orientar exclusão prolongada autônoma de glúten como prova diagnóstica definitiva"
+        ],
+        "answer": 1,
+        "why": [
+          "A ausência de sintomas digestivos não exclui a apresentação dermatológica e não dispensa investigação da associação com doença celíaca quando indicada.",
+          "Pele perilesional e acondicionamento adequados ajudam a identificar depósitos de IgA na imunofluorescência, sem confundir o exame com histologia de rotina.",
+          "A amostra de escoriação antiga pode ser pouco útil para imunofluorescência, cujo local e meio de transporte precisam ser definidos antes da coleta.",
+          "Melhora dietética isolada não estabelece diagnóstico, e exclusão antes da investigação pode interferir na interpretação de exames e dificultar a confirmação."
+        ],
+        "key": "Ao suspeitar de dermatite herpetiforme, planeje a coleta e pense também no contexto celíaco.",
+        "ref": "EADV — diretriz de dermatite herpetiforme",
+        "url": "https://doi.org/10.1111/jdv.17183",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese própria com leitura textual dirigida do acervo e confronto com referências oficiais. Nenhum enunciado ou imagem do acervo foi importado.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "EADV — diretriz de dermatite herpetiforme",
+        "url": "https://doi.org/10.1111/jdv.17183",
+        "scope": "Quadro clínico, sítio da imunofluorescência direta, depósito granular de IgA e investigação associada."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Cartões didáticos — Dermatoses Vesicobolhosas",
+        "url": "https://drive.google.com/file/d/1dkcC2MHqagvfyCo18DnwnPaN8FUI-csR/view",
+        "scope": "Leitura dirigida dos conceitos factuais de associação com doença celíaca e depósito granular de IgA. Não foram reutilizados enunciados nem imagens do material. Arquivo no grupo “08. Dermatoses Vesicobolhosas” da coleção “Dermatologia- Extensivo”; não equivale à leitura integral da pasta.",
+        "driveFileId": "1dkcC2MHqagvfyCo18DnwnPaN8FUI-csR",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}

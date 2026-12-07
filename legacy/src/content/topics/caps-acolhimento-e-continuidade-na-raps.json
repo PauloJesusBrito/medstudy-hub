@@ -1,0 +1,135 @@
+{
+  "schemaVersion": 1,
+  "id": "caps-acolhimento-e-continuidade-na-raps",
+  "legacyIndex": null,
+  "area": "Medicina Preventiva e APS",
+  "specialty": "Saúde mental no SUS",
+  "title": "CAPS e atenção primária: como organizar o cuidado compartilhado",
+  "subtitle": "Acolhimento, necessidades complexas, urgências e continuidade territorial",
+  "summary": [
+    [
+      "A decisão começa por necessidades e risco, não por um diagnóstico isolado",
+      "A UBS acolhe, acompanha e coordena o cuidado no território. O CAPS oferece atenção comunitária especializada conforme as necessidades, inclusive para quadros complexos, sofrimento intenso ou crises. O fluxo concreto depende dos serviços disponíveis no território."
+    ],
+    [
+      "O CAPS não precisa ser tratado como destino definitivo nem como substituto da UBS",
+      "O atendimento pode ser articulado entre equipes, com responsabilidades, retornos e apoios combinados. Quando necessário, envolva a rede de urgência, assistência social e outros serviços com respeito à privacidade. A pessoa deve saber onde buscar ajuda e quem acompanha a continuidade."
+    ],
+    [
+      "Risco agudo muda a prioridade",
+      "Se existe risco imediato ou necessidade de avaliação clínica urgente, acione o fluxo de urgência em vez de depender de uma consulta de rotina. Depois da estabilização, organize continuidade, incluindo cuidados de saúde física e seguimento com os serviços de referência."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "A decisão começa por necessidades e risco, não por um diagnóstico isolado",
+      "html": "<p>A UBS acolhe, acompanha e coordena o cuidado no território. O CAPS oferece atenção comunitária especializada conforme as necessidades, inclusive para quadros complexos, sofrimento intenso ou crises. O fluxo concreto depende dos serviços disponíveis no território.</p>"
+    },
+    {
+      "title": "O CAPS não precisa ser tratado como destino definitivo nem como substituto da UBS",
+      "html": "<p>O atendimento pode ser articulado entre equipes, com responsabilidades, retornos e apoios combinados. Quando necessário, envolva a rede de urgência, assistência social e outros serviços com respeito à privacidade. A pessoa deve saber onde buscar ajuda e quem acompanha a continuidade.</p>"
+    },
+    {
+      "title": "Risco agudo muda a prioridade",
+      "html": "<p>Se existe risco imediato ou necessidade de avaliação clínica urgente, acione o fluxo de urgência em vez de depender de uma consulta de rotina. Depois da estabilização, organize continuidade, incluindo cuidados de saúde física e seguimento com os serviços de referência.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "Ministério da Saúde — Centros de Atenção Psicossocial",
+      "url": "https://www.gov.br/saude/pt-br/composicao/saes/desmad/raps/caps/caps/"
+    },
+    {
+      "title": "Ministério da Saúde — como buscar atendimento em saúde mental no SUS",
+      "url": "https://www.gov.br/saude/pt-br/assuntos/noticias/2025/setembro/saude-mental-no-sus-saiba-como-buscar-atendimento/"
+    }
+  ],
+  "case": {
+    "title": "A UBS deseja encaminhar sem perder o vínculo",
+    "presentation": "Pessoa acompanhada pela UBS está com sofrimento persistente e prejuízo importante nas atividades, mas sem risco agudo no momento. A equipe considera envolver o CAPS.",
+    "question": "Qual estratégia é mais adequada?",
+    "options": [
+      "Encaminhar e encerrar todo acompanhamento da UBS",
+      "Acolher, articular avaliação do CAPS e combinar continuidade e responsabilidades",
+      "Descartar CAPS porque não há urgência atual",
+      "Aguardar agravamento antes de montar plano compartilhado"
+    ],
+    "answer": 1,
+    "explanation": "Maior complexidade pode justificar articulação com CAPS sem romper a referência da atenção básica.",
+    "reference": {
+      "title": "Ministério da Saúde — Centros de Atenção Psicossocial",
+      "url": "https://www.gov.br/saude/pt-br/composicao/saes/desmad/raps/caps/caps/"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "caps-acolhimento-e-continuidade-na-raps:f001",
+      "question": "A UBS deixa obrigatoriamente de acompanhar após o CAPS entrar no cuidado?",
+      "answer": "Não. A rede pode compartilhar o plano de acordo com as necessidades e as responsabilidades combinadas."
+    },
+    {
+      "id": "caps-acolhimento-e-continuidade-na-raps:f002",
+      "question": "Risco imediato deve aguardar agendamento de rotina?",
+      "answer": "Não. Acione o fluxo local de urgência e garanta continuidade depois da avaliação inicial."
+    }
+  ],
+  "questions": [
+    {
+      "id": "caps-acolhimento-e-continuidade-na-raps:q001",
+      "stem": "Uma pessoa com sofrimento psíquico persistente e prejuízo importante no cotidiano já tem vínculo com a equipe de Saúde da Família. Na consulta de hoje não há sinais de risco imediato, mas a complexidade indica apoio especializado. A equipe teme que, ao envolver o CAPS, o cuidado pela UBS precise ser encerrado.\n\nQual proposta é mais apropriada?",
+      "options": [
+        "Encerrar todo atendimento na UBS no momento do encaminhamento",
+        "Combinar o cuidado com o CAPS e manter acompanhamento territorial conforme necessidades e plano compartilhado",
+        "Aguardar urgência para só então conversar com o CAPS",
+        "Orientar que a pessoa procure vários serviços sem combinar referência e seguimento"
+      ],
+      "answer": 1,
+      "explanation": "O plano compartilhado organiza acolhimento especializado e continuidade, definindo responsabilidades e evitando que a pessoa fique sem referência entre os serviços.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Uma pessoa com sofrimento psíquico persistente e prejuízo importante no cotidiano já tem vínculo com a equipe de Saúde da Família. Na consulta de hoje não há sinais de risco imediato, mas a complexidade indica apoio especializado. A equipe teme que, ao envolver o CAPS, o cuidado pela UBS precise ser encerrado.\n\nQual proposta é mais apropriada?",
+        "options": [
+          "Encerrar todo atendimento na UBS no momento do encaminhamento",
+          "Combinar o cuidado com o CAPS e manter acompanhamento territorial conforme necessidades e plano compartilhado",
+          "Aguardar urgência para só então conversar com o CAPS",
+          "Orientar que a pessoa procure vários serviços sem combinar referência e seguimento"
+        ],
+        "answer": 1,
+        "why": [
+          "A atenção básica continua útil para seguimento, cuidado de saúde física e vínculo territorial, mesmo quando a pessoa também precisa de apoio especializado.",
+          "O plano compartilhado organiza acolhimento especializado e continuidade, definindo responsabilidades e evitando que a pessoa fique sem referência entre os serviços.",
+          "A articulação da rede pode ser indicada pela complexidade atual; não é necessário esperar uma crise para organizar avaliação e seguimento.",
+          "Sem referência combinada, a pessoa pode precisar repetir a história e perder seguimento; o trabalho em rede deve facilitar a continuidade do cuidado."
+        ],
+        "key": "Encaminhar não significa perder o vínculo com a atenção básica.",
+        "ref": "Ministério da Saúde — Centros de Atenção Psicossocial",
+        "url": "https://www.gov.br/saude/pt-br/composicao/saes/desmad/raps/caps/caps/",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Resumo e slide verificados têm marcas de republicação não autorizada e não foram usados. A síntese segue orientações do Ministério da Saúde.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": false,
+    "externalReview": [
+      {
+        "title": "Ministério da Saúde — Centros de Atenção Psicossocial",
+        "url": "https://www.gov.br/saude/pt-br/composicao/saes/desmad/raps/caps/caps/",
+        "scope": "Papel dos CAPS na rede, acolhimento e construção de cuidado em articulação com outros serviços."
+      },
+      {
+        "title": "Ministério da Saúde — como buscar atendimento em saúde mental no SUS",
+        "url": "https://www.gov.br/saude/pt-br/assuntos/noticias/2025/setembro/saude-mental-no-sus-saiba-como-buscar-atendimento/",
+        "scope": "Portas de entrada, atenção básica, CAPS e atendimento de urgência."
+      }
+    ],
+    "sourceCoverage": []
+  }
+}

@@ -1,0 +1,126 @@
+{
+  "schemaVersion": 1,
+  "id": "suspeita-de-globo-ocular-aberto-protecao-inicial",
+  "legacyIndex": null,
+  "area": "Urgência e Emergência",
+  "specialty": "Oftalmologia",
+  "title": "Suspeita de globo ocular aberto: como proteger no primeiro atendimento",
+  "subtitle": "Reconhecimento, proteção sem pressão e urgência oftalmológica",
+  "summary": [
+    [
+      "Reconheça achados que mudam o exame",
+      "Após trauma, redução visual importante, pupila irregular, alteração do contorno do globo ou lesão de profundidade incerta podem indicar abertura ocular. Se houver suspeita, interrompa manobras que pressionem o olho e organize avaliação oftalmológica urgente."
+    ],
+    [
+      "Proteja sem comprimir",
+      "Use proteção rígida sem contato com o globo quando disponível. Não faça tonometria nem tente remover objeto encravado ou forçar abertura palpebral se houver suspeita. Evite curativo compressivo; o objetivo é reduzir novas lesões enquanto o especialista avalia."
+    ],
+    [
+      "Priorize o estado geral e a transferência segura",
+      "Se houver outras urgências, coordene avaliação inicial do trauma em paralelo. Oriente não manipular o olho e siga o protocolo local de suporte e encaminhamento. Exames complementares indicados pela equipe não devem justificar pressão ocular ou atraso indevido."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Reconheça achados que mudam o exame",
+      "html": "<p>Após trauma, redução visual importante, pupila irregular, alteração do contorno do globo ou lesão de profundidade incerta podem indicar abertura ocular. Se houver suspeita, interrompa manobras que pressionem o olho e organize avaliação oftalmológica urgente.</p>"
+    },
+    {
+      "title": "Proteja sem comprimir",
+      "html": "<p>Use proteção rígida sem contato com o globo quando disponível. Não faça tonometria nem tente remover objeto encravado ou forçar abertura palpebral se houver suspeita. Evite curativo compressivo; o objetivo é reduzir novas lesões enquanto o especialista avalia.</p>"
+    },
+    {
+      "title": "Priorize o estado geral e a transferência segura",
+      "html": "<p>Se houver outras urgências, coordene avaliação inicial do trauma em paralelo. Oriente não manipular o olho e siga o protocolo local de suporte e encaminhamento. Exames complementares indicados pela equipe não devem justificar pressão ocular ou atraso indevido.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "Royal Children's Hospital — diretriz de lesão ocular penetrante",
+      "url": "https://www.rch.org.au/clinicalguide/guideline_index/Penetrating_eye_injury/"
+    }
+  ],
+  "case": {
+    "title": "Pupila irregular e baixa visão depois de trauma",
+    "presentation": "Pessoa chega com dor e baixa visual após acidente. A pupila deformada levanta suspeita de lesão aberta.",
+    "question": "Qual é a conduta inicial?",
+    "options": [
+      "Medir logo a pressão intraocular antes de proteger",
+      "Proteger sem comprimir e acionar avaliação oftalmológica urgente",
+      "Comprimir com gaze para limitar movimento",
+      "Forçar abertura das pálpebras para completar todo o exame"
+    ],
+    "answer": 1,
+    "explanation": "Ao suspeitar de globo aberto, proteja sem pressão e evite manobras que possam piorar a lesão.",
+    "reference": {
+      "title": "Royal Children's Hospital — diretriz de lesão ocular penetrante",
+      "url": "https://www.rch.org.au/clinicalguide/guideline_index/Penetrating_eye_injury/"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "suspeita-de-globo-ocular-aberto-protecao-inicial:f001",
+      "question": "Curativo compressivo é indicado se houver suspeita de globo aberto?",
+      "answer": "Não. A proteção deve ser rígida e sem pressão sobre o olho."
+    },
+    {
+      "id": "suspeita-de-globo-ocular-aberto-protecao-inicial:f002",
+      "question": "Qual exame deve ser evitado nessa suspeita?",
+      "answer": "Tonometria ou outras manobras que exerçam pressão no globo."
+    }
+  ],
+  "questions": [
+    {
+      "id": "suspeita-de-globo-ocular-aberto-protecao-inicial:q001",
+      "stem": "Após acidente doméstico, um adolescente apresenta queda aguda da visão e pupila irregular em um olho. Está clinicamente estável e não foi possível excluir lesão aberta na inspeção inicial. A equipe dispõe de escudo rígido e considera medir a pressão intraocular antes de encaminhar.\n\nQual plano é mais seguro?",
+      "options": [
+        "Fazer tonometria para decidir se encaminha",
+        "Proteger sem pressão, evitar tonometria e acionar oftalmologia com urgência",
+        "Colocar curativo compressivo e aguardar melhora espontânea",
+        "Forçar abertura palpebral e tentar remover qualquer estrutura que pareça estar no ferimento"
+      ],
+      "answer": 1,
+      "explanation": "A proteção rígida sem pressão e a avaliação urgente reduzem o risco de lesão adicional enquanto o diagnóstico especializado é organizado.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Após acidente doméstico, um adolescente apresenta queda aguda da visão e pupila irregular em um olho. Está clinicamente estável e não foi possível excluir lesão aberta na inspeção inicial. A equipe dispõe de escudo rígido e considera medir a pressão intraocular antes de encaminhar.\n\nQual plano é mais seguro?",
+        "options": [
+          "Fazer tonometria para decidir se encaminha",
+          "Proteger sem pressão, evitar tonometria e acionar oftalmologia com urgência",
+          "Colocar curativo compressivo e aguardar melhora espontânea",
+          "Forçar abertura palpebral e tentar remover qualquer estrutura que pareça estar no ferimento"
+        ],
+        "answer": 1,
+        "why": [
+          "Tonometria exerce pressão e deve ser evitada quando existe suspeita de globo aberto; o encaminhamento não precisa aguardar esse exame perigoso.",
+          "A proteção rígida sem pressão e a avaliação urgente reduzem o risco de lesão adicional enquanto o diagnóstico especializado é organizado.",
+          "Pressão direta pode agravar o ferimento, e melhora espontânea não é um plano apropriado diante de baixa visual aguda com sinais suspeitos.",
+          "Forçar manipulação pode causar lesão adicional; estruturas ou objetos encravados devem ser avaliados em ambiente adequado pela equipe especializada."
+        ],
+        "key": "Diante de suspeita de globo aberto, não manipule nem pressione.",
+        "ref": "Royal Children's Hospital — diretriz de lesão ocular penetrante",
+        "url": "https://www.rch.org.au/clinicalguide/guideline_index/Penetrating_eye_injury/",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "O resumo verificado tem marca explícita de republicação não autorizada e não foi usado. Síntese clínica a partir de diretriz oficial.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": false,
+    "externalReview": [
+      {
+        "title": "Royal Children's Hospital — diretriz de lesão ocular penetrante",
+        "url": "https://www.rch.org.au/clinicalguide/guideline_index/Penetrating_eye_injury/",
+        "scope": "Sinais de alerta, proteção rígida sem pressão e avaliação oftalmológica urgente."
+      }
+    ],
+    "sourceCoverage": []
+  }
+}
