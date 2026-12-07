@@ -6,6 +6,7 @@ const items = [
   ['/', 'Painel'],
   ['/biblioteca', 'Áreas de Estudo'],
   ['/pratica', 'Banco de Questões'],
+  ['/residencia', 'Residência Médica'],
   ['/cientifica', 'Central científica'],
 ];
 

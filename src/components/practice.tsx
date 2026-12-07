@@ -3,12 +3,13 @@
 import { useEffect, useRef, useState } from 'react';
 import type { MSHCore } from '@/generated/study-core';
 import type { Grade, PracticeQuestion } from '@/lib/content';
-import { useStudy } from '@/components/progress';
+import { useStudy, useStudySnapshot } from '@/components/progress';
 
 const levels = ['Fácil', 'Médio', 'Difícil', 'Avançado'];
 
-export function Practice({ questions, resume = false }: { questions: PracticeQuestion[]; resume?: boolean }) {
+export function Practice({ questions, resume = false, allowSize = false }: { questions: PracticeQuestion[]; resume?: boolean; allowSize?: boolean }) {
   const [ready, setReady] = useState(false);
+  const [limit, setLimit] = useState(10);
   const [level, setLevel] = useState('');
   const [session, setSession] = useState<PracticeQuestion[]>([]);
   const [position, setPosition] = useState(0);
@@ -40,12 +41,14 @@ export function Practice({ questions, resume = false }: { questions: PracticeQue
   if (!session.length) return <section className="practice-panel">
     <label className="single-filter">Dificuldade<select disabled={!ready} value={level} onChange={event => setLevel(event.target.value)}><option value="">Todas</option>
       {levels.map(item => <option key={item}>{item}</option>)}</select></label>
-    <p className="result-count" role="status">{filtered.length} questões disponíveis</p>
+    {allowSize && <label className="single-filter">Tamanho do bloco<select value={limit} onChange={e=>setLimit(Number(e.target.value))}><option value={10}>10</option><option value={20}>20</option><option value={50}>50</option></select></label>}
+    <p className="result-count" role="status">{filtered.length} {filtered.length===1 ? "questão disponível" : "questões disponíveis"}</p>
     <button type="button" className="button" disabled={!ready || !filtered.length} onClick={() => {
-      setSession(filtered);
+      const block = allowSize ? filtered.slice(0,limit) : filtered;
+      setSession(block);
       setPosition(0);
       setChoices([]);
-      try { study.saveRun({ source: 'web', ids: filtered.map(q => q.id), choices: [] }); } catch { /* The current tab can still study. */ }
+      try { study.saveRun({ source: 'web', ids: block.map(q => q.id), choices: [] }); } catch { /* The current tab can still study. */ }
     }}>Iniciar treino</button>
   </section>;
 
@@ -67,6 +70,8 @@ function QuestionForm({ question, position, count, onAnswer, onAdvance }: {
   question: PracticeQuestion; position: number; count: number;
   onAnswer: (choice: number, correct: boolean, seconds: number) => void; onAdvance: () => void;
 }) {
+  const study = useStudy();
+  const snapshot = useStudySnapshot();
   const [choice, setChoice] = useState<number | null>(null);
   const [grade, setGrade] = useState<Grade | null>(null);
   const [pending, setPending] = useState(false);
@@ -119,6 +124,15 @@ function QuestionForm({ question, position, count, onAnswer, onAdvance }: {
     </form>
     {error && <p role="alert" className="form-error">{error}</p>}
     {grade && <div className="feedback" data-verdict={grade.correct ? 'correct' : 'incorrect'} ref={status} tabIndex={-1} aria-live="polite">
+      <div>
+        <button type="button" className="button secondary" disabled={!snapshot?.available} aria-pressed={!!snapshot?.doubts[study.questionKey(question.id) ?? '']} onClick={()=>{
+          try { study.markQuestion(question.id, 'doubt', !snapshot?.doubts[study.questionKey(question.id) ?? '']); setError(''); } catch { setError('Não foi possível gravar a dúvida.'); }
+        }}>Quero rever</button>{' '}
+        {grade.correct && <button type="button" className="button secondary" disabled={!snapshot?.available} aria-pressed={!!snapshot?.guesses[study.questionKey(question.id) ?? '']} onClick={()=>{
+          try { study.markQuestion(question.id, 'guess', !snapshot?.guesses[study.questionKey(question.id) ?? '']); setError(''); } catch { setError('Não foi possível gravar a marcação.'); }
+        }}>Acertei no chute</button>}
+        {' '}<a href={'/biblioteca/'+question.chapter}>Rever teoria</a>
+      </div>
       <h2>{grade.correct ? 'Resposta correta' : 'Resposta incorreta'}</h2>
       {!grade.correct && <p>Gabarito: <strong>{'ABCD'[grade.answer]}</strong></p>}
       {grade.editorial ? <>

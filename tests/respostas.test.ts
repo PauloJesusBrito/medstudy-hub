@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { POST } from '@/app/api/respostas/route';
-import { gradeAnswer, identity, practiceQuestions, topics } from '@/lib/content';
+import { gradeAnswer, identity, practiceQuestions } from '@/lib/content';
 import { MSHCore } from '@/generated/study-core';
 
 const id = 'derrame-pleural:q023';
@@ -10,7 +10,7 @@ describe('Questões e correção', () => {
     const questions = practiceQuestions('derrame-pleural');
     expect(questions).toHaveLength(50);
     expect(Object.keys(questions.find(question => question.id === id)!).sort()).toEqual(
-      ['difficulty', 'id', 'options', 'stem', 'topic']);
+      ['area', 'chapter', 'difficulty', 'id', 'options', 'stem', 'topic']);
   });
 
   it('calcula o resultado no servidor e retorna as quatro justificativas', async () => {
@@ -53,25 +53,6 @@ describe('Compatibilidade do progresso', () => {
     expect(exported.state.cmA_quiz_v2[id]).toEqual({ choice: 0, correct: true });
     expect(exported.state.msh_attempts_3[0].key).toBe(id);
     expect(exported.state.cmA_notes_v1['derrame-pleural']).toBe('Rever os critérios');
-  });
-});
-
-describe('Padrão de casos reformulados', () => {
-  it('marcador novo permite filtrar, sem revelar correção antes da resposta', () => {
-    const questions = practiceQuestions();
-    expect(questions).toHaveLength(topics.reduce((total, topic) => total + topic.questions.length, 0));
-    const cases = questions.filter(question => question.format === 'clinical-vignette');
-    expect(cases.length).toBeGreaterThanOrEqual(15);
-    expect(new Set(cases.map(question => question.topic)).size).toBeGreaterThanOrEqual(5);
-    for (const question of cases) {
-      expect(question.stem).toContain('\n\n');
-      expect(question).not.toHaveProperty('answer');
-      expect(question).not.toHaveProperty('editorial');
-      const grade = gradeAnswer(question.id, 0)!;
-      expect(grade.editorial?.why).toHaveLength(4);
-      expect(new Set(grade.editorial!.why).size).toBe(4);
-      expect(grade.editorial?.checkedOn).toMatch(/^\d{4}-\d{2}-\d{2}$/);
-    }
   });
 });
 

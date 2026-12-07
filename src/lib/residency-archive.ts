@@ -1,0 +1,27 @@
+type ArchiveRow = {exam:string;year:number;edition:string;notes:string;link:string;kind:'prova'|'edital'|'gabarito'|'acervo'};
+const enareRoot='https://www.gov.br/hubrasil/pt-br/ensino-e-pesquisa/exame-nacional-de-residencia-enare/edicoes-anteriores';
+const enamed='https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enamed/provas-e-gabaritos';
+const archiveFuvest='https://www.fuvest.br/residencia-medica-provas-e-gabarito/';
+export const residencyArchive: readonly ArchiveRow[] = [
+  {exam:'enare',year:2026,edition:'2026/27',kind:'acervo',link:enamed,notes:'Enamed: cadernos e gabaritos do Inep. Processo de acesso direto usa resultado do exame.'},
+  {exam:'enare',year:2025,edition:'2025/26',kind:'acervo',link:enamed,notes:'Enamed: selecione 2025. Não confundir com os cadernos de pré-requisito do Enare.'},
+  {exam:'enare',year:2024,edition:'2024/25',kind:'acervo',link:enareRoot+'/2024-2025/area-do-candidato',notes:'Enare/Ebserh com FGV; a página reúne o edital e o atalho a provas e gabaritos.'},
+  {exam:'enare',year:2023,edition:'2023/24',kind:'acervo',link:enareRoot+'/2023-2024/provas',notes:'Cadernos de acesso direto identificados separadamente dos demais grupos.'},
+  {exam:'enare',year:2022,edition:'2022/23',kind:'acervo',link:enareRoot+'/2022-2023/provas',notes:'Cadernos e gabaritos; versões de um caderno não são provas adicionais para análise de frequência.'},
+  {exam:'fmusp',year:2026,edition:'Ingresso 2027',kind:'acervo',link:archiveFuvest,notes:'Edital 02/2026; escolha o grupo de acesso direto e confira retificações.'},
+  {exam:'fmusp',year:2025,edition:'Ingresso 2026',kind:'acervo',link:'https://www.fuvest.br/acervo-residencia-coreme-sp-2026/',notes:'Acervo da seleção regular com provas e gabaritos da primeira fase.'},
+  {exam:'fmusp',year:2024,edition:'Ingresso 2025',kind:'acervo',link:'https://www.fuvest.br/acervo-residencia-coreme-sp-2025/',notes:'Acervo da seleção regular.'},
+  {exam:'fmusp',year:2023,edition:'Ingresso 2024',kind:'acervo',link:'https://www.fuvest.br/acervo-residencia-coreme-sp-2024/',notes:'Acervo com provas e gabaritos retificados.'},
+  {exam:'fmusp',year:2022,edition:'Ingresso 2023',kind:'acervo',link:'https://www.fuvest.br/acervo-residencia-coreme-sp-2023/',notes:'Acervo de provas e gabaritos por grupo de seleção.'},
+  {exam:'palmas',year:2026,edition:'2026/27',kind:'edital',link:'https://diariooficial.palmas.to.gov.br/media/diario/4077-23-11-2026-22-33-19.pdf#page=27',notes:'Edital da Escola de Saúde Pública de Palmas: 20 questões por área.'},
+  {exam:'palmas',year:2026,edition:'2025/26',kind:'prova',link:'https://fesp.palmas.to.gov.br/documents/f1ee12cfa31a5e3edd56c37762c854a8.pdf',notes:'Caderno publicado pela Escola de Saúde Pública de Palmas.'},
+  {exam:'palmas',year:2025,edition:'2025/26',kind:'edital',link:'https://fesp.palmas.to.gov.br/documents/c864214af6f370241c55ca85559da917.pdf',notes:'Edital da seleção municipal com ingresso em 2026; confira retificações no processo.'},
+  {exam:'psu-mg',year:2026,edition:'Ingresso 2027',kind:'gabarito',link:'https://www.aremg.org.br/detalhes-do-processo/gabarito-preliminar-de-prova--psu-mg-2027/2415',notes:'Publicação preliminar, não usar como gabarito definitivo.'},
+  {exam:'psu-mg',year:2025,edition:'Ingresso 2026',kind:'gabarito',link:'https://www.aremg.org.br/detalhes-do-processo/aremg-divulga-gabarito-preliminar-de-prova--psu-mg-2026/2061',notes:'Publicação preliminar, com prova geral e pré-requisitos rotulados.'},
+  {exam:'psu-go',year:2026,edition:'Ingresso 2027',kind:'gabarito',link:'https://www.aremg.org.br/detalhes-do-processo/gabarito-preliminar-de-prova--psu-go-2027/2420',notes:'Publicação preliminar, com tipos distintos de provas.'},
+  {exam:'acm',year:2026,edition:'Edição 2026',kind:'edital',link:'https://www.acm.org.br/prova-e-exame-residencia-medica-2026-acm/',notes:'Portal oficial com as publicações da edição.'},
+  {exam:'acm',year:2025,edition:'Edição 2025',kind:'acervo',link:'https://sc.acm.org.br/prova-e-exame-residencia-medica-acm/',notes:'Arquivo oficial das publicações da edição.'},
+  {exam:'uepa',year:2026,edition:'Ingresso 2027',kind:'edital',link:'https://prosel.uepa.br/rm2027/',notes:'Edital e documentação do processo unificado do Pará.'},
+  {exam:'uepa',year:2025,edition:'Ingresso 2026',kind:'acervo',link:'https://prosel.uepa.br/rm2026/',notes:'Publicações por modalidade, incluindo cadernos/gabaritos.'},
+];
+export const archiveLabels = {prova:'Caderno de prova',edital:'Edital',gabarito:'Gabarito',acervo:'Publicações da edição'};

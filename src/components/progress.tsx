@@ -3,7 +3,7 @@
 import { createContext, useContext, useEffect, useState, type ReactNode } from 'react';
 import { MSHCore } from '@/generated/study-core';
 
-type Attempt = { key: string; choice: number; correct: boolean; date: string; seconds: number | null; mode: 'study' };
+type Attempt = { key: string; choice: number; correct: boolean; date: string; seconds: number | null; mode: 'study' | 'residency-exam' };
 const Identities = createContext<MSHCore.StudyIdentity[]>([]);
 const progressEvent = 'medstudy:progress';
 
@@ -36,12 +36,23 @@ export function useStudy() {
     toggle(index: number, value: boolean) {
       transact(repo => repo.set('cmA_read_v2', { ...repo.get('cmA_read_v2', {}), [index]: value }));
     },
-    record(id: string, choice: number, correct: boolean, seconds: number) {
+    markQuestion(id: string, kind: "doubt" | "guess", value: boolean) {
+      const topic = records.findIndex(row=>row.questions.some(q=>q.id===id));
+      if (topic < 0) throw new Error("Questão não encontrada no histórico.");
+      const index = records[topic].questions.findIndex(q=>q.id===id);
+      const store = kind === "doubt" ? "msh_doubts" : "msh_guesses";
+      transact(repo => repo.set(store, {...repo.get(store, {}), [`${topic}_${index}`]: value}));
+    },
+    questionKey(id: string) {
+      const topic = records.findIndex(row=>row.questions.some(q=>q.id===id));
+      return topic < 0 ? null : `${topic}_${records[topic].questions.findIndex(q=>q.id===id)}`;
+    },
+    record(id: string, choice: number, correct: boolean, seconds: number, mode: "study" | "residency-exam"="study") {
       const topicIndex = records.findIndex(topic => topic.questions.some(question => question.id === id));
       if (topicIndex < 0) throw new Error('Questão sem identificador de progresso.');
       const questionIndex = records[topicIndex].questions.findIndex(question => question.id === id);
       const key = `${topicIndex}_${questionIndex}`;
-      transact(repo => repo.recordAttempt({ key, choice, correct, date: new Date().toISOString(), seconds, mode: 'study' } satisfies Attempt));
+      transact(repo => repo.recordAttempt({ key, choice, correct, date: new Date().toISOString(), seconds, mode } satisfies Attempt));
     },
   };
 }
@@ -51,6 +62,9 @@ export function useStudySnapshot() {
   const [snapshot, setSnapshot] = useState<{
     read: Record<string, boolean>;
     answers: Record<string, { correct: boolean }>;
+    doubts: Record<string, boolean>;
+    guesses: Record<string, boolean>;
+    attempts: Attempt[];
     available: boolean;
     lastChapter: number | null;
     run: MSHCore.StudyRun | null;
@@ -62,11 +76,12 @@ export function useStudySnapshot() {
         const repo = repository(records);
         setSnapshot({
           read: repo.get('cmA_read_v2', {}), answers: repo.get('cmA_quiz_v2', {}), available: !repo.failed(),
+          doubts: repo.get('msh_doubts', {}), guesses: repo.get('msh_guesses', {}), attempts: repo.get('msh_attempts_3', []),
           lastChapter: repo.get('msh_last_chapter', null), run: repo.get('msh_study_run', null),
           recent: MSHCore.recentPractice(repo.get('msh_attempts_3', [])),
         });
       } catch {
-        setSnapshot({ read: {}, answers: {}, available: false, lastChapter: null, run: null, recent: null });
+        setSnapshot({ read: {}, answers: {}, doubts: {}, guesses: {}, attempts: [], available: false, lastChapter: null, run: null, recent: null });
       }
     }
     refresh();
