@@ -29,6 +29,7 @@ export default async function ResidencyPage({searchParams}:{searchParams:Params}
   return <>
     <h1>Residência Médica</h1>
     <p><a className="button" href="/residencia/treino">Treinar com questões inéditas</a>{' '}<a className="button secondary" href="/residencia/desempenho">Ver meu desempenho</a></p>
+    <p><a href="/residencia/instituicoes">Buscar instituições do ENARE 2026/27 por estado</a></p>
     <p className="lede">Encontre uma seleção por estado ou organizadora. Consulte os cadernos oficiais ou abra o banco novo, exclusivo de Residência Médica.</p>
     <form action="/residencia" className="bank-filters">
       <label>Estado<select name="uf" defaultValue={uf}><option value="">Todos</option><option value="BR">Âmbito nacional</option>{regions.map(([id,name])=><option key={id} value={id}>{name} ({id})</option>)}</select></label>
@@ -83,7 +84,7 @@ export default async function ResidencyPage({searchParams}:{searchParams:Params}
         <ul className="file-list">{sesGo2022Participants.map(name=><li key={name}>{name}</li>)}</ul>
         <p><a href={sesGo2022Annex} target="_blank" rel="noopener noreferrer">Conferir relação oficial da edição</a></p>
       </details>}
-      {selected.id==='enare'  && <p><a href="https://enare2026.conhecimento.fgv.br/instituicoes/medica-acesso-direto/" target="_blank" rel="noopener noreferrer">Instituições participantes — Anexo I oficial</a></p>}
+      {selected.id==='enare'  && <p><a href="https://enare2026.conhecimento.fgv.br/instituicoes/medica-acesso-direto/" target="_blank" rel="noopener noreferrer">Conferir o Anexo I oficial</a></p>}
       {ampComparison && <section className="area-section">
         <h3>O que apareceu mais em Cirurgia na AMP</h3>
         <p>{ampComparison.total} questões classificadas: 20 de 2025 e 20 de 2026 (questões 61–80 de cada prova geral). O recorte não representa outras áreas ou edições.</p>
