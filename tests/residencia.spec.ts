@@ -176,3 +176,14 @@ test('lista ENARE usa a edição correta e permite filtrar por estado e cidade',
  await expect(page.getByRole('status')).toHaveText('1 instituição encontrada');
  await expect(page.getByText('Universidade Federal do Norte do Tocantins',{exact:true})).toBeVisible();
 });
+
+test('SES-DF mostra RM-1 e RM-2 sem atribuir novos cadernos ao Acre',async({page})=>{
+ await page.goto('/residencia?uf=DF&selecao=ses-df');
+ await expect(page.getByRole('heading',{name:'Modelo: SES-DF — Residência Médica'})).toBeVisible();
+ await page.getByRole('link',{name:'Abrir cadernos e corrigir minhas respostas'}).click();
+ await expect(page.getByRole('link',{name:/SES-DF 2024 · RM-1 regular/})).toBeVisible();
+ await expect(page.getByRole('link',{name:/SES-DF 2024 · RM-2/})).toBeVisible();
+ await page.goto('/residencia?uf=AC&selecao=fundhacre');
+ await expect(page.getByRole('heading',{name:'Modelo: FUNDHACRE — Residência Médica do Acre'})).toBeVisible();
+ await expect(page.getByRole('link',{name:'Abrir cadernos e corrigir minhas respostas'})).toHaveCount(0);
+});
