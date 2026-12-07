@@ -1615,5 +1615,170 @@
         "url": "https://download.inep.gov.br/enamed/provas_e_gabaritos/2026_caderno_1.pdf"
       }
     ]
+  },
+  {
+    "id": "res-ce-dengue-hemoconcentracao",
+    "area": "Clínica Médica",
+    "theme": "Sinais de alarme na dengue",
+    "stem": "Uma estudante com suspeita de dengue melhora da febre no quinto dia. Nas últimas 12 horas, o hematócrito sobe de 37% para 45% e surge dor abdominal contínua. Qual a interpretação mais adequada?",
+    "options": [
+      "A queda da febre confirma que a fase de risco terminou.",
+      "A mudança sugere extravasamento plasmático; ela precisa ser avaliada com urgência.",
+      "O aumento do hematócrito identifica hemorragia maciça, mesmo sem outros sinais.",
+      "Sem sangramento, o hemograma não tem importância para a classificação."
+    ],
+    "answer": 1,
+    "explanations": [
+      "A fase crítica pode se iniciar quando a febre cede.",
+      "Elevação progressiva do hematócrito e dor abdominal contínua são sinais de alarme.",
+      "A hemoconcentração sugere perda de plasma, não prova hemorragia maciça.",
+      "Pode haver extravasamento plasmático importante sem sangramento aparente."
+    ],
+    "evidence": {
+      "title": "Ministério da Saúde · Dengue: diagnóstico e manejo clínico",
+      "url": "https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/svsa/dengue/dengue-diagnostico-e-manejo-clinico-adulto-e-crianca/view",
+      "year": 2024,
+      "section": "Classificação de risco: sinais de alarme"
+    },
+    "origins": [
+      {
+        "exam": "resmed-ce",
+        "year": 2024,
+        "question": 7,
+        "url": "https://www.resmedceara.ufc.br/ares/wp-content/uploads/2024/03/PROVA-ACESSO-DIRETO-2024.2.pdf#page=1"
+      }
+    ]
+  },
+  {
+    "id": "res-ce-aleitamento-hsv-mama",
+    "area": "Pediatria",
+    "theme": "Aleitamento com lesão herpética na mama",
+    "stem": "Uma puérpera de um bebê saudável tem lesão ativa por herpes simples confirmada na mama esquerda; a direita não tem lesões. A equipe já orientou higiene das mãos. O que orientar quanto à alimentação até cicatrização?",
+    "options": [
+      "Manter as mamadas nos dois lados se a lesão estiver coberta.",
+      "Suspender as mamadas nos dois lados até cicatrizar.",
+      "Oferecer exclusivamente o leite retirado da mama com lesão, sem contato direto.",
+      "Manter o aleitamento na mama direita, cobrir totalmente a lesão e descartar o leite extraído da mama esquerda."
+    ],
+    "answer": 3,
+    "explanations": [
+      "Cobrir a lesão protege durante a mamada do lado íntegro, mas não libera o lado afetado.",
+      "A mama sem lesão pode ser usada, com a lesão contralateral completamente coberta.",
+      "O leite extraído do lado afetado pode se contaminar por contato com a lesão.",
+      "A mama contralateral sem lesão pode ser usada; o leite extraído do lado afetado deve ser descartado até a cicatrização."
+    ],
+    "evidence": {
+      "title": "CDC · Herpes Simplex Virus and Breastfeeding",
+      "url": "https://www.cdc.gov/breastfeeding-special-circumstances/hcp/illnesses-conditions/herpes.html",
+      "year": 2025,
+      "section": "Recommendations: active lesions on the breast"
+    },
+    "origins": [
+      {
+        "exam": "resmed-ce",
+        "year": 2024,
+        "question": 10,
+        "url": "https://www.resmedceara.ufc.br/ares/wp-content/uploads/2024/03/PROVA-ACESSO-DIRETO-2024.2.pdf#page=1"
+      }
+    ]
+  },
+  {
+    "id": "res-ce-sono-refluxo",
+    "area": "Pediatria",
+    "theme": "Sono seguro quando há regurgitação",
+    "stem": "Os avós de um lactente com regurgitações fisiológicas propõem usar um colchão inclinado no berço para reduzir o risco de engasgo. Qual arranjo é mais seguro para dormir?",
+    "options": [
+      "De costas, em colchão firme e plano, sem travesseiros ou objetos soltos.",
+      "De lado, com rolo para manter a posição durante a noite.",
+      "De bruços, em colchão plano, após as mamadas.",
+      "De costas, com cunha para elevar a cabeceira."
+    ],
+    "answer": 0,
+    "explanations": [
+      "O refluxo habitual não muda a recomendação de dormir de costas sobre superfície firme e plana.",
+      "O decúbito lateral é instável e o rolo acrescenta risco ao ambiente.",
+      "Dormir de bruços não é recomendado para regurgitação fisiológica.",
+      "O sono deve ocorrer em superfície não inclinada; a cunha não é indicada."
+    ],
+    "evidence": {
+      "title": "American Academy of Pediatrics · Sleep-Related Infant Deaths",
+      "url": "https://doi.org/10.1542/peds.2022-057990",
+      "year": 2022,
+      "section": "Recomendações sobre posição supina e superfície firme, plana e sem inclinação"
+    },
+    "origins": [
+      {
+        "exam": "resmed-ce",
+        "year": 2024,
+        "question": 12,
+        "url": "https://www.resmedceara.ufc.br/ares/wp-content/uploads/2024/03/PROVA-ACESSO-DIRETO-2024.2.pdf#page=1"
+      }
+    ]
+  },
+  {
+    "id": "res-ce-aps-integralidade-reabilitacao",
+    "area": "Medicina Preventiva e APS",
+    "theme": "Integralidade da assistência no SUS",
+    "stem": "Após alta por AVC, uma UBS articula prevenção de recorrência, reabilitação, apoio ao cuidador e seguimento com a equipe de referência. Qual princípio do SUS esse conjunto de ações ilustra mais diretamente?",
+    "options": [
+      "Descentralização político-administrativa.",
+      "Participação da comunidade.",
+      "Integralidade da assistência.",
+      "Universalidade de acesso."
+    ],
+    "answer": 2,
+    "explanations": [
+      "A descentralização organiza atribuições entre os entes; o caso enfatiza o cuidado articulado.",
+      "Participação da comunidade envolve a população na gestão e no controle social do SUS.",
+      "A integralidade articula ações preventivas e assistenciais e garante continuidade nos diferentes níveis de atenção.",
+      "Universalidade trata do direito de todos ao acesso, não descreve por si só o conjunto de ações do caso."
+    ],
+    "evidence": {
+      "title": "Lei nº 8.080/1990 · princípios do SUS",
+      "url": "https://planalto.gov.br/ccivil_03/leis/l8080.htm",
+      "year": 1990,
+      "section": "Art. 7º, inciso II"
+    },
+    "origins": [
+      {
+        "exam": "resmed-ce",
+        "year": 2024,
+        "question": 14,
+        "url": "https://www.resmedceara.ufc.br/ares/wp-content/uploads/2024/03/PROVA-ACESSO-DIRETO-2024.2.pdf#page=1"
+      }
+    ]
+  },
+  {
+    "id": "res-ce-hpv-negativo-intervalo",
+    "area": "Ginecologia e Obstetrícia",
+    "theme": "Intervalo após teste de DNA-HPV negativo",
+    "stem": "Uma mulher de 36 anos, assintomática, imunocompetente e sem histórico de lesão cervical de alto grau, teve resultado negativo no teste primário de DNA-HPV oncogênico. A rede local já adotou o rastreamento molecular. Qual intervalo de rotina se aplica?",
+    "options": [
+      "Um ano.",
+      "Três anos.",
+      "Dez anos.",
+      "Cinco anos."
+    ],
+    "answer": 3,
+    "explanations": [
+      "O rastreio anual não corresponde à rotina após teste molecular negativo nessa população.",
+      "O intervalo da citologia de rotina não deve ser transferido para a estratégia molecular.",
+      "A diretriz nacional recomenda intervalo menor do que dez anos.",
+      "Para risco padrão com teste de DNA-HPV negativo, o intervalo de rotina é de cinco anos."
+    ],
+    "evidence": {
+      "title": "Ministério da Saúde / INCA · Diretrizes brasileiras para o rastreamento do câncer do colo do útero",
+      "url": "https://www.gov.br/conitec/pt-br/midias/protocolos/diretrizes/diretriz-brasileira-rastreamento-do-cancer-do-colo-do-utero-diretriz-brasileira",
+      "year": 2025,
+      "section": "Periodicidade após teste de DNA-HPV oncogênico negativo"
+    },
+    "origins": [
+      {
+        "exam": "resmed-ce",
+        "year": 2024,
+        "question": 19,
+        "url": "https://www.resmedceara.ufc.br/ares/wp-content/uploads/2024/03/PROVA-ACESSO-DIRETO-2024.2.pdf#page=1"
+      }
+    ]
   }
 ]

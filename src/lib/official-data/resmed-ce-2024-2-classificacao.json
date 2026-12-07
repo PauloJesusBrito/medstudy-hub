@@ -1,0 +1,131 @@
+[
+  {
+    "exam": "resmed-ce",
+    "year": 2024,
+    "label": "PSU-RESMED/CE 2024.2 · acesso direto suplementar",
+    "scope": "Classificação das 20 questões da edição suplementar: quatro por grande área. Um caderno completo, sem inferência para a edição regular ou outros anos. O assunto é o eixo principal do item.",
+    "source": "https://www.resmedceara.ufc.br/ares/wp-content/uploads/2024/03/PROVA-ACESSO-DIRETO-2024.2.pdf#page=1",
+    "groups": [
+      [
+        "Cirurgia · trauma toracoabdominal",
+        [
+          1
+        ]
+      ],
+      [
+        "Cirurgia · doença inflamatória intestinal",
+        [
+          2
+        ]
+      ],
+      [
+        "Cirurgia · urgência urológica",
+        [
+          3
+        ]
+      ],
+      [
+        "Cirurgia · infecção pleural",
+        [
+          4
+        ]
+      ],
+      [
+        "Clínica · complicações da cirrose",
+        [
+          5
+        ]
+      ],
+      [
+        "Clínica · sepse e ressuscitação inicial",
+        [
+          6
+        ]
+      ],
+      [
+        "Clínica · dengue e sinais de alarme",
+        [
+          7
+        ]
+      ],
+      [
+        "Clínica · depressão na pessoa idosa",
+        [
+          8
+        ]
+      ],
+      [
+        "Pediatria · aloimunização e exames do cordão",
+        [
+          9
+        ]
+      ],
+      [
+        "Pediatria · aleitamento e herpes simples",
+        [
+          10
+        ]
+      ],
+      [
+        "Pediatria · desenvolvimento da linguagem",
+        [
+          11
+        ]
+      ],
+      [
+        "Pediatria · sono seguro",
+        [
+          12
+        ]
+      ],
+      [
+        "Preventiva · medidas de ocorrência",
+        [
+          13
+        ]
+      ],
+      [
+        "Preventiva · integralidade no SUS",
+        [
+          14
+        ]
+      ],
+      [
+        "Preventiva · níveis de prevenção",
+        [
+          15
+        ]
+      ],
+      [
+        "Preventiva · avaliação de testes diagnósticos",
+        [
+          16
+        ]
+      ],
+      [
+        "Ginecologia e Obstetrícia · hipertensão na gestação",
+        [
+          17
+        ]
+      ],
+      [
+        "Ginecologia e Obstetrícia · sífilis na gestação",
+        [
+          18
+        ]
+      ],
+      [
+        "Ginecologia e Obstetrícia · rastreamento do colo uterino",
+        [
+          19
+        ]
+      ],
+      [
+        "Ginecologia e Obstetrícia · doença inflamatória pélvica",
+        [
+          20
+        ]
+      ]
+    ]
+  }
+]

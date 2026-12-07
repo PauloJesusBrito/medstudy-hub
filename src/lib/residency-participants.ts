@@ -34,3 +34,6 @@ export const ampParticipants=[
  'Hospital Santa Casa de Ponta Grossa','Hospital Regional do Litoral','Hospital Santa Casa de Curitiba',
  'Hospital Evangélico de Londrina','Hospital Erasto Gaertner','Hospital do Rocio','Hospital Adauto Botelho',
 ] as const;
+
+export const resmedCe20242Annex='https://www.resmedceara.ufc.br/ares/wp-content/uploads/2024/03/2o-PSU-RESMED-%E2%80%93-2024-EDITAL-No-012024-%E2%80%93-ACESSO-DIRETO-Retificado-na-data-de-16032024.pdf#page=28';
+export const resmedCe20242Participant='Escola de Saúde Pública do Ceará (ESP/REDE)';
