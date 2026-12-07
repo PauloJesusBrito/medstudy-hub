@@ -1,0 +1,23 @@
+[
+  {
+    "exam": "sus-pe",
+    "year": 2023,
+    "question": 46,
+    "url": "https://www.upenet.com.br/concursos/23_Resid_Med/Provas_Gab/GR%2001%20AREAS%20BASICAS%20COM%20ACESSO%20DIRETO%202023.pdf",
+    "topic": "Prevenção da pré-eclâmpsia em gestante de alto risco"
+  },
+  {
+    "exam": "sus-pe",
+    "year": 2023,
+    "question": 79,
+    "url": "https://www.upenet.com.br/concursos/23_Resid_Med/Provas_Gab/GR%2001%20AREAS%20BASICAS%20COM%20ACESSO%20DIRETO%202023.pdf",
+    "topic": "Diarreia por E. coli produtora de toxina Shiga"
+  },
+  {
+    "exam": "sus-pe",
+    "year": 2026,
+    "question": 30,
+    "url": "https://www.upenet.com.br/concursos/2026/26_RED_MED/provas-e-gab/PROVAS/GR%2001%20ACESSO.pdf",
+    "topic": "Anticoagulação perioperatória na fibrilação atrial"
+  }
+]

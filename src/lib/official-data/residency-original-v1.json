@@ -1,0 +1,332 @@
+[
+  {
+    "id": "res-suspe-prevencao-dm-programa",
+    "area": "Medicina Preventiva e APS",
+    "theme": "Prevenção do diabetes tipo 2",
+    "stem": "Na UBS, um motorista de 43 anos com IMC de 31 kg/m² e HbA1c de 5,9% quer reduzir o risco de diabetes. Trabalha sentado e consegue começar a caminhar no bairro depois do expediente. Qual plano inicial mais se aproxima de um programa de prevenção com benefício demonstrado?",
+    "options": [
+      "Caminhar 60 minutos por semana, sem acompanhamento do peso.",
+      "Combinar perda de 5–7% do peso inicial, alimentação com redução calórica e pelo menos 150 minutos semanais de atividade moderada.",
+      "Atingir IMC abaixo de 25 kg/m² em um mês, restringindo a atividade física até atingir essa meta.",
+      "Substituir atividade e mudanças alimentares por suplementação diária de selênio."
+    ],
+    "answer": 1,
+    "explanations": [
+      "O volume proposto fica abaixo da meta de atividade moderada do programa e desconsidera a redução de peso.",
+      "A combinação de metas de peso e atividade representa uma intervenção estruturada para pessoas com sobrepeso ou obesidade e alto risco de diabetes.",
+      "Um IMC normal imediato não é o objetivo inicial; restringir atividade não reproduz o programa estudado.",
+      "Suplementação de selênio não substitui a intervenção de estilo de vida recomendada."
+    ],
+    "evidence": {
+      "title": "ADA – Standards of Care in Diabetes 2026",
+      "url": "https://doi.org/10.2337/dc26-s003",
+      "year": 2026,
+      "section": "Seção 3, recomendação 3.3: intervenção de estilo de vida na prevenção do DM2"
+    },
+    "origins": [
+      {
+        "exam": "sus-pe",
+        "year": 2022,
+        "question": 2,
+        "url": "https://www.upenet.com.br/concursos/22_Residencia%20Medica/Prof_Gab/GR%2001%20AREAS%20BASICAS%20COM%20ACESSO%20DIRETO%202022.pdf"
+      }
+    ]
+  },
+  {
+    "id": "res-suspe-b12-duracao-autoimune",
+    "area": "Clínica Médica",
+    "theme": "Reposição de vitamina B12 na gastrite autoimune",
+    "stem": "Uma técnica de laboratório de 58 anos recebeu diagnóstico de deficiência de vitamina B12 por gastrite autoimune. Após reposição intramuscular, a hemoglobina normalizou e a marcha melhorou. Na consulta de seguimento, ela quer saber se o tratamento termina quando os exames ficam normais. Segundo a diretriz NICE NG239, o que orientar?",
+    "options": [
+      "Suspender a vitamina assim que a hemoglobina normalizar.",
+      "Trocar a reposição por ácido fólico isolado após a recuperação hematológica.",
+      "Interromper a reposição, retomando-a somente se houver nova anemia.",
+      "Manter reposição intramuscular de vitamina B12 de forma permanente."
+    ],
+    "answer": 3,
+    "explanations": [
+      "A normalização do hemograma demonstra resposta, mas a causa da má absorção permanece.",
+      "Ácido fólico não repõe B12 nem previne as consequências neurológicas da deficiência persistente.",
+      "A recorrência pode ser neurológica antes de a anemia reaparecer; esperar esse marcador não corrige a causa permanente.",
+      "A NICE recomenda reposição intramuscular vitalícia quando a deficiência é causada por gastrite autoimune, mesmo após melhora clínica."
+    ],
+    "evidence": {
+      "title": "NICE – Vitamin B12 deficiency in over 16s: diagnosis and management",
+      "url": "https://www.nice.org.uk/guidance/ng239/chapter/recommendations#managing-vitamin-b12-deficiency",
+      "year": 2024,
+      "section": "NG239, recomendação 1.5.3: má absorção por gastrite autoimune"
+    },
+    "origins": [
+      {
+        "exam": "sus-pe",
+        "year": 2022,
+        "question": 12,
+        "url": "https://www.upenet.com.br/concursos/22_Residencia%20Medica/Prof_Gab/GR%2001%20AREAS%20BASICAS%20COM%20ACESSO%20DIRETO%202022.pdf"
+      }
+    ]
+  },
+  {
+    "id": "res-suspe-preeclampsia-prevencao",
+    "area": "Ginecologia e Obstetrícia",
+    "theme": "Prevenção da pré-eclâmpsia em gestante de alto risco",
+    "stem": "Em consulta com 13 semanas, uma gestante de 29 anos traz o relatório de um parto pré-termo por pré-eclâmpsia grave na gravidez anterior. Hoje está assintomática e normotensa, com gestação única e sem contraindicação ao ácido acetilsalicílico. Segundo a USPSTF, qual estratégia reduz o risco nesta gestação?",
+    "options": [
+      "Iniciar ácido acetilsalicílico em baixa dose após 12 semanas, mantendo acompanhamento pré-natal.",
+      "Aguardar hipertensão confirmada e só então iniciar ácido acetilsalicílico como anti-hipertensivo.",
+      "Iniciar enoxaparina como substituta do ácido acetilsalicílico, mesmo sem outra indicação.",
+      "Usar sulfato de magnésio profilático ambulatorial ao longo da gravidez."
+    ],
+    "answer": 0,
+    "explanations": [
+      "Pré-eclâmpsia prévia é fator de alto risco por si só; a recomendação usa ácido acetilsalicílico em baixa dose a partir de 12 semanas.",
+      "O benefício buscado é preventivo. O ácido acetilsalicílico não é um anti-hipertensivo.",
+      "Anticoagulação não substitui esta estratégia em gestante sem indicação específica.",
+      "Sulfato de magnésio tem papel na prevenção ou no manejo de convulsões em cenários obstétricos específicos, não como prevenção ambulatorial de pré-eclâmpsia."
+    ],
+    "evidence": {
+      "title": "USPSTF – Aspirin Use to Prevent Preeclampsia and Related Morbidity and Mortality",
+      "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/low-dose-aspirin-use-for-the-prevention-of-morbidity-and-mortality-from-preeclampsia-preventive-medication",
+      "year": 2021,
+      "section": "Clinician Summary: fatores de alto risco e orientação após 12 semanas"
+    },
+    "origins": [
+      {
+        "exam": "sus-pe",
+        "year": 2023,
+        "question": 46,
+        "url": "https://www.upenet.com.br/concursos/23_Resid_Med/Provas_Gab/GR%2001%20AREAS%20BASICAS%20COM%20ACESSO%20DIRETO%202023.pdf"
+      }
+    ]
+  },
+  {
+    "id": "res-suspe-stec-monitoramento",
+    "area": "Pediatria",
+    "theme": "Diarreia por E. coli produtora de toxina Shiga",
+    "stem": "Uma criança de 6 anos apresenta diarreia sanguinolenta sem febre alta. Está alerta, consegue ingerir líquidos e não tem redução da diurese. A investigação das fezes confirma E. coli O157 produtora de toxina Shiga 2; hemoglobina, plaquetas e creatinina iniciais estão normais. Qual estratégia é mais adequada?",
+    "options": [
+      "Prescrever azitromicina para prevenir síndrome hemolítico-urêmica e dispensar exames de controle.",
+      "Prescrever loperamida enquanto houver sangue nas fezes para limitar as perdas.",
+      "Manter suporte de hidratação, evitar antimicrobianos para a infecção e acompanhar hemograma, plaquetas e função renal.",
+      "Aguardar o aparecimento de oligúria antes de programar nova avaliação."
+    ],
+    "answer": 2,
+    "explanations": [
+      "A IDSA recomenda evitar antimicrobianos para infecção por E. coli O157 ou STEC produtora de toxina Shiga 2.",
+      "Antimotilidade não é apropriada neste quadro de diarreia inflamatória pediátrica.",
+      "Mesmo com exames iniciais normais, o acompanhamento laboratorial pode detectar precocemente alterações hematológicas e renais.",
+      "A lesão renal nem sempre é o primeiro sinal; esperar oligúria perde a oportunidade de identificar alterações precoces."
+    ],
+    "evidence": {
+      "title": "IDSA – Clinical Practice Guidelines for the Diagnosis and Management of Infectious Diarrhea",
+      "url": "https://www.idsociety.org/practice-guideline/infectious-diarrhea/",
+      "year": 2017,
+      "section": "Recomendações 23, 35 e 47: monitoramento, antimicrobianos e agentes antimotilidade"
+    },
+    "origins": [
+      {
+        "exam": "sus-pe",
+        "year": 2023,
+        "question": 79,
+        "url": "https://www.upenet.com.br/concursos/23_Resid_Med/Provas_Gab/GR%2001%20AREAS%20BASICAS%20COM%20ACESSO%20DIRETO%202023.pdf"
+      }
+    ]
+  },
+  {
+    "id": "res-suspe-colite-tromboprofilaxia",
+    "area": "Clínica Médica",
+    "theme": "Prevenção de tromboembolismo na colite ulcerativa aguda grave",
+    "stem": "Um adulto de 37 anos é internado com colite ulcerativa aguda grave. Tem evacuações frequentes com sangue em pequena quantidade, hemoglobina estável e nenhuma contraindicação à profilaxia farmacológica. O tratamento da colite já foi iniciado. O que acrescentar ao plano de internação para reduzir complicações tromboembólicas?",
+    "options": [
+      "Iniciar anticoagulação em dose terapêutica apesar de não haver trombose documentada.",
+      "Omitir profilaxia porque a presença de sangue nas fezes, por si só, contraindica qualquer anticoagulante.",
+      "Usar ácido acetilsalicílico de rotina como primeira escolha de profilaxia nesse cenário.",
+      "Indicar profilaxia farmacológica de tromboembolismo venoso em dose profilática."
+    ],
+    "answer": 3,
+    "explanations": [
+      "Na ausência de trombose ou outra indicação, não se justifica dose terapêutica.",
+      "Em paciente estável, sem hemorragia maior ou outra contraindicação, a colite aguda grave eleva o risco trombótico e a profilaxia não é omitida apenas por discreto sangue nas fezes.",
+      "A diretriz recomenda profilaxia farmacológica apropriada para tromboembolismo venoso, não ácido acetilsalicílico como primeira escolha.",
+      "A diretriz ACG recomenda profilaxia farmacológica durante a internação por colite ulcerativa aguda grave, se não houver contraindicação."
+    ],
+    "evidence": {
+      "title": "ACG – Clinical Guideline Update: Ulcerative Colitis in Adults",
+      "url": "https://doi.org/10.14309/ajg.0000000000003463",
+      "year": 2025,
+      "section": "Abordagem hospitalar da colite ulcerativa aguda grave, recomendação 47"
+    },
+    "origins": [
+      {
+        "exam": "sus-pe",
+        "year": 2024,
+        "question": 9,
+        "url": "https://www.upenet.com.br/concursos/24_Resid_Med/PROVAS/GR%2001%20-%20%C3%81REAS%20B%C3%81SICAS%20COM%20ACESSO%20DIRETO%20%202024.pdf"
+      }
+    ]
+  },
+  {
+    "id": "res-suspe-bacteriuria-pre-urologia",
+    "area": "Clínica Médica",
+    "theme": "Bacteriúria assintomática antes de procedimento urológico",
+    "stem": "Um homem de 66 anos vai realizar ressecção transuretral da próstata. Está afebril e sem sintomas urinários novos. Na avaliação pré-operatória, a urocultura solicitada pela equipe revela crescimento significativo de um único microrganismo com antibiograma disponível. Segundo a IDSA, qual abordagem é preferível?",
+    "options": [
+      "Adiar o procedimento até que várias uroculturas mensais sejam negativas.",
+      "Programar curso curto de antimicrobiano dirigido pelo antibiograma no período imediatamente anterior ao procedimento.",
+      "Não tratar nem considerar o resultado, porque o paciente está assintomático.",
+      "Usar antimicrobiano de amplo espectro por duas semanas, sem levar em conta a sensibilidade."
+    ],
+    "answer": 1,
+    "explanations": [
+      "Não se exige uma série prolongada de culturas negativas como estratégia de rotina antes deste procedimento.",
+      "A ressecção transuretral causa trauma de mucosa; nesse cenário, a IDSA orienta tratar, preferindo terapia dirigida e curso curto de uma ou duas doses iniciadas pouco antes do procedimento.",
+      "Não tratar é a regra em muitos pacientes assintomáticos, mas procedimentos endourológicos com trauma de mucosa são uma exceção.",
+      "O antibiograma deve orientar a escolha quando disponível; duas semanas não correspondem ao curso curto preferido."
+    ],
+    "evidence": {
+      "title": "IDSA – Clinical Practice Guideline for the Management of Asymptomatic Bacteriuria",
+      "url": "https://www.idsociety.org/practice-guideline/asymptomatic-bacteriuria",
+      "year": 2019,
+      "section": "Seção XIII, recomendações 1–3: procedimentos endourológicos com trauma de mucosa"
+    },
+    "origins": [
+      {
+        "exam": "sus-pe",
+        "year": 2025,
+        "question": 14,
+        "url": "https://www.upenet.com.br/concursos/25_RED_MED/PROVAS/GR%2001%20ACESSO.pdf"
+      }
+    ]
+  },
+  {
+    "id": "res-suspe-artrite-reumatoide-dmard-inicial",
+    "area": "Clínica Médica",
+    "theme": "Tratamento modificador inicial na artrite reumatoide",
+    "stem": "Uma professora de 49 anos tem diagnóstico confirmado de artrite reumatoide com atividade moderada a alta. Há sinovites persistentes nas mãos e nos punhos, que já dificultam escrever. Nunca recebeu fármaco modificador da doença. Não planeja engravidar, e a avaliação pré-tratamento não aponta contraindicações. Segundo o ACR, qual estratégia inicial é preferida?",
+    "options": [
+      "Iniciar metotrexato em monoterapia como tratamento modificador da doença.",
+      "Escolher hidroxicloroquina em monoterapia como opção preferencial para essa intensidade de atividade.",
+      "Usar prednisona isolada por tempo indeterminado para substituir o tratamento modificador.",
+      "Iniciar combinação de metotrexato e inibidor de JAK de rotina antes de testar o metotrexato isolado."
+    ],
+    "answer": 0,
+    "explanations": [
+      "Para doença moderada a alta em pessoa sem uso prévio de modificador de doença, o ACR prioriza metotrexato; a titulação e a monitorização devem ser planejadas com a equipe.",
+      "Hidroxicloroquina pode ser opção na doença de baixa atividade, mas não é a escolha preferencial no cenário descrito.",
+      "Corticoide prolongado tem toxicidade importante e não substitui um modificador da doença.",
+      "A diretriz prefere metotrexato isolado à associação inicial com um modificador sintético direcionado, como um inibidor de JAK."
+    ],
+    "evidence": {
+      "title": "ACR – Guideline for the Treatment of Rheumatoid Arthritis",
+      "url": "https://rheumatology.org/api/asset/blt9e44ccb701e1918c#page=4",
+      "year": 2021,
+      "section": "Tabela 2 e seção DMARD-naive patients with moderate-to-high disease activity"
+    },
+    "origins": [
+      {
+        "exam": "sus-pe",
+        "year": 2025,
+        "question": 9,
+        "url": "https://www.upenet.com.br/concursos/25_RED_MED/PROVAS/GR%2001%20ACESSO.pdf"
+      }
+    ]
+  },
+  {
+    "id": "res-suspe-ferro-drc-sem-dialise",
+    "area": "Clínica Médica",
+    "theme": "Deficiência de ferro na doença renal crônica",
+    "stem": "Uma mulher de 72 anos com doença renal crônica G3b em tratamento conservador relata fadiga. Está estável, sem sangramento ativo, e a investigação mostra hemoglobina de 10,0 g/dL, ferritina de 38 ng/mL e saturação de transferrina de 12%. Não há infecção ativa. Segundo a KDIGO 2026, qual conduta deve ser incluída no manejo da anemia?",
+    "options": [
+      "Iniciar eritropoetina e manter a deficiência de ferro sem tratamento.",
+      "Indicar transfusão de rotina porque a hemoglobina está em 10,0 g/dL.",
+      "Iniciar reposição de ferro, definindo a via conforme características clínicas e preferências.",
+      "Aguardar que a ferritina caia abaixo de 10 ng/mL, independentemente da saturação de transferrina."
+    ],
+    "answer": 2,
+    "explanations": [
+      "O ferro é uma causa corrigível de anemia neste caso. Não se deve ignorar essa deficiência ao avaliar a necessidade de um estimulador de eritropoiese.",
+      "Neste cenário estável não há indicação automática de transfusão com esse valor de hemoglobina.",
+      "Na DRC sem diálise, a KDIGO sugere iniciar ferro em pacientes anêmicos com ferritina abaixo de 100 ng/mL e saturação de transferrina abaixo de 40%; esta paciente cumpre ambos os critérios.",
+      "A recomendação combina ferritina e saturação de transferrina e não exige ferritina abaixo de 10 ng/mL."
+    ],
+    "evidence": {
+      "title": "KDIGO 2026 Clinical Practice Guideline for Anemia in Chronic Kidney Disease",
+      "url": "https://kdigo.org/wp-content/uploads/2026/01/KDIGO-2026-Anemia-in-CKD-Guideline.pdf#page=20",
+      "year": 2026,
+      "section": "Capítulo 2, recomendações 2.3 e 2.4: início de ferro e escolha da via"
+    },
+    "origins": [
+      {
+        "exam": "sus-pe",
+        "year": 2026,
+        "question": 1,
+        "url": "https://www.upenet.com.br/concursos/2026/26_RED_MED/provas-e-gab/PROVAS/GR%2001%20ACESSO.pdf"
+      }
+    ]
+  },
+  {
+    "id": "res-suspe-hiperpara-indicacao-renal",
+    "area": "Clínica Médica",
+    "theme": "Indicação de paratireoidectomia por acometimento renal",
+    "stem": "Uma mulher de 61 anos tem hiperparatireoidismo primário confirmado após investigação endocrinológica. O cálcio corrigido está repetidamente apenas 0,4 mg/dL acima do limite superior do laboratório; a função renal e a densitometria estão preservadas. A tomografia identifica dois cálculos renais. Ela aceita discutir uma abordagem definitiva e tem baixo risco cirúrgico. Qual orientação é mais adequada?",
+    "options": [
+      "Aguardar o cálcio subir mais de 1 mg/dL acima do limite para discutir cirurgia, pois o achado renal não muda a decisão.",
+      "Indicar avaliação para paratireoidectomia, porque nefrolitíase documentada já constitui critério cirúrgico.",
+      "Preferir bisfosfonato como tratamento definitivo do hiperparatireoidismo.",
+      "Usar cinacalcete obrigatoriamente antes da avaliação cirúrgica em qualquer pessoa com cálculo renal."
+    ],
+    "answer": 1,
+    "explanations": [
+      "Os critérios são independentes: elevação discreta do cálcio não anula o critério de imagem renal.",
+      "O consenso inclui nefrolitíase ou nefrocalcinose demonstrada por imagem como critério renal para cirurgia.",
+      "Bisfosfonatos podem ter papel em baixa densidade óssea em situações selecionadas, mas não curam o hiperparatireoidismo primário.",
+      "Não há exigência de usar cinacalcete antes de avaliar cirurgia; é uma opção para controle da calcemia em casos selecionados."
+    ],
+    "evidence": {
+      "title": "Fifth International Workshop – Evaluation and Management of Primary Hyperparathyroidism",
+      "url": "https://onlinelibrary.wiley.com/doi/full/10.1002/jbmr.4677",
+      "year": 2022,
+      "section": "Recomendação 5.1.3.2: nefrolitíase ou nefrocalcinose como critério renal para cirurgia"
+    },
+    "origins": [
+      {
+        "exam": "sus-pe",
+        "year": 2026,
+        "question": 7,
+        "url": "https://www.upenet.com.br/concursos/2026/26_RED_MED/provas-e-gab/PROVAS/GR%2001%20ACESSO.pdf"
+      }
+    ]
+  },
+  {
+    "id": "res-suspe-anticoagulacao-sem-ponte",
+    "area": "Cirurgia",
+    "theme": "Anticoagulação perioperatória na fibrilação atrial",
+    "stem": "Durante o planejamento de uma colectomia eletiva, recomenda-se interromper temporariamente a varfarina de uma mulher de 69 anos com fibrilação atrial não valvar. Ela tem hipertensão controlada, nunca teve AVC, embolia sistêmica ou tromboembolismo venoso e não tem prótese valvar. Pela diretriz CHEST, qual estratégia para a interrupção deve ser planejada?",
+    "options": [
+      "Fazer ponte de rotina com heparina de baixo peso molecular em dose terapêutica.",
+      "Fazer ponte de rotina com heparina não fracionada intravenosa.",
+      "Substituir a varfarina por ácido acetilsalicílico como ponte anticoagulante.",
+      "Interromper a varfarina sem ponte com heparina e definir a retomada com a equipe após avaliar a hemostasia."
+    ],
+    "answer": 3,
+    "explanations": [
+      "O risco de sangramento associado à ponte em dose terapêutica não se justifica de rotina para a fibrilação atrial descrita.",
+      "A troca por heparina intravenosa também constitui ponte, que não é recomendada rotineiramente neste cenário.",
+      "Ácido acetilsalicílico não é uma ponte anticoagulante apropriada para prevenir embolia por fibrilação atrial.",
+      "Quando a varfarina precisa ser interrompida para procedimento eletivo em pessoa com fibrilação atrial como a do caso, a CHEST recomenda não realizar ponte; a retomada depende da hemostasia."
+    ],
+    "evidence": {
+      "title": "CHEST – Perioperative Management of Antithrombotic Therapy",
+      "url": "https://doi.org/10.1016/j.chest.2022.07.025",
+      "year": 2022,
+      "section": "Recomendação forte: não usar ponte com heparina na fibrilação atrial quando é necessária interrupção eletiva de antagonista da vitamina K"
+    },
+    "origins": [
+      {
+        "exam": "sus-pe",
+        "year": 2026,
+        "question": 30,
+        "url": "https://www.upenet.com.br/concursos/2026/26_RED_MED/provas-e-gab/PROVAS/GR%2001%20ACESSO.pdf"
+      }
+    ]
+  }
+]

@@ -1,13 +1,13 @@
 'use client';
 
 import { useEffect, useRef, useState } from 'react';
-import type { MSHCore } from '@/generated/study-core';
+import { MSHCore } from '@/generated/study-core';
 import type { Grade, PracticeQuestion } from '@/lib/content';
 import { useStudy, useStudySnapshot } from '@/components/progress';
 
 const levels = ['Fácil', 'Médio', 'Difícil', 'Avançado'];
 
-export function Practice({ questions, resume = false, allowSize = false }: { questions: PracticeQuestion[]; resume?: boolean; allowSize?: boolean }) {
+export function Practice({ questions, resume = false, allowSize = false, randomScope }: { questions: PracticeQuestion[]; resume?: boolean; allowSize?: boolean; randomScope?: string }) {
   const [ready, setReady] = useState(false);
   const [limit, setLimit] = useState(10);
   const [level, setLevel] = useState('');
@@ -38,18 +38,35 @@ export function Practice({ questions, resume = false, allowSize = false }: { que
     } catch { /* An unavailable store leaves the normal start screen available. */ }
   }, [questions, resume, study]);
 
+  function start(block: PracticeQuestion[]) {
+    if (!block.length) return;
+    setSession(block);
+    setPosition(0);
+    setChoices([]);
+    try { study.saveRun({ source: 'web', ids: block.map(q => q.id), choices: [] }); } catch { /* The current tab can still study. */ }
+  }
+
+  function startRandom(scope: string) {
+    const block = MSHCore.drawGeneralPractice(filtered, limit, JSON.stringify(['web', scope, level]), {
+      getItem: key => window.localStorage.getItem(key),
+      setItem: (key, value) => window.localStorage.setItem(key, value),
+    });
+    start(block);
+  }
+
   if (!session.length) return <section className="practice-panel">
     <label className="single-filter">Dificuldade<select disabled={!ready} value={level} onChange={event => setLevel(event.target.value)}><option value="">Todas</option>
       {levels.map(item => <option key={item}>{item}</option>)}</select></label>
-    {allowSize && <label className="single-filter">Tamanho do bloco<select value={limit} onChange={e=>setLimit(Number(e.target.value))}><option value={10}>10</option><option value={20}>20</option><option value={50}>50</option></select></label>}
+    {(allowSize || randomScope !== undefined) && <label className="single-filter">Tamanho do bloco<select disabled={!ready} value={limit} onChange={e=>setLimit(Number(e.target.value))}>
+      {(randomScope === undefined ? [10,20,50] : [10,20,30,50,100]).map(n => <option key={n} value={n}>{n}</option>)}
+    </select></label>}
     <p className="result-count" role="status">{filtered.length} {filtered.length===1 ? "questão disponível" : "questões disponíveis"}</p>
-    <button type="button" className="button" disabled={!ready || !filtered.length} onClick={() => {
-      const block = allowSize ? filtered.slice(0,limit) : filtered;
-      setSession(block);
-      setPosition(0);
-      setChoices([]);
-      try { study.saveRun({ source: 'web', ids: block.map(q => q.id), choices: [] }); } catch { /* The current tab can still study. */ }
-    }}>Iniciar treino</button>
+    {randomScope !== undefined && <>
+      <p className="muted">No sorteio, as questões ainda não sorteadas neste recorte vêm primeiro. Se o recorte tiver menos questões que o bloco, todas entram.</p>
+      <button type="button" className="button" disabled={!ready || !filtered.length} onClick={() => startRandom(randomScope)}>Sortear questões</button>{' '}
+    </>}
+    <button type="button" className={randomScope !== undefined ? 'button secondary' : 'button'} disabled={!ready || !filtered.length}
+      onClick={() => start(allowSize ? filtered.slice(0,limit) : filtered)}>{randomScope === undefined ? 'Iniciar treino' : 'Iniciar treino em ordem'}</button>
   </section>;
 
   if (!question) return <section className="practice-panel" aria-live="polite"><h2>Treino concluído</h2>

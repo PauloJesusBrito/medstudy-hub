@@ -33,6 +33,82 @@ namespace MSHCore {
     records.forEach((t,i)=>t.questions.forEach((q,j)=>{if(q.editorial) editorial31[`${i}_${j}`]=q.editorial}));
     return { topicRecords: records, topics: records.map(t=>[t.title,t.subtitle,t.summary,t.questions.map(q=>[q.stem,q.options[q.answer],q.options,q.explanation])]), chapters: records.map(t=>({sections:t.sections.map(s=>[s.title,s.html]),drugs:t.drugs,notes:t.notes})), refs: records.map(t=>t.references.map(r=>[r.title,r.url])), caseLibrary: records.map(t=>t.case), flashcardDecks: records.map(t=>t.flashcards.map(f=>[f.question,f.answer])), evidenceUpdates:bundle.evidenceUpdates,areaCatalog:bundle.areas,editorial31,levelsByIndex:records.map(t=>t.questions.map(q=>q.difficulty)),metadataByIndex:records.map(t=>({area:t.area,spec:t.specialty}))};
   }
+  type RotationState = { seen: string[]; recent: string[] };
+  type RotationStorage = Pick<Storage, 'getItem' | 'setItem'>;
+  const rotationKey = 'msh_general_rotation_v1';
+  const rotationLimit = 40;
+  const memoryRotations = new Map<string, RotationState>();
+
+  // An abandoned block still counts as drawn. Rotations track only stable IDs,
+  // separate from actual responses, in-course bookmarks and v4 backups.
+  export function drawQuestionRotation<T extends { id: string }>(
+    pool: readonly T[], size: number, state?: RotationState, random: () => number = Math.random,
+  ): { items: T[]; next: RotationState } {
+    const byId = new Map(pool.map(item => [item.id, item]));
+    const cap = Number.isFinite(size) ? Math.max(0, Math.min(Math.floor(size), byId.size)) : 0;
+    const seen = new Set((state?.seen ?? []).filter(id => byId.has(id)));
+    const recent = new Set(state?.recent ?? []);
+    if (!cap) return { items: [], next: { seen: [...seen], recent: [...recent].filter(id => byId.has(id)) } };
+
+    function shuffled(ids: string[]) {
+      for (let i=ids.length-1; i>0; i--) {
+        const j = Math.floor(random() * (i+1));
+        [ids[i], ids[j]] = [ids[j], ids[i]];
+      }
+      return ids;
+    }
+
+    const unseen = [...byId.keys()].filter(id => !seen.has(id));
+    const prioritize = (ids: string[]) => [
+      ...shuffled(ids.filter(id => !recent.has(id))),
+      ...shuffled(ids.filter(id => recent.has(id))),
+    ];
+    const picked = prioritize(unseen).slice(0, cap);
+    const take = cap - picked.length;
+    let nextSeen: Set<string>;
+    if (!take) nextSeen = new Set([...seen, ...picked]);
+    else {
+      // Exhaust the old cycle before drawing repeats. Never repeat a question
+      // within a block, and prefer questions from earlier blocks on wrap.
+      const used = new Set(picked);
+      const eligible = [...byId.keys()].filter(id => !used.has(id));
+      const nextCycle = prioritize(eligible).slice(0, take);
+      picked.push(...nextCycle);
+      nextSeen = new Set(nextCycle);
+    }
+    return { items: picked.map(id => byId.get(id)!), next: { seen: [...nextSeen], recent: picked } };
+  }
+
+  export function drawGeneralPractice<T extends { id: string }>(
+    pool: readonly T[], size: number, scope: string, storage: RotationStorage, random: () => number = Math.random,
+  ) {
+    const rotations = new Map(memoryRotations);
+    try {
+      const packed = JSON.parse(storage.getItem(rotationKey) ?? 'null');
+      if (Array.isArray(packed)) for (const entry of packed) {
+        const [key, value] = Array.isArray(entry) ? entry : [];
+        if (typeof key === 'string' && value && Array.isArray(value.seen) && Array.isArray(value.recent) &&
+            value.seen.every((id: unknown) => typeof id === 'string') &&
+            value.recent.every((id: unknown) => typeof id === 'string') && !rotations.has(key)) rotations.set(key, value);
+      }
+      // With blocked writes, the in-memory record for a scope takes priority
+      // over its stale on-disk copy until storage becomes available again.
+    } catch { /* In this tab the in-memory queue is still available. */ }
+    const result = drawQuestionRotation(pool, size, rotations.get(scope), random);
+    if (!result.items.length) return result.items;
+    rotations.delete(scope);
+    rotations.set(scope, result.next);
+    const bounded = Array.from(rotations).slice(-rotationLimit);
+    try {
+      storage.setItem(rotationKey, JSON.stringify(bounded));
+      memoryRotations.clear();
+    } catch {
+      memoryRotations.clear();
+      for (const [key, value] of bounded) memoryRotations.set(key, value);
+    }
+    return result.items;
+  }
+
   export interface StudyRun { source: 'web' | 'caderno'; ids: string[]; choices: { choice: number; correct: boolean }[] }
   export interface StudyAttempt { key: string; choice: number; correct: boolean; date?: string; mode?: string }
   export function recentPractice(attempts: StudyAttempt[]) {
