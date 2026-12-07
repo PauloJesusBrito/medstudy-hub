@@ -1,0 +1,126 @@
+{
+  "schemaVersion": 1,
+  "id": "movimentos-fetais-reduzidos-avaliacao",
+  "legacyIndex": null,
+  "area": "Ginecologia e Obstetrícia",
+  "specialty": "Obstetrícia",
+  "title": "Movimentos fetais reduzidos: reconhecer e avaliar sem esperar",
+  "subtitle": "Mudança no padrão habitual, avaliação de vitalidade e plano de retorno",
+  "summary": [
+    [
+      "Valorize a mudança percebida no padrão da gestação",
+      "A percepção de diminuição importante ou ausência de movimentos deve ser acolhida. Pergunte quando mudou, se houve episódio semelhante e se existem sinais associados, como sangramento ou perda de líquido. A mudança percebida importa mais do que aguardar um número rígido em casa."
+    ],
+    [
+      "Não adie avaliação com medidas domésticas",
+      "Encaminhe para avaliação obstétrica conforme a idade gestacional e o risco. Confirme vitalidade e avalie sinais maternos e fetais. Cardiotocografia e ultrassonografia podem ser necessárias conforme fase, persistência do sintoma e fatores de risco, como suspeita de restrição de crescimento."
+    ],
+    [
+      "Um exame tranquilizador não elimina a necessidade de retorno se houver nova mudança",
+      "Explique o que foi verificado e qual é o seguimento. Se os movimentos voltarem a diminuir, a gestante deve procurar avaliação de novo. Evite usar aparelho domiciliar de batimentos como substituto de avaliação obstétrica."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Valorize a mudança percebida no padrão da gestação",
+      "html": "<p>A percepção de diminuição importante ou ausência de movimentos deve ser acolhida. Pergunte quando mudou, se houve episódio semelhante e se existem sinais associados, como sangramento ou perda de líquido. A mudança percebida importa mais do que aguardar um número rígido em casa.</p>"
+    },
+    {
+      "title": "Não adie avaliação com medidas domésticas",
+      "html": "<p>Encaminhe para avaliação obstétrica conforme a idade gestacional e o risco. Confirme vitalidade e avalie sinais maternos e fetais. Cardiotocografia e ultrassonografia podem ser necessárias conforme fase, persistência do sintoma e fatores de risco, como suspeita de restrição de crescimento.</p>"
+    },
+    {
+      "title": "Um exame tranquilizador não elimina a necessidade de retorno se houver nova mudança",
+      "html": "<p>Explique o que foi verificado e qual é o seguimento. Se os movimentos voltarem a diminuir, a gestante deve procurar avaliação de novo. Evite usar aparelho domiciliar de batimentos como substituto de avaliação obstétrica.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "RCOG — diretriz sobre movimentos fetais reduzidos",
+      "url": "https://www.rcog.org.uk/guidance/browse-all-guidance/green-top-guidelines/reduced-fetal-movements-green-top-guideline-no-57/"
+    }
+  ],
+  "case": {
+    "title": "Gestante percebe mudança clara desde a manhã",
+    "presentation": "Gestante de 33 semanas relata bebê bem menos ativo que o habitual, sem sangramento nem dor.",
+    "question": "Qual orientação é mais apropriada?",
+    "options": [
+      "Aguardar a próxima consulta de rotina",
+      "Procurar avaliação obstétrica prontamente",
+      "Escutar batimentos com aplicativo e não procurar serviço",
+      "Adiar avaliação até contar um número fixo de movimentos no dia seguinte"
+    ],
+    "answer": 1,
+    "explanation": "A alteração percebida exige avaliação de vitalidade; ausência de outros sintomas não dispensa o cuidado.",
+    "reference": {
+      "title": "RCOG — diretriz sobre movimentos fetais reduzidos",
+      "url": "https://www.rcog.org.uk/guidance/browse-all-guidance/green-top-guidelines/reduced-fetal-movements-green-top-guideline-no-57/"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "movimentos-fetais-reduzidos-avaliacao:f001",
+      "question": "Ouvir batimentos em aparelho doméstico substitui a avaliação obstétrica?",
+      "answer": "Não. Um batimento percebido em casa não fornece toda a informação necessária sobre vitalidade."
+    },
+    {
+      "id": "movimentos-fetais-reduzidos-avaliacao:f002",
+      "question": "E se o primeiro exame tranquilizar, mas a diminuição reaparecer?",
+      "answer": "Oriente retornar para nova avaliação; não presuma que o exame anterior responde ao novo episódio."
+    }
+  ],
+  "questions": [
+    {
+      "id": "movimentos-fetais-reduzidos-avaliacao:q001",
+      "stem": "Uma gestante de 35 semanas liga à unidade porque desde a manhã sente o bebê significativamente menos ativo do que costuma sentir. Não tem sangramento ou perda de líquido. Em um episódio semelhante há duas semanas, a avaliação no hospital foi tranquilizadora. Ela pergunta se pode aguardar até a consulta do dia seguinte.\n\nQual é a melhor orientação?",
+      "options": [
+        "Procurar nova avaliação obstétrica prontamente pela mudança percebida",
+        "Aguardar até amanhã porque o exame anterior foi normal",
+        "Tentar um aparelho doméstico de batimentos e cancelar avaliação se houver som",
+        "Contar os movimentos por um dia inteiro antes de decidir se procura atendimento"
+      ],
+      "answer": 0,
+      "explanation": "A avaliação anterior não resolve um episódio novo, e a alteração habitual percebida deve ser investigada em tempo oportuno conforme risco e idade gestacional.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Uma gestante de 35 semanas liga à unidade porque desde a manhã sente o bebê significativamente menos ativo do que costuma sentir. Não tem sangramento ou perda de líquido. Em um episódio semelhante há duas semanas, a avaliação no hospital foi tranquilizadora. Ela pergunta se pode aguardar até a consulta do dia seguinte.\n\nQual é a melhor orientação?",
+        "options": [
+          "Procurar nova avaliação obstétrica prontamente pela mudança percebida",
+          "Aguardar até amanhã porque o exame anterior foi normal",
+          "Tentar um aparelho doméstico de batimentos e cancelar avaliação se houver som",
+          "Contar os movimentos por um dia inteiro antes de decidir se procura atendimento"
+        ],
+        "answer": 0,
+        "why": [
+          "A avaliação anterior não resolve um episódio novo, e a alteração habitual percebida deve ser investigada em tempo oportuno conforme risco e idade gestacional.",
+          "A ausência de alteração prévia não afasta nova disfunção ou necessidade de reavaliar quando a percepção dos movimentos mudou novamente.",
+          "Ausculta doméstica não avalia adequadamente vitalidade nem substitui exame materno e fetal realizado no serviço de saúde no contexto dessa queixa.",
+          "Estender a espera por um número fixo pode atrasar a avaliação de uma mudança significativa; a orientação prioriza contato e avaliação clínica."
+        ],
+        "key": "Um novo episódio merece nova avaliação, mesmo depois de um exame anterior tranquilizador.",
+        "ref": "RCOG — diretriz sobre movimentos fetais reduzidos",
+        "url": "https://www.rcog.org.uk/guidance/browse-all-guidance/green-top-guidelines/reduced-fetal-movements-green-top-guideline-no-57/",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "A apostila do grupo verificada tem indicação de republicação não autorizada e foi excluída; não se atribuiu leitura ao grupo.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": false,
+    "externalReview": [
+      {
+        "title": "RCOG — diretriz sobre movimentos fetais reduzidos",
+        "url": "https://www.rcog.org.uk/guidance/browse-all-guidance/green-top-guidelines/reduced-fetal-movements-green-top-guideline-no-57/",
+        "scope": "Acolhimento, avaliação obstétrica e seguimento quando os episódios persistem ou se repetem."
+      }
+    ],
+    "sourceCoverage": []
+  }
+}

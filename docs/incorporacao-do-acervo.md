@@ -690,3 +690,15 @@ A edição passa a 365 capítulos. As leituras abaixo são dirigidas, não abran
 | Clínica Médica | `insuficiencia-pancreatica-exocrina-elastase-fecal` | Sem leitura textual: Gastroenterologia - Extensivo / 11. Síndromes Disabsortivas | O resumo verificado exibe marcas de republicação não autorizada e não foi usado. O capítulo segue a atualização da AGA. |
 | Ginecologia e Obstetrícia | `mastalgia-focal-e-ciclica-quando-investigar` | Sem leitura textual: Ginecologia - Extensivo / 10. Doenças Benignas da Mama | O resumo verificado tem marcas explícitas de republicação não autorizada e não foi utilizado. Síntese própria a partir do ACR. |
 | Ginecologia e Obstetrícia | `polipo-endometrial-sangramento-pos-menopausa` | Sem leitura textual: Ginecologia - Extensivo / 7. Pólipos Uterinos | O resumo encontrado tem marca de republicação não autorizada e não foi usado. A referência clínica é a diretriz oficial. |
+
+## Lote de sinais de alerta obstétricos, vitalidade e puerpério: cinco capítulos
+
+A edição passa a 370 capítulos. As leituras abaixo são dirigidas, não abrangem as questões, ilustrações ou o conjunto completo de arquivos dos grupos. Condutas ou gabaritos dos capítulos já revisados não foram alterados.
+
+| Área | Capítulo | Fonte do Drive | Escopo da leitura |
+|---|---|---|---|
+| Ginecologia e Obstetrícia | `vasa-previa-suspeita-e-confirmacao` | Sem leitura textual: Obstetrícia - Extensivo 25 (1) / 25. Sangramento da Segunda Metade (1) | O candidato do grupo verificado anteriormente tinha marcas de republicação não autorizada; a síntese usa diretrizes oficiais sem atribuir leitura à pasta. |
+| Ginecologia e Obstetrícia | `oligodramnio-no-terceiro-trimestre-avaliacao` | Sem leitura textual: Obstetrícia - Extensivo 25 (1) / 11. Alteração do volume de Líquido Amniótico | O resumo do grupo verificado exibe marca de republicação não autorizada e não foi usado. Síntese original da diretriz. |
+| Ginecologia e Obstetrícia | `movimentos-fetais-reduzidos-avaliacao` | Sem leitura textual: Obstetrícia - Extensivo 25 (1) / 15. Vitalidade Fetal | A apostila do grupo verificada tem indicação de republicação não autorizada e foi excluída; não se atribuiu leitura ao grupo. |
+| Ginecologia e Obstetrícia | `parto-vaginal-assistido-pre-requisitos-decidir` | Sem leitura textual: Obstetrícia - Extensivo 25 (1) / 17. Parto Vaginal Operatório (1) | A apostila e o resumo verificados exibiram marcas de republicação não autorizada. A síntese segue as referências oficiais. |
+| Ginecologia e Obstetrícia | `hematoma-vulvovaginal-puerperal-reconhecimento` | Sem leitura textual: Obstetrícia - Extensivo 25 (1) / 16. Assistência ao Parto (1) | O slide e o resumo do grupo têm marca de republicação não autorizada e não foram usados para produzir o capítulo. |
