@@ -2,7 +2,7 @@ import { describe, expect, test } from 'vitest';
 import { gradeOfficialSheet } from '../src/lib/official-sheet';
 import { findOfficialSheet, publicOfficialSheets } from '../src/lib/official-sheets-data';
 import { POST } from '../src/app/api/residencia/oficial/route';
-import { compareAmpSurgery, compareSesGoOpening, compareSusSpClinical, compareSusPeClinical, compareUepaOpening, residencySamples } from '../src/lib/residency-analysis';
+import { compareAmpSurgery, compareHmtjSurgery, compareSesGoOpening, compareSusSpClinical, compareSusPeClinical, compareUepaOpening, residencySamples } from '../src/lib/residency-analysis';
 import { examsFor } from '../src/lib/residency';
 
 describe('folhas oficiais AMB/AMRIGS',()=>{
@@ -146,4 +146,14 @@ test('Ceará habilita apenas o caderno suplementar verificado e classifica os 20
  const sample=residencySamples.find(s=>s.exam==='resmed-ce')!;
  expect(sample.source).toBe(sheet.paper);
  expect(sample.groups.flatMap(([,nums])=>nums).sort((a,b)=>a-b)).toEqual(Array.from({length:20},(_,i)=>i+1));
+});
+
+test('HMTJ separa editais próprios regulares do caderno de Dermatologia e do PSU-MG',()=>{
+ const sheets=publicOfficialSheets('hmtj');
+ expect(sheets.map(s=>s.id)).toEqual(['hmtj-2025-acesso-direto-regular','hmtj-2024-acesso-direto-regular','hmtj-2024-acesso-direto-dermatologia']);
+ for(const sheet of sheets)expect(sheet).toMatchObject({questions:100,minutes:270,officialTime:true,alternatives:4});
+ expect(sheets.map(s=>findOfficialSheet(s.id)!.answers.flatMap((a,i)=>a===null?[i+1]:[]))).toEqual([[26,72,74],[13,50,57],[17,21,68]]);
+ expect(publicOfficialSheets('psu-mg')).toHaveLength(0);
+ expect(compareHmtjSurgery()).toMatchObject({total:40,years:[2024,2025]});
+ for(const row of residencySamples.filter(s=>s.exam==='hmtj'))expect(row.groups.flatMap(([,positions])=>positions).sort((a,b)=>a-b)).toEqual(Array.from({length:20},(_,i)=>i+1));
 });

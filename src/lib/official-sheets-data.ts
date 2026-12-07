@@ -92,7 +92,9 @@ const df=[dfrm1,dfrm2].map(edition=>({...edition,alternatives:4 as const,questio
 const enamed=[enamed2026,enamed2025].map(edition=>({...edition,alternatives:4 as const,questions:edition.answers.length,officialTime:true,answers:edition.answers as OfficialKeyEntry[]}));
 import resmedCe20242 from './official-data/resmed-ce-2024-2-ad-verificado.json';
 const ce=[{...resmedCe20242,alternatives:4 as const,questions:resmedCe20242.answers.length,officialTime:true,answers:resmedCe20242.answers as OfficialKeyEntry[]}];
-const editions = [...amrigs, ...amp, ...fmusp, ...enare, ...uepa, ...suspe, ...sussp, ...goias, ...df, ...enamed, ...ce];
+import hmtjAnswers from './official-data/hmtj-2024-2025-gabaritos-verificados.json';
+const hmtj=hmtjAnswers.map(e=>({...e,alternatives:4 as const,questions:e.answers.length,officialTime:true,answers:e.answers as OfficialKeyEntry[]}));
+const editions = [...amrigs, ...amp, ...fmusp, ...enare, ...uepa, ...suspe, ...sussp, ...goias, ...df, ...enamed, ...ce, ...hmtj];
 export function findOfficialSheet(id: string) { return editions.find(e => e.id === id); }
 function toPublic(entry:typeof editions[number]) {
   const {id,title,paper,answerSource,alternatives,questions,minutes,edition,exam,officialTime}=entry;
