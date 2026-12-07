@@ -1,0 +1,135 @@
+{
+  "schemaVersion": 1,
+  "id": "defeito-pupilar-aferente-relativo-localizacao",
+  "legacyIndex": null,
+  "area": "Clínica Médica",
+  "specialty": "Oftalmologia",
+  "title": "Defeito pupilar aferente relativo: pupilas iguais não excluem alteração",
+  "subtitle": "Comparar a resposta à luz e localizar a via aferente",
+  "summary": [
+    [
+      "Compare a entrada do estímulo, não só o tamanho basal",
+      "A aferência luminosa depende da retina e da via óptica, e a resposta pupilar é bilateral. Pupilas simétricas em repouso não descartam diferença na informação recebida pelos dois olhos quando se ilumina cada lado."
+    ],
+    [
+      "Entenda a resposta ao alternar a iluminação",
+      "Ao passar luz do olho com sinal aferente melhor para o mais comprometido, ambas as pupilas podem contrair menos ou parecer dilatar relativamente. O achado aponta para assimetria de aferência; não define sozinho a doença responsável."
+    ],
+    [
+      "Use a localização para orientar urgência, não para atrasar encaminhamento",
+      "Correlacione com acuidade, campo, visão de cores, fundo de olho e cronologia. Perda visual de início súbito exige avaliação urgente independentemente de completar todos os testes, e um exame aparentemente normal não descarta causas bilaterais simétricas."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Compare a entrada do estímulo, não só o tamanho basal",
+      "html": "<p>A aferência luminosa depende da retina e da via óptica, e a resposta pupilar é bilateral. Pupilas simétricas em repouso não descartam diferença na informação recebida pelos dois olhos quando se ilumina cada lado.</p>"
+    },
+    {
+      "title": "Entenda a resposta ao alternar a iluminação",
+      "html": "<p>Ao passar luz do olho com sinal aferente melhor para o mais comprometido, ambas as pupilas podem contrair menos ou parecer dilatar relativamente. O achado aponta para assimetria de aferência; não define sozinho a doença responsável.</p>"
+    },
+    {
+      "title": "Use a localização para orientar urgência, não para atrasar encaminhamento",
+      "html": "<p>Correlacione com acuidade, campo, visão de cores, fundo de olho e cronologia. Perda visual de início súbito exige avaliação urgente independentemente de completar todos os testes, e um exame aparentemente normal não descarta causas bilaterais simétricas.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "American Academy of Ophthalmology — localização de lesões na via visual",
+      "url": "https://www.aao.org/eyenet/article/decoding-visual-pathway-lesions"
+    },
+    {
+      "title": "American Academy of Ophthalmology — avaliação das alterações pupilares",
+      "url": "https://www.aao.org/young-ophthalmologists/yo-info/article/yo-need-to-know-facing-pupil-abnormalities-without"
+    }
+  ],
+  "case": {
+    "title": "Perda visual monocular com pupilas simétricas",
+    "presentation": "Pessoa relata piora visual unilateral. Durante a luz alternada, ambas as pupilas contraem menos quando a luz incide no lado sintomático.",
+    "question": "Qual interpretação é mais adequada?",
+    "options": [
+      "O padrão sugere defeito aferente relativo",
+      "Pupilas iguais tornam o achado irrelevante",
+      "O teste confirma uma etiologia específica",
+      "A reação bilateral indica que não há perda visual"
+    ],
+    "answer": 0,
+    "explanation": "Resposta bilateral menor ao iluminar um olho sugere redução assimétrica da aferência que deve ser correlacionada com o quadro.",
+    "reference": {
+      "title": "American Academy of Ophthalmology — localização de lesões na via visual",
+      "url": "https://www.aao.org/eyenet/article/decoding-visual-pathway-lesions"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "defeito-pupilar-aferente-relativo-localizacao:f001",
+      "question": "Defeito aferente relativo requer anisocoria?",
+      "answer": "Não. A assimetria pode aparecer na resposta ao estímulo alternado, apesar de diâmetros basais iguais."
+    },
+    {
+      "id": "defeito-pupilar-aferente-relativo-localizacao:f002",
+      "question": "O achado distingue sozinho neuropatia óptica de doença de retina?",
+      "answer": "Não. Ambas podem afetar o sinal aferente; outros componentes do exame e a cronologia orientam a causa."
+    }
+  ],
+  "questions": [
+    {
+      "id": "defeito-pupilar-aferente-relativo-localizacao:q001",
+      "stem": "Uma pessoa relata perda visual recente no olho esquerdo. As pupilas têm o mesmo diâmetro em repouso. Ao transferir a luz de um olho para outro, o examinador nota constrição menos intensa de ambas as pupilas quando ilumina o olho esquerdo. O diagnóstico etiológico ainda não está firmado.\n\nO que o achado indica?",
+      "options": [
+        "Possível assimetria aferente à esquerda, que deve ser correlacionada à avaliação ocular e à urgência do quadro",
+        "Falha eferente esquerda confirmada porque ambas as pupilas respondem de modo diferente conforme o estímulo",
+        "Ausência de problema porque não existe anisocoria",
+        "Confirmação de uma doença retiniana específica sem outros exames"
+      ],
+      "answer": 0,
+      "explanation": "A resposta bilateral menor quando o estímulo chega por um olho sugere sinal aferente menor desse lado, mesmo com pupilas simétricas em repouso.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Uma pessoa relata perda visual recente no olho esquerdo. As pupilas têm o mesmo diâmetro em repouso. Ao transferir a luz de um olho para outro, o examinador nota constrição menos intensa de ambas as pupilas quando ilumina o olho esquerdo. O diagnóstico etiológico ainda não está firmado.\n\nO que o achado indica?",
+        "options": [
+          "Possível assimetria aferente à esquerda, que deve ser correlacionada à avaliação ocular e à urgência do quadro",
+          "Falha eferente esquerda confirmada porque ambas as pupilas respondem de modo diferente conforme o estímulo",
+          "Ausência de problema porque não existe anisocoria",
+          "Confirmação de uma doença retiniana específica sem outros exames"
+        ],
+        "answer": 0,
+        "why": [
+          "A resposta bilateral menor quando o estímulo chega por um olho sugere sinal aferente menor desse lado, mesmo com pupilas simétricas em repouso.",
+          "Um defeito eferente é avaliado por limitações da resposta da pupila afetada. O padrão dependente do olho iluminado sugere outra localização.",
+          "Tamanho basal igual não determina se cada retina e via óptica enviam estímulos equivalentes à resposta luminosa e não invalida o achado.",
+          "O teste aponta assimetria funcional, mas não define uma etiologia específica e exige interpretação conjunta com exame visual e evolução temporal."
+        ],
+        "key": "Pupilas iguais em repouso não descartam uma via aferente assimétrica.",
+        "ref": "American Academy of Ophthalmology — localização de lesões na via visual",
+        "url": "https://www.aao.org/eyenet/article/decoding-visual-pathway-lesions",
+        "checkedOn": "2026-12-07",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Candidatos excluídos por marca explícita de republicação não autorizada. Síntese temática com anatomia clínica de fontes oficiais e sem crédito de leitura.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-07",
+    "acervoConsultado": false,
+    "externalReview": [
+      {
+        "title": "American Academy of Ophthalmology — localização de lesões na via visual",
+        "url": "https://www.aao.org/eyenet/article/decoding-visual-pathway-lesions",
+        "scope": "Anatomia e interpretação de um defeito da resposta aferente."
+      },
+      {
+        "title": "American Academy of Ophthalmology — avaliação das alterações pupilares",
+        "url": "https://www.aao.org/young-ophthalmologists/yo-info/article/yo-need-to-know-facing-pupil-abnormalities-without",
+        "scope": "Interpretação do teste alternado de luz e distinção entre achados aferentes e eferentes."
+      }
+    ],
+    "sourceCoverage": []
+  }
+}

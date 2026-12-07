@@ -1,0 +1,135 @@
+{
+  "schemaVersion": 1,
+  "id": "ruptura-aquiles-diagnostico-apos-estalo",
+  "legacyIndex": null,
+  "area": "Ortopedia e Traumatologia",
+  "specialty": "Ortopedia",
+  "title": "Ruptura do tendão de Aquiles: quando caminhar não afasta lesão",
+  "subtitle": "Mecanismo, teste de Thompson e encaminhamento",
+  "summary": [
+    [
+      "A história direciona o exame",
+      "Estalo posterior e sensação de golpe na panturrilha durante impulso ou salto chamam atenção. Conseguir alguns passos ou mover o pé não descarta ruptura; avalie força, palpação e função comparando os lados."
+    ],
+    [
+      "Observe a resposta ao teste de compressão da panturrilha",
+      "Flexão plantar ausente ou muito reduzida ao comprimir a panturrilha apoia ruptura em quadro compatível. Dor, edema, lesões parciais ou dificuldade de realização podem limitar interpretação. Reexamine ou peça imagem quando necessário para esclarecer."
+    ],
+    [
+      "Proteja o membro e organize avaliação ortopédica",
+      "Dor, função e risco de lesões associadas orientam cuidados iniciais e encaminhamento. A escolha definitiva entre tratamento cirúrgico e não cirúrgico considera paciente, lesão, recursos de reabilitação e preferência."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "A história direciona o exame",
+      "html": "<p>Estalo posterior e sensação de golpe na panturrilha durante impulso ou salto chamam atenção. Conseguir alguns passos ou mover o pé não descarta ruptura; avalie força, palpação e função comparando os lados.</p>"
+    },
+    {
+      "title": "Observe a resposta ao teste de compressão da panturrilha",
+      "html": "<p>Flexão plantar ausente ou muito reduzida ao comprimir a panturrilha apoia ruptura em quadro compatível. Dor, edema, lesões parciais ou dificuldade de realização podem limitar interpretação. Reexamine ou peça imagem quando necessário para esclarecer.</p>"
+    },
+    {
+      "title": "Proteja o membro e organize avaliação ortopédica",
+      "html": "<p>Dor, função e risco de lesões associadas orientam cuidados iniciais e encaminhamento. A escolha definitiva entre tratamento cirúrgico e não cirúrgico considera paciente, lesão, recursos de reabilitação e preferência.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "American Academy of Orthopaedic Surgeons — ruptura do tendão de Aquiles",
+      "url": "https://www.orthoinfo.org/bodypart/foot-ankle/achilles-tendon-rupture-tear/"
+    },
+    {
+      "title": "American Orthopaedic Foot & Ankle Society — posição sobre ruptura aguda do Aquiles",
+      "url": "https://www.aofas.org/docs/default-source/research-and-policy/position-statements/positionstatement_acuteachillesruptures_nov2024.pdf"
+    }
+  ],
+  "case": {
+    "title": "Estalo ao saltar e flexão plantar reduzida no teste",
+    "presentation": "Pessoa sente estalo atrás do tornozelo e ainda consegue caminhar com dificuldade.",
+    "question": "Como interpretar a capacidade de caminhar?",
+    "options": [
+      "Exclui ruptura total e parcial",
+      "Não exclui ruptura e deve ser integrada a exame e encaminhamento",
+      "Confirma que é apenas dor muscular",
+      "Torna desnecessária comparação com o outro lado"
+    ],
+    "answer": 1,
+    "explanation": "A deambulação possível não descarta ruptura e o teste dirigido ajuda a estratificar suspeita.",
+    "reference": {
+      "title": "American Academy of Orthopaedic Surgeons — ruptura do tendão de Aquiles",
+      "url": "https://www.orthoinfo.org/bodypart/foot-ankle/achilles-tendon-rupture-tear/"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "ruptura-aquiles-diagnostico-apos-estalo:f001",
+      "question": "Um teste inconclusivo encerra suspeita de ruptura?",
+      "answer": "Não. Combine a história e outros achados; ante dúvida relevante pode ser indicada avaliação por imagem."
+    },
+    {
+      "id": "ruptura-aquiles-diagnostico-apos-estalo:f002",
+      "question": "Todo paciente com ruptura exige cirurgia?",
+      "answer": "Não. Decisão definitiva é individual e requer discussão de opções e reabilitação."
+    }
+  ],
+  "questions": [
+    {
+      "id": "ruptura-aquiles-diagnostico-apos-estalo:q001",
+      "stem": "Um adulto sente estalo atrás do tornozelo ao saltar durante esporte. Depois consegue andar com dificuldade, mas perde força para o impulso. Ao comprimir a panturrilha do lado sintomático, há flexão plantar muito menor que no outro lado. A equipe discute se a caminhada torna desnecessária a avaliação do tendão.\n\nQual interpretação é melhor sustentada?",
+      "options": [
+        "Excluir ruptura porque ainda há algum movimento",
+        "Considerar ruptura e organizar proteção e avaliação ortopédica, apesar da caminhada possível",
+        "Confirmar distensão simples porque houve prática de esporte",
+        "Exigir imagem antes de reconhecer qualquer possibilidade de lesão tendínea"
+      ],
+      "answer": 1,
+      "explanation": "Mecanismo, perda funcional e resposta assimétrica ao teste apoiam suspeita suficiente para proteger e encaminhar, reservando imagem quando útil para esclarecer.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Um adulto sente estalo atrás do tornozelo ao saltar durante esporte. Depois consegue andar com dificuldade, mas perde força para o impulso. Ao comprimir a panturrilha do lado sintomático, há flexão plantar muito menor que no outro lado. A equipe discute se a caminhada torna desnecessária a avaliação do tendão.\n\nQual interpretação é melhor sustentada?",
+        "options": [
+          "Excluir ruptura porque ainda há algum movimento",
+          "Considerar ruptura e organizar proteção e avaliação ortopédica, apesar da caminhada possível",
+          "Confirmar distensão simples porque houve prática de esporte",
+          "Exigir imagem antes de reconhecer qualquer possibilidade de lesão tendínea"
+        ],
+        "answer": 1,
+        "why": [
+          "A pessoa pode conservar algum movimento e conseguir caminhar com dificuldade mesmo com lesão relevante, pois outros músculos podem contribuir para flexão plantar.",
+          "Mecanismo, perda funcional e resposta assimétrica ao teste apoiam suspeita suficiente para proteger e encaminhar, reservando imagem quando útil para esclarecer.",
+          "O mecanismo esportivo não separa sozinho distensão de ruptura, e o teste de compressão alterado pesa contra ignorar uma lesão tendínea relevante.",
+          "Em quadro típico, história e exame orientam prioridades antes da imagem. Quando o exame não esclarece, investigação complementar pode auxiliar a decisão."
+        ],
+        "key": "Caminhar não é teste de exclusão de ruptura do Aquiles.",
+        "ref": "American Academy of Orthopaedic Surgeons — ruptura do tendão de Aquiles",
+        "url": "https://www.orthoinfo.org/bodypart/foot-ankle/achilles-tendon-rupture-tear/",
+        "checkedOn": "2026-12-07",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Candidatos excluídos por marca explícita de republicação não autorizada. Síntese com orientação profissional, sem atribuir leitura à pasta.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-07",
+    "acervoConsultado": false,
+    "externalReview": [
+      {
+        "title": "American Academy of Orthopaedic Surgeons — ruptura do tendão de Aquiles",
+        "url": "https://www.orthoinfo.org/bodypart/foot-ankle/achilles-tendon-rupture-tear/",
+        "scope": "Quadro, exame e papel da imagem em avaliação de ruptura."
+      },
+      {
+        "title": "American Orthopaedic Foot & Ankle Society — posição sobre ruptura aguda do Aquiles",
+        "url": "https://www.aofas.org/docs/default-source/research-and-policy/position-statements/positionstatement_acuteachillesruptures_nov2024.pdf",
+        "scope": "Discussão individualizada entre as alternativas de tratamento."
+      }
+    ],
+    "sourceCoverage": []
+  }
+}

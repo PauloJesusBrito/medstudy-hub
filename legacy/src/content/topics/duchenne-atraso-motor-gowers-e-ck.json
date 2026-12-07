@@ -1,0 +1,135 @@
+{
+  "schemaVersion": 1,
+  "id": "duchenne-atraso-motor-gowers-e-ck",
+  "legacyIndex": null,
+  "area": "Pediatria",
+  "specialty": "Neurologia Pediátrica",
+  "title": "Suspeita de Duchenne: do atraso motor à investigação etiológica",
+  "subtitle": "Fraqueza proximal, sinal de Gowers e creatinoquinase",
+  "summary": [
+    [
+      "Diferencie atraso estável de fraqueza que se torna evidente",
+      "Quedas frequentes, dificuldade de subir degraus e uso das mãos sobre as pernas para levantar podem apontar fraqueza proximal. Avalie marcos, regressão, exame neuromuscular e história familiar sem depender de um único achado."
+    ],
+    [
+      "A CK apoia a suspeita sem definir a etiologia",
+      "Creatinoquinase muito elevada em criança com fraqueza proximal ajuda a reconhecer doença muscular. Outras miopatias também elevam CK; confirmação específica requer investigação especializada, normalmente com teste genético apropriado."
+    ],
+    [
+      "Não deixe a confirmação atrasar encaminhamento",
+      "Combine história, funcionalidade e resultados iniciais para encaminhar cedo. Pergunte sobre impacto nas atividades e organize suporte conforme avaliação, sem usar ausência de antecedente familiar como exclusão."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Diferencie atraso estável de fraqueza que se torna evidente",
+      "html": "<p>Quedas frequentes, dificuldade de subir degraus e uso das mãos sobre as pernas para levantar podem apontar fraqueza proximal. Avalie marcos, regressão, exame neuromuscular e história familiar sem depender de um único achado.</p>"
+    },
+    {
+      "title": "A CK apoia a suspeita sem definir a etiologia",
+      "html": "<p>Creatinoquinase muito elevada em criança com fraqueza proximal ajuda a reconhecer doença muscular. Outras miopatias também elevam CK; confirmação específica requer investigação especializada, normalmente com teste genético apropriado.</p>"
+    },
+    {
+      "title": "Não deixe a confirmação atrasar encaminhamento",
+      "html": "<p>Combine história, funcionalidade e resultados iniciais para encaminhar cedo. Pergunte sobre impacto nas atividades e organize suporte conforme avaliação, sem usar ausência de antecedente familiar como exclusão.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "Grupo internacional de considerações de cuidado de Duchenne — diagnóstico e manejo",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5869704/"
+    },
+    {
+      "title": "Centers for Disease Control and Prevention — reconhecimento de atraso motor",
+      "url": "https://www.cdc.gov/muscular-dystrophy/testing/"
+    }
+  ],
+  "case": {
+    "title": "Criança que precisa apoiar as mãos para se levantar",
+    "presentation": "Pré-escolar com quedas frequentes usa mãos nas pernas para erguer o tronco e tem dificuldade de subir escadas.",
+    "question": "Qual é a melhor conduta inicial?",
+    "options": [
+      "Interpretar como comportamento isolado até adolescência",
+      "Investigar fraqueza proximal, considerar CK e encaminhar para avaliação especializada",
+      "Confirmar Duchenne somente pelo movimento ao levantar",
+      "Excluir miopatia se os pais negam casos na família"
+    ],
+    "answer": 1,
+    "explanation": "O padrão sugere fraqueza proximal e requer investigação, mas não confirma uma etiologia por si só.",
+    "reference": {
+      "title": "Grupo internacional de considerações de cuidado de Duchenne — diagnóstico e manejo",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5869704/"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "duchenne-atraso-motor-gowers-e-ck:f001",
+      "question": "Sinal de Gowers é específico de Duchenne?",
+      "answer": "Não. Ele indica uma estratégia compensatória para fraqueza proximal e pode ocorrer por outras causas."
+    },
+    {
+      "id": "duchenne-atraso-motor-gowers-e-ck:f002",
+      "question": "CK elevada confirma Duchenne sozinha?",
+      "answer": "Não. Permite suspeitar de lesão muscular e direciona a investigação, incluindo confirmação genética no contexto apropriado."
+    }
+  ],
+  "questions": [
+    {
+      "id": "duchenne-atraso-motor-gowers-e-ck:q001",
+      "stem": "Um menino de cinco anos tem aumentado o número de quedas e agora usa as mãos sobre as pernas para se levantar do chão. A escola percebe dificuldade crescente em acompanhar as outras crianças nas escadas. O exame sugere fraqueza proximal e a família não conhece outros parentes com sintomas similares.\n\nQual abordagem é mais apropriada?",
+      "options": [
+        "Descartar miopatia pela ausência de história familiar",
+        "Investigar doença muscular, considerar CK e encaminhar para confirmação etiológica",
+        "Concluir Duchenne sem exames adicionais porque o sinal é específico",
+        "Reavaliar apenas depois que perder completamente a capacidade de subir escadas"
+      ],
+      "answer": 1,
+      "explanation": "Fraqueza proximal e perda de desempenho indicam investigar localização muscular e encaminhar cedo para exames apropriados, incluindo confirmação genética se a hipótese se mantiver.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Um menino de cinco anos tem aumentado o número de quedas e agora usa as mãos sobre as pernas para se levantar do chão. A escola percebe dificuldade crescente em acompanhar as outras crianças nas escadas. O exame sugere fraqueza proximal e a família não conhece outros parentes com sintomas similares.\n\nQual abordagem é mais apropriada?",
+        "options": [
+          "Descartar miopatia pela ausência de história familiar",
+          "Investigar doença muscular, considerar CK e encaminhar para confirmação etiológica",
+          "Concluir Duchenne sem exames adicionais porque o sinal é específico",
+          "Reavaliar apenas depois que perder completamente a capacidade de subir escadas"
+        ],
+        "answer": 1,
+        "why": [
+          "História familiar negativa não exclui Duchenne nem outras doenças musculares e não deve prevalecer sobre progressão e exame motor sugestivo nessa criança.",
+          "Fraqueza proximal e perda de desempenho indicam investigar localização muscular e encaminhar cedo para exames apropriados, incluindo confirmação genética se a hipótese se mantiver.",
+          "A manobra ao levantar pode aparecer com outras causas de fraqueza proximal e não comprova por si só a alteração genética responsável.",
+          "Adiar até incapacidade mais grave posterga acesso a investigação e suporte, embora já existam sinais funcionais suficientes para avaliar a criança."
+        ],
+        "key": "Quedas, dificuldade nas escadas e Gowers direcionam para investigação muscular, não para rótulo imediato.",
+        "ref": "Grupo internacional de considerações de cuidado de Duchenne — diagnóstico e manejo",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5869704/",
+        "checkedOn": "2026-12-07",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Candidatos excluídos por marca explícita de republicação não autorizada. Síntese temática de uma hipótese de fraqueza infantil, não uma revisão de todas as doenças do grupo.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-07",
+    "acervoConsultado": false,
+    "externalReview": [
+      {
+        "title": "Grupo internacional de considerações de cuidado de Duchenne — diagnóstico e manejo",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5869704/",
+        "scope": "Sinais iniciais, uso de creatinoquinase e confirmação genética."
+      },
+      {
+        "title": "Centers for Disease Control and Prevention — reconhecimento de atraso motor",
+        "url": "https://www.cdc.gov/muscular-dystrophy/testing/",
+        "scope": "Identificação precoce e importância do encaminhamento diagnóstico."
+      }
+    ],
+    "sourceCoverage": []
+  }
+}

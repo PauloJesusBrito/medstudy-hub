@@ -1,0 +1,135 @@
+{
+  "schemaVersion": 1,
+  "id": "pe-caido-localizacao-fibular-ou-l5",
+  "legacyIndex": null,
+  "area": "Clínica Médica",
+  "specialty": "Neurologia",
+  "title": "Pé caído: onde localizar a fraqueza antes de pedir um exame",
+  "subtitle": "Inversão, eversão e distribuição neurológica",
+  "summary": [
+    [
+      "Pé caído é um sinal, não um diagnóstico",
+      "Identifique fraqueza de dorsiflexão e entenda sua cronologia. Neuropatia fibular, radiculopatia e lesões mais proximais podem se apresentar com dificuldade para levantar a ponta do pé. Fraqueza súbita ou rapidamente progressiva muda a urgência."
+    ],
+    [
+      "Teste músculos que não dependem do mesmo nervo",
+      "Dorsiflexão e eversão fracas com inversão preservada favorecem lesão do nervo fibular em contexto apropriado. Inversão fraca ou outros achados fora do território fibular tornam uma causa proximal mais plausível. Integre sensibilidade, reflexos, dor irradiada e demais músculos."
+    ],
+    [
+      "Encaminhe conforme sinais e risco funcional",
+      "Quedas, deterioração e sinais de lesão central, medular ou de cauda equina mudam a prioridade. Exames eletrodiagnósticos e de imagem podem ajudar quando orientados pela localização, cronologia e hipótese."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Pé caído é um sinal, não um diagnóstico",
+      "html": "<p>Identifique fraqueza de dorsiflexão e entenda sua cronologia. Neuropatia fibular, radiculopatia e lesões mais proximais podem se apresentar com dificuldade para levantar a ponta do pé. Fraqueza súbita ou rapidamente progressiva muda a urgência.</p>"
+    },
+    {
+      "title": "Teste músculos que não dependem do mesmo nervo",
+      "html": "<p>Dorsiflexão e eversão fracas com inversão preservada favorecem lesão do nervo fibular em contexto apropriado. Inversão fraca ou outros achados fora do território fibular tornam uma causa proximal mais plausível. Integre sensibilidade, reflexos, dor irradiada e demais músculos.</p>"
+    },
+    {
+      "title": "Encaminhe conforme sinais e risco funcional",
+      "html": "<p>Quedas, deterioração e sinais de lesão central, medular ou de cauda equina mudam a prioridade. Exames eletrodiagnósticos e de imagem podem ajudar quando orientados pela localização, cronologia e hipótese.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "NICE — reconhecimento e encaminhamento de condições neurológicas",
+      "url": "https://www.nice.org.uk/guidance/ng127/chapter/Recommendations-for-adults-aged-over-16"
+    },
+    {
+      "title": "American Association of Neuromuscular and Electrodiagnostic Medicine — abordagem do pé caído",
+      "url": "https://d2e2pfwbugllxo.cloudfront.net/AANEM/pdf/529f2936-e723-478e-b90c-7bf339463595.pdf#page=76"
+    }
+  ],
+  "case": {
+    "title": "Fraqueza de dorsiflexão após compressão na cabeça da fíbula",
+    "presentation": "Pessoa tem dorsiflexão e eversão reduzidas após compressão externa, mas mantém inversão.",
+    "question": "Qual interpretação é mais adequada?",
+    "options": [
+      "O padrão favorece neuropatia fibular, sem dispensar avaliação completa",
+      "O exame prova lesão central",
+      "Inversão preservada exclui todo diagnóstico diferencial",
+      "Dor é requisito para neuropatia fibular"
+    ],
+    "answer": 0,
+    "explanation": "O padrão reúne músculos do território fibular comprometidos com preservação de um músculo de função próxima inervado por outra via.",
+    "reference": {
+      "title": "NICE — reconhecimento e encaminhamento de condições neurológicas",
+      "url": "https://www.nice.org.uk/guidance/ng127/chapter/Recommendations-for-adults-aged-over-16"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "pe-caido-localizacao-fibular-ou-l5:f001",
+      "question": "Que movimento ajuda a distinguir uma lesão fibular isolada de uma hipótese mais proximal?",
+      "answer": "Inversão do pé, interpretada com outros achados do exame, porque importante parte dela depende do nervo tibial e recebe contribuição de L5."
+    },
+    {
+      "id": "pe-caido-localizacao-fibular-ou-l5:f002",
+      "question": "A eletroneuromiografia substitui o exame clínico?",
+      "answer": "Não. O exame físico orienta a hipótese, a urgência e a seleção da investigação."
+    }
+  ],
+  "questions": [
+    {
+      "id": "pe-caido-localizacao-fibular-ou-l5:q001",
+      "stem": "Uma pessoa apresenta pé caído depois de um período de pressão próxima à cabeça da fíbula. A dorsiflexão do tornozelo e a eversão estão fracas; a inversão permanece forte. Ainda não foi feita avaliação neurológica completa. A equipe discute se deve registrar desde logo radiculopatia L5 ou outra localização.\n\nQual conclusão é melhor sustentada?",
+      "options": [
+        "O padrão favorece neuropatia fibular, mas é preciso completar o exame e avaliar diferenciais conforme evolução",
+        "Inversão preservada confirma radiculopatia L5 e exclui lesão fibular",
+        "Toda dificuldade de dorsiflexão indica uma lesão central",
+        "A ausência de dor intensa permite dispensar exame de força e sensibilidade"
+      ],
+      "answer": 0,
+      "explanation": "A fraqueza concentrada nos músculos supridos pelo fibular, com inversão preservada, apoia essa hipótese sem determinar a causa isoladamente nem afastar outros níveis.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Uma pessoa apresenta pé caído depois de um período de pressão próxima à cabeça da fíbula. A dorsiflexão do tornozelo e a eversão estão fracas; a inversão permanece forte. Ainda não foi feita avaliação neurológica completa. A equipe discute se deve registrar desde logo radiculopatia L5 ou outra localização.\n\nQual conclusão é melhor sustentada?",
+        "options": [
+          "O padrão favorece neuropatia fibular, mas é preciso completar o exame e avaliar diferenciais conforme evolução",
+          "Inversão preservada confirma radiculopatia L5 e exclui lesão fibular",
+          "Toda dificuldade de dorsiflexão indica uma lesão central",
+          "A ausência de dor intensa permite dispensar exame de força e sensibilidade"
+        ],
+        "answer": 0,
+        "why": [
+          "A fraqueza concentrada nos músculos supridos pelo fibular, com inversão preservada, apoia essa hipótese sem determinar a causa isoladamente nem afastar outros níveis.",
+          "Inversão usa musculatura do nervo tibial e pode estar envolvida em lesão de L5, mas sua preservação não confirma radiculopatia isolada.",
+          "Pé caído ocorre por causas periféricas ou centrais e o contexto, distribuição e outros sinais é que orientam o nível da lesão.",
+          "Neuropatias podem ocorrer com pouca dor. O exame de distribuição e a evolução são necessários para diferenciar hipóteses e avaliar o risco funcional."
+        ],
+        "key": "Compare músculos que compartilham uma raiz, mas não o mesmo nervo periférico.",
+        "ref": "NICE — reconhecimento e encaminhamento de condições neurológicas",
+        "url": "https://www.nice.org.uk/guidance/ng127/chapter/Recommendations-for-adults-aged-over-16",
+        "checkedOn": "2026-12-07",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Candidatos excluídos por marca explícita de republicação não autorizada. Síntese temática com referências oficiais, sem crédito de leitura.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-07",
+    "acervoConsultado": false,
+    "externalReview": [
+      {
+        "title": "NICE — reconhecimento e encaminhamento de condições neurológicas",
+        "url": "https://www.nice.org.uk/guidance/ng127/chapter/Recommendations-for-adults-aged-over-16",
+        "scope": "Prioridade de encaminhamento em fraqueza súbita ou progressiva e compressão periférica."
+      },
+      {
+        "title": "American Association of Neuromuscular and Electrodiagnostic Medicine — abordagem do pé caído",
+        "url": "https://d2e2pfwbugllxo.cloudfront.net/AANEM/pdf/529f2936-e723-478e-b90c-7bf339463595.pdf#page=76",
+        "scope": "Comparação anatômica entre músculos supridos pelo nervo fibular e por L5 por outra via."
+      }
+    ],
+    "sourceCoverage": []
+  }
+}
