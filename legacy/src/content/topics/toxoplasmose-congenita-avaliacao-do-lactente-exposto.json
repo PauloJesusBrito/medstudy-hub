@@ -1,0 +1,135 @@
+{
+  "schemaVersion": 1,
+  "id": "toxoplasmose-congenita-avaliacao-do-lactente-exposto",
+  "legacyIndex": null,
+  "area": "Pediatria",
+  "specialty": "Infectologia pediátrica",
+  "title": "Toxoplasmose congênita: como acompanhar o lactente exposto",
+  "subtitle": "Histórico materno, sorologia neonatal e necessidade de avaliação ocular",
+  "summary": [
+    [
+      "Um recém-nascido que parece saudável ainda pode precisar de avaliação",
+      "Revise se a infecção materna foi suspeita ou confirmada, quando ocorreu, quais exames e tratamentos foram feitos e se houve achados fetais. A ausência de alterações visíveis ao nascimento não substitui o plano de investigação e seguimento da criança exposta."
+    ],
+    [
+      "Diferencie anticorpos maternos de evidências da criança",
+      "Uma IgG positiva isolada no recém-nascido pode refletir passagem de anticorpos maternos. O protocolo integra amostras apropriadas, IgM ou IgA quando disponíveis, resultados maternos e evolução de IgG. Testes iniciais não reagentes para alguns marcadores não dispensam seguimento se o cenário clínico ou materno mantém suspeita."
+    ],
+    [
+      "Organize avaliação ocular e seguimento desde o início",
+      "O exame oftalmológico pode identificar alteração mesmo na ausência de queixa. A avaliação especializada decide exames adicionais e tratamento conforme classificação, e a atenção primária ajuda a garantir retornos e resultados documentados. Achados preocupantes aceleram o encaminhamento."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Um recém-nascido que parece saudável ainda pode precisar de avaliação",
+      "html": "<p>Revise se a infecção materna foi suspeita ou confirmada, quando ocorreu, quais exames e tratamentos foram feitos e se houve achados fetais. A ausência de alterações visíveis ao nascimento não substitui o plano de investigação e seguimento da criança exposta.</p>"
+    },
+    {
+      "title": "Diferencie anticorpos maternos de evidências da criança",
+      "html": "<p>Uma IgG positiva isolada no recém-nascido pode refletir passagem de anticorpos maternos. O protocolo integra amostras apropriadas, IgM ou IgA quando disponíveis, resultados maternos e evolução de IgG. Testes iniciais não reagentes para alguns marcadores não dispensam seguimento se o cenário clínico ou materno mantém suspeita.</p>"
+    },
+    {
+      "title": "Organize avaliação ocular e seguimento desde o início",
+      "html": "<p>O exame oftalmológico pode identificar alteração mesmo na ausência de queixa. A avaliação especializada decide exames adicionais e tratamento conforme classificação, e a atenção primária ajuda a garantir retornos e resultados documentados. Achados preocupantes aceleram o encaminhamento.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "Ministério da Saúde — Nota Técnica nº 100/2022 sobre toxoplasmose gestacional e congênita",
+      "url": "https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/notas-tecnicas/2022/nota-tecnica-no-1002022-cgpam-dsmi-saps-ms.pdf/view"
+    },
+    {
+      "title": "Ministério da Saúde — diagnóstico de toxoplasmose",
+      "url": "https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/t/toxoplasmose/diagnostico"
+    }
+  ],
+  "case": {
+    "title": "IgG isolada em recém-nascido exposto",
+    "presentation": "Recém-nascido tem exame físico normal, história materna de infecção suspeita e IgG reagente isolada.",
+    "question": "Como interpretar o achado?",
+    "options": [
+      "Confirmar automaticamente infecção congênita",
+      "Interpretar no contexto materno e seguir investigação e acompanhamento conforme protocolo",
+      "Dar alta definitiva pela aparência saudável",
+      "Descartar necessidade de avaliar os olhos"
+    ],
+    "answer": 1,
+    "explanation": "A IgG isolada pode ser materna; história, testes seriados e avaliação da criança precisam ser integrados.",
+    "reference": {
+      "title": "Ministério da Saúde — Nota Técnica nº 100/2022 sobre toxoplasmose gestacional e congênita",
+      "url": "https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/notas-tecnicas/2022/nota-tecnica-no-1002022-cgpam-dsmi-saps-ms.pdf/view"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "toxoplasmose-congenita-avaliacao-do-lactente-exposto:f001",
+      "question": "IgG neonatal reagente isolada confirma toxoplasmose congênita?",
+      "answer": "Não. Pode representar anticorpo materno e exige interpretação conforme história e trajetória dos resultados."
+    },
+    {
+      "id": "toxoplasmose-congenita-avaliacao-do-lactente-exposto:f002",
+      "question": "A avaliação ocular depende de queixa visual da criança?",
+      "answer": "Não. Pode haver alterações em criança que não apresenta sinais externos óbvios."
+    }
+  ],
+  "questions": [
+    {
+      "id": "toxoplasmose-congenita-avaliacao-do-lactente-exposto:q001",
+      "stem": "Um recém-nascido de mãe com suspeita de infecção recente por toxoplasmose na gestação está clinicamente bem. A sorologia inicial mostra IgG reagente e IgM não reagente. Ainda faltam a revisão dos resultados maternos, avaliação oftalmológica e plano de seguimento. A família pergunta se o exame físico normal já permite encerrar a investigação.\n\nQual é a orientação mais adequada?",
+      "options": [
+        "Encerrar porque IgM não reagente e ausência de sinais excluem sempre a infecção",
+        "Interpretar sorologia em conjunto, organizar avaliação ocular e seguir o fluxo de acompanhamento da exposição",
+        "Confirmar infecção apenas pela IgG isolada e ignorar histórico materno",
+        "Adiar toda investigação até aparecer um sintoma visual"
+      ],
+      "answer": 1,
+      "explanation": "O protocolo integra história, sorologia apropriada e seguimento, inclusive avaliação ocular, permitindo decidir próximos passos sem antecipar desfecho com um único resultado.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Um recém-nascido de mãe com suspeita de infecção recente por toxoplasmose na gestação está clinicamente bem. A sorologia inicial mostra IgG reagente e IgM não reagente. Ainda faltam a revisão dos resultados maternos, avaliação oftalmológica e plano de seguimento. A família pergunta se o exame físico normal já permite encerrar a investigação.\n\nQual é a orientação mais adequada?",
+        "options": [
+          "Encerrar porque IgM não reagente e ausência de sinais excluem sempre a infecção",
+          "Interpretar sorologia em conjunto, organizar avaliação ocular e seguir o fluxo de acompanhamento da exposição",
+          "Confirmar infecção apenas pela IgG isolada e ignorar histórico materno",
+          "Adiar toda investigação até aparecer um sintoma visual"
+        ],
+        "answer": 1,
+        "why": [
+          "Um teste isolado negativo e o aspecto saudável não resolvem a hipótese quando a história materna ainda sugere exposição relevante ou infecção recente.",
+          "O protocolo integra história, sorologia apropriada e seguimento, inclusive avaliação ocular, permitindo decidir próximos passos sem antecipar desfecho com um único resultado.",
+          "IgG pode representar transferência de anticorpos maternos e não é diagnóstico definitivo isolado, especialmente sem evolução sorológica ou dados maternos completos.",
+          "A avaliação clínica deve preceder possíveis sintomas. Alterações oculares podem não ser percebidas pela família e merecem investigação conforme indicação do protocolo."
+        ],
+        "key": "O contexto da exposição e o seguimento importam mais que conclusões apoiadas em uma só dosagem.",
+        "ref": "Ministério da Saúde — Nota Técnica nº 100/2022 sobre toxoplasmose gestacional e congênita",
+        "url": "https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/notas-tecnicas/2022/nota-tecnica-no-1002022-cgpam-dsmi-saps-ms.pdf/view",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Os slides e o resumo verificados exibiram marcas explícitas de republicação não autorizada e não foram usados. A síntese usa protocolo brasileiro.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": false,
+    "externalReview": [
+      {
+        "title": "Ministério da Saúde — Nota Técnica nº 100/2022 sobre toxoplasmose gestacional e congênita",
+        "url": "https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/notas-tecnicas/2022/nota-tecnica-no-1002022-cgpam-dsmi-saps-ms.pdf/view",
+        "scope": "Fluxo de avaliação da criança exposta, testes e exames complementares no contexto brasileiro."
+      },
+      {
+        "title": "Ministério da Saúde — diagnóstico de toxoplasmose",
+        "url": "https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/t/toxoplasmose/diagnostico",
+        "scope": "Orientação de avaliação clínica e processamento das evidências sorológicas."
+      }
+    ],
+    "sourceCoverage": []
+  }
+}

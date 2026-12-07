@@ -1,0 +1,147 @@
+{
+  "schemaVersion": 1,
+  "id": "citomegalovirus-congenito-janela-diagnostica-audicao",
+  "legacyIndex": null,
+  "area": "Pediatria",
+  "specialty": "Neonatologia",
+  "title": "Citomegalovírus congênito: janela diagnóstica e avaliação auditiva",
+  "subtitle": "Por que o tempo de coleta e o seguimento da audição mudam o cuidado",
+  "summary": [
+    [
+      "Uma triagem auditiva alterada não confirma a causa",
+      "Uma criança que não passou na triagem auditiva precisa de avaliação. CMV congênito é uma hipótese em contextos indicados; alguns bebês não têm outras alterações ao nascimento. O resultado de audição não determina sozinho a presença de infecção."
+    ],
+    [
+      "A indicação de investigação deve considerar a janela do recém-nascido",
+      "Para diferenciar infecção congênita de infecção adquirida mais tarde, a confirmação clínica usa amostra obtida nas primeiras três semanas de vida. As equipes seguem o protocolo validado local; um resultado inicial positivo em saliva é usualmente confirmado em urina. A avaliação não deve ficar parada à espera de uma repetição auditiva se isso fizer perder a janela de teste indicada."
+    ],
+    [
+      "Planeje seguimento independente de um resultado auditivo inicial tranquilizador",
+      "Em crianças com CMV congênito confirmado, perda auditiva pode surgir ou evoluir depois. Coordene seguimento audiológico e avaliação clínica conforme a equipe de referência; tratamento especializado não é automático para todo resultado positivo e depende da apresentação."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Uma triagem auditiva alterada não confirma a causa",
+      "html": "<p>Uma criança que não passou na triagem auditiva precisa de avaliação. CMV congênito é uma hipótese em contextos indicados; alguns bebês não têm outras alterações ao nascimento. O resultado de audição não determina sozinho a presença de infecção.</p>"
+    },
+    {
+      "title": "A indicação de investigação deve considerar a janela do recém-nascido",
+      "html": "<p>Para diferenciar infecção congênita de infecção adquirida mais tarde, a confirmação clínica usa amostra obtida nas primeiras três semanas de vida. As equipes seguem o protocolo validado local; um resultado inicial positivo em saliva é usualmente confirmado em urina. A avaliação não deve ficar parada à espera de uma repetição auditiva se isso fizer perder a janela de teste indicada.</p>"
+    },
+    {
+      "title": "Planeje seguimento independente de um resultado auditivo inicial tranquilizador",
+      "html": "<p>Em crianças com CMV congênito confirmado, perda auditiva pode surgir ou evoluir depois. Coordene seguimento audiológico e avaliação clínica conforme a equipe de referência; tratamento especializado não é automático para todo resultado positivo e depende da apresentação.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "CDC — panorama clínico do citomegalovírus congênito",
+      "url": "https://www.cdc.gov/cytomegalovirus/hcp/clinical-overview/"
+    },
+    {
+      "title": "AAP — relatório clínico sobre cuidado do lactente com citomegalovírus congênito",
+      "url": "https://publications.aap.org/pediatrics/article/158/4/e2026078595/209466/Care-of-the-Infant-With-Congenital-Cytomegalovirus"
+    },
+    {
+      "title": "Nota de estudo — TORCH",
+      "url": "https://drive.google.com/file/d/14H2kyU_FCM7EKwQ9DQHenRP_ncgXu43e/view"
+    }
+  ],
+  "case": {
+    "title": "Falha da triagem auditiva antes da terceira semana",
+    "presentation": "Recém-nascido com 12 dias não passou na triagem auditiva e a equipe considera investigar CMV congênito.",
+    "question": "Qual é a decisão correta sobre o tempo?",
+    "options": [
+      "Aguardar meses para documentar se a infecção foi congênita",
+      "Organizar avaliação em tempo oportuno para não perder a janela diagnóstica neonatal",
+      "Confirmar o diagnóstico só pela triagem auditiva",
+      "Dispensar acompanhamento se o bebê parecer bem"
+    ],
+    "answer": 1,
+    "explanation": "A janela nas primeiras três semanas é importante para atribuir uma infecção ao período congênito.",
+    "reference": {
+      "title": "CDC — panorama clínico do citomegalovírus congênito",
+      "url": "https://www.cdc.gov/cytomegalovirus/hcp/clinical-overview/"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "citomegalovirus-congenito-janela-diagnostica-audicao:f001",
+      "question": "Triagem auditiva alterada diagnostica CMV congênito?",
+      "answer": "Não. É um possível sinal de alerta que exige avaliação etiológica conforme o contexto."
+    },
+    {
+      "id": "citomegalovirus-congenito-janela-diagnostica-audicao:f002",
+      "question": "Resultado auditivo inicial normal exclui perda auditiva tardia no CMV congênito confirmado?",
+      "answer": "Não. Acompanhamento planejado é necessário conforme orientação da equipe."
+    }
+  ],
+  "questions": [
+    {
+      "id": "citomegalovirus-congenito-janela-diagnostica-audicao:q001",
+      "stem": "Um recém-nascido de 14 dias tem alteração na triagem auditiva e exame clínico sem outras anormalidades identificadas. A equipe que o acompanha considera investigar CMV congênito, mas a consulta de audiologia está marcada para semanas depois. A família pergunta se pode esperar a repetição da triagem antes de esclarecer a hipótese.\n\nQual é a melhor orientação?",
+      "options": [
+        "Aguardar meses porque o tempo não interfere em identificar origem congênita",
+        "Articular a avaliação diagnóstica indicada dentro da janela neonatal, sem abandonar o seguimento auditivo",
+        "Confirmar CMV pela falha auditiva e dispensar avaliação adicional",
+        "Descartar CMV porque não há outras alterações ao exame"
+      ],
+      "answer": 1,
+      "explanation": "Quando há indicação clínica, a confirmação precoce e o seguimento auditivo abordam questões diferentes; não é necessário perder a janela aguardando a consulta posterior.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Um recém-nascido de 14 dias tem alteração na triagem auditiva e exame clínico sem outras anormalidades identificadas. A equipe que o acompanha considera investigar CMV congênito, mas a consulta de audiologia está marcada para semanas depois. A família pergunta se pode esperar a repetição da triagem antes de esclarecer a hipótese.\n\nQual é a melhor orientação?",
+        "options": [
+          "Aguardar meses porque o tempo não interfere em identificar origem congênita",
+          "Articular a avaliação diagnóstica indicada dentro da janela neonatal, sem abandonar o seguimento auditivo",
+          "Confirmar CMV pela falha auditiva e dispensar avaliação adicional",
+          "Descartar CMV porque não há outras alterações ao exame"
+        ],
+        "answer": 1,
+        "why": [
+          "Após a janela neonatal, uma infecção identificada pode ter sido adquirida mais tarde, dificultando confirmar retrospectivamente que era congênita pelo teste comum.",
+          "Quando há indicação clínica, a confirmação precoce e o seguimento auditivo abordam questões diferentes; não é necessário perder a janela aguardando a consulta posterior.",
+          "A triagem auditiva identifica possibilidade de déficit que precisa ser esclarecido, mas não estabelece a etiologia nem substitui investigação específica.",
+          "Algumas crianças com CMV congênito têm poucas manifestações no início, e a ausência de outras alterações não exclui a hipótese quando indicada."
+        ],
+        "key": "Organize avaliação precoce e seguimento auditivo em paralelo.",
+        "ref": "CDC — panorama clínico do citomegalovírus congênito",
+        "url": "https://www.cdc.gov/cytomegalovirus/hcp/clinical-overview/",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese própria com leitura textual dirigida do acervo e confronto com referências oficiais. Nenhum enunciado ou imagem do acervo foi importado.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "CDC — panorama clínico do citomegalovírus congênito",
+        "url": "https://www.cdc.gov/cytomegalovirus/hcp/clinical-overview/",
+        "scope": "Suspeita clínica, confirmação precoce nos primeiros 21 dias e seguimento auditivo."
+      },
+      {
+        "title": "AAP — relatório clínico sobre cuidado do lactente com citomegalovírus congênito",
+        "url": "https://publications.aap.org/pediatrics/article/158/4/e2026078595/209466/Care-of-the-Infant-With-Congenital-Cytomegalovirus",
+        "scope": "Avaliação diagnóstica inicial, importância da janela neonatal e acompanhamento."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Nota de estudo — TORCH",
+        "url": "https://drive.google.com/file/d/14H2kyU_FCM7EKwQ9DQHenRP_ncgXu43e/view",
+        "scope": "Leitura dirigida para identificar CMV entre os diagnósticos congênitos abordados no material; nota avulsa, sem endosso de afirmações sobre transmissão, e sem usar seus dados para tomar conduta. O fluxo de avaliação vem do CDC e da AAP. Arquivo no grupo “com~apple~CloudDocs” da coleção “Nefrologia - Extensivo 9”; não equivale à leitura integral da pasta.",
+        "driveFileId": "14H2kyU_FCM7EKwQ9DQHenRP_ncgXu43e",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}

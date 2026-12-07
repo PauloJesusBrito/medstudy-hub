@@ -1,0 +1,135 @@
+{
+  "schemaVersion": 1,
+  "id": "ferimento-labial-borda-do-vermelhao-avaliacao",
+  "legacyIndex": null,
+  "area": "Urgência e Emergência",
+  "specialty": "Trauma ambulatorial",
+  "title": "Ferimento labial na borda do vermelhão: o que avaliar antes do fechamento",
+  "subtitle": "Reconhecer lesões que pedem reparo cuidadoso ou equipe especializada",
+  "summary": [
+    [
+      "Avalie todo o ferimento e lesões associadas",
+      "Documente o ponto em que a pele encontra o vermelhão, profundidade, sangramento e perda de tecido. Examine dentes, gengiva e cavidade oral, e considere corpo estranho, mordedura e outras lesões. Priorize via aérea e hemostasia se houver comprometimento."
+    ],
+    [
+      "Quando a borda é cruzada, o alinhamento importa",
+      "Pequeno desalinhamento pode deixar deformidade visível. Reparos complexos, feridas transfixantes, perda de substância ou impossibilidade de examinar e alinhar adequadamente indicam consulta à equipe capacitada. Não reduza a decisão ao tamanho externo da ferida."
+    ],
+    [
+      "Planeje analgesia, cuidado local e seguimento",
+      "Verifique necessidade de profilaxias conforme tipo de lesão e vacinação, e oriente retorno por sinais de infecção ou de cicatrização anormal. O foco aqui é reconhecer e encaminhar, não executar técnica de sutura sem treinamento."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Avalie todo o ferimento e lesões associadas",
+      "html": "<p>Documente o ponto em que a pele encontra o vermelhão, profundidade, sangramento e perda de tecido. Examine dentes, gengiva e cavidade oral, e considere corpo estranho, mordedura e outras lesões. Priorize via aérea e hemostasia se houver comprometimento.</p>"
+    },
+    {
+      "title": "Quando a borda é cruzada, o alinhamento importa",
+      "html": "<p>Pequeno desalinhamento pode deixar deformidade visível. Reparos complexos, feridas transfixantes, perda de substância ou impossibilidade de examinar e alinhar adequadamente indicam consulta à equipe capacitada. Não reduza a decisão ao tamanho externo da ferida.</p>"
+    },
+    {
+      "title": "Planeje analgesia, cuidado local e seguimento",
+      "html": "<p>Verifique necessidade de profilaxias conforme tipo de lesão e vacinação, e oriente retorno por sinais de infecção ou de cicatrização anormal. O foco aqui é reconhecer e encaminhar, não executar técnica de sutura sem treinamento.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "Royal Children's Hospital Melbourne — diretriz de lacerações",
+      "url": "https://www.rch.org.au/clinicalguide/guideline_index/Lacerations/"
+    },
+    {
+      "title": "Perth Children's Hospital — diretriz de lacerações",
+      "url": "https://pch.health.wa.gov.au/For-health-professionals/Emergency-Department-Guidelines/Lacerations"
+    }
+  ],
+  "case": {
+    "title": "Laceração aparentemente pequena cruza a borda labial",
+    "presentation": "Criança tem corte curto que interrompe a transição entre pele e vermelhão. Está estável e a lesão não foi explorada.",
+    "question": "Qual ponto deve orientar a decisão?",
+    "options": [
+      "Tamanho curto garante reparo simples em qualquer ambiente",
+      "Valorizar o alinhamento e examinar profundidade e lesões associadas antes de definir reparo ou referência",
+      "Ignorar lesões dentárias por ser ferimento de lábio",
+      "Encaminhar só se voltar a sangrar"
+    ],
+    "answer": 1,
+    "explanation": "Uma lesão pequena pode ter impacto estético e estar associada a ferimento profundo ou dentário.",
+    "reference": {
+      "title": "Royal Children's Hospital Melbourne — diretriz de lacerações",
+      "url": "https://www.rch.org.au/clinicalguide/guideline_index/Lacerations/"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "ferimento-labial-borda-do-vermelhao-avaliacao:f001",
+      "question": "Uma laceração curta pode exigir atenção especial?",
+      "answer": "Sim, se cruza a borda do vermelhão, é profunda ou está associada a outras lesões."
+    },
+    {
+      "id": "ferimento-labial-borda-do-vermelhao-avaliacao:f002",
+      "question": "Por que examinar dentes e boca?",
+      "answer": "Para procurar lesões associadas, ferimento transfixante ou fragmento que pode ficar no tecido."
+    }
+  ],
+  "questions": [
+    {
+      "id": "ferimento-labial-borda-do-vermelhao-avaliacao:q001",
+      "stem": "Uma criança de oito anos chega após uma queda, com corte pequeno no lábio superior que cruza a borda do vermelhão. O sangramento está controlado, porém a profundidade é incerta e a cavidade oral ainda não foi examinada. A equipe discute se é suficiente fechar rapidamente porque a lesão parece curta.\n\nQual avaliação é mais apropriada antes da decisão de reparo?",
+      "options": [
+        "Examinar profundidade e lesões associadas e garantir avaliação capaz de alinhar a borda adequadamente",
+        "Classificar como superficial pelo comprimento e ignorar a transição da pele para o lábio",
+        "Não examinar dentes porque o sangramento principal é do lábio",
+        "Aguardar apenas aparecimento de infecção para decidir se precisa avaliação especializada"
+      ],
+      "answer": 0,
+      "explanation": "A borda do vermelhão exige alinhamento preciso, e avaliar profundidade e estruturas próximas ajuda a decidir a segurança do reparo ou encaminhamento.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Uma criança de oito anos chega após uma queda, com corte pequeno no lábio superior que cruza a borda do vermelhão. O sangramento está controlado, porém a profundidade é incerta e a cavidade oral ainda não foi examinada. A equipe discute se é suficiente fechar rapidamente porque a lesão parece curta.\n\nQual avaliação é mais apropriada antes da decisão de reparo?",
+        "options": [
+          "Examinar profundidade e lesões associadas e garantir avaliação capaz de alinhar a borda adequadamente",
+          "Classificar como superficial pelo comprimento e ignorar a transição da pele para o lábio",
+          "Não examinar dentes porque o sangramento principal é do lábio",
+          "Aguardar apenas aparecimento de infecção para decidir se precisa avaliação especializada"
+        ],
+        "answer": 0,
+        "why": [
+          "A borda do vermelhão exige alinhamento preciso, e avaliar profundidade e estruturas próximas ajuda a decidir a segurança do reparo ou encaminhamento.",
+          "O comprimento externo não demonstra profundidade e não reduz a importância da transição anatômica, cuja alteração pode ficar aparente na cicatriz.",
+          "Trauma no lábio pode vir acompanhado de lesão dentária, ferida transfixante ou fragmento; exame da boca ajuda a não perder esses achados.",
+          "Avaliação e eventual referência devem responder à extensão e complexidade desde o início, não apenas depois de aparecer sinal de complicação."
+        ],
+        "key": "Uma ferida curta pode ser importante se interromper uma borda anatômica visível.",
+        "ref": "Royal Children's Hospital Melbourne — diretriz de lacerações",
+        "url": "https://www.rch.org.au/clinicalguide/guideline_index/Lacerations/",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "O único slide no inventário tem marca de republicação não autorizada e foi excluído. O capítulo se baseia nas diretrizes clínicas oficiais.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": false,
+    "externalReview": [
+      {
+        "title": "Royal Children's Hospital Melbourne — diretriz de lacerações",
+        "url": "https://www.rch.org.au/clinicalguide/guideline_index/Lacerations/",
+        "scope": "Avaliação de lacerações pediátricas, necessidade de alinhamento da borda labial e critérios de encaminhamento."
+      },
+      {
+        "title": "Perth Children's Hospital — diretriz de lacerações",
+        "url": "https://pch.health.wa.gov.au/For-health-professionals/Emergency-Department-Guidelines/Lacerations",
+        "scope": "Avaliação da profundidade, lesões associadas e planejamento de reparo."
+      }
+    ],
+    "sourceCoverage": []
+  }
+}
