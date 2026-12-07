@@ -1,0 +1,126 @@
+{
+  "schemaVersion": 1,
+  "id": "datacao-primeiro-trimestre-nao-redatar-biometria-tardia",
+  "legacyIndex": null,
+  "area": "Ginecologia e Obstetrícia",
+  "specialty": "Obstetrícia",
+  "title": "Datação obstétrica: por que não redatar pela biometria tardia",
+  "subtitle": "Preservar a melhor estimativa e investigar crescimento quando necessário",
+  "summary": [
+    [
+      "Estabeleça e registre uma única melhor estimativa",
+      "A ultrassonografia do primeiro trimestre é o método mais preciso para estabelecer ou confirmar idade gestacional. Integre data menstrual quando confiável, data e qualidade do exame e situações especiais, como reprodução assistida, conforme protocolo."
+    ],
+    [
+      "Biometria tardia mede tamanho além de refletir idade",
+      "Com datação inicial bem documentada, um feto que mede menor depois pode ter variação constitucional, erro de medida ou restrição de crescimento. Trocar a idade pelo exame tardio pode mascarar o problema. Avalie percentis e tendência pela melhor estimativa original."
+    ],
+    [
+      "Quando não há exame inicial, documente a incerteza",
+      "ACOG considera subótima a datação sem ultrassom que confirme ou revise a estimativa antes de 22 semanas. Nesses casos, a equipe integra as melhores evidências disponíveis e registra a justificativa, sem aplicar a confiança de uma datação precoce."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Estabeleça e registre uma única melhor estimativa",
+      "html": "<p>A ultrassonografia do primeiro trimestre é o método mais preciso para estabelecer ou confirmar idade gestacional. Integre data menstrual quando confiável, data e qualidade do exame e situações especiais, como reprodução assistida, conforme protocolo.</p>"
+    },
+    {
+      "title": "Biometria tardia mede tamanho além de refletir idade",
+      "html": "<p>Com datação inicial bem documentada, um feto que mede menor depois pode ter variação constitucional, erro de medida ou restrição de crescimento. Trocar a idade pelo exame tardio pode mascarar o problema. Avalie percentis e tendência pela melhor estimativa original.</p>"
+    },
+    {
+      "title": "Quando não há exame inicial, documente a incerteza",
+      "html": "<p>ACOG considera subótima a datação sem ultrassom que confirme ou revise a estimativa antes de 22 semanas. Nesses casos, a equipe integra as melhores evidências disponíveis e registra a justificativa, sem aplicar a confiança de uma datação precoce.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "ACOG, AIUM e SMFM — métodos para estimar a data provável do parto",
+      "url": "https://doi.org/10.1097/AOG.0000000000002046"
+    }
+  ],
+  "case": {
+    "title": "Biometria pequena depois de datação bem registrada",
+    "presentation": "Gestante com ultrassom do primeiro trimestre adequado apresenta biometria tardia menor que a esperada.",
+    "question": "Qual decisão é mais apropriada?",
+    "options": [
+      "Redatar automaticamente pela menor medida",
+      "Preservar a data inicial e verificar crescimento e causas da discrepância conforme quadro",
+      "Ignorar a diferença em todo caso",
+      "Calcular média das idades de todos os laudos"
+    ],
+    "answer": 1,
+    "explanation": "O exame tardio avalia tamanho e não deve apagar uma estimativa precoce confiável.",
+    "reference": {
+      "title": "ACOG, AIUM e SMFM — métodos para estimar a data provável do parto",
+      "url": "https://doi.org/10.1097/AOG.0000000000002046"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "datacao-primeiro-trimestre-nao-redatar-biometria-tardia:f001",
+      "question": "Qual exame costuma datar a gestação com maior precisão?",
+      "answer": "Ultrassonografia do primeiro trimestre com medida apropriada, interpretada no contexto clínico."
+    },
+    {
+      "id": "datacao-primeiro-trimestre-nao-redatar-biometria-tardia:f002",
+      "question": "Toda discrepância tardia justifica mudar a data provável do parto?",
+      "answer": "Não. Com boa datação inicial, alterações significativas de tamanho devem ser avaliadas como possíveis alterações de crescimento."
+    }
+  ],
+  "questions": [
+    {
+      "id": "datacao-primeiro-trimestre-nao-redatar-biometria-tardia:q001",
+      "stem": "Uma gestante teve data provável do parto registrada a partir de ultrassom adequado no primeiro trimestre. No terceiro trimestre, a biometria sugere tamanho compatível com uma idade menor que a estabelecida. A equipe discute se seria melhor trocar a data antiga pela idade indicada automaticamente no laudo.\n\nQual conduta preserva a interpretação clínica?",
+      "options": [
+        "Redatar pelo laudo mais recente porque a medida fetal tardia é sempre mais precisa",
+        "Manter a melhor datação inicial e avaliar discrepância como questão de crescimento quando indicado",
+        "Usar média aritmética das idades para facilitar a agenda do pré-natal",
+        "Ignorar qualquer diferença porque o exame precoce foi adequado"
+      ],
+      "answer": 1,
+      "explanation": "A datação precoce bem documentada deve ser preservada, permitindo interpretar percentis e tendências de crescimento e investigar restrição quando houver indicação clínica.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Uma gestante teve data provável do parto registrada a partir de ultrassom adequado no primeiro trimestre. No terceiro trimestre, a biometria sugere tamanho compatível com uma idade menor que a estabelecida. A equipe discute se seria melhor trocar a data antiga pela idade indicada automaticamente no laudo.\n\nQual conduta preserva a interpretação clínica?",
+        "options": [
+          "Redatar pelo laudo mais recente porque a medida fetal tardia é sempre mais precisa",
+          "Manter a melhor datação inicial e avaliar discrepância como questão de crescimento quando indicado",
+          "Usar média aritmética das idades para facilitar a agenda do pré-natal",
+          "Ignorar qualquer diferença porque o exame precoce foi adequado"
+        ],
+        "answer": 1,
+        "why": [
+          "No terceiro trimestre, a variabilidade de tamanho é maior e a medida tardia não é automaticamente uma estimativa de idade mais precisa.",
+          "A datação precoce bem documentada deve ser preservada, permitindo interpretar percentis e tendências de crescimento e investigar restrição quando houver indicação clínica.",
+          "A média de métodos com confiabilidade diferente não tem justificativa e pode introduzir erro que afete decisões sobre prematuridade ou crescimento.",
+          "Preservar a data não significa desprezar biometria. Discrepância significativa pode revelar um problema clínico relevante que precisa ser avaliado e acompanhado."
+        ],
+        "key": "Use o exame precoce para datar e o tardio para avaliar tamanho e crescimento.",
+        "ref": "ACOG, AIUM e SMFM — métodos para estimar a data provável do parto",
+        "url": "https://doi.org/10.1097/AOG.0000000000002046",
+        "checkedOn": "2026-12-07",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Os candidatos examinados foram excluídos por marca explícita de republicação não autorizada. Síntese temática com diretriz oficial, sem crédito de leitura.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-07",
+    "acervoConsultado": false,
+    "externalReview": [
+      {
+        "title": "ACOG, AIUM e SMFM — métodos para estimar a data provável do parto",
+        "url": "https://doi.org/10.1097/AOG.0000000000002046",
+        "scope": "Acurácia da ultrassonografia inicial, revisão seletiva da data e critérios de datação subótima."
+      }
+    ],
+    "sourceCoverage": []
+  }
+}
