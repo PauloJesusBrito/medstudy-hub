@@ -1,5 +1,5 @@
-Warning: truncated output (original token count: 46788)
-Total output lines: 908
+Warning: truncated output (original token count: 47267)
+Total output lines: 920
 
 # Incorporação do conteúdo do Drive
 
@@ -372,20 +372,7 @@ A edição passa a 235 capítulos. As leituras abaixo são dirigidas, não abran
 
 | Área | Capítulo | Fonte do Drive | Escopo da leitura |
 |---|---|---|---|
-| Ginecologia e Obstetrícia | `primeira-consulta-pre-natal-na-aps` | [Estratégia MED — Assistência ao Pré-Natal, livro digital](https://drive.google.com/file/d/1Rp_H0kbZkmzSXLK60PzxodOfD41M9Sg8/view) | Leitura dirigida à primeira consulta, exames iniciais e estratificação …6788 tokens truncated…à leitura integral da pasta. |
-| Cirurgia | `doenca-hemorroidaria-sangramento-retal` | Sem leitura textual: Cirurgia - Extensivo / 27. Proctologia | O candidato de slides não foi usado; capítulo apoiado na diretriz da sociedade, sem atribuição de nova leitura. |
-| Clínica Médica | `vertigem-posicional-paroxistica-benigna-reconhecimento` | Sem leitura textual: Otorrinolaringologia e Cirurgia de Cabeça e Pescoço — lacuna de vertigem posicional | Não foi identificado grupo textual dedicado na coleção; nenhuma leitura atribuída. |
-
-## Lote de pediatria, reumatologia, endocrinologia e pneumologia: cinco capítulos
-
-A edição passa a 290 capítulos. As leituras abaixo são dirigidas, não abrangem as questões, ilustrações ou o conjunto completo de arquivos dos grupos. Condutas ou gabaritos dos capítulos já revisados não foram alterados.
-
-| Área | Capítulo | Fonte do Drive | Escopo da leitura |
-|---|---|---|---|
-| Pediatria | `doenca-de-kawasaki-suspeita-e-encaminhamento` | Sem leitura textual: Pediatria - Extensivo / 28. Doença de Kawasaki | O grupo contém somente mídia sem equivalente textual verificado; a síntese usa diretrizes públicas e não atribui leitura ao grupo. |
-| Pediatria | `artrite-idiopatica-juvenil-suspeita-e-uveite` | Sem leitura textual: Pediatria - Extensivo / 47. Artrite Idiopática Juvenil (AIJ) | As cópias de slides e flashcards localizadas não foram utilizadas. A síntese é baseada no PCDT e na diretriz oftalmológica. |
-| Pediatria | `pressao-arterial-na-infancia-e-adolescencia` | Sem leitura textual: Pediatria - Extensivo / 29. Hipertensão Arterial na Criança e Adolescente | Não foram utilizadas as cópias de flashcards e slides localizadas; a síntese segue a diretriz brasileira. |
-| Clínica Médica | `poliuria-hipotonica-e-vasopressina` | [Livro Estratégico — Distúrbios do Sódio](https://drive.google.com/file/d/1viNxveXsTxwMSjMnl-tOviesw1TPE5Lr/view) | Leitura dirigida da comparação entre deficiência e resistência à vasopressina; testes e terminologia cotejados com as referências externas. Arquivo no grupo “7 Distúrbios do Sódio - Disnatremias” da coleção “Nefrologia - Extensivo 9”; não equivale à leitura integral da pasta. |
+| Ginecologia e Obstetrícia | `primeira-consulta-pre-natal-na-aps` | [Estratégia MED — Assistência ao Pré-Natal, livro digital](https://drive.google.com/file/d/1Rp_H0kbZkmzSXLK60PzxodOfD41M9Sg8/view) | Leitura dirigida à primeira consulta, exames iniciais e estratificação …7267 tokens truncated…jMnl-tOviesw1TPE5Lr/view) | Leitura dirigida da comparação entre deficiência e resistência à vasopressina; testes e terminologia cotejados com as referências externas. Arquivo no grupo “7 Distúrbios do Sódio - Disnatremias” da coleção “Nefrologia - Extensivo 9”; não equivale à leitura integral da pasta. |
 | Clínica Médica | `linfangioleiomiomatose-suspeita-clinica` | [Livro Estratégico — Miscelânea (Pneumologia)](https://drive.google.com/file/d/1UJMsP2iXp0sLgQnvieC6A2C65y7a7FaO/view) | Leitura dirigida da seção 3.5.4.2: manifestações pulmonares, tomografia e associações. O livro já foi registrado em outros recortes. Arquivo no grupo “7 Miscelânea” da coleção “Pneumologia 🫁”; não equivale à leitura integral da pasta. |
 
 ## Lote de hepatologia, ortopedia, dermatologia e alergia pediátrica: cinco capítulos
@@ -783,3 +770,15 @@ A edição passa a 455 capítulos. As leituras abaixo são dirigidas, não abran
 | Clínica Médica | `estrongiloidiase-avaliar-antes-imunossupressao` | Sem leitura textual: Infectologia - Extensivo / 12. Parasitoses | Os candidatos examinados foram excluídos por marca explícita de republicação não autorizada. Síntese temática com referência oficial e sem crédito de leitura. |
 | Clínica Médica | `cateter-vesical-revisao-diaria-prevencao-infeccao` | Sem leitura textual: Infectologia - Extensivo / 15. Infecções Relacionadas à Assistência em Saúde - IRAS | Os candidatos examinados foram excluídos por marca explícita de republicação não autorizada. Síntese temática com protocolo oficial e sem crédito de leitura. |
 | Clínica Médica | `antibiotico-empirico-revisao-estruturada` | Sem leitura textual: Infectologia - Extensivo / 8. Antibióticos | Os candidatos examinados foram excluídos por marca explícita de republicação não autorizada. Síntese temática com diretriz oficial e sem crédito de leitura. |
+
+## Lote de semiologia, ortopedia e anestesiologia: cinco capítulos
+
+A edição passa a 460 capítulos. As leituras abaixo são dirigidas, não abrangem as questões, ilustrações ou o conjunto completo de arquivos dos grupos. Condutas ou gabaritos dos capítulos já revisados não foram alterados.
+
+| Área | Capítulo | Fonte do Drive | Escopo da leitura |
+|---|---|---|---|
+| Clínica Médica | `pe-caido-localizacao-fibular-ou-l5` | Sem leitura textual: Neurologia-Extensivo / 2. Anatomia Fisiologia e Semiologia Neurológica | Candidatos excluídos por marca explícita de republicação não autorizada. Síntese temática com referências oficiais, sem crédito de leitura. |
+| Clínica Médica | `defeito-pupilar-aferente-relativo-localizacao` | Sem leitura textual: Oftalmologia - Extensivo / 1. Anatomia e Fisiologia do Aparelho Visual | Candidatos excluídos por marca explícita de republicação não autorizada. Síntese temática com anatomia clínica de fontes oficiais e sem crédito de leitura. |
+| Pediatria | `duchenne-atraso-motor-gowers-e-ck` | Sem leitura textual: Ortopedia - Extensivo / 16. Doenças Neuromusculares | Candidatos excluídos por marca explícita de republicação não autorizada. Síntese temática de uma hipótese de fraqueza infantil, não uma revisão de todas as doenças do grupo. |
+| Ortopedia e Traumatologia | `ruptura-aquiles-diagnostico-apos-estalo` | Sem leitura textual: Ortopedia - Extensivo / 17. Doenças de Partes Moles | Candidatos excluídos por marca explícita de republicação não autorizada. Síntese com orientação profissional, sem atribuir leitura à pasta. |
+| Cirurgia | `jejum-pre-anestesico-liquidos-claros-risco` | Sem leitura textual: Cirurgia - Extensivo / 33. Princípios de Anestesiologia | Candidatos excluídos por marca explícita de republicação não autorizada. Síntese temática de jejum em adultos, sem crédito de leitura. |

@@ -1,0 +1,126 @@
+{
+  "schemaVersion": 1,
+  "id": "jejum-pre-anestesico-liquidos-claros-risco",
+  "legacyIndex": null,
+  "area": "Cirurgia",
+  "specialty": "Anestesiologia",
+  "title": "Jejum pré-anestésico: líquidos claros não seguem a mesma regra dos sólidos",
+  "subtitle": "Procedimento eletivo, fatores de risco e confirmação com anestesia",
+  "summary": [
+    [
+      "Considere o que foi ingerido e em que horário",
+      "Líquidos claros e alimentos sólidos têm orientações diferentes. No cenário de adulto saudável em procedimento eletivo, a atualização da ASA admite líquidos claros com carboidrato até duas horas antes, nas condições descritas. Confirme a orientação específica do serviço."
+    ],
+    [
+      "Identifique quando a regra não se aplica automaticamente",
+      "Obstrução gastrointestinal, distúrbios do esvaziamento, gestação ou urgência podem mudar o risco de aspiração. Reveja sintomas, medicamentos e condições clínicas e comunique ao anestesiologista. Uma categoria alimentar não substitui a avaliação individual."
+    ],
+    [
+      "Se houve ingestão não prevista, relate em vez de improvisar",
+      "Quantidade, tipo, horário e urgência do procedimento ajudam a equipe a decidir com segurança. Não oriente omitir informação nem alterar jejum de forma independente com base apenas no material de estudo."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Considere o que foi ingerido e em que horário",
+      "html": "<p>Líquidos claros e alimentos sólidos têm orientações diferentes. No cenário de adulto saudável em procedimento eletivo, a atualização da ASA admite líquidos claros com carboidrato até duas horas antes, nas condições descritas. Confirme a orientação específica do serviço.</p>"
+    },
+    {
+      "title": "Identifique quando a regra não se aplica automaticamente",
+      "html": "<p>Obstrução gastrointestinal, distúrbios do esvaziamento, gestação ou urgência podem mudar o risco de aspiração. Reveja sintomas, medicamentos e condições clínicas e comunique ao anestesiologista. Uma categoria alimentar não substitui a avaliação individual.</p>"
+    },
+    {
+      "title": "Se houve ingestão não prevista, relate em vez de improvisar",
+      "html": "<p>Quantidade, tipo, horário e urgência do procedimento ajudam a equipe a decidir com segurança. Não oriente omitir informação nem alterar jejum de forma independente com base apenas no material de estudo.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "American Society of Anesthesiologists — atualização modular sobre jejum pré-operatório",
+      "url": "https://doi.org/10.1097/ALN.0000000000004381"
+    }
+  ],
+  "case": {
+    "title": "Dúvida sobre ingestão antes de procedimento eletivo",
+    "presentation": "Adulto em programação eletiva relata ingestão recente, sem saber se a bebida conta como líquido claro.",
+    "question": "Qual conduta de comunicação é melhor?",
+    "options": [
+      "Confirmar com anestesia o tipo e horário de ingestão, além de fatores de risco",
+      "Igualar todo líquido a sólido sem verificar",
+      "Omitir a informação para evitar atraso",
+      "Presumir regra idêntica se houver obstrução"
+    ],
+    "answer": 0,
+    "explanation": "A decisão requer tipo, horário, cenário e avaliação do risco de aspiração.",
+    "reference": {
+      "title": "American Society of Anesthesiologists — atualização modular sobre jejum pré-operatório",
+      "url": "https://doi.org/10.1097/ALN.0000000000004381"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "jejum-pre-anestesico-liquidos-claros-risco:f001",
+      "question": "A orientação de adulto saudável eletivo vale em qualquer urgência?",
+      "answer": "Não. Urgências e fatores de aspiração exigem avaliação e conduta próprias."
+    },
+    {
+      "id": "jejum-pre-anestesico-liquidos-claros-risco:f002",
+      "question": "Pode-se aplicar um horário de líquido claro a uma bebida com leite?",
+      "answer": "Não. A composição é parte da classificação; confirme o que conta como líquido claro com a equipe."
+    }
+  ],
+  "questions": [
+    {
+      "id": "jejum-pre-anestesico-liquidos-claros-risco:q001",
+      "stem": "Um adulto saudável em preparação para cirurgia eletiva pergunta se todas as bebidas precisam ser suspensas pelo mesmo intervalo que alimentos sólidos. Outro paciente da lista, com suspeita de esvaziamento gástrico prejudicado, pergunta se deve seguir exatamente a mesma instrução. A equipe precisa explicar como são definidas as orientações de jejum.\n\nQual resposta é apropriada?",
+      "options": [
+        "Diferenciar classes de ingestão e explicar que risco de aspiração e protocolo de anestesia mudam a orientação individual",
+        "Usar um intervalo único para líquidos e sólidos em todos os cenários",
+        "Aplicar recomendação de adulto saudável à suspeita de esvaziamento alterado sem reavaliar",
+        "Decidir apenas pelo horário marcado, sem saber o que foi ingerido"
+      ],
+      "answer": 0,
+      "explanation": "As recomendações de líquidos claros não equivalem às de sólidos, e situações com risco de aspiração aumentado precisam de avaliação e orientação próprias.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Um adulto saudável em preparação para cirurgia eletiva pergunta se todas as bebidas precisam ser suspensas pelo mesmo intervalo que alimentos sólidos. Outro paciente da lista, com suspeita de esvaziamento gástrico prejudicado, pergunta se deve seguir exatamente a mesma instrução. A equipe precisa explicar como são definidas as orientações de jejum.\n\nQual resposta é apropriada?",
+        "options": [
+          "Diferenciar classes de ingestão e explicar que risco de aspiração e protocolo de anestesia mudam a orientação individual",
+          "Usar um intervalo único para líquidos e sólidos em todos os cenários",
+          "Aplicar recomendação de adulto saudável à suspeita de esvaziamento alterado sem reavaliar",
+          "Decidir apenas pelo horário marcado, sem saber o que foi ingerido"
+        ],
+        "answer": 0,
+        "why": [
+          "As recomendações de líquidos claros não equivalem às de sólidos, e situações com risco de aspiração aumentado precisam de avaliação e orientação próprias.",
+          "A regra única ignora diferenças de ingestão e pode prolongar jejum desnecessariamente ou deixar de reconhecer risco em situações que exigem cuidado adicional.",
+          "Pacientes com esvaziamento possivelmente prejudicado não correspondem automaticamente ao grupo eletivo saudável. A equipe deve considerar risco e decidir de modo individualizado.",
+          "Tipo, quantidade e tempo de ingestão ajudam a estimar risco, em conjunto com condições clínicas e o procedimento, e não podem ser omitidos."
+        ],
+        "key": "Jejum seguro depende do tipo de ingestão e do risco, não de uma regra universal.",
+        "ref": "American Society of Anesthesiologists — atualização modular sobre jejum pré-operatório",
+        "url": "https://doi.org/10.1097/ALN.0000000000004381",
+        "checkedOn": "2026-12-07",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Candidatos excluídos por marca explícita de republicação não autorizada. Síntese temática de jejum em adultos, sem crédito de leitura.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-07",
+    "acervoConsultado": false,
+    "externalReview": [
+      {
+        "title": "American Society of Anesthesiologists — atualização modular sobre jejum pré-operatório",
+        "url": "https://doi.org/10.1097/ALN.0000000000004381",
+        "scope": "Recomendações em pacientes selecionados e identificação das condições fora do escopo de baixo risco."
+      }
+    ],
+    "sourceCoverage": []
+  }
+}
