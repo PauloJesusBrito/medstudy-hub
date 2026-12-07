@@ -1,0 +1,126 @@
+{
+  "schemaVersion": 1,
+  "id": "mastalgia-focal-e-ciclica-quando-investigar",
+  "legacyIndex": null,
+  "area": "Ginecologia e Obstetrícia",
+  "specialty": "Mastologia",
+  "title": "Mastalgia: quando a dor focal muda a avaliação",
+  "subtitle": "Dor cíclica ou difusa, exame clínico e escolha de imagem conforme idade",
+  "summary": [
+    [
+      "Reconstitua local, ciclo e outras queixas",
+      "Descreva o ponto de dor, duração, relação com menstruação e atividade, e procure nódulo, secreção, sinais de inflamação ou alterações cutâneas. Examine também fontes extramamárias como parede torácica. Achados associados podem mudar o fluxo diagnóstico."
+    ],
+    [
+      "Dor difusa ou cíclica isolada não exige uma bateria de imagens",
+      "Sem achados suspeitos, dor não focal, difusa ou cíclica geralmente não exige imagem diagnóstica adicional por si só. Mantenha o rastreamento quando aplicável, como decisão distinta da investigação da queixa atual."
+    ],
+    [
+      "Dor focal não cíclica persistente merece avaliação direcionada",
+      "Considere imagem diagnóstica conforme idade e avaliação clínica. Uma pessoa com nódulo, retração cutânea, secreção suspeita ou outro achado segue o protocolo daquele achado. Oriente reavaliação se a dor mudar ou persistir sem explicação."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Reconstitua local, ciclo e outras queixas",
+      "html": "<p>Descreva o ponto de dor, duração, relação com menstruação e atividade, e procure nódulo, secreção, sinais de inflamação ou alterações cutâneas. Examine também fontes extramamárias como parede torácica. Achados associados podem mudar o fluxo diagnóstico.</p>"
+    },
+    {
+      "title": "Dor difusa ou cíclica isolada não exige uma bateria de imagens",
+      "html": "<p>Sem achados suspeitos, dor não focal, difusa ou cíclica geralmente não exige imagem diagnóstica adicional por si só. Mantenha o rastreamento quando aplicável, como decisão distinta da investigação da queixa atual.</p>"
+    },
+    {
+      "title": "Dor focal não cíclica persistente merece avaliação direcionada",
+      "html": "<p>Considere imagem diagnóstica conforme idade e avaliação clínica. Uma pessoa com nódulo, retração cutânea, secreção suspeita ou outro achado segue o protocolo daquele achado. Oriente reavaliação se a dor mudar ou persistir sem explicação.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "ACR — critérios de imagem para dor mamária",
+      "url": "https://acsearch.acr.org/docs/3091546/Narrative/"
+    }
+  ],
+  "case": {
+    "title": "Dor localizada em um ponto sem relação com ciclo",
+    "presentation": "Pessoa de 46 anos tem dor persistente em um ponto da mama, não relacionada ao ciclo, sem nódulo palpável.",
+    "question": "Qual plano é mais apropriado?",
+    "options": [
+      "Classificar automaticamente como câncer",
+      "Avaliar clinicamente e considerar imagem diagnóstica de acordo com a idade",
+      "Usar só o rastreamento futuro, sem avaliar a queixa",
+      "Solicitar ressonância para toda mastalgia"
+    ],
+    "answer": 1,
+    "explanation": "Dor focal não cíclica tem uma investigação diferente da mastalgia cíclica difusa, e a modalidade depende do contexto.",
+    "reference": {
+      "title": "ACR — critérios de imagem para dor mamária",
+      "url": "https://acsearch.acr.org/docs/3091546/Narrative/"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "mastalgia-focal-e-ciclica-quando-investigar:f001",
+      "question": "Dor cíclica difusa isolada exige imagem diagnóstica de rotina?",
+      "answer": "Não, quando o exame é tranquilizador e não há outro sinal suspeito; o rastreamento aplicável é decisão separada."
+    },
+    {
+      "id": "mastalgia-focal-e-ciclica-quando-investigar:f002",
+      "question": "O que muda a investigação de uma pessoa com mastalgia?",
+      "answer": "Localização focal, persistência, ausência de relação com o ciclo e achados associados, além da idade."
+    }
+  ],
+  "questions": [
+    {
+      "id": "mastalgia-focal-e-ciclica-quando-investigar:q001",
+      "stem": "Uma mulher de 46 anos apresenta dor localizada num único ponto da mama esquerda, sem relação com o ciclo e persistente há semanas. O exame não encontra nódulo, retração ou secreção. O último exame de rastreamento foi feito há mais de um ano. Ela pergunta se basta esperar o próximo rastreamento.\n\nQual plano é mais apropriado?",
+      "options": [
+        "Avaliar a dor focal de forma direcionada e considerar imagem diagnóstica adequada à idade",
+        "Adiar avaliação até o próximo rastreamento de rotina independentemente da evolução",
+        "Confirmar câncer apenas pela localização da dor",
+        "Pedir ressonância como primeiro exame para toda dor mamária"
+      ],
+      "answer": 0,
+      "explanation": "Dor focal persistente e não cíclica merece avaliação própria, e a seleção de imagem deve considerar idade, exame e outros fatores clínicos.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Uma mulher de 46 anos apresenta dor localizada num único ponto da mama esquerda, sem relação com o ciclo e persistente há semanas. O exame não encontra nódulo, retração ou secreção. O último exame de rastreamento foi feito há mais de um ano. Ela pergunta se basta esperar o próximo rastreamento.\n\nQual plano é mais apropriado?",
+        "options": [
+          "Avaliar a dor focal de forma direcionada e considerar imagem diagnóstica adequada à idade",
+          "Adiar avaliação até o próximo rastreamento de rotina independentemente da evolução",
+          "Confirmar câncer apenas pela localização da dor",
+          "Pedir ressonância como primeiro exame para toda dor mamária"
+        ],
+        "answer": 0,
+        "why": [
+          "Dor focal persistente e não cíclica merece avaliação própria, e a seleção de imagem deve considerar idade, exame e outros fatores clínicos.",
+          "Rastreamento é voltado a pessoas assintomáticas e não substitui a investigação adequada de uma queixa focal persistente no contexto descrito.",
+          "Dor focal não é sinônimo de câncer; o objetivo da avaliação é identificar causa e verificar se existe algum achado preocupante.",
+          "Ressonância não é exame inicial universal na mastalgia; o método deve ser escolhido conforme apresentação, idade e diretriz de imagem utilizada."
+        ],
+        "key": "Separe investigação de uma queixa localizada do rastreamento de rotina.",
+        "ref": "ACR — critérios de imagem para dor mamária",
+        "url": "https://acsearch.acr.org/docs/3091546/Narrative/",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "O resumo verificado tem marcas explícitas de republicação não autorizada e não foi utilizado. Síntese própria a partir do ACR.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": false,
+    "externalReview": [
+      {
+        "title": "ACR — critérios de imagem para dor mamária",
+        "url": "https://acsearch.acr.org/docs/3091546/Narrative/",
+        "scope": "Diferença entre dor clinicamente pouco suspeita e dor focal não cíclica; seleção de imagem pela idade."
+      }
+    ],
+    "sourceCoverage": []
+  }
+}
