@@ -1,0 +1,197 @@
+[
+  {
+    "exam": "unicamp",
+    "year": 2023,
+    "label": "Unicamp 2023 · acesso direto, manhã · Tipo W",
+    "scope": "Questões 1 a 5 da prova da manhã. Não representa a prova inteira ou a prova da tarde.",
+    "source": "https://www.comvest.unicamp.br/residenciamedica2023/provas/tADW.pdf",
+    "groups": [
+      [
+        "Delirium",
+        [
+          1
+        ]
+      ],
+      [
+        "Hipotensão ortostática",
+        [
+          2
+        ]
+      ],
+      [
+        "Infecção vertebral",
+        [
+          3
+        ]
+      ],
+      [
+        "Síndromes vestibulares",
+        [
+          4
+        ]
+      ],
+      [
+        "Risco cardiovascular",
+        [
+          5
+        ]
+      ]
+    ]
+  },
+  {
+    "exam": "unicamp",
+    "year": 2024,
+    "label": "Unicamp 2024 · acesso direto, manhã",
+    "scope": "Questões 1 a 5 da prova da manhã. Não representa a prova inteira ou a prova da tarde.",
+    "source": "https://www.comvest.unicamp.br/residenciamedica2024/provas/dAD1.pdf",
+    "groups": [
+      [
+        "Pneumonia comunitária",
+        [
+          1
+        ]
+      ],
+      [
+        "Risco cardiovascular e hipertrigliceridemia",
+        [
+          2
+        ]
+      ],
+      [
+        "Mordedura animal e prevenção de infecção",
+        [
+          3
+        ]
+      ],
+      [
+        "Profilaxia pós-exposição à raiva",
+        [
+          4
+        ]
+      ],
+      [
+        "Artrite psoriática",
+        [
+          5
+        ]
+      ]
+    ]
+  },
+  {
+    "exam": "unicamp",
+    "year": 2025,
+    "label": "Unicamp 2025 · acesso direto, manhã",
+    "scope": "Questões 1 a 5 da prova da manhã. Não representa a prova inteira ou a prova da tarde.",
+    "source": "https://www.comvest.unicamp.br/residenciamedica2025/provas/dAD1.pdf",
+    "groups": [
+      [
+        "Tosse pós-infecciosa",
+        [
+          1
+        ]
+      ],
+      [
+        "Tontura e revisão de medicamentos",
+        [
+          2
+        ]
+      ],
+      [
+        "Ultrassonografia pulmonar à beira do leito",
+        [
+          3
+        ]
+      ],
+      [
+        "Cirrose e hepatite B crônica",
+        [
+          4
+        ]
+      ],
+      [
+        "Demência com corpos de Lewy",
+        [
+          5
+        ]
+      ]
+    ]
+  },
+  {
+    "exam": "unicamp",
+    "year": 2026,
+    "label": "Unicamp 2026 · acesso direto, manhã",
+    "scope": "Questões 1 a 5 da prova da manhã. Não representa a prova inteira ou a prova da tarde.",
+    "source": "https://www.comvest.unicamp.br/residenciamedica2026/provas/dAD1.pdf",
+    "groups": [
+      [
+        "Herpes-zóster",
+        [
+          1
+        ]
+      ],
+      [
+        "Osteoartrite e imagem",
+        [
+          2
+        ]
+      ],
+      [
+        "Síndrome coronariana aguda",
+        [
+          3
+        ]
+      ],
+      [
+        "Doença de Wilson",
+        [
+          4
+        ]
+      ],
+      [
+        "Sorologia da hepatite B",
+        [
+          5
+        ]
+      ]
+    ]
+  },
+  {
+    "exam": "unicamp",
+    "year": 2027,
+    "label": "Unicamp 2027 · acesso direto, manhã",
+    "scope": "Questões 1 a 5 da prova da manhã. Não representa a prova inteira ou a prova da tarde.",
+    "source": "https://www.comvest.unicamp.br/residenciamedica/provas/dAD1.pdf",
+    "groups": [
+      [
+        "AIT e prevenção cardioembólica",
+        [
+          1
+        ]
+      ],
+      [
+        "Neoplasia de nasofaringe",
+        [
+          2
+        ]
+      ],
+      [
+        "Ventilação mecânica",
+        [
+          3
+        ]
+      ],
+      [
+        "Compressão medular",
+        [
+          4
+        ]
+      ],
+      [
+        "Endocardite infecciosa",
+        [
+          5
+        ]
+      ]
+    ]
+  }
+]

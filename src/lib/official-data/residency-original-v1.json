@@ -2056,5 +2056,170 @@
         "url": "https://fundmed.org.br/website/wp-content/uploads/2026/08/HCPA-MEDICA-ACESSO-DIRETO.pdf"
       }
     ]
+  },
+  {
+    "id": "res-unicamp-delirium-hipoativo",
+    "area": "Clínica Médica",
+    "theme": "Reconhecimento de delirium hipoativo",
+    "stem": "Uma pessoa idosa, independente e comunicativa antes da internação, passa a ficar quieta, responde devagar e perde o fio de perguntas simples. O padrão começou ontem e oscila durante o dia. Qual a melhor próxima conduta?",
+    "options": [
+      "Considerar provável delirium hipoativo, aplicar instrumento validado e investigar fatores precipitantes.",
+      "Excluir delirium porque não há agitação.",
+      "Diagnosticar demência e adiar a avaliação para depois da alta.",
+      "Prescrever sedativo para restaurar o ritmo de sono antes de avaliar."
+    ],
+    "answer": 0,
+    "explanations": [
+      "Mudança aguda e flutuante da atenção, mesmo sem agitação, merece avaliação de delirium e busca das causas.",
+      "O delirium hipoativo pode se manifestar por retraimento, lentificação e pouca mobilidade.",
+      "O início abrupto e a flutuação não são explicados por um diagnóstico novo de demência.",
+      "Sedação não substitui a avaliação e pode mascarar alterações do nível de alerta."
+    ],
+    "evidence": {
+      "title": "NICE · Delirium: prevention, diagnosis and management",
+      "url": "https://www.nice.org.uk/guidance/cg103/chapter/Recommendations",
+      "year": 2023,
+      "section": "Recomendações 1.3.1–1.3.2 e 1.6.1"
+    },
+    "origins": [
+      {
+        "exam": "unicamp",
+        "year": 2023,
+        "question": 1,
+        "url": "https://www.comvest.unicamp.br/residenciamedica2023/provas/tADW.pdf"
+      }
+    ]
+  },
+  {
+    "id": "res-unicamp-artrite-psoriasica-dactilite",
+    "area": "Clínica Médica",
+    "theme": "Dactilite na artrite psoriática",
+    "stem": "Uma paciente com psoríase em placas refere edema doloroso de todo o segundo dedo do pé, que passou a parecer um “dedo em salsicha”. Qual é o nome desse achado, que sustenta a investigação de artrite psoriática?",
+    "options": [
+      "Entesite do tendão de Aquiles.",
+      "Dactilite.",
+      "Monoartrite isolada da interfalangiana distal.",
+      "Nódulo de Heberden."
+    ],
+    "answer": 1,
+    "explanations": [
+      "Entesite é inflamação da inserção de tendão ou ligamento, não descreve o edema difuso de um dedo.",
+      "Dactilite descreve o edema difuso de um dedo e é uma manifestação reconhecida da artrite psoriática.",
+      "Uma monoartrite isolada compromete uma articulação; aqui o achado se estende por todo o dedo.",
+      "O nódulo de Heberden é um aumento ósseo localizado na interfalangiana distal e não explica o edema difuso."
+    ],
+    "evidence": {
+      "title": "ACR/NPF · Guideline for Treatment of Psoriatic Arthritis",
+      "url": "https://doi.org/10.1002/art.40726",
+      "year": 2018,
+      "section": "Definição de atividade e manifestações clínicas"
+    },
+    "origins": [
+      {
+        "exam": "unicamp",
+        "year": 2024,
+        "question": 5,
+        "url": "https://www.comvest.unicamp.br/residenciamedica2024/provas/dAD1.pdf"
+      }
+    ]
+  },
+  {
+    "id": "res-unicamp-lewy-criterio-sono",
+    "area": "Clínica Médica",
+    "theme": "Transtorno comportamental do sono REM na demência com corpos de Lewy",
+    "stem": "Um homem de 70 anos com declínio cognitivo progressivo tem avaliação para suspeita de demência com corpos de Lewy. Qual achado adicional é uma característica clínica central no consenso do consórcio?",
+    "options": [
+      "Hipoacusia progressiva.",
+      "Amnésia isolada sem flutuação do alerta.",
+      "Agitação exclusivamente ao despertar de anestesia.",
+      "Representar sonhos com gritos e movimentos durante o sono, compatível com transtorno comportamental do sono REM."
+    ],
+    "answer": 3,
+    "explanations": [
+      "Hipoacusia não integra as características clínicas centrais.",
+      "Amnésia isolada não é característica clínica central nesse consenso.",
+      "Agitação pós-anestésica isolada não é o padrão de flutuação espontânea esperado.",
+      "O transtorno comportamental do sono REM é uma característica clínica central e pode preceder as alterações cognitivas."
+    ],
+    "evidence": {
+      "title": "DLB Consortium · Fourth consensus report",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5496518/",
+      "year": 2017,
+      "section": "Critérios diagnósticos: características clínicas centrais"
+    },
+    "origins": [
+      {
+        "exam": "unicamp",
+        "year": 2025,
+        "question": 5,
+        "url": "https://www.comvest.unicamp.br/residenciamedica2025/provas/dAD1.pdf"
+      }
+    ]
+  },
+  {
+    "id": "res-unicamp-trigeminal-rm",
+    "area": "Clínica Médica",
+    "theme": "Investigação da neuralgia do trigêmeo",
+    "stem": "Uma paciente apresenta episódios estereotipados de dor em choque, de poucos segundos, disparados ao escovar os dentes. O exame neurológico é normal e a hipótese clínica é neuralgia do trigêmeo. Qual investigação ajuda a excluir causas secundárias?",
+    "options": [
+      "Não realizar imagem se o exame neurológico estiver normal.",
+      "Usar radiografia panorâmica como único exame, mesmo sem suspeita odontológica.",
+      "Solicitar ressonância magnética com sequências de alta resolução que avaliem o trajeto do trigêmeo.",
+      "Solicitar eletroencefalograma de rotina."
+    ],
+    "answer": 2,
+    "explanations": [
+      "Um quadro típico e exame normal não excluem todas as causas secundárias.",
+      "Radiografia panorâmica não avalia adequadamente o trajeto intracraniano do trigêmeo.",
+      "A diretriz recomenda ressonância no estudo, inclusive porque as características clínicas não excluem causas secundárias com segurança.",
+      "O eletroencefalograma não é exame de rotina para excluir essas causas."
+    ],
+    "evidence": {
+      "title": "European Academy of Neurology · Guideline on trigeminal neuralgia",
+      "url": "https://doi.org/10.1111/ene.13950",
+      "year": 2019,
+      "section": "Investigação: ressonância para avaliar causas secundárias"
+    },
+    "origins": [
+      {
+        "exam": "unicamp",
+        "year": 2026,
+        "question": 7,
+        "url": "https://www.comvest.unicamp.br/residenciamedica2026/provas/dAD1.pdf"
+      }
+    ]
+  },
+  {
+    "id": "res-unicamp-dpoc-pos-bd",
+    "area": "Clínica Médica",
+    "theme": "Interpretação da espirometria na suspeita de DPOC",
+    "stem": "Um trabalhador com exposição tabágica e dispneia crônica tem VEF1/CVF de 0,64 antes do broncodilatador e 0,77 depois, em manobras de boa qualidade. Pelo critério diagnóstico do GOLD, o que se conclui?",
+    "options": [
+      "A espirometria confirma DPOC pelo valor pré-broncodilatador.",
+      "Esse exame não confirma obstrução persistente; a relação pós-broncodilatador não ficou abaixo de 0,70.",
+      "O diagnóstico está confirmado desde que o VEF1 em litros tenha aumentado.",
+      "A relação VEF1/CVF é usada apenas para decidir se há indicação de oxigenoterapia."
+    ],
+    "answer": 1,
+    "explanations": [
+      "O diagnóstico espirométrico de DPOC requer obstrução após broncodilatador no contexto clínico apropriado.",
+      "A relação de 0,77 depois do broncodilatador não atende ao critério de obstrução persistente do GOLD nesse exame.",
+      "O aumento absoluto do VEF1, sozinho, não confirma DPOC.",
+      "A relação VEF1/CVF mede obstrução ao fluxo aéreo; não define indicação de oxigênio."
+    ],
+    "evidence": {
+      "title": "GOLD · Global Strategy for Prevention, Diagnosis and Management of COPD",
+      "url": "https://goldcopd.org/wp-content/uploads/2026/11/GOLD-Report-2027-FINAL-v1.1-20Nov2026_WMV.pdf",
+      "year": 2027,
+      "section": "Capítulo 2: papel da espirometria pós-broncodilatador"
+    },
+    "origins": [
+      {
+        "exam": "unicamp",
+        "year": 2027,
+        "question": 7,
+        "url": "https://www.comvest.unicamp.br/residenciamedica/provas/dAD1.pdf"
+      }
+    ]
   }
 ]

@@ -242,3 +242,13 @@ test('HCPA oferece ingresso 2027 e acervo regular separado da AMRIGS',async({pag
  await expect(page.getByRole('link',{name:'HCPA 2022 — Acesso direto regular',exact:true})).toBeVisible();
  await expect(page.locator('ul.file-list')).not.toContainText('AMRIGS');
 });
+
+test('Unicamp de 2027 mostra os dois espelhos abertos sem prometer correção automática',async({page})=>{
+ await page.goto('/residencia?uf=SP&ano=2027&selecao=unicamp');
+ await expect(page.getByRole('heading',{name:'Modelo: Unicamp / FCM — Campinas'})).toBeVisible();
+ await expect(page.getByRole('link',{name:'Conferir respostas de 2027, manhã'})).toHaveAttribute('href',/resp_ad1.pdf$/);
+ await expect(page.getByRole('link',{name:'Conferir respostas de 2027, tarde'})).toHaveAttribute('href',/resp_ad2.pdf$/);
+ await page.getByRole('link',{name:'Corrigir os cadernos de múltipla escolha de 2022 e 2023'}).click();
+ await expect(page.getByRole('link',{name:/Unicamp 2023 — Acesso direto/})).toBeVisible();
+ await expect(page.getByRole('link',{name:/Unicamp 2027 — Acesso direto/})).toHaveCount(0);
+});

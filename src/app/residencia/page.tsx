@@ -1,5 +1,6 @@
 import { resmedCe20242Annex, resmedCe20242Participant, amrigsAnnex, amrigsParticipants, ampCoremes, ampParticipants, susSp2024Annex, susSp2024Participants, sesGo2022Annex, sesGo2022Participants } from '@/lib/residency-participants';
-import { compareHcpaOpening, compareHmtjSurgery, compareAmpSurgery, compareSesGoOpening, compareSusSpClinical, compareSusPeClinical, compareUepaOpening, residencySamples, historicalNotes } from '@/lib/residency-analysis';
+import unicampOpen from '@/lib/official-data/unicamp-2022-2027-respostas-abertas.json';
+import { compareUnicampShortOpening, compareHcpaOpening, compareHmtjSurgery, compareAmpSurgery, compareSesGoOpening, compareSusSpClinical, compareSusPeClinical, compareUepaOpening, residencySamples, historicalNotes } from '@/lib/residency-analysis';
 import { residencyArchive, archiveLabels } from '@/lib/residency-archive';
 import { normalize } from '@/lib/areas';
 import { exams, examsFor, regions } from '@/lib/residency';
@@ -23,6 +24,7 @@ export default async function ResidencyPage({searchParams}:{searchParams:Params}
   const susspComparison = selected?.id==='sus-sp' && !year ? compareSusSpClinical() : null;
   const suspeComparison = selected?.id==='sus-pe' && !year ? compareSusPeClinical() : null;
   const uepaComparison = selected?.id==='uepa' && !year ? compareUepaOpening() : null;
+  const unicampComparison = selected?.id==='unicamp' && !year ? compareUnicampShortOpening() : null;
   const hcpaComparison = selected?.id==='hcpa' && !year ? compareHcpaOpening() : null;
   const hmtjComparison = selected?.id==='hmtj' && !year ? compareHmtjSurgery() : null;
   const ampComparison = selected?.id==='amp' && !year ? compareAmpSurgery() : null;
@@ -60,7 +62,7 @@ export default async function ResidencyPage({searchParams}:{searchParams:Params}
       <h2>Modelo: {selected.name}</h2><p>{selected.format}</p><p>{selected.coverage}</p>
       <p><a href={selected.source} target="_blank" rel="noopener noreferrer">Fonte oficial da edição</a>{selected.papers && <> · <a href={selected.papers} target="_blank" rel="noopener noreferrer">Publicações de provas e gabaritos</a></>}</p>
       {historicalNotes[selected.id] && <p>{historicalNotes[selected.id]}</p>}
-      {(selected.id==='amrigs'||selected.id==='amp'||selected.id==='fmusp'||selected.id==='enare'||selected.id==='uepa'||selected.id==='sus-pe'||selected.id==='sus-sp'||selected.id==='ses-go'||selected.id==='psu-go'||selected.id==='ses-df'||selected.id==='resmed-ce'||selected.id==='hmtj'||selected.id==='hcpa') && <p><a className="button" href={'/residencia/oficial?banca='+selected.id}>Abrir cadernos e corrigir minhas respostas</a></p>}
+      {(selected.id==='amrigs'||selected.id==='amp'||selected.id==='fmusp'||selected.id==='enare'||selected.id==='uepa'||selected.id==='sus-pe'||selected.id==='sus-sp'||selected.id==='ses-go'||selected.id==='psu-go'||selected.id==='ses-df'||selected.id==='resmed-ce'||selected.id==='hmtj'||selected.id==='hcpa'||selected.id==='unicamp') && <p><a className="button" href={'/residencia/oficial?banca='+selected.id}>{selected.id==='unicamp' ? 'Corrigir os cadernos de múltipla escolha de 2022 e 2023' : 'Abrir cadernos e corrigir minhas respostas'}</a></p>}
       {selected.id==='fmusp' && <p>Folhas oficiais disponíveis para A (2022), A1 (2023–2024) e AD1 (2025), conforme o ano de aplicação. Não são versões de pré-requisito. A prova de 2026 está no acervo; sem correção no Hub até o gabarito definitivo ser conferido.</p>}
       {selected.id==='amp' && (!year||year==='2026') && <>
         <h3>Instituições com edital no portal UCAMP (amostra, 2026)</h3>
@@ -88,6 +90,21 @@ export default async function ResidencyPage({searchParams}:{searchParams:Params}
       </details>}
       {selected.id==='resmed-ce' && (!year||year==='2024') && <p>Ceará · 2024.2: {resmedCe20242Participant}, para Genética Médica. <a href={resmedCe20242Annex} target="_blank" rel="noopener noreferrer">Conferir Anexo II do edital</a>. Esse vínculo é da edição suplementar, não da prova regular.</p>}
       {selected.id==='enare'  && <p><a href="https://enare2026.conhecimento.fgv.br/instituicoes/medica-acesso-direto/" target="_blank" rel="noopener noreferrer">Conferir o Anexo I oficial</a></p>}
+      {selected.id==='unicamp' && <section className="area-section">
+        <h3>Cadernos abertos e espelhos da Unicamp</h3>
+        <p>Resolva o caderno e confira no espelho da Comvest. O Hub não atribui nota automática a respostas curtas ou dissertativas. Entre 2024 e 2027, manhã e tarde integram a mesma aplicação anual.</p>
+        <ul className="file-list">{unicampOpen.filter(s=>!year||String(s.year)===year).map(s=><li key={s.paper}>
+          <strong>{s.year} · {s.turn} · {s.format}</strong>
+          <small>{s.questions} questões · 4h · {s.note}</small>
+          <a href={s.paper} target="_blank" rel="noopener noreferrer">Abrir caderno de {s.year}, {s.turn.toLowerCase()}</a>{' · '}
+          <a href={s.key} target="_blank" rel="noopener noreferrer">Conferir respostas de {s.year}, {s.turn.toLowerCase()}</a>
+        </li>)}</ul>
+      </section>}
+      {unicampComparison && <section className="area-section">
+        <h3>Temas na abertura das provas de respostas curtas da Unicamp</h3>
+        <p>{unicampComparison.total} questões: cinco de cada prova da manhã, de 2024 a 2027. A prova de 2023 usou múltipla escolha e aparece separada. O recorte não representa o restante das provas.</p>
+        <ul className="area-grid">{unicampComparison.topics.map(([name,count])=><li key={name} className="area-card"><strong>{name}: {count}/{unicampComparison.total}</strong><progress aria-label={name} value={count} max={unicampComparison.total}/></li>)}</ul>
+      </section>}
       {hcpaComparison && <section className="area-section">
         <h3>Temas na abertura dos cadernos regulares do HCPA</h3>
         <p>{hcpaComparison.total} questões: cinco de cada edição de ingresso de 2023 a 2027. A prova histórica de 2022 aparece separadamente. A concentração em Neonatologia e Pediatria neste recorte não informa o peso dessas áreas nas provas completas.</p>
