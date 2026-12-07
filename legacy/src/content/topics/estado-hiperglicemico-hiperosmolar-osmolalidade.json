@@ -1,0 +1,156 @@
+{
+  "schemaVersion": 1,
+  "id": "estado-hiperglicemico-hiperosmolar-osmolalidade",
+  "legacyIndex": null,
+  "area": "Clínica Médica",
+  "specialty": "Endocrinologia",
+  "title": "Estado hiperglicêmico hiperosmolar: por que acompanhar osmolalidade",
+  "subtitle": "Desidratação, alterações neurológicas, sobreposição com cetoacidose e monitorização",
+  "summary": [
+    [
+      "Reconheça a combinação de hiperglicemia e desidratação profunda",
+      "O quadro pode se desenvolver ao longo de dias, com poliúria, hipovolemia e alteração do estado mental. Investigue precipitantes e comorbidades. A ausência de acidose importante pode sugerir EHH, mas não dispense medir cetonas e pH quando a síndrome é suspeita."
+    ],
+    [
+      "Interprete osmolalidade e procure apresentação mista",
+      "O consenso diferencia critérios de hiperosmolalidade efetiva e total e avalia cetose e acidose de forma separada. Sobreposição com cetoacidose pode ocorrer. Distúrbio neurológico também pode ter causas concorrentes e requer avaliação em paralelo."
+    ],
+    [
+      "Um número de glicose melhor não significa recuperação",
+      "No ambiente hospitalar, acompanhe trajetória de osmolalidade, glicose, eletrólitos, perfusão e estado mental. Corrigir alterações osmóticas rápido demais pode ser prejudicial. A equipe ajusta tratamento e monitorização ao quadro e a limitações cardíacas ou renais."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Reconheça a combinação de hiperglicemia e desidratação profunda",
+      "html": "<p>O quadro pode se desenvolver ao longo de dias, com poliúria, hipovolemia e alteração do estado mental. Investigue precipitantes e comorbidades. A ausência de acidose importante pode sugerir EHH, mas não dispense medir cetonas e pH quando a síndrome é suspeita.</p>"
+    },
+    {
+      "title": "Interprete osmolalidade e procure apresentação mista",
+      "html": "<p>O consenso diferencia critérios de hiperosmolalidade efetiva e total e avalia cetose e acidose de forma separada. Sobreposição com cetoacidose pode ocorrer. Distúrbio neurológico também pode ter causas concorrentes e requer avaliação em paralelo.</p>"
+    },
+    {
+      "title": "Um número de glicose melhor não significa recuperação",
+      "html": "<p>No ambiente hospitalar, acompanhe trajetória de osmolalidade, glicose, eletrólitos, perfusão e estado mental. Corrigir alterações osmóticas rápido demais pode ser prejudicial. A equipe ajusta tratamento e monitorização ao quadro e a limitações cardíacas ou renais.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "Consenso internacional — crises hiperglicêmicas em adultos com diabetes",
+      "url": "https://doi.org/10.2337/dci24-0032"
+    },
+    {
+      "title": "American Diabetes Association — cuidado hospitalar, Standards of Care 2026",
+      "url": "https://doi.org/10.2337/dc26-s016"
+    },
+    {
+      "title": "Sociedade Brasileira de Diabetes — estado hiperglicêmico hiperosmolar",
+      "url": "https://diretriz.diabetes.org.br/manejo-da-sindrome-hiperglicemica-hiperosmolar-nao-cetotica-shhnc/"
+    },
+    {
+      "title": "1. Complicações agudas.pdf",
+      "url": "https://drive.google.com/file/d/1eRw4SFo52CMjvBeq6f_2fWG8_1wNTPou/view"
+    }
+  ],
+  "case": {
+    "title": "Glicose em queda e confusão persistente",
+    "presentation": "Paciente com EHH começa a melhorar da hiperglicemia, mas segue desidratado e confuso.",
+    "question": "Qual dado deve ser integrado antes de concluir recuperação?",
+    "options": [
+      "Apenas glicemia",
+      "Variação da osmolalidade, perfusão, eletrólitos e estado mental",
+      "Somente horário da última refeição",
+      "Apenas ausência de dor abdominal"
+    ],
+    "answer": 1,
+    "explanation": "A avaliação de recuperação não se baseia na glicose isolada e deve incluir trajetória osmótica e condição clínica.",
+    "reference": {
+      "title": "Consenso internacional — crises hiperglicêmicas em adultos com diabetes",
+      "url": "https://doi.org/10.2337/dci24-0032"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "estado-hiperglicemico-hiperosmolar-osmolalidade:f001",
+      "question": "EHH e cetoacidose podem coexistir?",
+      "answer": "Sim. Avalie cetose e acidose mesmo quando desidratação e hiperosmolalidade predominam."
+    },
+    {
+      "id": "estado-hiperglicemico-hiperosmolar-osmolalidade:f002",
+      "question": "Por que o acompanhamento da osmolalidade importa?",
+      "answer": "Ajuda a avaliar a síndrome, a tendência e a segurança da correção junto ao quadro clínico."
+    }
+  ],
+  "questions": [
+    {
+      "id": "estado-hiperglicemico-hiperosmolar-osmolalidade:q001",
+      "stem": "Uma pessoa idosa com diabetes tipo 2 apresenta desidratação intensa, confusão, hiperglicemia acentuada e hiperosmolalidade. Após início da estabilização hospitalar, a glicose diminui, mas a atenção permanece prejudicada. Ainda estão sendo revistos eletrólitos, cetonas e possíveis fatores precipitantes. A equipe discute se a diminuição da glicose basta para considerar o quadro resolvido.\n\nQual avaliação é mais apropriada?",
+      "options": [
+        "Considerar resolução assim que a glicemia cair, independentemente dos outros dados",
+        "Integrar osmolalidade, estado mental, perfusão e exames em série, mantendo investigação de coexistência e precipitantes",
+        "Ignorar sódio e osmolalidade se não houver dor abdominal",
+        "Assumir que toda confusão decorre de EHH e não procurar causas adicionais"
+      ],
+      "answer": 1,
+      "explanation": "A resposta é avaliada pela evolução combinada do estado osmótico, circulação, eletrólitos e condição neurológica, além da investigação de quadros sobrepostos.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Uma pessoa idosa com diabetes tipo 2 apresenta desidratação intensa, confusão, hiperglicemia acentuada e hiperosmolalidade. Após início da estabilização hospitalar, a glicose diminui, mas a atenção permanece prejudicada. Ainda estão sendo revistos eletrólitos, cetonas e possíveis fatores precipitantes. A equipe discute se a diminuição da glicose basta para considerar o quadro resolvido.\n\nQual avaliação é mais apropriada?",
+        "options": [
+          "Considerar resolução assim que a glicemia cair, independentemente dos outros dados",
+          "Integrar osmolalidade, estado mental, perfusão e exames em série, mantendo investigação de coexistência e precipitantes",
+          "Ignorar sódio e osmolalidade se não houver dor abdominal",
+          "Assumir que toda confusão decorre de EHH e não procurar causas adicionais"
+        ],
+        "answer": 1,
+        "why": [
+          "A melhora glicêmica pode ocorrer antes da melhora osmótica ou clínica e não é critério isolado para concluir resolução da síndrome.",
+          "A resposta é avaliada pela evolução combinada do estado osmótico, circulação, eletrólitos e condição neurológica, além da investigação de quadros sobrepostos.",
+          "A presença ou ausência de dor abdominal não determina segurança da correção e não substitui vigilância laboratorial própria das alterações osmóticas.",
+          "Alteração mental pode estar relacionada ao EHH, mas também pode sinalizar causa concorrente que exige investigação, sobretudo se não melhora como esperado."
+        ],
+        "key": "No EHH, acompanhe o estado osmótico e a recuperação clínica juntos.",
+        "ref": "Consenso internacional — crises hiperglicêmicas em adultos com diabetes",
+        "url": "https://doi.org/10.2337/dci24-0032",
+        "checkedOn": "2026-12-07",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese própria com leitura textual dirigida do acervo e confronto com referências oficiais. Nenhum enunciado ou imagem do acervo foi importado.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-07",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "Consenso internacional — crises hiperglicêmicas em adultos com diabetes",
+        "url": "https://doi.org/10.2337/dci24-0032",
+        "scope": "Definição de EHH, critérios de sobreposição e segurança da correção osmótica."
+      },
+      {
+        "title": "American Diabetes Association — cuidado hospitalar, Standards of Care 2026",
+        "url": "https://doi.org/10.2337/dc26-s016",
+        "scope": "Princípios do manejo hospitalar e avaliação integrada das crises."
+      },
+      {
+        "title": "Sociedade Brasileira de Diabetes — estado hiperglicêmico hiperosmolar",
+        "url": "https://diretriz.diabetes.org.br/manejo-da-sindrome-hiperglicemica-hiperosmolar-nao-cetotica-shhnc/",
+        "scope": "Reconhecimento, monitorização e manejo contemporâneo no contexto brasileiro."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "1. Complicações agudas.pdf",
+        "url": "https://drive.google.com/file/d/1eRw4SFo52CMjvBeq6f_2fWG8_1wNTPou/view",
+        "scope": "Leitura parcial da comparação CAD/EHH, desidratação e menções à osmolalidade; critérios e metas de manejo derivados apenas do consenso atual. Arquivo no grupo “(raiz da coleção)” da coleção “Endocrinologia-extensivo”; não equivale à leitura integral da pasta.",
+        "driveFileId": "1eRw4SFo52CMjvBeq6f_2fWG8_1wNTPou",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}

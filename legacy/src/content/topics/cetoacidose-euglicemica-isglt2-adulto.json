@@ -1,0 +1,156 @@
+{
+  "schemaVersion": 1,
+  "id": "cetoacidose-euglicemica-isglt2-adulto",
+  "legacyIndex": null,
+  "area": "Clínica Médica",
+  "specialty": "Endocrinologia",
+  "title": "Cetoacidose euglicêmica: quando a glicemia não tranquiliza",
+  "subtitle": "Sintomas, cetonemia e acidose em contexto de uso de iSGLT2",
+  "summary": [
+    [
+      "Identifique a discrepância que pode atrasar o diagnóstico",
+      "Náuseas, dor abdominal, fraqueza ou respiração profunda após jejum, doença aguda ou período perioperatório podem ser relevantes em usuário de iSGLT2. Glicemia pouco elevada não descarta cetoacidose nesse cenário."
+    ],
+    [
+      "Busque cetose e acidose diretamente",
+      "Avalie beta-hidroxibutirato no sangue quando disponível, estado ácido-base e eletrólitos. Em pessoa com diabetes, critérios de cetose e acidose podem estar presentes mesmo com glicose abaixo de 200 mg/dL. Contexto e outras causas de acidose precisam ser avaliados."
+    ],
+    [
+      "A avaliação e a resposta são hospitalares",
+      "A suspeita consistente exige avaliação urgente. No manejo especializado, suspensão do iSGLT2 no episódio e suporte são avaliados junto à correção da cetose, com monitorização; a glicose sozinha não define resolução. Investigue também os gatilhos clínicos."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Identifique a discrepância que pode atrasar o diagnóstico",
+      "html": "<p>Náuseas, dor abdominal, fraqueza ou respiração profunda após jejum, doença aguda ou período perioperatório podem ser relevantes em usuário de iSGLT2. Glicemia pouco elevada não descarta cetoacidose nesse cenário.</p>"
+    },
+    {
+      "title": "Busque cetose e acidose diretamente",
+      "html": "<p>Avalie beta-hidroxibutirato no sangue quando disponível, estado ácido-base e eletrólitos. Em pessoa com diabetes, critérios de cetose e acidose podem estar presentes mesmo com glicose abaixo de 200 mg/dL. Contexto e outras causas de acidose precisam ser avaliados.</p>"
+    },
+    {
+      "title": "A avaliação e a resposta são hospitalares",
+      "html": "<p>A suspeita consistente exige avaliação urgente. No manejo especializado, suspensão do iSGLT2 no episódio e suporte são avaliados junto à correção da cetose, com monitorização; a glicose sozinha não define resolução. Investigue também os gatilhos clínicos.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "Consenso internacional — crises hiperglicêmicas em adultos com diabetes",
+      "url": "https://doi.org/10.2337/dci24-0032"
+    },
+    {
+      "title": "American Diabetes Association — cuidado hospitalar, Standards of Care 2026",
+      "url": "https://doi.org/10.2337/dc26-s016"
+    },
+    {
+      "title": "Sociedade Brasileira de Diabetes — cetoacidose euglicêmica",
+      "url": "https://diretriz.diabetes.org.br/diagnostico-e-tratamento-da-cetoacidose-diabetica-euglicemica-cad-e/"
+    },
+    {
+      "title": "1. Complicações agudas.pdf",
+      "url": "https://drive.google.com/file/d/1eRw4SFo52CMjvBeq6f_2fWG8_1wNTPou/view"
+    }
+  ],
+  "case": {
+    "title": "Vômitos e taquipneia com glicemia discreta",
+    "presentation": "Adulto com diabetes em uso de iSGLT2 tem vômitos após jejum e glicemia de 158 mg/dL.",
+    "question": "Qual é o próximo passo?",
+    "options": [
+      "Excluir cetoacidose pela glicemia",
+      "Avaliar urgentemente cetonas, equilíbrio ácido-base e demais causas",
+      "Tratar como virose sem reavaliar",
+      "Aguardar glicemia acima de 300 mg/dL"
+    ],
+    "answer": 1,
+    "explanation": "A apresentação pode ser euglicêmica; é necessário investigar diretamente a cetose e a acidose.",
+    "reference": {
+      "title": "Consenso internacional — crises hiperglicêmicas em adultos com diabetes",
+      "url": "https://doi.org/10.2337/dci24-0032"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "cetoacidose-euglicemica-isglt2-adulto:f001",
+      "question": "Uma glicemia menor que 200 mg/dL exclui cetoacidose em usuário de iSGLT2?",
+      "answer": "Não. Se a clínica for compatível, investigue cetonemia e acidose."
+    },
+    {
+      "id": "cetoacidose-euglicemica-isglt2-adulto:f002",
+      "question": "O que deve ser revisto além da medicação?",
+      "answer": "Ingestão, intercorrências, intervenções recentes, uso de insulina e diagnósticos alternativos."
+    }
+  ],
+  "questions": [
+    {
+      "id": "cetoacidose-euglicemica-isglt2-adulto:q001",
+      "stem": "Uma pessoa com diabetes tipo 2 em uso de iSGLT2 chega após dois dias de baixa ingestão, com náuseas, dor abdominal e respiração profunda. A glicemia capilar é de 164 mg/dL. Não há ainda gasometria nem avaliação de cetonas. O valor de glicose foi descrito como tranquilizador pela equipe de triagem.\n\nQual abordagem é mais adequada?",
+      "options": [
+        "Descartar cetoacidose porque a glicemia não ultrapassa 200 mg/dL",
+        "Avaliar cetonemia e equilíbrio ácido-base com urgência, sem usar o valor isolado para excluir cetoacidose",
+        "Presumir cetose inofensiva por jejum sem verificar acidose",
+        "Aguardar glicemia acentuadamente elevada para solicitar investigação"
+      ],
+      "answer": 1,
+      "explanation": "Os riscos e sintomas justificam medir beta-hidroxibutirato e avaliar acidose e eletrólitos, ao mesmo tempo em que são consideradas outras causas possíveis.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Uma pessoa com diabetes tipo 2 em uso de iSGLT2 chega após dois dias de baixa ingestão, com náuseas, dor abdominal e respiração profunda. A glicemia capilar é de 164 mg/dL. Não há ainda gasometria nem avaliação de cetonas. O valor de glicose foi descrito como tranquilizador pela equipe de triagem.\n\nQual abordagem é mais adequada?",
+        "options": [
+          "Descartar cetoacidose porque a glicemia não ultrapassa 200 mg/dL",
+          "Avaliar cetonemia e equilíbrio ácido-base com urgência, sem usar o valor isolado para excluir cetoacidose",
+          "Presumir cetose inofensiva por jejum sem verificar acidose",
+          "Aguardar glicemia acentuadamente elevada para solicitar investigação"
+        ],
+        "answer": 1,
+        "why": [
+          "Em pessoa com diabetes e contexto compatível, glicemia discreta pode coexistir com cetose e acidose significativas e não exclui a urgência.",
+          "Os riscos e sintomas justificam medir beta-hidroxibutirato e avaliar acidose e eletrólitos, ao mesmo tempo em que são consideradas outras causas possíveis.",
+          "A baixa ingestão é um possível desencadeante e não distingue por si só cetose simples de doença com acidose que requer tratamento.",
+          "Esperar hiperglicemia acentuada perde justamente a forma euglicêmica e pode atrasar avaliação em uma pessoa já apresentando sinais compatíveis com acidose."
+        ],
+        "key": "Quando houver suspeita, use cetonas e equilíbrio ácido-base, não a glicemia isolada.",
+        "ref": "Consenso internacional — crises hiperglicêmicas em adultos com diabetes",
+        "url": "https://doi.org/10.2337/dci24-0032",
+        "checkedOn": "2026-12-07",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese própria com leitura textual dirigida do acervo e confronto com referências oficiais. Nenhum enunciado ou imagem do acervo foi importado.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-07",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "Consenso internacional — crises hiperglicêmicas em adultos com diabetes",
+        "url": "https://doi.org/10.2337/dci24-0032",
+        "scope": "Definição e avaliação da cetoacidose euglicêmica e dos diagnósticos diferenciais."
+      },
+      {
+        "title": "American Diabetes Association — cuidado hospitalar, Standards of Care 2026",
+        "url": "https://doi.org/10.2337/dc26-s016",
+        "scope": "Reconhecimento da variação na apresentação das crises e princípios de cuidado hospitalar."
+      },
+      {
+        "title": "Sociedade Brasileira de Diabetes — cetoacidose euglicêmica",
+        "url": "https://diretriz.diabetes.org.br/diagnostico-e-tratamento-da-cetoacidose-diabetica-euglicemica-cad-e/",
+        "scope": "Diagnósticos diferenciais e avaliação de cetonas em contexto de iSGLT2."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "1. Complicações agudas.pdf",
+        "url": "https://drive.google.com/file/d/1eRw4SFo52CMjvBeq6f_2fWG8_1wNTPou/view",
+        "scope": "Leitura dirigida dos trechos iniciais de CAD/EHH e desencadeantes, incluindo menção a iSGLT2; critérios contemporâneos na referência oficial. Arquivo no grupo “(raiz da coleção)” da coleção “Endocrinologia-extensivo”; não equivale à leitura integral da pasta.",
+        "driveFileId": "1eRw4SFo52CMjvBeq6f_2fWG8_1wNTPou",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}

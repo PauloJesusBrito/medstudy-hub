@@ -1,0 +1,147 @@
+{
+  "schemaVersion": 1,
+  "id": "retinopatia-diabetica-rastreamento-assintomatico",
+  "legacyIndex": null,
+  "area": "Clínica Médica",
+  "specialty": "Endocrinologia",
+  "title": "Retinopatia diabética: quando encaminhar antes de sintomas",
+  "subtitle": "Diferença entre DM1 e DM2 e continuidade após o primeiro exame",
+  "summary": [
+    [
+      "Não condicione o exame à queixa visual",
+      "Lesões podem existir sem visão borrada ou outros sintomas. Em adultos com DM2, organize avaliação ocular no diagnóstico; no adulto com DM1, o primeiro rastreamento costuma ocorrer em torno de cinco anos de evolução. Crianças e gestação têm recomendações próprias."
+    ],
+    [
+      "Um exame normal não encerra vigilância",
+      "O intervalo após a avaliação inicial depende dos achados, controle glicêmico, risco e protocolo local. Organize acesso e registre resultado e retorno. Fotografia de retina pode apoiar programas de rastreamento com interpretação apropriada e via de encaminhamento."
+    ],
+    [
+      "Mudança visual nova não é consulta rotineira",
+      "Perda visual, escotoma ou outros sintomas recentes podem ter diversas causas e merecem avaliação proporcional à urgência. Não use data do próximo rastreio para adiar avaliação de sintomas."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Não condicione o exame à queixa visual",
+      "html": "<p>Lesões podem existir sem visão borrada ou outros sintomas. Em adultos com DM2, organize avaliação ocular no diagnóstico; no adulto com DM1, o primeiro rastreamento costuma ocorrer em torno de cinco anos de evolução. Crianças e gestação têm recomendações próprias.</p>"
+    },
+    {
+      "title": "Um exame normal não encerra vigilância",
+      "html": "<p>O intervalo após a avaliação inicial depende dos achados, controle glicêmico, risco e protocolo local. Organize acesso e registre resultado e retorno. Fotografia de retina pode apoiar programas de rastreamento com interpretação apropriada e via de encaminhamento.</p>"
+    },
+    {
+      "title": "Mudança visual nova não é consulta rotineira",
+      "html": "<p>Perda visual, escotoma ou outros sintomas recentes podem ter diversas causas e merecem avaliação proporcional à urgência. Não use data do próximo rastreio para adiar avaliação de sintomas.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "Sociedade Brasileira de Diabetes — manejo da retinopatia diabética",
+      "url": "https://diretriz.diabetes.org.br/manejo-da-retinopatia-diabetica/"
+    },
+    {
+      "title": "American Diabetes Association — retina, neuropatia e pés, Standards of Care 2026",
+      "url": "https://diabetesjournals.org/care/article-lookup/doi/10.2337/dc26-S012"
+    },
+    {
+      "title": "2. Complicações crônicas do diabetes.pdf",
+      "url": "https://drive.google.com/file/d/1Sw6e3Jso-G9kOLrJhqohiV44s67KBR4t/view"
+    }
+  ],
+  "case": {
+    "title": "Diabetes tipo 2 recém-diagnosticado, sem queixa ocular",
+    "presentation": "Adulto recebeu diagnóstico de DM2 e nunca fez avaliação de retina.",
+    "question": "Qual é o momento de iniciar o rastreamento?",
+    "options": [
+      "Ao diagnóstico, mesmo sem sintomas",
+      "Somente após cinco anos em qualquer tipo",
+      "Apenas após perda visual",
+      "Após surgir lesão confirmada em ambos os olhos"
+    ],
+    "answer": 0,
+    "explanation": "O DM2 pode existir antes de ser reconhecido e o rastreamento inicial não depende de queixa visual.",
+    "reference": {
+      "title": "Sociedade Brasileira de Diabetes — manejo da retinopatia diabética",
+      "url": "https://diretriz.diabetes.org.br/manejo-da-retinopatia-diabetica/"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "retinopatia-diabetica-rastreamento-assintomatico:f001",
+      "question": "Qual é o ponto de partida usual em adultos com DM1?",
+      "answer": "Em torno de cinco anos de início do DM1, ajustando situações especiais conforme protocolo."
+    },
+    {
+      "id": "retinopatia-diabetica-rastreamento-assintomatico:f002",
+      "question": "Resultado normal significa que não precisa repetir?",
+      "answer": "Não. O próximo intervalo depende do risco, controle, exame e sistema de acompanhamento."
+    }
+  ],
+  "questions": [
+    {
+      "id": "retinopatia-diabetica-rastreamento-assintomatico:q001",
+      "stem": "Um adulto com diabetes tipo 2 acaba de iniciar acompanhamento na unidade de saúde. Não percebe dificuldade visual e a acuidade na triagem está preservada. Um colega sugere postergar toda avaliação de retina por cinco anos, aplicando a mesma regra que usa para adultos com diabetes tipo 1.\n\nQual encaminhamento é mais apropriado?",
+      "options": [
+        "Iniciar rastreamento no diagnóstico de DM2, apesar de não haver sintomas",
+        "Esperar cinco anos porque o mesmo intervalo vale para qualquer tipo de diabetes",
+        "Adiar enquanto a acuidade permanecer normal, independentemente de duração",
+        "Solicitar avaliação apenas se a pessoa relatar simultaneamente perda dos dois olhos"
+      ],
+      "answer": 0,
+      "explanation": "No DM2, o início real pode anteceder o diagnóstico e alterações retinianas assintomáticas justificam avaliação de base desde o início do cuidado.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Um adulto com diabetes tipo 2 acaba de iniciar acompanhamento na unidade de saúde. Não percebe dificuldade visual e a acuidade na triagem está preservada. Um colega sugere postergar toda avaliação de retina por cinco anos, aplicando a mesma regra que usa para adultos com diabetes tipo 1.\n\nQual encaminhamento é mais apropriado?",
+        "options": [
+          "Iniciar rastreamento no diagnóstico de DM2, apesar de não haver sintomas",
+          "Esperar cinco anos porque o mesmo intervalo vale para qualquer tipo de diabetes",
+          "Adiar enquanto a acuidade permanecer normal, independentemente de duração",
+          "Solicitar avaliação apenas se a pessoa relatar simultaneamente perda dos dois olhos"
+        ],
+        "answer": 0,
+        "why": [
+          "No DM2, o início real pode anteceder o diagnóstico e alterações retinianas assintomáticas justificam avaliação de base desde o início do cuidado.",
+          "O intervalo habitual do adulto com DM1 não deve ser aplicado indiscriminadamente ao DM2, cuja história pré-diagnóstica muitas vezes não é conhecida.",
+          "Acuidade preservada não exclui retinopatia e não substitui exame dirigido para identificar doença antes de a pessoa perceber prejuízo funcional.",
+          "Esperar perda visual bilateral transforma rastreamento em investigação tardia de sintomas e pode perder a chance de reconhecer doença tratável mais cedo."
+        ],
+        "key": "No DM2, a primeira avaliação de retina começa ao diagnóstico.",
+        "ref": "Sociedade Brasileira de Diabetes — manejo da retinopatia diabética",
+        "url": "https://diretriz.diabetes.org.br/manejo-da-retinopatia-diabetica/",
+        "checkedOn": "2026-12-07",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese própria com leitura textual dirigida do acervo e confronto com referências oficiais. Nenhum enunciado ou imagem do acervo foi importado.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-07",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "Sociedade Brasileira de Diabetes — manejo da retinopatia diabética",
+        "url": "https://diretriz.diabetes.org.br/manejo-da-retinopatia-diabetica/",
+        "scope": "Momento de iniciar rastreamento e adaptação conforme idade, risco e achados."
+      },
+      {
+        "title": "American Diabetes Association — retina, neuropatia e pés, Standards of Care 2026",
+        "url": "https://diabetesjournals.org/care/article-lookup/doi/10.2337/dc26-S012",
+        "scope": "Avaliação inicial e seguimento, incluindo heterogeneidade de intervalos."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "2. Complicações crônicas do diabetes.pdf",
+        "url": "https://drive.google.com/file/d/1Sw6e3Jso-G9kOLrJhqohiV44s67KBR4t/view",
+        "scope": "Leitura dirigida das seções iniciais de retinopatia e indicação de rastreamento; confrontada com SBD e ADA. Arquivo no grupo “(raiz da coleção)” da coleção “Endocrinologia-extensivo”; não equivale à leitura integral da pasta.",
+        "driveFileId": "1Sw6e3Jso-G9kOLrJhqohiV44s67KBR4t",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}

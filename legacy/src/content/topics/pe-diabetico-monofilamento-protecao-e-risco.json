@@ -1,0 +1,147 @@
+{
+  "schemaVersion": 1,
+  "id": "pe-diabetico-monofilamento-protecao-e-risco",
+  "legacyIndex": null,
+  "area": "Clínica Médica",
+  "specialty": "Endocrinologia",
+  "title": "Pé diabético: monofilamento avalia sensibilidade protetora, não toda neuropatia",
+  "subtitle": "Exame combinado, risco de ulceração e encaminhamento",
+  "summary": [
+    [
+      "Faça a pergunta certa para o teste",
+      "Monofilamento de 10 g ajuda a identificar perda de sensibilidade protetora, que aumenta risco de ferida não percebida. Um resultado normal não exclui todas as neuropatias, sobretudo sintomas de fibras pequenas ou doença inicial."
+    ],
+    [
+      "O exame de risco não é apenas neurológico",
+      "Inspecione pele e deformidades, pergunte por úlcera anterior ou amputação, avalie pulsos e combine testes conforme protocolo. Presença de ferida, pé quente e edemaciado ou sinais de isquemia exige avaliação dirigida, não apenas repetição de um teste de rotina."
+    ],
+    [
+      "Transforme risco em prevenção e retorno",
+      "Registre perda de sensibilidade e fatores que mudam a frequência do seguimento. Oriente inspeção regular dos pés e avaliação de lesões novas, com encaminhamento conforme a estratificação e a capacidade do serviço."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Faça a pergunta certa para o teste",
+      "html": "<p>Monofilamento de 10 g ajuda a identificar perda de sensibilidade protetora, que aumenta risco de ferida não percebida. Um resultado normal não exclui todas as neuropatias, sobretudo sintomas de fibras pequenas ou doença inicial.</p>"
+    },
+    {
+      "title": "O exame de risco não é apenas neurológico",
+      "html": "<p>Inspecione pele e deformidades, pergunte por úlcera anterior ou amputação, avalie pulsos e combine testes conforme protocolo. Presença de ferida, pé quente e edemaciado ou sinais de isquemia exige avaliação dirigida, não apenas repetição de um teste de rotina.</p>"
+    },
+    {
+      "title": "Transforme risco em prevenção e retorno",
+      "html": "<p>Registre perda de sensibilidade e fatores que mudam a frequência do seguimento. Oriente inspeção regular dos pés e avaliação de lesões novas, com encaminhamento conforme a estratificação e a capacidade do serviço.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "Sociedade Brasileira de Diabetes — neuropatia periférica diabética",
+      "url": "https://diretriz.diabetes.org.br/diagnostico-e-tratamento-da-neuropatiaperiferica-diabetica/"
+    },
+    {
+      "title": "American Diabetes Association — retina, neuropatia e pés, Standards of Care 2026",
+      "url": "https://diabetesjournals.org/care/article-lookup/doi/10.2337/dc26-S012"
+    },
+    {
+      "title": "2. Complicações crônicas do diabetes.pdf",
+      "url": "https://drive.google.com/file/d/1Sw6e3Jso-G9kOLrJhqohiV44s67KBR4t/view"
+    }
+  ],
+  "case": {
+    "title": "Queimação com monofilamento preservado",
+    "presentation": "Pessoa com DM2 relata queimação nos pés, mas percebe o monofilamento na avaliação.",
+    "question": "O que o teste não permite concluir?",
+    "options": [
+      "Que neuropatia inicial ou de fibras pequenas esteja excluída",
+      "Que a forma grave esteja necessariamente completa",
+      "Que a queimação seja sempre um sinal arterial",
+      "Que a perda visual seja confirmada"
+    ],
+    "answer": 0,
+    "explanation": "Teste de sensibilidade protetora não substitui história, outros testes de sensibilidade e avaliação clínica.",
+    "reference": {
+      "title": "Sociedade Brasileira de Diabetes — neuropatia periférica diabética",
+      "url": "https://diretriz.diabetes.org.br/diagnostico-e-tratamento-da-neuropatiaperiferica-diabetica/"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "pe-diabetico-monofilamento-protecao-e-risco:f001",
+      "question": "O monofilamento normal elimina todos os riscos de ulceração?",
+      "answer": "Não. Antecedentes, deformidade, circulação e pele continuam relevantes mesmo sem alteração detectada no teste."
+    },
+    {
+      "id": "pe-diabetico-monofilamento-protecao-e-risco:f002",
+      "question": "Por que combinar testes?",
+      "answer": "Para avaliar modalidades sensoriais distintas e integrar achados de risco que um único teste não captura."
+    }
+  ],
+  "questions": [
+    {
+      "id": "pe-diabetico-monofilamento-protecao-e-risco:q001",
+      "stem": "Uma pessoa com diabetes tipo 2 relata queimação plantar progressiva. O monofilamento de 10 g é percebido, mas a equipe ainda não avaliou vibração, outras modalidades sensoriais, pele ou pulsos. Não há úlcera conhecida. Alguém registra no prontuário que neuropatia periférica e risco nos pés estão excluídos porque o teste foi normal.\n\nQual correção é adequada?",
+      "options": [
+        "Aceitar a conclusão, pois o monofilamento detecta todos os tipos e estágios de neuropatia",
+        "Reavaliar sintomas e combinar modalidades sensoriais, inspeção e avaliação vascular, sem excluir neuropatia por um único teste",
+        "Diagnosticar perda completa da sensibilidade protetora só pela queimação",
+        "Adiar avaliação dos pés até surgir úlcera visível"
+      ],
+      "answer": 1,
+      "explanation": "Avaliação clínica e testes complementares ajudam a entender sintomas e, com pele e circulação, estimam riscos que o resultado isolado não descreve.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Uma pessoa com diabetes tipo 2 relata queimação plantar progressiva. O monofilamento de 10 g é percebido, mas a equipe ainda não avaliou vibração, outras modalidades sensoriais, pele ou pulsos. Não há úlcera conhecida. Alguém registra no prontuário que neuropatia periférica e risco nos pés estão excluídos porque o teste foi normal.\n\nQual correção é adequada?",
+        "options": [
+          "Aceitar a conclusão, pois o monofilamento detecta todos os tipos e estágios de neuropatia",
+          "Reavaliar sintomas e combinar modalidades sensoriais, inspeção e avaliação vascular, sem excluir neuropatia por um único teste",
+          "Diagnosticar perda completa da sensibilidade protetora só pela queimação",
+          "Adiar avaliação dos pés até surgir úlcera visível"
+        ],
+        "answer": 1,
+        "why": [
+          "O monofilamento é valioso para perda de sensibilidade protetora, mas não tem objetivo de excluir sozinho qualquer forma ou estágio de neuropatia.",
+          "Avaliação clínica e testes complementares ajudam a entender sintomas e, com pele e circulação, estimam riscos que o resultado isolado não descreve.",
+          "Queimação sugere hipótese neuropática em contexto apropriado, mas não prova perda completa de proteção nem reduz a necessidade de examinar outros domínios.",
+          "O objetivo da triagem é intervir antes de lesões e reconhecer causas precoces, portanto esperar ulceração perde oportunidade de prevenção."
+        ],
+        "key": "Monofilamento normal não encerra o exame do pé nem a investigação de sintomas.",
+        "ref": "Sociedade Brasileira de Diabetes — neuropatia periférica diabética",
+        "url": "https://diretriz.diabetes.org.br/diagnostico-e-tratamento-da-neuropatiaperiferica-diabetica/",
+        "checkedOn": "2026-12-07",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese própria com leitura textual dirigida do acervo e confronto com referências oficiais. Nenhum enunciado ou imagem do acervo foi importado.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-07",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "Sociedade Brasileira de Diabetes — neuropatia periférica diabética",
+        "url": "https://diretriz.diabetes.org.br/diagnostico-e-tratamento-da-neuropatiaperiferica-diabetica/",
+        "scope": "Distinção entre rastrear neuropatia e detectar perda de sensibilidade protetora plantar."
+      },
+      {
+        "title": "American Diabetes Association — retina, neuropatia e pés, Standards of Care 2026",
+        "url": "https://diabetesjournals.org/care/article-lookup/doi/10.2337/dc26-S012",
+        "scope": "Avaliação integrada de sensibilidade, pele, deformidades, circulação e antecedentes."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "2. Complicações crônicas do diabetes.pdf",
+        "url": "https://drive.google.com/file/d/1Sw6e3Jso-G9kOLrJhqohiV44s67KBR4t/view",
+        "scope": "Leitura dirigida das seções de rastreamento da neuropatia periférica e monofilamento; interpretação atual confrontada com SBD e ADA. Arquivo no grupo “(raiz da coleção)” da coleção “Endocrinologia-extensivo”; não equivale à leitura integral da pasta.",
+        "driveFileId": "1Sw6e3Jso-G9kOLrJhqohiV44s67KBR4t",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}
