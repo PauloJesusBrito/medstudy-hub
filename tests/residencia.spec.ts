@@ -224,3 +224,12 @@ test('Ceará filtra pela instituição e separa caderno externo do treino inédi
  await expect(page.getByRole('heading',{name:'Questões inéditas de Residência'})).toBeVisible();
  await expect(page.getByText(/5 questões elegíveis/)).toBeVisible();
 });
+
+test('HMTJ exibe as provas próprias e o denominador do recorte de Cirurgia',async({page})=>{
+ await page.goto('/residencia?uf=MG&selecao=hmtj');
+ await expect(page.getByRole('heading',{name:'Modelo: HMTJ — Juiz de Fora'})).toBeVisible();
+ await expect(page.getByText(/40 questões: 20 por prova regular/)).toBeVisible();
+ await page.getByRole('link',{name:'Abrir cadernos e corrigir minhas respostas'}).click();
+ await expect(page.getByRole('link',{name:'HMTJ 2024 — Acesso direto, edital de Dermatologia'})).toBeVisible();
+ await expect(page.getByRole('link',{name:'HMTJ 2025 — Acesso direto regular'})).toBeVisible();
+});

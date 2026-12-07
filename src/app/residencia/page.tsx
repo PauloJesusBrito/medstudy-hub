@@ -1,5 +1,5 @@
 import { resmedCe20242Annex, resmedCe20242Participant, amrigsAnnex, amrigsParticipants, ampCoremes, ampParticipants, susSp2024Annex, susSp2024Participants, sesGo2022Annex, sesGo2022Participants } from '@/lib/residency-participants';
-import { compareAmpSurgery, compareSesGoOpening, compareSusSpClinical, compareSusPeClinical, compareUepaOpening, residencySamples, historicalNotes } from '@/lib/residency-analysis';
+import { compareHmtjSurgery, compareAmpSurgery, compareSesGoOpening, compareSusSpClinical, compareSusPeClinical, compareUepaOpening, residencySamples, historicalNotes } from '@/lib/residency-analysis';
 import { residencyArchive, archiveLabels } from '@/lib/residency-archive';
 import { normalize } from '@/lib/areas';
 import { exams, examsFor, regions } from '@/lib/residency';
@@ -23,6 +23,7 @@ export default async function ResidencyPage({searchParams}:{searchParams:Params}
   const susspComparison = selected?.id==='sus-sp' && !year ? compareSusSpClinical() : null;
   const suspeComparison = selected?.id==='sus-pe' && !year ? compareSusPeClinical() : null;
   const uepaComparison = selected?.id==='uepa' && !year ? compareUepaOpening() : null;
+  const hmtjComparison = selected?.id==='hmtj' && !year ? compareHmtjSurgery() : null;
   const ampComparison = selected?.id==='amp' && !year ? compareAmpSurgery() : null;
   const state = {...(uf?{uf}:{}), ...(type?{tipo:type}:{}), ...(board?{banca:board}:{}),...(term?{busca:term}:{}),...(year?{ano:year}:{})};
   const path = (params: Record<string,string>) => '/residencia?' + new URLSearchParams({...state,...params});
@@ -44,7 +45,7 @@ export default async function ResidencyPage({searchParams}:{searchParams:Params}
     {!!filtered.length && <ul className="area-grid">{filtered.map(e=><li key={e.id} className="area-card">
       <small>{e.id==='amrigs' ? (uf ? stateName(uf) : 'Multiestadual') : stateName(e.uf)} · Edição {e.edition}</small>
       <h2><a href={path({selecao:e.id})+'#modelo'} aria-current={selected?.id===e.id?'page':undefined}>{e.name}</a></h2>
-      <p>{e.group} · {e.board}</p><span>{trainingBoards.has(e.id) ? 'Questões inéditas disponíveis' : (e.id==='amrigs'||e.id==='amp'||e.id==='uepa'||e.id==='sus-pe'||e.id==='sus-sp'||e.id==='ses-go'||e.id==='psu-go'||e.id==='ses-df') ? 'Caderno e correção oficial' : 'Consulta ao edital'}</span>
+      <p>{e.group} · {e.board}</p><span>{trainingBoards.has(e.id) ? 'Questões inéditas disponíveis' : (e.id==='amrigs'||e.id==='amp'||e.id==='uepa'||e.id==='sus-pe'||e.id==='sus-sp'||e.id==='ses-go'||e.id==='psu-go'||e.id==='ses-df'||e.id==='hmtj') ? 'Caderno e correção oficial' : 'Consulta ao edital'}</span>
     </li>)}</ul>}
     <details className="area-section" open={!!selected || !!year}>
       <summary><strong>Editais, provas e gabaritos oficiais ({archives.length} registros)</strong></summary>
@@ -58,7 +59,7 @@ export default async function ResidencyPage({searchParams}:{searchParams:Params}
       <h2>Modelo: {selected.name}</h2><p>{selected.format}</p><p>{selected.coverage}</p>
       <p><a href={selected.source} target="_blank" rel="noopener noreferrer">Fonte oficial da edição</a>{selected.papers && <> · <a href={selected.papers} target="_blank" rel="noopener noreferrer">Publicações de provas e gabaritos</a></>}</p>
       {historicalNotes[selected.id] && <p>{historicalNotes[selected.id]}</p>}
-      {(selected.id==='amrigs'||selected.id==='amp'||selected.id==='fmusp'||selected.id==='enare'||selected.id==='uepa'||selected.id==='sus-pe'||selected.id==='sus-sp'||selected.id==='ses-go'||selected.id==='psu-go'||selected.id==='ses-df'||selected.id==='resmed-ce') && <p><a className="button" href={'/residencia/oficial?banca='+selected.id}>Abrir cadernos e corrigir minhas respostas</a></p>}
+      {(selected.id==='amrigs'||selected.id==='amp'||selected.id==='fmusp'||selected.id==='enare'||selected.id==='uepa'||selected.id==='sus-pe'||selected.id==='sus-sp'||selected.id==='ses-go'||selected.id==='psu-go'||selected.id==='ses-df'||selected.id==='resmed-ce'||selected.id==='hmtj') && <p><a className="button" href={'/residencia/oficial?banca='+selected.id}>Abrir cadernos e corrigir minhas respostas</a></p>}
       {selected.id==='fmusp' && <p>Folhas oficiais disponíveis para A (2022), A1 (2023–2024) e AD1 (2025), conforme o ano de aplicação. Não são versões de pré-requisito. A prova de 2026 está no acervo; sem correção no Hub até o gabarito definitivo ser conferido.</p>}
       {selected.id==='amp' && (!year||year==='2026') && <>
         <h3>Instituições com edital no portal UCAMP (amostra, 2026)</h3>
@@ -86,6 +87,11 @@ export default async function ResidencyPage({searchParams}:{searchParams:Params}
       </details>}
       {selected.id==='resmed-ce' && (!year||year==='2024') && <p>Ceará · 2024.2: {resmedCe20242Participant}, para Genética Médica. <a href={resmedCe20242Annex} target="_blank" rel="noopener noreferrer">Conferir Anexo II do edital</a>. Esse vínculo é da edição suplementar, não da prova regular.</p>}
       {selected.id==='enare'  && <p><a href="https://enare2026.conhecimento.fgv.br/instituicoes/medica-acesso-direto/" target="_blank" rel="noopener noreferrer">Conferir o Anexo I oficial</a></p>}
+      {hmtjComparison && <section className="area-section">
+        <h3>Temas de Cirurgia nos cadernos regulares do HMTJ</h3>
+        <p>{hmtjComparison.total} questões: 20 por prova regular, em 2024 e 2025. Não inclui o caderno de Dermatologia nem representa outras áreas ou edições.</p>
+        <ul className="area-grid">{hmtjComparison.topics.map(([name,count])=><li key={name} className="area-card"><strong>{name}: {count}/{hmtjComparison.total}</strong><progress aria-label={name} value={count} max={hmtjComparison.total}/></li>)}</ul>
+      </section>}
       {ampComparison && <section className="area-section">
         <h3>O que apareceu mais em Cirurgia na AMP</h3>
         <p>{ampComparison.total} questões classificadas: 20 de 2025 e 20 de 2026 (questões 61–80 de cada prova geral). O recorte não representa outras áreas ou edições.</p>

@@ -1,3 +1,4 @@
+import hmtjSamples from './official-data/hmtj-2024-2025-analise-cirurgia.json';
 import ceSamples from './official-data/resmed-ce-2024-2-classificacao.json';
 import enamedSamples from './official-data/enamed-2025-2026-amostras-iniciais.json';
 import dfSamples from './official-data/ses-df-2024-analise-inicial.json';
@@ -16,7 +17,7 @@ export const residencySamples:readonly Sample[]=[{
  groups:[
   ['Infecções e uso de antimicrobianos',[2,4,6,7,8,16,19]],['Neurologia e saúde mental',[3,12,13,20]],['Endocrinologia e metabolismo',[1,5,9]],['Doenças respiratórias crônicas',[15,18]],['Cardiologia',[17]],['Nefrologia',[14]],['Reumatologia',[11]],['Imunização',[10]],
  ],
-},...[enareClinica,enareCirurgia,...ampSamples,...uepaSamples,...suspeSamples,...susspSamples,...sesgoSamples,...dfSamples,...enamedSamples,...ceSamples].map(s=>({...s,groups:s.groups.filter(g=>(g[1] as number[]).length) as [string, number[]][] }))];
+},...[enareClinica,enareCirurgia,...ampSamples,...uepaSamples,...suspeSamples,...susspSamples,...sesgoSamples,...dfSamples,...enamedSamples,...ceSamples,...hmtjSamples].map(s=>({...s,groups:s.groups.filter(g=>(g[1] as number[]).length) as [string, number[]][] }))];
 
 export const historicalNotes:Record<string,string> = {
  enare:'Compare Enamed 2025/2026 com Enamed; as edições anteriores do Enare têm banca e matriz próprias. Não agregamos os dois períodos num ranking único.',
@@ -30,6 +31,7 @@ export const historicalNotes:Record<string,string> = {
  fmusp:'Os acervos separam a prova objetiva por grupos e modalidades. As cinco edições estão catalogadas, mas ainda falta classificar as questões antes de indicar incidência por tema.',
 };
 
+export function compareHmtjSurgery() { return compareSamples('hmtj'); }
 export function compareAmpSurgery() { return compareSamples('amp'); }
 export function compareSesGoOpening() { return compareSamples('ses-go'); }
 export function compareSusSpClinical() { return compareSamples('sus-sp', s=>s.year<=2025); }

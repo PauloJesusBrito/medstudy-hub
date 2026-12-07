@@ -1780,5 +1780,149 @@
         "url": "https://www.resmedceara.ufc.br/ares/wp-content/uploads/2024/03/PROVA-ACESSO-DIRETO-2024.2.pdf#page=1"
       }
     ]
+  },
+  {
+    "id": "res-hmtj-litotripsia-pos-sepse",
+    "area": "Cirurgia",
+    "theme": "Obstrução urinária infectada",
+    "stem": "Uma pessoa com sepse por cálculo ureteral já recebeu antibiótico intravenoso e teve o rim descomprimido por nefrostomia. A pressão melhorou, mas a sepse ainda não está resolvida. Quando programar a retirada definitiva do cálculo?",
+    "options": [
+      "Na primeira hora após a nefrostomia, independentemente da resposta clínica.",
+      "Depois da resolução da sepse.",
+      "Somente se a nefrostomia deixar de drenar.",
+      "Durante o quadro séptico se o cálculo tiver menos de 1 cm."
+    ],
+    "answer": 1,
+    "explanations": [
+      "O controle da obstrução já foi iniciado; não é necessário manipular o cálculo imediatamente.",
+      "A EAU recomenda adiar o tratamento definitivo até resolução da sepse.",
+      "Não é preciso esperar o dreno falhar. O tratamento definitivo é programado após controle da sepse.",
+      "O diâmetro do cálculo não justifica tratamento definitivo na fase séptica."
+    ],
+    "evidence": {
+      "title": "EAU · Urolithiasis",
+      "url": "https://uroweb.org/guidelines/urolithiasis/chapter/guidelines",
+      "year": 2026,
+      "section": "Manejo de sepse ou anúria em rim obstruído"
+    },
+    "origins": [
+      {
+        "exam": "hmtj",
+        "year": 2024,
+        "question": 7,
+        "url": "https://hmtj.org.br/wp-content/uploads/2024/01/PROVA-ACESSO-DIRETO-2024.pdf"
+      },
+      {
+        "exam": "hmtj",
+        "year": 2025,
+        "question": 5,
+        "url": "https://hmtj.org.br/wp-content/uploads/2025/01/PROVA-ACESSO-DIRETO-2025.pdf"
+      }
+    ]
+  },
+  {
+    "id": "res-hmtj-obstrucao-ansa-fechada",
+    "area": "Cirurgia",
+    "theme": "Obstrução de delgado por aderências",
+    "stem": "Após cirurgia abdominal prévia, paciente internado por provável obstrução aderencial apresenta piora da dor e defesa involuntária. A tomografia mostra alça fechada, realce reduzido da parede e líquido livre. Como esses achados mudam a conduta?",
+    "options": [
+      "Indicam intensificar a observação por 72 horas antes de chamar a cirurgia.",
+      "Permitem iniciar alimentação oral se o vômito tiver cessado.",
+      "Indicam avaliação cirúrgica imediata pela suspeita de estrangulamento.",
+      "Mudam o diagnóstico para íleo simples e afastam a necessidade de reavaliação."
+    ],
+    "answer": 2,
+    "explanations": [
+      "A observação é uma opção quando não há suspeita de peritonite, estrangulamento ou isquemia.",
+      "A melhora do vômito não afasta a ameaça à viabilidade intestinal.",
+      "Alça fechada, sinais de isquemia e líquido livre indicam necessidade de avaliação operatória sem demora.",
+      "Uma alça fechada com redução do realce sugere obstrução mecânica complicada."
+    ],
+    "evidence": {
+      "title": "WSES · Diretrizes de Bologna para obstrução aderencial",
+      "url": "https://doi.org/10.1186/s13017-018-0185-2",
+      "year": 2018,
+      "section": "Papel da tomografia e contraindicações ao manejo não operatório"
+    },
+    "origins": [
+      {
+        "exam": "hmtj",
+        "year": 2025,
+        "question": 1,
+        "url": "https://hmtj.org.br/wp-content/uploads/2025/01/PROVA-ACESSO-DIRETO-2025.pdf"
+      },
+      {
+        "exam": "hmtj",
+        "year": 2024,
+        "question": 18,
+        "url": "https://hmtj.org.br/wp-content/uploads/2024/01/PROVA-ACESSO-DIRETO-2024.pdf"
+      }
+    ]
+  },
+  {
+    "id": "res-hmtj-polipo-vesicular-seguimento",
+    "area": "Cirurgia",
+    "theme": "Pólipo da vesícula biliar",
+    "stem": "Uma pessoa de 44 anos, sem sintomas ou fatores de risco de malignidade, tem pólipo pediculado de 7 mm na vesícula biliar. Adotando a diretriz conjunta ESGAR/EAES/EFISDS/ESGE, qual seguimento é adequado?",
+    "options": [
+      "Ultrassom em 6 meses, 1 ano e 2 anos; suspender o seguimento se não houver crescimento.",
+      "Colecistectomia imediata porque a lesão já ultrapassa 5 mm.",
+      "Biópsia percutânea antes de decidir pelo seguimento.",
+      "Nenhum controle porque todo pólipo menor que 10 mm é dispensado de seguimento."
+    ],
+    "answer": 0,
+    "explanations": [
+      "A diretriz recomenda esses controles por dois anos para lesões de 6–9 mm sem fatores de risco.",
+      "Nesse perfil, o tamanho não indica colecistectomia imediata.",
+      "A biópsia não faz parte do seguimento de rotina desse perfil.",
+      "Lesões de 6–9 mm sem fatores de risco têm seguimento; não se confundem com as de até 5 mm."
+    ],
+    "evidence": {
+      "title": "ESGAR/EAES/EFISDS/ESGE · Pólipos da vesícula biliar",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34918177/",
+      "year": 2022,
+      "section": "Recomendações 4 e 5: estratificação por tamanho e fatores de risco"
+    },
+    "origins": [
+      {
+        "exam": "hmtj",
+        "year": 2025,
+        "question": 8,
+        "url": "https://hmtj.org.br/wp-content/uploads/2025/01/PROVA-ACESSO-DIRETO-2025.pdf"
+      }
+    ]
+  },
+  {
+    "id": "res-hmtj-colorretal-intervalo-familiar",
+    "area": "Cirurgia",
+    "theme": "Rastreamento colorretal familiar",
+    "stem": "Uma mulher de 41 anos, assintomática, fez a primeira colonoscopia aos 40, sem pólipos. A mãe recebeu diagnóstico de câncer colorretal aos 54 anos. Segundo o ACG, quando repetir a colonoscopia de rastreamento, mantido esse perfil?",
+    "options": [
+      "Aos 50 anos porque o primeiro exame foi normal.",
+      "A cada ano, mesmo sem síndrome hereditária identificada.",
+      "Apenas caso apareçam sintomas.",
+      "Cinco anos após a colonoscopia anterior."
+    ],
+    "answer": 3,
+    "explanations": [
+      "O exame normal não muda para o intervalo de dez anos nesse perfil familiar.",
+      "O intervalo anual não é a recomendação padrão para um familiar de primeiro grau diagnosticado antes dos 60.",
+      "Rastreamento se aplica justamente a pessoas sem sintomas.",
+      "O ACG recomenda intervalos de cinco anos em pessoas com um familiar de primeiro grau diagnosticado antes dos 60 anos."
+    ],
+    "evidence": {
+      "title": "ACG · Colorectal Cancer Screening",
+      "url": "https://doi.org/10.14309/AJG.0000000000001122",
+      "year": 2021,
+      "section": "Recomendação de rastreamento por história familiar"
+    },
+    "origins": [
+      {
+        "exam": "hmtj",
+        "year": 2024,
+        "question": 3,
+        "url": "https://hmtj.org.br/wp-content/uploads/2024/01/PROVA-ACESSO-DIRETO-2024.pdf"
+      }
+    ]
   }
 ]

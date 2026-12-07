@@ -1,0 +1,230 @@
+[
+  {
+    "exam": "hmtj",
+    "year": 2024,
+    "label": "HMTJ 2024 · prova própria de acesso direto",
+    "scope": "Vinte questões do bloco completo de Cirurgia Geral (1 a 20), incluindo tópicos de itens anulados quando apareceram. O recorte não representa as outras áreas ou outras edições.",
+    "source": "https://hmtj.org.br/wp-content/uploads/2024/01/PROVA-ACESSO-DIRETO-2024.pdf",
+    "groups": [
+      [
+        "Oncologia torácica e síndrome da veia cava superior",
+        [
+          1
+        ]
+      ],
+      [
+        "Tireoide e paratireoide",
+        [
+          2,
+          6
+        ]
+      ],
+      [
+        "Rastreamento colorretal de risco familiar",
+        [
+          3
+        ]
+      ],
+      [
+        "Hematúria e oncologia urológica",
+        [
+          4
+        ]
+      ],
+      [
+        "Urgências pleurais",
+        [
+          5,
+          11,
+          15
+        ]
+      ],
+      [
+        "Obstrução urinária e litíase",
+        [
+          7
+        ]
+      ],
+      [
+        "Doença biliar",
+        [
+          8
+        ]
+      ],
+      [
+        "Apendicite",
+        [
+          9
+        ]
+      ],
+      [
+        "Oncologia do esôfago e suporte nutricional",
+        [
+          10
+        ]
+      ],
+      [
+        "Hérnia inguinal pediátrica",
+        [
+          12
+        ]
+      ],
+      [
+        "Ascite e paracentese",
+        [
+          13
+        ]
+      ],
+      [
+        "Isquemia mesentérica",
+        [
+          14
+        ]
+      ],
+      [
+        "Doenças benignas do esôfago",
+        [
+          16,
+          17
+        ]
+      ],
+      [
+        "Abdome agudo obstrutivo",
+        [
+          18
+        ]
+      ],
+      [
+        "Trauma abdominal e lesão esplênica",
+        [
+          19
+        ]
+      ],
+      [
+        "Oncologia testicular",
+        [
+          20
+        ]
+      ]
+    ]
+  },
+  {
+    "exam": "hmtj",
+    "year": 2025,
+    "label": "HMTJ 2025 · prova própria de acesso direto",
+    "scope": "Vinte questões do bloco completo de Cirurgia Geral (1 a 20), incluindo tópicos de itens anulados quando apareceram. O recorte não representa as outras áreas ou outras edições.",
+    "source": "https://hmtj.org.br/wp-content/uploads/2025/01/PROVA-ACESSO-DIRETO-2025.pdf",
+    "groups": [
+      [
+        "Abdome agudo obstrutivo",
+        [
+          1,
+          7
+        ]
+      ],
+      [
+        "Trauma abdominal e lesão esplênica",
+        [
+          2
+        ]
+      ],
+      [
+        "Oncologia do esôfago e suporte nutricional",
+        [
+          3
+        ]
+      ],
+      [
+        "Tireoide e paratireoide",
+        [
+          4
+        ]
+      ],
+      [
+        "Obstrução urinária e litíase",
+        [
+          5
+        ]
+      ],
+      [
+        "Isquemia mesentérica",
+        [
+          6
+        ]
+      ],
+      [
+        "Doença biliar",
+        [
+          8
+        ]
+      ],
+      [
+        "Perfuração gastroduodenal",
+        [
+          9
+        ]
+      ],
+      [
+        "Oncologia hepática",
+        [
+          10
+        ]
+      ],
+      [
+        "Tuberculose pulmonar",
+        [
+          11
+        ]
+      ],
+      [
+        "Oncologia testicular",
+        [
+          12
+        ]
+      ],
+      [
+        "Arritmias no pós-operatório",
+        [
+          13
+        ]
+      ],
+      [
+        "Urgências pleurais",
+        [
+          14,
+          15
+        ]
+      ],
+      [
+        "Hérnia inguinal pediátrica",
+        [
+          16
+        ]
+      ],
+      [
+        "Abordagem inicial do politrauma",
+        [
+          17
+        ]
+      ],
+      [
+        "Neoplasias adrenais",
+        [
+          18
+        ]
+      ],
+      [
+        "Cisto do ducto tireoglosso",
+        [
+          19
+        ]
+      ],
+      [
+        "Oncologia gástrica",
+        [
+          20
+        ]
+      ]
+    ]
+  }
+]
