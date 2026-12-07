@@ -72,6 +72,14 @@ test('UEPA: cinco edições válidas de acesso direto e retificação 2026',()=>
  for(const sample of openings) expect(sample.groups.flatMap(([,q])=>q).sort((a,b)=>a-b)).toEqual(Array.from({length:20},(_,i)=>i+1));
 });
 
+test('UEPA suplementar é uma seleção distinta, com 50 questões e a anulação definitiva',()=>{
+ const exams=publicOfficialSheets('uepa-supl');
+ expect(exams).toHaveLength(1);
+ expect(exams[0]).toMatchObject({questions:50,minutes:240,alternatives:5,officialTime:true});
+ const answers=findOfficialSheet(exams[0].id)!.answers;
+ expect(answers.flatMap((a,i)=>a===null?[i+1]:[])).toEqual([3]);
+ expect(compareUepaOpening().total).toBe(100);
+});
 test('SUS-PE identifica cinco provas e um recorte de 100 itens de Clínica',()=>{
  const exams=publicOfficialSheets('sus-pe');
  expect(exams).toHaveLength(5);

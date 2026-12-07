@@ -2551,5 +2551,71 @@
         "url": "https://prosel.uepa.br/wp-content/uploads/Grupo-A-Acesso-Direto2026.pdf"
       }
     ]
+  },
+  {
+    "id": "res-uepa-supl-triagem-bacteriuria",
+    "area": "Ginecologia e Obstetrícia",
+    "theme": "Rastreamento de bacteriúria assintomática na gestação",
+    "stem": "Uma gestante de 10 semanas, sem queixas urinárias, inicia o pré-natal em uma UBS. Qual exame deve ser solicitado para rastrear bacteriúria assintomática?",
+    "options": [
+      "Urocultura nesta fase inicial do pré-natal.",
+      "Ultrassonografia renal para buscar sinais indiretos de infecção.",
+      "Urocultura apenas se surgirem sintomas urinários.",
+      "Hemocultura para detectar colonização do trato urinário."
+    ],
+    "answer": 0,
+    "explanations": [
+      "A urocultura no início do pré-natal permite detectar bacteriúria mesmo sem sintomas.",
+      "Ultrassom avalia aspectos anatômicos; não é o teste de rastreio.",
+      "Esperar sintomas exclui do rastreio justamente a condição assintomática.",
+      "Hemocultura não é indicada para pesquisar bacteriúria em gestante sem sinais de infecção sistêmica."
+    ],
+    "evidence": {
+      "title": "IDSA · Clinical Practice Guideline for the Management of Asymptomatic Bacteriuria",
+      "url": "https://www.idsociety.org/practice-guideline/asymptomatic-bacteriuria/",
+      "year": 2019,
+      "section": "Seção III: rastreamento na gestação"
+    },
+    "origins": [
+      {
+        "exam": "uepa-supl",
+        "year": 2026,
+        "question": 34,
+        "url": "https://prosel.uepa.br/wp-content/uploads/PSS_RM_2026_Grupo-A-Acesso-Direto.pdf"
+      }
+    ]
+  },
+  {
+    "id": "res-uepa-supl-bronquiolite-radiografia",
+    "area": "Pediatria",
+    "theme": "Radiografia na bronquiolite típica",
+    "stem": "Um lactente de 8 meses apresenta primeiro episódio de sibilância após coriza, com estertores difusos. Está mamando bem, com saturação de 96% em ar ambiente, sem sinais focais e sem necessidade de suporte intensivo. Um estudante propõe radiografia de tórax para rastrear pneumonia bacteriana. O que fundamenta a decisão de não pedi-la de rotina?",
+    "options": [
+      "A radiografia sempre mostra hiperinsuflação, que exclui infecção bacteriana.",
+      "A radiografia não é capaz de mostrar qualquer alteração em crianças dessa idade.",
+      "Alterações da própria bronquiolite podem simular pneumonia e induzir antibioticoterapia desnecessária.",
+      "A radiografia deve ser reservada para todos os lactentes após o segundo dia de sibilância."
+    ],
+    "answer": 2,
+    "explanations": [
+      "Hiperinsuflação não é universal e não exclui infecção bacteriana.",
+      "O exame detecta alterações, mas elas podem ser inespecíficas.",
+      "O diagnóstico típico é clínico; a imagem não deve ser usada rotineiramente para decidir antibiótico.",
+      "A indicação depende da avaliação clínica, não de um número fixo de dias."
+    ],
+    "evidence": {
+      "title": "NICE · Bronchiolitis in children: diagnosis and management",
+      "url": "https://www.nice.org.uk/guidance/ng9/resources/bronchiolitis-in-children-diagnosis-and-management-pdf-51048523717#page=15",
+      "year": 2021,
+      "section": "Recomendações 1.3.7–1.3.8"
+    },
+    "origins": [
+      {
+        "exam": "uepa-supl",
+        "year": 2026,
+        "question": 47,
+        "url": "https://prosel.uepa.br/wp-content/uploads/PSS_RM_2026_Grupo-A-Acesso-Direto.pdf"
+      }
+    ]
   }
 ]
