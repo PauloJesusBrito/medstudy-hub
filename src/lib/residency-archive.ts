@@ -1,4 +1,6 @@
-type ArchiveRow = {exam:string;year:number;edition:string;notes:string;link:string;kind:'prova'|'edital'|'gabarito'|'acervo'};
+import { publicOfficialSheets } from './official-sheets-data';
+import { amrigsAnnex } from './residency-participants';
+type ArchiveRow = {exam:string;year:number;edition:string;notes:string;link:string;kind:'prova'|'edital'|'gabarito'|'acervo'|'anexo'};
 const enareRoot='https://www.gov.br/hubrasil/pt-br/ensino-e-pesquisa/exame-nacional-de-residencia-enare/edicoes-anteriores';
 const enamed='https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enamed/provas-e-gabaritos';
 const archiveFuvest='https://www.fuvest.br/residencia-medica-provas-e-gabarito/';
@@ -23,5 +25,11 @@ export const residencyArchive: readonly ArchiveRow[] = [
   {exam:'acm',year:2025,edition:'Edição 2025',kind:'acervo',link:'https://sc.acm.org.br/prova-e-exame-residencia-medica-acm/',notes:'Arquivo oficial das publicações da edição.'},
   {exam:'uepa',year:2026,edition:'Ingresso 2027',kind:'edital',link:'https://prosel.uepa.br/rm2027/',notes:'Edital e documentação do processo unificado do Pará.'},
   {exam:'uepa',year:2025,edition:'Ingresso 2026',kind:'acervo',link:'https://prosel.uepa.br/rm2026/',notes:'Publicações por modalidade, incluindo cadernos/gabaritos.'},
+  ...publicOfficialSheets().flatMap((sheet):ArchiveRow[] => [
+    {exam:'amrigs',year:Number(sheet.edition),edition:sheet.edition,kind:'prova',link:sheet.paper,notes:'Caderno de acesso direto.'},
+    {exam:'amrigs',year:Number(sheet.edition),edition:sheet.edition,kind:'gabarito',link:sheet.answerSource,notes:'Gabarito definitivo de acesso direto.'},
+  ]),
+  {exam:'amrigs',year:2026,edition:'2026',kind:'acervo',link:'https://www.amrigs.org.br/prova/',notes:'Publicações, cadernos e gabaritos preliminares da edição. Sem correção no Hub enquanto não houver gabarito definitivo conferido.'},
+  {exam:'amrigs',year:2026,edition:'2026',kind:'anexo',link:amrigsAnnex,notes:'Anexo VI: instituições e especialidades de acesso direto em primeira oportunidade, atualizado em 23/11/2026.'},
 ];
-export const archiveLabels = {prova:'Caderno de prova',edital:'Edital',gabarito:'Gabarito',acervo:'Publicações da edição'};
+export const archiveLabels = {prova:'Caderno de prova',edital:'Edital',gabarito:'Gabarito',acervo:'Publicações da edição',anexo:'Anexo institucional'};

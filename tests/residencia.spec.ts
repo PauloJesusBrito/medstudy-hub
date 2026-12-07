@@ -33,3 +33,24 @@ test('marcação de revisão usa histórico compartilhado e sobrevive a recarga'
  await page.getByLabel('Filtrar revisão').selectOption('duvidas');
  await expect(page.getByText('1 questão disponível',{exact:true})).toBeVisible();
 });
+
+test('acha instituição AMRIGS por UF e corrige caderno sem mostrar o gabarito antes da entrega',async({page})=>{
+ await page.goto('/residencia?uf=RO&busca=Ary+Pinheiro');
+ await expect(page.getByRole('status')).toHaveText('1 seleção cadastrada');
+ await page.getByRole('link',{name:'Prova AMB/AMRIGS',exact:true}).click();
+ await expect(page.getByText('RO · Hospital de Base Dr. Ary Pinheiro')).toBeVisible();
+ await page.getByRole('link',{name:'Abrir cadernos e corrigir minhas respostas'}).click();
+ await page.getByRole('link',{name:'AMB/AMRIGS 2022 — Acesso Direto',exact:true}).click();
+ await page.getByRole('button',{name:'Iniciar folha'}).click();
+ await page.getByLabel('Questão 1',{exact:true}).selectOption('B');
+ await page.reload();
+ await expect(page.getByLabel('Questão 1',{exact:true})).toHaveValue('B');
+ await expect(page.getByRole('link',{name:'Gabarito definitivo oficial'})).toHaveCount(0);
+ await page.getByRole('button',{name:'Entregar folha'}).click();
+ await page.getByRole('button',{name:'Confirmar entrega'}).click();
+ await expect(page.getByText('1 corretas · 0 erradas · 96 em branco · 3 anuladas')).toBeVisible();
+ await page.getByLabel('Filtrar resultado').selectOption('anulada');
+ const rows = page.locator('#folha .file-list li');
+ await expect(rows).toHaveCount(3);
+ await expect(rows.first()).toContainText('14. anulada');
+});
