@@ -1,0 +1,135 @@
+{
+  "schemaVersion": 1,
+  "id": "crianca-rebaixamento-consciencia-avaliacao-inicial",
+  "legacyIndex": null,
+  "area": "Pediatria",
+  "specialty": "Emergências Pediátricas",
+  "title": "Rebaixamento de consciência na criança: o que checar na avaliação inicial",
+  "subtitle": "Estabilização, glicemia rápida, linha do tempo e causas que podem coexistir",
+  "summary": [
+    [
+      "Estabilize em paralelo à investigação",
+      "Acione equipe de emergência, avalie via aérea, respiração e circulação e inicie medidas necessárias. Cheque rapidamente glicemia e obtenha sinais vitais. Um achado reversível não exclui necessidade de investigar uma causa concorrente."
+    ],
+    [
+      "Pergunte o que mudou em relação ao estado habitual",
+      "Família e cuidadores podem identificar mudança sutil, principalmente em crianças com condições de base. Reveja cronologia, crise convulsiva, febre, trauma, ingestão e acesso a medicamentos. Faça reavaliações neurológicas seriadas conforme recursos e gravidade."
+    ],
+    [
+      "Não atribua toda sonolência a um evento presumido",
+      "Se recuperação não segue curso esperado, reavalie hipóteses como convulsão persistente, intoxicação, infecção e trauma. Sinais focais, instabilidade ou deterioração exigem escalonamento imediato. A escolha de exames depende da hipótese e do estado clínico."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Estabilize em paralelo à investigação",
+      "html": "<p>Acione equipe de emergência, avalie via aérea, respiração e circulação e inicie medidas necessárias. Cheque rapidamente glicemia e obtenha sinais vitais. Um achado reversível não exclui necessidade de investigar uma causa concorrente.</p>"
+    },
+    {
+      "title": "Pergunte o que mudou em relação ao estado habitual",
+      "html": "<p>Família e cuidadores podem identificar mudança sutil, principalmente em crianças com condições de base. Reveja cronologia, crise convulsiva, febre, trauma, ingestão e acesso a medicamentos. Faça reavaliações neurológicas seriadas conforme recursos e gravidade.</p>"
+    },
+    {
+      "title": "Não atribua toda sonolência a um evento presumido",
+      "html": "<p>Se recuperação não segue curso esperado, reavalie hipóteses como convulsão persistente, intoxicação, infecção e trauma. Sinais focais, instabilidade ou deterioração exigem escalonamento imediato. A escolha de exames depende da hipótese e do estado clínico.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "Royal Children's Hospital — alteração do estado de consciência",
+      "url": "https://www.rch.org.au/clinicalguide/guideline_index/Altered_conscious_state/"
+    },
+    {
+      "title": "Royal Children's Hospital — hipoglicemia em crianças",
+      "url": "https://www.rch.org.au/clinicalguide/guideline_index/Hypoglycaemia/"
+    }
+  ],
+  "case": {
+    "title": "Sonolência após episódio que pode ter sido uma crise",
+    "presentation": "Criança permanece pouco responsiva após evento não confirmado e ainda não teve glicemia medida.",
+    "question": "Qual prioridade?",
+    "options": [
+      "Estabilização e verificação rápida de glicemia, com investigação em paralelo",
+      "Aguardar o efeito passar sem reavaliar",
+      "Solicitar imagem antes de qualquer medida de estabilização",
+      "Assumir intoxicação por exclusão sem dados"
+    ],
+    "answer": 0,
+    "explanation": "Glicemia e suporte imediato podem identificar e corrigir causas urgentes sem atrasar investigação.",
+    "reference": {
+      "title": "Royal Children's Hospital — alteração do estado de consciência",
+      "url": "https://www.rch.org.au/clinicalguide/guideline_index/Altered_conscious_state/"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "crianca-rebaixamento-consciencia-avaliacao-inicial:f001",
+      "question": "Quando a sonolência não deve ser atribuída apenas ao período pós-crise?",
+      "answer": "Quando é prolongada, progressiva ou acompanhada de instabilidade, sinais focais ou achados que apontem outra causa."
+    },
+    {
+      "id": "crianca-rebaixamento-consciencia-avaliacao-inicial:f002",
+      "question": "Corrigir uma alteração de glicemia encerra a investigação?",
+      "answer": "Não necessariamente. Reavalie recuperação, causa e possibilidade de outros processos em paralelo."
+    }
+  ],
+  "questions": [
+    {
+      "id": "crianca-rebaixamento-consciencia-avaliacao-inicial:q001",
+      "stem": "Uma criança é trazida por familiares por alteração aguda do comportamento seguida de sonolência. Houve relato impreciso de movimentos anormais, sem crise confirmada. Ela ainda não retornou ao estado habitual, e a equipe não mediu glicemia nem organizou a avaliação inicial de via aérea e circulação.\n\nQual é a melhor sequência de raciocínio?",
+      "options": [
+        "Presumir sonolência pós-crise e observar sem medidas iniciais",
+        "Acionar avaliação de emergência, verificar suporte imediato e glicemia e investigar causas em paralelo",
+        "Enviar diretamente para imagem antes de checar estabilidade",
+        "Esperar descrição perfeita dos movimentos antes de agir"
+      ],
+      "answer": 1,
+      "explanation": "Suporte e triagem de uma causa reversível como glicemia alterada podem ocorrer imediatamente enquanto a equipe procura pistas de trauma, infecção ou outras causas.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Uma criança é trazida por familiares por alteração aguda do comportamento seguida de sonolência. Houve relato impreciso de movimentos anormais, sem crise confirmada. Ela ainda não retornou ao estado habitual, e a equipe não mediu glicemia nem organizou a avaliação inicial de via aérea e circulação.\n\nQual é a melhor sequência de raciocínio?",
+        "options": [
+          "Presumir sonolência pós-crise e observar sem medidas iniciais",
+          "Acionar avaliação de emergência, verificar suporte imediato e glicemia e investigar causas em paralelo",
+          "Enviar diretamente para imagem antes de checar estabilidade",
+          "Esperar descrição perfeita dos movimentos antes de agir"
+        ],
+        "answer": 1,
+        "why": [
+          "A possibilidade de estado pós-crise não é suficiente para excluir problemas tratáveis e não dispensa avaliação inicial da estabilidade nem reavaliação neurológica.",
+          "Suporte e triagem de uma causa reversível como glicemia alterada podem ocorrer imediatamente enquanto a equipe procura pistas de trauma, infecção ou outras causas.",
+          "Imagem pode ter indicação, mas não deve substituir a avaliação e estabilização iniciais nem atrasar identificação de alterações prontamente tratáveis.",
+          "O relato é útil para formular hipóteses, mas a equipe não precisa de uma história completa para iniciar ações de estabilização e avaliação urgente."
+        ],
+        "key": "No rebaixamento de consciência, estabilizar e investigar são ações paralelas.",
+        "ref": "Royal Children's Hospital — alteração do estado de consciência",
+        "url": "https://www.rch.org.au/clinicalguide/guideline_index/Altered_conscious_state/",
+        "checkedOn": "2026-12-07",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Os candidatos examinados foram excluídos por marca explícita de republicação não autorizada. Síntese temática do cenário pediátrico com diretrizes oficiais, sem crédito de leitura.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-07",
+    "acervoConsultado": false,
+    "externalReview": [
+      {
+        "title": "Royal Children's Hospital — alteração do estado de consciência",
+        "url": "https://www.rch.org.au/clinicalguide/guideline_index/Altered_conscious_state/",
+        "scope": "Avaliação inicial, estabilização e investigação orientada por hipóteses."
+      },
+      {
+        "title": "Royal Children's Hospital — hipoglicemia em crianças",
+        "url": "https://www.rch.org.au/clinicalguide/guideline_index/Hypoglycaemia/",
+        "scope": "Manifestações neuroglicopênicas e necessidade de avaliação rápida em alterações de consciência."
+      }
+    ],
+    "sourceCoverage": []
+  }
+}

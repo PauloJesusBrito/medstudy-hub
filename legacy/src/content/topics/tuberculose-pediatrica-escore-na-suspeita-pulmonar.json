@@ -1,0 +1,135 @@
+{
+  "schemaVersion": 1,
+  "id": "tuberculose-pediatrica-escore-na-suspeita-pulmonar",
+  "legacyIndex": null,
+  "area": "Pediatria",
+  "specialty": "Infectologia Pediátrica",
+  "title": "Tuberculose pulmonar na infância: por que um exame negativo não encerra a suspeita",
+  "subtitle": "Contato, sintomas persistentes, imagem e escore brasileiro",
+  "summary": [
+    [
+      "Comece pelo quadro e pelo contato",
+      "Sintomas respiratórios persistentes, febre, perda ponderal ou dificuldade de ganhar peso podem ser pistas. Pergunte por exposição domiciliar e história do caso índice; um contato aumenta a suspeita, mas não confirma doença ativa na criança."
+    ],
+    [
+      "Resultado negativo não exclui doença paucibacilar",
+      "Crianças podem não expectorar e a quantidade de bacilos pode ser pequena. Busque confirmação microbiológica quando viável e interprete a qualidade das amostras. O escore brasileiro integra história, radiografia, exposição, teste tuberculínico e elementos nutricionais em cenários previstos no manual."
+    ],
+    [
+      "Diferencie doença ativa de contato sem doença",
+      "Resultado imunológico isolado não confirma doença ativa. Avalie sintomas e imagem e organize seguimento com a rede local. Quando a investigação é inconclusiva, considere outras causas, exames adicionais e reavaliação especializada em vez de encerrar apenas pelo teste negativo."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Comece pelo quadro e pelo contato",
+      "html": "<p>Sintomas respiratórios persistentes, febre, perda ponderal ou dificuldade de ganhar peso podem ser pistas. Pergunte por exposição domiciliar e história do caso índice; um contato aumenta a suspeita, mas não confirma doença ativa na criança.</p>"
+    },
+    {
+      "title": "Resultado negativo não exclui doença paucibacilar",
+      "html": "<p>Crianças podem não expectorar e a quantidade de bacilos pode ser pequena. Busque confirmação microbiológica quando viável e interprete a qualidade das amostras. O escore brasileiro integra história, radiografia, exposição, teste tuberculínico e elementos nutricionais em cenários previstos no manual.</p>"
+    },
+    {
+      "title": "Diferencie doença ativa de contato sem doença",
+      "html": "<p>Resultado imunológico isolado não confirma doença ativa. Avalie sintomas e imagem e organize seguimento com a rede local. Quando a investigação é inconclusiva, considere outras causas, exames adicionais e reavaliação especializada em vez de encerrar apenas pelo teste negativo.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "Ministério da Saúde — Manual de recomendações para o controle da tuberculose no Brasil",
+      "url": "https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/svsa/tuberculose/manual-de-recomendacoes-e-controle-da-tuberculose-no-brasil-2a-ed.pdf/view"
+    },
+    {
+      "title": "Ministério da Saúde — diagnóstico laboratorial da tuberculose",
+      "url": "https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/svsa/tuberculose/manual-de-recomendacoes-e-para-diagnostico-laboratorial-de-tuberculose-e-micobacterias-nao-tuberculosas-de-interesse-em-saude-publica-no-brasil.pdf/view"
+    }
+  ],
+  "case": {
+    "title": "Contato domiciliar e sintomas persistentes",
+    "presentation": "Criança teve contato domiciliar com tuberculose pulmonar, tem tosse prolongada, perda de peso e exame molecular inicial negativo.",
+    "question": "Qual conduta de raciocínio é adequada?",
+    "options": [
+      "Excluir tuberculose pelo teste inicial negativo",
+      "Integrar clínica, exposição, radiografia e escore quando aplicável, buscando confirmação quando viável",
+      "Confirmar doença ativa pelo contato isolado",
+      "Usar apenas teste imunológico sem considerar imagem"
+    ],
+    "answer": 1,
+    "explanation": "A sensibilidade da investigação microbiológica é limitada em parte dos casos pediátricos; é necessário integrar dados.",
+    "reference": {
+      "title": "Ministério da Saúde — Manual de recomendações para o controle da tuberculose no Brasil",
+      "url": "https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/svsa/tuberculose/manual-de-recomendacoes-e-controle-da-tuberculose-no-brasil-2a-ed.pdf/view"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "tuberculose-pediatrica-escore-na-suspeita-pulmonar:f001",
+      "question": "Teste imunológico positivo distingue doença ativa de infecção sem doença?",
+      "answer": "Não. É necessário correlacionar com sintomas, imagem e avaliação apropriada."
+    },
+    {
+      "id": "tuberculose-pediatrica-escore-na-suspeita-pulmonar:f002",
+      "question": "O escore substitui toda tentativa de confirmação?",
+      "answer": "Não. Ele apoia a avaliação em cenários previstos. A confirmação bacteriológica continua útil quando possível."
+    }
+  ],
+  "questions": [
+    {
+      "id": "tuberculose-pediatrica-escore-na-suspeita-pulmonar:q001",
+      "stem": "Uma criança tem contato domiciliar com pessoa com tuberculose pulmonar, tosse persistente, perda ponderal e radiografia com alterações que precisam de correlação. Uma amostra respiratória foi negativa no teste rápido molecular. A equipe precisa decidir se esse resultado isolado torna desnecessário prosseguir na investigação.\n\nQual plano é mais apropriado?",
+      "options": [
+        "Encerrar investigação porque o teste negativo tem sensibilidade plena em crianças",
+        "Integrar clínica, contato, imagem e escore quando aplicável, procurando confirmação adequada e diferenciais",
+        "Diagnosticar doença ativa só pelo contato, sem revisar sintomas e imagem",
+        "Classificar como infecção sem doença exclusivamente pelo resultado inicial negativo"
+      ],
+      "answer": 1,
+      "explanation": "A decisão pediátrica usa múltiplos elementos, busca confirmação quando viável e evita reduzir diagnóstico a um resultado isolado ou a um fator de risco.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Uma criança tem contato domiciliar com pessoa com tuberculose pulmonar, tosse persistente, perda ponderal e radiografia com alterações que precisam de correlação. Uma amostra respiratória foi negativa no teste rápido molecular. A equipe precisa decidir se esse resultado isolado torna desnecessário prosseguir na investigação.\n\nQual plano é mais apropriado?",
+        "options": [
+          "Encerrar investigação porque o teste negativo tem sensibilidade plena em crianças",
+          "Integrar clínica, contato, imagem e escore quando aplicável, procurando confirmação adequada e diferenciais",
+          "Diagnosticar doença ativa só pelo contato, sem revisar sintomas e imagem",
+          "Classificar como infecção sem doença exclusivamente pelo resultado inicial negativo"
+        ],
+        "answer": 1,
+        "why": [
+          "Um resultado negativo pode ocorrer em doença paucibacilar ou com amostra limitada e não encerra investigação diante de história e imagem sugestivas.",
+          "A decisão pediátrica usa múltiplos elementos, busca confirmação quando viável e evita reduzir diagnóstico a um resultado isolado ou a um fator de risco.",
+          "O contato aumenta a probabilidade, mas também pode ocorrer sem doença ativa, por isso a avaliação clínica e de imagem continua indispensável.",
+          "Classificar infecção sem doença exige avaliação para excluir doença ativa, o que não pode ser feito somente com um teste molecular negativo."
+        ],
+        "key": "Na infância, o diagnóstico exige integrar evidências quando a microbiologia é negativa.",
+        "ref": "Ministério da Saúde — Manual de recomendações para o controle da tuberculose no Brasil",
+        "url": "https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/svsa/tuberculose/manual-de-recomendacoes-e-controle-da-tuberculose-no-brasil-2a-ed.pdf/view",
+        "checkedOn": "2026-12-07",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Os candidatos examinados foram excluídos por marca explícita de republicação não autorizada. Síntese temática com materiais oficiais, sem crédito de leitura.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-07",
+    "acervoConsultado": false,
+    "externalReview": [
+      {
+        "title": "Ministério da Saúde — Manual de recomendações para o controle da tuberculose no Brasil",
+        "url": "https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/svsa/tuberculose/manual-de-recomendacoes-e-controle-da-tuberculose-no-brasil-2a-ed.pdf/view",
+        "scope": "Diagnóstico em crianças e adolescentes e uso de critérios clínico-epidemiológicos."
+      },
+      {
+        "title": "Ministério da Saúde — diagnóstico laboratorial da tuberculose",
+        "url": "https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/svsa/tuberculose/manual-de-recomendacoes-e-para-diagnostico-laboratorial-de-tuberculose-e-micobacterias-nao-tuberculosas-de-interesse-em-saude-publica-no-brasil.pdf/view",
+        "scope": "Tipos de amostra e interpretação da confirmação laboratorial."
+      }
+    ],
+    "sourceCoverage": []
+  }
+}

@@ -1,0 +1,126 @@
+{
+  "schemaVersion": 1,
+  "id": "ulcera-genital-avaliacao-sifilis-herpes",
+  "legacyIndex": null,
+  "area": "Ginecologia e Obstetrícia",
+  "specialty": "Ginecologia",
+  "title": "Úlcera genital: por que a aparência não distingue sempre sífilis e herpes",
+  "subtitle": "História, exame, testes e seguimento na atenção primária",
+  "summary": [
+    [
+      "O aspecto é pista, não prova etiológica",
+      "Lesão única indolor pode sugerir sífilis, enquanto vesículas ou erosões dolorosas podem sugerir herpes, mas apresentações atípicas e coinfecções ocorrem. Explore cronologia, reaparecimento prévio, dor, exposição e outras manifestações."
+    ],
+    [
+      "Combine investigação e decisão clínica",
+      "Ofereça testes conforme protocolo e contexto e verifique se há condição que mude urgência ou avaliação, como gestação. Resultado inicial negativo pode requerer reavaliação quando suspeita persiste; não atrase conduta indicada pelo PCDT por depender de confirmação futura."
+    ],
+    [
+      "Planeje retorno e examine diagnósticos não infecciosos",
+      "Oriente acompanhamento, prevenção e avaliação de parcerias conforme diagnóstico e diretriz. Úlcera persistente, atípica ou sem resposta pede reconsiderar etiologia, inclusive causas inflamatórias, traumáticas ou neoplásicas."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "O aspecto é pista, não prova etiológica",
+      "html": "<p>Lesão única indolor pode sugerir sífilis, enquanto vesículas ou erosões dolorosas podem sugerir herpes, mas apresentações atípicas e coinfecções ocorrem. Explore cronologia, reaparecimento prévio, dor, exposição e outras manifestações.</p>"
+    },
+    {
+      "title": "Combine investigação e decisão clínica",
+      "html": "<p>Ofereça testes conforme protocolo e contexto e verifique se há condição que mude urgência ou avaliação, como gestação. Resultado inicial negativo pode requerer reavaliação quando suspeita persiste; não atrase conduta indicada pelo PCDT por depender de confirmação futura.</p>"
+    },
+    {
+      "title": "Planeje retorno e examine diagnósticos não infecciosos",
+      "html": "<p>Oriente acompanhamento, prevenção e avaliação de parcerias conforme diagnóstico e diretriz. Úlcera persistente, atípica ou sem resposta pede reconsiderar etiologia, inclusive causas inflamatórias, traumáticas ou neoplásicas.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "Ministério da Saúde — PCDT para atenção integral às pessoas com IST",
+      "url": "https://www.gov.br/saude/pt-br/assuntos/pcdt/a/atencao-integral-as-pessoas-com-infeccoes-sexualmente-transmissiveis/view"
+    }
+  ],
+  "case": {
+    "title": "Úlcera dolorosa com aspecto pouco específico",
+    "presentation": "Pessoa apresenta lesão genital recente e suspeita de IST. A lesão dói, mas não teve vesículas reconhecidas.",
+    "question": "Qual abordagem é melhor?",
+    "options": [
+      "Excluir sífilis porque a lesão dói",
+      "Usar exame e história para orientar testes e conduta conforme PCDT, sem fechar diagnóstico só pela aparência",
+      "Aguardar cicatrização e não orientar acompanhamento",
+      "Diagnosticar herpes com certeza pelo relato de dor"
+    ],
+    "answer": 1,
+    "explanation": "Dor e aspecto ajudam, mas não excluem sífilis, herpes atípico, coinfecção ou outras causas.",
+    "reference": {
+      "title": "Ministério da Saúde — PCDT para atenção integral às pessoas com IST",
+      "url": "https://www.gov.br/saude/pt-br/assuntos/pcdt/a/atencao-integral-as-pessoas-com-infeccoes-sexualmente-transmissiveis/view"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "ulcera-genital-avaliacao-sifilis-herpes:f001",
+      "question": "Uma úlcera dolorosa exclui sífilis?",
+      "answer": "Não. O aspecto clássico ajuda no raciocínio, mas não substitui avaliação e testes apropriados."
+    },
+    {
+      "id": "ulcera-genital-avaliacao-sifilis-herpes:f002",
+      "question": "Como proceder se a lesão não melhora?",
+      "answer": "Reavaliar a hipótese, investigar causas alternativas conforme o contexto e considerar encaminhamento."
+    }
+  ],
+  "questions": [
+    {
+      "id": "ulcera-genital-avaliacao-sifilis-herpes:q001",
+      "stem": "Uma pessoa apresenta úlcera genital há poucos dias, moderadamente dolorosa, sem vesículas claramente identificadas. A história inclui exposição sexual recente. Ela não tem certeza sobre lesões anteriores. Um colega propõe escolher a etiologia apenas pela descrição e dispensar todos os testes ou a reavaliação posterior.\n\nQual é a estratégia mais apropriada?",
+      "options": [
+        "Assumir que dor confirma herpes e excluir qualquer outra causa",
+        "Avaliar história e exame, oferecer investigação conforme PCDT e planejar conduta e seguimento com base no risco",
+        "Descartar qualquer IST porque não houve vesículas observadas",
+        "Esperar passar sem orientar retorno, mesmo se persistir"
+      ],
+      "answer": 1,
+      "explanation": "O manejo deve considerar contexto, disponibilidade de testes, sinais associados e recomendações do protocolo, com retorno se resultados ou evolução exigirem revisão.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Uma pessoa apresenta úlcera genital há poucos dias, moderadamente dolorosa, sem vesículas claramente identificadas. A história inclui exposição sexual recente. Ela não tem certeza sobre lesões anteriores. Um colega propõe escolher a etiologia apenas pela descrição e dispensar todos os testes ou a reavaliação posterior.\n\nQual é a estratégia mais apropriada?",
+        "options": [
+          "Assumir que dor confirma herpes e excluir qualquer outra causa",
+          "Avaliar história e exame, oferecer investigação conforme PCDT e planejar conduta e seguimento com base no risco",
+          "Descartar qualquer IST porque não houve vesículas observadas",
+          "Esperar passar sem orientar retorno, mesmo se persistir"
+        ],
+        "answer": 1,
+        "why": [
+          "Dor pode ajudar a formular hipóteses, mas existe sobreposição clínica e ela não exclui sífilis, coinfecções ou condições não infecciosas possíveis.",
+          "O manejo deve considerar contexto, disponibilidade de testes, sinais associados e recomendações do protocolo, com retorno se resultados ou evolução exigirem revisão.",
+          "Vesículas podem passar despercebidas e ausência delas não exclui outras ISTs. A investigação deve considerar apresentação completa, não um sinal ausente.",
+          "Lesões persistentes ou com aspecto atípico precisam de reavaliação; esperar sem plano pode atrasar diagnóstico e seguimento apropriados para a pessoa e parcerias."
+        ],
+        "key": "Na úlcera genital, não deixe um único aspecto decidir a etiologia.",
+        "ref": "Ministério da Saúde — PCDT para atenção integral às pessoas com IST",
+        "url": "https://www.gov.br/saude/pt-br/assuntos/pcdt/a/atencao-integral-as-pessoas-com-infeccoes-sexualmente-transmissiveis/view",
+        "checkedOn": "2026-12-07",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Os candidatos examinados foram excluídos por marca explícita de republicação não autorizada. Síntese própria a partir do PCDT, sem crédito de leitura.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-07",
+    "acervoConsultado": false,
+    "externalReview": [
+      {
+        "title": "Ministério da Saúde — PCDT para atenção integral às pessoas com IST",
+        "url": "https://www.gov.br/saude/pt-br/assuntos/pcdt/a/atencao-integral-as-pessoas-com-infeccoes-sexualmente-transmissiveis/view",
+        "scope": "Fluxo sindrômico, diagnóstico diferencial, testagem e manejo de úlceras genitais."
+      }
+    ],
+    "sourceCoverage": []
+  }
+}

@@ -1,0 +1,126 @@
+{
+  "schemaVersion": 1,
+  "id": "cefaleia-pediatrica-quando-investigar-sinais-alarme",
+  "legacyIndex": null,
+  "area": "Pediatria",
+  "specialty": "Neurologia Pediátrica",
+  "title": "Cefaleia pediátrica: quando exame normal não encerra a avaliação",
+  "subtitle": "Mudança progressiva, sinais de alerta e uso seletivo de neuroimagem",
+  "summary": [
+    [
+      "Caracterize o padrão e o que mudou",
+      "Pergunte início, evolução, sono, vômitos, febre, trauma e uso de medicamentos. Cefaleia nova, progressiva ou acompanhada de sinais neurológicos exige atenção. Avalie efeitos sobre escola, brincadeiras e atividades."
+    ],
+    [
+      "Integre sinais do exame e história",
+      "Pressão arterial, avaliação neurológica e exame direcionado ajudam na estratificação. Déficit focal, alteração de marcha, sinais meníngeos ou rebaixamento de consciência são situações de maior urgência. Um exame inicial normal não apaga uma história progressiva com outros alertas."
+    ],
+    [
+      "Evite exames de rotina sem indicação",
+      "Em cefaleias recorrentes estáveis, sem sinais de alerta, a neuroimagem geralmente não é necessária de rotina. Na presença de alertas, escolha a estratégia conforme a hipótese, a urgência e o fluxo de pediatria e neurologia."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Caracterize o padrão e o que mudou",
+      "html": "<p>Pergunte início, evolução, sono, vômitos, febre, trauma e uso de medicamentos. Cefaleia nova, progressiva ou acompanhada de sinais neurológicos exige atenção. Avalie efeitos sobre escola, brincadeiras e atividades.</p>"
+    },
+    {
+      "title": "Integre sinais do exame e história",
+      "html": "<p>Pressão arterial, avaliação neurológica e exame direcionado ajudam na estratificação. Déficit focal, alteração de marcha, sinais meníngeos ou rebaixamento de consciência são situações de maior urgência. Um exame inicial normal não apaga uma história progressiva com outros alertas.</p>"
+    },
+    {
+      "title": "Evite exames de rotina sem indicação",
+      "html": "<p>Em cefaleias recorrentes estáveis, sem sinais de alerta, a neuroimagem geralmente não é necessária de rotina. Na presença de alertas, escolha a estratégia conforme a hipótese, a urgência e o fluxo de pediatria e neurologia.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "Royal Children's Hospital — diretriz de cefaleia em crianças",
+      "url": "https://www.rch.org.au/clinicalguide/guideline_index/headache/"
+    }
+  ],
+  "case": {
+    "title": "Dor mais frequente e novos vômitos",
+    "presentation": "Escolar com história recente de dor de cabeça agora a apresenta com piora progressiva e vômitos matinais recorrentes.",
+    "question": "Qual decisão é mais apropriada?",
+    "options": [
+      "Investigar de modo dirigido e avaliar urgência pelos sinais de alerta",
+      "Atribuir toda cefaleia à escola",
+      "Pedir imagem para toda criança com qualquer dor",
+      "Excluir causa secundária se a avaliação de força estiver normal"
+    ],
+    "answer": 0,
+    "explanation": "Mudança progressiva e vômitos recorrentes precisam de avaliação clínica dirigida.",
+    "reference": {
+      "title": "Royal Children's Hospital — diretriz de cefaleia em crianças",
+      "url": "https://www.rch.org.au/clinicalguide/guideline_index/headache/"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "cefaleia-pediatrica-quando-investigar-sinais-alarme:f001",
+      "question": "Toda cefaleia pediátrica precisa de neuroimagem?",
+      "answer": "Não. O exame e a presença de alertas é que orientam investigação adicional."
+    },
+    {
+      "id": "cefaleia-pediatrica-quando-investigar-sinais-alarme:f002",
+      "question": "O que torna a cefaleia mais urgente?",
+      "answer": "Alteração neurológica, sinais meníngeos, deterioração de consciência ou outros sinais de alerta conforme o quadro."
+    }
+  ],
+  "questions": [
+    {
+      "id": "cefaleia-pediatrica-quando-investigar-sinais-alarme:q001",
+      "stem": "Um escolar tem cefaleia que mudou de padrão ao longo de três semanas, tornando-se mais frequente e associada a vômitos matinais em vários dias. Na unidade a criança está alerta e sem fraqueza evidente. A família pergunta se a avaliação neurológica inicial aparentemente normal permite tratar sem reavaliar a história.\n\nQual abordagem é mais adequada?",
+      "options": [
+        "Tratar como cefaleia primária sem avaliação adicional porque a força parece normal",
+        "Valorizar o padrão progressivo e os vômitos e organizar investigação proporcional aos sinais de alerta",
+        "Solicitar neuroimagem em toda dor de cabeça pediátrica, mesmo sem alertas",
+        "Esperar o surgimento de perda de consciência para considerar nova avaliação"
+      ],
+      "answer": 1,
+      "explanation": "A combinação de progressão e vômitos pede exame completo e decisão dirigida sobre investigação e encaminhamento, mesmo sem fraqueza evidente na triagem.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Um escolar tem cefaleia que mudou de padrão ao longo de três semanas, tornando-se mais frequente e associada a vômitos matinais em vários dias. Na unidade a criança está alerta e sem fraqueza evidente. A família pergunta se a avaliação neurológica inicial aparentemente normal permite tratar sem reavaliar a história.\n\nQual abordagem é mais adequada?",
+        "options": [
+          "Tratar como cefaleia primária sem avaliação adicional porque a força parece normal",
+          "Valorizar o padrão progressivo e os vômitos e organizar investigação proporcional aos sinais de alerta",
+          "Solicitar neuroimagem em toda dor de cabeça pediátrica, mesmo sem alertas",
+          "Esperar o surgimento de perda de consciência para considerar nova avaliação"
+        ],
+        "answer": 1,
+        "why": [
+          "A normalidade de um componente do exame não exclui causas secundárias quando a história mostra mudança progressiva e sintomas associados de alerta.",
+          "A combinação de progressão e vômitos pede exame completo e decisão dirigida sobre investigação e encaminhamento, mesmo sem fraqueza evidente na triagem.",
+          "A investigação seletiva é preferível, pois crianças com quadro estável e sem alertas geralmente não precisam de imagem de rotina ou exposição desnecessária.",
+          "Aguardar deterioração grave pode atrasar a avaliação de uma causa tratável e não é necessário para reconhecer que a história já merece atenção."
+        ],
+        "key": "Em pediatria, tendência e sintomas associados importam tanto quanto o exame inicial.",
+        "ref": "Royal Children's Hospital — diretriz de cefaleia em crianças",
+        "url": "https://www.rch.org.au/clinicalguide/guideline_index/headache/",
+        "checkedOn": "2026-12-07",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Os candidatos examinados foram excluídos por marca explícita de republicação não autorizada. Síntese temática com diretriz oficial, sem crédito de leitura.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-07",
+    "acervoConsultado": false,
+    "externalReview": [
+      {
+        "title": "Royal Children's Hospital — diretriz de cefaleia em crianças",
+        "url": "https://www.rch.org.au/clinicalguide/guideline_index/headache/",
+        "scope": "Sinais de alerta, exame neurológico, avaliação urgente e indicações de investigação."
+      }
+    ],
+    "sourceCoverage": []
+  }
+}
