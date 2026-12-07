@@ -115,3 +115,20 @@ test('SES-DF separa seleção regular e vagas remanescentes de 2024',()=>{
  expect(examsFor('AC','','').map(e=>e.id)).toContain('fundhacre');
  expect(publicOfficialSheets('fundhacre')).toHaveLength(0);
 });
+
+test('Enamed distingue anulação de exclusão do cálculo, respeita ano e caderno',()=>{
+ const enamed=publicOfficialSheets('enare').filter(p=>p.id.startsWith('enamed-'));
+ expect(enamed.map(e=>[e.edition,e.questions,e.minutes,e.alternatives])).toEqual([['2026',100,300,4],['2025',100,300,4]]);
+ const p26=findOfficialSheet('enamed-2026-caderno-1');
+ const p25=findOfficialSheet('enamed-2025-caderno-1');
+ if(!p26||!p25||!('excluded' in p26)||!Array.isArray(p26.excluded)||!('excluded' in p25)||!Array.isArray(p25.excluded))throw Error('Dados do Inep não encontrados.');
+ const s:Array<'A'|null>=Array(100).fill(null);
+ s[11]='A';s[25]='A';
+ const r26=gradeOfficialSheet(p26.answers,s,p26.excluded);
+ expect(r26).toMatchObject({hits:0,wrong:0,blank:94,valid:94,excluded:4,annulled:2});
+ expect(r26.rows[11]).toMatchObject({verdict:'desconsiderada',answer:'A',selected:'A'});
+ expect(r26.rows[25]).toMatchObject({verdict:'anulada',answer:null,selected:'A'});
+ const r25=gradeOfficialSheet(p25.answers,Array(100).fill(null),p25.excluded);
+ expect(r25).toMatchObject({valid:90,blank:90,excluded:3,annulled:7});
+ expect(r25.rows[1]).toMatchObject({verdict:'desconsiderada',answer:null});
+});

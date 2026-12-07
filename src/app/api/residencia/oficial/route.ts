@@ -16,5 +16,5 @@ export async function POST(request: Request) {
   if(!exam) return Response.json({error:'Caderno não encontrado.'},{status:404,headers});
   if(body.marks.length!==exam.questions||body.marks.some(m=>m!==null && !['A','B','C','D','E'].slice(0,exam.alternatives).includes(m)))
     return Response.json({error:'Confira as alternativas e a quantidade de respostas.'},{status:400,headers});
-  return Response.json(gradeOfficialSheet(exam.answers,body.marks as OfficialMark[]),{headers});
+  return Response.json(gradeOfficialSheet(exam.answers,body.marks as OfficialMark[], 'excluded' in exam && Array.isArray(exam.excluded) ? exam.excluded : []),{headers});
 }

@@ -1219,5 +1219,401 @@
         "url": "https://sistemas.institutoverbena.ufg.br/2026/coreme-ses/sistema/provas_gabaritos/provas/%C3%81REAS%20B%C3%81SICAS%20E%20ESPECIALIDADES%20DE%20ACESSO%20DIRETO%20(R1)%20TIPO%20A.pdf"
       }
     ]
+  },
+  {
+    "id": "res-enamed-2025-mra-hipercalemia",
+    "area": "Clínica Médica",
+    "theme": "Segurança antes de iniciar antagonista mineralocorticoide",
+    "stem": "Um homem de 66 anos com insuficiência cardíaca sintomática e fração de ejeção de 31% é avaliado para iniciar espironolactona. A filtração estimada é 42 mL/min/1,73 m² e o potássio é 5,4 mEq/L em duas amostras sem hemólise. Qual é a melhor decisão agora?",
+    "options": [
+      "Iniciar espironolactona porque a filtração está acima de 30.",
+      "Adiar, revisar as causas da hipercalemia e repetir o potássio antes de reconsiderar.",
+      "Iniciar eplerenona sem monitoramento, pois não eleva o potássio.",
+      "Acrescentar suplemento de potássio e iniciar espironolactona."
+    ],
+    "answer": 1,
+    "explanations": [
+      "A função renal não é o único critério de início.",
+      "A diretriz recomenda filtração estimada acima de 30 e potássio abaixo de 5,0; a hipercalemia confirmada deve ser abordada primeiro.",
+      "A eplerenona também pode agravar a hipercalemia.",
+      "Suplementar potássio pode agravar a alteração já presente."
+    ],
+    "evidence": {
+      "title": "AHA/ACC/HFSA Guideline for the Management of Heart Failure",
+      "url": "https://doi.org/10.1161/CIR.0000000000001063",
+      "year": 2022,
+      "section": "7.3.3, elegibilidade e monitoramento"
+    },
+    "origins": [
+      {
+        "exam": "enare",
+        "year": 2025,
+        "question": 1,
+        "url": "https://download.inep.gov.br/enamed/provas_e_gabaritos/2025_caderno_1_preliminar.pdf"
+      }
+    ]
+  },
+  {
+    "id": "res-enamed-2025-tce-ventilacao-profilatica",
+    "area": "Cirurgia",
+    "theme": "Ventilação no traumatismo cranioencefálico grave",
+    "stem": "Após colisão, um paciente com traumatismo cranioencefálico grave está intubado na UTI, com oxigenação e pressão arterial adequadas, PaCO₂ de 39 mmHg e pressão intracraniana controlada, sem sinais de herniação. A equipe discute manter PaCO₂ em 24 mmHg preventivamente por 24 horas. Como avaliar a proposta?",
+    "options": [
+      "Aceitar porque reduzir muito a PaCO₂ aumenta o fluxo cerebral.",
+      "Aceitar se a pressão arterial estiver preservada.",
+      "Não adotar hiperventilação intensa e prolongada de rotina; reavaliar se houver deterioração.",
+      "Desligar a monitorização intracraniana e orientar a ventilação só pela oximetria."
+    ],
+    "answer": 2,
+    "explanations": [
+      "Hipocapnia causa vasoconstrição cerebral e pode reduzir a perfusão.",
+      "Pressão sistêmica preservada não torna segura a hiperventilação profilática prolongada.",
+      "A diretriz desaconselha PaCO₂ de 25 mmHg ou menos como profilaxia prolongada; resgate em deterioração aguda é outro cenário.",
+      "Oximetria não mede PaCO₂ nem pressão intracraniana."
+    ],
+    "evidence": {
+      "title": "Brain Trauma Foundation – Guidelines for the Management of Severe TBI",
+      "url": "https://braintrauma.org/coma/guidelines/severe-tbi",
+      "year": 2016,
+      "section": "Ventilation Therapies"
+    },
+    "origins": [
+      {
+        "exam": "enare",
+        "year": 2025,
+        "question": 3,
+        "url": "https://download.inep.gov.br/enamed/provas_e_gabaritos/2025_caderno_1_preliminar.pdf"
+      }
+    ]
+  },
+  {
+    "id": "res-enamed-2025-endometriose-fertilidade",
+    "area": "Ginecologia e Obstetrícia",
+    "theme": "Endometriose e desejo imediato de gestação",
+    "stem": "Mulher de 33 anos com endometriose confirmada tenta engravidar há 15 meses e tem dor controlada. Pergunta se usar contraceptivo contínuo por seis meses aumentaria sua chance de gestação espontânea. Qual orientação é mais adequada?",
+    "options": [
+      "Não usar supressão ovariana para aumentar a fertilidade; investigar fatores de infertilidade e discutir opções reprodutivas.",
+      "Prescrever contraceptivo combinado contínuo como primeira linha para melhorar a concepção.",
+      "Indicar análogo de GnRH para aumentar a fertilidade espontânea de rotina.",
+      "Adiar a investigação até concluir um ano de supressão."
+    ],
+    "answer": 0,
+    "explanations": [
+      "A ESHRE desaconselha supressão ovariana para melhorar a fertilidade nesse cenário.",
+      "O contraceptivo pode tratar dor, mas não melhora a concepção espontânea.",
+      "O análogo suprime a função ovariana e não deve ser usado para essa finalidade de rotina.",
+      "O adiamento não oferece benefício demonstrado."
+    ],
+    "evidence": {
+      "title": "ESHRE Guideline: Endometriosis",
+      "url": "https://www.eshre.eu/-/media/sitecore-files/Guidelines/Endometriosis/ESHRE-GUIDELINE-ENDOMETRIOSIS-2022_1.pdf",
+      "year": 2022,
+      "section": "Infertilidade associada à endometriose, recomendação 39"
+    },
+    "origins": [
+      {
+        "exam": "enare",
+        "year": 2025,
+        "question": 4,
+        "url": "https://download.inep.gov.br/enamed/provas_e_gabaritos/2025_caderno_1_preliminar.pdf"
+      }
+    ]
+  },
+  {
+    "id": "res-enamed-2025-esporotricose-criterio-cura",
+    "area": "Clínica Médica",
+    "theme": "Seguimento da esporotricose cutânea",
+    "stem": "Uma mulher imunocompetente com esporotricose cutânea fixa confirmada iniciou itraconazol. O nódulo diminuiu e não surgiram novas lesões, mas ainda há pequena área ulcerada, ativa. Qual critério ajuda a planejar o término do tratamento?",
+    "options": [
+      "Suspender ao notar a primeira redução do nódulo.",
+      "Fixar um dia de término sem considerar a lesão.",
+      "Trocar automaticamente por antibiótico pela ulceração residual.",
+      "Acompanhar até cicatrização completa e planejar a manutenção pós-cicatrização conforme orientação clínica."
+    ],
+    "answer": 3,
+    "explanations": [
+      "Melhora inicial não equivale à cicatrização.",
+      "A persistência da lesão ativa deve orientar a duração.",
+      "A cicatrização em curso não prova uma infecção bacteriana.",
+      "O Ministério usa regressão ou cicatrização como critério e orienta manter o medicamento por até um mês após cicatrização completa."
+    ],
+    "evidence": {
+      "title": "Ministério da Saúde – Nota Técnica nº 20/2025: esporotricose humana",
+      "url": "https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/notas-tecnicas/2025/nota-tecnica-no-20-2025-cgtm-dathi-svsa-ms.pdf",
+      "year": 2025,
+      "section": "Formas cutâneas e critério de cura"
+    },
+    "origins": [
+      {
+        "exam": "enare",
+        "year": 2025,
+        "question": 5,
+        "url": "https://download.inep.gov.br/enamed/provas_e_gabaritos/2025_caderno_1_preliminar.pdf"
+      }
+    ]
+  },
+  {
+    "id": "res-enamed-2025-reabilitacao-cardiaca",
+    "area": "Medicina Preventiva e APS",
+    "theme": "Prevenção secundária após síndrome coronariana aguda",
+    "stem": "Um homem de 60 anos prepara a alta após angioplastia por infarto. Está estável, já tem plano de medicamentos e mora longe de um centro de reabilitação. Que medida acrescentar?",
+    "options": [
+      "Aguardar nova angina para encaminhar.",
+      "Encaminhar para reabilitação cardíaca estruturada antes da alta e considerar modalidade domiciliar acompanhada quando apropriada.",
+      "Prescrever repouso prolongado em casa no lugar de programa.",
+      "Considerar a prevenção secundária completa após a angioplastia."
+    ],
+    "answer": 1,
+    "explanations": [
+      "O encaminhamento não depende da recorrência de sintomas.",
+      "A diretriz recomenda encaminhar antes da alta; um programa domiciliar estruturado pode ampliar o acesso.",
+      "Repouso não substitui exercício orientado, educação e manejo de riscos.",
+      "Revascularização não substitui reabilitação nem controle dos fatores de risco."
+    ],
+    "evidence": {
+      "title": "ACC/AHA Guideline for the Management of Patients With Acute Coronary Syndromes",
+      "url": "https://doi.org/10.1161/CIR.0000000000001309",
+      "year": 2025,
+      "section": "Transição após a alta e reabilitação cardíaca"
+    },
+    "origins": [
+      {
+        "exam": "enare",
+        "year": 2025,
+        "question": 6,
+        "url": "https://download.inep.gov.br/enamed/provas_e_gabaritos/2025_caderno_1_preliminar.pdf"
+      }
+    ]
+  },
+  {
+    "id": "res-enamed-2025-sinovite-seronegativa",
+    "area": "Clínica Médica",
+    "theme": "Encaminhamento da sinovite persistente com sorologia negativa",
+    "stem": "Um confeiteiro de 41 anos tem sinovite persistente em várias pequenas articulações de mãos e pés. Fator reumatoide e anti-CCP são negativos, proteína C reativa normal e não há diagnóstico alternativo evidente. Como proceder?",
+    "options": [
+      "Descartar artrite inflamatória pela sorologia.",
+      "Repetir anticorpos por vários meses e só encaminhar se positivarem.",
+      "Encaminhar com prioridade à reumatologia, sem aguardar mudança dos exames.",
+      "Aguardar erosões radiográficas para justificar encaminhamento."
+    ],
+    "answer": 2,
+    "explanations": [
+      "Sorologia negativa não exclui artrite inflamatória.",
+      "A NICE orienta que os exames na atenção primária não atrasem a referência.",
+      "Sinovite persistente em pequenas articulações ou em mais de uma articulação sustenta encaminhamento prioritário, mesmo com marcadores normais.",
+      "Erosões podem ser tardias e não são pré-requisito."
+    ],
+    "evidence": {
+      "title": "NICE NG100 – Rheumatoid Arthritis in Adults",
+      "url": "https://www.nice.org.uk/guidance/ng100/chapter/recommendations",
+      "year": 2018,
+      "section": "1.1.1–1.1.2"
+    },
+    "origins": [
+      {
+        "exam": "enare",
+        "year": 2025,
+        "question": 8,
+        "url": "https://download.inep.gov.br/enamed/provas_e_gabaritos/2025_caderno_1_preliminar.pdf"
+      }
+    ]
+  },
+  {
+    "id": "res-enamed-2026-delirium-prevencao-multicomponente",
+    "area": "Clínica Médica",
+    "theme": "Prevenção de delirium na internação",
+    "stem": "Uma mulher de 82 anos, previamente sem alteração cognitiva, está orientada na admissão por fratura de quadril. Usa aparelho auditivo e dorme mal fora de casa. Qual plano inicial reduz o risco de delirium?",
+    "options": [
+      "Prescrever benzodiazepínico noturno de rotina.",
+      "Usar contenção física preventiva.",
+      "Intervir somente se aparecer confusão.",
+      "Promover orientação e uso de dispositivos sensoriais, proteger o sono e associar hidratação e mobilização quando seguras."
+    ],
+    "answer": 3,
+    "explanations": [
+      "Sedação rotineira não previne delirium e pode elevar o risco.",
+      "Contenção preventiva pode agravar agitação e imobilidade.",
+      "A prevenção começa na admissão, de acordo com os riscos individuais.",
+      "É um pacote multicomponente individualizado que contempla orientação, percepção, sono e mobilização."
+    ],
+    "evidence": {
+      "title": "NICE CG103 – Delirium: Prevention, Diagnosis and Management",
+      "url": "https://www.nice.org.uk/guidance/cg103/chapter/recommendations",
+      "year": 2023,
+      "section": "1.4, intervenções multicomponentes"
+    },
+    "origins": [
+      {
+        "exam": "enare",
+        "year": 2026,
+        "question": 1,
+        "url": "https://download.inep.gov.br/enamed/provas_e_gabaritos/2026_caderno_1.pdf"
+      }
+    ]
+  },
+  {
+    "id": "res-enamed-2026-trauma-gestante-tomografia",
+    "area": "Ginecologia e Obstetrícia",
+    "theme": "Imagem necessária durante avaliação do trauma na gestação",
+    "stem": "Após estabilização inicial, uma gestante de 26 semanas vítima de trauma contuso precisa, segundo a equipe, de tomografia para excluir lesão interna importante. O ultrassom foi inconclusivo e não há alternativa equivalente em tempo útil. Qual a conduta de imagem?",
+    "options": [
+      "Realizar a tomografia clinicamente indicada com protocolo adequado, sem atraso apenas pela gestação.",
+      "Adiar a investigação por tomografia até o parto.",
+      "Considerar o ultrassom inconclusivo suficiente para excluir lesão.",
+      "Investigar apenas o feto e excluir lesão materna se a avaliação fetal for normal."
+    ],
+    "answer": 0,
+    "explanations": [
+      "ACOG desaconselha reter tomografia necessária quando outro exame não resolve a questão diagnóstica a tempo.",
+      "O atraso pode permitir progressão da lesão.",
+      "Resultado inconclusivo não exclui a lesão suspeita.",
+      "Avaliação fetal complementa, mas não substitui a avaliação materna."
+    ],
+    "evidence": {
+      "title": "ACOG Committee Opinion 723 – Diagnostic Imaging During Pregnancy and Lactation",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28937570/",
+      "year": 2017,
+      "section": "Recomendações sobre exames clinicamente necessários"
+    },
+    "origins": [
+      {
+        "exam": "enare",
+        "year": 2026,
+        "question": 3,
+        "url": "https://download.inep.gov.br/enamed/provas_e_gabaritos/2026_caderno_1.pdf"
+      }
+    ]
+  },
+  {
+    "id": "res-enamed-2026-dengue-plaquetas",
+    "area": "Clínica Médica",
+    "theme": "Queda de plaquetas na dengue",
+    "stem": "Adulto com dengue confirmada permanece em observação, com boa perfusão, sem sangramento, uso de anticoagulantes ou indicação de procedimento invasivo. O hemograma seriado mostra 28.000 plaquetas/mm³. Qual conduta é mais adequada?",
+    "options": [
+      "Transfundir plaquetas automaticamente abaixo de 50.000/mm³.",
+      "Transfundir plasma apenas para elevar as plaquetas.",
+      "Manter vigilância clínica e laboratorial, sem transfundir apenas pelo valor isolado.",
+      "Dar alta sem acompanhamento porque não há sangramento."
+    ],
+    "answer": 2,
+    "explanations": [
+      "A contagem isolada não constitui indicação automática no contexto apresentado.",
+      "Plasma não corrige uma contagem baixa de plaquetas nem há coagulopatia descrita.",
+      "A decisão é guiada pelo quadro clínico e hemorrágico; não se indica transfusão profilática apenas pelo número.",
+      "Ausência de sangramento não dispensa seguimento conforme a evolução."
+    ],
+    "evidence": {
+      "title": "Ministério da Saúde – Dengue: orientações para diagnóstico e manejo clínico",
+      "url": "https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/cartilhas/2024/dengue-profissionais-da-aps-orientacoes-para-diagnostico-e-manejo-clinico",
+      "year": 2024,
+      "section": "Hemorragia e indicações de transfusão"
+    },
+    "origins": [
+      {
+        "exam": "enare",
+        "year": 2026,
+        "question": 5,
+        "url": "https://download.inep.gov.br/enamed/provas_e_gabaritos/2026_caderno_1.pdf"
+      }
+    ]
+  },
+  {
+    "id": "res-enamed-2026-calor-vigilancia-territorio",
+    "area": "Medicina Preventiva e APS",
+    "theme": "Plano territorial para ondas de calor",
+    "stem": "O município emite alerta de calor extremo. Na área de uma equipe de Saúde da Família há pessoas idosas que vivem sozinhas e trabalhadores expostos ao sol. Como a equipe pode agir preventivamente?",
+    "options": [
+      "Aguardar aumento confirmado das internações.",
+      "Identificar e alcançar pessoas mais expostas, orientar proteção e articular apoio com assistência social e rede comunitária.",
+      "Divulgar só um aviso digital e dispensar ações no território.",
+      "Encaminhar todos, inclusive assintomáticos, para aferir temperatura no pronto-socorro."
+    ],
+    "answer": 1,
+    "explanations": [
+      "O alerta é uma oportunidade para agir antes das internações.",
+      "A atuação interdisciplinar e comunitária ajuda a proteger os grupos mais vulneráveis.",
+      "Um aviso exclusivamente digital pode não chegar a quem mais precisa.",
+      "Encaminhamento indiscriminado não substitui prevenção territorial."
+    ],
+    "evidence": {
+      "title": "Ministério da Saúde – Mudanças climáticas para profissionais de saúde: guia de bolso",
+      "url": "https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/guias-e-manuais/2026/mudancas-climaticas-para-profissionais-de-saude-guia-de-bolso.pdf",
+      "year": 2026,
+      "section": "Ondas de calor e ação comunitária, p. 149"
+    },
+    "origins": [
+      {
+        "exam": "enare",
+        "year": 2026,
+        "question": 6,
+        "url": "https://download.inep.gov.br/enamed/provas_e_gabaritos/2026_caderno_1.pdf"
+      }
+    ]
+  },
+  {
+    "id": "res-enamed-2026-asma-pediatrica-magnesio",
+    "area": "Pediatria",
+    "theme": "Asma grave na infância com resposta insuficiente à primeira hora",
+    "stem": "Criança de 6 anos com exacerbação grave de asma ainda apresenta grande esforço respiratório e hipoxemia após oxigênio titulado, broncodilatadores inalatórios repetidos com ipratrópio e corticoide sistêmico. A equipe monitora e aciona suporte especializado. Qual adjuvante pode considerar sem atrasar a escalada?",
+    "options": [
+      "Benzodiazepínico para reduzir a taquipneia.",
+      "Suspender os broncodilatadores após a primeira hora.",
+      "Sulfato de magnésio intravenoso.",
+      "Antibiótico de amplo espectro como broncodilatador de segunda linha."
+    ],
+    "answer": 2,
+    "explanations": [
+      "Sedação pode comprometer ventilação e não trata o broncoespasmo.",
+      "A resposta insuficiente requer reavaliação e intensificação do suporte.",
+      "GINA admite magnésio intravenoso em criança com exacerbação grave e resposta insuficiente ao tratamento inicial.",
+      "Antibiótico não reverte broncoespasmo e não é rotina sem suspeita bacteriana."
+    ],
+    "evidence": {
+      "title": "GINA – Global Strategy for Asthma Management and Prevention",
+      "url": "https://ginasthma.org/wp-content/uploads/2026/05/GINA-2026-Strategy-Report-WMS.pdf#page=226",
+      "year": 2026,
+      "section": "Exacerbação pediátrica grave e tratamento adjuvante"
+    },
+    "origins": [
+      {
+        "exam": "enare",
+        "year": 2026,
+        "question": 9,
+        "url": "https://download.inep.gov.br/enamed/provas_e_gabaritos/2026_caderno_1.pdf"
+      }
+    ]
+  },
+  {
+    "id": "res-enamed-2026-ferida-posoperatoria-drenagem",
+    "area": "Cirurgia",
+    "theme": "Infecção incisional superficial sem resposta sistêmica",
+    "stem": "Após retirar um lipoma do dorso, a paciente tem pequena coleção purulenta sob parte da sutura e hiperemia restrita à borda. Está afebril, sem sinais sistêmicos, suspeita de acometimento profundo, prótese ou imunossupressão. Qual abordagem é mais adequada?",
+    "options": [
+      "Abrir a porção acometida e drenar; avaliar necessidade de antibiótico sistêmico conforme extensão e evolução.",
+      "Manter as suturas fechadas e substituir a drenagem por antibiótico oral.",
+      "Reforçar a sutura para impedir saída de pus.",
+      "Usar antibiótico intravenoso de amplo espectro em toda infecção superficial."
+    ],
+    "answer": 0,
+    "explanations": [
+      "A retirada seletiva de pontos e a drenagem controlam o foco. Antibiótico sistêmico não é obrigatório sem extensão relevante ou resposta sistêmica.",
+      "Antibiótico isolado não substitui o controle da coleção.",
+      "Reforçar a sutura retém a coleção.",
+      "O uso de antibiótico intravenoso depende da extensão e do estado clínico."
+    ],
+    "evidence": {
+      "title": "IDSA – Guidelines for the Diagnosis and Management of Skin and Soft Tissue Infections",
+      "url": "https://www.idsociety.org/practice-guideline/skin-and-soft-tissue-infections/",
+      "year": 2014,
+      "section": "Surgical Site Infections: retirada de sutura, drenagem e antibiótico seletivo"
+    },
+    "origins": [
+      {
+        "exam": "enare",
+        "year": 2026,
+        "question": 10,
+        "url": "https://download.inep.gov.br/enamed/provas_e_gabaritos/2026_caderno_1.pdf"
+      }
+    ]
   }
 ]

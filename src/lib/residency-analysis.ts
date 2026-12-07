@@ -1,3 +1,4 @@
+import enamedSamples from './official-data/enamed-2025-2026-amostras-iniciais.json';
 import dfSamples from './official-data/ses-df-2024-analise-inicial.json';
 import sesgoSamples from './official-data/sesgo-2022-2026-amostras-iniciais.json';
 import susspSamples from './official-data/sussp-2022-2026-amostras-clinica-medica.json';
@@ -14,7 +15,7 @@ export const residencySamples:readonly Sample[]=[{
  groups:[
   ['Infecções e uso de antimicrobianos',[2,4,6,7,8,16,19]],['Neurologia e saúde mental',[3,12,13,20]],['Endocrinologia e metabolismo',[1,5,9]],['Doenças respiratórias crônicas',[15,18]],['Cardiologia',[17]],['Nefrologia',[14]],['Reumatologia',[11]],['Imunização',[10]],
  ],
-},...[enareClinica,enareCirurgia,...ampSamples,...uepaSamples,...suspeSamples,...susspSamples,...sesgoSamples,...dfSamples].map(s=>({...s,groups:s.groups.filter(g=>(g[1] as number[]).length) as [string, number[]][] }))];
+},...[enareClinica,enareCirurgia,...ampSamples,...uepaSamples,...suspeSamples,...susspSamples,...sesgoSamples,...dfSamples,...enamedSamples].map(s=>({...s,groups:s.groups.filter(g=>(g[1] as number[]).length) as [string, number[]][] }))];
 
 export const historicalNotes:Record<string,string> = {
  enare:'Compare Enamed 2025/2026 com Enamed; as edições anteriores do Enare têm banca e matriz próprias. Não agregamos os dois períodos num ranking único.',
