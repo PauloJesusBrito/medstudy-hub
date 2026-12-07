@@ -1,5 +1,5 @@
 import { amrigsAnnex, amrigsParticipants, ampCoremes, ampParticipants } from '@/lib/residency-participants';
-import { compareAmpSurgery, residencySamples, historicalNotes } from '@/lib/residency-analysis';
+import { compareAmpSurgery, compareUepaOpening, residencySamples, historicalNotes } from '@/lib/residency-analysis';
 import { residencyArchive, archiveLabels } from '@/lib/residency-archive';
 import { normalize } from '@/lib/areas';
 import { exams, examsFor, isModeled, regions, residencyPool } from '@/lib/residency';
@@ -22,6 +22,7 @@ export default async function ResidencyPage({searchParams}:{searchParams:Params}
   const selected = filtered.find(e=>e.id===queryValue(q.selecao));
   const archives = residencyArchive.filter(r=>filtered.some(e=>e.id===r.exam) && (!selected||selected.id===r.exam) && (!year||String(r.year)===year));
   const mode = queryValue(q.modo);
+  const uepaComparison = selected?.id==='uepa' && !year ? compareUepaOpening() : null;
   const ampComparison = selected?.id==='amp' && !year ? compareAmpSurgery() : null;
   const state = {...(uf?{uf}:{}), ...(type?{tipo:type}:{}), ...(board?{banca:board}:{}),...(term?{busca:term}:{}),...(year?{ano:year}:{})};
   const path = (params: Record<string,string>) => '/residencia?' + new URLSearchParams({...state,...params});
@@ -43,7 +44,7 @@ export default async function ResidencyPage({searchParams}:{searchParams:Params}
     {!!filtered.length && <ul className="area-grid">{filtered.map(e=><li key={e.id} className="area-card">
       <small>{e.id==='amrigs' ? (uf ? stateName(uf) : 'Multiestadual') : stateName(e.uf)} · Edição {e.edition}</small>
       <h2><a href={path({selecao:e.id})+'#modelo'} aria-current={selected?.id===e.id?'page':undefined}>{e.name}</a></h2>
-      <p>{e.group} · {e.board}</p><span>{e.model ? 'Treino disponível' : (e.id==='amrigs'||e.id==='amp') ? 'Caderno e correção oficial' : 'Consulta ao edital'}</span>
+      <p>{e.group} · {e.board}</p><span>{e.model ? 'Treino disponível' : (e.id==='amrigs'||e.id==='amp'||e.id==='uepa') ? 'Caderno e correção oficial' : 'Consulta ao edital'}</span>
     </li>)}</ul>}
     <details className="area-section" open={!!selected || !!year}>
       <summary><strong>Editais, provas e gabaritos oficiais ({archives.length} registros)</strong></summary>
@@ -57,7 +58,7 @@ export default async function ResidencyPage({searchParams}:{searchParams:Params}
       <h2>Modelo: {selected.name}</h2><p>{selected.format}</p><p>{selected.coverage}</p>
       <p><a href={selected.source} target="_blank" rel="noopener noreferrer">Fonte oficial da edição</a>{selected.papers && <> · <a href={selected.papers} target="_blank" rel="noopener noreferrer">Publicações de provas e gabaritos</a></>}</p>
       {historicalNotes[selected.id] && <p>{historicalNotes[selected.id]}</p>}
-      {(selected.id==='amrigs'||selected.id==='amp'||selected.id==='fmusp'||selected.id==='enare') && <p><a className="button" href={'/residencia/oficial?banca='+selected.id}>Abrir cadernos e corrigir minhas respostas</a></p>}
+      {(selected.id==='amrigs'||selected.id==='amp'||selected.id==='fmusp'||selected.id==='enare'||selected.id==='uepa') && <p><a className="button" href={'/residencia/oficial?banca='+selected.id}>Abrir cadernos e corrigir minhas respostas</a></p>}
       {selected.id==='fmusp' && <p>Folhas oficiais disponíveis para A (2022), A1 (2023–2024) e AD1 (2025), conforme o ano de aplicação. Não são versões de pré-requisito. A prova de 2026 está no acervo; sem correção no Hub até o gabarito definitivo ser conferido.</p>}
       {selected.id==='amp' && (!year||year==='2026') && <>
         <h3>Instituições com edital no portal UCAMP (amostra, 2026)</h3>
@@ -71,11 +72,17 @@ export default async function ResidencyPage({searchParams}:{searchParams:Params}
         <ul className="file-list">{amrigsParticipants.filter(([u])=>!uf||uf===u).map(([u,i])=><li key={u+i}>{u} · {i}</li>)}</ul>
         <p><a href={amrigsAnnex} target="_blank" rel="noopener noreferrer">Consultar lista completa no anexo oficial</a></p>
       </>}
+      {selected.id==='uepa' && (!year||year==='2026') && <p>Instituições do edital de ingresso 2026: UEPA, Hospital Ophir Loyola, Fundação Hospital de Clínicas Gaspar Vianna, Fundação Santa Casa de Misericórdia do Pará, Hospital Metropolitano de Urgência e Emergência e Secretaria Municipal de Saúde de Belém. <a href="https://prosel.uepa.br/wp-content/uploads/edital1162025.pdf#page=1" target="_blank" rel="noopener noreferrer">Conferir edital e vagas por instituição</a>.</p>}
       {selected.id==='enare'  && <p><a href="https://enare2026.conhecimento.fgv.br/instituicoes/medica-acesso-direto/" target="_blank" rel="noopener noreferrer">Instituições participantes — Anexo I oficial</a></p>}
       {ampComparison && <section className="area-section">
         <h3>O que apareceu mais em Cirurgia na AMP</h3>
         <p>{ampComparison.total} questões classificadas: 20 de 2025 e 20 de 2026 (questões 61–80 de cada prova geral). O recorte não representa outras áreas ou edições.</p>
         <ul className="area-grid">{ampComparison.topics.map(([name,count])=><li key={name} className="area-card"><strong>{name}: {count}/{ampComparison.total}</strong><progress aria-label={name} value={count} max={ampComparison.total}/></li>)}</ul>
+      </section>}
+      {uepaComparison && <section className="area-section">
+        <h3>Temas nas primeiras questões da UEPA</h3>
+        <p>{uepaComparison.total} questões classificadas: as dez primeiras de cada prova Grupo A, de 2022 a 2026. Inclui temas de questões anuladas que apareceram nos cadernos; o recorte não representa as provas inteiras.</p>
+        <ul className="area-grid">{uepaComparison.topics.map(([name,count])=><li key={name} className="area-card"><strong>{name}: {count}/{uepaComparison.total}</strong><progress aria-label={name} value={count} max={uepaComparison.total}/></li>)}</ul>
       </section>}
       {residencySamples.filter(a=>a.exam===selected.id && (!year || String(a.year)===year)).map(a=>{
         const n=a.groups.reduce((sum,[,items])=>sum+items.length,0);

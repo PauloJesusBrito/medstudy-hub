@@ -24,7 +24,11 @@ export const residencyArchive: readonly ArchiveRow[] = [
   {exam:'acm',year:2026,edition:'Edição 2026',kind:'edital',link:'https://www.acm.org.br/prova-e-exame-residencia-medica-2026-acm/',notes:'Portal oficial com as publicações da edição.'},
   {exam:'acm',year:2025,edition:'Edição 2025',kind:'acervo',link:'https://sc.acm.org.br/prova-e-exame-residencia-medica-acm/',notes:'Arquivo oficial das publicações da edição.'},
   {exam:'uepa',year:2026,edition:'Ingresso 2027',kind:'edital',link:'https://prosel.uepa.br/rm2027/',notes:'Edital e documentação do processo unificado do Pará.'},
-  {exam:'uepa',year:2025,edition:'Ingresso 2026',kind:'acervo',link:'https://prosel.uepa.br/rm2026/',notes:'Publicações por modalidade, incluindo cadernos/gabaritos.'},
+  {exam:'uepa',year:2026,edition:'Ingresso 2026',kind:'acervo',link:'https://prosel.uepa.br/rm2026/',notes:'Publicações por modalidade, incluindo cadernos/gabaritos.'},
+  {exam:'uepa',year:2022,edition:'Ingresso 2022',kind:'acervo',link:'https://daa.uepa.br/3327/',notes:'Acervo do edital, provas e gabaritos do PSU 2022.'},
+  {exam:'uepa',year:2023,edition:'Ingresso 2023',kind:'acervo',link:'https://daa.uepa.br/processo-seletivo-unificado-para-os-programas-de-residencia-medica-do-estado-do-para-2023/',notes:'Acervo do edital e da prova de acesso direto do PSU 2023.'},
+  {exam:'uepa',year:2024,edition:'Ingresso 2024',kind:'acervo',link:'https://daa.uepa.br/processo-seletivo-unificado-para-os-programas-de-residencia-medica-do-estado-do-para-2024/',notes:'Acervo do edital e da prova de acesso direto do PSU 2024.'},
+  {exam:'uepa',year:2025,edition:'Ingresso 2025',kind:'acervo',link:'https://prosel.uepa.br/rm2025/',notes:'Processo regular de acesso direto e pré-requisito; não confundir com o suplementar.'},
   ...publicOfficialSheets().flatMap((sheet):ArchiveRow[] => [
     {exam:sheet.exam,year:Number(sheet.edition),edition:sheet.edition,kind:'prova',link:sheet.paper,notes:sheet.exam==='fmusp'?sheet.title:'Caderno de acesso direto.'},
     {exam:sheet.exam,year:Number(sheet.edition),edition:sheet.edition,kind:'gabarito',link:sheet.answerSource,notes:sheet.exam==='fmusp'?sheet.title:'Gabarito definitivo de acesso direto.'},

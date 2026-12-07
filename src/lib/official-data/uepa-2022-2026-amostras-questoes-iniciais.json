@@ -1,0 +1,202 @@
+[
+  {
+    "exam": "uepa",
+    "year": 2022,
+    "label": "UEPA/PSU 2022 — questões 1–10",
+    "scope": "As dez primeiras questões do caderno de acesso direto (Grupo A), classificadas por assunto principal. Não representam a prova inteira. A classificação inclui as anuladas que apareceram no caderno: 8.",
+    "source": "https://daa.uepa.br/wp-content/uploads/2021/10/Boletim_-Quest_Grupo-A-Acesso-direto-PSURM_-2022.pdf",
+    "groups": [
+      [
+        "SUS, políticas e organização da atenção primária",
+        [
+          2
+        ]
+      ],
+      [
+        "Epidemiologia, testes e medicina baseada em evidências",
+        [
+          1,
+          4,
+          5,
+          6
+        ]
+      ],
+      [
+        "Saúde mental e neuropsiquiatria",
+        [
+          10
+        ]
+      ],
+      [
+        "Prevenção, imunização, rastreio e vigilância",
+        [
+          3,
+          8
+        ]
+      ],
+      [
+        "Manejo clínico, cuidado e acompanhamento",
+        [
+          7
+        ]
+      ],
+      [
+        "Saúde materna e pré-natal",
+        [
+          9
+        ]
+      ]
+    ]
+  },
+  {
+    "exam": "uepa",
+    "year": 2023,
+    "label": "UEPA/PSU 2023 — questões 1–10",
+    "scope": "As dez primeiras questões do caderno de acesso direto (Grupo A), classificadas por assunto principal. Não representam a prova inteira. A classificação inclui as anuladas que apareceram no caderno: 6.",
+    "source": "https://daa.uepa.br/wp-content/uploads/2022/09/GrupoA-AcessoDireto2023.pdf",
+    "groups": [
+      [
+        "SUS, políticas e organização da atenção primária",
+        [
+          1,
+          2
+        ]
+      ],
+      [
+        "Saúde mental e neuropsiquiatria",
+        [
+          3,
+          6,
+          7,
+          8,
+          9
+        ]
+      ],
+      [
+        "Prevenção, imunização, rastreio e vigilância",
+        [
+          4,
+          5,
+          10
+        ]
+      ]
+    ]
+  },
+  {
+    "exam": "uepa",
+    "year": 2024,
+    "label": "UEPA/PSU 2024 — questões 1–10",
+    "scope": "As dez primeiras questões do caderno de acesso direto (Grupo A), classificadas por assunto principal. Não representam a prova inteira.",
+    "source": "https://daa.uepa.br/wp-content/uploads/2023/11/Grupo-A-Acesso-Direto2024.pdf",
+    "groups": [
+      [
+        "SUS, políticas e organização da atenção primária",
+        [
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      ],
+      [
+        "Epidemiologia, testes e medicina baseada em evidências",
+        [
+          6,
+          8
+        ]
+      ],
+      [
+        "Saúde mental e neuropsiquiatria",
+        [
+          10
+        ]
+      ],
+      [
+        "Prevenção, imunização, rastreio e vigilância",
+        [
+          7,
+          9
+        ]
+      ]
+    ]
+  },
+  {
+    "exam": "uepa",
+    "year": 2025,
+    "label": "UEPA/PSU 2025 — questões 1–10",
+    "scope": "As dez primeiras questões do caderno de acesso direto (Grupo A), classificadas por assunto principal. Não representam a prova inteira. A classificação inclui as anuladas que apareceram no caderno: 3.",
+    "source": "https://prosel.uepa.br/wp-content/uploads/Grupo-A-Acesso-Direto2025.pdf",
+    "groups": [
+      [
+        "SUS, políticas e organização da atenção primária",
+        [
+          8,
+          9,
+          10
+        ]
+      ],
+      [
+        "Epidemiologia, testes e medicina baseada em evidências",
+        [
+          5
+        ]
+      ],
+      [
+        "Prevenção, imunização, rastreio e vigilância",
+        [
+          3
+        ]
+      ],
+      [
+        "Manejo clínico, cuidado e acompanhamento",
+        [
+          1,
+          2,
+          4,
+          6,
+          7
+        ]
+      ]
+    ]
+  },
+  {
+    "exam": "uepa",
+    "year": 2026,
+    "label": "UEPA/PSU 2026 — questões 1–10",
+    "scope": "As dez primeiras questões do caderno de acesso direto (Grupo A), classificadas por assunto principal. Não representam a prova inteira.",
+    "source": "https://prosel.uepa.br/wp-content/uploads/Grupo-A-Acesso-Direto2026.pdf",
+    "groups": [
+      [
+        "SUS, políticas e organização da atenção primária",
+        [
+          6,
+          7,
+          8,
+          10
+        ]
+      ],
+      [
+        "Epidemiologia, testes e medicina baseada em evidências",
+        [
+          4,
+          5
+        ]
+      ],
+      [
+        "Saúde mental e neuropsiquiatria",
+        [
+          3,
+          9
+        ]
+      ],
+      [
+        "Manejo clínico, cuidado e acompanhamento",
+        [
+          1,
+          2
+        ]
+      ]
+    ]
+  }
+]
