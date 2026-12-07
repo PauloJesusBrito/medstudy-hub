@@ -1,0 +1,135 @@
+{
+  "schemaVersion": 1,
+  "id": "hipoventilacao-da-obesidade-investigacao-adulto",
+  "legacyIndex": null,
+  "area": "Clínica Médica",
+  "specialty": "Pneumologia",
+  "title": "Hipoventilação da obesidade: como diferenciar de apneia isolada",
+  "subtitle": "Hipercapnia em vigília, estimativa da suspeita e escolha do exame",
+  "summary": [
+    [
+      "Apneia noturna não explica automaticamente hipercapnia em vigília",
+      "A síndrome reúne obesidade, distúrbio respiratório do sono e elevação de dióxido de carbono arterial em vigília, depois de excluídas outras causas de hipoventilação. Sonolência e ronco podem coexistir com apneia, mas não documentam hipercapnia."
+    ],
+    [
+      "Qualifique a probabilidade antes de usar bicarbonato como triagem",
+      "Em baixa ou moderada suspeita, bicarbonato sérico abaixo de 27 mmol/L torna a síndrome menos provável segundo a ATS. Esse teste não confirma o diagnóstico e não substitui verificar dióxido de carbono em pessoas de alta suspeita clínica; outras condições podem alterar bicarbonato."
+    ],
+    [
+      "Acione avaliação adequada quando houver sinais de falência respiratória",
+      "A medida de gás arterial em vigília ajuda a esclarecer a hipótese e a equipe integra o estudo do sono e outros exames. Sonolência acentuada recente, deterioração, hipoxemia importante ou outros sinais de descompensação não devem aguardar avaliação eletiva do sono."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Apneia noturna não explica automaticamente hipercapnia em vigília",
+      "html": "<p>A síndrome reúne obesidade, distúrbio respiratório do sono e elevação de dióxido de carbono arterial em vigília, depois de excluídas outras causas de hipoventilação. Sonolência e ronco podem coexistir com apneia, mas não documentam hipercapnia.</p>"
+    },
+    {
+      "title": "Qualifique a probabilidade antes de usar bicarbonato como triagem",
+      "html": "<p>Em baixa ou moderada suspeita, bicarbonato sérico abaixo de 27 mmol/L torna a síndrome menos provável segundo a ATS. Esse teste não confirma o diagnóstico e não substitui verificar dióxido de carbono em pessoas de alta suspeita clínica; outras condições podem alterar bicarbonato.</p>"
+    },
+    {
+      "title": "Acione avaliação adequada quando houver sinais de falência respiratória",
+      "html": "<p>A medida de gás arterial em vigília ajuda a esclarecer a hipótese e a equipe integra o estudo do sono e outros exames. Sonolência acentuada recente, deterioração, hipoxemia importante ou outros sinais de descompensação não devem aguardar avaliação eletiva do sono.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "ATS — diretriz de hipoventilação da obesidade",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6680300/"
+    },
+    {
+      "title": "NICE — hipoventilação da obesidade em maiores de 16 anos",
+      "url": "https://www.nice.org.uk/guidance/ng202/chapter/2-Obesity-hypoventilation-syndrome"
+    }
+  ],
+  "case": {
+    "title": "Obesidade grave com suspeita clínica alta",
+    "presentation": "Pessoa com obesidade grave, sonolência e sinais de hipoventilação desperta é encaminhada para investigação.",
+    "question": "Que dado diferencia a síndrome de apneia isolada?",
+    "options": [
+      "Número de roncos por noite",
+      "Hipercapnia arterial em vigília após exclusão de outras causas",
+      "Um questionário de apneia positivo",
+      "Apenas pressão arterial alta"
+    ],
+    "answer": 1,
+    "explanation": "A confirmação depende da avaliação objetiva da ventilação em vigília e da exclusão de outros mecanismos.",
+    "reference": {
+      "title": "ATS — diretriz de hipoventilação da obesidade",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6680300/"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "hipoventilacao-da-obesidade-investigacao-adulto:f001",
+      "question": "Bicarbonato alto confirma hipoventilação da obesidade?",
+      "answer": "Não. Pode ajudar na triagem em casos selecionados, mas não substitui avaliar dióxido de carbono e outras causas."
+    },
+    {
+      "id": "hipoventilacao-da-obesidade-investigacao-adulto:f002",
+      "question": "Um teste de apneia positivo basta para identificar hipercapnia em vigília?",
+      "answer": "Não. É uma pergunta diferente, que requer avaliação específica."
+    }
+  ],
+  "questions": [
+    {
+      "id": "hipoventilacao-da-obesidade-investigacao-adulto:q001",
+      "stem": "Uma mulher com obesidade grave relata ronco e sonolência diurna. Na consulta, há forte suspeita de hipoventilação, pois apresenta sinais de troca gasosa alterada em vigília e histórico de atendimento por insuficiência respiratória. A equipe discute se basta solicitar um questionário de apneia ou um bicarbonato isolado antes de decidir.\n\nQual investigação responde melhor à hipótese de hipoventilação da obesidade?",
+      "options": [
+        "Solicitar avaliação objetiva do dióxido de carbono arterial em vigília e investigar outras causas",
+        "Confirmar o diagnóstico apenas pelo questionário de apneia",
+        "Usar qualquer valor de bicarbonato para descartar sem considerar a probabilidade clínica",
+        "Atribuir hipoventilação à obesidade sem avaliar diagnósticos alternativos"
+      ],
+      "answer": 0,
+      "explanation": "Em alta suspeita, a ATS orienta avaliar diretamente o dióxido de carbono, e a hipótese exige excluir outras causas de hipoventilação.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Uma mulher com obesidade grave relata ronco e sonolência diurna. Na consulta, há forte suspeita de hipoventilação, pois apresenta sinais de troca gasosa alterada em vigília e histórico de atendimento por insuficiência respiratória. A equipe discute se basta solicitar um questionário de apneia ou um bicarbonato isolado antes de decidir.\n\nQual investigação responde melhor à hipótese de hipoventilação da obesidade?",
+        "options": [
+          "Solicitar avaliação objetiva do dióxido de carbono arterial em vigília e investigar outras causas",
+          "Confirmar o diagnóstico apenas pelo questionário de apneia",
+          "Usar qualquer valor de bicarbonato para descartar sem considerar a probabilidade clínica",
+          "Atribuir hipoventilação à obesidade sem avaliar diagnósticos alternativos"
+        ],
+        "answer": 0,
+        "why": [
+          "Em alta suspeita, a ATS orienta avaliar diretamente o dióxido de carbono, e a hipótese exige excluir outras causas de hipoventilação.",
+          "O questionário identifica risco de apneia, mas não mede a ventilação em vigília nem confirma aumento arterial de dióxido de carbono.",
+          "O bicarbonato funciona como triagem em situações específicas e só tem significado quando interpretado junto da probabilidade clínica e das possíveis interferências.",
+          "Obesidade não prova a causa da hipercapnia; doenças respiratórias, condições neuromusculares e outros quadros podem exigir avaliação própria conforme a pessoa."
+        ],
+        "key": "Diferencie avaliação do sono e confirmação de hipercapnia durante a vigília.",
+        "ref": "ATS — diretriz de hipoventilação da obesidade",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6680300/",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "O resumo verificado tem marcas explícitas de republicação não autorizada e não foi usado. As referências oficiais sustentam a síntese.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": false,
+    "externalReview": [
+      {
+        "title": "ATS — diretriz de hipoventilação da obesidade",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6680300/",
+        "scope": "Definição, papel do bicarbonato conforme probabilidade pré-teste, confirmação e exclusão de outras causas."
+      },
+      {
+        "title": "NICE — hipoventilação da obesidade em maiores de 16 anos",
+        "url": "https://www.nice.org.uk/guidance/ng202/chapter/2-Obesity-hypoventilation-syndrome",
+        "scope": "Reconhecimento, investigação e critérios de avaliação rápida."
+      }
+    ],
+    "sourceCoverage": []
+  }
+}

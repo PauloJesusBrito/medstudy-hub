@@ -1,0 +1,126 @@
+{
+  "schemaVersion": 1,
+  "id": "deficit-neurologico-progressivo-quando-pedir-imagem",
+  "legacyIndex": null,
+  "area": "Clínica Médica",
+  "specialty": "Neurologia",
+  "title": "Déficit neurológico progressivo: quando pensar em lesão intracraniana",
+  "subtitle": "Tempo de evolução, localização e prioridade da neuroimagem",
+  "summary": [
+    [
+      "Determine se a perda de função foi súbita ou progressiva",
+      "Um déficit focal abrupto é uma emergência com suspeita de AVC ou outro quadro agudo. Já a piora subaguda de força, linguagem, coordenação ou campo visual pode refletir lesão estrutural e também precisa de investigação pronta. Não use duração mais longa como sinônimo de benignidade."
+    ],
+    [
+      "Cefaleia com sinais associados merece atenção diferente",
+      "Cefaleia nova associada a déficit progressivo, alteração cognitiva ou convulsão não deve ser tratada automaticamente como cefaleia primária. Faça exame neurológico, avalie a presença de sinais sistêmicos e organize neuroimagem e encaminhamento conforme gravidade."
+    ],
+    [
+      "Escolha imagem e urgência pelo quadro clínico",
+      "Em adulto estável com perda progressiva subaguda de função neurológica central, o NICE orienta neuroimagem urgente, em geral ressonância, com alternativa quando contraindicada. Se houver deterioração aguda, crise prolongada ou risco imediato, a avaliação é emergencial e não deve aguardar exame ambulatorial."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Determine se a perda de função foi súbita ou progressiva",
+      "html": "<p>Um déficit focal abrupto é uma emergência com suspeita de AVC ou outro quadro agudo. Já a piora subaguda de força, linguagem, coordenação ou campo visual pode refletir lesão estrutural e também precisa de investigação pronta. Não use duração mais longa como sinônimo de benignidade.</p>"
+    },
+    {
+      "title": "Cefaleia com sinais associados merece atenção diferente",
+      "html": "<p>Cefaleia nova associada a déficit progressivo, alteração cognitiva ou convulsão não deve ser tratada automaticamente como cefaleia primária. Faça exame neurológico, avalie a presença de sinais sistêmicos e organize neuroimagem e encaminhamento conforme gravidade.</p>"
+    },
+    {
+      "title": "Escolha imagem e urgência pelo quadro clínico",
+      "html": "<p>Em adulto estável com perda progressiva subaguda de função neurológica central, o NICE orienta neuroimagem urgente, em geral ressonância, com alternativa quando contraindicada. Se houver deterioração aguda, crise prolongada ou risco imediato, a avaliação é emergencial e não deve aguardar exame ambulatorial.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "NICE — reconhecimento e encaminhamento de suspeita de câncer",
+      "url": "https://www.nice.org.uk/guidance/ng12/chapter/recommendations-organised-by-site-of-cancer"
+    }
+  ],
+  "case": {
+    "title": "Fraqueza focal que piora em semanas",
+    "presentation": "Pessoa adulta relata dificuldade de usar a mão direita que se agravou em três semanas e agora tem alteração no exame neurológico.",
+    "question": "Qual é o encaminhamento geral?",
+    "options": [
+      "Tratar como cefaleia primária e esperar meses",
+      "Investigar prontamente com neuroimagem e avaliação especializada conforme gravidade",
+      "Descartar lesão estrutural porque evolução não foi abrupta",
+      "Presumir um tipo de tumor antes de examinar"
+    ],
+    "answer": 1,
+    "explanation": "Perda subaguda progressiva de função neurológica central indica avaliação, mas não define etiologia sozinha.",
+    "reference": {
+      "title": "NICE — reconhecimento e encaminhamento de suspeita de câncer",
+      "url": "https://www.nice.org.uk/guidance/ng12/chapter/recommendations-organised-by-site-of-cancer"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "deficit-neurologico-progressivo-quando-pedir-imagem:f001",
+      "question": "Todo déficit focal deve ser encaminhado pelo mesmo fluxo de tempo?",
+      "answer": "Não. Déficit abrupto sugere emergência aguda; progressão subaguda também requer investigação urgente, conforme o quadro."
+    },
+    {
+      "id": "deficit-neurologico-progressivo-quando-pedir-imagem:f002",
+      "question": "Cefaleia com déficit progressivo é suficiente para diagnosticar um tumor?",
+      "answer": "Não. A combinação muda a prioridade de imagem e avaliação, sem confirmar a causa."
+    }
+  ],
+  "questions": [
+    {
+      "id": "deficit-neurologico-progressivo-quando-pedir-imagem:q001",
+      "stem": "Uma pessoa de 55 anos relata perda progressiva de destreza da mão direita ao longo de três semanas, com dificuldade crescente para escrever. O exame mostra déficit focal compatível com origem central. Está estável no momento e sem início abrupto, mas o quadro piora a cada semana. A equipe discute se deve aguardar melhora espontânea.\n\nQual plano é mais apropriado?",
+      "options": [
+        "Organizar neuroimagem urgente e avaliação conforme o quadro, sem presumir a causa",
+        "Adiar investigação por meses porque não houve início súbito",
+        "Concluir que é tumor específico apenas pelos sintomas e começar tratamento dirigido",
+        "Investigar só se o quadro se tornar totalmente incapacitante"
+      ],
+      "answer": 0,
+      "explanation": "Perda progressiva subaguda de função central justifica avaliação e neuroimagem em tempo oportuno, mesmo que a pessoa esteja estável na consulta.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Uma pessoa de 55 anos relata perda progressiva de destreza da mão direita ao longo de três semanas, com dificuldade crescente para escrever. O exame mostra déficit focal compatível com origem central. Está estável no momento e sem início abrupto, mas o quadro piora a cada semana. A equipe discute se deve aguardar melhora espontânea.\n\nQual plano é mais apropriado?",
+        "options": [
+          "Organizar neuroimagem urgente e avaliação conforme o quadro, sem presumir a causa",
+          "Adiar investigação por meses porque não houve início súbito",
+          "Concluir que é tumor específico apenas pelos sintomas e começar tratamento dirigido",
+          "Investigar só se o quadro se tornar totalmente incapacitante"
+        ],
+        "answer": 0,
+        "why": [
+          "Perda progressiva subaguda de função central justifica avaliação e neuroimagem em tempo oportuno, mesmo que a pessoa esteja estável na consulta.",
+          "Ausência de início súbito reduz a semelhança com certos eventos agudos, mas não exclui um problema estrutural que precisa ser investigado.",
+          "A trajetória e o exame orientam probabilidade e urgência, mas a natureza de uma eventual lesão não é estabelecida apenas clinicamente.",
+          "A investigação não deve depender de incapacidade completa, pois déficits progressivos podem piorar e já justificam avaliação mesmo antes dessa fase."
+        ],
+        "key": "A progressão focal é um sinal de alerta, mesmo sem início abrupto.",
+        "ref": "NICE — reconhecimento e encaminhamento de suspeita de câncer",
+        "url": "https://www.nice.org.uk/guidance/ng12/chapter/recommendations-organised-by-site-of-cancer",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "O slide tem indicação explícita de republicação não autorizada e não foi usado. A síntese usa referência oficial, sem crédito de leitura.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": false,
+    "externalReview": [
+      {
+        "title": "NICE — reconhecimento e encaminhamento de suspeita de câncer",
+        "url": "https://www.nice.org.uk/guidance/ng12/chapter/recommendations-organised-by-site-of-cancer",
+        "scope": "Avaliação e imagem em perda progressiva subaguda de função neurológica central em adultos."
+      }
+    ],
+    "sourceCoverage": []
+  }
+}
