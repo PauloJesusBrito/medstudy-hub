@@ -1,0 +1,138 @@
+{
+  "schemaVersion": 1,
+  "id": "prematuro-menos-34-semanas-termoprotecao",
+  "legacyIndex": null,
+  "area": "Pediatria",
+  "specialty": "Neonatologia",
+  "title": "Prematuro abaixo de 34 semanas: proteção térmica na sala de parto",
+  "subtitle": "Preparar a equipe, prevenir perda de calor e confirmar a temperatura",
+  "summary": [
+    [
+      "Prepare a proteção térmica antes do nascimento",
+      "Prematuridade aumenta a perda de calor. Planeje ambiente, berço aquecido, barreira plástica e touca em tamanho apropriado conforme diretriz e protocolo da equipe. Antecipe o modo de monitorar a temperatura também na transferência."
+    ],
+    [
+      "Proteja sem atrasar a assistência respiratória",
+      "A SBP orienta uso de saco plástico e touca dupla em prematuros abaixo de 34 semanas nos passos iniciais, conforme a situação clínica. Execute o suporte necessário em paralelo, mantenha acesso à via aérea e não use o procedimento como motivo para esperar diante de necessidade de ventilação."
+    ],
+    [
+      "Verifique normotermia e evite excesso de aquecimento",
+      "A meta habitual é temperatura axilar de 36,5 a 37,5 °C. Confira durante a estabilização e na chegada ao destino. Ajuste medidas térmicas conforme leitura e protocolo em vez de inferir temperatura pela aparência."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Prepare a proteção térmica antes do nascimento",
+      "html": "<p>Prematuridade aumenta a perda de calor. Planeje ambiente, berço aquecido, barreira plástica e touca em tamanho apropriado conforme diretriz e protocolo da equipe. Antecipe o modo de monitorar a temperatura também na transferência.</p>"
+    },
+    {
+      "title": "Proteja sem atrasar a assistência respiratória",
+      "html": "<p>A SBP orienta uso de saco plástico e touca dupla em prematuros abaixo de 34 semanas nos passos iniciais, conforme a situação clínica. Execute o suporte necessário em paralelo, mantenha acesso à via aérea e não use o procedimento como motivo para esperar diante de necessidade de ventilação.</p>"
+    },
+    {
+      "title": "Verifique normotermia e evite excesso de aquecimento",
+      "html": "<p>A meta habitual é temperatura axilar de 36,5 a 37,5 °C. Confira durante a estabilização e na chegada ao destino. Ajuste medidas térmicas conforme leitura e protocolo em vez de inferir temperatura pela aparência.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "Sociedade Brasileira de Pediatria — reanimação do recém-nascido com menos de 34 semanas, 2026",
+      "url": "https://www.sbp.com.br/wp-content/uploads/2026/06/PRN-SBP-Diretrizes-2026-Reanimacao-RN-menor-34-semanas-12junho2026.pdf"
+    },
+    {
+      "title": "1. Mapa mental - Reanimação neonatal.pdf",
+      "url": "https://drive.google.com/file/d/1azRTNMuR6AcBcERgwFCtwPT7M8KZB__B/view"
+    }
+  ],
+  "case": {
+    "title": "Equipe recebe prematuro de 30 semanas para estabilização",
+    "presentation": "O nascimento de um prematuro de 30 semanas exige preparo de ventilação e transporte neonatal.",
+    "question": "Qual estratégia térmica faz sentido?",
+    "options": [
+      "Aguardar temperatura baixa para preparar proteção",
+      "Preparar termoproteção e medir temperatura sem atrasar assistência respiratória",
+      "Usar somente toque para avaliar temperatura",
+      "Retirar toda proteção antes do transporte independentemente da medida"
+    ],
+    "answer": 1,
+    "explanation": "Proteção, monitorização e suporte respiratório precisam ser planejados em conjunto.",
+    "reference": {
+      "title": "Sociedade Brasileira de Pediatria — reanimação do recém-nascido com menos de 34 semanas, 2026",
+      "url": "https://www.sbp.com.br/wp-content/uploads/2026/06/PRN-SBP-Diretrizes-2026-Reanimacao-RN-menor-34-semanas-12junho2026.pdf"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "prematuro-menos-34-semanas-termoprotecao:f001",
+      "question": "A proteção térmica substitui avaliação respiratória?",
+      "answer": "Não. São ações paralelas quando o bebê precisa de suporte."
+    },
+    {
+      "id": "prematuro-menos-34-semanas-termoprotecao:f002",
+      "question": "Qual faixa axilar indica normotermia de acordo com a SBP?",
+      "answer": "Entre 36,5 e 37,5 °C para a estabilização e o transporte considerados no protocolo."
+    }
+  ],
+  "questions": [
+    {
+      "id": "prematuro-menos-34-semanas-termoprotecao:q001",
+      "stem": "Uma equipe se prepara para o nascimento de um recém-nascido de 29 semanas. A sala dispõe de berço aquecido e o transporte neonatal foi avisado. Um profissional propõe esperar a primeira medida baixa para buscar o material de proteção térmica, e outro sugere adiar ventilação até preservar todo o calor.\n\nQual organização inicial é mais adequada?",
+      "options": [
+        "Aguardar hipotermia documentada, porque medidas preventivas sempre provocam hipertermia",
+        "Preparar medidas térmicas antes do nascimento, monitorar temperatura e realizar suporte respiratório em paralelo se necessário",
+        "Adiar ventilação até concluir todos os passos térmicos",
+        "Manter o bebê aquecido sem medir porque aparência identifica normotermia"
+      ],
+      "answer": 1,
+      "explanation": "O preparo antecipa risco, e a assistência de sala de parto combina termoproteção e suporte de ventilação conforme necessidade, sem atrasar nenhum deles.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Uma equipe se prepara para o nascimento de um recém-nascido de 29 semanas. A sala dispõe de berço aquecido e o transporte neonatal foi avisado. Um profissional propõe esperar a primeira medida baixa para buscar o material de proteção térmica, e outro sugere adiar ventilação até preservar todo o calor.\n\nQual organização inicial é mais adequada?",
+        "options": [
+          "Aguardar hipotermia documentada, porque medidas preventivas sempre provocam hipertermia",
+          "Preparar medidas térmicas antes do nascimento, monitorar temperatura e realizar suporte respiratório em paralelo se necessário",
+          "Adiar ventilação até concluir todos os passos térmicos",
+          "Manter o bebê aquecido sem medir porque aparência identifica normotermia"
+        ],
+        "answer": 1,
+        "why": [
+          "Prematuros podem perder calor rapidamente, e preparar prevenção e monitorização juntos é diferente de aquecer indiscriminadamente sem checar a temperatura real.",
+          "O preparo antecipa risco, e a assistência de sala de parto combina termoproteção e suporte de ventilação conforme necessidade, sem atrasar nenhum deles.",
+          "Assistência respiratória necessária não deve ser postergada por etapas de termoproteção que podem ser organizadas simultaneamente por uma equipe preparada e treinada.",
+          "Sinais externos não substituem uma medida, necessária para detectar hipotermia ou hipertermia e orientar manutenção ou ajuste das medidas durante a transferência."
+        ],
+        "key": "Prepare antes, faça em paralelo e confirme a temperatura medida.",
+        "ref": "Sociedade Brasileira de Pediatria — reanimação do recém-nascido com menos de 34 semanas, 2026",
+        "url": "https://www.sbp.com.br/wp-content/uploads/2026/06/PRN-SBP-Diretrizes-2026-Reanimacao-RN-menor-34-semanas-12junho2026.pdf",
+        "checkedOn": "2026-12-07",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese própria com leitura textual dirigida do acervo e confronto com referências oficiais. Nenhum enunciado ou imagem do acervo foi importado.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-07",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "Sociedade Brasileira de Pediatria — reanimação do recém-nascido com menos de 34 semanas, 2026",
+        "url": "https://www.sbp.com.br/wp-content/uploads/2026/06/PRN-SBP-Diretrizes-2026-Reanimacao-RN-menor-34-semanas-12junho2026.pdf",
+        "scope": "Prevenção de perda de calor, temperatura-alvo e manutenção durante transporte."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "1. Mapa mental - Reanimação neonatal.pdf",
+        "url": "https://drive.google.com/file/d/1azRTNMuR6AcBcERgwFCtwPT7M8KZB__B/view",
+        "scope": "Página 1: identificação do ramo de prematuridade e menção a plástico, touca e fonte de calor; OCR e conferência visual. Recomendações atuais vêm da SBP. Arquivo no grupo “27. Reanimação Neonatal” da coleção “Pediatria - Extensivo”; não equivale à leitura integral da pasta.",
+        "driveFileId": "1azRTNMuR6AcBcERgwFCtwPT7M8KZB__B",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}

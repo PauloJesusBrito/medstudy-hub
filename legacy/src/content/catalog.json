@@ -440,7 +440,12 @@
     "gemeos-restricao-crescimento-seletiva",
     "datacao-primeiro-trimestre-nao-redatar-biometria-tardia",
     "apresentacao-pelvica-a-termo-versao-cefalica-conversa",
-    "gestacao-hemodiluicao-ferritina-anemia"
+    "gestacao-hemodiluicao-ferritina-anemia",
+    "cetoacidose-euglicemica-isglt2-adulto",
+    "estado-hiperglicemico-hiperosmolar-osmolalidade",
+    "retinopatia-diabetica-rastreamento-assintomatico",
+    "pe-diabetico-monofilamento-protecao-e-risco",
+    "prematuro-menos-34-semanas-termoprotecao"
   ],
   "areas": [
     [
