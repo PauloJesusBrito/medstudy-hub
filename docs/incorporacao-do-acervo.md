@@ -702,3 +702,15 @@ A edição passa a 370 capítulos. As leituras abaixo são dirigidas, não abran
 | Ginecologia e Obstetrícia | `movimentos-fetais-reduzidos-avaliacao` | Sem leitura textual: Obstetrícia - Extensivo 25 (1) / 15. Vitalidade Fetal | A apostila do grupo verificada tem indicação de republicação não autorizada e foi excluída; não se atribuiu leitura ao grupo. |
 | Ginecologia e Obstetrícia | `parto-vaginal-assistido-pre-requisitos-decidir` | Sem leitura textual: Obstetrícia - Extensivo 25 (1) / 17. Parto Vaginal Operatório (1) | A apostila e o resumo verificados exibiram marcas de republicação não autorizada. A síntese segue as referências oficiais. |
 | Ginecologia e Obstetrícia | `hematoma-vulvovaginal-puerperal-reconhecimento` | Sem leitura textual: Obstetrícia - Extensivo 25 (1) / 16. Assistência ao Parto (1) | O slide e o resumo do grupo têm marca de republicação não autorizada e não foram usados para produzir o capítulo. |
+
+## Lote de segurança de dispositivos, alta pediátrica e urgências: cinco capítulos
+
+A edição passa a 375 capítulos. As leituras abaixo são dirigidas, não abrangem as questões, ilustrações ou o conjunto completo de arquivos dos grupos. Condutas ou gabaritos dos capítulos já revisados não foram alterados.
+
+| Área | Capítulo | Fonte do Drive | Escopo da leitura |
+|---|---|---|---|
+| Pediatria | `alta-apos-exacerbacao-de-asma-na-crianca` | Sem leitura textual: CURSO PRÁTICO 2023 / 38.Orientações de Alta para Paciente Pediátrico com Asma | O único slide textual do grupo tem marca explícita de republicação não autorizada. A síntese alternativa segue GINA 2026, sem atribuir leitura ao grupo. |
+| Fundamentos e habilidades médicas | `sonda-nasogastrica-confirmacao-antes-de-usar` | Sem leitura textual: CURSO PRÁTICO 2023 / 9.Sondagem Nasogástrica | O slide exibiu marca explícita de republicação não autorizada. A síntese usa fonte oficial de segurança e não atribui leitura à pasta. |
+| Urgência e Emergência | `bradicardia-pediatrica-com-pulso-e-ma-perfusao` | Sem leitura textual: CURSO PRÁTICO 2023 / 39. PediatriaPALS | O slide encontrado tem marca explícita de republicação não autorizada. O capítulo não se baseia nele nem atribui leitura ao grupo. |
+| Fundamentos e habilidades médicas | `cateter-venoso-central-prevencao-infeccao` | Sem leitura textual: CURSO PRÁTICO 2023 / 7.Passagem de CVC | A apostila verificada tinha marcas explícitas de republicação não autorizada e não foi usada. O tema de segurança segue a Anvisa e o CDC. |
+| Urgência e Emergência | `gangrena-de-fournier-reconhecimento-e-urgencia` | Sem leitura textual: CURSO PRÁTICO 2023 / 8.Síndrome de Fournier e Choque Séptico | O slide encontrado tem marca explícita de republicação não autorizada e não foi usado. A síntese é baseada na diretriz oficial. |

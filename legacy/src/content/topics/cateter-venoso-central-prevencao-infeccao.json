@@ -1,0 +1,135 @@
+{
+  "schemaVersion": 1,
+  "id": "cateter-venoso-central-prevencao-infeccao",
+  "legacyIndex": null,
+  "area": "Fundamentos e habilidades médicas",
+  "specialty": "Segurança do paciente",
+  "title": "Cateter venoso central: como prevenir infecção associada",
+  "subtitle": "Barreira máxima, manutenção asséptica e revisão diária da necessidade",
+  "summary": [
+    [
+      "Comece pela indicação e por uma equipe preparada",
+      "Confirme a necessidade do acesso e avalie se outro dispositivo pode cumprir a finalidade. Reduza riscos com pessoal treinado, higiene de mãos, antissepsia adequada ao paciente e barreira estéril máxima para a inserção conforme protocolo."
+    ],
+    [
+      "Mantenha as medidas a cada manipulação",
+      "A desinfecção apropriada das conexões, higiene das mãos e avaliação de integridade do curativo fazem parte da prevenção. O checklist não termina na punção; manutenção e registro são responsabilidade de toda equipe."
+    ],
+    [
+      "Pergunte todos os dias se o dispositivo ainda é necessário",
+      "Quanto mais tempo de uso sem benefício, maior a exposição evitável. Remova dispositivos desnecessários conforme protocolo e não troque cateteres rotineiramente apenas para prevenir infecção quando ainda são necessários e não há indicação específica de troca."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Comece pela indicação e por uma equipe preparada",
+      "html": "<p>Confirme a necessidade do acesso e avalie se outro dispositivo pode cumprir a finalidade. Reduza riscos com pessoal treinado, higiene de mãos, antissepsia adequada ao paciente e barreira estéril máxima para a inserção conforme protocolo.</p>"
+    },
+    {
+      "title": "Mantenha as medidas a cada manipulação",
+      "html": "<p>A desinfecção apropriada das conexões, higiene das mãos e avaliação de integridade do curativo fazem parte da prevenção. O checklist não termina na punção; manutenção e registro são responsabilidade de toda equipe.</p>"
+    },
+    {
+      "title": "Pergunte todos os dias se o dispositivo ainda é necessário",
+      "html": "<p>Quanto mais tempo de uso sem benefício, maior a exposição evitável. Remova dispositivos desnecessários conforme protocolo e não troque cateteres rotineiramente apenas para prevenir infecção quando ainda são necessários e não há indicação específica de troca.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "Anvisa — protocolo de prevenção de infecção associada a acesso vascular",
+      "url": "https://www.gov.br/anvisa/pt-br/assuntos/servicosdesaude/prevencao-e-controle-de-infeccao-e-resistencia-microbiana/prevencao-das-principais-iras/infeccao-primaria-de-corrente-sanguinea/protocolo-1-prevencao-de-ipcs_1.pdf"
+    },
+    {
+      "title": "CDC — prevenção de infecções relacionadas a cateter intravascular",
+      "url": "https://www.cdc.gov/infection-control/hcp/intravascular-catheter-related-infections/summary-recommendations.html"
+    }
+  ],
+  "case": {
+    "title": "CVC deixou de ser necessário",
+    "presentation": "Paciente tem cateter central mantido após suspensão da única terapia que exigia esse acesso.",
+    "question": "Qual é o passo preventivo mais apropriado?",
+    "options": [
+      "Mantê-lo até a alta, pois o curativo está íntegro",
+      "Rever necessidade e retirar se não houver indicação remanescente",
+      "Trocar rotineiramente por outro CVC sem nova indicação",
+      "Manter porque a rotina de prevenção vale apenas durante a inserção"
+    ],
+    "answer": 1,
+    "explanation": "A revisão diária evita exposição a um dispositivo que deixou de oferecer benefício.",
+    "reference": {
+      "title": "Anvisa — protocolo de prevenção de infecção associada a acesso vascular",
+      "url": "https://www.gov.br/anvisa/pt-br/assuntos/servicosdesaude/prevencao-e-controle-de-infeccao-e-resistencia-microbiana/prevencao-das-principais-iras/infeccao-primaria-de-corrente-sanguinea/protocolo-1-prevencao-de-ipcs_1.pdf"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "cateter-venoso-central-prevencao-infeccao:f001",
+      "question": "O conjunto de prevenção termina quando o cateter é inserido?",
+      "answer": "Não. A manipulação, curativo e revisão de necessidade continuam durante todo o uso."
+    },
+    {
+      "id": "cateter-venoso-central-prevencao-infeccao:f002",
+      "question": "Trocar periodicamente todo CVC é prevenção rotineira?",
+      "answer": "Não. A troca deve seguir indicações; um cateter que não é mais necessário deve ser retirado."
+    }
+  ],
+  "questions": [
+    {
+      "id": "cateter-venoso-central-prevencao-infeccao:q001",
+      "stem": "Um paciente internado recebeu cateter venoso central para terapia intravenosa intensiva. A terapia foi encerrada e não há outra indicação atual de acesso central. O curativo está íntegro e a equipe discute se é melhor manter o cateter por conveniência ou trocá-lo preventivamente por um novo.\n\nQual conduta reduz o risco relacionado ao dispositivo?",
+      "options": [
+        "Reavaliar com a equipe e retirar se a necessidade de acesso central terminou",
+        "Manter até a alta porque o curativo está íntegro",
+        "Trocar rotineiramente para reduzir risco, sem rever a indicação",
+        "Usar limpeza da pele no momento da punção como única medida necessária"
+      ],
+      "answer": 0,
+      "explanation": "A retirada de um dispositivo desnecessário reduz exposição evitável; manutenção íntegra não substitui a indicação clínica diária para acesso central.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Um paciente internado recebeu cateter venoso central para terapia intravenosa intensiva. A terapia foi encerrada e não há outra indicação atual de acesso central. O curativo está íntegro e a equipe discute se é melhor manter o cateter por conveniência ou trocá-lo preventivamente por um novo.\n\nQual conduta reduz o risco relacionado ao dispositivo?",
+        "options": [
+          "Reavaliar com a equipe e retirar se a necessidade de acesso central terminou",
+          "Manter até a alta porque o curativo está íntegro",
+          "Trocar rotineiramente para reduzir risco, sem rever a indicação",
+          "Usar limpeza da pele no momento da punção como única medida necessária"
+        ],
+        "answer": 0,
+        "why": [
+          "A retirada de um dispositivo desnecessário reduz exposição evitável; manutenção íntegra não substitui a indicação clínica diária para acesso central.",
+          "Um curativo íntegro é útil enquanto o dispositivo é necessário, mas não elimina o risco de manter um cateter sem benefício.",
+          "A troca sem indicação acrescenta um procedimento e não aborda o motivo principal de risco neste caso: a ausência de necessidade.",
+          "A prevenção exige medidas combinadas antes, durante e depois da inserção, inclusive cuidados às manipulações e revisão diária de permanência."
+        ],
+        "key": "Reavalie diariamente a indicação do cateter, não apenas seu curativo.",
+        "ref": "Anvisa — protocolo de prevenção de infecção associada a acesso vascular",
+        "url": "https://www.gov.br/anvisa/pt-br/assuntos/servicosdesaude/prevencao-e-controle-de-infeccao-e-resistencia-microbiana/prevencao-das-principais-iras/infeccao-primaria-de-corrente-sanguinea/protocolo-1-prevencao-de-ipcs_1.pdf",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "A apostila verificada tinha marcas explícitas de republicação não autorizada e não foi usada. O tema de segurança segue a Anvisa e o CDC.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": false,
+    "externalReview": [
+      {
+        "title": "Anvisa — protocolo de prevenção de infecção associada a acesso vascular",
+        "url": "https://www.gov.br/anvisa/pt-br/assuntos/servicosdesaude/prevencao-e-controle-de-infeccao-e-resistencia-microbiana/prevencao-das-principais-iras/infeccao-primaria-de-corrente-sanguinea/protocolo-1-prevencao-de-ipcs_1.pdf",
+        "scope": "Medidas combinadas de inserção, manutenção, revisão e retirada de dispositivos."
+      },
+      {
+        "title": "CDC — prevenção de infecções relacionadas a cateter intravascular",
+        "url": "https://www.cdc.gov/infection-control/hcp/intravascular-catheter-related-infections/summary-recommendations.html",
+        "scope": "Higiene das mãos, barreira estéril máxima, cuidado contínuo e retirada quando não necessário."
+      }
+    ],
+    "sourceCoverage": []
+  }
+}

@@ -1,0 +1,135 @@
+{
+  "schemaVersion": 1,
+  "id": "bradicardia-pediatrica-com-pulso-e-ma-perfusao",
+  "legacyIndex": null,
+  "area": "Urgência e Emergência",
+  "specialty": "Suporte avançado pediátrico",
+  "title": "Bradicardia pediátrica com pulso e má perfusão",
+  "subtitle": "Como reconhecer comprometimento e aplicar a prioridade do PALS",
+  "summary": [
+    [
+      "Associe a frequência ao estado de perfusão",
+      "Avalie consciência, pulso, pressão e sinais de choque. A bradicardia pediátrica pode ser consequência de hipóxia e outras causas reversíveis; o grau de comprometimento importa mais que ler o número do monitor sozinho."
+    ],
+    [
+      "Corrija oxigenação e ventilação sem atrasos",
+      "Mantenha via aérea, ofereça oxigênio e garanta ventilação adequada conforme o quadro, enquanto a equipe confirma pulso e monitoriza. Busque causas, incluindo hipoxemia, medicamentos ou bloqueio de condução, sem atrasar o suporte."
+    ],
+    [
+      "Saiba quando iniciar compressões apesar de haver pulso",
+      "No algoritmo pediátrico, se persistirem frequência abaixo de 60 por minuto e comprometimento cardiopulmonar apesar de oxigenação e ventilação adequadas, inicie RCP. A decisão se aplica à criança com pulso nesse contexto e não equivale a fazer compressões para qualquer bradicardia isolada."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Associe a frequência ao estado de perfusão",
+      "html": "<p>Avalie consciência, pulso, pressão e sinais de choque. A bradicardia pediátrica pode ser consequência de hipóxia e outras causas reversíveis; o grau de comprometimento importa mais que ler o número do monitor sozinho.</p>"
+    },
+    {
+      "title": "Corrija oxigenação e ventilação sem atrasos",
+      "html": "<p>Mantenha via aérea, ofereça oxigênio e garanta ventilação adequada conforme o quadro, enquanto a equipe confirma pulso e monitoriza. Busque causas, incluindo hipoxemia, medicamentos ou bloqueio de condução, sem atrasar o suporte.</p>"
+    },
+    {
+      "title": "Saiba quando iniciar compressões apesar de haver pulso",
+      "html": "<p>No algoritmo pediátrico, se persistirem frequência abaixo de 60 por minuto e comprometimento cardiopulmonar apesar de oxigenação e ventilação adequadas, inicie RCP. A decisão se aplica à criança com pulso nesse contexto e não equivale a fazer compressões para qualquer bradicardia isolada.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "AHA/AAP — suporte avançado pediátrico de 2025",
+      "url": "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/pediatric-advanced-life-support"
+    },
+    {
+      "title": "AHA/AAP — algoritmo de bradicardia pediátrica com pulso",
+      "url": "https://cpr.heart.org/en/-/media/CPR-Files/CPR-Guidelines-Files/2025-Algorithms/Algorithm-PALS-Bradycardia-250121.pdf"
+    }
+  ],
+  "case": {
+    "title": "Má perfusão persiste após ventilação efetiva",
+    "presentation": "Criança tem pulso, frequência de 48 por minuto e má perfusão persistente mesmo após oxigenação e ventilação adequadas.",
+    "question": "Qual é o próximo passo pelo PALS?",
+    "options": [
+      "Esperar perder o pulso para iniciar compressões",
+      "Iniciar RCP e seguir o algoritmo pediátrico com a equipe",
+      "Observar a frequência por mais alguns minutos antes de qualquer resposta",
+      "Ignorar a perfusão e tratar só o número do monitor"
+    ],
+    "answer": 1,
+    "explanation": "O algoritmo não exige ausência de pulso se a frequência é abaixo de 60 com comprometimento persistente apesar do suporte respiratório adequado.",
+    "reference": {
+      "title": "AHA/AAP — suporte avançado pediátrico de 2025",
+      "url": "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/pediatric-advanced-life-support"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "bradicardia-pediatrica-com-pulso-e-ma-perfusao:f001",
+      "question": "Toda bradicardia abaixo de 60 por minuto em criança exige RCP?",
+      "answer": "Não. Nesse algoritmo, considere a persistência de comprometimento cardiopulmonar após oxigenação e ventilação adequadas."
+    },
+    {
+      "id": "bradicardia-pediatrica-com-pulso-e-ma-perfusao:f002",
+      "question": "Que prioridade deve ser verificada antes de atribuir a bradicardia apenas à condução cardíaca?",
+      "answer": "Via aérea, oxigenação e ventilação, junto com estado de perfusão e possíveis causas."
+    }
+  ],
+  "questions": [
+    {
+      "id": "bradicardia-pediatrica-com-pulso-e-ma-perfusao:q001",
+      "stem": "Uma criança com insuficiência respiratória recebe ventilação efetiva com oxigênio e é monitorizada pela equipe de emergência. Ainda tem pulso palpável, frequência cardíaca de 48 por minuto, pulsos fracos e rebaixamento da consciência. A equipe considera aguardar ausência de pulso para iniciar compressões.\n\nQual decisão segue o PALS?",
+      "options": [
+        "Aguardar porque pulso palpável contraindica compressões em crianças",
+        "Iniciar RCP, pois há comprometimento persistente e frequência abaixo de 60 apesar do suporte respiratório adequado",
+        "Considerar apenas o número e aplicar o mesmo critério sem avaliar ventilação ou perfusão",
+        "Adiar ações e apenas repetir uma medida de pressão em alguns minutos"
+      ],
+      "answer": 1,
+      "explanation": "A sequência considera primeiro oxigenação e ventilação, depois recomenda RCP se a frequência permanece abaixo de 60 com má perfusão persistente.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Uma criança com insuficiência respiratória recebe ventilação efetiva com oxigênio e é monitorizada pela equipe de emergência. Ainda tem pulso palpável, frequência cardíaca de 48 por minuto, pulsos fracos e rebaixamento da consciência. A equipe considera aguardar ausência de pulso para iniciar compressões.\n\nQual decisão segue o PALS?",
+        "options": [
+          "Aguardar porque pulso palpável contraindica compressões em crianças",
+          "Iniciar RCP, pois há comprometimento persistente e frequência abaixo de 60 apesar do suporte respiratório adequado",
+          "Considerar apenas o número e aplicar o mesmo critério sem avaliar ventilação ou perfusão",
+          "Adiar ações e apenas repetir uma medida de pressão em alguns minutos"
+        ],
+        "answer": 1,
+        "why": [
+          "Pulso palpável não impede o início de compressões quando frequência muito baixa e comprometimento persistente atendem aos critérios especificados no algoritmo.",
+          "A sequência considera primeiro oxigenação e ventilação, depois recomenda RCP se a frequência permanece abaixo de 60 com má perfusão persistente.",
+          "A frequência não pode ser interpretada isoladamente; o suporte respiratório e a presença de comprometimento cardiopulmonar fazem parte da indicação neste algoritmo.",
+          "A deterioração persiste apesar do suporte inicial e exige resposta imediata da equipe, não simples observação enquanto há sinais de choque."
+        ],
+        "key": "A presença de pulso não exclui RCP na criança com bradicardia grave e má perfusão persistente.",
+        "ref": "AHA/AAP — suporte avançado pediátrico de 2025",
+        "url": "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/pediatric-advanced-life-support",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "O slide encontrado tem marca explícita de republicação não autorizada. O capítulo não se baseia nele nem atribui leitura ao grupo.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": false,
+    "externalReview": [
+      {
+        "title": "AHA/AAP — suporte avançado pediátrico de 2025",
+        "url": "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/pediatric-advanced-life-support",
+        "scope": "Avaliação de bradicardia, prioridade de oxigenação e ventilação, e indicação de RCP em comprometimento persistente."
+      },
+      {
+        "title": "AHA/AAP — algoritmo de bradicardia pediátrica com pulso",
+        "url": "https://cpr.heart.org/en/-/media/CPR-Files/CPR-Guidelines-Files/2025-Algorithms/Algorithm-PALS-Bradycardia-250121.pdf",
+        "scope": "Sequência de decisão no atendimento pediátrico, do suporte inicial à RCP."
+      }
+    ],
+    "sourceCoverage": []
+  }
+}
