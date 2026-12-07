@@ -1,0 +1,135 @@
+{
+  "schemaVersion": 1,
+  "id": "desnutricao-aguda-grave-na-crianca-identificacao",
+  "legacyIndex": null,
+  "area": "Pediatria",
+  "specialty": "Nutrição pediátrica",
+  "title": "Desnutrição aguda grave na criança: não ignore edema ou baixo perímetro braquial",
+  "subtitle": "Como interpretar critérios independentes e reconhecer complicações",
+  "summary": [
+    [
+      "Os critérios não precisam aparecer ao mesmo tempo",
+      "Em crianças de 6 a 59 meses, perímetro braquial abaixo de 115 mm, peso para comprimento ou estatura abaixo de escore Z −3, ou edema bilateral com cacifo podem identificar desnutrição aguda grave conforme o contexto. Confirme a técnica e avalie outras causas de edema sem postergar o cuidado."
+    ],
+    [
+      "Edema pode ocultar perda de peso e exige atenção",
+      "O peso inclui líquido acumulado e, isoladamente, pode parecer menos preocupante. Observe bilateralidade e cacifo, revise história alimentar, crescimento e sinais de doença. Não espere emagrecimento visível para considerar a hipótese."
+    ],
+    [
+      "Classificação e local de cuidado são decisões diferentes",
+      "Avalie sinais de perigo, complicações clínicas, intensidade do edema e apetite conforme protocolo. Perda importante de estado geral ou sinais clínicos preocupantes requerem avaliação urgente; crianças estáveis podem ter plano diferente com avaliação e suporte nutricional organizado."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Os critérios não precisam aparecer ao mesmo tempo",
+      "html": "<p>Em crianças de 6 a 59 meses, perímetro braquial abaixo de 115 mm, peso para comprimento ou estatura abaixo de escore Z −3, ou edema bilateral com cacifo podem identificar desnutrição aguda grave conforme o contexto. Confirme a técnica e avalie outras causas de edema sem postergar o cuidado.</p>"
+    },
+    {
+      "title": "Edema pode ocultar perda de peso e exige atenção",
+      "html": "<p>O peso inclui líquido acumulado e, isoladamente, pode parecer menos preocupante. Observe bilateralidade e cacifo, revise história alimentar, crescimento e sinais de doença. Não espere emagrecimento visível para considerar a hipótese.</p>"
+    },
+    {
+      "title": "Classificação e local de cuidado são decisões diferentes",
+      "html": "<p>Avalie sinais de perigo, complicações clínicas, intensidade do edema e apetite conforme protocolo. Perda importante de estado geral ou sinais clínicos preocupantes requerem avaliação urgente; crianças estáveis podem ter plano diferente com avaliação e suporte nutricional organizado.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "OMS — diretriz sobre emagrecimento grave e edema nutricional em menores de cinco anos",
+      "url": "https://www.who.int/publications/i/item/9789240082830"
+    },
+    {
+      "title": "OMS — identificação de desnutrição aguda grave de 6 a 59 meses",
+      "url": "https://www.who.int/tools/elena/interventions/sam-identification"
+    }
+  ],
+  "case": {
+    "title": "Perímetro muito baixo apesar de peso pouco alterado",
+    "presentation": "Criança de dois anos tem perímetro braquial confirmado de 112 mm, sem edema, e peso para estatura acima do corte de gravidade.",
+    "question": "Qual é a leitura correta?",
+    "options": [
+      "O perímetro abaixo do limite já pode indicar desnutrição aguda grave",
+      "Todos os critérios precisam ser positivos",
+      "O peso para estatura descarta qualquer risco",
+      "Só há gravidade quando edema também está presente"
+    ],
+    "answer": 0,
+    "explanation": "Os critérios de identificação são alternativos e a avaliação clínica define complicações e o plano de cuidado.",
+    "reference": {
+      "title": "OMS — diretriz sobre emagrecimento grave e edema nutricional em menores de cinco anos",
+      "url": "https://www.who.int/publications/i/item/9789240082830"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "desnutricao-aguda-grave-na-crianca-identificacao:f001",
+      "question": "Qual limiar de perímetro braquial indica gravidade de 6 a 59 meses segundo a OMS?",
+      "answer": "Menor que 115 mm, com técnica de medida adequada."
+    },
+    {
+      "id": "desnutricao-aguda-grave-na-crianca-identificacao:f002",
+      "question": "Por que o peso isolado pode enganar na criança com edema?",
+      "answer": "O líquido acumulado pode esconder a perda de tecido, e edema bilateral com cacifo tem relevância própria."
+    }
+  ],
+  "questions": [
+    {
+      "id": "desnutricao-aguda-grave-na-crianca-identificacao:q001",
+      "stem": "Uma menina de 26 meses passa por avaliação de crescimento. Em duas aferições corretas, o perímetro braquial é 112 mm. Não há edema bilateral, e o peso para estatura não está abaixo de escore Z −3. A equipe discute se é preciso esperar que a relação peso para estatura também piore para reconhecer gravidade.\n\nQual é a interpretação mais apropriada?",
+      "options": [
+        "O perímetro abaixo de 115 mm já preenche um critério de gravidade e a criança deve ser avaliada quanto a complicações",
+        "O diagnóstico exige perímetro baixo, peso baixo e edema simultaneamente",
+        "A ausência de edema basta para afastar desnutrição grave",
+        "Só vale o peso para estatura quando a criança está na faixa de 6 a 59 meses"
+      ],
+      "answer": 0,
+      "explanation": "Na faixa etária descrita, perímetro abaixo de 115 mm é um critério independente. Depois é preciso avaliar estado clínico, apetite e cuidado indicado.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Uma menina de 26 meses passa por avaliação de crescimento. Em duas aferições corretas, o perímetro braquial é 112 mm. Não há edema bilateral, e o peso para estatura não está abaixo de escore Z −3. A equipe discute se é preciso esperar que a relação peso para estatura também piore para reconhecer gravidade.\n\nQual é a interpretação mais apropriada?",
+        "options": [
+          "O perímetro abaixo de 115 mm já preenche um critério de gravidade e a criança deve ser avaliada quanto a complicações",
+          "O diagnóstico exige perímetro baixo, peso baixo e edema simultaneamente",
+          "A ausência de edema basta para afastar desnutrição grave",
+          "Só vale o peso para estatura quando a criança está na faixa de 6 a 59 meses"
+        ],
+        "answer": 0,
+        "why": [
+          "Na faixa etária descrita, perímetro abaixo de 115 mm é um critério independente. Depois é preciso avaliar estado clínico, apetite e cuidado indicado.",
+          "Os critérios identificam dimensões diferentes e qualquer um pode classificar gravidade; exigir três achados perderia crianças que precisam de avaliação e tratamento.",
+          "Edema é um marcador possível, não obrigatório. A ausência de edema não anula um perímetro confirmado abaixo do ponto de corte.",
+          "A OMS utiliza múltiplos critérios para a faixa etária, e o peso para estatura não substitui o perímetro nem a avaliação de edema."
+        ],
+        "key": "Reconheça cada critério e avalie complicações sem esperar pelos demais.",
+        "ref": "OMS — diretriz sobre emagrecimento grave e edema nutricional em menores de cinco anos",
+        "url": "https://www.who.int/publications/i/item/9789240082830",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "O slide verificado tem marcas explícitas de republicação não autorizada e foi excluído. A síntese segue a diretriz da OMS.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": false,
+    "externalReview": [
+      {
+        "title": "OMS — diretriz sobre emagrecimento grave e edema nutricional em menores de cinco anos",
+        "url": "https://www.who.int/publications/i/item/9789240082830",
+        "scope": "Classificação de desnutrição aguda, critérios independentes e avaliação para manejo ambulatorial ou internação."
+      },
+      {
+        "title": "OMS — identificação de desnutrição aguda grave de 6 a 59 meses",
+        "url": "https://www.who.int/tools/elena/interventions/sam-identification",
+        "scope": "Pontos de corte de perímetro braquial, peso para comprimento ou estatura e edema bilateral."
+      }
+    ],
+    "sourceCoverage": []
+  }
+}

@@ -1,0 +1,135 @@
+{
+  "schemaVersion": 1,
+  "id": "extubacao-alto-risco-vni-preventiva",
+  "legacyIndex": null,
+  "area": "Medicina Intensiva",
+  "specialty": "Ventilação mecânica",
+  "title": "Extubação de alto risco: quando planejar suporte não invasivo preventivo",
+  "subtitle": "Antecipar o suporte sem atrasar reavaliação se houver falência respiratória",
+  "summary": [
+    [
+      "Passar no teste de respiração espontânea não apaga o risco",
+      "Após avaliar proteção da via aérea, tosse, secreções e condições para extubação, identifique alto risco de falha, por exemplo em certos pacientes idosos ou com comorbidades cardíacas ou pulmonares. Use avaliação clínica e protocolo local, não apenas uma característica isolada."
+    ],
+    [
+      "Prevenção começa no momento planejado para extubar",
+      "Para paciente selecionado de alto risco e sem contraindicação, a equipe pode planejar ventilação não invasiva logo após extubação. Alto fluxo pode ser considerado em outros cenários ou se a VNI for inadequada, conforme protocolo e monitorização disponíveis."
+    ],
+    [
+      "Não transforme suporte preventivo em atraso diante de falência estabelecida",
+      "Se surgirem esforço crescente, hipoxemia, alteração hemodinâmica ou dificuldade para proteger a via aérea, reavalie imediatamente. Uso preventivo planejado e tentativa de compensar uma falha já estabelecida são decisões distintas; não adie reintubação quando indicada."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Passar no teste de respiração espontânea não apaga o risco",
+      "html": "<p>Após avaliar proteção da via aérea, tosse, secreções e condições para extubação, identifique alto risco de falha, por exemplo em certos pacientes idosos ou com comorbidades cardíacas ou pulmonares. Use avaliação clínica e protocolo local, não apenas uma característica isolada.</p>"
+    },
+    {
+      "title": "Prevenção começa no momento planejado para extubar",
+      "html": "<p>Para paciente selecionado de alto risco e sem contraindicação, a equipe pode planejar ventilação não invasiva logo após extubação. Alto fluxo pode ser considerado em outros cenários ou se a VNI for inadequada, conforme protocolo e monitorização disponíveis.</p>"
+    },
+    {
+      "title": "Não transforme suporte preventivo em atraso diante de falência estabelecida",
+      "html": "<p>Se surgirem esforço crescente, hipoxemia, alteração hemodinâmica ou dificuldade para proteger a via aérea, reavalie imediatamente. Uso preventivo planejado e tentativa de compensar uma falha já estabelecida são decisões distintas; não adie reintubação quando indicada.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "ATS/ACCP — diretriz de liberação de ventilação mecânica em adultos",
+      "url": "https://www.thoracic.org/statements/resources/cc/weaning-exec-summary.pdf"
+    },
+    {
+      "title": "ERS — alto fluxo em insuficiência respiratória aguda",
+      "url": "https://publications.ersnet.org/content/erj/59/4/2101574"
+    }
+  ],
+  "case": {
+    "title": "Teste espontâneo bem-sucedido em adulto de alto risco",
+    "presentation": "Adulto extubável com doença pulmonar crônica apresenta alto risco de falha; protege a via aérea e não tem contraindicação à VNI.",
+    "question": "O que a equipe pode planejar?",
+    "options": [
+      "Considerar VNI preventiva logo após extubação e monitorizar",
+      "Aguardar falência respiratória antes de pensar em suporte em todo caso",
+      "Usar VNI sem monitorização depois de extubar",
+      "Prescrever o mesmo suporte para toda pessoa extubada"
+    ],
+    "answer": 0,
+    "explanation": "Em alto risco selecionado, a prevenção pode fazer parte do plano de extubação, com reavaliação contínua.",
+    "reference": {
+      "title": "ATS/ACCP — diretriz de liberação de ventilação mecânica em adultos",
+      "url": "https://www.thoracic.org/statements/resources/cc/weaning-exec-summary.pdf"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "extubacao-alto-risco-vni-preventiva:f001",
+      "question": "Suporte preventivo e tratamento de uma falha respiratória já instalada são equivalentes?",
+      "answer": "Não. Situações, evidência, riscos e necessidade de escalonamento são diferentes."
+    },
+    {
+      "id": "extubacao-alto-risco-vni-preventiva:f002",
+      "question": "O que fazer se a pessoa piora apesar do suporte?",
+      "answer": "Reavaliar rapidamente a causa, a via aérea e a necessidade de reintubação; não prolongar suporte inadequado."
+    }
+  ],
+  "questions": [
+    {
+      "id": "extubacao-alto-risco-vni-preventiva:q001",
+      "stem": "Um adulto com doença cardiopulmonar crônica e critérios de alto risco de falha tolerou o teste de respiração espontânea após ventilação invasiva por vários dias. A equipe avalia que ele protege a via aérea, consegue manejar secreções e não tem contraindicação conhecida à ventilação não invasiva. A extubação será monitorizada na UTI.\n\nQual plano tem respaldo nas diretrizes para esse perfil?",
+      "options": [
+        "Planejar VNI preventiva logo após extubação, com monitorização e critérios de escalonamento",
+        "Evitar qualquer suporte até surgir insuficiência respiratória, mesmo nesse perfil",
+        "Usar o teste bem-sucedido para classificar automaticamente todos os pacientes como baixo risco",
+        "Empregar VNI indefinidamente se deteriorar, mesmo que esteja indicada reintubação"
+      ],
+      "answer": 0,
+      "explanation": "A VNI preventiva pode reduzir risco em adultos selecionados após teste bem-sucedido, se houver condições de uso e monitorização após extubação.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Um adulto com doença cardiopulmonar crônica e critérios de alto risco de falha tolerou o teste de respiração espontânea após ventilação invasiva por vários dias. A equipe avalia que ele protege a via aérea, consegue manejar secreções e não tem contraindicação conhecida à ventilação não invasiva. A extubação será monitorizada na UTI.\n\nQual plano tem respaldo nas diretrizes para esse perfil?",
+        "options": [
+          "Planejar VNI preventiva logo após extubação, com monitorização e critérios de escalonamento",
+          "Evitar qualquer suporte até surgir insuficiência respiratória, mesmo nesse perfil",
+          "Usar o teste bem-sucedido para classificar automaticamente todos os pacientes como baixo risco",
+          "Empregar VNI indefinidamente se deteriorar, mesmo que esteja indicada reintubação"
+        ],
+        "answer": 0,
+        "why": [
+          "A VNI preventiva pode reduzir risco em adultos selecionados após teste bem-sucedido, se houver condições de uso e monitorização após extubação.",
+          "Prevenção é distinta de resgate e pode ser iniciada antes da falha em pessoas de alto risco para quem o benefício é esperado.",
+          "Tolerar o teste é importante, mas comorbidades, via aérea e evolução clínica também influenciam a chance de falhar após retirar o tubo.",
+          "Deterioração deve ser reavaliada em tempo oportuno, e insistir em suporte não invasivo quando reintubação é necessária pode atrasar o cuidado adequado."
+        ],
+        "key": "Planeje a prevenção antecipadamente e determine quando a equipe precisa reavaliar.",
+        "ref": "ATS/ACCP — diretriz de liberação de ventilação mecânica em adultos",
+        "url": "https://www.thoracic.org/statements/resources/cc/weaning-exec-summary.pdf",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "O slide encontrado tem marcas explícitas de republicação não autorizada e foi descartado. O texto se baseia nas diretrizes oficiais.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": false,
+    "externalReview": [
+      {
+        "title": "ATS/ACCP — diretriz de liberação de ventilação mecânica em adultos",
+        "url": "https://www.thoracic.org/statements/resources/cc/weaning-exec-summary.pdf",
+        "scope": "Uso de ventilação não invasiva preventiva em pacientes selecionados de alto risco após teste de respiração espontânea bem-sucedido."
+      },
+      {
+        "title": "ERS — alto fluxo em insuficiência respiratória aguda",
+        "url": "https://publications.ersnet.org/content/erj/59/4/2101574",
+        "scope": "Comparação entre alto fluxo e VNI depois da extubação e escolha conforme risco e contraindicações."
+      }
+    ],
+    "sourceCoverage": []
+  }
+}

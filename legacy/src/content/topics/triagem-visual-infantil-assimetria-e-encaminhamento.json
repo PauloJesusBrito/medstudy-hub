@@ -1,0 +1,135 @@
+{
+  "schemaVersion": 1,
+  "id": "triagem-visual-infantil-assimetria-e-encaminhamento",
+  "legacyIndex": null,
+  "area": "Pediatria",
+  "specialty": "Oftalmologia pediátrica",
+  "title": "Triagem visual infantil: o que fazer diante de acuidade assimétrica",
+  "subtitle": "Erro refrativo, risco de ambliopia e encaminhamento sem esperar que a criança se queixe",
+  "summary": [
+    [
+      "Meça cada olho separadamente quando o teste for confiável para a idade",
+      "A criança pode funcionar bem usando o olho de melhor visão e não perceber dificuldade. A triagem adequada com teste por olho ajuda a reconhecer redução ou assimetria. Se ela não consegue realizar o teste, documente a limitação e planeje nova avaliação ou outro método apropriado à idade."
+    ],
+    [
+      "Resultado alterado indica avaliação, não prescrição direta",
+      "A assimetria pode refletir erro refrativo desigual, estrabismo, ambliopia ou outra condição. Encaminhe para avaliação oftalmológica e caracterização da causa, em vez de concluir a graduação dos óculos apenas pela triagem."
+    ],
+    [
+      "Diferencie acompanhamento habitual de sinais de alerta",
+      "Reflexo vermelho anormal, pupila esbranquiçada e perda súbita de visão não são situações de simples triagem programada e precisam de avaliação rápida conforme gravidade. Na ausência desses sinais, um resultado confiavelmente alterado ainda pede seguimento organizado em tempo oportuno."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Meça cada olho separadamente quando o teste for confiável para a idade",
+      "html": "<p>A criança pode funcionar bem usando o olho de melhor visão e não perceber dificuldade. A triagem adequada com teste por olho ajuda a reconhecer redução ou assimetria. Se ela não consegue realizar o teste, documente a limitação e planeje nova avaliação ou outro método apropriado à idade.</p>"
+    },
+    {
+      "title": "Resultado alterado indica avaliação, não prescrição direta",
+      "html": "<p>A assimetria pode refletir erro refrativo desigual, estrabismo, ambliopia ou outra condição. Encaminhe para avaliação oftalmológica e caracterização da causa, em vez de concluir a graduação dos óculos apenas pela triagem.</p>"
+    },
+    {
+      "title": "Diferencie acompanhamento habitual de sinais de alerta",
+      "html": "<p>Reflexo vermelho anormal, pupila esbranquiçada e perda súbita de visão não são situações de simples triagem programada e precisam de avaliação rápida conforme gravidade. Na ausência desses sinais, um resultado confiavelmente alterado ainda pede seguimento organizado em tempo oportuno.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "American Academy of Ophthalmology — avaliação ocular pediátrica",
+      "url": "https://doi.org/10.1016/j.ophtha.2022.10.030"
+    },
+    {
+      "title": "Ministério da Saúde — Diretrizes de Atenção à Saúde Ocular na Infância",
+      "url": "https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/s/saude-da-pessoa-com-deficiencia/publicacoes/diretrizes-de-atencao-a-saude-ocular-na-infancia-deteccao-e-intervencao-precoce-para-a-prevencao-de-deficiencias-visuais.pdf/%40%40download/file"
+    }
+  ],
+  "case": {
+    "title": "Criança lê com os dois olhos, mas um deles enxerga pior",
+    "presentation": "Na triagem escolar, menina de seis anos tem boa leitura com os dois olhos abertos, mas visão consistentemente pior no olho esquerdo quando testado isoladamente.",
+    "question": "Qual é o próximo passo mais adequado?",
+    "options": [
+      "Confirmar a confiabilidade do achado e encaminhar para avaliação oftalmológica",
+      "Liberar sem seguimento porque a visão binocular é boa",
+      "Prescrever óculos só pelo valor mostrado na tabela",
+      "Aguardar até que ela perceba dificuldade espontaneamente"
+    ],
+    "answer": 0,
+    "explanation": "O olho de melhor visão pode compensar o outro. Assimetria identificada na triagem merece avaliação diagnóstica.",
+    "reference": {
+      "title": "American Academy of Ophthalmology — avaliação ocular pediátrica",
+      "url": "https://doi.org/10.1016/j.ophtha.2022.10.030"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "triagem-visual-infantil-assimetria-e-encaminhamento:f001",
+      "question": "Testar apenas com os dois olhos abertos exclui alteração unilateral?",
+      "answer": "Não. Sempre que viável, avalie cada olho separadamente com técnica apropriada."
+    },
+    {
+      "id": "triagem-visual-infantil-assimetria-e-encaminhamento:f002",
+      "question": "Falha na triagem informa a causa exata da baixa visual?",
+      "answer": "Não. O resultado indica necessidade de avaliação para identificar erro refrativo, ambliopia ou outra causa."
+    }
+  ],
+  "questions": [
+    {
+      "id": "triagem-visual-infantil-assimetria-e-encaminhamento:q001",
+      "stem": "Uma criança de seis anos sem queixa visual participa de uma triagem escolar com teste de acuidade adequado à idade. Quando os olhos são avaliados separadamente, há redução consistente da leitura no olho direito em comparação com o esquerdo. Com os dois olhos abertos, ela realiza a tarefa e relata enxergar bem.\n\nQual interpretação orienta a ação mais apropriada?",
+      "options": [
+        "Sem alteração, porque a visão binocular está aparentemente normal",
+        "A assimetria merece avaliação oftalmológica, sem fechar diagnóstico apenas pela triagem",
+        "Prescrever uma lente para o olho direito apenas pelo resultado do teste",
+        "Esperar sintomas espontâneos antes de comunicar o resultado à família"
+      ],
+      "answer": 1,
+      "explanation": "A diferença consistente é sinal de triagem que pede avaliação diagnóstica da causa, com atenção à oportunidade de tratar prejuízos do desenvolvimento visual.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Uma criança de seis anos sem queixa visual participa de uma triagem escolar com teste de acuidade adequado à idade. Quando os olhos são avaliados separadamente, há redução consistente da leitura no olho direito em comparação com o esquerdo. Com os dois olhos abertos, ela realiza a tarefa e relata enxergar bem.\n\nQual interpretação orienta a ação mais apropriada?",
+        "options": [
+          "Sem alteração, porque a visão binocular está aparentemente normal",
+          "A assimetria merece avaliação oftalmológica, sem fechar diagnóstico apenas pela triagem",
+          "Prescrever uma lente para o olho direito apenas pelo resultado do teste",
+          "Esperar sintomas espontâneos antes de comunicar o resultado à família"
+        ],
+        "answer": 1,
+        "why": [
+          "Um olho pode compensar o outro no teste binocular, então o desempenho geral não invalida uma alteração persistente encontrada no teste monocular.",
+          "A diferença consistente é sinal de triagem que pede avaliação diagnóstica da causa, com atenção à oportunidade de tratar prejuízos do desenvolvimento visual.",
+          "A triagem mede desempenho e não determina a refração nem descarta outras condições; prescrição exige avaliação oftalmológica apropriada ao contexto pediátrico.",
+          "A criança pode não notar uma dificuldade unilateral, e esperar relato espontâneo pode atrasar a investigação útil durante o desenvolvimento visual."
+        ],
+        "key": "A visão binocular pode mascarar baixa acuidade em um olho.",
+        "ref": "American Academy of Ophthalmology — avaliação ocular pediátrica",
+        "url": "https://doi.org/10.1016/j.ophtha.2022.10.030",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "O slide do grupo verificado contém marca explícita de republicação não autorizada e foi excluído. A síntese usa orientação oficial.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": false,
+    "externalReview": [
+      {
+        "title": "American Academy of Ophthalmology — avaliação ocular pediátrica",
+        "url": "https://doi.org/10.1016/j.ophtha.2022.10.030",
+        "scope": "Testagem visual conforme idade, medidas por olho, sinais de encaminhamento e diagnóstico de ambliopia."
+      },
+      {
+        "title": "Ministério da Saúde — Diretrizes de Atenção à Saúde Ocular na Infância",
+        "url": "https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/s/saude-da-pessoa-com-deficiencia/publicacoes/diretrizes-de-atencao-a-saude-ocular-na-infancia-deteccao-e-intervencao-precoce-para-a-prevencao-de-deficiencias-visuais.pdf/%40%40download/file",
+        "scope": "Detecção precoce e encaminhamento no cuidado à saúde ocular infantil."
+      }
+    ],
+    "sourceCoverage": []
+  }
+}

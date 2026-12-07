@@ -714,3 +714,15 @@ A edição passa a 375 capítulos. As leituras abaixo são dirigidas, não abran
 | Urgência e Emergência | `bradicardia-pediatrica-com-pulso-e-ma-perfusao` | Sem leitura textual: CURSO PRÁTICO 2023 / 39. PediatriaPALS | O slide encontrado tem marca explícita de republicação não autorizada. O capítulo não se baseia nele nem atribui leitura ao grupo. |
 | Fundamentos e habilidades médicas | `cateter-venoso-central-prevencao-infeccao` | Sem leitura textual: CURSO PRÁTICO 2023 / 7.Passagem de CVC | A apostila verificada tinha marcas explícitas de republicação não autorizada e não foi usada. O tema de segurança segue a Anvisa e o CDC. |
 | Urgência e Emergência | `gangrena-de-fournier-reconhecimento-e-urgencia` | Sem leitura textual: CURSO PRÁTICO 2023 / 8.Síndrome de Fournier e Choque Séptico | O slide encontrado tem marca explícita de republicação não autorizada e não foi usado. A síntese é baseada na diretriz oficial. |
+
+## Lote de avaliação de risco em pediatria, UTI, neurologia e pneumologia: cinco capítulos
+
+A edição passa a 380 capítulos. As leituras abaixo são dirigidas, não abrangem as questões, ilustrações ou o conjunto completo de arquivos dos grupos. Condutas ou gabaritos dos capítulos já revisados não foram alterados.
+
+| Área | Capítulo | Fonte do Drive | Escopo da leitura |
+|---|---|---|---|
+| Pediatria | `desnutricao-aguda-grave-na-crianca-identificacao` | Sem leitura textual: Pediatria - Extensivo / 19. Desnutrição na Infância | O slide verificado tem marcas explícitas de republicação não autorizada e foi excluído. A síntese segue a diretriz da OMS. |
+| Medicina Intensiva | `extubacao-alto-risco-vni-preventiva` | Sem leitura textual: Pneumologia-extensivo / 5. Pneumologia Intensiva | O slide encontrado tem marcas explícitas de republicação não autorizada e foi descartado. O texto se baseia nas diretrizes oficiais. |
+| Clínica Médica | `deficit-neurologico-progressivo-quando-pedir-imagem` | Sem leitura textual: Neurologia-Extensivo / 12. Tumores Intracranianos | O slide tem indicação explícita de republicação não autorizada e não foi usado. A síntese usa referência oficial, sem crédito de leitura. |
+| Clínica Médica | `hipoventilacao-da-obesidade-investigacao-adulto` | Sem leitura textual: Pneumologia-extensivo / 4. Introdução a Pneumologia | O resumo verificado tem marcas explícitas de republicação não autorizada e não foi usado. As referências oficiais sustentam a síntese. |
+| Pediatria | `triagem-visual-infantil-assimetria-e-encaminhamento` | Sem leitura textual: Oftalmologia - Extensivo / 4. Distúrbios da Refração | O slide do grupo verificado contém marca explícita de republicação não autorizada e foi excluído. A síntese usa orientação oficial. |
