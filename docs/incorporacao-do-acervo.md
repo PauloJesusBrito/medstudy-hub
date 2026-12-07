@@ -1,5 +1,5 @@
-Warning: truncated output (original token count: 42629)
-Total output lines: 824
+Warning: truncated output (original token count: 43305)
+Total output lines: 836
 
 # Incorporação do conteúdo do Drive
 
@@ -372,21 +372,7 @@ A edição passa a 235 capítulos. As leituras abaixo são dirigidas, não abran
 
 | Área | Capítulo | Fonte do Drive | Escopo da leitura |
 |---|---|---|---|
-| Ginecologia e Obstetrícia | `primeira-consulta-pre-natal-na-aps` | [Estratégia MED — Assistência ao Pré-Natal, livro digital](https://drive.google.com/file/d/1Rp_H0kbZkmzSXLK60PzxodOfD41M9Sg8/view) | Leitura dirigida à primeira consulta, exames iniciais e estratificação …2629 tokens truncated…pítulos
-
-A edição passa a 255 capítulos. As leituras abaixo são dirigidas, não abrangem as questões, ilustrações ou o conjunto completo de arquivos dos grupos. Condutas ou gabaritos dos capítulos já revisados não foram alterados.
-
-| Área | Capítulo | Fonte do Drive | Escopo da leitura |
-|---|---|---|---|
-| Clínica Médica | `takotsubo-e-sindrome-coronariana-aguda` | [Livro Estratégico — Cardiomiopatias](https://drive.google.com/file/d/14QWUGL5tWwtVBbrKoxAHVpkD9qZ-TeLB/view) | Leitura dirigida à seção de cardiomiopatia por estresse: apresentação semelhante à síndrome coronariana aguda e padrão ventricular típico. Arquivo no grupo “20 - Cardiomiopatias” da coleção “Cardiologia - Extensivo”; não equivale à leitura integral da pasta. |
-| Clínica Médica | `miastenia-gravis-fatigabilidade-e-alerta` | Sem leitura textual: Neurologia-Extensivo / 7. Doenças Neuromusculares (Neuropatias Periféricas Miopatias Doenças da Junção Neuromuscular e Doença do Neurônio Motor) | Não foi utilizada a cópia de slides localizada no grupo; a síntese se apoia nas referências oficiais e não soma leitura. |
-| Urgência e Emergência | `corpo-estranho-esofagico-adulto-triagem` | Sem leitura textual: Gastroenterologia - Extensivo / 4. Doença do Refluxo Gastroesofágico Esofagites Não-Pépticas e Ingestão de Corpo Estranho | Os slides localizados não foram utilizados; cobertura textual do grupo não é creditada. |
-| Medicina Preventiva e APS | `risco-relativo-e-diferenca-absoluta` | [Pesquisa Epidemiológica e Medidas de Associação — slides](https://drive.google.com/file/d/1q884RtbQIGZoGWD_E_sQuyiMnq_alxFd/view) | Leitura dirigida das seções sobre risco relativo, diferença de riscos e risco atribuível proporcional. Números dos casos são inéditos. Arquivo no grupo “10 - Pesquisa Epidemiológica e Medidas de Associação” da coleção “Medicina Preventiva”; não equivale à leitura integral da pasta. |
-| Clínica Médica | `silicose-trajetoria-ocupacional-e-vigilancia` | [Livro Estratégico — Miscelânea (Pneumologia)](https://drive.google.com/file/d/1UJMsP2iXp0sLgQnvieC6A2C65y7a7FaO/view) | Nova leitura dirigida da seção 3.7.1.1 sobre apresentações da silicose; é o mesmo livro já vinculado à pneumonite de hipersensibilidade, não um arquivo novo. Arquivo no grupo “7 Miscelânea” da coleção “Pneumologia 🫁”; não equivale à leitura integral da pasta. |
-
-## Lote de pele, cognição, ginecologia, hematologia e nefrologia: cinco capítulos
-
-A edição passa a 260 capítulos. As leituras abaixo são dirigidas, não abrangem as questões, ilustrações ou o conjunto completo de arquivos dos grupos. Condutas ou gabaritos dos capítulos já revisados não foram alterados.
+| Ginecologia e Obstetrícia | `primeira-consulta-pre-natal-na-aps` | [Estratégia MED — Assistência ao Pré-Natal, livro digital](https://drive.google.com/file/d/1Rp_H0kbZkmzSXLK60PzxodOfD41M9Sg8/view) | Leitura dirigida à primeira consulta, exames iniciais e estratificação …3305 tokens truncated…Condutas ou gabaritos dos capítulos já revisados não foram alterados.
 
 | Área | Capítulo | Fonte do Drive | Escopo da leitura |
 |---|---|---|---|
@@ -779,3 +765,15 @@ A edição passa a 420 capítulos. As leituras abaixo são dirigidas, não abran
 | Clínica Médica | `hemolise-aglutininas-frias-interpretacao-do-dat` | Sem leitura textual: Hematologia - Extensivo / 4. Anemias Hemolíticas | Candidatos consultados não retornaram texto utilizável. Foram utilizados consenso clínico e referências oficiais, sem atribuir leitura à pasta. |
 | Fundamentos e habilidades médicas | `acidose-metabolica-anion-gap-e-albumina` | Sem leitura textual: Nefrologia - Extensivo 9 / 5. Distúrbios Ácido-Base | Apostila, resumo e slide verificados têm marcas explícitas de republicação não autorizada. A síntese segue diretriz clínica. |
 | Clínica Médica | `traco-talassemico-microcitose-com-ferro-preservado` | Sem leitura textual: Hematologia - Extensivo / 2. Anemias Microcíticas | A apostila, o resumo e o slide não retornaram texto utilizável no conector. O capítulo usa o guia internacional e não atribui leitura ao grupo. |
+
+## Lote de cardiopatias pediátricas e neonatais: cinco capítulos
+
+A edição passa a 425 capítulos. As leituras abaixo são dirigidas, não abrangem as questões, ilustrações ou o conjunto completo de arquivos dos grupos. Condutas ou gabaritos dos capítulos já revisados não foram alterados.
+
+| Área | Capítulo | Fonte do Drive | Escopo da leitura |
+|---|---|---|---|
+| Pediatria | `tetralogia-fallot-crise-hipercianotica` | [1. Mapas - Cardiopatias Congênitas.pdf](https://drive.google.com/file/d/1lt6Gs560ouzlJnzSelHqv1sr9dxoiQes/view) | Páginas 3–4: tetralogia, mecanismo de fluxo pulmonar reduzido e sinais de crise; leitura parcial por OCR e conferência visual. Arquivo no grupo “32. Cardiopatias Congênitas” da coleção “Pediatria - Extensivo”; não equivale à leitura integral da pasta. |
+| Pediatria | `transposicao-das-grandes-arterias-cianose-precoce` | [1. Mapas - Cardiopatias Congênitas.pdf](https://drive.google.com/file/d/1lt6Gs560ouzlJnzSelHqv1sr9dxoiQes/view) | Página 3: descrição da transposição, cianose e papel das comunicações; leitura parcial por OCR e conferência visual. Arquivo no grupo “32. Cardiopatias Congênitas” da coleção “Pediatria - Extensivo”; não equivale à leitura integral da pasta. |
+| Pediatria | `civ-lactente-sintomas-apos-queda-resistencia-pulmonar` | [1. Mapas - Cardiopatias Congênitas.pdf](https://drive.google.com/file/d/1lt6Gs560ouzlJnzSelHqv1sr9dxoiQes/view) | Páginas 3–4: comunicação interventricular e sinais gerais de insuficiência cardíaca no lactente; leitura parcial por OCR e conferência visual. Arquivo no grupo “32. Cardiopatias Congênitas” da coleção “Pediatria - Extensivo”; não equivale à leitura integral da pasta. |
+| Pediatria | `cia-ostium-secundum-seguimento-pediatrico` | [1. Mapas - Cardiopatias Congênitas.pdf](https://drive.google.com/file/d/1lt6Gs560ouzlJnzSelHqv1sr9dxoiQes/view) | Páginas 3 e 5: comunicação interatrial, desdobramento da segunda bulha e elementos de ausculta; leitura parcial por OCR e conferência visual. Arquivo no grupo “32. Cardiopatias Congênitas” da coleção “Pediatria - Extensivo”; não equivale à leitura integral da pasta. |
+| Pediatria | `canal-arterial-prematuro-ecocardiografia-repercussao` | [1. Mapas - Cardiopatias Congênitas.pdf](https://drive.google.com/file/d/1lt6Gs560ouzlJnzSelHqv1sr9dxoiQes/view) | Páginas 1 e 3: transição ductal e associação com prematuridade; leitura parcial por OCR e conferência visual. A conduta contemporânea vem do relatório da AAP. Arquivo no grupo “32. Cardiopatias Congênitas” da coleção “Pediatria - Extensivo”; não equivale à leitura integral da pasta. |

@@ -1,0 +1,138 @@
+{
+  "schemaVersion": 1,
+  "id": "canal-arterial-prematuro-ecocardiografia-repercussao",
+  "legacyIndex": null,
+  "area": "Pediatria",
+  "specialty": "Neonatologia",
+  "title": "Canal arterial no prematuro: por que presença não é indicação de fechar",
+  "subtitle": "Confirmação ecocardiográfica e interpretação hemodinâmica",
+  "summary": [
+    [
+      "Separe persistência anatômica de repercussão",
+      "O fechamento pode ser tardio em prematuros. A presença de fluxo ductal não demonstra por si só que o canal é responsável pelo desconforto respiratório ou pela perfusão alterada. Sopro e pressões de pulso também não bastam para graduar repercussão."
+    ],
+    [
+      "Integre eco, suporte respiratório e evolução",
+      "O ecocardiograma confirma a patência e estima o significado do desvio. A equipe interpreta características do fluxo e achados de circulação pulmonar e sistêmica em conjunto com o quadro e outras causas de instabilidade."
+    ],
+    [
+      "Não trate o exame de forma automática",
+      "A AAP não recomenda fechamento precoce rotineiro nas primeiras duas semanas em comparação com conduta expectante. Nos quadros persistentes, sobretudo após esse período, a decisão é individualizada pela neonatologia, considerando repercussão, riscos, alternativas e incerteza de evidência."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Separe persistência anatômica de repercussão",
+      "html": "<p>O fechamento pode ser tardio em prematuros. A presença de fluxo ductal não demonstra por si só que o canal é responsável pelo desconforto respiratório ou pela perfusão alterada. Sopro e pressões de pulso também não bastam para graduar repercussão.</p>"
+    },
+    {
+      "title": "Integre eco, suporte respiratório e evolução",
+      "html": "<p>O ecocardiograma confirma a patência e estima o significado do desvio. A equipe interpreta características do fluxo e achados de circulação pulmonar e sistêmica em conjunto com o quadro e outras causas de instabilidade.</p>"
+    },
+    {
+      "title": "Não trate o exame de forma automática",
+      "html": "<p>A AAP não recomenda fechamento precoce rotineiro nas primeiras duas semanas em comparação com conduta expectante. Nos quadros persistentes, sobretudo após esse período, a decisão é individualizada pela neonatologia, considerando repercussão, riscos, alternativas e incerteza de evidência.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "American Academy of Pediatrics — persistência do canal arterial em prematuros, relatório clínico de 2025",
+      "url": "https://doi.org/10.1542/peds.2025-071425"
+    },
+    {
+      "title": "1. Mapas - Cardiopatias Congênitas.pdf",
+      "url": "https://drive.google.com/file/d/1lt6Gs560ouzlJnzSelHqv1sr9dxoiQes/view"
+    }
+  ],
+  "case": {
+    "title": "Canal identificado na primeira semana",
+    "presentation": "Prematuro está estável, com suporte respiratório sem escalada, e tem canal patente documentado em ecocardiograma.",
+    "question": "Qual é a abordagem de raciocínio mais adequada?",
+    "options": [
+      "Prescrever fechamento profilático para todos",
+      "Decidir somente pela intensidade do sopro",
+      "Analisar repercussão e evolução com neonatologia, sem fechamento automático",
+      "Ignorar a avaliação ecocardiográfica se não houver sopro"
+    ],
+    "answer": 2,
+    "explanation": "Patência é um achado anatômico e não é sinônimo de canal hemodinamicamente significativo nem de benefício do fechamento precoce rotineiro.",
+    "reference": {
+      "title": "American Academy of Pediatrics — persistência do canal arterial em prematuros, relatório clínico de 2025",
+      "url": "https://doi.org/10.1542/peds.2025-071425"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "canal-arterial-prematuro-ecocardiografia-repercussao:f001",
+      "question": "Sopro sozinho confirma repercussão importante?",
+      "answer": "Não. O ecocardiograma e a condição clínica são essenciais para interpretar o significado do canal."
+    },
+    {
+      "id": "canal-arterial-prematuro-ecocardiografia-repercussao:f002",
+      "question": "Todo canal patente do prematuro precisa ser fechado na primeira semana?",
+      "answer": "Não. A recomendação da AAP não apoia fechamento rotineiro precoce; quadros complexos exigem avaliação individualizada."
+    }
+  ],
+  "questions": [
+    {
+      "id": "canal-arterial-prematuro-ecocardiografia-repercussao:q001",
+      "stem": "Na primeira semana de vida, um prematuro internado permanece com suporte respiratório estável e sem piora de perfusão. Um ecocardiograma confirma canal arterial patente. Durante a visita, alguém sugere fechamento imediato apenas porque foi documentado fluxo no canal, sem discutir a repercussão ou a tendência clínica.\n\nQual resposta se alinha ao relatório clínico da AAP?",
+      "options": [
+        "Fechar precocemente qualquer canal patente para evitar complicações futuras",
+        "Interpretar o ecocardiograma em conjunto com evolução clínica e evitar fechamento precoce rotineiro",
+        "Abandonar toda avaliação ecocardiográfica porque o prematuro está estável",
+        "Graduar o impacto apenas pela presença de sopro contínuo"
+      ],
+      "answer": 1,
+      "explanation": "O ecocardiograma caracteriza o canal e a clínica ajuda a atribuir eventual repercussão, sem transformar a identificação de fluxo em indicação automática.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Na primeira semana de vida, um prematuro internado permanece com suporte respiratório estável e sem piora de perfusão. Um ecocardiograma confirma canal arterial patente. Durante a visita, alguém sugere fechamento imediato apenas porque foi documentado fluxo no canal, sem discutir a repercussão ou a tendência clínica.\n\nQual resposta se alinha ao relatório clínico da AAP?",
+        "options": [
+          "Fechar precocemente qualquer canal patente para evitar complicações futuras",
+          "Interpretar o ecocardiograma em conjunto com evolução clínica e evitar fechamento precoce rotineiro",
+          "Abandonar toda avaliação ecocardiográfica porque o prematuro está estável",
+          "Graduar o impacto apenas pela presença de sopro contínuo"
+        ],
+        "answer": 1,
+        "why": [
+          "Ensaios avaliados no relatório não sustentam benefício do fechamento precoce rotineiro em relação à conduta expectante, e o achado isolado não define benefício.",
+          "O ecocardiograma caracteriza o canal e a clínica ajuda a atribuir eventual repercussão, sem transformar a identificação de fluxo em indicação automática.",
+          "Mesmo em prematuros estáveis, o ecocardiograma é o exame apropriado quando se precisa confirmar patência e analisar significado hemodinâmico do desvio.",
+          "O sopro é um achado clínico insuficiente para definir impacto hemodinâmico e não integra sozinho a evolução do suporte e da perfusão."
+        ],
+        "key": "Canal patente não é sinônimo de canal que precisa ser fechado.",
+        "ref": "American Academy of Pediatrics — persistência do canal arterial em prematuros, relatório clínico de 2025",
+        "url": "https://doi.org/10.1542/peds.2025-071425",
+        "checkedOn": "2026-12-07",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese própria com leitura textual dirigida do acervo e confronto com referências oficiais. Nenhum enunciado ou imagem do acervo foi importado.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-07",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "American Academy of Pediatrics — persistência do canal arterial em prematuros, relatório clínico de 2025",
+        "url": "https://doi.org/10.1542/peds.2025-071425",
+        "scope": "Critérios de avaliação, papel do ecocardiograma e evidência sobre fechamento rotineiro precoce."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "1. Mapas - Cardiopatias Congênitas.pdf",
+        "url": "https://drive.google.com/file/d/1lt6Gs560ouzlJnzSelHqv1sr9dxoiQes/view",
+        "scope": "Páginas 1 e 3: transição ductal e associação com prematuridade; leitura parcial por OCR e conferência visual. A conduta contemporânea vem do relatório da AAP. Arquivo no grupo “32. Cardiopatias Congênitas” da coleção “Pediatria - Extensivo”; não equivale à leitura integral da pasta.",
+        "driveFileId": "1lt6Gs560ouzlJnzSelHqv1sr9dxoiQes",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}

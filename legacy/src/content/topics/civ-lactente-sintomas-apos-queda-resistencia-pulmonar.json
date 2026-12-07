@@ -1,0 +1,147 @@
+{
+  "schemaVersion": 1,
+  "id": "civ-lactente-sintomas-apos-queda-resistencia-pulmonar",
+  "legacyIndex": null,
+  "area": "Pediatria",
+  "specialty": "Cardiologia Pediátrica",
+  "title": "Comunicação interventricular: quando a mamada revela repercussão",
+  "subtitle": "Fluxo pulmonar, taquipneia e ganho de peso",
+  "summary": [
+    [
+      "Os sintomas podem aparecer após a alta neonatal",
+      "A queda da resistência vascular pulmonar nas primeiras semanas facilita o fluxo da esquerda para a direita. Em uma comunicação com repercussão, a família pode notar taquipneia, pausas para respirar ou suor durante as mamadas, além de ganho insuficiente de peso."
+    ],
+    [
+      "Avalie repercussão além da intensidade do sopro",
+      "Um defeito pequeno e restritivo pode produzir sopro alto. Use evolução ponderal, exame, sintomas e ecocardiograma para entender a carga hemodinâmica. Sintomas respiratórios ou alimentares também têm causas não cardíacas que merecem consideração."
+    ],
+    [
+      "A intensidade e trajetória dos sintomas guiam a prioridade",
+      "Quadro sintomático requer avaliação pediátrica e cardiológica proporcional à gravidade. Dificuldade respiratória importante, má perfusão ou incapacidade de alimentar exigem avaliação urgente. Defeitos assintomáticos têm seguimento determinado pela localização e características do defeito."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Os sintomas podem aparecer após a alta neonatal",
+      "html": "<p>A queda da resistência vascular pulmonar nas primeiras semanas facilita o fluxo da esquerda para a direita. Em uma comunicação com repercussão, a família pode notar taquipneia, pausas para respirar ou suor durante as mamadas, além de ganho insuficiente de peso.</p>"
+    },
+    {
+      "title": "Avalie repercussão além da intensidade do sopro",
+      "html": "<p>Um defeito pequeno e restritivo pode produzir sopro alto. Use evolução ponderal, exame, sintomas e ecocardiograma para entender a carga hemodinâmica. Sintomas respiratórios ou alimentares também têm causas não cardíacas que merecem consideração.</p>"
+    },
+    {
+      "title": "A intensidade e trajetória dos sintomas guiam a prioridade",
+      "html": "<p>Quadro sintomático requer avaliação pediátrica e cardiológica proporcional à gravidade. Dificuldade respiratória importante, má perfusão ou incapacidade de alimentar exigem avaliação urgente. Defeitos assintomáticos têm seguimento determinado pela localização e características do defeito.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "American College of Cardiology — avaliação e seguimento de defeitos isolados com desvio esquerda-direita",
+      "url": "https://www.jacc.org/doi/full/10.1016/j.jacc.2025.11.020"
+    },
+    {
+      "title": "American Heart Association — comunicação interventricular",
+      "url": "https://www.heart.org/en/health-topics/congenital-heart-defects/about-congenital-heart-defects/Ventricular-Septal-Defect-VSD"
+    },
+    {
+      "title": "1. Mapas - Cardiopatias Congênitas.pdf",
+      "url": "https://drive.google.com/file/d/1lt6Gs560ouzlJnzSelHqv1sr9dxoiQes/view"
+    }
+  ],
+  "case": {
+    "title": "Mamadas mais lentas e queda na curva de crescimento",
+    "presentation": "Aos dois meses, bebê com comunicação interventricular conhecida desenvolve suor e taquipneia durante as mamadas e ganha menos peso.",
+    "question": "Qual é a melhor interpretação?",
+    "options": [
+      "Aparecimento de possível repercussão hemodinâmica que merece reavaliação",
+      "Sintomas excluem repercussão se a saturação estiver normal",
+      "Sopro mais alto basta para indicar fechamento",
+      "Não há necessidade de avaliar se era assintomático ao nascer"
+    ],
+    "answer": 0,
+    "explanation": "O fluxo pode mudar com a queda da resistência pulmonar, e o padrão das mamadas e do crescimento informa a repercussão.",
+    "reference": {
+      "title": "American College of Cardiology — avaliação e seguimento de defeitos isolados com desvio esquerda-direita",
+      "url": "https://www.jacc.org/doi/full/10.1016/j.jacc.2025.11.020"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "civ-lactente-sintomas-apos-queda-resistencia-pulmonar:f001",
+      "question": "Por que um defeito relevante pode não causar sintomas ao nascimento?",
+      "answer": "A resistência pulmonar inicialmente elevada pode limitar o fluxo da esquerda para a direita."
+    },
+    {
+      "id": "civ-lactente-sintomas-apos-queda-resistencia-pulmonar:f002",
+      "question": "Sopro mais intenso significa defeito maior?",
+      "answer": "Não. Defeitos restritivos pequenos podem gerar sopro intenso; a avaliação precisa de dados clínicos e ecocardiográficos."
+    }
+  ],
+  "questions": [
+    {
+      "id": "civ-lactente-sintomas-apos-queda-resistencia-pulmonar:q001",
+      "stem": "Um bebê de seis semanas com comunicação interventricular conhecida mamava bem até pouco tempo. Agora faz pausas frequentes para respirar, sua durante as mamadas e ganhou pouco peso na última quinzena. A família pergunta se uma saturação de oxigênio normal torna impossível que a cardiopatia explique a piora.\n\nQue resposta fundamenta o seguimento?",
+      "options": [
+        "Saturação normal exclui repercussão hemodinâmica e permite ignorar a curva ponderal",
+        "É preciso reavaliar repercussão e diferenciais, pois um desvio esquerda-direita pode provocar sintomas mesmo com saturação normal",
+        "A decisão pode ser tomada somente pela intensidade do sopro na consulta",
+        "Os sintomas não podem ser cardíacos porque começaram após o nascimento"
+      ],
+      "answer": 1,
+      "explanation": "O padrão de mamadas e o ganho insuficiente de peso merecem reavaliação clínica e ecocardiográfica, sem presumir que toda taquipneia seja cardíaca.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Um bebê de seis semanas com comunicação interventricular conhecida mamava bem até pouco tempo. Agora faz pausas frequentes para respirar, sua durante as mamadas e ganhou pouco peso na última quinzena. A família pergunta se uma saturação de oxigênio normal torna impossível que a cardiopatia explique a piora.\n\nQue resposta fundamenta o seguimento?",
+        "options": [
+          "Saturação normal exclui repercussão hemodinâmica e permite ignorar a curva ponderal",
+          "É preciso reavaliar repercussão e diferenciais, pois um desvio esquerda-direita pode provocar sintomas mesmo com saturação normal",
+          "A decisão pode ser tomada somente pela intensidade do sopro na consulta",
+          "Os sintomas não podem ser cardíacos porque começaram após o nascimento"
+        ],
+        "answer": 1,
+        "why": [
+          "Hiperfluxo pulmonar e sobrecarga podem coexistir com oxigenação sistêmica preservada, de modo que sintomas e crescimento continuam relevantes para decidir a prioridade.",
+          "O padrão de mamadas e o ganho insuficiente de peso merecem reavaliação clínica e ecocardiográfica, sem presumir que toda taquipneia seja cardíaca.",
+          "A intensidade do sopro varia com anatomia e gradientes, e isoladamente não revela a repercussão sobre circulação, alimentação ou crescimento do paciente.",
+          "A repercussão pode se manifestar ao longo das primeiras semanas com mudanças da resistência pulmonar, então a cronologia é compatível com a hipótese."
+        ],
+        "key": "Na comunicação interventricular, a curva de crescimento ajuda a detectar repercussão.",
+        "ref": "American College of Cardiology — avaliação e seguimento de defeitos isolados com desvio esquerda-direita",
+        "url": "https://www.jacc.org/doi/full/10.1016/j.jacc.2025.11.020",
+        "checkedOn": "2026-12-07",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese própria com leitura textual dirigida do acervo e confronto com referências oficiais. Nenhum enunciado ou imagem do acervo foi importado.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-07",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "American College of Cardiology — avaliação e seguimento de defeitos isolados com desvio esquerda-direita",
+        "url": "https://www.jacc.org/doi/full/10.1016/j.jacc.2025.11.020",
+        "scope": "Avaliação ambulatorial pediátrica, repercussão e seguimento individualizado."
+      },
+      {
+        "title": "American Heart Association — comunicação interventricular",
+        "url": "https://www.heart.org/en/health-topics/congenital-heart-defects/about-congenital-heart-defects/Ventricular-Septal-Defect-VSD",
+        "scope": "Relação entre tamanho do defeito, sintomas e acompanhamento."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "1. Mapas - Cardiopatias Congênitas.pdf",
+        "url": "https://drive.google.com/file/d/1lt6Gs560ouzlJnzSelHqv1sr9dxoiQes/view",
+        "scope": "Páginas 3–4: comunicação interventricular e sinais gerais de insuficiência cardíaca no lactente; leitura parcial por OCR e conferência visual. Arquivo no grupo “32. Cardiopatias Congênitas” da coleção “Pediatria - Extensivo”; não equivale à leitura integral da pasta.",
+        "driveFileId": "1lt6Gs560ouzlJnzSelHqv1sr9dxoiQes",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}

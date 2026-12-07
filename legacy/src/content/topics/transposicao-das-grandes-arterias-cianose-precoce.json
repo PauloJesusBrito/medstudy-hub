@@ -1,0 +1,147 @@
+{
+  "schemaVersion": 1,
+  "id": "transposicao-das-grandes-arterias-cianose-precoce",
+  "legacyIndex": null,
+  "area": "Pediatria",
+  "specialty": "Cardiologia Pediátrica",
+  "title": "d-Transposição das grandes artérias: cianose neonatal precoce",
+  "subtitle": "Circulações em paralelo e mistura insuficiente",
+  "summary": [
+    [
+      "Entenda a anatomia pela circulação",
+      "A aorta sai do ventrículo direito e a pulmonar do esquerdo, formando circuitos em paralelo. A oxigenação sistêmica depende de troca entre eles por comunicações como o forame oval, um defeito septal ou o canal arterial."
+    ],
+    [
+      "Cianose central persistente exige avaliação imediata",
+      "Em recém-nascido cianótico, considere causas cardíacas, respiratórias e outras em paralelo. Ausência de sopro não exclui cardiopatia crítica. Não aguarde a rotina de triagem de um bebê assintomático para avaliar um bebê com sinais clínicos."
+    ],
+    [
+      "Confirme por ecocardiograma e coordene suporte",
+      "A necessidade de garantir a mistura direciona o manejo neonatal e cardiológico. A anatomia ecocardiográfica e a condição clínica ajudam a equipe a definir suporte especializado urgente e eventual intervenção para ampliar a comunicação."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Entenda a anatomia pela circulação",
+      "html": "<p>A aorta sai do ventrículo direito e a pulmonar do esquerdo, formando circuitos em paralelo. A oxigenação sistêmica depende de troca entre eles por comunicações como o forame oval, um defeito septal ou o canal arterial.</p>"
+    },
+    {
+      "title": "Cianose central persistente exige avaliação imediata",
+      "html": "<p>Em recém-nascido cianótico, considere causas cardíacas, respiratórias e outras em paralelo. Ausência de sopro não exclui cardiopatia crítica. Não aguarde a rotina de triagem de um bebê assintomático para avaliar um bebê com sinais clínicos.</p>"
+    },
+    {
+      "title": "Confirme por ecocardiograma e coordene suporte",
+      "html": "<p>A necessidade de garantir a mistura direciona o manejo neonatal e cardiológico. A anatomia ecocardiográfica e a condição clínica ajudam a equipe a definir suporte especializado urgente e eventual intervenção para ampliar a comunicação.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "American Heart Association — d-transposição das grandes artérias",
+      "url": "https://www.heart.org/en/health-topics/congenital-heart-defects/about-congenital-heart-defects/d-transposition-of-the-great-arteries"
+    },
+    {
+      "title": "CDC — d-transposição das grandes artérias",
+      "url": "https://www.cdc.gov/heart-defects/about/d-tga.html"
+    },
+    {
+      "title": "1. Mapas - Cardiopatias Congênitas.pdf",
+      "url": "https://drive.google.com/file/d/1lt6Gs560ouzlJnzSelHqv1sr9dxoiQes/view"
+    }
+  ],
+  "case": {
+    "title": "Cianose central nas primeiras horas",
+    "presentation": "Recém-nascido a termo tem cianose persistente de língua e mucosas, sem sopro claramente audível.",
+    "question": "Qual hipótese não pode ser perdida?",
+    "options": [
+      "Acrocianose fisiológica isolada",
+      "d-Transposição ou outra cardiopatia crítica",
+      "Somente cardiopatia que produz sopro alto",
+      "Forame oval normal como explicação suficiente"
+    ],
+    "answer": 1,
+    "explanation": "Cianose central persistente exige investigação imediata; a ausência de sopro não exclui d-transposição.",
+    "reference": {
+      "title": "American Heart Association — d-transposição das grandes artérias",
+      "url": "https://www.heart.org/en/health-topics/congenital-heart-defects/about-congenital-heart-defects/d-transposition-of-the-great-arteries"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "transposicao-das-grandes-arterias-cianose-precoce:f001",
+      "question": "Por que a comunicação entre as circulações é importante?",
+      "answer": "Permite que parte do sangue oxigenado alcance a circulação sistêmica, apesar dos circuitos em paralelo."
+    },
+    {
+      "id": "transposicao-das-grandes-arterias-cianose-precoce:f002",
+      "question": "A ausência de sopro descarta d-transposição?",
+      "answer": "Não. A suspeita depende do conjunto clínico e a confirmação é anatômica."
+    }
+  ],
+  "questions": [
+    {
+      "id": "transposicao-das-grandes-arterias-cianose-precoce:q001",
+      "stem": "Um recém-nascido de termo mantém cianose de língua e mucosas nas primeiras horas, com hipoxemia importante e sem sopro claramente perceptível. A equipe avalia causas pulmonares e infecciosas, mas ainda não realizou ecocardiograma. Discute-se se vale esperar a triagem de rotina prevista para o dia seguinte.\n\nQual abordagem respeita a possibilidade de d-transposição?",
+      "options": [
+        "Adiar avaliação cardíaca até a janela habitual da triagem",
+        "Excluir cardiopatia porque não há sopro audível",
+        "Investigar urgentemente cardiopatia crítica, sem interromper a avaliação das demais causas",
+        "Diagnosticar d-transposição apenas pela intensidade da cianose"
+      ],
+      "answer": 2,
+      "explanation": "A anatomia pode tornar insuficiente a mistura entre circuitos, e a avaliação especializada urgente com ecocardiograma deve ocorrer enquanto outras causas são abordadas.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Um recém-nascido de termo mantém cianose de língua e mucosas nas primeiras horas, com hipoxemia importante e sem sopro claramente perceptível. A equipe avalia causas pulmonares e infecciosas, mas ainda não realizou ecocardiograma. Discute-se se vale esperar a triagem de rotina prevista para o dia seguinte.\n\nQual abordagem respeita a possibilidade de d-transposição?",
+        "options": [
+          "Adiar avaliação cardíaca até a janela habitual da triagem",
+          "Excluir cardiopatia porque não há sopro audível",
+          "Investigar urgentemente cardiopatia crítica, sem interromper a avaliação das demais causas",
+          "Diagnosticar d-transposição apenas pela intensidade da cianose"
+        ],
+        "answer": 2,
+        "why": [
+          "A triagem rotineira é para bebês assintomáticos e não substitui a avaliação imediata de um recém-nascido que já apresenta hipoxemia e cianose central.",
+          "Uma cardiopatia crítica pode produzir hipoxemia marcada mesmo sem sopro evidente, especialmente quando o problema principal é a relação entre os circuitos.",
+          "A anatomia pode tornar insuficiente a mistura entre circuitos, e a avaliação especializada urgente com ecocardiograma deve ocorrer enquanto outras causas são abordadas.",
+          "A cianose central importante é um sinal de alerta compartilhado por diferentes doenças e não distingue a anatomia cardíaca sem investigação apropriada."
+        ],
+        "key": "Cianose central persistente não deve esperar pela triagem.",
+        "ref": "American Heart Association — d-transposição das grandes artérias",
+        "url": "https://www.heart.org/en/health-topics/congenital-heart-defects/about-congenital-heart-defects/d-transposition-of-the-great-arteries",
+        "checkedOn": "2026-12-07",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese própria com leitura textual dirigida do acervo e confronto com referências oficiais. Nenhum enunciado ou imagem do acervo foi importado.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-07",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "American Heart Association — d-transposição das grandes artérias",
+        "url": "https://www.heart.org/en/health-topics/congenital-heart-defects/about-congenital-heart-defects/d-transposition-of-the-great-arteries",
+        "scope": "Fisiologia das circulações em paralelo e importância da mistura."
+      },
+      {
+        "title": "CDC — d-transposição das grandes artérias",
+        "url": "https://www.cdc.gov/heart-defects/about/d-tga.html",
+        "scope": "Cianose e investigação diagnóstica pós-natal."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "1. Mapas - Cardiopatias Congênitas.pdf",
+        "url": "https://drive.google.com/file/d/1lt6Gs560ouzlJnzSelHqv1sr9dxoiQes/view",
+        "scope": "Página 3: descrição da transposição, cianose e papel das comunicações; leitura parcial por OCR e conferência visual. Arquivo no grupo “32. Cardiopatias Congênitas” da coleção “Pediatria - Extensivo”; não equivale à leitura integral da pasta.",
+        "driveFileId": "1lt6Gs560ouzlJnzSelHqv1sr9dxoiQes",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}
