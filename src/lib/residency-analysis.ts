@@ -27,7 +27,7 @@ export const historicalNotes:Record<string,string> = {
  'resmed-ce':'As frequências descrevem apenas o caderno suplementar 2024.2. O exame regular e a seleção multiprofissional são processos distintos.',
  palmas:'O edital vigente distribui 20 questões em cada uma das cinco áreas; a amostra abaixo descreve questões observadas, não a previsão do próximo edital.',
  'ses-go':'O recorte acompanha as dez primeiras questões de cada caderno regular SES-GO/UFG, não as cinco áreas em proporções fixas. Não cruza o PSU-GO da AGRM.',
- 'sus-sp':'Compare as edições Quadrix (2022–2025) separadamente da Vunesp (2026). O recorte apresenta cinco itens de Clínica por ano, não a frequência da prova inteira.',
+ 'sus-sp':'As quatro provas Quadrix (2022–2025) têm o bloco completo de Clínica Médica classificado. Vunesp (2026) aparece separadamente, com cinco itens; não somamos as duas bancas.',
  'sus-pe':'O gabarito oficial identifica em todas as cinco edições as cinco grandes áreas, com 20 questões por bloco. Classificamos os 100 itens de Clínica Médica ao longo das cinco edições, não as 500 questões totais.',
  uepa:'As cinco edições analisadas são do Grupo A de acesso direto, não dos grupos de pré-requisito ou dos certames suplementares. As questões anuladas podem contar como tema que apareceu, mas não afetam a nota da folha.',
  amp:'A prova geral não é a prova de pré-requisito. A análise abaixo usa apenas os blocos de Cirurgia das provas gerais de 2025 e 2026, com 20 questões de cada ano.',
