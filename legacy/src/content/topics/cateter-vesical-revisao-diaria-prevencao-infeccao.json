@@ -1,0 +1,126 @@
+{
+  "schemaVersion": 1,
+  "id": "cateter-vesical-revisao-diaria-prevencao-infeccao",
+  "legacyIndex": null,
+  "area": "Clínica Médica",
+  "specialty": "Infectologia",
+  "title": "Cateter vesical de demora: prevenir infecção começa pela indicação",
+  "subtitle": "Alternativas ao dispositivo, manutenção e retirada oportuna",
+  "summary": [
+    [
+      "Indicação na instalação e na visita diária",
+      "O cateter não deve ser usado só por conveniência. Justifique sua necessidade e avalie alternativas conforme condições clínicas. A cada visita, confirme se a indicação ainda está presente e planeje retirada quando deixar de existir."
+    ],
+    [
+      "Mantenha a drenagem fechada enquanto o dispositivo for necessário",
+      "Preserve a técnica asséptica e o fluxo, com bolsa abaixo da bexiga conforme protocolo, sem desconectar por rotina. Discuta problemas como obstrução, desconexão e vazamentos com a equipe, em vez de improvisar ou manter um dispositivo com falhas."
+    ],
+    [
+      "Separe prevenção de investigação de infecção",
+      "Urina com aparência alterada não basta para estabelecer infecção. Procure sinais compatíveis e siga o protocolo para coleta quando indicada. Não use antimicrobianos de rotina apenas para manter o cateter ou prevenir colonização."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Indicação na instalação e na visita diária",
+      "html": "<p>O cateter não deve ser usado só por conveniência. Justifique sua necessidade e avalie alternativas conforme condições clínicas. A cada visita, confirme se a indicação ainda está presente e planeje retirada quando deixar de existir.</p>"
+    },
+    {
+      "title": "Mantenha a drenagem fechada enquanto o dispositivo for necessário",
+      "html": "<p>Preserve a técnica asséptica e o fluxo, com bolsa abaixo da bexiga conforme protocolo, sem desconectar por rotina. Discuta problemas como obstrução, desconexão e vazamentos com a equipe, em vez de improvisar ou manter um dispositivo com falhas.</p>"
+    },
+    {
+      "title": "Separe prevenção de investigação de infecção",
+      "html": "<p>Urina com aparência alterada não basta para estabelecer infecção. Procure sinais compatíveis e siga o protocolo para coleta quando indicada. Não use antimicrobianos de rotina apenas para manter o cateter ou prevenir colonização.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "Anvisa — protocolo para prevenir infecção do trato urinário associada a cateter vesical",
+      "url": "https://www.gov.br/anvisa/pt-br/assuntos/servicosdesaude/prevencao-e-controle-de-infeccao-e-resistencia-microbiana/prevencao-das-principais-iras/infeccao-do-trato-urinario/protocolo-3-prevencao-de-itu-final.pdf"
+    }
+  ],
+  "case": {
+    "title": "Cateter sem indicação mantido após procedimento",
+    "presentation": "Paciente está estável, tem alternativa para eliminação urinária e não precisa mais de monitorização pelo dispositivo.",
+    "question": "Qual medida previne infecção?",
+    "options": [
+      "Manter o cateter até o dia da alta por conveniência",
+      "Retirar o cateter conforme protocolo após confirmar que a indicação cessou",
+      "Trocar a bolsa diariamente sem revisar indicação",
+      "Acrescentar antimicrobiano à bolsa para manter o sistema"
+    ],
+    "answer": 1,
+    "explanation": "Reduzir dias de exposição por retirada oportuna é uma medida central de prevenção.",
+    "reference": {
+      "title": "Anvisa — protocolo para prevenir infecção do trato urinário associada a cateter vesical",
+      "url": "https://www.gov.br/anvisa/pt-br/assuntos/servicosdesaude/prevencao-e-controle-de-infeccao-e-resistencia-microbiana/prevencao-das-principais-iras/infeccao-do-trato-urinario/protocolo-3-prevencao-de-itu-final.pdf"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "cateter-vesical-revisao-diaria-prevencao-infeccao:f001",
+      "question": "Com que frequência deve-se revisar se o cateter ainda é necessário?",
+      "answer": "Diariamente, inclusive após mudança de unidade ou de indicação clínica."
+    },
+    {
+      "id": "cateter-vesical-revisao-diaria-prevencao-infeccao:f002",
+      "question": "Deve-se desconectar a bolsa por rotina?",
+      "answer": "Não. Enquanto o dispositivo for necessário, preserve drenagem fechada, fluxo e técnica adequada."
+    }
+  ],
+  "questions": [
+    {
+      "id": "cateter-vesical-revisao-diaria-prevencao-infeccao:q001",
+      "stem": "Uma pessoa internada utilizou cateter vesical de demora durante um procedimento. Após estabilização, a razão que motivou a instalação deixou de existir e há uma alternativa adequada. Na visita, alguém sugere manter o dispositivo por conveniência e apenas trocar ou limpar a bolsa com mais frequência para prevenir infecção.\n\nQual plano é mais apropriado?",
+      "options": [
+        "Revisar indicação e retirar com segurança se ela cessou, mantendo cuidados corretos até a retirada",
+        "Manter até a alta porque trocar a bolsa neutraliza o risco",
+        "Adicionar antimicrobiano à bolsa enquanto houver cateter",
+        "Deixar o sistema aberto para facilitar o esvaziamento"
+      ],
+      "answer": 0,
+      "explanation": "Retirar um dispositivo não mais indicado reduz exposição e é preferível a prolongar seu uso por conveniência com medidas de manutenção isoladas.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Uma pessoa internada utilizou cateter vesical de demora durante um procedimento. Após estabilização, a razão que motivou a instalação deixou de existir e há uma alternativa adequada. Na visita, alguém sugere manter o dispositivo por conveniência e apenas trocar ou limpar a bolsa com mais frequência para prevenir infecção.\n\nQual plano é mais apropriado?",
+        "options": [
+          "Revisar indicação e retirar com segurança se ela cessou, mantendo cuidados corretos até a retirada",
+          "Manter até a alta porque trocar a bolsa neutraliza o risco",
+          "Adicionar antimicrobiano à bolsa enquanto houver cateter",
+          "Deixar o sistema aberto para facilitar o esvaziamento"
+        ],
+        "answer": 0,
+        "why": [
+          "Retirar um dispositivo não mais indicado reduz exposição e é preferível a prolongar seu uso por conveniência com medidas de manutenção isoladas.",
+          "A troca de bolsa não substitui revisão da necessidade, e manipulações sem indicação também podem comprometer a manutenção do sistema fechado.",
+          "Antimicrobianos de rotina na bolsa não são uma solução de prevenção recomendada e não compensam a permanência desnecessária do cateter vesical.",
+          "Sistema fechado protege a drenagem enquanto o cateter for necessário; deixá-lo aberto aumenta risco e não é indicado para facilitar manuseio."
+        ],
+        "key": "Comece pela indicação e reduza o tempo desnecessário de uso.",
+        "ref": "Anvisa — protocolo para prevenir infecção do trato urinário associada a cateter vesical",
+        "url": "https://www.gov.br/anvisa/pt-br/assuntos/servicosdesaude/prevencao-e-controle-de-infeccao-e-resistencia-microbiana/prevencao-das-principais-iras/infeccao-do-trato-urinario/protocolo-3-prevencao-de-itu-final.pdf",
+        "checkedOn": "2026-12-07",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Os candidatos examinados foram excluídos por marca explícita de republicação não autorizada. Síntese temática com protocolo oficial e sem crédito de leitura.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-07",
+    "acervoConsultado": false,
+    "externalReview": [
+      {
+        "title": "Anvisa — protocolo para prevenir infecção do trato urinário associada a cateter vesical",
+        "url": "https://www.gov.br/anvisa/pt-br/assuntos/servicosdesaude/prevencao-e-controle-de-infeccao-e-resistencia-microbiana/prevencao-das-principais-iras/infeccao-do-trato-urinario/protocolo-3-prevencao-de-itu-final.pdf",
+        "scope": "Indicações, manutenção em sistema fechado e reavaliação diária do dispositivo."
+      }
+    ],
+    "sourceCoverage": []
+  }
+}

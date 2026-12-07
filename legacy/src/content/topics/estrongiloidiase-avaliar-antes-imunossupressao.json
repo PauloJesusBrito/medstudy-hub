@@ -1,0 +1,135 @@
+{
+  "schemaVersion": 1,
+  "id": "estrongiloidiase-avaliar-antes-imunossupressao",
+  "legacyIndex": null,
+  "area": "Clínica Médica",
+  "specialty": "Infectologia",
+  "title": "Estrongiloidíase: quando avaliar antes de imunossuprimir",
+  "subtitle": "Exposição remota, exames com limites e risco sob corticoide",
+  "summary": [
+    [
+      "Risco não depende de exposição recente",
+      "A infecção pode persistir por muito tempo. Antes de corticoide sistêmico ou outra imunossupressão, considere residência ou viagem a área de risco e exposições prévias. Sintomas leves ou ausentes não excluem infecção."
+    ],
+    [
+      "Interprete cada exame pelo que ele pode detectar",
+      "Eosinofilia apoia a investigação em alguns contextos, mas sua ausência não exclui. Métodos de fezes rotineiros isolados podem ter sensibilidade limitada. Escolha sorologia e/ou exames específicos conforme o contexto e a disponibilidade."
+    ],
+    [
+      "Coordene risco parasitário e urgência da imunossupressão",
+      "Quando houver tempo e risco epidemiológico, organize a avaliação antes do início. Se a imunossupressão não puder esperar, discuta com a equipe assistencial ou especialista como manejar o risco sem retardar tratamento vital."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Risco não depende de exposição recente",
+      "html": "<p>A infecção pode persistir por muito tempo. Antes de corticoide sistêmico ou outra imunossupressão, considere residência ou viagem a área de risco e exposições prévias. Sintomas leves ou ausentes não excluem infecção.</p>"
+    },
+    {
+      "title": "Interprete cada exame pelo que ele pode detectar",
+      "html": "<p>Eosinofilia apoia a investigação em alguns contextos, mas sua ausência não exclui. Métodos de fezes rotineiros isolados podem ter sensibilidade limitada. Escolha sorologia e/ou exames específicos conforme o contexto e a disponibilidade.</p>"
+    },
+    {
+      "title": "Coordene risco parasitário e urgência da imunossupressão",
+      "html": "<p>Quando houver tempo e risco epidemiológico, organize a avaliação antes do início. Se a imunossupressão não puder esperar, discuta com a equipe assistencial ou especialista como manejar o risco sem retardar tratamento vital.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "Centers for Disease Control and Prevention — cuidado clínico na estrongiloidíase",
+      "url": "https://www.cdc.gov/strongyloides/hcp/clinical-care/"
+    },
+    {
+      "title": "Centers for Disease Control and Prevention — visão clínica da estrongiloidíase",
+      "url": "https://www.cdc.gov/strongyloides/hcp/clinical-overview/"
+    }
+  ],
+  "case": {
+    "title": "Corticoide planejado após exposição remota",
+    "presentation": "Pessoa viveu muitos anos em área de risco e vai iniciar corticoide. Sem eosinofilia no hemograma atual.",
+    "question": "Qual abordagem é mais apropriada?",
+    "options": [
+      "Excluir estrongiloidíase pelo hemograma",
+      "Considerar avaliação dirigida antes da imunossupressão, conforme risco e urgência",
+      "Ignorar exposição por ser antiga",
+      "Esperar sintomas de doença grave"
+    ],
+    "answer": 1,
+    "explanation": "Exposição remota e ausência de eosinofilia não excluem uma infecção persistente relevante.",
+    "reference": {
+      "title": "Centers for Disease Control and Prevention — cuidado clínico na estrongiloidíase",
+      "url": "https://www.cdc.gov/strongyloides/hcp/clinical-care/"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "estrongiloidiase-avaliar-antes-imunossupressao:f001",
+      "question": "Exposição remota pode ser relevante antes de corticoide?",
+      "answer": "Sim. A infecção pode persistir e não precisa ser recente para importar na avaliação."
+    },
+    {
+      "id": "estrongiloidiase-avaliar-antes-imunossupressao:f002",
+      "question": "Fezes de rotina negativas em uma amostra descartam sempre?",
+      "answer": "Não. A escolha e quantidade dos exames dependem do contexto e da sensibilidade do método."
+    }
+  ],
+  "questions": [
+    {
+      "id": "estrongiloidiase-avaliar-antes-imunossupressao:q001",
+      "stem": "Uma pessoa que viveu por anos em área de risco vai receber imunossupressão planejada. Não tem sintomas intestinais importantes, o hemograma atual não mostra eosinofilia e um exame de fezes de rotina anterior foi negativo. A equipe avalia se deve considerar estrongiloidíase antes do corticoide.\n\nQual é o melhor raciocínio?",
+      "options": [
+        "Descartar a infecção só pela ausência de eosinofilia",
+        "Rever exposição e considerar avaliação dirigida, porque exames isolados não afastam todos os casos",
+        "Ignorar risco porque não viajou nos últimos meses",
+        "Adiar intervenção vital indefinidamente até obter todos os exames possíveis"
+      ],
+      "answer": 1,
+      "explanation": "A avaliação combina risco epidemiológico e exames adequados, com planejamento anterior ao tratamento quando viável e sem atribuir valor definitivo a um único resultado.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Uma pessoa que viveu por anos em área de risco vai receber imunossupressão planejada. Não tem sintomas intestinais importantes, o hemograma atual não mostra eosinofilia e um exame de fezes de rotina anterior foi negativo. A equipe avalia se deve considerar estrongiloidíase antes do corticoide.\n\nQual é o melhor raciocínio?",
+        "options": [
+          "Descartar a infecção só pela ausência de eosinofilia",
+          "Rever exposição e considerar avaliação dirigida, porque exames isolados não afastam todos os casos",
+          "Ignorar risco porque não viajou nos últimos meses",
+          "Adiar intervenção vital indefinidamente até obter todos os exames possíveis"
+        ],
+        "answer": 1,
+        "why": [
+          "Eosinofilia pode faltar, de modo que sua ausência não afasta infecção em alguém com exposição pertinente e imunossupressão sendo considerada agora.",
+          "A avaliação combina risco epidemiológico e exames adequados, com planejamento anterior ao tratamento quando viável e sem atribuir valor definitivo a um único resultado.",
+          "Residência remota em área de risco continua pertinente devido à possibilidade de persistência, mesmo se a pessoa não retornou recentemente à região.",
+          "A urgência da indicação importa. Quando necessário, a equipe pode planejar avaliação e medidas de segurança em paralelo em vez de atrasar tratamento vital."
+        ],
+        "key": "Antes de imunossuprimir, pergunte também pela exposição remota.",
+        "ref": "Centers for Disease Control and Prevention — cuidado clínico na estrongiloidíase",
+        "url": "https://www.cdc.gov/strongyloides/hcp/clinical-care/",
+        "checkedOn": "2026-12-07",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Os candidatos examinados foram excluídos por marca explícita de republicação não autorizada. Síntese temática com referência oficial e sem crédito de leitura.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-07",
+    "acervoConsultado": false,
+    "externalReview": [
+      {
+        "title": "Centers for Disease Control and Prevention — cuidado clínico na estrongiloidíase",
+        "url": "https://www.cdc.gov/strongyloides/hcp/clinical-care/",
+        "scope": "Populações em que se deve considerar rastreamento antes de imunossupressão."
+      },
+      {
+        "title": "Centers for Disease Control and Prevention — visão clínica da estrongiloidíase",
+        "url": "https://www.cdc.gov/strongyloides/hcp/clinical-overview/",
+        "scope": "Manifestações, limitações do diagnóstico e risco de forma grave com corticoides."
+      }
+    ],
+    "sourceCoverage": []
+  }
+}

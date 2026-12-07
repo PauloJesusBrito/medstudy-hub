@@ -1,0 +1,126 @@
+{
+  "schemaVersion": 1,
+  "id": "antibiotico-empirico-revisao-estruturada",
+  "legacyIndex": null,
+  "area": "Clínica Médica",
+  "specialty": "Infectologia",
+  "title": "Antibiótico empírico: o que revisar quando chegam os primeiros dados",
+  "subtitle": "Indicação, culturas, foco, evolução e duração",
+  "summary": [
+    [
+      "Planeje a revisão quando iniciar o tratamento",
+      "Documente indicação, foco provável e a hora de reavaliar. Em emergência, não adie tratamento necessário esperando a cultura. Obtenha amostras quando apropriado e possível sem atrasar assistência de risco."
+    ],
+    [
+      "Reúna evidências antes de mudar ou manter",
+      "Reveja melhora ou piora, microbiologia, controle de foco, diagnóstico diferencial e função orgânica. Quando há informação confiável e estabilidade, avalie reduzir espectro, ajustar via ou suspender se não houver indicação. Cultura negativa não tem o mesmo significado em todos os cenários."
+    ],
+    [
+      "Deixe o próximo passo explícito",
+      "Registre por que manteve ou mudou o esquema, duração ou nova data de revisão, e quais resultados exigem reavaliação. Consulte protocolo institucional e equipe de infectologia se o caso extrapolar a rotina."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Planeje a revisão quando iniciar o tratamento",
+      "html": "<p>Documente indicação, foco provável e a hora de reavaliar. Em emergência, não adie tratamento necessário esperando a cultura. Obtenha amostras quando apropriado e possível sem atrasar assistência de risco.</p>"
+    },
+    {
+      "title": "Reúna evidências antes de mudar ou manter",
+      "html": "<p>Reveja melhora ou piora, microbiologia, controle de foco, diagnóstico diferencial e função orgânica. Quando há informação confiável e estabilidade, avalie reduzir espectro, ajustar via ou suspender se não houver indicação. Cultura negativa não tem o mesmo significado em todos os cenários.</p>"
+    },
+    {
+      "title": "Deixe o próximo passo explícito",
+      "html": "<p>Registre por que manteve ou mudou o esquema, duração ou nova data de revisão, e quais resultados exigem reavaliação. Consulte protocolo institucional e equipe de infectologia se o caso extrapolar a rotina.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "Anvisa — Diretriz Nacional de Gerenciamento de Antimicrobianos em Serviços de Saúde",
+      "url": "https://www.gov.br/anvisa/pt-br/centraisdeconteudo/publicacoes/servicosdesaude/publicacoes/DiretrizGerenciamentoAntimicrobianosANVISA2023FINAL.pdf"
+    }
+  ],
+  "case": {
+    "title": "Primeiros resultados levam a reavaliar terapia empírica",
+    "presentation": "Após estabilização, um paciente tem foco controlado e um agente sensível identificado em amostra apropriada.",
+    "question": "Qual é o próximo passo?",
+    "options": [
+      "Manter o maior espectro sem justificativa",
+      "Reavaliar espectro, via e duração conforme evolução, agente e foco",
+      "Suspender todo tratamento sem rever o diagnóstico",
+      "Basear a decisão apenas na duração já transcorrida"
+    ],
+    "answer": 1,
+    "explanation": "O objetivo é ajustar o tratamento às evidências sem perder eficácia nem prolongar exposição desnecessária.",
+    "reference": {
+      "title": "Anvisa — Diretriz Nacional de Gerenciamento de Antimicrobianos em Serviços de Saúde",
+      "url": "https://www.gov.br/anvisa/pt-br/centraisdeconteudo/publicacoes/servicosdesaude/publicacoes/DiretrizGerenciamentoAntimicrobianosANVISA2023FINAL.pdf"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "antibiotico-empirico-revisao-estruturada:f001",
+      "question": "Cultura negativa permite sempre suspender antibiótico?",
+      "answer": "Não. Depende da qualidade da amostra, antimicrobianos prévios, quadro, foco e evolução."
+    },
+    {
+      "id": "antibiotico-empirico-revisao-estruturada:f002",
+      "question": "O que precisa ficar registrado após reavaliar?",
+      "answer": "Indicação atual, decisão, justificativa e próxima data de revisão ou duração prevista."
+    }
+  ],
+  "questions": [
+    {
+      "id": "antibiotico-empirico-revisao-estruturada:q001",
+      "stem": "Após cerca de dois dias de antibiótico empírico, uma pessoa está mais estável e o foco foi controlado. Uma cultura de amostra apropriada identifica agente com opção de espectro mais restrito. A equipe discute manter todo o esquema inicial simplesmente porque a pessoa melhorou durante o tratamento.\n\nQual é a decisão mais adequada?",
+      "options": [
+        "Manter todos os fármacos iniciais sem prazo porque houve resposta",
+        "Rever agente, foco, estabilidade, via e duração para ajustar o tratamento quando apropriado",
+        "Suspender obrigatoriamente todo antibiótico após dois dias",
+        "Ignorar a cultura se ela veio depois de iniciada a terapia"
+      ],
+      "answer": 1,
+      "explanation": "A revisão programada usa microbiologia e evolução para reduzir exposição desnecessária de forma segura, preservando tratamento adequado ao diagnóstico e ao foco.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Após cerca de dois dias de antibiótico empírico, uma pessoa está mais estável e o foco foi controlado. Uma cultura de amostra apropriada identifica agente com opção de espectro mais restrito. A equipe discute manter todo o esquema inicial simplesmente porque a pessoa melhorou durante o tratamento.\n\nQual é a decisão mais adequada?",
+        "options": [
+          "Manter todos os fármacos iniciais sem prazo porque houve resposta",
+          "Rever agente, foco, estabilidade, via e duração para ajustar o tratamento quando apropriado",
+          "Suspender obrigatoriamente todo antibiótico após dois dias",
+          "Ignorar a cultura se ela veio depois de iniciada a terapia"
+        ],
+        "answer": 1,
+        "why": [
+          "Melhora clínica indica resposta, mas não demonstra que todos os fármacos do esquema inicial sejam necessários após definição de foco e agente.",
+          "A revisão programada usa microbiologia e evolução para reduzir exposição desnecessária de forma segura, preservando tratamento adequado ao diagnóstico e ao foco.",
+          "Não existe regra universal de suspensão por número de dias. Indicação e duração dependem de agente, sítio, foco controlado e evolução.",
+          "Um resultado de amostra adequada pode ser relevante após o início e deve ser correlacionado com qualidade da coleta, contexto e resposta clínica."
+        ],
+        "key": "Revisão de antibiótico é uma decisão programada, não a repetição automática da prescrição inicial.",
+        "ref": "Anvisa — Diretriz Nacional de Gerenciamento de Antimicrobianos em Serviços de Saúde",
+        "url": "https://www.gov.br/anvisa/pt-br/centraisdeconteudo/publicacoes/servicosdesaude/publicacoes/DiretrizGerenciamentoAntimicrobianosANVISA2023FINAL.pdf",
+        "checkedOn": "2026-12-07",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Os candidatos examinados foram excluídos por marca explícita de republicação não autorizada. Síntese temática com diretriz oficial e sem crédito de leitura.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-07",
+    "acervoConsultado": false,
+    "externalReview": [
+      {
+        "title": "Anvisa — Diretriz Nacional de Gerenciamento de Antimicrobianos em Serviços de Saúde",
+        "url": "https://www.gov.br/anvisa/pt-br/centraisdeconteudo/publicacoes/servicosdesaude/publicacoes/DiretrizGerenciamentoAntimicrobianosANVISA2023FINAL.pdf",
+        "scope": "Revisão programada, descalonamento e organização do uso de antimicrobianos no serviço."
+      }
+    ],
+    "sourceCoverage": []
+  }
+}
