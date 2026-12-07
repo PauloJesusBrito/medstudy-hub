@@ -1,0 +1,135 @@
+{
+  "schemaVersion": 1,
+  "id": "apresentacao-pelvica-a-termo-versao-cefalica-conversa",
+  "legacyIndex": null,
+  "area": "Ginecologia e Obstetrícia",
+  "specialty": "Obstetrícia",
+  "title": "Apresentação pélvica no fim da gestação: quem encaminhar para discutir versão cefálica",
+  "subtitle": "Confirmação da apresentação, escolha informada e ambiente obstétrico apropriado",
+  "summary": [
+    [
+      "Confirme se a apresentação persiste",
+      "Apresentação pélvica mais cedo não implica que permanecerá até o termo. Se persistir perto de 36 a 37 semanas, ultrassom e avaliação obstétrica ajudam a confirmar a posição e a discutir opções de condução."
+    ],
+    [
+      "Proponha uma conversa, não uma intervenção automática",
+      "Versão cefálica externa pode ser oferecida em gestação única selecionada. A equipe verifica condições maternas e fetais, contraindicações e preferências. O procedimento deve ocorrer em ambiente com monitorização e acesso a intervenção obstétrica de urgência se necessária."
+    ],
+    [
+      "Planeje o nascimento se a apresentação permanecer pélvica",
+      "Se a versão não for indicada, não for desejada ou não funcionar, discuta opções de nascimento com a equipe conforme indicações, estrutura local e riscos individuais. Registre a decisão e sinais que exigem procurar avaliação."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Confirme se a apresentação persiste",
+      "html": "<p>Apresentação pélvica mais cedo não implica que permanecerá até o termo. Se persistir perto de 36 a 37 semanas, ultrassom e avaliação obstétrica ajudam a confirmar a posição e a discutir opções de condução.</p>"
+    },
+    {
+      "title": "Proponha uma conversa, não uma intervenção automática",
+      "html": "<p>Versão cefálica externa pode ser oferecida em gestação única selecionada. A equipe verifica condições maternas e fetais, contraindicações e preferências. O procedimento deve ocorrer em ambiente com monitorização e acesso a intervenção obstétrica de urgência se necessária.</p>"
+    },
+    {
+      "title": "Planeje o nascimento se a apresentação permanecer pélvica",
+      "html": "<p>Se a versão não for indicada, não for desejada ou não funcionar, discuta opções de nascimento com a equipe conforme indicações, estrutura local e riscos individuais. Registre a decisão e sinais que exigem procurar avaliação.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "Royal College of Obstetricians and Gynaecologists — versão cefálica externa, Green-top 20a",
+      "url": "https://www.rcog.org.uk/guidance/browse-all-guidance/green-top-guidelines/external-cephalic-version-and-reducing-the-incidence-of-term-breech-presentation-green-top-guideline-no-20a/"
+    },
+    {
+      "title": "Royal College of Obstetricians and Gynaecologists — apresentação pélvica no fim da gestação",
+      "url": "https://www.rcog.org.uk/for-the-public/browse-our-patient-information/breech-baby-at-the-end-of-pregnancy/"
+    }
+  ],
+  "case": {
+    "title": "Apresentação pélvica persistente em gestação única",
+    "presentation": "Gestante de 36 semanas com feto em apresentação pélvica quer conhecer opções.",
+    "question": "Qual é o próximo passo?",
+    "options": [
+      "Declarar cesárea obrigatória antes de avaliar",
+      "Confirmar e encaminhar para discutir elegibilidade para versão externa e plano de nascimento",
+      "Oferecer manobra sem monitorização",
+      "Aguardar trabalho de parto sem aconselhamento"
+    ],
+    "answer": 1,
+    "explanation": "Confirmar apresentação e discutir opções cedo preserva tempo para decisão informada com avaliação de segurança.",
+    "reference": {
+      "title": "Royal College of Obstetricians and Gynaecologists — versão cefálica externa, Green-top 20a",
+      "url": "https://www.rcog.org.uk/guidance/browse-all-guidance/green-top-guidelines/external-cephalic-version-and-reducing-the-incidence-of-term-breech-presentation-green-top-guideline-no-20a/"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "apresentacao-pelvica-a-termo-versao-cefalica-conversa:f001",
+      "question": "Onde deve ocorrer uma versão cefálica externa?",
+      "answer": "Em ambiente apropriado, com equipe treinada, avaliação fetal e capacidade de assistência obstétrica urgente."
+    },
+    {
+      "id": "apresentacao-pelvica-a-termo-versao-cefalica-conversa:f002",
+      "question": "Toda apresentação pélvica é elegível para tentativa de versão?",
+      "answer": "Não. Elegibilidade é individual e inclui confirmação da posição, avaliação de contraindicações e consentimento."
+    }
+  ],
+  "questions": [
+    {
+      "id": "apresentacao-pelvica-a-termo-versao-cefalica-conversa:q001",
+      "stem": "Uma gestante com 36 semanas e seis dias tem feto único em apresentação pélvica confirmada no ultrassom, sem trabalho de parto no momento. Ela gostaria de conhecer alternativas, mas ainda não foi avaliada quanto a contraindicações para versão. O serviço de referência tem equipe obstétrica e monitorização fetal.\n\nQual orientação é mais adequada?",
+      "options": [
+        "Marcar cesárea como única opção antes de discutir a avaliação",
+        "Encaminhar para avaliação e decisão informada sobre versão cefálica externa e plano de nascimento",
+        "Tentar virar o feto fora de serviço obstétrico porque a gravidez parece estável",
+        "Adiar toda conversa até a admissão em trabalho de parto"
+      ],
+      "answer": 1,
+      "explanation": "O momento permite confirmar elegibilidade e discutir preferências, riscos e estrutura para versão, além de planejar alternativas se a apresentação persistir.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Uma gestante com 36 semanas e seis dias tem feto único em apresentação pélvica confirmada no ultrassom, sem trabalho de parto no momento. Ela gostaria de conhecer alternativas, mas ainda não foi avaliada quanto a contraindicações para versão. O serviço de referência tem equipe obstétrica e monitorização fetal.\n\nQual orientação é mais adequada?",
+        "options": [
+          "Marcar cesárea como única opção antes de discutir a avaliação",
+          "Encaminhar para avaliação e decisão informada sobre versão cefálica externa e plano de nascimento",
+          "Tentar virar o feto fora de serviço obstétrico porque a gravidez parece estável",
+          "Adiar toda conversa até a admissão em trabalho de parto"
+        ],
+        "answer": 1,
+        "why": [
+          "A apresentação pélvica persistente exige planejamento, mas a existência de alternativas justifica avaliação individual antes de definir via de parto como única opção.",
+          "O momento permite confirmar elegibilidade e discutir preferências, riscos e estrutura para versão, além de planejar alternativas se a apresentação persistir.",
+          "A estabilidade no momento não elimina contraindicações nem substitui monitorização ou acesso a intervenção urgente caso ocorra complicação durante o procedimento.",
+          "Deixar a decisão para o trabalho de parto reduz o tempo para aconselhamento e planejamento de alternativas que costumam ser avaliadas antes."
+        ],
+        "key": "A confirmação da apresentação perto do termo abre uma conversa sobre opções, não uma indicação automática.",
+        "ref": "Royal College of Obstetricians and Gynaecologists — versão cefálica externa, Green-top 20a",
+        "url": "https://www.rcog.org.uk/guidance/browse-all-guidance/green-top-guidelines/external-cephalic-version-and-reducing-the-incidence-of-term-breech-presentation-green-top-guideline-no-20a/",
+        "checkedOn": "2026-12-07",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Os candidatos examinados foram excluídos por marca explícita de republicação não autorizada. Síntese temática com referência oficial, sem crédito de leitura.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-07",
+    "acervoConsultado": false,
+    "externalReview": [
+      {
+        "title": "Royal College of Obstetricians and Gynaecologists — versão cefálica externa, Green-top 20a",
+        "url": "https://www.rcog.org.uk/guidance/browse-all-guidance/green-top-guidelines/external-cephalic-version-and-reducing-the-incidence-of-term-breech-presentation-green-top-guideline-no-20a/",
+        "scope": "Seleção, condições para realização e objetivo da versão cefálica externa."
+      },
+      {
+        "title": "Royal College of Obstetricians and Gynaecologists — apresentação pélvica no fim da gestação",
+        "url": "https://www.rcog.org.uk/for-the-public/browse-our-patient-information/breech-baby-at-the-end-of-pregnancy/",
+        "scope": "Opções, janela usual de 36 a 37 semanas e aconselhamento."
+      }
+    ],
+    "sourceCoverage": []
+  }
+}

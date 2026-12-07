@@ -1,0 +1,135 @@
+{
+  "schemaVersion": 1,
+  "id": "gemelar-monocorionica-transfusao-feto-fetal",
+  "legacyIndex": null,
+  "area": "Ginecologia e Obstetrícia",
+  "specialty": "Obstetrícia",
+  "title": "Transfusão feto-fetal: sinais no ultrassom da gestação monocoriônica",
+  "subtitle": "Líquido amniótico discordante, bexigas fetais e encaminhamento",
+  "summary": [
+    [
+      "A placenta compartilhada determina o risco",
+      "Na gestação monocoriônica diamniótica, comunicações vasculares placentárias podem produzir desequilíbrio entre os fetos. A SMFM recomenda vigilância ultrassonográfica a partir de 16 semanas, pelo menos a cada duas semanas, com intensificação quando houver preocupação."
+    ],
+    [
+      "Avalie os dois sacos e as duas bexigas",
+      "Muito líquido em um saco e pouco no outro levantam suspeita no contexto correto. O exame deve avaliar bolsões de líquido e bexigas fetais; Doppler complementa a investigação. Diferença de peso não é requisito para suspeitar e não define a síndrome sozinha."
+    ],
+    [
+      "Encaminhe com a informação que muda conduta",
+      "Com suspeita, coordene avaliação em medicina fetal e envie idade gestacional, critérios de corionicidade, exame atual e tendência anterior. A equipe aplica os critérios e diferencia outras complicações antes de definir vigilância ou intervenção; não espere a consulta rotineira se os achados são novos."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "A placenta compartilhada determina o risco",
+      "html": "<p>Na gestação monocoriônica diamniótica, comunicações vasculares placentárias podem produzir desequilíbrio entre os fetos. A SMFM recomenda vigilância ultrassonográfica a partir de 16 semanas, pelo menos a cada duas semanas, com intensificação quando houver preocupação.</p>"
+    },
+    {
+      "title": "Avalie os dois sacos e as duas bexigas",
+      "html": "<p>Muito líquido em um saco e pouco no outro levantam suspeita no contexto correto. O exame deve avaliar bolsões de líquido e bexigas fetais; Doppler complementa a investigação. Diferença de peso não é requisito para suspeitar e não define a síndrome sozinha.</p>"
+    },
+    {
+      "title": "Encaminhe com a informação que muda conduta",
+      "html": "<p>Com suspeita, coordene avaliação em medicina fetal e envie idade gestacional, critérios de corionicidade, exame atual e tendência anterior. A equipe aplica os critérios e diferencia outras complicações antes de definir vigilância ou intervenção; não espere a consulta rotineira se os achados são novos.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "Society for Maternal-Fetal Medicine — série de consultas 72",
+      "url": "https://publications.smfm.org/publications/574-society-for-maternal-fetal-medicine-consult-series-72/"
+    },
+    {
+      "title": "ISUOG — diretriz atualizada de ultrassom em gestação gemelar",
+      "url": "https://www.isuog.org/resource/isuog-practice-guidelines-role-of-ultrasound-in-twin-pregnancy-pdf.html"
+    }
+  ],
+  "case": {
+    "title": "Líquido discordante com placenta compartilhada",
+    "presentation": "Gestação monocoriônica diamniótica de 20 semanas tem polidrâmnio de um lado e oligodrâmnio do outro.",
+    "question": "Qual passo é prioritário?",
+    "options": [
+      "Aguardar o próximo exame de rotina se pesos forem parecidos",
+      "Acionar medicina fetal para avaliar suspeita de transfusão feto-fetal",
+      "Diagnosticar só pela diferença de peso",
+      "Usar duração dos sintomas maternos como único critério"
+    ],
+    "answer": 1,
+    "explanation": "O padrão de líquido em gestação monocoriônica precisa de avaliação especializada, mesmo sem grande discordância de peso.",
+    "reference": {
+      "title": "Society for Maternal-Fetal Medicine — série de consultas 72",
+      "url": "https://publications.smfm.org/publications/574-society-for-maternal-fetal-medicine-consult-series-72/"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "gemelar-monocorionica-transfusao-feto-fetal:f001",
+      "question": "Quando inicia a vigilância habitual pela SMFM?",
+      "answer": "Às 16 semanas em gestação monocoriônica diamniótica, pelo menos a cada duas semanas, com maior frequência quando indicado."
+    },
+    {
+      "id": "gemelar-monocorionica-transfusao-feto-fetal:f002",
+      "question": "O que medir além do líquido?",
+      "answer": "Avaliar bexigas fetais e incorporar Doppler conforme protocolo e interpretação especializada."
+    }
+  ],
+  "questions": [
+    {
+      "id": "gemelar-monocorionica-transfusao-feto-fetal:q001",
+      "stem": "Uma gestante de gêmeos monocoriônicos diamnióticos com 20 semanas comparece ao ultrassom de vigilância. O exame descreve novo oligodrâmnio em um saco e polidrâmnio no outro, sem diferença expressiva nos pesos estimados. A gestante está bem e o próximo exame regular está agendado para duas semanas.\n\nQual decisão é mais apropriada?",
+      "options": [
+        "Dispensar avaliação urgente porque os pesos ainda são semelhantes",
+        "Encaminhar para avaliação de medicina fetal com os achados dos dois sacos, bexigas e Doppler conforme disponibilidade",
+        "Diagnosticar a síndrome em toda gestação gemelar só pela diferença de peso",
+        "Aguardar surgirem sintomas maternos antes de investigar"
+      ],
+      "answer": 1,
+      "explanation": "O padrão merece confirmação, classificação e avaliação especializada, que integram medidas dos dois sacos, bexigas e outros achados para planejar vigilância ou intervenção.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Uma gestante de gêmeos monocoriônicos diamnióticos com 20 semanas comparece ao ultrassom de vigilância. O exame descreve novo oligodrâmnio em um saco e polidrâmnio no outro, sem diferença expressiva nos pesos estimados. A gestante está bem e o próximo exame regular está agendado para duas semanas.\n\nQual decisão é mais apropriada?",
+        "options": [
+          "Dispensar avaliação urgente porque os pesos ainda são semelhantes",
+          "Encaminhar para avaliação de medicina fetal com os achados dos dois sacos, bexigas e Doppler conforme disponibilidade",
+          "Diagnosticar a síndrome em toda gestação gemelar só pela diferença de peso",
+          "Aguardar surgirem sintomas maternos antes de investigar"
+        ],
+        "answer": 1,
+        "why": [
+          "A discordância de líquido com placenta compartilhada pode indicar transfusão feto-fetal mesmo quando a discrepância de crescimento ainda é pequena ou inexistente.",
+          "O padrão merece confirmação, classificação e avaliação especializada, que integram medidas dos dois sacos, bexigas e outros achados para planejar vigilância ou intervenção.",
+          "Diferença de peso pode traduzir outros mecanismos e não substitui a definição baseada no líquido e na caracterização ecográfica da gestação.",
+          "Sintomas maternos podem não estar presentes, por isso a vigilância ultrassonográfica busca identificar a complicação antes de deterioração ou sintomas intensos."
+        ],
+        "key": "Na placenta compartilhada, líquido discordante merece avaliação sem esperar perda ponderal.",
+        "ref": "Society for Maternal-Fetal Medicine — série de consultas 72",
+        "url": "https://publications.smfm.org/publications/574-society-for-maternal-fetal-medicine-consult-series-72/",
+        "checkedOn": "2026-12-07",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Os candidatos examinados foram excluídos por marca explícita de republicação não autorizada. Síntese temática com diretrizes, sem crédito de leitura.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-07",
+    "acervoConsultado": false,
+    "externalReview": [
+      {
+        "title": "Society for Maternal-Fetal Medicine — série de consultas 72",
+        "url": "https://publications.smfm.org/publications/574-society-for-maternal-fetal-medicine-consult-series-72/",
+        "scope": "Vigilância de gêmeos monocoriônicos diamnióticos, suspeita, avaliação e encaminhamento."
+      },
+      {
+        "title": "ISUOG — diretriz atualizada de ultrassom em gestação gemelar",
+        "url": "https://www.isuog.org/resource/isuog-practice-guidelines-role-of-ultrasound-in-twin-pregnancy-pdf.html",
+        "scope": "Complicações de placenta compartilhada e critérios de avaliação ultrassonográfica."
+      }
+    ],
+    "sourceCoverage": []
+  }
+}

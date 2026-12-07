@@ -1,5 +1,5 @@
-Warning: truncated output (original token count: 44588)
-Total output lines: 860
+Warning: truncated output (original token count: 45111)
+Total output lines: 872
 
 # Incorporação do conteúdo do Drive
 
@@ -372,18 +372,7 @@ A edição passa a 235 capítulos. As leituras abaixo são dirigidas, não abran
 
 | Área | Capítulo | Fonte do Drive | Escopo da leitura |
 |---|---|---|---|
-| Ginecologia e Obstetrícia | `primeira-consulta-pre-natal-na-aps` | [Estratégia MED — Assistência ao Pré-Natal, livro digital](https://drive.google.com/file/d/1Rp_H0kbZkmzSXLK60PzxodOfD41M9Sg8/view) | Leitura dirigida à primeira consulta, exames iniciais e estratificação …4588 tokens truncated…` | [Livro Estratégico — Cardiomiopatias](https://drive.google.com/file/d/14QWUGL5tWwtVBbrKoxAHVpkD9qZ-TeLB/view) | Leitura dirigida do trecho de cardiomiopatia dilatada e reconhecimento do fenótipo. Arquivo previamente vinculado a outro recorte. Arquivo no grupo “20 - Cardiomiopatias” da coleção “Cardiologia - Extensivo”; não equivale à leitura integral da pasta. |
-| Ginecologia e Obstetrícia | `aloimunizacao-rh-rastreio-e-prevencao` | Sem leitura textual: Obstetrícia - Extensivo 25 (1) / 10. Aloimunização Materna e Doença Hemolítica Perinatal | Os slides localizados não foram utilizados; não foi creditada leitura da pasta. |
-| Medicina Preventiva e APS | `determinantes-sociais-no-cuidado-da-aps` | [Processo Saúde-Doença — slides](https://drive.google.com/file/d/1pFlMa1aX5xwvd3-HS9thIqmB_ZkO_m8Y/view) | Leitura dirigida da seção de determinantes sociais e da distinção entre condições de vida, políticas e aspectos individuais. Arquivo no grupo “6 - Processo Saúde-Doença” da coleção “Medicina Preventiva”; não equivale à leitura integral da pasta. |
-| Medicina Preventiva e APS | `reforma-sanitaria-e-oitava-conferencia` | [História do SUS — slides](https://drive.google.com/file/d/1tOXUImVaG24K2iK8drZ9zr4bhCV2NDkm/view) | Leitura dirigida das seções sobre Reforma Sanitária e 8ª Conferência; sem uso das questões. Arquivo no grupo “13 - História do SUS” da coleção “Medicina Preventiva”; não equivale à leitura integral da pasta. |
-
-## Lote de indicadores, acesso, pneumologia, urgência psiquiátrica e nutrição: cinco capítulos
-
-A edição passa a 275 capítulos. As leituras abaixo são dirigidas, não abrangem as questões, ilustrações ou o conjunto completo de arquivos dos grupos. Condutas ou gabaritos dos capítulos já revisados não foram alterados.
-
-| Área | Capítulo | Fonte do Drive | Escopo da leitura |
-|---|---|---|---|
-| Medicina Preventiva e APS | `razao-de-mortalidade-materna` | [Indicadores de Mortalidade — slides](https://drive.google.com/file/d/1H_mInk99hrL4pMyrKrgz95_JBSNuvWkM/view) | Leitura dirigida das seções sobre razão de mortalidade materna e diferença em relação ao near miss; já existe leitura de outro recorte nesse grupo. Arquivo no grupo “2 - Medidas de Saúde Coletiva - Parte II Indicadores de Mortalidade” da coleção “Medicina Preventiva”; não equivale à leitura integral da pasta. |
+| Ginecologia e Obstetrícia | `primeira-consulta-pre-natal-na-aps` | [Estratégia MED — Assistência ao Pré-Natal, livro digital](https://drive.google.com/file/d/1Rp_H0kbZkmzSXLK60PzxodOfD41M9Sg8/view) | Leitura dirigida à primeira consulta, exames iniciais e estratificação …5111 tokens truncated…BSNuvWkM/view) | Leitura dirigida das seções sobre razão de mortalidade materna e diferença em relação ao near miss; já existe leitura de outro recorte nesse grupo. Arquivo no grupo “2 - Medidas de Saúde Coletiva - Parte II Indicadores de Mortalidade” da coleção “Medicina Preventiva”; não equivale à leitura integral da pasta. |
 | Medicina Preventiva e APS | `consultorio-na-rua-acesso-e-vinculo` | Sem leitura textual: Medicina Preventiva / 20 - Políticas de Saúde | Não foi creditada leitura específica sobre Consultório na Rua. As referências utilizadas para este capítulo são públicas. |
 | Clínica Médica | `dispneia-persistente-apos-embolia-pulmonar` | [Livro Estratégico — Tromboembolismo Pulmonar](https://drive.google.com/file/d/1AD4z_-nNflMHQ7SJKi5eygwCX8LmE35g/view) | Leitura dirigida ao parágrafo explicativo sobre trombos organizados e hipertensão pulmonar tromboembólica crônica. Estratégia de seguimento vem das diretrizes oficiais. Arquivo no grupo “3 Tromboembolismo Pulmonar (TEP)” da coleção “Pneumologia-extensivo”; não equivale à leitura integral da pasta. |
 | Urgência e Emergência | `sindrome-neuroleptica-maligna-reconhecimento` | [Livro Estratégico — Psicofarmacologia](https://drive.google.com/file/d/1suLfOmBYcjKfAbvbypbFJpfetoYk1a8z/view) | Leitura dirigida da seção 1.3.6: reconhecimento, risco de rabdomiólise e insuficiência renal. Sem uso de exercícios do acervo. Arquivo no grupo “9. Psicofarmacologia” da coleção “Psiquiatria - Extensivo”; não equivale à leitura integral da pasta. |
@@ -772,3 +761,15 @@ A edição passa a 435 capítulos. As leituras abaixo são dirigidas, não abran
 | Clínica Médica | `adenocarcinoma-pancreas-ictericia-imagem-dedicada` | Sem leitura textual: Gastroenterologia - Extensivo / 15. Anatomia e Fisiologia do Pâncreas e Neoplasias Pancreáticas | Os candidatos examinados foram excluídos por marca explícita de republicação não autorizada. Síntese temática com referências oficiais, sem crédito de leitura. |
 | Clínica Médica | `hiperplasia-nodular-focal-ressonancia-contraste` | Sem leitura textual: Hepatologia - Extensivo / 8. Tumores Hepáticos | Os candidatos examinados foram excluídos por marca explícita de republicação não autorizada. Síntese temática baseada na diretriz, sem crédito de leitura. |
 | Clínica Médica | `adenoma-hepatocelular-estratificacao-risco` | Sem leitura textual: Hepatologia - Extensivo / 8. Tumores Hepáticos | Os candidatos examinados foram excluídos por marca explícita de republicação não autorizada. Síntese temática baseada na diretriz, sem crédito de leitura. |
+
+## Lote de ultrassom obstétrico, apresentação fetal e anemia: cinco capítulos
+
+A edição passa a 440 capítulos. As leituras abaixo são dirigidas, não abrangem as questões, ilustrações ou o conjunto completo de arquivos dos grupos. Condutas ou gabaritos dos capítulos já revisados não foram alterados.
+
+| Área | Capítulo | Fonte do Drive | Escopo da leitura |
+|---|---|---|---|
+| Ginecologia e Obstetrícia | `gemelar-monocorionica-transfusao-feto-fetal` | Sem leitura textual: Obstetrícia - Extensivo 25 (1) / 4. Gestação Múltipla | Os candidatos examinados foram excluídos por marca explícita de republicação não autorizada. Síntese temática com diretrizes, sem crédito de leitura. |
+| Ginecologia e Obstetrícia | `gemeos-restricao-crescimento-seletiva` | Sem leitura textual: Obstetrícia - Extensivo 25 (1) / 4. Gestação Múltipla | Os candidatos examinados foram excluídos por marca explícita de republicação não autorizada. Síntese temática com a diretriz, sem crédito de leitura. |
+| Ginecologia e Obstetrícia | `datacao-primeiro-trimestre-nao-redatar-biometria-tardia` | Sem leitura textual: Obstetrícia - Extensivo 25 (1) / 22. Ultrassom em Obstetrícia (1) | Os candidatos examinados foram excluídos por marca explícita de republicação não autorizada. Síntese temática com diretriz oficial, sem crédito de leitura. |
+| Ginecologia e Obstetrícia | `apresentacao-pelvica-a-termo-versao-cefalica-conversa` | Sem leitura textual: Obstetrícia - Extensivo 25 (1) / 6. Bacia Obstétrica Pelvimetria e Estática Fetal | Os candidatos examinados foram excluídos por marca explícita de republicação não autorizada. Síntese temática com referência oficial, sem crédito de leitura. |
+| Ginecologia e Obstetrícia | `gestacao-hemodiluicao-ferritina-anemia` | Sem leitura textual: Obstetrícia - Extensivo 25 (1) / 12. Modificações Fisiológicas da Gestação | Os candidatos examinados foram excluídos por marca explícita de republicação não autorizada. Síntese temática com referências oficiais, sem crédito de leitura. |

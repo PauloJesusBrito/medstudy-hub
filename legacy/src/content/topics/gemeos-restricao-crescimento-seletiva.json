@@ -1,0 +1,126 @@
+{
+  "schemaVersion": 1,
+  "id": "gemeos-restricao-crescimento-seletiva",
+  "legacyIndex": null,
+  "area": "Ginecologia e Obstetrícia",
+  "specialty": "Obstetrícia",
+  "title": "Restrição seletiva do crescimento gemelar: o que a diferença de peso não diz",
+  "subtitle": "Percentis, corionicidade e interpretação do Doppler",
+  "summary": [
+    [
+      "Analise o tamanho absoluto de cada feto e a diferença relativa",
+      "Discordância entre pesos estimados é um dado, não o diagnóstico isolado. A ISUOG descreve a definição convencional com um feto abaixo do percentil 10 e discordância de pelo menos 25%, e discute critérios adicionais e valores mais graves a considerar."
+    ],
+    [
+      "Interprete pelo tipo de placenta",
+      "Corionicidade modifica os riscos para ambos e a estratégia de seguimento. Em monocoriônicos com restrição seletiva, o padrão de fluxo diastólico na artéria umbilical do menor feto informa classificação e risco. Avaliação em medicina fetal usa também líquido, Doppler e mudança no tempo."
+    ],
+    [
+      "Não confunda diferença de peso com transfusão feto-fetal",
+      "Complicações podem coexistir, mas a síndrome transfusional é caracterizada por outro conjunto de achados, em especial discordância típica de líquido. Registre fetos de modo consistente para acompanhar crescimento e evitar que medidas trocadas confundam a tendência."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Analise o tamanho absoluto de cada feto e a diferença relativa",
+      "html": "<p>Discordância entre pesos estimados é um dado, não o diagnóstico isolado. A ISUOG descreve a definição convencional com um feto abaixo do percentil 10 e discordância de pelo menos 25%, e discute critérios adicionais e valores mais graves a considerar.</p>"
+    },
+    {
+      "title": "Interprete pelo tipo de placenta",
+      "html": "<p>Corionicidade modifica os riscos para ambos e a estratégia de seguimento. Em monocoriônicos com restrição seletiva, o padrão de fluxo diastólico na artéria umbilical do menor feto informa classificação e risco. Avaliação em medicina fetal usa também líquido, Doppler e mudança no tempo.</p>"
+    },
+    {
+      "title": "Não confunda diferença de peso com transfusão feto-fetal",
+      "html": "<p>Complicações podem coexistir, mas a síndrome transfusional é caracterizada por outro conjunto de achados, em especial discordância típica de líquido. Registre fetos de modo consistente para acompanhar crescimento e evitar que medidas trocadas confundam a tendência.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "ISUOG — diretriz atualizada de ultrassom em gestação gemelar",
+      "url": "https://obgyn.onlinelibrary.wiley.com/doi/10.1002/uog.29166"
+    }
+  ],
+  "case": {
+    "title": "O menor gêmeo tem peso baixo e diferença em relação ao outro",
+    "presentation": "Uma gestação gemelar tem um feto no percentil 5 e diferença de peso estimado de 28%.",
+    "question": "Qual informação muda a avaliação seguinte?",
+    "options": [
+      "Corionicidade, líquido e Doppler associados às medições",
+      "Cor do prontuário",
+      "Apenas peso materno prévio",
+      "Apenas idade da gestante"
+    ],
+    "answer": 0,
+    "explanation": "O padrão merece análise das placentas, da circulação fetal e da evolução, em vez de usar discordância isolada.",
+    "reference": {
+      "title": "ISUOG — diretriz atualizada de ultrassom em gestação gemelar",
+      "url": "https://obgyn.onlinelibrary.wiley.com/doi/10.1002/uog.29166"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "gemeos-restricao-crescimento-seletiva:f001",
+      "question": "Como se expressa a discordância de peso?",
+      "answer": "Diferença entre pesos estimados dividida pelo peso estimado do maior feto, em porcentagem."
+    },
+    {
+      "id": "gemeos-restricao-crescimento-seletiva:f002",
+      "question": "A restrição seletiva implica automaticamente transfusão feto-fetal?",
+      "answer": "Não. São complicações distintas, ainda que possam coexistir, e os achados de líquido e Doppler ajudam na avaliação."
+    }
+  ],
+  "questions": [
+    {
+      "id": "gemeos-restricao-crescimento-seletiva:q001",
+      "stem": "Em ultrassom de uma gestação gemelar monocoriônica diamniótica, um feto pesa abaixo do percentil 10 e a discordância estimada passou de 25%. Não há padrão típico de oligodrâmnio e polidrâmnio entre os sacos. A equipe precisa decidir como interpretar a diferença e planejar seguimento.\n\nQual é o raciocínio mais apropriado?",
+      "options": [
+        "Diagnosticar transfusão feto-fetal só pela diferença de peso",
+        "Ignorar o menor feto se o peso médio dos dois estiver adequado",
+        "Avaliar restrição seletiva com medicina fetal, considerando percentis, líquido e Doppler",
+        "Usar um único peso estimado para programar o parto sem outros achados"
+      ],
+      "answer": 2,
+      "explanation": "O padrão sugere restrição seletiva e corionicidade e Doppler fetal ajudam a estimar risco e frequência de vigilância de modo individualizado.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Em ultrassom de uma gestação gemelar monocoriônica diamniótica, um feto pesa abaixo do percentil 10 e a discordância estimada passou de 25%. Não há padrão típico de oligodrâmnio e polidrâmnio entre os sacos. A equipe precisa decidir como interpretar a diferença e planejar seguimento.\n\nQual é o raciocínio mais apropriado?",
+        "options": [
+          "Diagnosticar transfusão feto-fetal só pela diferença de peso",
+          "Ignorar o menor feto se o peso médio dos dois estiver adequado",
+          "Avaliar restrição seletiva com medicina fetal, considerando percentis, líquido e Doppler",
+          "Usar um único peso estimado para programar o parto sem outros achados"
+        ],
+        "answer": 2,
+        "why": [
+          "Discordância de peso não é o critério isolado de síndrome transfusional, que exige avaliar um conjunto diferente de sinais, inclusive líquido amniótico.",
+          "A média pode esconder risco importante para um dos fetos e não substitui avaliação do crescimento de cada um em série.",
+          "O padrão sugere restrição seletiva e corionicidade e Doppler fetal ajudam a estimar risco e frequência de vigilância de modo individualizado.",
+          "Peso estimado tem margem de erro e deve ser interpretado com idade gestacional, tendências e sinais de comprometimento antes de decidir o manejo."
+        ],
+        "key": "Na gestação gemelar, olhe para cada feto e para sua placenta.",
+        "ref": "ISUOG — diretriz atualizada de ultrassom em gestação gemelar",
+        "url": "https://obgyn.onlinelibrary.wiley.com/doi/10.1002/uog.29166",
+        "checkedOn": "2026-12-07",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Os candidatos examinados foram excluídos por marca explícita de republicação não autorizada. Síntese temática com a diretriz, sem crédito de leitura.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-07",
+    "acervoConsultado": false,
+    "externalReview": [
+      {
+        "title": "ISUOG — diretriz atualizada de ultrassom em gestação gemelar",
+        "url": "https://obgyn.onlinelibrary.wiley.com/doi/10.1002/uog.29166",
+        "scope": "Definições, corionicidade, seguimento e classificação pelo Doppler em monocoriônicos."
+      }
+    ],
+    "sourceCoverage": []
+  }
+}

@@ -1,0 +1,135 @@
+{
+  "schemaVersion": 1,
+  "id": "gestacao-hemodiluicao-ferritina-anemia",
+  "legacyIndex": null,
+  "area": "Ginecologia e Obstetrícia",
+  "specialty": "Obstetrícia",
+  "title": "Hemodiluição na gestação: quando o hemograma exige investigar ferro",
+  "subtitle": "Interpretar hemoglobina e ferritina no contexto do trimestre",
+  "summary": [
+    [
+      "Hemodiluição é uma explicação parcial, não um diagnóstico de exclusão",
+      "O volume plasmático aumenta na gestação e pode reduzir a concentração de hemoglobina, especialmente no segundo trimestre. Isso não exclui deficiência de ferro ou outra causa de anemia. Use trimestre, evolução e contexto para decidir quando investigar."
+    ],
+    [
+      "Use ferritina em conjunto com hemograma e contexto",
+      "Ferritina baixa sustenta deficiência de ferro. Inflamação pode elevar ferritina e limitar o valor de um número normal para excluir deficiência. VCM, sintomas, dieta, perdas, história familiar e exames disponíveis ajudam a interpretar resultados e diferenciar outras causas."
+    ],
+    [
+      "Documente o raciocínio e reavalie a resposta",
+      "Os limiares podem variar por protocolo e contexto; a avaliação vai além de prescrever suplementação sem verificar. Na falta de resposta esperada ou achados desproporcionais, reavalie adesão, diagnósticos alternativos e necessidade de seguimento especializado."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Hemodiluição é uma explicação parcial, não um diagnóstico de exclusão",
+      "html": "<p>O volume plasmático aumenta na gestação e pode reduzir a concentração de hemoglobina, especialmente no segundo trimestre. Isso não exclui deficiência de ferro ou outra causa de anemia. Use trimestre, evolução e contexto para decidir quando investigar.</p>"
+    },
+    {
+      "title": "Use ferritina em conjunto com hemograma e contexto",
+      "html": "<p>Ferritina baixa sustenta deficiência de ferro. Inflamação pode elevar ferritina e limitar o valor de um número normal para excluir deficiência. VCM, sintomas, dieta, perdas, história familiar e exames disponíveis ajudam a interpretar resultados e diferenciar outras causas.</p>"
+    },
+    {
+      "title": "Documente o raciocínio e reavalie a resposta",
+      "html": "<p>Os limiares podem variar por protocolo e contexto; a avaliação vai além de prescrever suplementação sem verificar. Na falta de resposta esperada ou achados desproporcionais, reavalie adesão, diagnósticos alternativos e necessidade de seguimento especializado.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "FIGO — recomendações de boas práticas sobre anemia na gestação",
+      "url": "https://doi.org/10.1002/ijgo.70529"
+    },
+    {
+      "title": "American Society of Hematology — diretriz de diagnóstico de deficiência de ferro, 2026",
+      "url": "https://ashpublications.org/bloodadvances/article/10/21/7353/570502/American-Society-of-Hematology-2026-guidelines-for"
+    }
+  ],
+  "case": {
+    "title": "Queda de hemoglobina com reservas baixas",
+    "presentation": "Gestante no segundo trimestre apresenta anemia e ferritina claramente baixa.",
+    "question": "Qual interpretação é adequada?",
+    "options": [
+      "Classificar tudo como hemodiluição",
+      "Valorizar deficiência de ferro sem excluir demais causas quando o quadro exigir",
+      "Descartar deficiência de ferro se ela não relata fadiga",
+      "Usar somente a idade gestacional para interpretar"
+    ],
+    "answer": 1,
+    "explanation": "Ferritina baixa indica redução de reservas e não deve ser ignorada por ocorrer no trimestre de maior hemodiluição.",
+    "reference": {
+      "title": "FIGO — recomendações de boas práticas sobre anemia na gestação",
+      "url": "https://doi.org/10.1002/ijgo.70529"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "gestacao-hemodiluicao-ferritina-anemia:f001",
+      "question": "Hemodiluição e deficiência de ferro podem coexistir?",
+      "answer": "Sim. Uma reduz a concentração de hemoglobina por aumento de plasma; a outra envolve reservas ou disponibilidade de ferro."
+    },
+    {
+      "id": "gestacao-hemodiluicao-ferritina-anemia:f002",
+      "question": "Ferritina normal exclui ferro baixo em toda gestante?",
+      "answer": "Não. Inflamação e o contexto clínico podem modificar sua interpretação."
+    }
+  ],
+  "questions": [
+    {
+      "id": "gestacao-hemodiluicao-ferritina-anemia:q001",
+      "stem": "No segundo trimestre, uma gestante apresenta queda relevante da hemoglobina, microcitose e ferritina claramente baixa. Uma pessoa da equipe atribui o resultado somente à expansão do volume plasmático e sugere não investigar nem verificar resposta a qualquer medida. Não há sinal de instabilidade clínica.\n\nQual leitura fundamenta melhor o seguimento?",
+      "options": [
+        "Tratar toda queda no segundo trimestre como fisiológica",
+        "Considerar deficiência de ferro, interpretar exames no contexto e organizar acompanhamento sem desprezar outras causas possíveis",
+        "Descartar deficiência se os sintomas maternos forem discretos",
+        "Concluir automaticamente que ferritina baixa confirma qualquer causa de anemia"
+      ],
+      "answer": 1,
+      "explanation": "O conjunto sustenta deficiência de ferro, com plano de seguimento que deve levar em conta trimestre, achados clínicos e possibilidade de causas coexistentes.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "No segundo trimestre, uma gestante apresenta queda relevante da hemoglobina, microcitose e ferritina claramente baixa. Uma pessoa da equipe atribui o resultado somente à expansão do volume plasmático e sugere não investigar nem verificar resposta a qualquer medida. Não há sinal de instabilidade clínica.\n\nQual leitura fundamenta melhor o seguimento?",
+        "options": [
+          "Tratar toda queda no segundo trimestre como fisiológica",
+          "Considerar deficiência de ferro, interpretar exames no contexto e organizar acompanhamento sem desprezar outras causas possíveis",
+          "Descartar deficiência se os sintomas maternos forem discretos",
+          "Concluir automaticamente que ferritina baixa confirma qualquer causa de anemia"
+        ],
+        "answer": 1,
+        "why": [
+          "Hemodiluição é esperada, mas não explica por si só a associação de microcitose com ferritina claramente baixa e não dispensa avaliação.",
+          "O conjunto sustenta deficiência de ferro, com plano de seguimento que deve levar em conta trimestre, achados clínicos e possibilidade de causas coexistentes.",
+          "Ausência de sintomas intensos não torna parâmetros laboratoriais sem valor e não exclui deficiência de ferro em uma gestante clinicamente estável.",
+          "Ferritina baixa apoia deficiência de ferro, mas não prova que ela seja o único mecanismo e não encerra investigação quando há discordâncias."
+        ],
+        "key": "Não use hemodiluição para ignorar sinais de reservas de ferro reduzidas.",
+        "ref": "FIGO — recomendações de boas práticas sobre anemia na gestação",
+        "url": "https://doi.org/10.1002/ijgo.70529",
+        "checkedOn": "2026-12-07",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Os candidatos examinados foram excluídos por marca explícita de republicação não autorizada. Síntese temática com referências oficiais, sem crédito de leitura.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-07",
+    "acervoConsultado": false,
+    "externalReview": [
+      {
+        "title": "FIGO — recomendações de boas práticas sobre anemia na gestação",
+        "url": "https://doi.org/10.1002/ijgo.70529",
+        "scope": "Hemodiluição, avaliação de anemia e papel da ferritina."
+      },
+      {
+        "title": "American Society of Hematology — diretriz de diagnóstico de deficiência de ferro, 2026",
+        "url": "https://ashpublications.org/bloodadvances/article/10/21/7353/570502/American-Society-of-Hematology-2026-guidelines-for",
+        "scope": "Ferritina e interpretação contextual em gestantes, com recomendações específicas de limiar."
+      }
+    ],
+    "sourceCoverage": []
+  }
+}
