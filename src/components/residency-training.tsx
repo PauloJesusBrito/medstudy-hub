@@ -11,7 +11,7 @@ const empty:ResidencyHistory={attempts:[],doubts:[]};
 const letters='ABCD';
 export function ResidencyTraining({questions,boards,initialBoard='',initialMode='treino'}:{questions:ResidencyPrompt[];boards:Record<string,string>;initialBoard?:string;initialMode?:Mode}) {
  const [history,setHistory]=useState<ResidencyHistory>(empty),[ready,setReady]=useState(false);
- const [mode,setMode]=useState(initialMode),[board,setBoard]=useState(initialBoard),[area,setArea]=useState(''),[year,setYear]=useState(''),[theme,setTheme]=useState(''),[count,setCount]=useState(10);
+ const [mode,setMode]=useState(initialMode),[board,setBoard]=useState(initialBoard),[area,setArea]=useState(''),[year,setYear]=useState(''),[theme,setTheme]=useState(''),[count,setCount]=useState(5);
  const [block,setBlock]=useState<ResidencyPrompt[]>([]),[marks,setMarks]=useState<Record<string,number>>({}),[grades,setGrades]=useState<Record<string,ResidencyGrade>>({});
  const [position,setPosition]=useState(0),[deadline,setDeadline]=useState(0),[elapsed,setElapsed]=useState(0),[done,setDone]=useState(false);
  const [busy,setBusy]=useState(false),[error,setError]=useState(''),[warning,setWarning]=useState('');

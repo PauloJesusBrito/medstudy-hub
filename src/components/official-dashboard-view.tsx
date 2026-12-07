@@ -24,7 +24,7 @@ export function OfficialDashboard({papers}:{papers:PaperSummary[]}) {
   <label htmlFor="oficial-filtro-banca">Banca ou seleção</label>
   <select id="oficial-filtro-banca" value={bank} onChange={e=>setBank(e.target.value)}>
     <option value="">Todas com resultados</option>
-    {[...new Set(results.map(r=>r.exam))].map(exam=><option key={exam} value={exam}>{({amrigs:'AMB/AMRIGS',amp:'AMP',fmusp:'FMUSP/FUVEST',enare:'ENARE',uepa:'UEPA/PSU Pará','sus-pe':'SUS Pernambuco','sus-sp':'SUS-SP'} as Record<string,string>)[exam]??exam}</option>)}
+    {[...new Set(results.map(r=>r.exam))].map(exam=><option key={exam} value={exam}>{({amrigs:'AMB/AMRIGS',amp:'AMP',fmusp:'FMUSP/FUVEST',enare:'ENARE',uepa:'UEPA/PSU Pará','sus-pe':'SUS Pernambuco','sus-sp':'SUS-SP','ses-go':'SES-GO (UFG)','psu-go':'PSU Goiás (AGRM)'} as Record<string,string>)[exam]??exam}</option>)}
   </select>
   <p>{filtered.length} folhas concluídas · {stats.hits} acertos · {stats.wrong} erros · {stats.blank} em branco · {stats.annulled} anuladas</p>
   <p>O percentual é de estudo e usa apenas as questões válidas. Dificuldade, formato e nota de classificação variam entre bancas. Cada caderno mostra somente a tentativa salva neste navegador.</p>

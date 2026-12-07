@@ -33,6 +33,13 @@ import sussp2024 from './official-data/sussp-2024-acesso-direto-gabarito-verific
 import sussp2025 from './official-data/sussp-2025-acesso-direto-gabarito-verificado.json';
 import sussp2026 from './official-data/sussp-2026-acesso-direto-gabarito-verificado.json';
 
+import sesgo2022 from './official-data/sesgo-2022-acesso-direto-gabarito-verificado.json';
+import sesgo2023 from './official-data/sesgo-2023-acesso-direto-gabarito-verificado.json';
+import sesgo2024 from './official-data/sesgo-2024-acesso-direto-gabarito-verificado.json';
+import sesgo2025 from './official-data/sesgo-2025-acesso-direto-gabarito-verificado.json';
+import sesgo2026 from './official-data/sesgo-2026-acesso-direto-gabarito-verificado.json';
+import psugo2024 from './official-data/psugo-2024-tipo2-gabarito-verificado.json';
+
 const amrigs = [year2025, year2024, year2023, year2022].map((edition) => ({
   ...edition,
   alternatives: 4 as const,
@@ -72,7 +79,10 @@ const suspe=[suspe2026,suspe2025,suspe2024,suspe2023,suspe2022].map(edition=>({
 const sussp = [sussp2026,sussp2025,sussp2024,sussp2023,sussp2022].map(edition=>({
  ...edition, alternatives:5 as const, questions:edition.answers.length, officialTime:edition.id==='sus-sp-2026-acesso-direto' || edition.id==='sus-sp-2023-acesso-direto', answers:edition.answers as OfficialKeyEntry[],
 }));
-const editions = [...amrigs, ...amp, ...fmusp, ...enare, ...uepa, ...suspe, ...sussp];
+const goias=[sesgo2026,sesgo2025,sesgo2024,sesgo2023,sesgo2022,psugo2024].map(edition=>({
+ ...edition, alternatives:4 as const, questions:edition.answers.length, officialTime:true, answers:edition.answers as OfficialKeyEntry[],
+}));
+const editions = [...amrigs, ...amp, ...fmusp, ...enare, ...uepa, ...suspe, ...sussp, ...goias];
 export function findOfficialSheet(id: string) { return editions.find(e => e.id === id); }
 function toPublic(entry:typeof editions[number]) {
   const {id,title,paper,answerSource,alternatives,questions,minutes,edition,exam,officialTime}=entry;

@@ -1,5 +1,5 @@
 import { publicOfficialSheets } from './official-sheets-data';
-import { amrigsAnnex, susSp2024Annex } from './residency-participants';
+import { amrigsAnnex, susSp2024Annex, sesGo2022Annex } from './residency-participants';
 type ArchiveRow = {exam:string;year:number;edition:string;notes:string;link:string;kind:'prova'|'edital'|'gabarito'|'acervo'|'anexo'|'retificacao'};
 const enareRoot='https://www.gov.br/hubrasil/pt-br/ensino-e-pesquisa/exame-nacional-de-residencia-enare/edicoes-anteriores';
 const enamed='https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enamed/provas-e-gabaritos';
@@ -31,7 +31,7 @@ export const residencyArchive: readonly ArchiveRow[] = [
   {exam:'uepa',year:2025,edition:'Ingresso 2025',kind:'acervo',link:'https://prosel.uepa.br/rm2025/',notes:'Processo regular de acesso direto e pré-requisito; não confundir com o suplementar.'},
   ...publicOfficialSheets().flatMap((sheet):ArchiveRow[] => [
     {exam:sheet.exam,year:Number(sheet.edition),edition:sheet.edition,kind:'prova',link:sheet.paper,notes:sheet.paperFile ? 'ZIP da banca. Abra o arquivo '+sheet.paperFile : sheet.exam==='fmusp'?sheet.title:'Caderno de acesso direto.'},
-    {exam:sheet.exam,year:Number(sheet.edition),edition:sheet.edition,kind:'gabarito',link:sheet.answerSource,notes:sheet.exam==='sus-sp'?sheet.answerSourceLabel:sheet.exam==='fmusp'?sheet.title:'Gabarito definitivo de acesso direto.'},
+    {exam:sheet.exam,year:Number(sheet.edition),edition:sheet.edition,kind:'gabarito',link:sheet.answerSource,notes:(sheet.exam==='sus-sp'||sheet.exam==='psu-go')?sheet.answerSourceLabel:sheet.exam==='fmusp'?sheet.title:'Gabarito definitivo de acesso direto.'},
   ]),
   {exam:'amrigs',year:2026,edition:'2026',kind:'acervo',link:'https://www.amrigs.org.br/prova/',notes:'Publicações, cadernos e gabaritos preliminares da edição. Sem correção no Hub enquanto não houver gabarito definitivo conferido.'},
   {exam:'amrigs',year:2026,edition:'2026',kind:'anexo',link:amrigsAnnex,notes:'Anexo VI: instituições e especialidades de acesso direto em primeira oportunidade, atualizado em 23/11/2026.'},
@@ -49,6 +49,16 @@ export const residencyArchive: readonly ArchiveRow[] = [
   {exam:'sus-sp',year:2024,edition:'Ingresso 2024',kind:'anexo',link:susSp2024Annex,notes:'Lista oficial de instituições e programas de ingresso 2024; não vale automaticamente para outros anos.'},
   {exam:'sus-sp',year:2026,edition:'Ingresso 2026',kind:'edital',link:'https://doe.sp.gov.br/executivo/secretaria-da-saude/selecao-publica-para-residencia-medica-2026-2025093014341061374382',notes:'Edital oficial de ingresso 2026 organizado pela Vunesp.'},
   {exam:'sus-sp',year:2026,edition:'Ingresso 2026',kind:'retificacao',link:'https://documento.vunesp.com.br/documento/stream/NzU5MTQ4OA%3D%3D#page=1',notes:'Recursos oficiais do código 001, versão 1: anulações das questões 4, 21, 23 e 36.'},
+
+  {exam:'ses-go',year:2022,edition:'Ingresso 2022',kind:'edital',link:'https://centrodeselecao.ufg.br/2022/coreme-ses/sistema/arquivos/editais/EDITAL_ABERTURA_COREME_SES_2022_retificado_n4.pdf',notes:'Edital da seleção regular SES-GO. Tempo da prova: quatro horas.'},
+  {exam:'ses-go',year:2023,edition:'Ingresso 2023',kind:'edital',link:'https://goias.gov.br/saude/wp-content/uploads/sites/34/2022/09/Edital-18-aa2.pdf',notes:'Edital da seleção regular SES-GO. Tempo da prova: quatro horas.'},
+  {exam:'ses-go',year:2024,edition:'Ingresso 2024',kind:'edital',link:'https://sistemas.institutoverbena.ufg.br/2024/coreme-ses/sistema/arquivos/anexos/EDITAL_ABERTURA_COMPILADO.pdf',notes:'Edital da seleção regular SES-GO. Tempo da prova: quatro horas.'},
+  {exam:'ses-go',year:2025,edition:'Ingresso 2025',kind:'edital',link:'https://sistemas.institutoverbena.ufg.br/2025/coreme-ses/sistema/arquivos/editais/EDITAL_CONSOLIDADE_COREME_2025_EC6.pdf',notes:'Edital da seleção regular SES-GO. Tempo da prova: quatro horas.'},
+  {exam:'ses-go',year:2026,edition:'Ingresso 2026',kind:'edital',link:'https://sistemas.institutoverbena.ufg.br/2026/coreme-ses/sistema/arquivos/editais/EDITAL_CONSOLIDADO_COREMEEC12026.pdf',notes:'Edital da seleção regular SES-GO. Tempo da prova: quatro horas.'},
+  {exam:'ses-go',year:2022,edition:'Ingresso 2022',kind:'anexo',link:sesGo2022Annex,notes:'Lista das sete unidades da edição, publicada pelo Governo de Goiás.'},
+  {exam:'psu-go',year:2024,edition:'Ingresso 2024',kind:'acervo',link:'https://www.ceremgoias.org.br/psu-go/2024',notes:'Cadernos e documentação do PSU-GO/AGRM, distinto do SES-GO.'},
+  {exam:'psu-go',year:2024,edition:'Ingresso 2024',kind:'retificacao',link:'https://www.galaxcms.com.br/up_crud_comum/601/AlteracaodeGabaritoaposrecurso-PSUGoias2024-20231220093957.pdf',notes:'Primeira análise. Para o Tipo 2, 55, 58, 86 e 100 foram anuladas; Q81 foi alterada antes de ser anulada na revisão final.'},
+  {exam:'psu-go',year:2024,edition:'Ingresso 2024',kind:'retificacao',link:'https://www.galaxcms.com.br/up_crud_comum/601/AlteracaofinaldeGabaritoaposfinalizacaoderecurso-PSUGO2024-20231229141416.pdf',notes:'Resultado após recursos finais: acrescenta Q18 e Q81 entre as anuladas do Tipo 2.'},
 
   ...([
     [2022,'https://www.upenet.com.br/concursos/22_Residencia%20Medica/RM_22_Provas_Gab.html'],
