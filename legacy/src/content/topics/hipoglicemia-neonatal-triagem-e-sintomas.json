@@ -1,0 +1,147 @@
+{
+  "schemaVersion": 1,
+  "id": "hipoglicemia-neonatal-triagem-e-sintomas",
+  "legacyIndex": null,
+  "area": "Pediatria",
+  "specialty": "Neonatologia",
+  "title": "Hipoglicemia neonatal: quem precisa de triagem e quem precisa de ação imediata",
+  "subtitle": "Fatores de risco, confirmação de valores baixos e resposta à criança sintomática",
+  "summary": [
+    [
+      "Triagem dirigida não depende de a criança parecer doente",
+      "Filhos de pessoas com diabetes, prematuros e recém-nascidos pequenos ou grandes para a idade gestacional são exemplos de grupos sob maior risco e podem precisar de monitorização conforme o protocolo de neonatologia. Para recém-nascidos a termo, saudáveis e sem fatores de risco, triagem universal não é rotina."
+    ],
+    [
+      "Sintomas mudam a prioridade",
+      "Sonolência fora do esperado, sucção ruim, tremores persistentes, apneia ou convulsão exigem avaliação rápida, inclusive de glicose e de outras causas neonatais. Uma medida baixa à beira do leito pode precisar de confirmação por método apropriado, mas isso não deve adiar cuidado de uma criança sintomática."
+    ],
+    [
+      "Interprete com idade pós-natal e evolução",
+      "A decisão depende do tempo de vida, do valor, dos sintomas, da capacidade de alimentar-se e da repetição. Hipoglicemia recorrente ou persistente pede uma avaliação diferente da adaptação transitória. Siga limiares operacionais e vias de tratamento do serviço, sem aplicar números de adultos ao neonato."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Triagem dirigida não depende de a criança parecer doente",
+      "html": "<p>Filhos de pessoas com diabetes, prematuros e recém-nascidos pequenos ou grandes para a idade gestacional são exemplos de grupos sob maior risco e podem precisar de monitorização conforme o protocolo de neonatologia. Para recém-nascidos a termo, saudáveis e sem fatores de risco, triagem universal não é rotina.</p>"
+    },
+    {
+      "title": "Sintomas mudam a prioridade",
+      "html": "<p>Sonolência fora do esperado, sucção ruim, tremores persistentes, apneia ou convulsão exigem avaliação rápida, inclusive de glicose e de outras causas neonatais. Uma medida baixa à beira do leito pode precisar de confirmação por método apropriado, mas isso não deve adiar cuidado de uma criança sintomática.</p>"
+    },
+    {
+      "title": "Interprete com idade pós-natal e evolução",
+      "html": "<p>A decisão depende do tempo de vida, do valor, dos sintomas, da capacidade de alimentar-se e da repetição. Hipoglicemia recorrente ou persistente pede uma avaliação diferente da adaptação transitória. Siga limiares operacionais e vias de tratamento do serviço, sem aplicar números de adultos ao neonato.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "Canadian Paediatric Society — hipoglicemia em recém-nascidos de risco",
+      "url": "https://cps.ca/en/documents/position/newborns-at-risk-for-low-blood-glucose"
+    },
+    {
+      "title": "Academy of Breastfeeding Medicine — protocolo de hipoglicemia neonatal",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33835840/"
+    },
+    {
+      "title": "Mapa mental — Distúrbios Metabólicos do Neonato",
+      "url": "https://drive.google.com/file/d/1a5GZ8AehxTSc78tsWlG539EV1fk0KN8V/view"
+    }
+  ],
+  "case": {
+    "title": "Recém-nascido de risco começa a mamar mal",
+    "presentation": "Recém-nascido filho de mãe com diabetes apresenta sucção débil e está pouco responsivo no primeiro dia.",
+    "question": "Qual é a próxima prioridade?",
+    "options": [
+      "Esperar aparecer convulsão antes de investigar",
+      "Verificar glicose e avaliar imediatamente o quadro",
+      "Apenas aguardar a próxima mamada programada",
+      "Presumir que é sono fisiológico"
+    ],
+    "answer": 1,
+    "explanation": "Sintomas e fator de risco exigem avaliação imediata, sem aguardar teste programado nem deixar de procurar diagnósticos alternativos.",
+    "reference": {
+      "title": "Canadian Paediatric Society — hipoglicemia em recém-nascidos de risco",
+      "url": "https://cps.ca/en/documents/position/newborns-at-risk-for-low-blood-glucose"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "hipoglicemia-neonatal-triagem-e-sintomas:f001",
+      "question": "Todo recém-nascido a termo sem fatores de risco precisa de triagem de rotina?",
+      "answer": "Não. A monitorização é direcionada por fatores de risco, sintomas e protocolo local."
+    },
+    {
+      "id": "hipoglicemia-neonatal-triagem-e-sintomas:f002",
+      "question": "Teste laboratorial confirmatório deve atrasar cuidado de recém-nascido sintomático?",
+      "answer": "Não. Confirmação e avaliação clínica ocorrem sem adiar o cuidado urgente indicado."
+    }
+  ],
+  "questions": [
+    {
+      "id": "hipoglicemia-neonatal-triagem-e-sintomas:q001",
+      "stem": "Um menino a termo, filho de mãe com diabetes, tem cinco horas de vida. Enquanto está na maternidade, passa a ter sucção fraca e menor responsividade. O teste de glicose à beira do leito está baixo, e uma amostra confirmatória ainda não foi processada. A equipe considera aguardar o resultado no berçário.\n\nQual estratégia é mais segura?",
+      "options": [
+        "Reconhecer risco e sintomas, avaliar e iniciar o cuidado indicado sem esperar confirmação",
+        "Aguardar exame definitivo antes de qualquer avaliação adicional",
+        "Desconsiderar a medida porque as primeiras horas sempre são benignas",
+        "Atribuir tudo à hipoglicemia e deixar de avaliar outras causas"
+      ],
+      "answer": 0,
+      "explanation": "A combinação de sintomas e glicose baixa demanda cuidado imediato conforme o protocolo, em paralelo à confirmação e investigação clínica do neonato.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Um menino a termo, filho de mãe com diabetes, tem cinco horas de vida. Enquanto está na maternidade, passa a ter sucção fraca e menor responsividade. O teste de glicose à beira do leito está baixo, e uma amostra confirmatória ainda não foi processada. A equipe considera aguardar o resultado no berçário.\n\nQual estratégia é mais segura?",
+        "options": [
+          "Reconhecer risco e sintomas, avaliar e iniciar o cuidado indicado sem esperar confirmação",
+          "Aguardar exame definitivo antes de qualquer avaliação adicional",
+          "Desconsiderar a medida porque as primeiras horas sempre são benignas",
+          "Atribuir tudo à hipoglicemia e deixar de avaliar outras causas"
+        ],
+        "answer": 0,
+        "why": [
+          "A combinação de sintomas e glicose baixa demanda cuidado imediato conforme o protocolo, em paralelo à confirmação e investigação clínica do neonato.",
+          "A confirmação pode ser importante pela variabilidade do teste rápido, mas não é motivo para atrasar a avaliação e intervenção numa criança sintomática.",
+          "Variação fisiológica nas primeiras horas não permite desconsiderar sintomas relevantes nem glicose baixa em um recém-nascido pertencente a grupo de risco.",
+          "Hipoglicemia pode coexistir com outros problemas neonatais. A avaliação deve considerar causas alternativas sem atrasar o cuidado do desarranjo glicêmico identificado."
+        ],
+        "key": "Separe triagem programada de avaliação imediata diante de sintomas.",
+        "ref": "Canadian Paediatric Society — hipoglicemia em recém-nascidos de risco",
+        "url": "https://cps.ca/en/documents/position/newborns-at-risk-for-low-blood-glucose",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese própria com leitura textual dirigida do acervo e confronto com referências oficiais. Nenhum enunciado ou imagem do acervo foi importado.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "Canadian Paediatric Society — hipoglicemia em recém-nascidos de risco",
+        "url": "https://cps.ca/en/documents/position/newborns-at-risk-for-low-blood-glucose",
+        "scope": "Seleção para triagem, limitações da glicemia à beira do leito e prioridade do recém-nascido sintomático."
+      },
+      {
+        "title": "Academy of Breastfeeding Medicine — protocolo de hipoglicemia neonatal",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/33835840/",
+        "scope": "Integração de avaliação da glicose, alimentação e manejo inicial em recém-nascidos a termo e prematuros tardios."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Mapa mental — Distúrbios Metabólicos do Neonato",
+        "url": "https://drive.google.com/file/d/1a5GZ8AehxTSc78tsWlG539EV1fk0KN8V/view",
+        "scope": "Leitura por OCR e conferência visual do quadro sobre hipoglicemia neonatal; critérios operacionais confrontados com as referências oficiais. Arquivo no grupo “6. Distúrbios Metabólicos do Neonato” da coleção “Pediatria - Extensivo”; não equivale à leitura integral da pasta.",
+        "driveFileId": "1a5GZ8AehxTSc78tsWlG539EV1fk0KN8V",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}

@@ -1,0 +1,147 @@
+{
+  "schemaVersion": 1,
+  "id": "afogamento-infantil-prevencao-na-puericultura",
+  "legacyIndex": null,
+  "area": "Medicina Preventiva e APS",
+  "specialty": "Segurança infantil",
+  "title": "Prevenção de afogamento na infância: orientação prática na puericultura",
+  "subtitle": "Supervisão próxima, barreiras físicas e colete como medidas complementares",
+  "summary": [
+    [
+      "Pergunte onde a criança tem acesso à água",
+      "Inclua piscina, banheira, baldes e visitas a casas sem barreiras. Uma medida útil precisa funcionar no cotidiano, inclusive quando a família está preparando a refeição ou supondo que outra pessoa vigia."
+    ],
+    [
+      "Combine supervisão próxima com barreira fora do momento de banho",
+      "Designe um adulto atento e sem distrações, ao alcance do braço para crianças pequenas ou que não nadam bem. Piscinas residenciais devem ser isoladas por barreira nos quatro lados, com portão que feche e trave sozinho. Esvazie recipientes após o uso e restrinja o acesso."
+    ],
+    [
+      "Colete e aulas não substituem supervisão",
+      "Use colete apropriado à atividade e ao tamanho, especialmente em embarcações e ambientes de risco. Boias de braço e brinquedos infláveis não equivalem a colete. Aprender a nadar ajuda como parte da prevenção em camadas, mas não transforma a criança em alguém que pode ficar sozinha perto da água."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Pergunte onde a criança tem acesso à água",
+      "html": "<p>Inclua piscina, banheira, baldes e visitas a casas sem barreiras. Uma medida útil precisa funcionar no cotidiano, inclusive quando a família está preparando a refeição ou supondo que outra pessoa vigia.</p>"
+    },
+    {
+      "title": "Combine supervisão próxima com barreira fora do momento de banho",
+      "html": "<p>Designe um adulto atento e sem distrações, ao alcance do braço para crianças pequenas ou que não nadam bem. Piscinas residenciais devem ser isoladas por barreira nos quatro lados, com portão que feche e trave sozinho. Esvazie recipientes após o uso e restrinja o acesso.</p>"
+    },
+    {
+      "title": "Colete e aulas não substituem supervisão",
+      "html": "<p>Use colete apropriado à atividade e ao tamanho, especialmente em embarcações e ambientes de risco. Boias de braço e brinquedos infláveis não equivalem a colete. Aprender a nadar ajuda como parte da prevenção em camadas, mas não transforma a criança em alguém que pode ficar sozinha perto da água.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "CDC — prevenção de afogamento",
+      "url": "https://www.cdc.gov/drowning/prevention/index.html"
+    },
+    {
+      "title": "American Academy of Pediatrics — política de prevenção de afogamento",
+      "url": "https://publications.aap.org/pediatrics/article/158/1/e2026077410/207630/Prevention-of-Drowning-Policy-Statement"
+    },
+    {
+      "title": "Mapa mental — Segurança em Pediatria",
+      "url": "https://drive.google.com/file/d/18mcXibjdCHFbUSPbOLWNwpB52T9H3sT6/view"
+    }
+  ],
+  "case": {
+    "title": "Criança pequena em festa com piscina",
+    "presentation": "Em uma reunião, a piscina tem acesso direto à área da festa. Vários adultos estão presentes, mas ninguém foi designado para vigiar.",
+    "question": "Qual medida reduz o risco naquele momento?",
+    "options": [
+      "Colocar boias de braço e deixar a criança brincar à vontade",
+      "Designar um adulto para supervisão próxima e impedir acesso desacompanhado",
+      "Considerar que a presença de muitas pessoas basta",
+      "Pedir que outra criança fique de olho"
+    ],
+    "answer": 1,
+    "explanation": "Vigilância com responsabilidade definida e barreira contra acesso desacompanhado complementam-se.",
+    "reference": {
+      "title": "CDC — prevenção de afogamento",
+      "url": "https://www.cdc.gov/drowning/prevention/index.html"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "afogamento-infantil-prevencao-na-puericultura:f001",
+      "question": "Boias de braço substituem colete apropriado?",
+      "answer": "Não. São brinquedos ou auxiliares, não substitutos de colete de segurança."
+    },
+    {
+      "id": "afogamento-infantil-prevencao-na-puericultura:f002",
+      "question": "Por que cercar a piscina nos quatro lados?",
+      "answer": "Para impedir acesso direto a partir da casa ou do quintal quando ninguém está vigiando."
+    }
+  ],
+  "questions": [
+    {
+      "id": "afogamento-infantil-prevencao-na-puericultura:q001",
+      "stem": "Na puericultura, responsáveis por uma criança de três anos relatam que ela iniciou aulas de natação. A área da piscina pode ser acessada diretamente pela porta da sala, e durante as visitas os adultos revezam a supervisão sem avisar uns aos outros. A família pergunta se as aulas já tornam a rotina suficiente.\n\nQual orientação é mais apropriada?",
+      "options": [
+        "Manter apenas as aulas, porque quem aprende a nadar dispensa vigilância",
+        "Combinar barreira independente e supervisão próxima, com um responsável explicitamente designado",
+        "Usar boias infláveis como substitutas de barreira e supervisão",
+        "Confiar que haverá sempre algum adulto observando, sem definir quem"
+      ],
+      "answer": 1,
+      "explanation": "Barreiras reduzem acesso quando ninguém espera uso da piscina, e supervisão designada reduz lapsos quando a criança está perto da água.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Na puericultura, responsáveis por uma criança de três anos relatam que ela iniciou aulas de natação. A área da piscina pode ser acessada diretamente pela porta da sala, e durante as visitas os adultos revezam a supervisão sem avisar uns aos outros. A família pergunta se as aulas já tornam a rotina suficiente.\n\nQual orientação é mais apropriada?",
+        "options": [
+          "Manter apenas as aulas, porque quem aprende a nadar dispensa vigilância",
+          "Combinar barreira independente e supervisão próxima, com um responsável explicitamente designado",
+          "Usar boias infláveis como substitutas de barreira e supervisão",
+          "Confiar que haverá sempre algum adulto observando, sem definir quem"
+        ],
+        "answer": 1,
+        "why": [
+          "Aulas de natação não eliminam o risco e não substituem vigilância próxima ou barreira contra o acesso da criança à água.",
+          "Barreiras reduzem acesso quando ninguém espera uso da piscina, e supervisão designada reduz lapsos quando a criança está perto da água.",
+          "Boias infláveis podem falhar ou se soltar e não devem ser usadas como substitutas de barreira física ou supervisão atenta.",
+          "Responsabilidade implícita favorece lapsos quando cada pessoa assume que outra está vigiando; combine uma troca clara e um adulto responsável."
+        ],
+        "key": "Evite depender de uma única medida de segurança perto da água.",
+        "ref": "CDC — prevenção de afogamento",
+        "url": "https://www.cdc.gov/drowning/prevention/index.html",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese própria com leitura textual dirigida do acervo e confronto com referências oficiais. Nenhum enunciado ou imagem do acervo foi importado.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "CDC — prevenção de afogamento",
+        "url": "https://www.cdc.gov/drowning/prevention/index.html",
+        "scope": "Supervisão, barreiras completas em piscinas, coletes apropriados e limites de medidas isoladas."
+      },
+      {
+        "title": "American Academy of Pediatrics — política de prevenção de afogamento",
+        "url": "https://publications.aap.org/pediatrics/article/158/1/e2026077410/207630/Prevention-of-Drowning-Policy-Statement",
+        "scope": "Prevenção em camadas, orientação por faixa etária e supervisão aquática."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Mapa mental — Segurança em Pediatria",
+        "url": "https://drive.google.com/file/d/18mcXibjdCHFbUSPbOLWNwpB52T9H3sT6/view",
+        "scope": "Leitura visual da página de segurança em casa, com foco em supervisão no banho, barreiras em piscina e recipientes que retêm água. Arquivo no grupo “39. Segurança em Pediatria” da coleção “Pediatria - Extensivo”; não equivale à leitura integral da pasta.",
+        "driveFileId": "18mcXibjdCHFbUSPbOLWNwpB52T9H3sT6",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}

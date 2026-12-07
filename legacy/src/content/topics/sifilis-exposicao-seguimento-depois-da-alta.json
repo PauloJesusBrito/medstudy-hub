@@ -1,0 +1,147 @@
+{
+  "schemaVersion": 1,
+  "id": "sifilis-exposicao-seguimento-depois-da-alta",
+  "legacyIndex": null,
+  "area": "Pediatria",
+  "specialty": "Puericultura e infectologia",
+  "title": "Criança exposta à sífilis: seguimento depois da alta",
+  "subtitle": "Teste não treponêmico seriado, trajetória dos títulos e busca ativa",
+  "summary": [
+    [
+      "Garanta transição ativa da maternidade para a atenção básica",
+      "Registre no plano de alta a classificação clínica, os títulos disponíveis, o tratamento materno e eventual tratamento da criança. Combine onde e quando será o retorno. A criança exposta pode estar sem sintomas e ainda assim precisar de acompanhamento clínico e laboratorial."
+    ],
+    [
+      "Compare resultados seriados do teste correto",
+      "Use teste não treponêmico quantitativo, preferindo o mesmo método para interpretar a trajetória. O PCDT prevê testes aos 1, 3, 6, 12 e 18 meses, com interrupção do seguimento laboratorial após dois não reagentes consecutivos, conforme o quadro para crianças expostas. Testes treponêmicos precoces podem refletir anticorpos maternos e não substituem essa série."
+    ],
+    [
+      "Identifique quando o plano precisa mudar",
+      "Na exposição sem infecção, espera-se queda dos títulos e negativação até seis meses. Persistência nessa idade ou elevação de duas diluições exige reavaliação do caso e investigação conforme o protocolo; não se deve aguardar completar todas as idades do calendário diante desses sinais. Resultados fora da trajetória esperada e faltas ao seguimento precisam de ação da equipe."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Garanta transição ativa da maternidade para a atenção básica",
+      "html": "<p>Registre no plano de alta a classificação clínica, os títulos disponíveis, o tratamento materno e eventual tratamento da criança. Combine onde e quando será o retorno. A criança exposta pode estar sem sintomas e ainda assim precisar de acompanhamento clínico e laboratorial.</p>"
+    },
+    {
+      "title": "Compare resultados seriados do teste correto",
+      "html": "<p>Use teste não treponêmico quantitativo, preferindo o mesmo método para interpretar a trajetória. O PCDT prevê testes aos 1, 3, 6, 12 e 18 meses, com interrupção do seguimento laboratorial após dois não reagentes consecutivos, conforme o quadro para crianças expostas. Testes treponêmicos precoces podem refletir anticorpos maternos e não substituem essa série.</p>"
+    },
+    {
+      "title": "Identifique quando o plano precisa mudar",
+      "html": "<p>Na exposição sem infecção, espera-se queda dos títulos e negativação até seis meses. Persistência nessa idade ou elevação de duas diluições exige reavaliação do caso e investigação conforme o protocolo; não se deve aguardar completar todas as idades do calendário diante desses sinais. Resultados fora da trajetória esperada e faltas ao seguimento precisam de ação da equipe.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "Ministério da Saúde — PCDT de prevenção da transmissão vertical",
+      "url": "https://bvsms.saude.gov.br/bvs/publicacoes/protocolo_clinico_hiv_sifilis_hepatites.pdf#page=176"
+    },
+    {
+      "title": "Ministério da Saúde — portal de apoio à decisão clínica sobre sífilis",
+      "url": "https://portal.aids.gov.br/sifilis"
+    },
+    {
+      "title": "Mapa mental — Sífilis na Gestação e Sífilis Congênita",
+      "url": "https://drive.google.com/file/d/1T1faHfKHSXuNMm-4ydgkpCWslXCN3qvO/view"
+    }
+  ],
+  "case": {
+    "title": "Título sobe em duas diluições após a alta",
+    "presentation": "Criança exposta, que estava bem no último retorno, passa de VDRL 1:2 para 1:8 com o mesmo método.",
+    "question": "Como interpretar?",
+    "options": [
+      "Aguardar automaticamente até 18 meses",
+      "Reconhecer elevação significativa e providenciar reavaliação diagnóstica",
+      "Encerrar acompanhamento porque não há sintomas",
+      "Trocar toda avaliação por um teste treponêmico isolado"
+    ],
+    "answer": 1,
+    "explanation": "A subida de duas diluições é um sinal de alerta para investigar sífilis congênita segundo o PCDT.",
+    "reference": {
+      "title": "Ministério da Saúde — PCDT de prevenção da transmissão vertical",
+      "url": "https://bvsms.saude.gov.br/bvs/publicacoes/protocolo_clinico_hiv_sifilis_hepatites.pdf#page=176"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "sifilis-exposicao-seguimento-depois-da-alta:f001",
+      "question": "Um teste não reagente isolado encerra o seguimento laboratorial?",
+      "answer": "No quadro de seguimento da criança exposta, o protocolo prevê dois testes não reagentes consecutivos."
+    },
+    {
+      "id": "sifilis-exposicao-seguimento-depois-da-alta:f002",
+      "question": "Uma elevação de 1:2 para 1:8 corresponde a quantas diluições?",
+      "answer": "Duas, passando por 1:4. Em seguimento, é uma elevação significativa que requer reavaliação."
+    }
+  ],
+  "questions": [
+    {
+      "id": "sifilis-exposicao-seguimento-depois-da-alta:q001",
+      "stem": "Uma criança de três meses está em acompanhamento na UBS após exposição à sífilis na gestação. Aos 30 dias, o VDRL foi 1:2. A amostra de três meses, analisada pelo mesmo método, resulta em 1:8. A criança está clinicamente bem e a família pergunta se basta retornar na próxima data prevista.\n\nQual é o passo mais apropriado?",
+      "options": [
+        "Manter apenas o calendário porque a criança está sem sintomas",
+        "Reavaliar prontamente e investigar pela elevação de duas diluições",
+        "Considerar queda adequada dos anticorpos maternos",
+        "Pedir teste treponêmico isolado e dar alta se o resultado for reagente"
+      ],
+      "answer": 1,
+      "explanation": "A mudança de 1:2 para 1:8 representa duas diluições e justifica reavaliar a criança e seguir o fluxo de investigação do protocolo.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Uma criança de três meses está em acompanhamento na UBS após exposição à sífilis na gestação. Aos 30 dias, o VDRL foi 1:2. A amostra de três meses, analisada pelo mesmo método, resulta em 1:8. A criança está clinicamente bem e a família pergunta se basta retornar na próxima data prevista.\n\nQual é o passo mais apropriado?",
+        "options": [
+          "Manter apenas o calendário porque a criança está sem sintomas",
+          "Reavaliar prontamente e investigar pela elevação de duas diluições",
+          "Considerar queda adequada dos anticorpos maternos",
+          "Pedir teste treponêmico isolado e dar alta se o resultado for reagente"
+        ],
+        "answer": 1,
+        "why": [
+          "A ausência de sintomas não torna a subida de título esperada e o calendário de rotina deve mudar diante de um sinal de alerta.",
+          "A mudança de 1:2 para 1:8 representa duas diluições e justifica reavaliar a criança e seguir o fluxo de investigação do protocolo.",
+          "A passagem passiva tende a gerar queda dos títulos e posterior negativação; uma elevação desse tamanho segue a direção contrária ao esperado.",
+          "Testes treponêmicos precoces podem refletir anticorpos maternos e não devem substituir interpretação da trajetória nem justificar alta diante de um sinal de alerta."
+        ],
+        "key": "Compare a evolução dos títulos para agir antes do próximo retorno programado.",
+        "ref": "Ministério da Saúde — PCDT de prevenção da transmissão vertical",
+        "url": "https://bvsms.saude.gov.br/bvs/publicacoes/protocolo_clinico_hiv_sifilis_hepatites.pdf#page=176",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese própria com leitura textual dirigida do acervo e confronto com referências oficiais. Nenhum enunciado ou imagem do acervo foi importado.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "Ministério da Saúde — PCDT de prevenção da transmissão vertical",
+        "url": "https://bvsms.saude.gov.br/bvs/publicacoes/protocolo_clinico_hiv_sifilis_hepatites.pdf#page=176",
+        "scope": "Quadro de testes na criança exposta, periodicidade do seguimento e persistência ou elevação de títulos."
+      },
+      {
+        "title": "Ministério da Saúde — portal de apoio à decisão clínica sobre sífilis",
+        "url": "https://portal.aids.gov.br/sifilis",
+        "scope": "Sequência de avaliações e critérios para concluir o seguimento laboratorial."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Mapa mental — Sífilis na Gestação e Sífilis Congênita",
+        "url": "https://drive.google.com/file/d/1T1faHfKHSXuNMm-4ydgkpCWslXCN3qvO/view",
+        "scope": "Leitura dirigida do bloco visual de seguimento da criança, sem adotar automaticamente o limite temporal do material. Condutas seguiram o protocolo federal. Arquivo no grupo “22. Sífilis Congênita” da coleção “Pediatria - Extensivo”; não equivale à leitura integral da pasta.",
+        "driveFileId": "1T1faHfKHSXuNMm-4ydgkpCWslXCN3qvO",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}

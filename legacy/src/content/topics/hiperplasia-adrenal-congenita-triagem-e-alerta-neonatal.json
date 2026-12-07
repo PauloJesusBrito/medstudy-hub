@@ -1,0 +1,147 @@
+{
+  "schemaVersion": 1,
+  "id": "hiperplasia-adrenal-congenita-triagem-e-alerta-neonatal",
+  "legacyIndex": null,
+  "area": "Pediatria",
+  "specialty": "Endocrinologia pediátrica",
+  "title": "Hiperplasia adrenal congênita: o resultado da triagem e o alerta neonatal",
+  "subtitle": "Como distinguir teste alterado, confirmação diagnóstica e possível crise perdedora de sal",
+  "summary": [
+    [
+      "Triagem positiva é suspeita, não diagnóstico definitivo",
+      "O teste do pezinho avalia 17-hidroxiprogesterona (17-OHP). A interpretação depende do protocolo de triagem, que considera características do recém-nascido e condições da coleta. Prematuridade e estresse podem influenciar resultados; quando há alteração, siga o fluxo de confirmação e avaliação indicado."
+    ],
+    [
+      "Reconheça sinais de possível perda de sal",
+      "Em recém-nascido ou lactente jovem, vômitos, perda ponderal, alimentação ruim e desidratação podem ser sinais de crise, principalmente com hiponatremia, hiperpotassemia ou hipoglicemia. Genitália externa sem alteração evidente não exclui a forma clássica."
+    ],
+    [
+      "Não espere o resultado se a criança está sintomática",
+      "Se há instabilidade ou suspeita de crise adrenal, a avaliação é de urgência, em paralelo ao diagnóstico diferencial de infecção e outras causas neonatais. Para criança assintomática com triagem alterada, comunique a família e coordene a confirmação pelo serviço de referência de acordo com o protocolo."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Triagem positiva é suspeita, não diagnóstico definitivo",
+      "html": "<p>O teste do pezinho avalia 17-hidroxiprogesterona (17-OHP). A interpretação depende do protocolo de triagem, que considera características do recém-nascido e condições da coleta. Prematuridade e estresse podem influenciar resultados; quando há alteração, siga o fluxo de confirmação e avaliação indicado.</p>"
+    },
+    {
+      "title": "Reconheça sinais de possível perda de sal",
+      "html": "<p>Em recém-nascido ou lactente jovem, vômitos, perda ponderal, alimentação ruim e desidratação podem ser sinais de crise, principalmente com hiponatremia, hiperpotassemia ou hipoglicemia. Genitália externa sem alteração evidente não exclui a forma clássica.</p>"
+    },
+    {
+      "title": "Não espere o resultado se a criança está sintomática",
+      "html": "<p>Se há instabilidade ou suspeita de crise adrenal, a avaliação é de urgência, em paralelo ao diagnóstico diferencial de infecção e outras causas neonatais. Para criança assintomática com triagem alterada, comunique a família e coordene a confirmação pelo serviço de referência de acordo com o protocolo.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "Ministério da Saúde — protocolo de hiperplasia adrenal congênita",
+      "url": "https://www.gov.br/saude/pt-br/assuntos/pcdt/h/hiperplasia-adrenal-congenita/view"
+    },
+    {
+      "title": "Ministério da Saúde — triagem neonatal de hiperplasia adrenal congênita",
+      "url": "https://www.gov.br/saude/pt-br/composicao/saes/triagem-neonatal/arquivos/publicacoes/triagem_neonatal_hiperplasia_adrenal_congenita.pdf"
+    },
+    {
+      "title": "Mapa mental — Hiperplasia Adrenal Congênita",
+      "url": "https://drive.google.com/file/d/1iuXMot-Clhqnv8vehqd5ajGX5O1q17oq/view"
+    }
+  ],
+  "case": {
+    "title": "Lactente com vômitos antes do retorno da triagem",
+    "presentation": "Lactente de 13 dias apresenta vômitos, perda de peso, desidratação e sódio baixo com potássio elevado. O teste do pezinho ainda não foi liberado.",
+    "question": "O que determina a urgência?",
+    "options": [
+      "Resultado confirmado da triagem",
+      "A combinação de sinais clínicos e alterações laboratoriais, que já exige avaliação",
+      "Presença obrigatória de alteração genital",
+      "Somente a ocorrência de febre"
+    ],
+    "answer": 1,
+    "explanation": "Possível crise perdedora de sal é uma urgência clínica e não deve aguardar o resultado do teste de triagem.",
+    "reference": {
+      "title": "Ministério da Saúde — protocolo de hiperplasia adrenal congênita",
+      "url": "https://www.gov.br/saude/pt-br/assuntos/pcdt/h/hiperplasia-adrenal-congenita/view"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "hiperplasia-adrenal-congenita-triagem-e-alerta-neonatal:f001",
+      "question": "Aumento de 17-OHP no teste do pezinho estabelece diagnóstico por si só?",
+      "answer": "Não. O resultado indica seguir o fluxo de investigação e confirmação."
+    },
+    {
+      "id": "hiperplasia-adrenal-congenita-triagem-e-alerta-neonatal:f002",
+      "question": "A aparência da genitália exclui a forma clássica com perda de sal?",
+      "answer": "Não. A forma perdedora de sal pode ocorrer sem alteração genital evidente."
+    }
+  ],
+  "questions": [
+    {
+      "id": "hiperplasia-adrenal-congenita-triagem-e-alerta-neonatal:q001",
+      "stem": "Um recém-nascido de 12 dias apresenta vômitos persistentes, recusa alimentar e perda de peso após ter saído bem da maternidade. Na avaliação, está desidratado e tem hiponatremia e potássio elevado em amostra sem hemólise. O teste do pezinho foi coletado, mas o resultado ainda não chegou.\n\nQual é a melhor conduta inicial quanto à suspeita de hiperplasia adrenal congênita?",
+      "options": [
+        "Esperar o resultado do teste em casa, porque a triagem já foi coletada",
+        "Reconhecer possível crise perdedora de sal e acionar avaliação imediata, sem esperar confirmação",
+        "Descartar a suspeita se não houver alteração visível da genitália",
+        "Repetir o teste do pezinho antes de examinar e monitorar a criança"
+      ],
+      "answer": 1,
+      "explanation": "A idade, a perda de volume e as alterações de sódio e potássio sustentam a suspeita; a avaliação inclui estabilidade e diagnósticos alternativos.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Um recém-nascido de 12 dias apresenta vômitos persistentes, recusa alimentar e perda de peso após ter saído bem da maternidade. Na avaliação, está desidratado e tem hiponatremia e potássio elevado em amostra sem hemólise. O teste do pezinho foi coletado, mas o resultado ainda não chegou.\n\nQual é a melhor conduta inicial quanto à suspeita de hiperplasia adrenal congênita?",
+        "options": [
+          "Esperar o resultado do teste em casa, porque a triagem já foi coletada",
+          "Reconhecer possível crise perdedora de sal e acionar avaliação imediata, sem esperar confirmação",
+          "Descartar a suspeita se não houver alteração visível da genitália",
+          "Repetir o teste do pezinho antes de examinar e monitorar a criança"
+        ],
+        "answer": 1,
+        "why": [
+          "A coleta prévia não protege contra deterioração e não deve postergar a avaliação de uma criança com sinais clínicos e laboratoriais preocupantes.",
+          "A idade, a perda de volume e as alterações de sódio e potássio sustentam a suspeita; a avaliação inclui estabilidade e diagnósticos alternativos.",
+          "A ausência de alteração genital visível não exclui a forma perdedora de sal quando a evolução e os exames levantam essa possibilidade.",
+          "A confirmação é importante, mas o quadro sintomático exige avaliação e monitorização de urgência que não dependem de esperar outra coleta de triagem."
+        ],
+        "key": "Em criança sintomática, o quadro clínico define a urgência e a triagem não deve atrasar o cuidado.",
+        "ref": "Ministério da Saúde — protocolo de hiperplasia adrenal congênita",
+        "url": "https://www.gov.br/saude/pt-br/assuntos/pcdt/h/hiperplasia-adrenal-congenita/view",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese própria com leitura textual dirigida do acervo e confronto com referências oficiais. Nenhum enunciado ou imagem do acervo foi importado.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "Ministério da Saúde — protocolo de hiperplasia adrenal congênita",
+        "url": "https://www.gov.br/saude/pt-br/assuntos/pcdt/h/hiperplasia-adrenal-congenita/view",
+        "scope": "Formas clínicas, diagnóstico e cuidado conforme o contexto brasileiro."
+      },
+      {
+        "title": "Ministério da Saúde — triagem neonatal de hiperplasia adrenal congênita",
+        "url": "https://www.gov.br/saude/pt-br/composicao/saes/triagem-neonatal/arquivos/publicacoes/triagem_neonatal_hiperplasia_adrenal_congenita.pdf",
+        "scope": "Fluxo de triagem, fatores que afetam a 17-OHP, seguimento e reconhecimento da criança sintomática."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Mapa mental — Hiperplasia Adrenal Congênita",
+        "url": "https://drive.google.com/file/d/1iuXMot-Clhqnv8vehqd5ajGX5O1q17oq/view",
+        "scope": "Leitura dirigida por OCR e conferência visual das duas páginas originais, especificamente os blocos de 21-hidroxilase, 17-OHP e perda de sal. Imagem, doses e enunciados não foram reproduzidos; recomendações operacionais vêm do Ministério da Saúde. Arquivo no grupo “10. Hiperplasia Adrenal Congênita” da coleção “Pediatria - Extensivo”; não equivale à leitura integral da pasta.",
+        "driveFileId": "1iuXMot-Clhqnv8vehqd5ajGX5O1q17oq",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}

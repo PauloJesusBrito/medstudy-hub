@@ -1,0 +1,138 @@
+{
+  "schemaVersion": 1,
+  "id": "proctocolite-alergica-lactente-avaliacao",
+  "legacyIndex": null,
+  "area": "Pediatria",
+  "specialty": "Gastroenterologia pediátrica",
+  "title": "Proctocolite alérgica do lactente: como evitar restrição desnecessária",
+  "subtitle": "Sangue nas fezes, avaliação de gravidade e confirmação planejada",
+  "summary": [
+    [
+      "Sangue nas fezes não significa automaticamente alergia",
+      "Um lactente em bom estado geral com pequenas estrias de sangue e muco pode ter proctocolite induzida por proteínas alimentares, mas fissura anal, infecção e causas conforme idade e exame entram no diferencial. Sangramento importante, febre, distensão relevante, vômitos biliosos ou deterioração exigem avaliação prioritária."
+    ],
+    [
+      "Examine e documente antes de restringir",
+      "Avalie a história das fezes, alimentação, crescimento e exame físico; poucas estrias isoladas não confirmam alergia ao leite. Testes de IgE não confirmam o mecanismo não mediado por IgE. Apoie o aleitamento e evite múltiplas exclusões prolongadas sem uma pergunta diagnóstica clara."
+    ],
+    [
+      "Quando indicada, faça um teste reversível e com plano de confirmação",
+      "Uma breve eliminação diagnóstica orientada pode ser considerada em quadro compatível, com reintrodução planejada para verificar se a relação é reprodutível. O local e o modo dependem do risco e do padrão da reação; história de reação imediata grave requer orientação especializada, não teste por conta própria."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Sangue nas fezes não significa automaticamente alergia",
+      "html": "<p>Um lactente em bom estado geral com pequenas estrias de sangue e muco pode ter proctocolite induzida por proteínas alimentares, mas fissura anal, infecção e causas conforme idade e exame entram no diferencial. Sangramento importante, febre, distensão relevante, vômitos biliosos ou deterioração exigem avaliação prioritária.</p>"
+    },
+    {
+      "title": "Examine e documente antes de restringir",
+      "html": "<p>Avalie a história das fezes, alimentação, crescimento e exame físico; poucas estrias isoladas não confirmam alergia ao leite. Testes de IgE não confirmam o mecanismo não mediado por IgE. Apoie o aleitamento e evite múltiplas exclusões prolongadas sem uma pergunta diagnóstica clara.</p>"
+    },
+    {
+      "title": "Quando indicada, faça um teste reversível e com plano de confirmação",
+      "html": "<p>Uma breve eliminação diagnóstica orientada pode ser considerada em quadro compatível, com reintrodução planejada para verificar se a relação é reprodutível. O local e o modo dependem do risco e do padrão da reação; história de reação imediata grave requer orientação especializada, não teste por conta própria.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "ESPGHAN — posição sobre alergia ao leite de vaca em crianças",
+      "url": "https://doi.org/10.1097/MPG.0000000000003897"
+    },
+    {
+      "title": "Mapa mental — Alergia alimentar",
+      "url": "https://drive.google.com/file/d/1gAxbwSYH23-hzZC1Vcg5bFqK0HCizAh_/view"
+    }
+  ],
+  "case": {
+    "title": "Estrias recorrentes em bebê que cresce bem",
+    "presentation": "Lactente de dois meses em aleitamento apresenta pequenas estrias de sangue recorrentes, sem febre e com bom ganho de peso.",
+    "question": "Qual abordagem evita diagnóstico precipitado?",
+    "options": [
+      "Examinar e avaliar diferenciais, com eliminação e reintrodução orientadas se indicadas",
+      "Retirar vários alimentos indefinidamente sem avaliação",
+      "Confirmar alergia por um teste cutâneo isolado",
+      "Suspender amamentação de rotina"
+    ],
+    "answer": 0,
+    "explanation": "A conduta organiza a avaliação clínica e, se for usado teste dietético, planeja verificar a relação antes de manter restrições.",
+    "reference": {
+      "title": "ESPGHAN — posição sobre alergia ao leite de vaca em crianças",
+      "url": "https://doi.org/10.1097/MPG.0000000000003897"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "proctocolite-alergica-lactente-avaliacao:f001",
+      "question": "Uma estria de sangue isolada confirma alergia à proteína do leite de vaca?",
+      "answer": "Não. É um achado inespecífico e deve ser interpretado com o exame e a evolução."
+    },
+    {
+      "id": "proctocolite-alergica-lactente-avaliacao:f002",
+      "question": "Por que planejar reintrodução após uma eliminação diagnóstica?",
+      "answer": "Melhora isolada pode ocorrer por outros motivos; a reintrodução orientada ajuda a verificar se a relação é reprodutível."
+    }
+  ],
+  "questions": [
+    {
+      "id": "proctocolite-alergica-lactente-avaliacao:q001",
+      "stem": "Um lactente de dois meses, em aleitamento materno exclusivo, apresenta pequenas estrias de sangue e muco nas fezes em alguns dias. Mantém bom ganho ponderal e não tem febre, distensão ou vômitos. A família quer que a pessoa que amamenta exclua leite, soja, trigo e ovos indefinidamente sem avaliação.\n\nQual orientação é mais adequada?",
+      "options": [
+        "Aprovar todas as exclusões porque o sangue confirma várias alergias",
+        "Avaliar o lactente e causas alternativas; se couber eliminação diagnóstica dirigida, orientar reintrodução planejada",
+        "Solicitar IgE específica isoladamente como confirmação",
+        "Afastar toda investigação se o peso estiver normal"
+      ],
+      "answer": 1,
+      "explanation": "Exame e contexto orientam a suspeita. Se uma eliminação for indicada, faça-a de forma dirigida, temporária e com plano de confirmação.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Um lactente de dois meses, em aleitamento materno exclusivo, apresenta pequenas estrias de sangue e muco nas fezes em alguns dias. Mantém bom ganho ponderal e não tem febre, distensão ou vômitos. A família quer que a pessoa que amamenta exclua leite, soja, trigo e ovos indefinidamente sem avaliação.\n\nQual orientação é mais adequada?",
+        "options": [
+          "Aprovar todas as exclusões porque o sangue confirma várias alergias",
+          "Avaliar o lactente e causas alternativas; se couber eliminação diagnóstica dirigida, orientar reintrodução planejada",
+          "Solicitar IgE específica isoladamente como confirmação",
+          "Afastar toda investigação se o peso estiver normal"
+        ],
+        "answer": 1,
+        "why": [
+          "Sangue nas fezes não identifica o mecanismo nem os alimentos envolvidos e várias exclusões desnecessárias podem comprometer a alimentação da família.",
+          "Exame e contexto orientam a suspeita. Se uma eliminação for indicada, faça-a de forma dirigida, temporária e com plano de confirmação.",
+          "Exames de IgE não confirmam proctocolite não mediada por IgE, e interpretar sensibilização isolada pode levar a restrições desnecessárias adicionais.",
+          "Ganho de peso preservado tranquiliza quanto à gravidade no momento, mas não dispensa avaliar sangramento recorrente nem orientar retorno se houver piora."
+        ],
+        "key": "Melhora sem confirmação não é motivo para manter uma dieta de exclusão indefinida.",
+        "ref": "ESPGHAN — posição sobre alergia ao leite de vaca em crianças",
+        "url": "https://doi.org/10.1097/MPG.0000000000003897",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese própria com leitura textual dirigida do acervo e confronto com referências oficiais. Nenhum enunciado ou imagem do acervo foi importado.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "ESPGHAN — posição sobre alergia ao leite de vaca em crianças",
+        "url": "https://doi.org/10.1097/MPG.0000000000003897",
+        "scope": "Risco de sobrediagnóstico, eliminação diagnóstica breve quando indicada e reintrodução planejada."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Mapa mental — Alergia alimentar",
+        "url": "https://drive.google.com/file/d/1gAxbwSYH23-hzZC1Vcg5bFqK0HCizAh_/view",
+        "scope": "Leitura dirigida por OCR e conferência visual do trecho de manifestações gastrointestinais não mediadas por IgE e proctocolite. Síntese e critérios clínicos próprios conforme o consenso. Arquivo no grupo “4. Alergia Alimentar” da coleção “Pediatria - Extensivo”; não equivale à leitura integral da pasta.",
+        "driveFileId": "1gAxbwSYH23-hzZC1Vcg5bFqK0HCizAh_",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}
