@@ -1,0 +1,226 @@
+[
+  {
+    "exam": "hcpa",
+    "year": 2022,
+    "label": "HCPA 2022 · acesso direto regular",
+    "scope": "Questões 1 a 5 da abertura de um caderno médico. Classificação por assunto principal; não representa a prova toda.",
+    "source": "https://fundmed.org.br/website/wp-content/uploads/2024/04/2022-HCPA-Residencia-Medica-Acesso-Direto.pdf",
+    "groups": [
+      [
+        "Triagem neonatal",
+        [
+          1
+        ]
+      ],
+      [
+        "Desconforto respiratório neonatal",
+        [
+          2
+        ]
+      ],
+      [
+        "Cardiologia neonatal",
+        [
+          3
+        ]
+      ],
+      [
+        "Icterícia neonatal",
+        [
+          4
+        ]
+      ],
+      [
+        "Sepse neonatal precoce",
+        [
+          5
+        ]
+      ]
+    ]
+  },
+  {
+    "exam": "hcpa",
+    "year": 2023,
+    "label": "HCPA 2023 · acesso direto regular",
+    "scope": "Questões 1 a 5 da abertura de um caderno médico. Classificação por assunto principal; não representa a prova toda.",
+    "source": "https://fundmed.org.br/website/wp-content/uploads/2024/04/2023-HCPA-Residencia-Medica-Acesso-Direto.pdf",
+    "groups": [
+      [
+        "Cuidados ao nascer e reanimação",
+        [
+          1
+        ]
+      ],
+      [
+        "Hematologia neonatal",
+        [
+          2
+        ]
+      ],
+      [
+        "Infecções congênitas e transmissão vertical",
+        [
+          3
+        ]
+      ],
+      [
+        "Genética clínica",
+        [
+          4
+        ]
+      ],
+      [
+        "Complicações neonatais do diabetes materno",
+        [
+          5
+        ]
+      ]
+    ]
+  },
+  {
+    "exam": "hcpa",
+    "year": 2024,
+    "label": "HCPA 2024 · acesso direto regular",
+    "scope": "Questões 1 a 5 da abertura de um caderno médico. Classificação por assunto principal; não representa a prova toda.",
+    "source": "https://fundmed.org.br/website/wp-content/uploads/2024/04/2024-HCPA-Residencia-Medica-Acesso-Direto.pdf",
+    "groups": [
+      [
+        "Cuidados ao nascer e reanimação",
+        [
+          1
+        ]
+      ],
+      [
+        "Infecções congênitas e transmissão vertical",
+        [
+          2,
+          3
+        ]
+      ],
+      [
+        "Aleitamento e anquiloglossia",
+        [
+          4
+        ]
+      ],
+      [
+        "Imunização pediátrica",
+        [
+          5
+        ]
+      ]
+    ]
+  },
+  {
+    "exam": "hcpa",
+    "year": 2025,
+    "label": "HCPA 2025 · acesso direto regular",
+    "scope": "Questões 1 a 5 da abertura de um caderno médico. Classificação por assunto principal; não representa a prova toda.",
+    "source": "https://fundmed.org.br/website/wp-content/uploads/2025/04/HCPA-PROCESSO-SELETIVO-PUBLICO-PARA-RESIDENCIAS-MEDICAS-2025-ACESSO-DIRETO-E-PROVA-DE-AUTOAVALIACAO-1o-EDITAL.pdf",
+    "groups": [
+      [
+        "Triagem neonatal",
+        [
+          1
+        ]
+      ],
+      [
+        "Cuidados ao nascer e reanimação",
+        [
+          2
+        ]
+      ],
+      [
+        "Infecções congênitas e transmissão vertical",
+        [
+          3,
+          4
+        ]
+      ],
+      [
+        "Genética clínica",
+        [
+          5
+        ]
+      ]
+    ]
+  },
+  {
+    "exam": "hcpa",
+    "year": 2026,
+    "label": "HCPA 2026 · acesso direto regular",
+    "scope": "Questões 1 a 5 da abertura de um caderno médico. Classificação por assunto principal; não representa a prova toda.",
+    "source": "https://fundmed.org.br/website/wp-content/uploads/2026/11/HCPA-ACESSO-DIRETO-2026.pdf",
+    "groups": [
+      [
+        "Cardiologia neonatal",
+        [
+          1
+        ]
+      ],
+      [
+        "Triagem neonatal",
+        [
+          2
+        ]
+      ],
+      [
+        "Infecções congênitas e transmissão vertical",
+        [
+          3
+        ]
+      ],
+      [
+        "Infecções respiratórias pediátricas",
+        [
+          4
+        ]
+      ],
+      [
+        "Oftalmologia pediátrica",
+        [
+          5
+        ]
+      ]
+    ]
+  },
+  {
+    "exam": "hcpa",
+    "year": 2027,
+    "label": "HCPA 2027 · acesso direto regular",
+    "scope": "Questões 1 a 5 da abertura de um caderno médico. Classificação por assunto principal; não representa a prova toda.",
+    "source": "https://fundmed.org.br/website/wp-content/uploads/2026/08/HCPA-MEDICA-ACESSO-DIRETO.pdf",
+    "groups": [
+      [
+        "Cardiologia neonatal",
+        [
+          1
+        ]
+      ],
+      [
+        "Triagem neonatal",
+        [
+          2
+        ]
+      ],
+      [
+        "Dermatologia pediátrica",
+        [
+          3
+        ]
+      ],
+      [
+        "Síndromes exantemáticas",
+        [
+          4
+        ]
+      ],
+      [
+        "Proteção da criança",
+        [
+          5
+        ]
+      ]
+    ]
+  }
+]
