@@ -2,11 +2,8 @@ import { amrigsAnnex, amrigsParticipants, ampCoremes, ampParticipants, susSp2024
 import { compareAmpSurgery, compareSusSpClinical, compareSusPeClinical, compareUepaOpening, residencySamples, historicalNotes } from '@/lib/residency-analysis';
 import { residencyArchive, archiveLabels } from '@/lib/residency-archive';
 import { normalize } from '@/lib/areas';
-import { exams, examsFor, isModeled, regions, residencyPool } from '@/lib/residency';
-import { practiceQuestions } from '@/lib/content';
-import { Practice } from '@/components/practice';
-import { ResidencyMock } from '@/components/residency-mock';
-import { ReviewBank } from '@/components/review-bank';
+import { exams, examsFor, regions } from '@/lib/residency';
+import { publicResidencyTraining } from '@/lib/residency-training-content';
 
 export const metadata = { title: 'Residência Médica' };
 type Params = Promise<{ uf?: string|string[]; selecao?: string|string[]; modo?: string|string[]; tipo?: string|string[]; banca?: string|string[]; busca?: string|string[]; ano?: string|string[] }>;
@@ -21,18 +18,17 @@ export default async function ResidencyPage({searchParams}:{searchParams:Params}
   const filtered = examsFor(uf,type,board).filter(e=> normalize([e.name,e.group,e.board,...(e.id==='amrigs' ? amrigsParticipants.filter(([u])=>!uf||uf===u).map(([,i])=>i) : e.id==='amp' ? ampParticipants : e.id==='sus-sp' && (!year||year==='2024') ? susSp2024Participants : [])].join(" ")).includes(normalize(term)) && (!year || residencyArchive.some(r=>r.exam===e.id && String(r.year)===year)));
   const selected = filtered.find(e=>e.id===queryValue(q.selecao));
   const archives = residencyArchive.filter(r=>filtered.some(e=>e.id===r.exam) && (!selected||selected.id===r.exam) && (!year||String(r.year)===year));
-  const mode = queryValue(q.modo);
+  const trainingBoards=new Set(publicResidencyTraining().flatMap(q=>q.origins.map(o=>o.exam)));
   const susspComparison = selected?.id==='sus-sp' && !year ? compareSusSpClinical() : null;
   const suspeComparison = selected?.id==='sus-pe' && !year ? compareSusPeClinical() : null;
   const uepaComparison = selected?.id==='uepa' && !year ? compareUepaOpening() : null;
   const ampComparison = selected?.id==='amp' && !year ? compareAmpSurgery() : null;
   const state = {...(uf?{uf}:{}), ...(type?{tipo:type}:{}), ...(board?{banca:board}:{}),...(term?{busca:term}:{}),...(year?{ano:year}:{})};
   const path = (params: Record<string,string>) => '/residencia?' + new URLSearchParams({...state,...params});
-  const all = (selected && isModeled(selected)) ? residencyPool(practiceQuestions(),selected.model) : [];
   return <>
     <h1>Residência Médica</h1>
-    <p><a className="button secondary" href="/residencia/desempenho">Ver meu desempenho</a></p>
-    <p className="lede">Encontre uma seleção por estado ou organizadora. Consulte o modelo oficial da edição e treine com questões autorais do MedStudy Hub.</p>
+    <p><a className="button" href="/residencia/treino">Treinar com questões inéditas</a>{' '}<a className="button secondary" href="/residencia/desempenho">Ver meu desempenho</a></p>
+    <p className="lede">Encontre uma seleção por estado ou organizadora. Consulte os cadernos oficiais ou abra o banco novo, exclusivo de Residência Médica.</p>
     <form action="/residencia" className="bank-filters">
       <label>Estado<select name="uf" defaultValue={uf}><option value="">Todos</option><option value="BR">Âmbito nacional</option>{regions.map(([id,name])=><option key={id} value={id}>{name} ({id})</option>)}</select></label>
       <label>Organizadora<select name="banca" defaultValue={board}><option value="">Todas</option>{boards.map(b=><option key={b} value={b}>{b}</option>)}</select></label>
@@ -46,7 +42,7 @@ export default async function ResidencyPage({searchParams}:{searchParams:Params}
     {!!filtered.length && <ul className="area-grid">{filtered.map(e=><li key={e.id} className="area-card">
       <small>{e.id==='amrigs' ? (uf ? stateName(uf) : 'Multiestadual') : stateName(e.uf)} · Edição {e.edition}</small>
       <h2><a href={path({selecao:e.id})+'#modelo'} aria-current={selected?.id===e.id?'page':undefined}>{e.name}</a></h2>
-      <p>{e.group} · {e.board}</p><span>{e.model ? 'Treino disponível' : (e.id==='amrigs'||e.id==='amp'||e.id==='uepa'||e.id==='sus-pe'||e.id==='sus-sp') ? 'Caderno e correção oficial' : 'Consulta ao edital'}</span>
+      <p>{e.group} · {e.board}</p><span>{trainingBoards.has(e.id) ? 'Questões inéditas disponíveis' : (e.id==='amrigs'||e.id==='amp'||e.id==='uepa'||e.id==='sus-pe'||e.id==='sus-sp') ? 'Caderno e correção oficial' : 'Consulta ao edital'}</span>
     </li>)}</ul>}
     <details className="area-section" open={!!selected || !!year}>
       <summary><strong>Editais, provas e gabaritos oficiais ({archives.length} registros)</strong></summary>
@@ -110,17 +106,8 @@ export default async function ResidencyPage({searchParams}:{searchParams:Params}
           <a href={a.source} target="_blank" rel="noopener noreferrer">Conferir o caderno usado na análise</a>
         </section>;
       })}
-      {!!all.length && <>
-        <p><strong>{all.length} questões autorais elegíveis neste recorte.</strong> As questões podem aparecer em mais de um perfil, sem duplicar seu histórico. As provas oficiais não foram copiadas.</p>
-        <nav aria-label="Modo de estudo" className="pagination">
-          <a href={path({selecao:selected.id})+'#modelo'} aria-current={!mode?'page':undefined}>Treino comentado</a>
-          <a href={path({selecao:selected.id,modo:'revisar'})+'#modelo'} aria-current={mode==='revisar'?'page':undefined}>Revisar erros e dúvidas</a>
-          <a href={path({selecao:selected.id,modo:'simulado'})+'#modelo'} aria-current={mode==='simulado'?'page':undefined}>Simulado cronometrado</a>
-        </nav>
-        {mode==='revisar' ? <ReviewBank questions={all} /> : mode==='simulado'
-          ? <ResidencyMock key={selected.id} questions={all} balanced={selected.model==='palmas'} perQuestion={selected.seconds} />
-          : <Practice key={selected.id} questions={all} allowSize />}
-      </>}
+      {trainingBoards.has(selected.id) ? <p><a className="button secondary" href={'/residencia/treino?selecao='+selected.id}>Treinar questões inéditas sobre temas desta seleção</a></p>
+       : <p>Este processo ainda não tem questões inéditas verificadas no banco de Residência. <a href="/residencia/treino">Ver as que já estão disponíveis</a>.</p>}
     </section>}
   </>;
 }

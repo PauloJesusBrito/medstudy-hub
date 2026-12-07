@@ -1,10 +1,10 @@
-import { ResidencyPerformance } from '@/components/residency-performance';
-import {practiceQuestions} from '@/lib/content';
+import {ResidencyTrainingDashboard} from '@/components/residency-training-dashboard';
+import {publicResidencyTraining} from '@/lib/residency-training-content';
 export const metadata={title:'Desempenho para Residência'};
 export default function Performance(){
-  return <><a href="/residencia" className="back-link">Residência Médica</a><h1>Desempenho para Residência</h1>
-    <p className="lede">Veja onde errou, onde melhorou e quais áreas merecem o próximo bloco.</p>
-    <p><a className="button secondary" href="/residencia/oficial/desempenho">Ver desempenho nas provas oficiais</a></p>
-    <ResidencyPerformance questions={practiceQuestions().map(({id,area,topic,chapter})=>({id,area,topic,chapter}))} />
-  </>;
+ return <><p><a href="/residencia">Voltar a Residência Médica</a></p><h1>Desempenho das questões inéditas</h1>
+  <p className="lede">Só entram as tentativas do novo treino de Residência neste navegador. Não são misturadas com o banco geral ou com as provas oficiais.</p>
+  <p><a href="/residencia/oficial/desempenho">Desempenho das provas oficiais</a> · <a href="/residencia/desempenho/anterior">Histórico do treino anterior</a></p>
+  <ResidencyTrainingDashboard questions={publicResidencyTraining().map(({id,area,theme})=>({id,area,theme}))} />
+ </>;
 }

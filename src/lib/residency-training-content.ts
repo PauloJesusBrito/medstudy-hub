@@ -1,0 +1,16 @@
+import raw from './official-data/residency-original-v1.json';
+import type { ResidencyEvidence, ResidencyGrade, ResidencyPrompt } from './residency-training';
+type Verified=ResidencyPrompt&{answer:number;explanations:string[];evidence:ResidencyEvidence};
+const content:readonly Verified[]=raw;
+const index=new Map(content.map(q=>[q.id,q]));
+export const publicResidencyTraining = ():ResidencyPrompt[]=>content.map(({id,area,theme,stem,options,origins})=>({id,area,theme,stem,options,origins}));
+export function gradeResidencyTraining(ids:readonly string[], choices:readonly (number|null)[]):ResidencyGrade[]|null {
+ if(!ids.length||ids.length!==choices.length||new Set(ids).size!==ids.length)return null;
+ const out:ResidencyGrade[]=[];
+ for(const [pos,id] of ids.entries()){
+  const data=index.get(id); const choice=choices[pos];
+  if(!data||(choice!==null&&(!Number.isInteger(choice)||choice<0||choice>=data.options.length)))return null;
+  out.push({id,choice,answer:data.answer,correct:choice===null?null:choice===data.answer,explanations:data.explanations,evidence:data.evidence});
+ }
+ return out;
+}

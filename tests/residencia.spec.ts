@@ -1,6 +1,6 @@
 import {expect,test} from '@playwright/test';
 
-test('filtra Palmas, vê material oficial, inicia simulado e corrige só depois de entregar',async({page})=>{
+test('filtra Palmas e mantém links oficiais, sem reaproveitar o treino geral',async({page})=>{
  await page.goto('/residencia');
  await page.getByLabel('Estado').selectOption('TO');
  await page.getByRole('button',{name:'Filtrar seleções'}).click();
@@ -8,17 +8,30 @@ test('filtra Palmas, vê material oficial, inicia simulado e corrige só depois 
  await page.getByRole('link',{name:'Residência em MFC — Palmas',exact:true}).click();
  await expect(page.getByRole('heading',{name:'Modelo: Residência em MFC — Palmas'})).toBeVisible();
  await expect(page.getByRole('link',{name:'Fonte oficial da edição'})).toHaveAttribute('href',/diariooficial.palmas/);
- await page.getByRole('link',{name:'Simulado cronometrado'}).click();
+ await expect(page.getByRole('link',{name:'Simulado cronometrado',exact:true})).toHaveCount(0);
+ await page.getByRole('link',{name:'Treinar com questões inéditas'}).click();
+ await expect(page.getByRole('heading',{name:'Questões inéditas de Residência'})).toBeVisible();
+});
+
+test('novo simulado guarda dados no banco exclusivo e mantém as evidências fechadas até a entrega',async({page})=>{
+ await page.goto('/residencia/treino?modo=simulado');
+ await page.getByLabel('Até quantas questões').selectOption('5');
  await page.getByRole('button',{name:'Iniciar simulado'}).click();
  await expect(page.getByRole('timer')).toBeVisible();
  await page.getByRole('radio').first().check();
  await expect(page.getByText(/Gabarito:/)).toHaveCount(0);
  await page.getByRole('button',{name:'Entregar simulado'}).click();
  await expect(page.getByRole('heading',{name:'Resultado do simulado'})).toBeVisible();
- await expect(page.getByText(/1 respondidas · 9 em branco/)).toBeVisible();
- await page.getByRole('link',{name:'Ver painel de desempenho'}).click();
- await page.getByLabel('Histórico').selectOption('residency-exam');
- await expect(page.getByRole('progressbar')).toHaveCount(1);
+ await expect(page.getByText(/4 em branco · 5 no bloco/)).toBeVisible();
+ const ids=await page.evaluate(()=>JSON.parse(localStorage.getItem('medstudy:residencia:treino:v1')!).attempts.map((a:{id:string})=>a.id));
+ expect(ids.length).toBe(5);
+ expect(ids.every((id:string)=>id.startsWith('res-'))).toBe(true);
+ expect(await page.evaluate(()=>JSON.parse(localStorage.getItem('msh_attempts_3')??'[]').length)).toBe(0);
+ await page.getByRole('link',{name:'Ver meu desempenho de Residência'}).click();
+ await expect(page.getByRole('heading',{name:'Acertos e erros por área'})).toBeVisible();
+ await expect(page.getByRole('progressbar').first()).toBeVisible();
+ await page.getByRole('link',{name:'Histórico do treino anterior'}).click();
+ await expect(page.getByRole('heading',{name:'Histórico do treino anterior'})).toBeVisible();
 });
 
 test('marcação de revisão usa histórico compartilhado e sobrevive a recarga',async({page})=>{
@@ -69,9 +82,9 @@ test('AMP separa cadernos e mostra o recorte de cirurgia de duas edições',asyn
  await expect(page.getByText('1 corretas · 0 erradas · 95 em branco · 4 anuladas')).toBeVisible();
 });
 
-test('FMUSP 2022 respeita duas alternativas aceitas em gabarito e mantém treino autoral',async({page})=>{
+test('FMUSP 2022 respeita duas alternativas aceitas em gabarito e mantém o acervo oficial acessível',async({page})=>{
  await page.goto('/residencia?uf=SP&selecao=fmusp');
- await expect(page.getByRole('link',{name:'Treino comentado',exact:true})).toBeVisible();
+ await expect(page.getByRole('link',{name:'Treinar com questões inéditas',exact:true})).toBeVisible();
  await page.getByRole('link',{name:'Abrir cadernos e corrigir minhas respostas'}).click();
  await page.getByRole('link',{name:'FMUSP/FUVEST 2022 — A (ingresso 2023)',exact:true}).click();
  await page.getByRole('button',{name:'Iniciar folha'}).click();

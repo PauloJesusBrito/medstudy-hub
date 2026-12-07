@@ -38,7 +38,7 @@ export default async function PracticePage({ searchParams }: { searchParams: Par
     <PracticeFilter key={key} initial={selection} initialFormat={formato} chapters={topics.filter(topic => topic.questions.length > 0).map(({ id, title, area, specialty }) => ({ id, title, area, specialty }))} />
     {scope && <p className="result-count">Treino selecionado · <b>{scope}</b></p>}
     {questions.length > 0
-      ? <Practice key={key} questions={questions} resume={retomar === '1'} />
+      ? <Practice key={key} questions={questions} resume={retomar === '1'} randomScope={retomar === '1' ? ['', '', '', formato].join('/') : key} />
       : <p role="status">Nenhuma questão disponível para esta combinação de filtros.</p>}
     {selected && topicsForSelection(selection).length > 0 && <a className="back-link" href={`/biblioteca/${selected.id}`}>Voltar à teoria</a>}
   </>;

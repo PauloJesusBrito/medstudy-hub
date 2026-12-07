@@ -1,0 +1,46 @@
+import {expect,test} from 'vitest';
+import {gradeResidencyTraining,publicResidencyTraining} from '../src/lib/residency-training-content';
+import {parseResidencyHistory,residencyTrainingStats,selectResidencyBlock} from '../src/lib/residency-training';
+import {practiceQuestions} from '../src/lib/content';
+import verifiedOrigins from '../src/lib/official-data/residency-verified-extra-origins.json';
+import {residencySamples} from '../src/lib/residency-analysis';
+
+test('questões de residência são novas e não expõem o gabarito antes de responder',()=>{
+ const qs=publicResidencyTraining();
+ expect(qs.length).toBeGreaterThanOrEqual(5);
+ const general=practiceQuestions();
+ const ids=new Set(general.map(q=>q.id));
+ const stems=new Set(general.map(q=>q.stem.trim().toLowerCase()));
+ expect(new Set(qs.map(q=>q.id)).size).toBe(qs.length);
+ for(const q of qs){
+  expect(q.id).toMatch(/^res-/);
+  expect(ids.has(q.id)).toBe(false);
+  expect(stems.has(q.stem.trim().toLowerCase())).toBe(false);
+  expect(q.options).toHaveLength(4);
+  expect(new Set(q.options).size).toBe(4);
+  expect(q).not.toHaveProperty('answer');
+  expect(q).not.toHaveProperty('explanations');
+  expect(q.origins.length).toBeGreaterThan(0);
+  for(const o of q.origins)expect(residencySamples.some(a=>a.exam===o.exam&&a.year===o.year&&a.groups.some(([,positions])=>positions.includes(o.question))) || verifiedOrigins.some(x=>x.exam===o.exam&&x.year===o.year&&x.question===o.question&&o.url===x.url)).toBe(true);
+ }
+ expect(gradeResidencyTraining([general[0].id],[0])).toBeNull();
+ const q=qs[0];
+ expect(gradeResidencyTraining([q.id,q.id],[0,0])).toBeNull();
+ expect(gradeResidencyTraining([q.id],[5])).toBeNull();
+ const g=gradeResidencyTraining([q.id],[null])![0];
+ expect(g).toMatchObject({correct:null,choice:null});
+ expect(g.explanations).toHaveLength(4);
+ expect(g.evidence.url).toMatch(/^https:\/\//);
+ expect(gradeResidencyTraining([q.id],[g.answer])?.[0].correct).toBe(true);
+});
+
+test('sorteia inéditas primeiro e separa omissões da taxa entre respostas válidas',()=>{
+ const qs=publicResidencyTraining();
+ const h=parseResidencyHistory(JSON.stringify({attempts:[
+  {id:qs[0].id,at:'2026-12-07T13:00:00.000Z',choice:0,correct:false,mode:'treino'},
+  {id:qs[1].id,at:'2026-12-07T13:00:00.000Z',choice:null,correct:null,mode:'simulado'},
+  {id:'general-0',at:'2026-12-07T13:00:00.000Z',choice:0,correct:true,mode:'treino'},
+ ],doubts:[qs[0].id]}));
+ expect(selectResidencyBlock(qs.slice(0,3),h,1,()=>0.5).map(p=>p.id)).toEqual([qs[2].id]);
+ expect(residencyTrainingStats(qs,h)).toMatchObject({distinct:1,overall:{hits:0,errors:1,blank:1,answered:1}});
+});
