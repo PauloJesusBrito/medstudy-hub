@@ -1,0 +1,135 @@
+{
+  "schemaVersion": 1,
+  "id": "gastrosquise-protecao-intestinal-primeiras-horas",
+  "legacyIndex": null,
+  "area": "Pediatria",
+  "specialty": "Cirurgia Pediátrica",
+  "title": "Gastrosquise: prioridades de estabilização após o nascimento",
+  "subtitle": "Proteção do intestino exposto, temperatura, perfusão e transferência",
+  "summary": [
+    [
+      "Diferencie pelo aspecto sem atrasar estabilização",
+      "Na gastrosquise o intestino costuma estar exposto sem saco, geralmente ao lado do umbigo. Na onfalocele, uma membrana costuma recobrir conteúdo na base do cordão, mas pode estar rompida. Situações incertas precisam de avaliação especializada."
+    ],
+    [
+      "Proteja o tecido exposto e monitore o bebê",
+      "Equipe treinada integra os cuidados neonatais habituais com proteção imediata do intestino contra ressecamento, trauma e perda térmica. Observe posição, coloração e perfusão do intestino, além do estado circulatório e respiratório do recém-nascido."
+    ],
+    [
+      "Prepare avaliação cirúrgica e transferência sem manobras improvisadas",
+      "Em unidade sem cirurgia pediátrica, coordene transferência após estabilização conforme protocolo neonatal. O retorno das alças à cavidade e o tipo de correção são determinados pela equipe cirúrgica, não pela aparência isolada na sala de parto."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Diferencie pelo aspecto sem atrasar estabilização",
+      "html": "<p>Na gastrosquise o intestino costuma estar exposto sem saco, geralmente ao lado do umbigo. Na onfalocele, uma membrana costuma recobrir conteúdo na base do cordão, mas pode estar rompida. Situações incertas precisam de avaliação especializada.</p>"
+    },
+    {
+      "title": "Proteja o tecido exposto e monitore o bebê",
+      "html": "<p>Equipe treinada integra os cuidados neonatais habituais com proteção imediata do intestino contra ressecamento, trauma e perda térmica. Observe posição, coloração e perfusão do intestino, além do estado circulatório e respiratório do recém-nascido.</p>"
+    },
+    {
+      "title": "Prepare avaliação cirúrgica e transferência sem manobras improvisadas",
+      "html": "<p>Em unidade sem cirurgia pediátrica, coordene transferência após estabilização conforme protocolo neonatal. O retorno das alças à cavidade e o tipo de correção são determinados pela equipe cirúrgica, não pela aparência isolada na sala de parto.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "HSE — diretriz nacional de gastrosquise antes da transferência",
+      "url": "https://www.hse.ie/eng/about/who/cspd/ncps/paediatrics-neonatology/resources/neonatology/national-clinical-guideline-gastroschisis-management-prior-to-transfer-to-surgical-centre.pdf"
+    },
+    {
+      "title": "ANZCOR — reanimação neonatal em circunstâncias especiais",
+      "url": "https://www.anzcor.org/home/neonatal-resuscitation/guideline-13-8-the-resuscitation-of-the-newborn-in-special-circumstances"
+    }
+  ],
+  "case": {
+    "title": "Alças expostas em maternidade sem cirurgia neonatal",
+    "presentation": "Recém-nascido apresenta alças sem cobertura natural, lateralmente ao cordão. A equipe avalia respiração e perfusão.",
+    "question": "Qual prioridade complementa o suporte habitual?",
+    "options": [
+      "Proteger o intestino exposto e coordenar avaliação e transferência neonatal cirúrgica",
+      "Aguardar o transporte com intestino desprotegido",
+      "Tentar redução manual forçada antes de avisar cirurgia",
+      "Adiar proteção até diferenciar por imagem todos os defeitos"
+    ],
+    "answer": 0,
+    "explanation": "Proteção contra perda de calor e lesão e acesso a equipe cirúrgica integram estabilização precoce.",
+    "reference": {
+      "title": "HSE — diretriz nacional de gastrosquise antes da transferência",
+      "url": "https://www.hse.ie/eng/about/who/cspd/ncps/paediatrics-neonatology/resources/neonatology/national-clinical-guideline-gastroschisis-management-prior-to-transfer-to-surgical-centre.pdf"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "gastrosquise-protecao-intestinal-primeiras-horas:f001",
+      "question": "Por que proteger as alças de imediato?",
+      "answer": "Para reduzir ressecamento, contaminação, trauma e perda de calor enquanto o recém-nascido é estabilizado."
+    },
+    {
+      "id": "gastrosquise-protecao-intestinal-primeiras-horas:f002",
+      "question": "O fechamento é indicado na sala de parto independentemente da estrutura?",
+      "answer": "Não. A correção é planejada pela equipe cirúrgica neonatal conforme anatomia, estabilidade e recursos."
+    }
+  ],
+  "questions": [
+    {
+      "id": "gastrosquise-protecao-intestinal-primeiras-horas:q001",
+      "stem": "Em maternidade sem cirurgia pediátrica, nasce um recém-nascido com alças intestinais visíveis e sem saco de cobertura ao lado do cordão. Ele respira espontaneamente. A equipe neonatal avalia perfusão e organiza transporte, mas ainda precisa decidir quais cuidados locais são prioritários antes da chegada da ambulância.\n\nQual plano é mais seguro?",
+      "options": [
+        "Manter as alças expostas para não atrapalhar a inspeção e aguardar transporte",
+        "Proteger o intestino conforme protocolo, preservar temperatura e perfusão e coordenar avaliação cirúrgica",
+        "Fazer redução manual forçada de todas as alças antes de estabilizar",
+        "Aguardar confirmação por imagem antes de iniciar qualquer proteção"
+      ],
+      "answer": 1,
+      "explanation": "Proteção do conteúdo exposto e suporte neonatal devem ocorrer em paralelo à articulação com a unidade de referência para avaliação especializada.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Em maternidade sem cirurgia pediátrica, nasce um recém-nascido com alças intestinais visíveis e sem saco de cobertura ao lado do cordão. Ele respira espontaneamente. A equipe neonatal avalia perfusão e organiza transporte, mas ainda precisa decidir quais cuidados locais são prioritários antes da chegada da ambulância.\n\nQual plano é mais seguro?",
+        "options": [
+          "Manter as alças expostas para não atrapalhar a inspeção e aguardar transporte",
+          "Proteger o intestino conforme protocolo, preservar temperatura e perfusão e coordenar avaliação cirúrgica",
+          "Fazer redução manual forçada de todas as alças antes de estabilizar",
+          "Aguardar confirmação por imagem antes de iniciar qualquer proteção"
+        ],
+        "answer": 1,
+        "why": [
+          "Deixar alças expostas aumenta perda de calor e risco de ressecamento ou trauma sem oferecer vantagem que justifique atrasar proteção adequada.",
+          "Proteção do conteúdo exposto e suporte neonatal devem ocorrer em paralelo à articulação com a unidade de referência para avaliação especializada.",
+          "Redução imediata e forçada não faz parte da estabilização inicial e pode comprometer o intestino, devendo a estratégia ser definida por cirurgia neonatal.",
+          "A equipe pode iniciar proteção com base no achado clínico, sem postergar cuidados para obter imagem ou fechar o diagnóstico diferencial."
+        ],
+        "key": "Na gastrosquise, proteja o intestino enquanto estabiliza e organiza a avaliação cirúrgica.",
+        "ref": "HSE — diretriz nacional de gastrosquise antes da transferência",
+        "url": "https://www.hse.ie/eng/about/who/cspd/ncps/paediatrics-neonatology/resources/neonatology/national-clinical-guideline-gastroschisis-management-prior-to-transfer-to-surgical-centre.pdf",
+        "checkedOn": "2026-12-07",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Os candidatos em PDF desta pasta foram excluídos por marca explícita de republicação não autorizada. Equivalente temático geral baseado nas referências oficiais, sem confirmar a distribuição dos temas entre as aulas e sem atribuir crédito de leitura ao Drive.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-07",
+    "acervoConsultado": false,
+    "externalReview": [
+      {
+        "title": "HSE — diretriz nacional de gastrosquise antes da transferência",
+        "url": "https://www.hse.ie/eng/about/who/cspd/ncps/paediatrics-neonatology/resources/neonatology/national-clinical-guideline-gastroschisis-management-prior-to-transfer-to-surgical-centre.pdf",
+        "scope": "Proteção do intestino exposto, estabilização e transferência."
+      },
+      {
+        "title": "ANZCOR — reanimação neonatal em circunstâncias especiais",
+        "url": "https://www.anzcor.org/home/neonatal-resuscitation/guideline-13-8-the-resuscitation-of-the-newborn-in-special-circumstances",
+        "scope": "Proteção contra calor perdido, ressecamento, contaminação e trauma."
+      }
+    ],
+    "sourceCoverage": []
+  }
+}

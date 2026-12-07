@@ -1,0 +1,126 @@
+{
+  "schemaVersion": 1,
+  "id": "invaginacao-ileocolica-sem-triade-classica",
+  "legacyIndex": null,
+  "area": "Pediatria",
+  "specialty": "Cirurgia Pediátrica",
+  "title": "Invaginação intestinal: reconheça o quadro antes do sangramento",
+  "subtitle": "Dor episódica, palidez ou prostração e papel do ultrassom",
+  "summary": [
+    [
+      "Observe o intervalo entre os episódios",
+      "Dor ou choro intenso recorrente, por vezes com palidez e períodos aparentemente normais, pode indicar invaginação em um lactente. Letargia inexplicada pode predominar. Não espere a combinação de dor, massa palpável e sangue nas fezes."
+    ],
+    [
+      "Use ultrassom quando a suspeita é clínica",
+      "Ultrassom realizado por equipe habilitada é o exame inicial preferido. Organize acesso a suporte e envolva cirurgia pediátrica cedo; piora da perfusão, sinais peritoneais ou suspeita de perfuração mudam a prioridade."
+    ],
+    [
+      "A redução depende de estabilidade e estrutura",
+      "Em casos selecionados, redução por enema pode ser diagnóstica e terapêutica, com radiologia e retaguarda cirúrgica. Instabilidade, peritonite ou perfuração exigem outro manejo. Após redução, siga protocolo de observação e orientação sobre recorrência."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Observe o intervalo entre os episódios",
+      "html": "<p>Dor ou choro intenso recorrente, por vezes com palidez e períodos aparentemente normais, pode indicar invaginação em um lactente. Letargia inexplicada pode predominar. Não espere a combinação de dor, massa palpável e sangue nas fezes.</p>"
+    },
+    {
+      "title": "Use ultrassom quando a suspeita é clínica",
+      "html": "<p>Ultrassom realizado por equipe habilitada é o exame inicial preferido. Organize acesso a suporte e envolva cirurgia pediátrica cedo; piora da perfusão, sinais peritoneais ou suspeita de perfuração mudam a prioridade.</p>"
+    },
+    {
+      "title": "A redução depende de estabilidade e estrutura",
+      "html": "<p>Em casos selecionados, redução por enema pode ser diagnóstica e terapêutica, com radiologia e retaguarda cirúrgica. Instabilidade, peritonite ou perfuração exigem outro manejo. Após redução, siga protocolo de observação e orientação sobre recorrência.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "Royal Children's Hospital — invaginação intestinal",
+      "url": "https://www.rch.org.au/clinicalguide/guideline_index/intussusception/"
+    }
+  ],
+  "case": {
+    "title": "Crises de choro com palidez",
+    "presentation": "Lactente de nove meses alterna crises de choro, palidez e intervalos em que parece bem. Não há sangue visível nas fezes.",
+    "question": "Qual exame é apropriado diante da suspeita?",
+    "options": [
+      "Aguardar hematoquezia para indicar exame",
+      "Solicitar ultrassom e coordenar avaliação com equipe de referência",
+      "Usar radiografia normal para excluir o diagnóstico",
+      "Tratar como cólica sem reavaliar"
+    ],
+    "answer": 1,
+    "explanation": "O quadro é compatível mesmo sem sangramento; ultrassom é o exame inicial preferido.",
+    "reference": {
+      "title": "Royal Children's Hospital — invaginação intestinal",
+      "url": "https://www.rch.org.au/clinicalguide/guideline_index/intussusception/"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "invaginacao-ileocolica-sem-triade-classica:f001",
+      "question": "A ausência de fezes com sangue exclui invaginação?",
+      "answer": "Não. Sangramento pode surgir tardiamente e a tríade clássica é incomum."
+    },
+    {
+      "id": "invaginacao-ileocolica-sem-triade-classica:f002",
+      "question": "Redução por enema serve para qualquer quadro?",
+      "answer": "Não. Condição clínica, sinais peritoneais, perfuração e disponibilidade de retaguarda cirúrgica influenciam a escolha."
+    }
+  ],
+  "questions": [
+    {
+      "id": "invaginacao-ileocolica-sem-triade-classica:q001",
+      "stem": "Um bebê de oito meses chega com episódios breves de dor intensa e palidez. Em alguns intervalos fica aparentemente bem e, em outros, parece prostrado. Vomitou duas vezes, ainda não apresentou sangue nas fezes e o abdome não tem massa claramente palpável no exame inicial.\n\nQual conduta é mais adequada?",
+      "options": [
+        "Afastar invaginação sem a tríade completa",
+        "Solicitar ultrassom conforme suspeita e envolver cedo a equipe pediátrica cirúrgica",
+        "Solicitar apenas radiografia e afastar invaginação se normal",
+        "Marcar avaliação ambulatorial caso melhore entre os episódios"
+      ],
+      "answer": 1,
+      "explanation": "O ultrassom é o exame inicial preferido e coordenação com cirurgia facilita decisão rápida se houver necessidade de redução ou outra abordagem.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Um bebê de oito meses chega com episódios breves de dor intensa e palidez. Em alguns intervalos fica aparentemente bem e, em outros, parece prostrado. Vomitou duas vezes, ainda não apresentou sangue nas fezes e o abdome não tem massa claramente palpável no exame inicial.\n\nQual conduta é mais adequada?",
+        "options": [
+          "Afastar invaginação sem a tríade completa",
+          "Solicitar ultrassom conforme suspeita e envolver cedo a equipe pediátrica cirúrgica",
+          "Solicitar apenas radiografia e afastar invaginação se normal",
+          "Marcar avaliação ambulatorial caso melhore entre os episódios"
+        ],
+        "answer": 1,
+        "why": [
+          "A apresentação completa não é necessária e esperar sangue ou massa pode atrasar o diagnóstico quando dor episódica e palidez já levantam suspeita.",
+          "O ultrassom é o exame inicial preferido e coordenação com cirurgia facilita decisão rápida se houver necessidade de redução ou outra abordagem.",
+          "Radiografia tem utilidade em contextos específicos, mas um resultado normal não descarta invaginação e não substitui ultrassom quando a suspeita é relevante.",
+          "Intervalos de aparente bem-estar são compatíveis com episódios paroxísticos e não tornam seguro adiar a investigação diante da apresentação descrita."
+        ],
+        "key": "Dor recorrente e palidez em lactente justificam investigar antes da tríade.",
+        "ref": "Royal Children's Hospital — invaginação intestinal",
+        "url": "https://www.rch.org.au/clinicalguide/guideline_index/intussusception/",
+        "checkedOn": "2026-12-07",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Os candidatos em PDF desta pasta foram excluídos por marca explícita de republicação não autorizada. Equivalente temático geral baseado nas referências oficiais, sem confirmar a distribuição dos temas entre as aulas e sem atribuir crédito de leitura ao Drive.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-07",
+    "acervoConsultado": false,
+    "externalReview": [
+      {
+        "title": "Royal Children's Hospital — invaginação intestinal",
+        "url": "https://www.rch.org.au/clinicalguide/guideline_index/intussusception/",
+        "scope": "Apresentação incompleta, ultrassom e coordenação de redução com equipe especializada."
+      }
+    ],
+    "sourceCoverage": []
+  }
+}
