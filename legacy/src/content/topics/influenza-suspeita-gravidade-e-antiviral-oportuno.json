@@ -1,0 +1,135 @@
+{
+  "schemaVersion": 1,
+  "id": "influenza-suspeita-gravidade-e-antiviral-oportuno",
+  "legacyIndex": null,
+  "area": "Clínica Médica",
+  "specialty": "Infectologia",
+  "title": "Influenza: quando a suspeita já orienta tratamento e encaminhamento",
+  "subtitle": "Síndrome gripal de risco, sinais respiratórios e manejo no SUS",
+  "summary": [
+    [
+      "Classifique gravidade e risco antes de olhar só o teste",
+      "Dispneia, hipóxia ou deterioração pedem avaliação de gravidade e encaminhamento conforme suporte necessário. Idade, gestação, comorbidades e imunossupressão podem mudar a indicação de antiviral e o plano mesmo sem confirmação laboratorial."
+    ],
+    [
+      "O antiviral indicado não depende de esperar o resultado",
+      "Em caso suspeito com indicação protocolar, o Ministério orienta iniciar oseltamivir oportunamente, sem retardar pela espera do exame. Considere tempo de sintomas, gravidade e outras causas; no quadro grave, não descarte benefício apenas por ultrapassar a janela usada para início ideal."
+    ],
+    [
+      "Acompanhe evolução e alternativas",
+      "Influenza, outras infecções respiratórias e pneumonia podem se sobrepor. Organize testagem e medidas de controle conforme protocolo, monitore sinais de piora e não use um único resultado para substituir julgamento e encaminhamento."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Classifique gravidade e risco antes de olhar só o teste",
+      "html": "<p>Dispneia, hipóxia ou deterioração pedem avaliação de gravidade e encaminhamento conforme suporte necessário. Idade, gestação, comorbidades e imunossupressão podem mudar a indicação de antiviral e o plano mesmo sem confirmação laboratorial.</p>"
+    },
+    {
+      "title": "O antiviral indicado não depende de esperar o resultado",
+      "html": "<p>Em caso suspeito com indicação protocolar, o Ministério orienta iniciar oseltamivir oportunamente, sem retardar pela espera do exame. Considere tempo de sintomas, gravidade e outras causas; no quadro grave, não descarte benefício apenas por ultrapassar a janela usada para início ideal.</p>"
+    },
+    {
+      "title": "Acompanhe evolução e alternativas",
+      "html": "<p>Influenza, outras infecções respiratórias e pneumonia podem se sobrepor. Organize testagem e medidas de controle conforme protocolo, monitore sinais de piora e não use um único resultado para substituir julgamento e encaminhamento.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "Ministério da Saúde — Guia de manejo e tratamento de influenza",
+      "url": "https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/svsa/influenza/guia-de-manejo-e-tratamento-de-influenza-2023/view"
+    },
+    {
+      "title": "Ministério da Saúde — Nota Técnica Conjunta 87/2026",
+      "url": "https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/notas-tecnicas/2026/nota-tecnica-conjunta-no-87-2026-svsa-saps-saes-sesai-ms.pdf/view"
+    }
+  ],
+  "case": {
+    "title": "Síndrome respiratória grave em pessoa com comorbidade",
+    "presentation": "Pessoa com condição de risco apresenta síndrome gripal, queda de saturação e piora respiratória; não há resultado laboratorial.",
+    "question": "Qual é a prioridade?",
+    "options": [
+      "Esperar teste para decidir avaliação de gravidade",
+      "Encaminhar para avaliação e suporte e, se indicado, iniciar tratamento específico sem esperar teste",
+      "Afastar doença grave porque começou há mais de dois dias",
+      "Usar antibiótico para toda síndrome gripal sem revisar causas"
+    ],
+    "answer": 1,
+    "explanation": "A gravidade orienta encaminhamento e o tratamento indicado da suspeita não deve aguardar confirmação.",
+    "reference": {
+      "title": "Ministério da Saúde — Guia de manejo e tratamento de influenza",
+      "url": "https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/svsa/influenza/guia-de-manejo-e-tratamento-de-influenza-2023/view"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "influenza-suspeita-gravidade-e-antiviral-oportuno:f001",
+      "question": "O quadro pode ser avaliado para antiviral mesmo sem teste positivo?",
+      "answer": "Sim. Critérios clínicos, risco e gravidade podem indicar tratamento da suspeita conforme protocolo."
+    },
+    {
+      "id": "influenza-suspeita-gravidade-e-antiviral-oportuno:f002",
+      "question": "Qual sinal muda a prioridade na triagem?",
+      "answer": "Dispneia, hipóxia ou qualquer deterioração importante exigem avaliação imediata para suporte e encaminhamento."
+    }
+  ],
+  "questions": [
+    {
+      "id": "influenza-suspeita-gravidade-e-antiviral-oportuno:q001",
+      "stem": "Uma pessoa com doença crônica tem febre, tosse, dispneia e hipoxemia após alguns dias de sintomas gripais. A vigilância local informa circulação de influenza, mas o teste específico não estará disponível imediatamente. Durante encaminhamento, alguém propõe aguardar confirmação para avaliar antiviral, pois o início ideal era mais precoce.\n\nQual decisão se alinha às orientações do Ministério?",
+      "options": [
+        "Aguardar teste positivo antes de considerar tratamento ou encaminhar",
+        "Tratar prontamente a suspeita quando indicada e encaminhar para suporte, considerando gravidade e outras causas",
+        "Excluir possibilidade de benefício depois de 48 horas em qualquer caso",
+        "Dar alta se também houver suspeita de outro vírus respiratório"
+      ],
+      "answer": 1,
+      "explanation": "A suspeita compatível e a hipoxemia orientam encaminhamento e avaliação terapêutica oportuna, enquanto coleta e investigação de outros diagnósticos ocorrem em paralelo.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Uma pessoa com doença crônica tem febre, tosse, dispneia e hipoxemia após alguns dias de sintomas gripais. A vigilância local informa circulação de influenza, mas o teste específico não estará disponível imediatamente. Durante encaminhamento, alguém propõe aguardar confirmação para avaliar antiviral, pois o início ideal era mais precoce.\n\nQual decisão se alinha às orientações do Ministério?",
+        "options": [
+          "Aguardar teste positivo antes de considerar tratamento ou encaminhar",
+          "Tratar prontamente a suspeita quando indicada e encaminhar para suporte, considerando gravidade e outras causas",
+          "Excluir possibilidade de benefício depois de 48 horas em qualquer caso",
+          "Dar alta se também houver suspeita de outro vírus respiratório"
+        ],
+        "answer": 1,
+        "why": [
+          "Diante de sinais graves, tanto avaliação quanto eventual antiviral indicado podem ser prioritários e não devem aguardar um teste que demore.",
+          "A suspeita compatível e a hipoxemia orientam encaminhamento e avaliação terapêutica oportuna, enquanto coleta e investigação de outros diagnósticos ocorrem em paralelo.",
+          "Início precoce é desejável, mas casos graves não devem ter tratamento indicado descartado automaticamente só porque já se passaram 48 horas.",
+          "Suspeitar de outro agente não explica por si só a hipoxemia nem reduz a necessidade de avaliar gravidade e suporte do paciente."
+        ],
+        "key": "Na suspeita grave, prioridade é suporte e início oportuno da conduta indicada.",
+        "ref": "Ministério da Saúde — Guia de manejo e tratamento de influenza",
+        "url": "https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/svsa/influenza/guia-de-manejo-e-tratamento-de-influenza-2023/view",
+        "checkedOn": "2026-12-07",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Os candidatos examinados foram excluídos por marca explícita de republicação não autorizada. Síntese temática com documentos oficiais e sem crédito de leitura.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-07",
+    "acervoConsultado": false,
+    "externalReview": [
+      {
+        "title": "Ministério da Saúde — Guia de manejo e tratamento de influenza",
+        "url": "https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/svsa/influenza/guia-de-manejo-e-tratamento-de-influenza-2023/view",
+        "scope": "Abordagem de casos suspeitos, grupos de risco e sinais de agravamento."
+      },
+      {
+        "title": "Ministério da Saúde — Nota Técnica Conjunta 87/2026",
+        "url": "https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/notas-tecnicas/2026/nota-tecnica-conjunta-no-87-2026-svsa-saps-saes-sesai-ms.pdf/view",
+        "scope": "Diagnóstico, tratamento oportuno e preparo da rede para síndrome respiratória aguda grave."
+      }
+    ],
+    "sourceCoverage": []
+  }
+}

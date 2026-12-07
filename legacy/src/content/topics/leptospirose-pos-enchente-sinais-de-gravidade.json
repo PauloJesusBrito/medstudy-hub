@@ -1,0 +1,135 @@
+{
+  "schemaVersion": 1,
+  "id": "leptospirose-pos-enchente-sinais-de-gravidade",
+  "legacyIndex": null,
+  "area": "Clínica Médica",
+  "specialty": "Infectologia",
+  "title": "Leptospirose após enchente: reconheça os sinais de gravidade",
+  "subtitle": "Exposição, diferentes apresentações e necessidade de avaliação urgente",
+  "summary": [
+    [
+      "Pergunte pela exposição quando o quadro parece inespecífico",
+      "Febre e mialgia após contato com água ou lama de enchente sustentam a hipótese, mas não a confirmam. Registre datas e avalie outras causas de síndrome febril na região. Dor muscular importante e alterações oculares podem ser pistas, não requisitos."
+    ],
+    [
+      "Não dependa da tríade completa",
+      "Oligúria, dispneia, hipóxia, hemoptise ou sinais de instabilidade aumentam a urgência. Icterícia pode ocorrer, mas não é preciso esperar sua presença para reconhecer quadro potencialmente grave ou procurar avaliação hospitalar."
+    ],
+    [
+      "Faça investigação e resposta em paralelo",
+      "Escolha testes apropriados à fase e disponibilidade, conforme orientação local. Em suspeita com gravidade, não adie encaminhamento, suporte ou conduta indicada aguardando confirmação. Reavalie diagnósticos concorrentes e necessidade de monitorização."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Pergunte pela exposição quando o quadro parece inespecífico",
+      "html": "<p>Febre e mialgia após contato com água ou lama de enchente sustentam a hipótese, mas não a confirmam. Registre datas e avalie outras causas de síndrome febril na região. Dor muscular importante e alterações oculares podem ser pistas, não requisitos.</p>"
+    },
+    {
+      "title": "Não dependa da tríade completa",
+      "html": "<p>Oligúria, dispneia, hipóxia, hemoptise ou sinais de instabilidade aumentam a urgência. Icterícia pode ocorrer, mas não é preciso esperar sua presença para reconhecer quadro potencialmente grave ou procurar avaliação hospitalar.</p>"
+    },
+    {
+      "title": "Faça investigação e resposta em paralelo",
+      "html": "<p>Escolha testes apropriados à fase e disponibilidade, conforme orientação local. Em suspeita com gravidade, não adie encaminhamento, suporte ou conduta indicada aguardando confirmação. Reavalie diagnósticos concorrentes e necessidade de monitorização.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "Ministério da Saúde — Nota Técnica 26/2024 sobre leptospirose em desastres climáticos",
+      "url": "https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/notas-tecnicas/2024/nota-tecnica-no-26-2024-cgzv-dedt-svsa-ms.pdf/view"
+    },
+    {
+      "title": "Ministério da Saúde — manifestações de leptospirose",
+      "url": "https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/l/leptospirose/sintomas/sintomas/"
+    }
+  ],
+  "case": {
+    "title": "Síndrome febril com oligúria após alagamento",
+    "presentation": "Adulto teve contato com água de enchente e agora tem febre, mialgia, aumento do esforço respiratório e pouca urina.",
+    "question": "Qual é a prioridade?",
+    "options": [
+      "Aguardar resultado antes de encaminhar",
+      "Avaliação hospitalar urgente com investigação e suporte em paralelo",
+      "Excluir leptospirose pela ausência de icterícia",
+      "Apenas orientar hidratação domiciliar sem exame"
+    ],
+    "answer": 1,
+    "explanation": "Sinais renais e respiratórios podem marcar gravidade, mesmo sem a tríade clássica ou confirmação laboratorial.",
+    "reference": {
+      "title": "Ministério da Saúde — Nota Técnica 26/2024 sobre leptospirose em desastres climáticos",
+      "url": "https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/notas-tecnicas/2024/nota-tecnica-no-26-2024-cgzv-dedt-svsa-ms.pdf/view"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "leptospirose-pos-enchente-sinais-de-gravidade:f001",
+      "question": "A pessoa precisa apresentar icterícia para ter leptospirose grave?",
+      "answer": "Não. Comprometimento respiratório, renal ou circulatório pode justificar avaliação urgente independentemente de icterícia."
+    },
+    {
+      "id": "leptospirose-pos-enchente-sinais-de-gravidade:f002",
+      "question": "Exposição à enchente confirma a causa da febre?",
+      "answer": "Não. Ela aumenta a suspeita, que deve ser integrada ao quadro e à investigação de outras causas."
+    }
+  ],
+  "questions": [
+    {
+      "id": "leptospirose-pos-enchente-sinais-de-gravidade:q001",
+      "stem": "Uma pessoa procura atendimento após limpar a casa durante uma inundação. Evoluiu com febre, dores musculares e, desde a manhã, redução importante da urina e falta de ar. Não há icterícia evidente, e o exame específico para leptospirose não terá resultado imediato. A equipe precisa determinar a urgência da avaliação.\n\nO que deve orientar a conduta?",
+      "options": [
+        "Aguardar a confirmação porque não há icterícia",
+        "Reconhecer sinais renais e respiratórios e organizar assistência urgente, sem atrasar investigação e outras medidas",
+        "Diagnosticar leptospirose apenas pelo contato com água e não considerar diagnósticos alternativos",
+        "Liberar para casa e reavaliar somente se começar a sangrar"
+      ],
+      "answer": 1,
+      "explanation": "A combinação de exposição plausível e sinais de órgão deve motivar avaliação hospitalar e resposta em paralelo com confirmação e investigação de diferenciais.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Uma pessoa procura atendimento após limpar a casa durante uma inundação. Evoluiu com febre, dores musculares e, desde a manhã, redução importante da urina e falta de ar. Não há icterícia evidente, e o exame específico para leptospirose não terá resultado imediato. A equipe precisa determinar a urgência da avaliação.\n\nO que deve orientar a conduta?",
+        "options": [
+          "Aguardar a confirmação porque não há icterícia",
+          "Reconhecer sinais renais e respiratórios e organizar assistência urgente, sem atrasar investigação e outras medidas",
+          "Diagnosticar leptospirose apenas pelo contato com água e não considerar diagnósticos alternativos",
+          "Liberar para casa e reavaliar somente se começar a sangrar"
+        ],
+        "answer": 1,
+        "why": [
+          "Ausência de icterícia não afasta comprometimento grave e esperar resultado pode atrasar suporte para uma pessoa que já relata oligúria e dispneia.",
+          "A combinação de exposição plausível e sinais de órgão deve motivar avaliação hospitalar e resposta em paralelo com confirmação e investigação de diferenciais.",
+          "O contato aumenta a probabilidade, mas não prova a etiologia e não exclui outras causas que também podem requerer tratamento oportuno.",
+          "A falta de hemorragia visível não torna seguro adiar avaliação quando existem alterações respiratórias e renais já preocupantes na apresentação clínica."
+        ],
+        "key": "Após exposição compatível, dispneia e oligúria não devem esperar confirmação.",
+        "ref": "Ministério da Saúde — Nota Técnica 26/2024 sobre leptospirose em desastres climáticos",
+        "url": "https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/notas-tecnicas/2024/nota-tecnica-no-26-2024-cgzv-dedt-svsa-ms.pdf/view",
+        "checkedOn": "2026-12-07",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Os candidatos examinados foram excluídos por marca explícita de republicação não autorizada. Síntese temática com documentos oficiais e sem crédito de leitura.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-07",
+    "acervoConsultado": false,
+    "externalReview": [
+      {
+        "title": "Ministério da Saúde — Nota Técnica 26/2024 sobre leptospirose em desastres climáticos",
+        "url": "https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/notas-tecnicas/2024/nota-tecnica-no-26-2024-cgzv-dedt-svsa-ms.pdf/view",
+        "scope": "Suspeita clínica, diagnóstico e conduta oportuna."
+      },
+      {
+        "title": "Ministério da Saúde — manifestações de leptospirose",
+        "url": "https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/l/leptospirose/sintomas/sintomas/",
+        "scope": "Sinais de insuficiência renal, hemorragia pulmonar e outras manifestações graves."
+      }
+    ],
+    "sourceCoverage": []
+  }
+}

@@ -1,5 +1,5 @@
-Warning: truncated output (original token count: 46296)
-Total output lines: 896
+Warning: truncated output (original token count: 46788)
+Total output lines: 908
 
 # Incorporação do conteúdo do Drive
 
@@ -372,17 +372,7 @@ A edição passa a 235 capítulos. As leituras abaixo são dirigidas, não abran
 
 | Área | Capítulo | Fonte do Drive | Escopo da leitura |
 |---|---|---|---|
-| Ginecologia e Obstetrícia | `primeira-consulta-pre-natal-na-aps` | [Estratégia MED — Assistência ao Pré-Natal, livro digital](https://drive.google.com/file/d/1Rp_H0kbZkmzSXLK60PzxodOfD41M9Sg8/view) | Leitura dirigida à primeira consulta, exames iniciais e estratificação …6296 tokens truncated…a-extensivo”; não equivale à leitura integral da pasta. |
-
-## Lote de classificação do diabetes, gestão do SUS, adrenal, proctologia e vertigem: cinco capítulos
-
-A edição passa a 285 capítulos. As leituras abaixo são dirigidas, não abrangem as questões, ilustrações ou o conjunto completo de arquivos dos grupos. Condutas ou gabaritos dos capítulos já revisados não foram alterados.
-
-| Área | Capítulo | Fonte do Drive | Escopo da leitura |
-|---|---|---|---|
-| Clínica Médica | `diabetes-autoimune-no-adulto-classificacao` | [Livro Estratégico — Introdução ao Diabetes Mellitus](https://drive.google.com/file/d/1B0AfQRgOw9--GFph2uXJzygkNZtrXSFV/view) | Leitura dirigida da seção sobre diabetes autoimune no adulto e anti-GAD; prioridades clínicas atualizadas pela ADA. Arquivo no grupo “01. Introdução ao Diabetes Mellitus” da coleção “Endocrinologia-extensivo”; não equivale à leitura integral da pasta. |
-| Medicina Preventiva e APS | `participacao-complementar-no-sus-e-saude-suplementar` | [Marcos legais do Sistema Único de Saúde — slides](https://drive.google.com/file/d/1JXWzVLGT-IuuHmdnhJVZgVGdYxhT0fVp/view) | Leitura dirigida do trecho sobre o art. 199 e participação complementar, sem uso de exercícios. Arquivo no grupo “11 - Marcos legais do Sistema Único de Saúde” da coleção “Medicina Preventiva”; não equivale à leitura integral da pasta. |
-| Clínica Médica | `incidentaloma-adrenal-caracterizacao-inicial` | [Livro Estratégico — Morfofisiologia Adrenal](https://drive.google.com/file/d/1HZSC0o3meC7Bk-UINMcg0y4MnKDCdkZB/view) | Leitura dirigida das zonas da adrenal e seus hormônios, como base fisiológica. Critérios do incidentaloma vêm da ESE; a pasta rotulada como incidentaloma contém um livro de insuficiência adrenal, não creditado neste recorte. Arquivo no grupo “19. Adrenal - Morfofisiologia Adrenal” da coleção “Endocrinologia-extensivo”; não equivale à leitura integral da pasta. |
+| Ginecologia e Obstetrícia | `primeira-consulta-pre-natal-na-aps` | [Estratégia MED — Assistência ao Pré-Natal, livro digital](https://drive.google.com/file/d/1Rp_H0kbZkmzSXLK60PzxodOfD41M9Sg8/view) | Leitura dirigida à primeira consulta, exames iniciais e estratificação …6788 tokens truncated…à leitura integral da pasta. |
 | Cirurgia | `doenca-hemorroidaria-sangramento-retal` | Sem leitura textual: Cirurgia - Extensivo / 27. Proctologia | O candidato de slides não foi usado; capítulo apoiado na diretriz da sociedade, sem atribuição de nova leitura. |
 | Clínica Médica | `vertigem-posicional-paroxistica-benigna-reconhecimento` | Sem leitura textual: Otorrinolaringologia e Cirurgia de Cabeça e Pescoço — lacuna de vertigem posicional | Não foi identificado grupo textual dedicado na coleção; nenhuma leitura atribuída. |
 
@@ -781,3 +771,15 @@ A edição passa a 450 capítulos. As leituras abaixo são dirigidas, não abran
 | Ginecologia e Obstetrícia | `violencia-sexual-acolhimento-primeiro-atendimento` | Sem leitura textual: Ginecologia - Extensivo / 20. Assistência à Vítima de Violência Sexual | Os candidatos examinados foram excluídos por marca explícita de republicação não autorizada. Síntese temática com documentos oficiais, sem crédito de leitura. |
 | Ginecologia e Obstetrícia | `ulcera-genital-avaliacao-sifilis-herpes` | Sem leitura textual: Ginecologia - Extensivo / 19. Úlceras Genitais | Os candidatos examinados foram excluídos por marca explícita de republicação não autorizada. Síntese própria a partir do PCDT, sem crédito de leitura. |
 | Pediatria | `crianca-rebaixamento-consciencia-avaliacao-inicial` | Sem leitura textual: Pediatria - Extensivo / 43. Emergências Pediátricas; Neurologia-Extensivo / 1. Coma e Alterações da Consciência | Os candidatos examinados foram excluídos por marca explícita de republicação não autorizada. Síntese temática do cenário pediátrico com diretrizes oficiais, sem crédito de leitura. |
+
+## Lote de clínica infecciosa e segurança da assistência: cinco capítulos
+
+A edição passa a 455 capítulos. As leituras abaixo são dirigidas, não abrangem as questões, ilustrações ou o conjunto completo de arquivos dos grupos. Condutas ou gabaritos dos capítulos já revisados não foram alterados.
+
+| Área | Capítulo | Fonte do Drive | Escopo da leitura |
+|---|---|---|---|
+| Clínica Médica | `leptospirose-pos-enchente-sinais-de-gravidade` | Sem leitura textual: Infectologia - Extensivo / 2. Leptospirose | Os candidatos examinados foram excluídos por marca explícita de republicação não autorizada. Síntese temática com documentos oficiais e sem crédito de leitura. |
+| Clínica Médica | `influenza-suspeita-gravidade-e-antiviral-oportuno` | Sem leitura textual: Infectologia - Extensivo / 5. Influenza | Os candidatos examinados foram excluídos por marca explícita de republicação não autorizada. Síntese temática com documentos oficiais e sem crédito de leitura. |
+| Clínica Médica | `estrongiloidiase-avaliar-antes-imunossupressao` | Sem leitura textual: Infectologia - Extensivo / 12. Parasitoses | Os candidatos examinados foram excluídos por marca explícita de republicação não autorizada. Síntese temática com referência oficial e sem crédito de leitura. |
+| Clínica Médica | `cateter-vesical-revisao-diaria-prevencao-infeccao` | Sem leitura textual: Infectologia - Extensivo / 15. Infecções Relacionadas à Assistência em Saúde - IRAS | Os candidatos examinados foram excluídos por marca explícita de republicação não autorizada. Síntese temática com protocolo oficial e sem crédito de leitura. |
+| Clínica Médica | `antibiotico-empirico-revisao-estruturada` | Sem leitura textual: Infectologia - Extensivo / 8. Antibióticos | Os candidatos examinados foram excluídos por marca explícita de republicação não autorizada. Síntese temática com diretriz oficial e sem crédito de leitura. |
