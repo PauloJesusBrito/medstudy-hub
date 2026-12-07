@@ -1,0 +1,135 @@
+{
+  "schemaVersion": 1,
+  "id": "hematoma-vulvovaginal-puerperal-reconhecimento",
+  "legacyIndex": null,
+  "area": "Ginecologia e Obstetrícia",
+  "specialty": "Obstetrícia",
+  "title": "Hematoma vulvovaginal no puerpério: quando suspeitar",
+  "subtitle": "Dor desproporcional, sangramento oculto e avaliação de gravidade",
+  "summary": [
+    [
+      "Dor localizada intensa pode ser pista de sangramento oculto",
+      "No pós-parto, dor ou pressão perineal intensa, progressiva ou desproporcional pode acompanhar acúmulo de sangue vulvar ou vaginal. Pouco sangue visível não exclui perda significativa; observe aumento de volume, retenção urinária e alterações de perfusão."
+    ],
+    [
+      "Reavalie a pessoa e não apenas a ferida",
+      "Examine quando for seguro, acompanhe sinais vitais e chame avaliação obstétrica. Taquicardia, hipotensão ou massa que aumenta exigem resposta rápida. A localização e extensão podem demandar imagem quando a apresentação não é clara e isso não atrasa o cuidado necessário."
+    ],
+    [
+      "Estabilidade e expansão orientam a próxima decisão",
+      "Hematomas pequenos não expansivos na pessoa estável podem ter conduta diferente dos que crescem ou causam instabilidade. A equipe deve considerar tratamento, reavaliação seriada e suporte conforme o cenário. Dor e deterioração não devem ser atribuídas automaticamente à sutura."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Dor localizada intensa pode ser pista de sangramento oculto",
+      "html": "<p>No pós-parto, dor ou pressão perineal intensa, progressiva ou desproporcional pode acompanhar acúmulo de sangue vulvar ou vaginal. Pouco sangue visível não exclui perda significativa; observe aumento de volume, retenção urinária e alterações de perfusão.</p>"
+    },
+    {
+      "title": "Reavalie a pessoa e não apenas a ferida",
+      "html": "<p>Examine quando for seguro, acompanhe sinais vitais e chame avaliação obstétrica. Taquicardia, hipotensão ou massa que aumenta exigem resposta rápida. A localização e extensão podem demandar imagem quando a apresentação não é clara e isso não atrasa o cuidado necessário.</p>"
+    },
+    {
+      "title": "Estabilidade e expansão orientam a próxima decisão",
+      "html": "<p>Hematomas pequenos não expansivos na pessoa estável podem ter conduta diferente dos que crescem ou causam instabilidade. A equipe deve considerar tratamento, reavaliação seriada e suporte conforme o cenário. Dor e deterioração não devem ser atribuídas automaticamente à sutura.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "VVOG-CRGOLFB — orientação clínica sobre trauma perineal obstétrico",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12369434/"
+    },
+    {
+      "title": "OMS — recomendações de primeira resposta à hemorragia pós-parto",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK619233/table/ch3.tab33/"
+    }
+  ],
+  "case": {
+    "title": "Dor fora do esperado e taquicardia pós-parto",
+    "presentation": "Puérpera tem dor perineal progressiva, aumento de volume unilateral e frequência cardíaca crescente, com pouco sangramento visível.",
+    "question": "Qual é a prioridade?",
+    "options": [
+      "Considerar recuperação normal e reavaliar apenas na alta",
+      "Avaliar imediatamente possível hematoma em expansão e sangramento oculto",
+      "Descartar perda de sangue pelo pouco sangramento externo",
+      "Orientar apenas repouso domiciliar"
+    ],
+    "answer": 1,
+    "explanation": "Dor progressiva e sinais sistêmicos com massa unilateral podem sugerir hematoma e justificam avaliação de urgência.",
+    "reference": {
+      "title": "VVOG-CRGOLFB — orientação clínica sobre trauma perineal obstétrico",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12369434/"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "hematoma-vulvovaginal-puerperal-reconhecimento:f001",
+      "question": "Ausência de sangramento externo intenso exclui hematoma significativo?",
+      "answer": "Não. O sangue pode se acumular em tecidos, e é preciso considerar sinais vitais e evolução."
+    },
+    {
+      "id": "hematoma-vulvovaginal-puerperal-reconhecimento:f002",
+      "question": "O que torna o quadro mais urgente?",
+      "answer": "Instabilidade, crescimento da massa, dor importante progressiva ou evidência de comprometimento da perfusão."
+    }
+  ],
+  "questions": [
+    {
+      "id": "hematoma-vulvovaginal-puerperal-reconhecimento:q001",
+      "stem": "Duas horas após parto vaginal, uma puérpera refere dor perineal que piora rapidamente e sensação de pressão. Há tumefação unilateral recente, pouca perda vaginal visível e taquicardia em comparação com o controle anterior. Ela ainda não foi reexaminada desde que a dor aumentou. A equipe discute se deve aguardar a próxima avaliação de rotina.\n\nQual é a resposta mais apropriada?",
+      "options": [
+        "Reavaliar com urgência, pensando em hematoma expansivo e sangramento oculto",
+        "Aguardar porque a quantidade visível de sangue é pequena",
+        "Explicar que toda dor perineal crescente é efeito esperado da sutura",
+        "Solicitar imagem de forma eletiva e deixar de monitorar sinais vitais até o resultado"
+      ],
+      "answer": 0,
+      "explanation": "A combinação sugere possibilidade de sangramento oculto e alteração hemodinâmica incipiente; exame obstétrico e monitorização imediatos são pertinentes neste cenário.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Duas horas após parto vaginal, uma puérpera refere dor perineal que piora rapidamente e sensação de pressão. Há tumefação unilateral recente, pouca perda vaginal visível e taquicardia em comparação com o controle anterior. Ela ainda não foi reexaminada desde que a dor aumentou. A equipe discute se deve aguardar a próxima avaliação de rotina.\n\nQual é a resposta mais apropriada?",
+        "options": [
+          "Reavaliar com urgência, pensando em hematoma expansivo e sangramento oculto",
+          "Aguardar porque a quantidade visível de sangue é pequena",
+          "Explicar que toda dor perineal crescente é efeito esperado da sutura",
+          "Solicitar imagem de forma eletiva e deixar de monitorar sinais vitais até o resultado"
+        ],
+        "answer": 0,
+        "why": [
+          "A combinação sugere possibilidade de sangramento oculto e alteração hemodinâmica incipiente; exame obstétrico e monitorização imediatos são pertinentes neste cenário.",
+          "A perda externa não reflete necessariamente o volume acumulado nos tecidos e não é suficiente para tranquilizar diante dos outros achados.",
+          "Dor desproporcional ou em progressão com tumefação e taquicardia precisa ser investigada, não atribuída automaticamente a um desconforto pós-parto habitual.",
+          "Imagem pode ajudar em casos selecionados, mas não substitui reavaliação clínica e não deve adiar resposta quando há suspeita de deterioração."
+        ],
+        "key": "Pouca exteriorização de sangue não exclui perda significativa após o parto.",
+        "ref": "VVOG-CRGOLFB — orientação clínica sobre trauma perineal obstétrico",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12369434/",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "O slide e o resumo do grupo têm marca de republicação não autorizada e não foram usados para produzir o capítulo.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": false,
+    "externalReview": [
+      {
+        "title": "VVOG-CRGOLFB — orientação clínica sobre trauma perineal obstétrico",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12369434/",
+        "scope": "Reconhecimento de hematoma puerperal, avaliação de tamanho, expansão e estabilidade."
+      },
+      {
+        "title": "OMS — recomendações de primeira resposta à hemorragia pós-parto",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK619233/table/ch3.tab33/",
+        "scope": "Avaliação imediata da causa de sangramento pós-parto e escalonamento de resposta."
+      }
+    ],
+    "sourceCoverage": []
+  }
+}

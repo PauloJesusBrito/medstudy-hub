@@ -1,0 +1,135 @@
+{
+  "schemaVersion": 1,
+  "id": "vasa-previa-suspeita-e-confirmacao",
+  "legacyIndex": null,
+  "area": "Ginecologia e Obstetrícia",
+  "specialty": "Obstetrícia",
+  "title": "Vasa prévia: quando suspeitar e por que o Doppler é decisivo",
+  "subtitle": "Vasos fetais sobre o colo, fatores de risco e urgência após ruptura de membranas",
+  "summary": [
+    [
+      "Diferencie vaso fetal desprotegido de placenta baixa",
+      "Na vasa prévia, vasos fetais desprotegidos pelas estruturas habituais percorrem as membranas perto ou sobre o orifício interno do colo. Placenta baixa no segundo trimestre, lobos acessórios e inserção velamentosa do cordão elevam a suspeita, mas não fecham o diagnóstico."
+    ],
+    [
+      "Confirme a anatomia de forma dirigida antes do trabalho de parto",
+      "Ultrassonografia transvaginal com Doppler colorido e avaliação do padrão de fluxo ajuda a confirmar que o vaso suspeito tem origem fetal. Encaminhe para medicina fetal ou serviço obstétrico, discuta seguimento e planeje o nascimento antes de trabalho de parto ou ruptura de membranas quando o diagnóstico é confirmado."
+    ],
+    [
+      "Sangramento após romper membranas pode sinalizar emergência fetal",
+      "Sangramento vaginal após ruptura de membranas com bradicardia fetal ou outro padrão preocupante exige resposta obstétrica urgente. A estabilidade hemodinâmica materna não tranquiliza porque a fonte pode ser fetal. Não espere pela confirmação ultrassonográfica eletiva diante de sinais de comprometimento agudo."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Diferencie vaso fetal desprotegido de placenta baixa",
+      "html": "<p>Na vasa prévia, vasos fetais desprotegidos pelas estruturas habituais percorrem as membranas perto ou sobre o orifício interno do colo. Placenta baixa no segundo trimestre, lobos acessórios e inserção velamentosa do cordão elevam a suspeita, mas não fecham o diagnóstico.</p>"
+    },
+    {
+      "title": "Confirme a anatomia de forma dirigida antes do trabalho de parto",
+      "html": "<p>Ultrassonografia transvaginal com Doppler colorido e avaliação do padrão de fluxo ajuda a confirmar que o vaso suspeito tem origem fetal. Encaminhe para medicina fetal ou serviço obstétrico, discuta seguimento e planeje o nascimento antes de trabalho de parto ou ruptura de membranas quando o diagnóstico é confirmado.</p>"
+    },
+    {
+      "title": "Sangramento após romper membranas pode sinalizar emergência fetal",
+      "html": "<p>Sangramento vaginal após ruptura de membranas com bradicardia fetal ou outro padrão preocupante exige resposta obstétrica urgente. A estabilidade hemodinâmica materna não tranquiliza porque a fonte pode ser fetal. Não espere pela confirmação ultrassonográfica eletiva diante de sinais de comprometimento agudo.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "Society for Maternal-Fetal Medicine — diagnóstico e manejo de vasa prévia",
+      "url": "https://publications.smfm.org/publications/215-society-for-maternal-fetal-medicine-consult-series-37/"
+    },
+    {
+      "title": "RCOG — diretriz de vasa prévia",
+      "url": "https://www.rcog.org.uk/guidance/browse-all-guidance/green-top-guidelines/vasa-praevia-diagnosis-and-management-green-top-guideline-27b/"
+    }
+  ],
+  "case": {
+    "title": "Imagem de vaso cruzando a região do colo",
+    "presentation": "Gestante assintomática tem imagem sugestiva de vaso em membranas próximo ao orifício interno do colo.",
+    "question": "Qual é o próximo passo apropriado?",
+    "options": [
+      "Aguardar trabalho de parto para confirmar",
+      "Avaliação obstétrica e ultrassom transvaginal com Doppler dirigido",
+      "Considerar placenta prévia confirmada somente pela visualização do vaso",
+      "Desconsiderar o achado por não haver sangramento"
+    ],
+    "answer": 1,
+    "explanation": "A anatomia e a origem fetal do vaso devem ser examinadas antes do trabalho de parto para proteger mãe e feto.",
+    "reference": {
+      "title": "Society for Maternal-Fetal Medicine — diagnóstico e manejo de vasa prévia",
+      "url": "https://publications.smfm.org/publications/215-society-for-maternal-fetal-medicine-consult-series-37/"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "vasa-previa-suspeita-e-confirmacao:f001",
+      "question": "A pressão arterial materna normal exclui gravidade após ruptura com sangramento?",
+      "answer": "Não. Na vasa prévia, a hemorragia pode ser fetal."
+    },
+    {
+      "id": "vasa-previa-suspeita-e-confirmacao:f002",
+      "question": "Que exame ajuda a confirmar o vaso suspeito próximo ao colo?",
+      "answer": "Ultrassom transvaginal com Doppler, avaliando trajeto e padrão de fluxo."
+    }
+  ],
+  "questions": [
+    {
+      "id": "vasa-previa-suspeita-e-confirmacao:q001",
+      "stem": "Uma gestante em trabalho de parto tem sangramento vaginal logo após ruptura das membranas. A pressão arterial materna está preservada, mas a monitorização mostra bradicardia fetal sustentada. Na ultrassonografia anterior, foi descrita inserção velamentosa do cordão. A equipe avalia hipóteses para o sangramento agudo.\n\nQual conduta é mais apropriada?",
+      "options": [
+        "Considerar a situação de baixo risco porque a mãe está estável",
+        "Acionar resposta obstétrica urgente, considerando vasa prévia entre as hipóteses",
+        "Aguardar um exame ambulatorial com Doppler antes de qualquer resposta",
+        "Descartar vasa prévia porque o sangramento começou após romper as membranas"
+      ],
+      "answer": 1,
+      "explanation": "A combinação é compatível com complicação fetal aguda e a equipe não deve adiar avaliação e intervenção indicadas pela situação clínica.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Uma gestante em trabalho de parto tem sangramento vaginal logo após ruptura das membranas. A pressão arterial materna está preservada, mas a monitorização mostra bradicardia fetal sustentada. Na ultrassonografia anterior, foi descrita inserção velamentosa do cordão. A equipe avalia hipóteses para o sangramento agudo.\n\nQual conduta é mais apropriada?",
+        "options": [
+          "Considerar a situação de baixo risco porque a mãe está estável",
+          "Acionar resposta obstétrica urgente, considerando vasa prévia entre as hipóteses",
+          "Aguardar um exame ambulatorial com Doppler antes de qualquer resposta",
+          "Descartar vasa prévia porque o sangramento começou após romper as membranas"
+        ],
+        "answer": 1,
+        "why": [
+          "A estabilidade materna não afasta hemorragia fetal, e uma bradicardia sustentada após ruptura com sangramento exige resposta imediata nesse contexto.",
+          "A combinação é compatível com complicação fetal aguda e a equipe não deve adiar avaliação e intervenção indicadas pela situação clínica.",
+          "A confirmação pré-natal por Doppler é importante, mas um exame eletivo não é apropriado diante de comprometimento fetal em evolução no trabalho de parto.",
+          "A ruptura de membranas pode lesar vasos fetais desprotegidos; a relação temporal, longe de afastar a hipótese, reforça a preocupação clínica."
+        ],
+        "key": "Sangramento após ruptura com bradicardia pode ser fetal, mesmo com a mãe estável.",
+        "ref": "Society for Maternal-Fetal Medicine — diagnóstico e manejo de vasa prévia",
+        "url": "https://publications.smfm.org/publications/215-society-for-maternal-fetal-medicine-consult-series-37/",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "O candidato do grupo verificado anteriormente tinha marcas de republicação não autorizada; a síntese usa diretrizes oficiais sem atribuir leitura à pasta.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": false,
+    "externalReview": [
+      {
+        "title": "Society for Maternal-Fetal Medicine — diagnóstico e manejo de vasa prévia",
+        "url": "https://publications.smfm.org/publications/215-society-for-maternal-fetal-medicine-consult-series-37/",
+        "scope": "Fatores de risco, ultrassonografia, planejamento de nascimento e urgências associadas."
+      },
+      {
+        "title": "RCOG — diretriz de vasa prévia",
+        "url": "https://www.rcog.org.uk/guidance/browse-all-guidance/green-top-guidelines/vasa-praevia-diagnosis-and-management-green-top-guideline-27b/",
+        "scope": "Confirmação pré-natal e risco de sangramento fetal quando membranas se rompem."
+      }
+    ],
+    "sourceCoverage": []
+  }
+}

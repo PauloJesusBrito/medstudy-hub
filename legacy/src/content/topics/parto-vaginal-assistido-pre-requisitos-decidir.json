@@ -1,0 +1,135 @@
+{
+  "schemaVersion": 1,
+  "id": "parto-vaginal-assistido-pre-requisitos-decidir",
+  "legacyIndex": null,
+  "area": "Ginecologia e Obstetrícia",
+  "specialty": "Obstetrícia",
+  "title": "Parto vaginal assistido: o que confirmar antes de decidir",
+  "subtitle": "Posição, descida, consentimento e plano de contingência",
+  "summary": [
+    [
+      "Indicação clínica não é suficiente por si só",
+      "Se a equipe considera o parto vaginal assistido no período expulsivo, confirme dilatação completa, membranas rotas, cabeça encaixada, posição conhecida e descida adequadamente avaliada. Se não for possível determinar a posição, obtenha avaliação adicional conforme o serviço antes de tentar o procedimento."
+    ],
+    [
+      "Avalie capacidade da equipe e alternativas disponíveis",
+      "Competência para o método, analgesia adequada, monitorização e capacidade de realizar parto por outra via se a tentativa falhar são partes da decisão. A gestante deve receber explicação e participar da decisão conforme a situação clínica."
+    ],
+    [
+      "Tenha critérios claros para não iniciar ou interromper",
+      "Uma tentativa não deve continuar automaticamente quando não há progresso ou quando pré-requisitos não estão presentes. O plano de contingência e a reavaliação contínua ajudam a reduzir atrasos e intervenções sucessivas. Esta seção trata da seleção e segurança, não de técnica do procedimento."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Indicação clínica não é suficiente por si só",
+      "html": "<p>Se a equipe considera o parto vaginal assistido no período expulsivo, confirme dilatação completa, membranas rotas, cabeça encaixada, posição conhecida e descida adequadamente avaliada. Se não for possível determinar a posição, obtenha avaliação adicional conforme o serviço antes de tentar o procedimento.</p>"
+    },
+    {
+      "title": "Avalie capacidade da equipe e alternativas disponíveis",
+      "html": "<p>Competência para o método, analgesia adequada, monitorização e capacidade de realizar parto por outra via se a tentativa falhar são partes da decisão. A gestante deve receber explicação e participar da decisão conforme a situação clínica.</p>"
+    },
+    {
+      "title": "Tenha critérios claros para não iniciar ou interromper",
+      "html": "<p>Uma tentativa não deve continuar automaticamente quando não há progresso ou quando pré-requisitos não estão presentes. O plano de contingência e a reavaliação contínua ajudam a reduzir atrasos e intervenções sucessivas. Esta seção trata da seleção e segurança, não de técnica do procedimento.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "RCOG — diretriz de parto vaginal assistido",
+      "url": "https://www.rcog.org.uk/guidance/browse-all-guidance/green-top-guidelines/assisted-vaginal-birth-green-top-guideline-no-26"
+    },
+    {
+      "title": "HSE — diretriz nacional de parto vaginal assistido de 2025",
+      "url": "https://www.rcpi.ie/Portals/0/Document%20Repository/Institute%20of%20Obstetricians%20and%20Gynaecologists/National%20Clinical%20Guidelines/2025/Full%20Guidelines/IOG_HSE_NCPG_Assisted%20Vaginal%20Birth_2025.pdf"
+    }
+  ],
+  "case": {
+    "title": "Parto instrumental cogitado sem posição conhecida",
+    "presentation": "Gestante no segundo período tem indicação potencial de abreviar o parto, mas a posição da cabeça não é conhecida com segurança.",
+    "question": "Qual é o próximo passo apropriado?",
+    "options": [
+      "Iniciar o procedimento para descobrir a posição",
+      "Reavaliar e confirmar condições, incluindo a posição, antes de decidir a via",
+      "Repetir tentativas até ter resposta",
+      "Escolher o instrumento apenas pela preferência da equipe"
+    ],
+    "answer": 1,
+    "explanation": "Posição e estação adequadamente confirmadas fazem parte dos pré-requisitos para decidir uma tentativa com segurança.",
+    "reference": {
+      "title": "RCOG — diretriz de parto vaginal assistido",
+      "url": "https://www.rcog.org.uk/guidance/browse-all-guidance/green-top-guidelines/assisted-vaginal-birth-green-top-guideline-no-26"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "parto-vaginal-assistido-pre-requisitos-decidir:f001",
+      "question": "Uma indicação de abreviar o parto substitui a avaliação dos pré-requisitos?",
+      "answer": "Não. Indicação, anatomia, condição fetal, experiência da equipe e contingência precisam ser considerados."
+    },
+    {
+      "id": "parto-vaginal-assistido-pre-requisitos-decidir:f002",
+      "question": "Que contingência deve estar planejada?",
+      "answer": "Capacidade de reavaliar e de realizar outra via de parto quando necessário, com suporte adequado."
+    }
+  ],
+  "questions": [
+    {
+      "id": "parto-vaginal-assistido-pre-requisitos-decidir:q001",
+      "stem": "Durante o segundo período do trabalho de parto, a equipe avalia abreviar o nascimento por uma indicação obstétrica. A gestante tem dilatação completa e membranas rotas, mas o examinador ainda não conhece com segurança a posição fetal. O parto vaginal assistido é considerado e há equipe disponível para decidir o próximo passo.\n\nQual é a estratégia mais apropriada?",
+      "options": [
+        "Iniciar o procedimento antes de confirmar a posição para não perder tempo",
+        "Confirmar posição e outros pré-requisitos e definir em equipe a via mais segura",
+        "Decidir apenas pela dilatação completa, sem outros critérios",
+        "Fazer tentativas repetidas se houver pouca progressão, sem reavaliar"
+      ],
+      "answer": 1,
+      "explanation": "Confirmar condições e discutir alternativas preserva a segurança e permite escolher uma estratégia compatível com a situação fetal, materna e a capacidade local.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Durante o segundo período do trabalho de parto, a equipe avalia abreviar o nascimento por uma indicação obstétrica. A gestante tem dilatação completa e membranas rotas, mas o examinador ainda não conhece com segurança a posição fetal. O parto vaginal assistido é considerado e há equipe disponível para decidir o próximo passo.\n\nQual é a estratégia mais apropriada?",
+        "options": [
+          "Iniciar o procedimento antes de confirmar a posição para não perder tempo",
+          "Confirmar posição e outros pré-requisitos e definir em equipe a via mais segura",
+          "Decidir apenas pela dilatação completa, sem outros critérios",
+          "Fazer tentativas repetidas se houver pouca progressão, sem reavaliar"
+        ],
+        "answer": 1,
+        "why": [
+          "O desconhecimento da posição é relevante para a segurança e não se resolve iniciando o procedimento sem avaliação adequada da apresentação fetal.",
+          "Confirmar condições e discutir alternativas preserva a segurança e permite escolher uma estratégia compatível com a situação fetal, materna e a capacidade local.",
+          "Dilatação completa é necessária, mas não garante isoladamente que uma tentativa seja indicada ou que a apresentação fetal seja adequada para ela.",
+          "Falta de progressão exige reavaliação e pode demandar outra via; insistir sem critérios prévios de interrupção pode adicionar risco e atraso."
+        ],
+        "key": "A indicação e os pré-requisitos são perguntas separadas antes da decisão.",
+        "ref": "RCOG — diretriz de parto vaginal assistido",
+        "url": "https://www.rcog.org.uk/guidance/browse-all-guidance/green-top-guidelines/assisted-vaginal-birth-green-top-guideline-no-26",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "A apostila e o resumo verificados exibiram marcas de republicação não autorizada. A síntese segue as referências oficiais.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": false,
+    "externalReview": [
+      {
+        "title": "RCOG — diretriz de parto vaginal assistido",
+        "url": "https://www.rcog.org.uk/guidance/browse-all-guidance/green-top-guidelines/assisted-vaginal-birth-green-top-guideline-no-26",
+        "scope": "Indicações, pré-requisitos, capacidade da equipe e decisão compartilhada."
+      },
+      {
+        "title": "HSE — diretriz nacional de parto vaginal assistido de 2025",
+        "url": "https://www.rcpi.ie/Portals/0/Document%20Repository/Institute%20of%20Obstetricians%20and%20Gynaecologists/National%20Clinical%20Guidelines/2025/Full%20Guidelines/IOG_HSE_NCPG_Assisted%20Vaginal%20Birth_2025.pdf",
+        "scope": "Checklist de segurança e reavaliação quando as condições não são satisfeitas."
+      }
+    ],
+    "sourceCoverage": []
+  }
+}

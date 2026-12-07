@@ -1,0 +1,126 @@
+{
+  "schemaVersion": 1,
+  "id": "oligodramnio-no-terceiro-trimestre-avaliacao",
+  "legacyIndex": null,
+  "area": "Ginecologia e Obstetrícia",
+  "specialty": "Obstetrícia",
+  "title": "Oligodrâmnio no terceiro trimestre: como interpretar o achado",
+  "subtitle": "Método de medida, perda de líquido e crescimento fetal",
+  "summary": [
+    [
+      "Saiba qual medida foi usada",
+      "O maior bolsão vertical livre de cordão e partes fetais e o índice de líquido amniótico são técnicas diferentes. Confira o método, a adequação da imagem e o contexto antes de interpretar um valor isolado. Um achado de pouco líquido é uma pista que pede investigação, não um diagnóstico etiológico."
+    ],
+    [
+      "Não rotule como isolado se houver outros sinais",
+      "Pergunte sobre perda de líquido, redução dos movimentos fetais e comorbidades. Avalie idade gestacional, crescimento fetal e sinais de disfunção placentária conforme o caso. Perda vaginal aquosa persistente exige avaliação obstétrica para ruptura de membranas, sem depender só da medida ultrassonográfica."
+    ],
+    [
+      "Organize seguimento de acordo com o quadro, não com o número sozinho",
+      "Momento e tipo de vigilância ou intervenção dependem da causa, idade gestacional, crescimento fetal e achados maternos e fetais. Sintomas de alerta pedem avaliação pronta. Na ausência de outras alterações, confirme a avaliação com a equipe e deixe o retorno definido."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Saiba qual medida foi usada",
+      "html": "<p>O maior bolsão vertical livre de cordão e partes fetais e o índice de líquido amniótico são técnicas diferentes. Confira o método, a adequação da imagem e o contexto antes de interpretar um valor isolado. Um achado de pouco líquido é uma pista que pede investigação, não um diagnóstico etiológico.</p>"
+    },
+    {
+      "title": "Não rotule como isolado se houver outros sinais",
+      "html": "<p>Pergunte sobre perda de líquido, redução dos movimentos fetais e comorbidades. Avalie idade gestacional, crescimento fetal e sinais de disfunção placentária conforme o caso. Perda vaginal aquosa persistente exige avaliação obstétrica para ruptura de membranas, sem depender só da medida ultrassonográfica.</p>"
+    },
+    {
+      "title": "Organize seguimento de acordo com o quadro, não com o número sozinho",
+      "html": "<p>Momento e tipo de vigilância ou intervenção dependem da causa, idade gestacional, crescimento fetal e achados maternos e fetais. Sintomas de alerta pedem avaliação pronta. Na ausência de outras alterações, confirme a avaliação com a equipe e deixe o retorno definido.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "ISUOG — ultrassonografia obstétrica no terceiro trimestre",
+      "url": "https://www.isuog.org/resource/isuog-practice-guidelines-performance-of-third-trimester-obstetric.html"
+    }
+  ],
+  "case": {
+    "title": "Baixo bolsão com perda vaginal aquosa",
+    "presentation": "Gestante no terceiro trimestre tem ultrassom com pouco líquido e relata saída persistente de líquido claro desde ontem.",
+    "question": "Qual é a melhor interpretação inicial?",
+    "options": [
+      "O volume baixo confirma ruptura sem outra avaliação",
+      "Avaliar obstetricamente possível ruptura e o bem-estar fetal",
+      "Aguardar o ultrassom seguinte sem examinar",
+      "Rotular imediatamente como oligodrâmnio isolado"
+    ],
+    "answer": 1,
+    "explanation": "A perda de líquido muda o diferencial e não permite classificar o quadro como isolado sem avaliação.",
+    "reference": {
+      "title": "ISUOG — ultrassonografia obstétrica no terceiro trimestre",
+      "url": "https://www.isuog.org/resource/isuog-practice-guidelines-performance-of-third-trimester-obstetric.html"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "oligodramnio-no-terceiro-trimestre-avaliacao:f001",
+      "question": "Índice de líquido e maior bolsão são a mesma medida?",
+      "answer": "Não. São técnicas diferentes, com interpretação e critérios próprios."
+    },
+    {
+      "id": "oligodramnio-no-terceiro-trimestre-avaliacao:f002",
+      "question": "Uma única medida de líquido baixo comprova a causa?",
+      "answer": "Não. Ela precisa ser interpretada junto com história, crescimento fetal e possibilidade de ruptura de membranas."
+    }
+  ],
+  "questions": [
+    {
+      "id": "oligodramnio-no-terceiro-trimestre-avaliacao:q001",
+      "stem": "Uma gestante de 34 semanas traz ultrassonografia em que o maior bolsão vertical foi descrito como baixo. Refere saída persistente de líquido claro pela vagina desde o dia anterior, mas ainda sente movimentos fetais. A família pergunta se a medida permite dizer que é apenas oligodrâmnio isolado e se pode aguardar em casa.\n\nQual é a orientação mais adequada?",
+      "options": [
+        "Confirmar oligodrâmnio isolado e aguardar o parto sem avaliação",
+        "Avaliar prontamente possível ruptura de membranas e bem-estar materno e fetal",
+        "Concluir a causa só pelo valor do bolsão",
+        "Descartar necessidade de avaliação porque há movimentos fetais"
+      ],
+      "answer": 1,
+      "explanation": "A presença de perda persistente indica avaliação obstétrica para esclarecer ruptura e verificar o quadro materno e fetal, sem esperar novo exame isolado.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Uma gestante de 34 semanas traz ultrassonografia em que o maior bolsão vertical foi descrito como baixo. Refere saída persistente de líquido claro pela vagina desde o dia anterior, mas ainda sente movimentos fetais. A família pergunta se a medida permite dizer que é apenas oligodrâmnio isolado e se pode aguardar em casa.\n\nQual é a orientação mais adequada?",
+        "options": [
+          "Confirmar oligodrâmnio isolado e aguardar o parto sem avaliação",
+          "Avaliar prontamente possível ruptura de membranas e bem-estar materno e fetal",
+          "Concluir a causa só pelo valor do bolsão",
+          "Descartar necessidade de avaliação porque há movimentos fetais"
+        ],
+        "answer": 1,
+        "why": [
+          "Perda vaginal aquosa é um achado adicional que impede chamar o quadro de isolado antes de avaliar o motivo do baixo volume.",
+          "A presença de perda persistente indica avaliação obstétrica para esclarecer ruptura e verificar o quadro materno e fetal, sem esperar novo exame isolado.",
+          "A medida informa sobre volume, mas não determina se houve ruptura de membranas, alteração placentária ou outra causa do oligodrâmnio aparente.",
+          "Movimentos presentes são informação útil, mas não afastam ruptura ou outros problemas que justificam avaliação diante da história e do achado ultrassonográfico."
+        ],
+        "key": "Se existe perda vaginal aquosa, investigue a causa antes de classificar o oligodrâmnio.",
+        "ref": "ISUOG — ultrassonografia obstétrica no terceiro trimestre",
+        "url": "https://www.isuog.org/resource/isuog-practice-guidelines-performance-of-third-trimester-obstetric.html",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "O resumo do grupo verificado exibe marca de republicação não autorizada e não foi usado. Síntese original da diretriz.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": false,
+    "externalReview": [
+      {
+        "title": "ISUOG — ultrassonografia obstétrica no terceiro trimestre",
+        "url": "https://www.isuog.org/resource/isuog-practice-guidelines-performance-of-third-trimester-obstetric.html",
+        "scope": "Medidas do líquido amniótico e integração com crescimento e avaliação obstétrica."
+      }
+    ],
+    "sourceCoverage": []
+  }
+}
