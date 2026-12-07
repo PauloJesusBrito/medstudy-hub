@@ -1,0 +1,135 @@
+{
+  "schemaVersion": 1,
+  "id": "insuficiencia-hepatica-aguda-encefalopatia-e-inr",
+  "legacyIndex": null,
+  "area": "Urgência e Emergência",
+  "specialty": "Hepatologia",
+  "title": "Insuficiência hepática aguda: encefalopatia e INR mudam a urgência",
+  "subtitle": "Reconheça falência hepática sem cirrose conhecida e acione avaliação especializada",
+  "summary": [
+    [
+      "Não use o pico de transaminases como único marcador de gravidade",
+      "A insuficiência hepática aguda envolve alteração recente da função hepática com coagulopatia e encefalopatia em pessoa sem cirrose prévia conhecida. Transaminases ajudam a reconhecer a lesão, mas função de síntese, glicemia, estado mental e sinais sistêmicos orientam a urgência."
+    ],
+    [
+      "Confusão nova e INR elevado exigem resposta rápida",
+      "Avalie causas reversíveis de alteração mental e lesão hepática, incluindo medicamentos e exposições relevantes, em paralelo ao suporte clínico. A suspeita de falência deve motivar avaliação especializada precoce, sem esperar que a causa esteja totalmente esclarecida."
+    ],
+    [
+      "Organize transferência e monitorização antes da deterioração",
+      "O contato com serviço capaz de manejar insuficiência hepática aguda e avaliar transplante quando indicado não deve depender da evolução até coma. Monitorize complicações conforme o protocolo local e não confunda este cenário com descompensação em cirrose conhecida, que tem avaliação própria."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Não use o pico de transaminases como único marcador de gravidade",
+      "html": "<p>A insuficiência hepática aguda envolve alteração recente da função hepática com coagulopatia e encefalopatia em pessoa sem cirrose prévia conhecida. Transaminases ajudam a reconhecer a lesão, mas função de síntese, glicemia, estado mental e sinais sistêmicos orientam a urgência.</p>"
+    },
+    {
+      "title": "Confusão nova e INR elevado exigem resposta rápida",
+      "html": "<p>Avalie causas reversíveis de alteração mental e lesão hepática, incluindo medicamentos e exposições relevantes, em paralelo ao suporte clínico. A suspeita de falência deve motivar avaliação especializada precoce, sem esperar que a causa esteja totalmente esclarecida.</p>"
+    },
+    {
+      "title": "Organize transferência e monitorização antes da deterioração",
+      "html": "<p>O contato com serviço capaz de manejar insuficiência hepática aguda e avaliar transplante quando indicado não deve depender da evolução até coma. Monitorize complicações conforme o protocolo local e não confunda este cenário com descompensação em cirrose conhecida, que tem avaliação própria.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "AASLD/AST — avaliação para transplante hepático em adultos",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13070310/"
+    },
+    {
+      "title": "AASLD — reconhecimento e manejo da insuficiência hepática aguda",
+      "url": "https://www.aasld.org/liver-fellow-network/core-series/back-basics/defining-and-managing-acute-liver-failure"
+    }
+  ],
+  "case": {
+    "title": "Icterícia recente com confusão e coagulopatia",
+    "presentation": "Adulto sem cirrose conhecida tem icterícia recente, confusão e INR de 2,0.",
+    "question": "Qual é a prioridade?",
+    "options": [
+      "Esperar sorologias em consulta de rotina",
+      "Reconhecer possível insuficiência hepática aguda e acionar avaliação de urgência",
+      "Considerar gravidade apenas se as transaminases continuarem subindo",
+      "Atribuir confusão automaticamente a privação de sono"
+    ],
+    "answer": 1,
+    "explanation": "Coagulopatia e alteração mental de início recente com lesão hepática exigem avaliação urgente.",
+    "reference": {
+      "title": "AASLD/AST — avaliação para transplante hepático em adultos",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13070310/"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "insuficiencia-hepatica-aguda-encefalopatia-e-inr:f001",
+      "question": "Transaminases isoladas indicam insuficiência hepática aguda?",
+      "answer": "Não. Avalie função de síntese e estado neurológico no contexto clínico."
+    },
+    {
+      "id": "insuficiencia-hepatica-aguda-encefalopatia-e-inr:f002",
+      "question": "É necessário conhecer a causa antes de procurar um serviço especializado?",
+      "answer": "Não. Investigação etiológica e encaminhamento urgente podem ocorrer em paralelo."
+    }
+  ],
+  "questions": [
+    {
+      "id": "insuficiencia-hepatica-aguda-encefalopatia-e-inr:q001",
+      "stem": "Uma mulher sem história conhecida de cirrose apresenta icterícia há poucos dias e evolui com confusão. O INR está em 2,1 e há evidência de lesão hepática recente. A família não conhece a causa e a equipe pensa em aguardar a conclusão da investigação de hepatites antes de discutir um centro de referência.\n\nQual é o passo mais adequado?",
+      "options": [
+        "Aguardar todos os resultados antes de contatar uma equipe especializada",
+        "Tratar como suspeita de insuficiência hepática aguda e organizar atendimento e referência urgentes",
+        "Avaliar gravidade apenas pelo maior valor de ALT",
+        "Dispensar acompanhamento especializado se não houver sangramento visível"
+      ],
+      "answer": 1,
+      "explanation": "A combinação sugere falência hepática aguda, e suporte e contato com centro especializado devem ser coordenados enquanto se investiga a etiologia.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Uma mulher sem história conhecida de cirrose apresenta icterícia há poucos dias e evolui com confusão. O INR está em 2,1 e há evidência de lesão hepática recente. A família não conhece a causa e a equipe pensa em aguardar a conclusão da investigação de hepatites antes de discutir um centro de referência.\n\nQual é o passo mais adequado?",
+        "options": [
+          "Aguardar todos os resultados antes de contatar uma equipe especializada",
+          "Tratar como suspeita de insuficiência hepática aguda e organizar atendimento e referência urgentes",
+          "Avaliar gravidade apenas pelo maior valor de ALT",
+          "Dispensar acompanhamento especializado se não houver sangramento visível"
+        ],
+        "answer": 1,
+        "why": [
+          "A investigação etiológica é importante, mas não deve adiar reconhecimento de falência e eventual transferência diante de coagulopatia e alteração neurológica recentes.",
+          "A combinação sugere falência hepática aguda, e suporte e contato com centro especializado devem ser coordenados enquanto se investiga a etiologia.",
+          "ALT mede lesão, não substitui estado mental, função de síntese ou avaliação das complicações que determinam a urgência e o local de cuidado.",
+          "A ausência de sangramento exteriorizado não afasta gravidade e não reduz a importância do INR alterado associado à confusão de início recente."
+        ],
+        "key": "Encaminhe pela falência suspeita, não apenas quando souber sua causa.",
+        "ref": "AASLD/AST — avaliação para transplante hepático em adultos",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13070310/",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Resumo e slide consultados na triagem têm marcas explícitas de republicação não autorizada. A síntese usa orientações oficiais.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": false,
+    "externalReview": [
+      {
+        "title": "AASLD/AST — avaliação para transplante hepático em adultos",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13070310/",
+        "scope": "Reconhecimento e encaminhamento para avaliação especializada na insuficiência hepática aguda."
+      },
+      {
+        "title": "AASLD — reconhecimento e manejo da insuficiência hepática aguda",
+        "url": "https://www.aasld.org/liver-fellow-network/core-series/back-basics/defining-and-managing-acute-liver-failure",
+        "scope": "Diferença entre lesão e falência, coagulopatia, encefalopatia e necessidade de transferência precoce."
+      }
+    ],
+    "sourceCoverage": []
+  }
+}

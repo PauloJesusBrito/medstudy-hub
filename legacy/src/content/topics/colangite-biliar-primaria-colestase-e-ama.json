@@ -1,0 +1,135 @@
+{
+  "schemaVersion": 1,
+  "id": "colangite-biliar-primaria-colestase-e-ama",
+  "legacyIndex": null,
+  "area": "Clínica Médica",
+  "specialty": "Hepatologia",
+  "title": "Colangite biliar primária: quando investigar colestase persistente",
+  "subtitle": "Fosfatase alcalina, anticorpo antimitocôndria e exclusão de obstrução",
+  "summary": [
+    [
+      "Confirme que o padrão é colestático e procure outras causas",
+      "Elevação persistente de fosfatase alcalina de origem hepática, com ou sem prurido, orienta a investigação. Rever medicamentos, sintomas, outros marcadores e ultrassom ajuda a distinguir obstrução biliar e outras hepatopatias de uma colestase intra-hepática."
+    ],
+    [
+      "Integre exames em vez de usar um autoanticorpo sozinho",
+      "No contexto adequado, fosfatase alcalina elevada de padrão colestático e anticorpo antimitocôndria positivo podem sustentar o diagnóstico após excluir causas alternativas. Alguns anticorpos específicos ou histologia podem ser úteis quando a interpretação é menos clara. Um anticorpo isolado não define a doença em qualquer cenário."
+    ],
+    [
+      "Biópsia não é obrigatória em todos os casos típicos",
+      "A avaliação especializada considera histologia em situações atípicas, como perfil discordante ou suspeita de outra hepatopatia ou sobreposição. Reconhecer o padrão permite orientar o seguimento sem confundir a condição autoimune crônica com colangite infecciosa aguda."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Confirme que o padrão é colestático e procure outras causas",
+      "html": "<p>Elevação persistente de fosfatase alcalina de origem hepática, com ou sem prurido, orienta a investigação. Rever medicamentos, sintomas, outros marcadores e ultrassom ajuda a distinguir obstrução biliar e outras hepatopatias de uma colestase intra-hepática.</p>"
+    },
+    {
+      "title": "Integre exames em vez de usar um autoanticorpo sozinho",
+      "html": "<p>No contexto adequado, fosfatase alcalina elevada de padrão colestático e anticorpo antimitocôndria positivo podem sustentar o diagnóstico após excluir causas alternativas. Alguns anticorpos específicos ou histologia podem ser úteis quando a interpretação é menos clara. Um anticorpo isolado não define a doença em qualquer cenário.</p>"
+    },
+    {
+      "title": "Biópsia não é obrigatória em todos os casos típicos",
+      "html": "<p>A avaliação especializada considera histologia em situações atípicas, como perfil discordante ou suspeita de outra hepatopatia ou sobreposição. Reconhecer o padrão permite orientar o seguimento sem confundir a condição autoimune crônica com colangite infecciosa aguda.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "AASLD — diretrizes sobre colangite biliar primária",
+      "url": "https://www.aasld.org/practice-guidelines/primary-biliary-cholangitis"
+    },
+    {
+      "title": "NIDDK — diagnóstico da colangite biliar primária",
+      "url": "https://www.niddk.nih.gov/health-information/liver-disease/primary-biliary-cirrhosis/diagnosis/"
+    }
+  ],
+  "case": {
+    "title": "Prurido e padrão colestático sem dilatação das vias biliares",
+    "presentation": "Pessoa com fosfatase alcalina persistentemente elevada e anticorpo antimitocôndria positivo tem ultrassom sem sinais de obstrução.",
+    "question": "Qual é a interpretação mais apropriada?",
+    "options": [
+      "Considerar colangite biliar primária e avaliar o conjunto com hepatologia",
+      "Diagnosticar colangite aguda infecciosa só pelo nome",
+      "Afastar doença hepática porque a via biliar não está dilatada",
+      "Confirmar doença pelo anticorpo sem considerar nenhum outro dado"
+    ],
+    "answer": 0,
+    "explanation": "A combinação de colestase e anticorpo típico, no contexto apropriado, é compatível com colangite biliar primária.",
+    "reference": {
+      "title": "AASLD — diretrizes sobre colangite biliar primária",
+      "url": "https://www.aasld.org/practice-guidelines/primary-biliary-cholangitis"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "colangite-biliar-primaria-colestase-e-ama:f001",
+      "question": "Anticorpo antimitocôndria positivo sozinho confirma colangite biliar primária em toda pessoa?",
+      "answer": "Não. Avalie padrão de lesão, origem hepática, imagem e diagnósticos alternativos."
+    },
+    {
+      "id": "colangite-biliar-primaria-colestase-e-ama:f002",
+      "question": "Todo quadro típico exige biópsia prévia?",
+      "answer": "Não. A biópsia tem papel em casos selecionados, como apresentação atípica ou suspeita de sobreposição."
+    }
+  ],
+  "questions": [
+    {
+      "id": "colangite-biliar-primaria-colestase-e-ama:q001",
+      "stem": "Uma mulher de 52 anos investiga prurido persistente e elevação predominante de fosfatase alcalina, confirmada como de origem hepática. O ultrassom não mostra obstrução e o anticorpo antimitocôndria é positivo. A equipe discute como interpretar os resultados e se a biópsia deve preceder todo diagnóstico em qualquer apresentação.\n\nQual é a melhor abordagem?",
+      "options": [
+        "Reconhecer padrão compatível com colangite biliar primária e reservar biópsia para indicações selecionadas",
+        "Afastar doença porque o ultrassom não mostra dilatação biliar",
+        "Exigir biópsia em todo quadro típico antes de qualquer discussão diagnóstica",
+        "Usar apenas o resultado do anticorpo e ignorar o padrão clínico e laboratorial"
+      ],
+      "answer": 0,
+      "explanation": "Colestase hepática persistente com anticorpo típico e sem obstrução sustenta a hipótese em contexto adequado, e biópsia não é exigida em toda apresentação.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Uma mulher de 52 anos investiga prurido persistente e elevação predominante de fosfatase alcalina, confirmada como de origem hepática. O ultrassom não mostra obstrução e o anticorpo antimitocôndria é positivo. A equipe discute como interpretar os resultados e se a biópsia deve preceder todo diagnóstico em qualquer apresentação.\n\nQual é a melhor abordagem?",
+        "options": [
+          "Reconhecer padrão compatível com colangite biliar primária e reservar biópsia para indicações selecionadas",
+          "Afastar doença porque o ultrassom não mostra dilatação biliar",
+          "Exigir biópsia em todo quadro típico antes de qualquer discussão diagnóstica",
+          "Usar apenas o resultado do anticorpo e ignorar o padrão clínico e laboratorial"
+        ],
+        "answer": 0,
+        "why": [
+          "Colestase hepática persistente com anticorpo típico e sem obstrução sustenta a hipótese em contexto adequado, e biópsia não é exigida em toda apresentação.",
+          "A ausência de dilatação torna certas causas obstrutivas menos prováveis e não exclui uma doença intra-hepática, que pode produzir o padrão descrito.",
+          "Histologia pode ajudar em casos atípicos ou na investigação de sobreposição, mas não é pré-requisito universal quando os critérios clínicos e laboratoriais são suficientes.",
+          "O autoanticorpo precisa ser interpretado junto com a colestase e a avaliação de causas alternativas para evitar diagnóstico inadequado pela sorologia isolada."
+        ],
+        "key": "O padrão colestático e a sorologia são complementares, não substitutos um do outro.",
+        "ref": "AASLD — diretrizes sobre colangite biliar primária",
+        "url": "https://www.aasld.org/practice-guidelines/primary-biliary-cholangitis",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Resumo e slide verificados exibiram marcas de republicação não autorizada. A síntese segue diretrizes clínicas oficiais e não registra leitura da pasta.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": false,
+    "externalReview": [
+      {
+        "title": "AASLD — diretrizes sobre colangite biliar primária",
+        "url": "https://www.aasld.org/practice-guidelines/primary-biliary-cholangitis",
+        "scope": "Avaliação de padrão colestático, critérios diagnósticos e papel seletivo da biópsia."
+      },
+      {
+        "title": "NIDDK — diagnóstico da colangite biliar primária",
+        "url": "https://www.niddk.nih.gov/health-information/liver-disease/primary-biliary-cirrhosis/diagnosis/",
+        "scope": "Papel de exames de sangue, imagem e avaliação complementar."
+      }
+    ],
+    "sourceCoverage": []
+  }
+}

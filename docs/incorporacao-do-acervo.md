@@ -750,3 +750,15 @@ A edição passa a 390 capítulos. As leituras abaixo são dirigidas, não abran
 | Ginecologia e Obstetrícia | `massa-anexial-ultrassom-estratificacao-inicial` | Sem leitura textual: Ginecologia - Extensivo / 14. Tumores Anexiais e Câncer de Ovário | Resumo e slide verificados exibiram marcas de republicação não autorizada. A síntese segue o ACR e não registra leitura da pasta. |
 | Ginecologia e Obstetrícia | `liquen-escleroso-vulvar-reconhecimento-e-biopsia` | Sem leitura textual: Ginecologia - Extensivo / 15. Doenças de Vulva e Vagina | Apostila, resumo e slide verificados apresentaram marcas de republicação não autorizada e não foram usados. |
 | Clínica Médica | `linfocitose-persistente-suspeita-de-llc` | Sem leitura textual: Hematologia - Extensivo / 7. Leucemias Crônicas Linfomas Mielodisplasias e Mieloproliferações | Os candidatos do grupo inicialmente consultados não forneceram texto utilizável para esta síntese. O capítulo segue os critérios oficiais sem atribuir leitura à pasta. |
+
+## Lote de integração na rede, dermatologia, trauma ocular e hepatologia: cinco capítulos
+
+A edição passa a 395 capítulos. As leituras abaixo são dirigidas, não abrangem as questões, ilustrações ou o conjunto completo de arquivos dos grupos. Condutas ou gabaritos dos capítulos já revisados não foram alterados.
+
+| Área | Capítulo | Fonte do Drive | Escopo da leitura |
+|---|---|---|---|
+| Medicina Preventiva e APS | `caps-acolhimento-e-continuidade-na-raps` | Sem leitura textual: Psiquiatria - Extensivo / 11. Psiquiatria Social e Reforma Psiquiátrica | Resumo e slide verificados têm marcas de republicação não autorizada e não foram usados. A síntese segue orientações do Ministério da Saúde. |
+| Clínica Médica | `dermatite-herpetiforme-prurido-e-iga-perilesional` | [Cartões didáticos — Dermatoses Vesicobolhosas](https://drive.google.com/file/d/1dkcC2MHqagvfyCo18DnwnPaN8FUI-csR/view) | Leitura dirigida dos conceitos factuais de associação com doença celíaca e depósito granular de IgA. Não foram reutilizados enunciados nem imagens do material. Arquivo no grupo “08. Dermatoses Vesicobolhosas” da coleção “Dermatologia- Extensivo”; não equivale à leitura integral da pasta. |
+| Urgência e Emergência | `suspeita-de-globo-ocular-aberto-protecao-inicial` | Sem leitura textual: Oftalmologia - Extensivo / 6. Traumatismos Oculares | O resumo verificado tem marca explícita de republicação não autorizada e não foi usado. Síntese clínica a partir de diretriz oficial. |
+| Clínica Médica | `colangite-biliar-primaria-colestase-e-ama` | Sem leitura textual: Hepatologia - Extensivo / 3. Hepatopatias Autoimunes | Resumo e slide verificados exibiram marcas de republicação não autorizada. A síntese segue diretrizes clínicas oficiais e não registra leitura da pasta. |
+| Urgência e Emergência | `insuficiencia-hepatica-aguda-encefalopatia-e-inr` | Sem leitura textual: Hepatologia - Extensivo / 9. Transplante Hepático e Hepatite Fulminante | Resumo e slide consultados na triagem têm marcas explícitas de republicação não autorizada. A síntese usa orientações oficiais. |
