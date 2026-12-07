@@ -1,0 +1,135 @@
+{
+  "schemaVersion": 1,
+  "id": "imc-para-idade-escolares-adolescentes",
+  "legacyIndex": null,
+  "area": "Pediatria",
+  "specialty": "Puericultura",
+  "title": "IMC para idade de 5 a 19 anos: como ler a curva sem usar cortes adultos",
+  "subtitle": "Medidas confiáveis, escore Z e acompanhamento sem estigma",
+  "summary": [
+    [
+      "Calcule o IMC e depois escolha a curva",
+      "O cálculo em kg/m² não é a classificação por si só. Use idade, sexo e referência apropriada. Na curva OMS de 5 a 19 anos, acima de +1 desvio padrão indica sobrepeso e acima de +2 indica obesidade, com subdivisões quando previstas no protocolo."
+    ],
+    [
+      "Verifique medidas e interprete trajetória",
+      "Registre técnica, repita medida inesperada e compare com valores anteriores. Estatura, desenvolvimento, contexto alimentar e condição clínica complementam a avaliação. Não aplique a tabela dos 5 aos 19 anos a crianças menores sem conferir a referência."
+    ],
+    [
+      "Converse com respeito e procure necessidades clínicas",
+      "Use linguagem neutra e compartilhe objetivos sem reduzir a criança ao peso. O resultado orienta avaliação de risco, apoio alimentar e seguimento, não identifica sozinho a causa ou a presença de comorbidades."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Calcule o IMC e depois escolha a curva",
+      "html": "<p>O cálculo em kg/m² não é a classificação por si só. Use idade, sexo e referência apropriada. Na curva OMS de 5 a 19 anos, acima de +1 desvio padrão indica sobrepeso e acima de +2 indica obesidade, com subdivisões quando previstas no protocolo.</p>"
+    },
+    {
+      "title": "Verifique medidas e interprete trajetória",
+      "html": "<p>Registre técnica, repita medida inesperada e compare com valores anteriores. Estatura, desenvolvimento, contexto alimentar e condição clínica complementam a avaliação. Não aplique a tabela dos 5 aos 19 anos a crianças menores sem conferir a referência.</p>"
+    },
+    {
+      "title": "Converse com respeito e procure necessidades clínicas",
+      "html": "<p>Use linguagem neutra e compartilhe objetivos sem reduzir a criança ao peso. O resultado orienta avaliação de risco, apoio alimentar e seguimento, não identifica sozinho a causa ou a presença de comorbidades.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "Organização Mundial da Saúde — IMC por idade dos 5 aos 19 anos",
+      "url": "https://www.who.int/tools/growth-reference-data-for-5to19-years/indicators/bmi-for-age"
+    },
+    {
+      "title": "Ministério da Saúde — orientações para medidas antropométricas",
+      "url": "https://www.gov.br/saude/pt-br/composicao/saps/vigilancia-alimentar-e-nutricional/arquivos/orientacoes-para-a-coleta-e-analise-de-dados-antropometricos-em-servicos-de-saude/view"
+    }
+  ],
+  "case": {
+    "title": "IMC calculado em escolar",
+    "presentation": "Escolar de nove anos tem IMC anotado sem sexo ou idade registrada na curva.",
+    "question": "O que falta para interpretar?",
+    "options": [
+      "Plotar em referência pediátrica por idade e sexo",
+      "Aplicar o valor de 25 kg/m² como único ponto de corte",
+      "Comparar apenas com o IMC dos adultos da família",
+      "Medir somente a estatura no retorno sem classificar"
+    ],
+    "answer": 0,
+    "explanation": "A classificação do IMC em crianças depende de referência específica de idade e sexo.",
+    "reference": {
+      "title": "Organização Mundial da Saúde — IMC por idade dos 5 aos 19 anos",
+      "url": "https://www.who.int/tools/growth-reference-data-for-5to19-years/indicators/bmi-for-age"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "imc-para-idade-escolares-adolescentes:f001",
+      "question": "Quem está acima de +2 escores Z de IMC por idade na curva de 5 a 19 anos tem qual classificação ampla da OMS?",
+      "answer": "Obesidade. Os protocolos locais podem distinguir categorias adicionais, como obesidade grave."
+    },
+    {
+      "id": "imc-para-idade-escolares-adolescentes:f002",
+      "question": "Um escore isolado caracteriza toda a situação nutricional?",
+      "answer": "Não. Trajetória, estatura, clínica e contexto familiar e alimentar completam a avaliação."
+    }
+  ],
+  "questions": [
+    {
+      "id": "imc-para-idade-escolares-adolescentes:q001",
+      "stem": "Uma criança de nove anos tem peso e altura medidos na consulta. O IMC calculado, ao ser plotado na curva apropriada da OMS para o sexo e a idade, fica em +1,5 escore Z. O responsável pergunta se deve aplicar os mesmos cortes absolutos de IMC usados para adultos.\n\nQual interpretação segue a referência dos 5 aos 19 anos?",
+      "options": [
+        "O achado corresponde a sobrepeso; confirme qualidade das medidas e acompanhe no contexto da trajetória e da saúde",
+        "O achado sempre equivale a obesidade porque está acima de +1 escore Z",
+        "A classificação depende apenas do valor absoluto de 25 kg/m² também na criança",
+        "A curva não pode ser interpretada se o peso isolado estiver na faixa esperada"
+      ],
+      "answer": 0,
+      "explanation": "Na referência, acima de +1 sem ultrapassar +2 corresponde a sobrepeso, interpretado junto de medidas confiáveis, evolução e avaliação clínica.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Uma criança de nove anos tem peso e altura medidos na consulta. O IMC calculado, ao ser plotado na curva apropriada da OMS para o sexo e a idade, fica em +1,5 escore Z. O responsável pergunta se deve aplicar os mesmos cortes absolutos de IMC usados para adultos.\n\nQual interpretação segue a referência dos 5 aos 19 anos?",
+        "options": [
+          "O achado corresponde a sobrepeso; confirme qualidade das medidas e acompanhe no contexto da trajetória e da saúde",
+          "O achado sempre equivale a obesidade porque está acima de +1 escore Z",
+          "A classificação depende apenas do valor absoluto de 25 kg/m² também na criança",
+          "A curva não pode ser interpretada se o peso isolado estiver na faixa esperada"
+        ],
+        "answer": 0,
+        "why": [
+          "Na referência, acima de +1 sem ultrapassar +2 corresponde a sobrepeso, interpretado junto de medidas confiáveis, evolução e avaliação clínica.",
+          "O limiar amplo de obesidade da curva é acima de +2, não +1. Um escore de +1,5 não atinge essa categoria.",
+          "O valor adulto não substitui a curva pediátrica, que incorpora diferenças relacionadas ao desenvolvimento, ao sexo e à idade em anos e meses.",
+          "Peso isolado não representa proporcionalidade em relação à estatura. A curva de IMC por idade continua útil quando os dados são confiáveis."
+        ],
+        "key": "Use a curva de IMC apropriada para idade e sexo e interprete com a trajetória.",
+        "ref": "Organização Mundial da Saúde — IMC por idade dos 5 aos 19 anos",
+        "url": "https://www.who.int/tools/growth-reference-data-for-5to19-years/indicators/bmi-for-age",
+        "checkedOn": "2026-12-07",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Candidatos excluídos por marca explícita de republicação não autorizada. Síntese própria de um índice antropométrico, sem crédito de leitura.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-07",
+    "acervoConsultado": false,
+    "externalReview": [
+      {
+        "title": "Organização Mundial da Saúde — IMC por idade dos 5 aos 19 anos",
+        "url": "https://www.who.int/tools/growth-reference-data-for-5to19-years/indicators/bmi-for-age",
+        "scope": "Curvas por idade e sexo e limiares de referência."
+      },
+      {
+        "title": "Ministério da Saúde — orientações para medidas antropométricas",
+        "url": "https://www.gov.br/saude/pt-br/composicao/saps/vigilancia-alimentar-e-nutricional/arquivos/orientacoes-para-a-coleta-e-analise-de-dados-antropometricos-em-servicos-de-saude/view",
+        "scope": "Coleta, índices por idade e aplicação no SISVAN."
+      }
+    ],
+    "sourceCoverage": []
+  }
+}
