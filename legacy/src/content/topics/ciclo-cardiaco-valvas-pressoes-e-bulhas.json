@@ -1,0 +1,135 @@
+{
+  "schemaVersion": 1,
+  "id": "ciclo-cardiaco-valvas-pressoes-e-bulhas",
+  "legacyIndex": null,
+  "area": "Fundamentos e habilidades médicas",
+  "specialty": "Fisiologia",
+  "title": "Ciclo cardíaco: use diferenças de pressão para entender as valvas",
+  "subtitle": "Fases isovolumétricas, ejeção e bulhas",
+  "summary": [
+    [
+      "As valvas respondem aos gradientes de pressão",
+      "Na diástole, quando a pressão ventricular cai abaixo da atrial, as valvas atrioventriculares podem abrir e permitir enchimento. Para ocorrer ejeção, a pressão ventricular precisa ultrapassar a pressão na artéria correspondente."
+    ],
+    [
+      "Em fase isovolumétrica, o volume não muda",
+      "Entre fechar as valvas atrioventriculares e abrir as semilunares, o ventrículo contrai com valvas fechadas e pressão sobe. Após o fechamento das semilunares, relaxa com valvas fechadas até pressão suficientemente baixa para novo enchimento."
+    ],
+    [
+      "Relacione bulhas ao início das fases mecânicas",
+      "B1 está associada ao fechamento das valvas atrioventriculares e B2 ao fechamento das semilunares. Diferencie um evento elétrico no ECG, que antecede a resposta mecânica, dos eventos de pressão, fluxo e ausculta."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "As valvas respondem aos gradientes de pressão",
+      "html": "<p>Na diástole, quando a pressão ventricular cai abaixo da atrial, as valvas atrioventriculares podem abrir e permitir enchimento. Para ocorrer ejeção, a pressão ventricular precisa ultrapassar a pressão na artéria correspondente.</p>"
+    },
+    {
+      "title": "Em fase isovolumétrica, o volume não muda",
+      "html": "<p>Entre fechar as valvas atrioventriculares e abrir as semilunares, o ventrículo contrai com valvas fechadas e pressão sobe. Após o fechamento das semilunares, relaxa com valvas fechadas até pressão suficientemente baixa para novo enchimento.</p>"
+    },
+    {
+      "title": "Relacione bulhas ao início das fases mecânicas",
+      "html": "<p>B1 está associada ao fechamento das valvas atrioventriculares e B2 ao fechamento das semilunares. Diferencie um evento elétrico no ECG, que antecede a resposta mecânica, dos eventos de pressão, fluxo e ausculta.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "OpenStax, Rice University — ciclo cardíaco",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-3-cardiac-cycle"
+    },
+    {
+      "title": "OpenStax, Rice University — anatomia cardíaca",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-1-heart-anatomy"
+    }
+  ],
+  "case": {
+    "title": "Pressão ventricular sobe sem mudança de volume",
+    "presentation": "Traçado mostra início de sístole com volume ventricular constante por breve intervalo.",
+    "question": "O que ocorre nesse intervalo?",
+    "options": [
+      "Contração isovolumétrica, com valvas fechadas antes da ejeção",
+      "Ejeção rápida com perda importante de volume",
+      "Enchimento passivo com valva mitral aberta",
+      "Relaxamento com queda de pressão"
+    ],
+    "answer": 0,
+    "explanation": "As valvas ficam fechadas até a pressão ventricular superar a arterial e iniciar ejeção.",
+    "reference": {
+      "title": "OpenStax, Rice University — ciclo cardíaco",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-3-cardiac-cycle"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "ciclo-cardiaco-valvas-pressoes-e-bulhas:f001",
+      "question": "Por que a valva aórtica se abre na ejeção?",
+      "answer": "Porque a pressão no ventrículo esquerdo supera a pressão na aorta."
+    },
+    {
+      "id": "ciclo-cardiaco-valvas-pressoes-e-bulhas:f002",
+      "question": "A B2 corresponde ao fechamento de quais valvas?",
+      "answer": "Das semilunares aórtica e pulmonar."
+    }
+  ],
+  "questions": [
+    {
+      "id": "ciclo-cardiaco-valvas-pressoes-e-bulhas:q001",
+      "stem": "Em uma aula, o gráfico do ventrículo esquerdo mostra que a pressão começou a subir, mas o volume permanece constante. A valva mitral acabou de fechar e a pressão ventricular ainda não superou a aórtica. O professor pede que a turma identifique a fase sem depender do nome do traçado.\n\nQual explicação é apropriada?",
+      "options": [
+        "Contração isovolumétrica, com ambas as valvas esquerdas fechadas até atingir pressão suficiente para ejeção",
+        "Ejeção, porque elevação de pressão sempre implica saída imediata de sangue pela aorta",
+        "Enchimento ventricular, porque manter o volume constante significa entrada rápida de sangue",
+        "Relaxamento isovolumétrico, porque qualquer fase com volume constante começa após fechar a aórtica"
+      ],
+      "answer": 0,
+      "explanation": "Com mitral e aórtica fechadas, o volume permanece constante enquanto a contração aumenta a pressão até poder abrir a valva aórtica.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Em uma aula, o gráfico do ventrículo esquerdo mostra que a pressão começou a subir, mas o volume permanece constante. A valva mitral acabou de fechar e a pressão ventricular ainda não superou a aórtica. O professor pede que a turma identifique a fase sem depender do nome do traçado.\n\nQual explicação é apropriada?",
+        "options": [
+          "Contração isovolumétrica, com ambas as valvas esquerdas fechadas até atingir pressão suficiente para ejeção",
+          "Ejeção, porque elevação de pressão sempre implica saída imediata de sangue pela aorta",
+          "Enchimento ventricular, porque manter o volume constante significa entrada rápida de sangue",
+          "Relaxamento isovolumétrico, porque qualquer fase com volume constante começa após fechar a aórtica"
+        ],
+        "answer": 0,
+        "why": [
+          "Com mitral e aórtica fechadas, o volume permanece constante enquanto a contração aumenta a pressão até poder abrir a valva aórtica.",
+          "A ejeção começa quando o gradiente vence a pressão arterial; a pressão pode subir antes disso sem qualquer saída para a aorta.",
+          "No enchimento ventricular há abertura da mitral e fluxo para dentro, produzindo aumento de volume em vez de volume mantido constante.",
+          "Relaxamento isovolumétrico ocorre após fechar a valva aórtica e apresenta queda da pressão, não elevação após fechamento da valva mitral."
+        ],
+        "key": "No ciclo cardíaco, identifique o gradiente e as valvas abertas antes de nomear a fase.",
+        "ref": "OpenStax, Rice University — ciclo cardíaco",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-3-cardiac-cycle",
+        "checkedOn": "2026-12-07",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "O nome dos vídeos identifica anatomia e fisiologia cardiovascular, mas não permite leitura textual. Esta síntese é independente e não equivale a transcrição.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-07",
+    "acervoConsultado": false,
+    "externalReview": [
+      {
+        "title": "OpenStax, Rice University — ciclo cardíaco",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-3-cardiac-cycle",
+        "scope": "Mudanças de pressão e volume e abertura e fechamento das valvas."
+      },
+      {
+        "title": "OpenStax, Rice University — anatomia cardíaca",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-1-heart-anatomy",
+        "scope": "Relações entre câmaras, valvas e caminho do sangue."
+      }
+    ],
+    "sourceCoverage": []
+  }
+}

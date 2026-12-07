@@ -1,0 +1,126 @@
+{
+  "schemaVersion": 1,
+  "id": "hemorragia-retroperitoneal-nao-traumatica-suspeita",
+  "legacyIndex": null,
+  "area": "Cirurgia",
+  "specialty": "Cirurgia Geral",
+  "title": "Hemorragia retroperitoneal não traumática: reconhecer sangramento oculto",
+  "subtitle": "Dor nova, sinais de perda sanguínea e escolha de imagem conforme estabilidade",
+  "summary": [
+    [
+      "O sangramento pode não ser visível ao exame",
+      "Dor abdominal, lombar ou no flanco acompanhada de instabilidade, queda da hemoglobina ou sinais de má perfusão pede considerar fonte oculta. Anticoagulantes, procedimentos recentes e condições vasculares ajudam a orientar a hipótese."
+    ],
+    [
+      "Organize suporte e identificação da fonte conforme o estado",
+      "Em instabilidade, acione a equipe e estabilize em paralelo com avaliação urgente de controle de sangramento. Não condicione uma medida de emergência a terminar toda a investigação. Em situação que permita imagem, tomografia contrastada e/ou angiotomografia podem esclarecer localização e atividade."
+    ],
+    [
+      "Reavalie exames e diagnósticos concorrentes",
+      "Hemoglobina inicial, exame físico ou ultrassom não explicativo não devem ser usados isoladamente para descartar sangramento. Em conjunto com a equipe, avalie evolução, perfusão, exposição a medicações e outras causas de abdome agudo."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "O sangramento pode não ser visível ao exame",
+      "html": "<p>Dor abdominal, lombar ou no flanco acompanhada de instabilidade, queda da hemoglobina ou sinais de má perfusão pede considerar fonte oculta. Anticoagulantes, procedimentos recentes e condições vasculares ajudam a orientar a hipótese.</p>"
+    },
+    {
+      "title": "Organize suporte e identificação da fonte conforme o estado",
+      "html": "<p>Em instabilidade, acione a equipe e estabilize em paralelo com avaliação urgente de controle de sangramento. Não condicione uma medida de emergência a terminar toda a investigação. Em situação que permita imagem, tomografia contrastada e/ou angiotomografia podem esclarecer localização e atividade.</p>"
+    },
+    {
+      "title": "Reavalie exames e diagnósticos concorrentes",
+      "html": "<p>Hemoglobina inicial, exame físico ou ultrassom não explicativo não devem ser usados isoladamente para descartar sangramento. Em conjunto com a equipe, avalie evolução, perfusão, exposição a medicações e outras causas de abdome agudo.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "American College of Radiology — critérios para suspeita de sangramento retroperitoneal",
+      "url": "https://acsearch.acr.org/docs/3158181/Narrative/"
+    }
+  ],
+  "case": {
+    "title": "Dor lombar e sinais de hipoperfusão sem hemorragia externa",
+    "presentation": "Pessoa em anticoagulação tem dor nova em flanco, palidez e hipotensão.",
+    "question": "Qual risco merece atenção imediata?",
+    "options": [
+      "Sangramento interno com necessidade de avaliação e estabilização urgentes",
+      "Apenas distensão muscular por ausência de trauma",
+      "Apenas sangramento digestivo exteriorizado",
+      "Nenhum sangramento se não há sangue visível"
+    ],
+    "answer": 0,
+    "explanation": "Uma fonte retroperitoneal pode produzir perda importante sem exteriorização ou exame abdominal muito exuberante.",
+    "reference": {
+      "title": "American College of Radiology — critérios para suspeita de sangramento retroperitoneal",
+      "url": "https://acsearch.acr.org/docs/3158181/Narrative/"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "hemorragia-retroperitoneal-nao-traumatica-suspeita:f001",
+      "question": "Imagem inicial não explicativa exclui sangramento retroperitoneal?",
+      "answer": "Não. A escolha de imagem e a interpretação dependem da estabilidade, da hipótese e da técnica."
+    },
+    {
+      "id": "hemorragia-retroperitoneal-nao-traumatica-suspeita:f002",
+      "question": "Em instabilidade deve-se terminar todos os exames antes de acionar a equipe?",
+      "answer": "Não. Suporte e avaliação de controle da fonte devem ocorrer em paralelo conforme o contexto."
+    }
+  ],
+  "questions": [
+    {
+      "id": "hemorragia-retroperitoneal-nao-traumatica-suspeita:q001",
+      "stem": "Uma pessoa em uso de anticoagulante chega com dor de flanco de início recente, palidez, sinais de hipoperfusão e queda de hemoglobina em relação ao basal. Nega trauma e não há hemorragia externa. A equipe discute se a ausência de sangramento visível torna improvável uma fonte abdominal oculta.\n\nQual é o raciocínio mais seguro?",
+      "options": [
+        "Excluir sangramento porque não há exteriorização",
+        "Considerar uma fonte oculta e organizar avaliação e estabilização urgentes, selecionando investigação conforme estabilidade",
+        "Aguardar a dor migrar para confirmar o diagnóstico antes de acionar ajuda",
+        "Considerar normal a queda de hemoglobina porque o quadro não é traumático"
+      ],
+      "answer": 1,
+      "explanation": "Instabilidade exige resposta imediata, com apoio da equipe e escolha de imagem ou intervenção conforme risco e condição para identificar a fonte.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Uma pessoa em uso de anticoagulante chega com dor de flanco de início recente, palidez, sinais de hipoperfusão e queda de hemoglobina em relação ao basal. Nega trauma e não há hemorragia externa. A equipe discute se a ausência de sangramento visível torna improvável uma fonte abdominal oculta.\n\nQual é o raciocínio mais seguro?",
+        "options": [
+          "Excluir sangramento porque não há exteriorização",
+          "Considerar uma fonte oculta e organizar avaliação e estabilização urgentes, selecionando investigação conforme estabilidade",
+          "Aguardar a dor migrar para confirmar o diagnóstico antes de acionar ajuda",
+          "Considerar normal a queda de hemoglobina porque o quadro não é traumático"
+        ],
+        "answer": 1,
+        "why": [
+          "Sangramento retroperitoneal pode ser oculto e volumoso, e a falta de sangue visível não explica nem torna seguros os sinais de hipoperfusão.",
+          "Instabilidade exige resposta imediata, com apoio da equipe e escolha de imagem ou intervenção conforme risco e condição para identificar a fonte.",
+          "A localização da dor pode orientar a hipótese, mas não precisa mudar para que sinais de má perfusão motivem avaliação e suporte.",
+          "Queda de hemoglobina e sinais circulatórios precisam de investigação mesmo sem trauma, sobretudo quando há fatores que aumentam vulnerabilidade ao sangramento."
+        ],
+        "key": "Se há hipoperfusão e suspeita de sangramento oculto, avalie e estabilize em paralelo.",
+        "ref": "American College of Radiology — critérios para suspeita de sangramento retroperitoneal",
+        "url": "https://acsearch.acr.org/docs/3158181/Narrative/",
+        "checkedOn": "2026-12-07",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Candidatos excluídos por marca explícita de republicação não autorizada. Síntese temática focal em sangramento retroperitoneal, sem crédito de leitura.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-07",
+    "acervoConsultado": false,
+    "externalReview": [
+      {
+        "title": "American College of Radiology — critérios para suspeita de sangramento retroperitoneal",
+        "url": "https://acsearch.acr.org/docs/3158181/Narrative/",
+        "scope": "Escolha de imagem e avaliação da possibilidade de sangramento ativo conforme o cenário."
+      }
+    ],
+    "sourceCoverage": []
+  }
+}

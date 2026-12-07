@@ -1,0 +1,126 @@
+{
+  "schemaVersion": 1,
+  "id": "tumor-neuroendocrino-pancreatico-nao-funcionante",
+  "legacyIndex": null,
+  "area": "Clínica Médica",
+  "specialty": "Gastroenterologia",
+  "title": "Tumor neuroendócrino pancreático não funcionante: caracterizar antes de decidir",
+  "subtitle": "Lesão incidental, estadiamento e avaliação multidisciplinar",
+  "summary": [
+    [
+      "Não funcionante não significa biologicamente inofensivo",
+      "A expressão indica ausência de síndrome hormonal clínica associada. Uma lesão incidental compatível não é automaticamente benigna nem definitiva sem caracterização. Localização, relação com ducto, extensão e diferenciais orientam a investigação."
+    ],
+    [
+      "Escolha exames para perguntas diferentes",
+      "TC ou ressonância com técnica adequada ajuda a definir anatomia. Ecoendoscopia, amostra tecidual e imagem funcional podem ser úteis em casos selecionados. A interpretação especializada inclui tamanho, crescimento, diferenciação e proliferação quando esses dados estão disponíveis."
+    ],
+    [
+      "Individualize vigilância ou tratamento",
+      "Algumas lesões pequenas podem ser acompanhadas sob critérios e vigilância. Dilatação do ducto, crescimento, suspeita de extensão ou outras características de risco mudam a discussão. Encaminhe para equipe multidisciplinar em vez de aplicar um corte de tamanho isolado."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Não funcionante não significa biologicamente inofensivo",
+      "html": "<p>A expressão indica ausência de síndrome hormonal clínica associada. Uma lesão incidental compatível não é automaticamente benigna nem definitiva sem caracterização. Localização, relação com ducto, extensão e diferenciais orientam a investigação.</p>"
+    },
+    {
+      "title": "Escolha exames para perguntas diferentes",
+      "html": "<p>TC ou ressonância com técnica adequada ajuda a definir anatomia. Ecoendoscopia, amostra tecidual e imagem funcional podem ser úteis em casos selecionados. A interpretação especializada inclui tamanho, crescimento, diferenciação e proliferação quando esses dados estão disponíveis.</p>"
+    },
+    {
+      "title": "Individualize vigilância ou tratamento",
+      "html": "<p>Algumas lesões pequenas podem ser acompanhadas sob critérios e vigilância. Dilatação do ducto, crescimento, suspeita de extensão ou outras características de risco mudam a discussão. Encaminhe para equipe multidisciplinar em vez de aplicar um corte de tamanho isolado.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "European Neuroendocrine Tumor Society — tumores neuroendócrinos pancreáticos não funcionantes",
+      "url": "https://doi.org/10.1111/jne.13343"
+    }
+  ],
+  "case": {
+    "title": "Lesão pancreática pequena e sem síndrome hormonal",
+    "presentation": "Imagem sugere tumor neuroendócrino pancreático pequeno incidental sem sintomas hormonais.",
+    "question": "Qual é o raciocínio apropriado?",
+    "options": [
+      "Classificar como inofensivo por não ter sintomas",
+      "Caracterizar com equipe especializada e decidir vigilância ou tratamento conforme risco",
+      "Operar toda lesão pequena sem outras informações",
+      "Usar apenas marcador inespecífico como confirmação"
+    ],
+    "answer": 1,
+    "explanation": "A ausência de síndrome hormonal não elimina risco, e a decisão depende de caracterização e contexto.",
+    "reference": {
+      "title": "European Neuroendocrine Tumor Society — tumores neuroendócrinos pancreáticos não funcionantes",
+      "url": "https://doi.org/10.1111/jne.13343"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "tumor-neuroendocrino-pancreatico-nao-funcionante:f001",
+      "question": "Não funcionante quer dizer sem potencial de progressão?",
+      "answer": "Não. Refere-se ao quadro hormonal clínico, não ao comportamento biológico."
+    },
+    {
+      "id": "tumor-neuroendocrino-pancreatico-nao-funcionante:f002",
+      "question": "Tamanho isolado decide o tratamento?",
+      "answer": "Não. Relação com ducto, crescimento, grau, extensão e condições da pessoa também importam."
+    }
+  ],
+  "questions": [
+    {
+      "id": "tumor-neuroendocrino-pancreatico-nao-funcionante:q001",
+      "stem": "Uma ressonância feita por outra razão identifica pequena lesão sólida hipervascular no pâncreas. A pessoa não relata sintomas de síndrome hormonal. O laudo levanta suspeita de tumor neuroendócrino, mas ainda não há avaliação especializada da relação com o ducto nem comparação com imagens anteriores para medir a trajetória.\n\nQual é a melhor próxima decisão?",
+      "options": [
+        "Dar alta por ausência de sintomas hormonais",
+        "Organizar caracterização e discussão especializada de vigilância ou tratamento conforme risco",
+        "Indicar cirurgia imediatamente só pela hipótese de imagem",
+        "Considerar um marcador inespecífico isolado como confirmação suficiente"
+      ],
+      "answer": 1,
+      "explanation": "A equipe caracteriza anatomia e comportamento e usa informação de risco para decidir investigação adicional, vigilância estruturada ou tratamento conforme o caso.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Uma ressonância feita por outra razão identifica pequena lesão sólida hipervascular no pâncreas. A pessoa não relata sintomas de síndrome hormonal. O laudo levanta suspeita de tumor neuroendócrino, mas ainda não há avaliação especializada da relação com o ducto nem comparação com imagens anteriores para medir a trajetória.\n\nQual é a melhor próxima decisão?",
+        "options": [
+          "Dar alta por ausência de sintomas hormonais",
+          "Organizar caracterização e discussão especializada de vigilância ou tratamento conforme risco",
+          "Indicar cirurgia imediatamente só pela hipótese de imagem",
+          "Considerar um marcador inespecífico isolado como confirmação suficiente"
+        ],
+        "answer": 1,
+        "why": [
+          "A ausência de síndrome hormonal não resolve a natureza da lesão nem seu potencial de crescimento e não sustenta alta por si só.",
+          "A equipe caracteriza anatomia e comportamento e usa informação de risco para decidir investigação adicional, vigilância estruturada ou tratamento conforme o caso.",
+          "Uma decisão irreversível não deve se apoiar apenas em uma hipótese de imagem sem considerar diagnósticos alternativos, extensão e características de risco.",
+          "Um marcador isolado pode ter limitações relevantes e não substitui correlação de imagem, contexto, eventual análise tecidual e decisão especializada."
+        ],
+        "key": "Não funcionante descreve o quadro hormonal, não a decisão de acompanhamento.",
+        "ref": "European Neuroendocrine Tumor Society — tumores neuroendócrinos pancreáticos não funcionantes",
+        "url": "https://doi.org/10.1111/jne.13343",
+        "checkedOn": "2026-12-07",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Candidatos excluídos por marca explícita de republicação não autorizada. Síntese temática de uma categoria de tumor, sem crédito de leitura.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-07",
+    "acervoConsultado": false,
+    "externalReview": [
+      {
+        "title": "European Neuroendocrine Tumor Society — tumores neuroendócrinos pancreáticos não funcionantes",
+        "url": "https://doi.org/10.1111/jne.13343",
+        "scope": "Avaliação clínica, imagem, caracterização patológica e decisão individualizada."
+      }
+    ],
+    "sourceCoverage": []
+  }
+}

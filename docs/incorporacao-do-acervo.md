@@ -1,5 +1,5 @@
-Warning: truncated output (original token count: 47267)
-Total output lines: 920
+Warning: truncated output (original token count: 47869)
+Total output lines: 936
 
 # Incorporação do conteúdo do Drive
 
@@ -372,20 +372,7 @@ A edição passa a 235 capítulos. As leituras abaixo são dirigidas, não abran
 
 | Área | Capítulo | Fonte do Drive | Escopo da leitura |
 |---|---|---|---|
-| Ginecologia e Obstetrícia | `primeira-consulta-pre-natal-na-aps` | [Estratégia MED — Assistência ao Pré-Natal, livro digital](https://drive.google.com/file/d/1Rp_H0kbZkmzSXLK60PzxodOfD41M9Sg8/view) | Leitura dirigida à primeira consulta, exames iniciais e estratificação …7267 tokens truncated…jMnl-tOviesw1TPE5Lr/view) | Leitura dirigida da comparação entre deficiência e resistência à vasopressina; testes e terminologia cotejados com as referências externas. Arquivo no grupo “7 Distúrbios do Sódio - Disnatremias” da coleção “Nefrologia - Extensivo 9”; não equivale à leitura integral da pasta. |
-| Clínica Médica | `linfangioleiomiomatose-suspeita-clinica` | [Livro Estratégico — Miscelânea (Pneumologia)](https://drive.google.com/file/d/1UJMsP2iXp0sLgQnvieC6A2C65y7a7FaO/view) | Leitura dirigida da seção 3.5.4.2: manifestações pulmonares, tomografia e associações. O livro já foi registrado em outros recortes. Arquivo no grupo “7 Miscelânea” da coleção “Pneumologia 🫁”; não equivale à leitura integral da pasta. |
-
-## Lote de hepatologia, ortopedia, dermatologia e alergia pediátrica: cinco capítulos
-
-A edição passa a 295 capítulos. As leituras abaixo são dirigidas, não abrangem as questões, ilustrações ou o conjunto completo de arquivos dos grupos. Condutas ou gabaritos dos capítulos já revisados não foram alterados.
-
-| Área | Capítulo | Fonte do Drive | Escopo da leitura |
-|---|---|---|---|
-| Clínica Médica | `vigilancia-carcinoma-hepatocelular-na-cirrose` | Sem leitura textual: Hepatologia - Extensivo / 8. Tumores Hepáticos | O candidato de slides localizado não foi utilizado; referências públicas são a base deste recorte. |
-| Pediatria | `escoliose-idiopatica-do-adolescente-avaliacao` | Sem leitura textual: Ortopedia - Extensivo / 15. Coluna Pediátrica | Os candidatos de resumo e slides não foram utilizados. A síntese é baseada na sociedade especializada. |
-| Clínica Médica | `sindrome-hepatopulmonar-suspeita` | Sem leitura textual: Hepatologia - Extensivo / 7. Síndrome Hepatorrenal e Síndrome Hepatopulmonar | Não foi utilizada a cópia de slides localizada. A avaliação descrita segue diretrizes públicas de sociedades. |
-| Clínica Médica | `esporotricose-linfocutanea-reconhecimento` | [Livro Estratégico — Síndromes Verrucosas](https://drive.google.com/file/d/1zOP0zAA5ZCEJ6x6I9O_WlXJLxhEstjuz/view) | Leitura dirigida da seção 3.2.1 sobre o padrão clínico e diagnósticos diferenciais, sem uso de imagens. Arquivo no grupo “10. Síndromes Verrucosas” da coleção “Dermatologia- Extensivo”; não equivale à leitura integral da pasta. |
-| Pediatria | `alergia-alimentar-ige-mediada-na-infancia` | Sem leitura textual: Pediatria - Extensivo / 4. Alergia Alimentar | Mapa sem texto utilizável e cópia de slides não usada; não há leitura atribuída neste capítulo. |
+| Ginecologia e Obstetrícia | `primeira-consulta-pre-natal-na-aps` | [Estratégia MED — Assistência ao Pré-Natal, livro digital](https://drive.google.com/file/d/1Rp_H0kbZkmzSXLK60PzxodOfD41M9Sg8/view) | Leitura dirigida à primeira consulta, exames iniciais e estratificação …7869 tokens truncated…tar-ige-mediada-na-infancia` | Sem leitura textual: Pediatria - Extensivo / 4. Alergia Alimentar | Mapa sem texto utilizável e cópia de slides não usada; não há leitura atribuída neste capítulo. |
 
 ## Lote de imagem, urgência neurológica e reumatologia: cinco capítulos
 
@@ -782,3 +769,19 @@ A edição passa a 460 capítulos. As leituras abaixo são dirigidas, não abran
 | Pediatria | `duchenne-atraso-motor-gowers-e-ck` | Sem leitura textual: Ortopedia - Extensivo / 16. Doenças Neuromusculares | Candidatos excluídos por marca explícita de republicação não autorizada. Síntese temática de uma hipótese de fraqueza infantil, não uma revisão de todas as doenças do grupo. |
 | Ortopedia e Traumatologia | `ruptura-aquiles-diagnostico-apos-estalo` | Sem leitura textual: Ortopedia - Extensivo / 17. Doenças de Partes Moles | Candidatos excluídos por marca explícita de republicação não autorizada. Síntese com orientação profissional, sem atribuir leitura à pasta. |
 | Cirurgia | `jejum-pre-anestesico-liquidos-claros-risco` | Sem leitura textual: Cirurgia - Extensivo / 33. Princípios de Anestesiologia | Candidatos excluídos por marca explícita de republicação não autorizada. Síntese temática de jejum em adultos, sem crédito de leitura. |
+
+## Lote de reconciliação clínica e fundamentos: cinco capítulos
+
+A edição passa a 465 capítulos. As leituras abaixo são dirigidas, não abrangem as questões, ilustrações ou o conjunto completo de arquivos dos grupos. Condutas ou gabaritos dos capítulos já revisados não foram alterados.
+
+| Área | Capítulo | Fonte do Drive | Escopo da leitura |
+|---|---|---|---|
+| Cirurgia | `hemorragia-retroperitoneal-nao-traumatica-suspeita` | Sem leitura textual: Cirurgia - Extensivo / 14. Abdome Agudo Hemorrágico | Candidatos excluídos por marca explícita de republicação não autorizada. Síntese temática focal em sangramento retroperitoneal, sem crédito de leitura. |
+| Fundamentos e habilidades médicas | `ciclo-cardiaco-valvas-pressoes-e-bulhas` | Sem leitura textual: Ciclo Básico / Cardiovascular | O nome dos vídeos identifica anatomia e fisiologia cardiovascular, mas não permite leitura textual. Esta síntese é independente e não equivale a transcrição. |
+| Clínica Médica | `tumor-neuroendocrino-pancreatico-nao-funcionante` | Sem leitura textual: Gastroenterologia - Extensivo / 16. Tumores Neuroendócrinos | Candidatos excluídos por marca explícita de republicação não autorizada. Síntese temática de uma categoria de tumor, sem crédito de leitura. |
+| Fundamentos e habilidades médicas | `circulacao-fetal-tres-desvios-e-transicao` | Sem leitura textual: Ciclo Básico / Cardiovascular | O nome dos vídeos identifica embriologia e fisiologia cardiovascular, mas não oferece texto para análise. A síntese usa obra aberta e não reproduz aula. |
+| Pediatria | `imc-para-idade-escolares-adolescentes` | Sem leitura textual: Pediatria - Extensivo / 35. Diagnóstico Nutricional | Candidatos excluídos por marca explícita de republicação não autorizada. Síntese própria de um índice antropométrico, sem crédito de leitura. |
+
+## Fechamento da reconciliação por grupo
+
+A página privada de cobertura em `/cientifica/acervo/cobertura` reúne o estado dos 361 grupos de estudo: 256 com leitura registrada de pelo menos um material, um espelho textual e 104 sem leitura registrada. Entre estes 104, há 102 com vínculo temático parcial e dois sem equivalente verificável. A base de provas fica fora dessa contagem. A lista conserva os limites por grupo e não atribui leitura a uma síntese independente. Os arquivos originais permanecem no Drive.

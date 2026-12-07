@@ -64,6 +64,7 @@ export default async function InventoryPage({ searchParams }: { searchParams: Pa
       Conferido em {date} na pasta <a href={inventoryAudit.root} target="_blank" rel="noopener noreferrer">Estratégia Med</a> do Drive.
       {' '}Os {inventoryAudit.files.toLocaleString('pt-BR')} arquivos listados correspondem ao catálogo, sem itens faltantes no escopo conferido.
     </p>}
+    {!practice && <p><a href="/cientifica/acervo/cobertura" className="button secondary">Ver cobertura do acervo</a></p>}
     <nav className="pagination" aria-label="Tipo de material">
       {links.map(link => <a key={link.id || 'todos'} href={scopeHref(link.id)} aria-current={scope === link.id && !collection ? 'page' : undefined}>
         {link.title} ({link.count.toLocaleString('pt-BR')})

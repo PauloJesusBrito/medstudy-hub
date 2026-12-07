@@ -1,0 +1,126 @@
+{
+  "schemaVersion": 1,
+  "id": "circulacao-fetal-tres-desvios-e-transicao",
+  "legacyIndex": null,
+  "area": "Fundamentos e habilidades médicas",
+  "specialty": "Fisiologia",
+  "title": "Circulação fetal: o que muda quando a placenta sai do circuito",
+  "subtitle": "Forame oval, canal arterial e ducto venoso",
+  "summary": [
+    [
+      "Comece pela placenta, não pelos pulmões",
+      "No feto, troca gasosa ocorre na placenta. A veia umbilical leva sangue mais oxigenado ao feto; parte desse fluxo passa pelo ducto venoso, contornando parte da circulação hepática."
+    ],
+    [
+      "Identifique quais compartimentos são ligados",
+      "O forame oval permite passagem entre átrios, geralmente da direita para a esquerda no feto. O canal arterial conecta artéria pulmonar à aorta e desvia parte do fluxo de um leito pulmonar de alta resistência."
+    ],
+    [
+      "Após o nascimento, os gradientes mudam",
+      "A expansão pulmonar reduz resistência no leito pulmonar, e separar a placenta modifica a circulação sistêmica. As diferenças de pressão e de oxigenação mudam rapidamente com a transição; fechamento funcional e fechamento anatômico não são necessariamente simultâneos."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Comece pela placenta, não pelos pulmões",
+      "html": "<p>No feto, troca gasosa ocorre na placenta. A veia umbilical leva sangue mais oxigenado ao feto; parte desse fluxo passa pelo ducto venoso, contornando parte da circulação hepática.</p>"
+    },
+    {
+      "title": "Identifique quais compartimentos são ligados",
+      "html": "<p>O forame oval permite passagem entre átrios, geralmente da direita para a esquerda no feto. O canal arterial conecta artéria pulmonar à aorta e desvia parte do fluxo de um leito pulmonar de alta resistência.</p>"
+    },
+    {
+      "title": "Após o nascimento, os gradientes mudam",
+      "html": "<p>A expansão pulmonar reduz resistência no leito pulmonar, e separar a placenta modifica a circulação sistêmica. As diferenças de pressão e de oxigenação mudam rapidamente com a transição; fechamento funcional e fechamento anatômico não são necessariamente simultâneos.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "OpenStax, Rice University — desenvolvimento vascular e circulação fetal",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/20-6-development-of-blood-vessels-and-fetal-circulation"
+    }
+  ],
+  "case": {
+    "title": "Identificação de um desvio fetal",
+    "presentation": "Estudante quer localizar a comunicação que desvia sangue da artéria pulmonar para a aorta no feto.",
+    "question": "Qual estrutura é essa?",
+    "options": [
+      "Canal arterial",
+      "Forame oval",
+      "Ducto venoso",
+      "Veia umbilical"
+    ],
+    "answer": 0,
+    "explanation": "O canal arterial une circulação arterial pulmonar à aorta durante a vida fetal.",
+    "reference": {
+      "title": "OpenStax, Rice University — desenvolvimento vascular e circulação fetal",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/20-6-development-of-blood-vessels-and-fetal-circulation"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "circulacao-fetal-tres-desvios-e-transicao:f001",
+      "question": "Qual vaso traz sangue mais oxigenado da placenta ao feto?",
+      "answer": "A veia umbilical."
+    },
+    {
+      "id": "circulacao-fetal-tres-desvios-e-transicao:f002",
+      "question": "O forame oval conecta quais câmaras?",
+      "answer": "Os átrios. No feto, condições de pressão favorecem fluxo do direito para o esquerdo."
+    }
+  ],
+  "questions": [
+    {
+      "id": "circulacao-fetal-tres-desvios-e-transicao:q001",
+      "stem": "Em exercício de fisiologia, uma estudante acompanha o fluxo que sai do ventrículo direito fetal. Parte passa da artéria pulmonar para a aorta sem percorrer todo o leito pulmonar. O professor pergunta como se chama essa comunicação e por que ela é funcional durante a vida fetal.\n\nQual resposta é correta?",
+      "options": [
+        "Canal arterial, que permite desvio quando a resistência vascular pulmonar fetal é alta",
+        "Forame oval, porque conecta diretamente a artéria pulmonar e a aorta",
+        "Ducto venoso, porque recebe todo o sangue que sai do ventrículo direito",
+        "Veia umbilical, porque conecta ventrículos e conduz sangue ao leito pulmonar"
+      ],
+      "answer": 0,
+      "explanation": "O canal arterial comunica as grandes artérias e possibilita que parte do débito direito siga para a circulação sistêmica sem atravessar os pulmões fetais.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Em exercício de fisiologia, uma estudante acompanha o fluxo que sai do ventrículo direito fetal. Parte passa da artéria pulmonar para a aorta sem percorrer todo o leito pulmonar. O professor pergunta como se chama essa comunicação e por que ela é funcional durante a vida fetal.\n\nQual resposta é correta?",
+        "options": [
+          "Canal arterial, que permite desvio quando a resistência vascular pulmonar fetal é alta",
+          "Forame oval, porque conecta diretamente a artéria pulmonar e a aorta",
+          "Ducto venoso, porque recebe todo o sangue que sai do ventrículo direito",
+          "Veia umbilical, porque conecta ventrículos e conduz sangue ao leito pulmonar"
+        ],
+        "answer": 0,
+        "why": [
+          "O canal arterial comunica as grandes artérias e possibilita que parte do débito direito siga para a circulação sistêmica sem atravessar os pulmões fetais.",
+          "O forame oval comunica os átrios e participa da redistribuição de sangue antes de alcançar os ventrículos, não conecta diretamente as duas artérias.",
+          "O ducto venoso está relacionado ao retorno da placenta e ao desvio parcial do fígado, não à saída direta do ventrículo direito.",
+          "A veia umbilical leva sangue da placenta ao feto e não faz comunicação arterial entre a saída pulmonar e a circulação sistêmica."
+        ],
+        "key": "Identifique cada desvio fetal pelas estruturas que ele conecta.",
+        "ref": "OpenStax, Rice University — desenvolvimento vascular e circulação fetal",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/20-6-development-of-blood-vessels-and-fetal-circulation",
+        "checkedOn": "2026-12-07",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "O nome dos vídeos identifica embriologia e fisiologia cardiovascular, mas não oferece texto para análise. A síntese usa obra aberta e não reproduz aula.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-07",
+    "acervoConsultado": false,
+    "externalReview": [
+      {
+        "title": "OpenStax, Rice University — desenvolvimento vascular e circulação fetal",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/20-6-development-of-blood-vessels-and-fetal-circulation",
+        "scope": "Função dos desvios, papel da placenta e mudança no nascimento."
+      }
+    ],
+    "sourceCoverage": []
+  }
+}
