@@ -199,3 +199,15 @@ test('folha Enamed 2026 distingue anuladas de desconsideradas e preserva o paine
  await page.getByRole('link',{name:'Ver desempenho nas provas oficiais'}).click();
  await expect(page.getByText(/4 desconsideradas/)).toBeVisible();
 });
+
+test('folha Enamed 2025 usa versão V2 do Inep e exclui três itens sem chamá-los de anulados',async({page})=>{
+ await page.goto('/residencia/oficial?banca=enare&prova=enamed-2025-caderno-1');
+ await page.getByRole('button',{name:'Iniciar folha'}).click();
+ await page.getByRole('button',{name:'Entregar folha'}).click();
+ await page.getByRole('button',{name:'Confirmar entrega'}).click();
+ await expect(page.getByText('0 corretas · 0 erradas · 90 em branco · 7 anuladas · 3 desconsideradas pelo Inep')).toBeVisible();
+ await expect(page.getByRole('link',{name:'Gabarito definitivo oficial'})).toHaveAttribute('href',/2025_gabarito_caderno_1_v2\.pdf$/);
+ await page.getByLabel('Filtrar resultado').selectOption('desconsiderada');
+ await expect(page.locator('#folha .file-list li')).toHaveCount(3);
+ await expect(page.getByText('2. desconsiderada',{exact:true})).toBeVisible();
+});
