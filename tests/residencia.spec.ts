@@ -68,3 +68,19 @@ test('AMP separa cadernos e mostra o recorte de cirurgia de duas edições',asyn
  await page.getByRole('button',{name:'Confirmar entrega'}).click();
  await expect(page.getByText('1 corretas · 0 erradas · 95 em branco · 4 anuladas')).toBeVisible();
 });
+
+test('FMUSP 2022 respeita duas alternativas aceitas em gabarito e mantém treino autoral',async({page})=>{
+ await page.goto('/residencia?uf=SP&selecao=fmusp');
+ await expect(page.getByRole('link',{name:'Treino comentado',exact:true})).toBeVisible();
+ await page.getByRole('link',{name:'Abrir cadernos e corrigir minhas respostas'}).click();
+ await page.getByRole('link',{name:'FMUSP/FUVEST 2022 — A (ingresso 2023)',exact:true}).click();
+ await page.getByRole('button',{name:'Iniciar folha'}).click();
+ const next = page.getByRole('button',{name:'Próxima',exact:true});
+ for(let index=0;index<5;index++) await next.click();
+ await page.getByLabel('Questão 60',{exact:true}).selectOption('D');
+ await page.getByRole('button',{name:'Entregar folha'}).click();
+ await page.getByRole('button',{name:'Confirmar entrega'}).click();
+ await expect(page.getByText('1 corretas · 0 erradas · 116 em branco · 3 anuladas')).toBeVisible();
+ await page.getByLabel('Filtrar resultado').selectOption('correta');
+ await expect(page.getByText('Sua resposta: D · Gabarito: A ou D',{exact:true})).toBeVisible();
+});

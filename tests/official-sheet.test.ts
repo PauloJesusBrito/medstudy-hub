@@ -27,6 +27,19 @@ describe('folhas oficiais AMB/AMRIGS',()=>{
   expect(compareAmpSurgery()).toMatchObject({total:40,years:[2025,2026]});
   expect(compareAmpSurgery().topics[0]).toEqual(['Cirurgia digestiva e parede abdominal não oncológica',15]);
  });
+ test('quatro cadernos FMUSP: 120 itens e retificações do grupo correto',()=>{
+  const metadata=publicOfficialSheets('fmusp');
+  expect(metadata.map(x=>[x.edition,x.questions,x.alternatives,x.minutes])).toEqual(
+   [['2025',120,4,360],['2024',120,4,360],['2023',120,4,360],['2022',120,4,300]]);
+  const key=metadata.map(x=>findOfficialSheet(x.id)!.answers);
+  expect(key.map(k=>k.flatMap((a,i)=>a===null?[i+1]:[]))).toEqual([[54,120],[],[55,79,110],[23,35,92]]);
+  expect([key[0][108],key[0][109],key[0][113]]).toEqual(['B','C','A']);
+  expect(key[3][59]).toEqual(['A','D']);
+  for(const [letter,hits] of [['A',1],['D',1],['B',0]] as const) {
+   const sheet:Array<null|'A'|'B'|'D'>=Array(120).fill(null);sheet[59]=letter;
+   expect(gradeOfficialSheet(key[3],sheet)).toMatchObject({hits,wrong:1-hits,blank:116,annulled:3,valid:117});
+  }
+ });
  test('separa acertos, erros, omissões e anuladas',()=>{
   expect(gradeOfficialSheet(['B','A','D',null],['B','B',null,'C'])).toMatchObject({hits:1,wrong:1,blank:1,annulled:1,valid:3,rate:33});
  });

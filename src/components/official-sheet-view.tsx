@@ -41,6 +41,8 @@ export function OfficialSheetView({exam}:{exam:Exam}) {
     const marks=[...saved.marks];marks[index]=value;persist({...saved,marks});
   }
   const expoMinutes=()=>exam.minutes*60000;
+  const officialAnswer=(value:Result['rows'][number]['answer']) => value===null ? 'anulada' :
+    typeof value==='string' ? value : value.join(' ou ');
   async function submit(){
     if(!saved||saved.submitted||busy)return;setBusy(true);setConfirm(false);setError('');
     try{
@@ -52,7 +54,7 @@ export function OfficialSheetView({exam}:{exam:Exam}) {
   }
   return <section className="practice-panel">
     <h2>Folha de respostas: {exam.title}</h2>
-    <p>Abra o caderno oficial em outra aba. Aqui você marca as letras e vê a correção ao entregar. {exam.officialTime ? "O cronômetro inclui o tempo de marcação previsto na capa da prova." : "O cronômetro de estudo não representa necessariamente o tempo do edital."} Esta folha não reproduz enunciados e não calcula a nota oficial do processo seletivo.</p>
+    <p>Abra o caderno oficial em outra aba. Aqui você marca as letras e vê a correção ao entregar. {exam.officialTime ? "O cronômetro segue o tempo total indicado na capa da prova." : "O cronômetro de estudo não representa necessariamente o tempo do edital."} Esta folha não reproduz enunciados e não calcula a nota oficial do processo seletivo.</p>
     <a href={exam.paper} target="_blank" rel="noreferrer">Abrir caderno oficial</a>
     {error && <p role="alert">{error}</p>}
     {saved && (resetConfirm ? <p><button className="button secondary" disabled={busy} onClick={()=>{
@@ -68,7 +70,7 @@ export function OfficialSheetView({exam}:{exam:Exam}) {
         <p><a href={exam.answerSource} target="_blank" rel="noreferrer">Gabarito definitivo oficial</a></p>
         <label>Filtrar resultado <select value={filter} onChange={e=>setFilter(e.target.value)}><option value="">Todos</option><option value="correta">Corretas</option><option value="errada">Erradas</option><option value="em-branco">Em branco</option><option value="anulada">Anuladas</option></select></label>
         <ul className="file-list">{saved.submitted.rows.filter(row=>!filter||row.verdict===filter).map(row=><li key={row.number}>
-          <strong>{row.number}. {row.verdict.replaceAll('-',' ')}</strong><span>Sua resposta: {row.selected ?? '—'} · Gabarito: {row.answer ?? 'anulada'}</span>
+          <strong>{row.number}. {row.verdict.replaceAll('-',' ')}</strong><span>Sua resposta: {row.selected ?? '—'} · Gabarito: {officialAnswer(row.answer)}</span>
         </li>)}</ul>
       </> : <>
         <p>Tempo restante: <span role="timer">{Math.floor(remaining/60)}:{String(remaining%60).padStart(2,'0')}</span> · {saved.marks.filter(Boolean).length}/{exam.questions} marcadas</p>
