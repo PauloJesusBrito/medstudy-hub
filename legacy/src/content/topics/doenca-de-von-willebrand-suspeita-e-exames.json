@@ -1,0 +1,126 @@
+{
+  "schemaVersion": 1,
+  "id": "doenca-de-von-willebrand-suspeita-e-exames",
+  "legacyIndex": null,
+  "area": "Clínica Médica",
+  "specialty": "Hematologia",
+  "title": "Doença de von Willebrand: quando suspeitar e como interpretar exames",
+  "subtitle": "História hemorrágica, testes específicos e a influência da fase aguda",
+  "summary": [
+    [
+      "Comece pela história de sangramento mucocutâneo",
+      "Epistaxes repetidas, sangramento gengival, fluxo menstrual intenso e sangramento após procedimentos podem levantar a hipótese. Pergunte sobre início, duração, necessidade de intervenção e histórico familiar. Considere diagnósticos alternativos e medicações em paralelo."
+    ],
+    [
+      "Os testes gerais não excluem o diagnóstico",
+      "Hemograma e testes de coagulação podem ajudar no diferencial, mas não substituem os testes de fator de von Willebrand. A avaliação específica costuma incluir antígeno e atividade do VWF e fator VIII, interpretados com a história e a metodologia local."
+    ],
+    [
+      "Prefira avaliar em condição basal quando possível",
+      "O VWF pode se elevar durante sangramento, trauma, gravidez ou outro estresse. Uma dosagem colhida nesse contexto pode não representar o basal. Se a suspeita continuar, coordene interpretação e eventual repetição com hematologia, sem atrasar o cuidado de sangramento em curso."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Comece pela história de sangramento mucocutâneo",
+      "html": "<p>Epistaxes repetidas, sangramento gengival, fluxo menstrual intenso e sangramento após procedimentos podem levantar a hipótese. Pergunte sobre início, duração, necessidade de intervenção e histórico familiar. Considere diagnósticos alternativos e medicações em paralelo.</p>"
+    },
+    {
+      "title": "Os testes gerais não excluem o diagnóstico",
+      "html": "<p>Hemograma e testes de coagulação podem ajudar no diferencial, mas não substituem os testes de fator de von Willebrand. A avaliação específica costuma incluir antígeno e atividade do VWF e fator VIII, interpretados com a história e a metodologia local.</p>"
+    },
+    {
+      "title": "Prefira avaliar em condição basal quando possível",
+      "html": "<p>O VWF pode se elevar durante sangramento, trauma, gravidez ou outro estresse. Uma dosagem colhida nesse contexto pode não representar o basal. Se a suspeita continuar, coordene interpretação e eventual repetição com hematologia, sem atrasar o cuidado de sangramento em curso.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "ASH/ISTH/NHF/WFH — diretriz de diagnóstico da doença de von Willebrand",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7805340/"
+    }
+  ],
+  "case": {
+    "title": "História compatível apesar de rastreio normal",
+    "presentation": "Pessoa com epistaxes e sangramento pós-extração dentária tem TP e TTPa normais.",
+    "question": "Isso exclui doença de von Willebrand?",
+    "options": [
+      "Sim, se ambos forem normais",
+      "Não; a história pode indicar testes específicos de VWF e fator VIII",
+      "Sim, se a contagem de plaquetas estiver normal",
+      "Não, porque o TP confirma a doença"
+    ],
+    "answer": 1,
+    "explanation": "Testes gerais sem alterações não descartam uma alteração específica do fator de von Willebrand.",
+    "reference": {
+      "title": "ASH/ISTH/NHF/WFH — diretriz de diagnóstico da doença de von Willebrand",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7805340/"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "doenca-de-von-willebrand-suspeita-e-exames:f001",
+      "question": "Que exames específicos entram na investigação inicial?",
+      "answer": "Antígeno e atividade do fator de von Willebrand e atividade do fator VIII, conforme a avaliação especializada."
+    },
+    {
+      "id": "doenca-de-von-willebrand-suspeita-e-exames:f002",
+      "question": "Por que considerar se a pessoa estava em fase aguda na coleta?",
+      "answer": "Porque VWF pode subir durante estresse e não representar seu nível basal."
+    }
+  ],
+  "questions": [
+    {
+      "id": "doenca-de-von-willebrand-suspeita-e-exames:q001",
+      "stem": "Uma mulher de 27 anos tem fluxo menstrual intenso desde a adolescência, epistaxes frequentes e sangramento prolongado após extração dentária. TP e TTPa estão dentro da faixa de referência. Uma dosagem de VWF foi obtida durante atendimento por sangramento agudo e não estava reduzida. A equipe pergunta se isso encerra a hipótese.\n\nQual resposta é mais apropriada?",
+      "options": [
+        "Encerrar porque TP e TTPa normais excluem doença de von Willebrand",
+        "Manter a suspeita clínica e discutir avaliação específica em condição basal",
+        "Descartar pelo teste obtido durante estresse, independentemente da história",
+        "Confirmar a doença apenas pela história e dispensar estudos adicionais"
+      ],
+      "answer": 1,
+      "explanation": "A história mucocutânea merece investigação e a coleta em fase aguda pode elevar VWF; interpretar ou repetir em condição basal pode ser indicado.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Uma mulher de 27 anos tem fluxo menstrual intenso desde a adolescência, epistaxes frequentes e sangramento prolongado após extração dentária. TP e TTPa estão dentro da faixa de referência. Uma dosagem de VWF foi obtida durante atendimento por sangramento agudo e não estava reduzida. A equipe pergunta se isso encerra a hipótese.\n\nQual resposta é mais apropriada?",
+        "options": [
+          "Encerrar porque TP e TTPa normais excluem doença de von Willebrand",
+          "Manter a suspeita clínica e discutir avaliação específica em condição basal",
+          "Descartar pelo teste obtido durante estresse, independentemente da história",
+          "Confirmar a doença apenas pela história e dispensar estudos adicionais"
+        ],
+        "answer": 1,
+        "why": [
+          "Os testes gerais podem estar normais e não medem todas as propriedades do fator de von Willebrand necessárias à investigação da hipótese.",
+          "A história mucocutânea merece investigação e a coleta em fase aguda pode elevar VWF; interpretar ou repetir em condição basal pode ser indicado.",
+          "Um valor não reduzido durante sangramento ativo não basta para afastar a hipótese quando o histórico sugere uma alteração de hemostasia.",
+          "O histórico orienta probabilidade clínica, mas o diagnóstico e a classificação dependem de testes específicos em conjunto com contexto e avaliação adequada."
+        ],
+        "key": "Use exames específicos com atenção à fase da coleta, sem apagar a história de sangramento.",
+        "ref": "ASH/ISTH/NHF/WFH — diretriz de diagnóstico da doença de von Willebrand",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7805340/",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "O resumo do grupo tem marca explícita de republicação não autorizada e não foi utilizado. A síntese usa a diretriz oficial.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": false,
+    "externalReview": [
+      {
+        "title": "ASH/ISTH/NHF/WFH — diretriz de diagnóstico da doença de von Willebrand",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7805340/",
+        "scope": "História hemorrágica, testes específicos, atividade e antígeno de VWF, e influência da fase aguda."
+      }
+    ],
+    "sourceCoverage": []
+  }
+}

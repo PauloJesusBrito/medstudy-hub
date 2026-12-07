@@ -1,0 +1,138 @@
+{
+  "schemaVersion": 1,
+  "id": "penfigoide-bolhoso-na-pessoa-idosa",
+  "legacyIndex": null,
+  "area": "Clínica Médica",
+  "specialty": "Dermatologia",
+  "title": "Penfigoide bolhoso: prurido, bolhas tensas e escolha da biópsia",
+  "subtitle": "Duas amostras com finalidades diferentes em uma dermatose bolhosa",
+  "summary": [
+    [
+      "Desconfie quando o prurido é importante e as bolhas são tensas",
+      "Em pessoa idosa, prurido persistente, placas urticariformes e bolhas tensas podem sugerir penfigoide bolhoso. O padrão não confirma sozinho o diagnóstico; distribuição, mucosas, medicamentos recentes e sinais sistêmicos ajudam a avaliar diferenciais."
+    ],
+    [
+      "Planeje amostras distintas para perguntas distintas",
+      "A biópsia apropriada de lesão pode fornecer histologia, enquanto a imunofluorescência direta usa, em geral, pele perilesional adequadamente selecionada. Combine sítio e meio de transporte com o laboratório, pois material fixado para histologia não é intercambiável com material destinado à imunofluorescência direta."
+    ],
+    [
+      "Interprete o resultado no contexto e examine gravidade",
+      "Depósitos lineares na junção dermoepidérmica sustentam a hipótese conforme o conjunto. Mucosa muito afetada, lesões extensas, sinais infecciosos ou deterioração clínica mudam a prioridade e pedem avaliação especializada. Não adie suporte ou investigação de outras causas graves enquanto organiza a confirmação."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Desconfie quando o prurido é importante e as bolhas são tensas",
+      "html": "<p>Em pessoa idosa, prurido persistente, placas urticariformes e bolhas tensas podem sugerir penfigoide bolhoso. O padrão não confirma sozinho o diagnóstico; distribuição, mucosas, medicamentos recentes e sinais sistêmicos ajudam a avaliar diferenciais.</p>"
+    },
+    {
+      "title": "Planeje amostras distintas para perguntas distintas",
+      "html": "<p>A biópsia apropriada de lesão pode fornecer histologia, enquanto a imunofluorescência direta usa, em geral, pele perilesional adequadamente selecionada. Combine sítio e meio de transporte com o laboratório, pois material fixado para histologia não é intercambiável com material destinado à imunofluorescência direta.</p>"
+    },
+    {
+      "title": "Interprete o resultado no contexto e examine gravidade",
+      "html": "<p>Depósitos lineares na junção dermoepidérmica sustentam a hipótese conforme o conjunto. Mucosa muito afetada, lesões extensas, sinais infecciosos ou deterioração clínica mudam a prioridade e pedem avaliação especializada. Não adie suporte ou investigação de outras causas graves enquanto organiza a confirmação.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "EADV — diretriz de manejo do penfigoide bolhoso",
+      "url": "https://doi.org/10.1111/jdv.18220"
+    },
+    {
+      "title": "Resumo Estratégico — Dermatoses Vesicobolhosas",
+      "url": "https://drive.google.com/file/d/135gVlYz7JNGyC630y23H9UDueJVRydVX/view"
+    }
+  ],
+  "case": {
+    "title": "Prurido intenso e bolhas tensas em idoso",
+    "presentation": "Pessoa de 79 anos tem placas pruriginosas há semanas e bolhas tensas recentes. A equipe quer confirmar a hipótese de penfigoide.",
+    "question": "Qual amostra é usada habitualmente para imunofluorescência direta?",
+    "options": [
+      "Exclusivamente o teto de bolha antiga já rompida",
+      "Pele perilesional apropriadamente selecionada",
+      "Material de mucosa sem lesão em todo caso",
+      "Sangue total como única amostra para o exame"
+    ],
+    "answer": 1,
+    "explanation": "A imunofluorescência direta de pele perilesional tem finalidade diferente da histologia de uma amostra lesional.",
+    "reference": {
+      "title": "EADV — diretriz de manejo do penfigoide bolhoso",
+      "url": "https://doi.org/10.1111/jdv.18220"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "penfigoide-bolhoso-na-pessoa-idosa:f001",
+      "question": "Histologia e imunofluorescência direta podem exigir recipientes diferentes?",
+      "answer": "Sim. Confirme sítio e meio de transporte com o laboratório conforme cada exame."
+    },
+    {
+      "id": "penfigoide-bolhoso-na-pessoa-idosa:f002",
+      "question": "Bolhas tensas em idoso confirmam penfigoide sem outros dados?",
+      "answer": "Não. O padrão orienta a hipótese, mas o diagnóstico integra exame clínico e estudos complementares."
+    }
+  ],
+  "questions": [
+    {
+      "id": "penfigoide-bolhoso-na-pessoa-idosa:q001",
+      "stem": "Uma mulher de 81 anos apresenta prurido intenso, placas urticariformes e novas bolhas tensas no tronco. Está estável e a equipe suspeita de penfigoide bolhoso. Serão solicitadas histologia e imunofluorescência direta, mas há dúvida se ambas as amostras podem vir do centro da mesma erosão antiga.\n\nQual é o melhor planejamento?",
+      "options": [
+        "Enviar material da erosão antiga em formol para todos os exames",
+        "Organizar amostras e acondicionamento distintos, incluindo pele perilesional para imunofluorescência direta",
+        "Dispensar biópsia porque a idade e a aparência fecham diagnóstico",
+        "Coletar apenas uma cultura superficial para confirmar a hipótese"
+      ],
+      "answer": 1,
+      "explanation": "A histologia e a imunofluorescência têm finalidades diferentes; pele perilesional e transporte adequado aumentam a utilidade do exame, conforme o laboratório.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Uma mulher de 81 anos apresenta prurido intenso, placas urticariformes e novas bolhas tensas no tronco. Está estável e a equipe suspeita de penfigoide bolhoso. Serão solicitadas histologia e imunofluorescência direta, mas há dúvida se ambas as amostras podem vir do centro da mesma erosão antiga.\n\nQual é o melhor planejamento?",
+        "options": [
+          "Enviar material da erosão antiga em formol para todos os exames",
+          "Organizar amostras e acondicionamento distintos, incluindo pele perilesional para imunofluorescência direta",
+          "Dispensar biópsia porque a idade e a aparência fecham diagnóstico",
+          "Coletar apenas uma cultura superficial para confirmar a hipótese"
+        ],
+        "answer": 1,
+        "why": [
+          "Uma erosão antiga pode ser inadequada para a pergunta diagnóstica, e formol de rotina não é o meio apropriado para imunofluorescência direta.",
+          "A histologia e a imunofluorescência têm finalidades diferentes; pele perilesional e transporte adequado aumentam a utilidade do exame, conforme o laboratório.",
+          "Idade, prurido e bolhas tensas sugerem o diagnóstico, mas outros distúrbios bolhosos podem compartilhar parte desse padrão e exigir tratamento diferente.",
+          "Cultura pode ser útil se houver suspeita de infecção associada, mas não estabelece o padrão imunológico necessário para confirmar a hipótese."
+        ],
+        "key": "Defina a pergunta antes de escolher a amostra de uma dermatose bolhosa.",
+        "ref": "EADV — diretriz de manejo do penfigoide bolhoso",
+        "url": "https://doi.org/10.1111/jdv.18220",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "Síntese própria com leitura textual dirigida do acervo e confronto com referências oficiais. Nenhum enunciado ou imagem do acervo foi importado.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": true,
+    "externalReview": [
+      {
+        "title": "EADV — diretriz de manejo do penfigoide bolhoso",
+        "url": "https://doi.org/10.1111/jdv.18220",
+        "scope": "Quadro sugestivo, papel da histologia e da imunofluorescência direta perilesional."
+      }
+    ],
+    "sourceCoverage": [
+      {
+        "title": "Resumo Estratégico — Dermatoses Vesicobolhosas",
+        "url": "https://drive.google.com/file/d/135gVlYz7JNGyC630y23H9UDueJVRydVX/view",
+        "scope": "Leitura dirigida da seção de penfigoide bolhoso no grupo oficial 08. Dermatoses Vesicobolhosas. Grupo de numeração semelhante não marcado como lido. Técnica de confirmação confrontada com a diretriz EADV. Arquivo no grupo “08. Dermatoses Vesicobolhosas” da coleção “Dermatologia- Extensivo”; não equivale à leitura integral da pasta.",
+        "driveFileId": "135gVlYz7JNGyC630y23H9UDueJVRydVX",
+        "status": "textual-partial"
+      }
+    ]
+  }
+}

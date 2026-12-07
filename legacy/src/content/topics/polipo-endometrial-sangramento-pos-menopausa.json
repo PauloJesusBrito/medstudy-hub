@@ -1,0 +1,126 @@
+{
+  "schemaVersion": 1,
+  "id": "polipo-endometrial-sangramento-pos-menopausa",
+  "legacyIndex": null,
+  "area": "Ginecologia e Obstetrícia",
+  "specialty": "Ginecologia",
+  "title": "Pólipo endometrial com sangramento pós-menopausa",
+  "subtitle": "Por que a imagem sugestiva não encerra a investigação de uma lesão focal",
+  "summary": [
+    [
+      "Sangramento pós-menopausa precisa de avaliação própria",
+      "Pólipos podem causar sangramento, mas a imagem de uma lesão focal sugestiva não confirma benignidade nem deve ser usada para encerrar o diagnóstico. Considere também outras causas uterinas e não uterinas, além de riscos individuais."
+    ],
+    [
+      "A imagem orienta o próximo passo, não substitui avaliação tecidual quando indicada",
+      "Ultrassom transvaginal pode identificar lesão focal. Na pós-menopausa sintomática, encaminhe para avaliação ginecológica com definição da melhor forma de investigar a cavidade, frequentemente histeroscopia com avaliação dirigida e anatomopatológico quando apropriado."
+    ],
+    [
+      "Não aplique o mesmo plano a pólipo incidental e a sangramento",
+      "Idade, menopausa, sintomas e características da lesão ajudam a decidir conduta. Se o sangramento persiste ou retorna, reavalie mesmo após um primeiro exame, documentando o plano e os sinais que justificam retorno antes da data combinada."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Sangramento pós-menopausa precisa de avaliação própria",
+      "html": "<p>Pólipos podem causar sangramento, mas a imagem de uma lesão focal sugestiva não confirma benignidade nem deve ser usada para encerrar o diagnóstico. Considere também outras causas uterinas e não uterinas, além de riscos individuais.</p>"
+    },
+    {
+      "title": "A imagem orienta o próximo passo, não substitui avaliação tecidual quando indicada",
+      "html": "<p>Ultrassom transvaginal pode identificar lesão focal. Na pós-menopausa sintomática, encaminhe para avaliação ginecológica com definição da melhor forma de investigar a cavidade, frequentemente histeroscopia com avaliação dirigida e anatomopatológico quando apropriado.</p>"
+    },
+    {
+      "title": "Não aplique o mesmo plano a pólipo incidental e a sangramento",
+      "html": "<p>Idade, menopausa, sintomas e características da lesão ajudam a decidir conduta. Se o sangramento persiste ou retorna, reavalie mesmo após um primeiro exame, documentando o plano e os sinais que justificam retorno antes da data combinada.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "SOGC — diretriz de diagnóstico e manejo de pólipos endometriais",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38325734/"
+    }
+  ],
+  "case": {
+    "title": "Lesão focal na imagem de paciente sintomática",
+    "presentation": "Pessoa pós-menopausa tem episódios de sangramento e ultrassom sugere pólipo.",
+    "question": "Qual é a conduta geral mais apropriada?",
+    "options": [
+      "Explicar que a imagem comprova benignidade e dar alta",
+      "Encaminhar para avaliação da cavidade e decidir investigação tecidual dirigida",
+      "Considerar que o sangramento é menstruação normal",
+      "Prescrever observação sem plano de retorno"
+    ],
+    "answer": 1,
+    "explanation": "Sangramento após a menopausa não deixa de exigir avaliação porque a imagem parece mostrar um pólipo.",
+    "reference": {
+      "title": "SOGC — diretriz de diagnóstico e manejo de pólipos endometriais",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38325734/"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "polipo-endometrial-sangramento-pos-menopausa:f001",
+      "question": "Um provável pólipo ao ultrassom é prova de benignidade?",
+      "answer": "Não. A imagem sugere o tipo de lesão, mas a avaliação histológica pode ser indicada, especialmente com sintomas."
+    },
+    {
+      "id": "polipo-endometrial-sangramento-pos-menopausa:f002",
+      "question": "Pólipo incidental e pólipo associado a sangramento pós-menopausa têm a mesma conduta?",
+      "answer": "Não. Sintomas, menopausa e risco individual mudam o próximo passo."
+    }
+  ],
+  "questions": [
+    {
+      "id": "polipo-endometrial-sangramento-pos-menopausa:q001",
+      "stem": "Uma mulher de 62 anos com menopausa há dez anos procura atendimento por dois episódios recentes de sangramento vaginal. O ultrassom descreve uma lesão focal compatível com pólipo endometrial e sugere correlação clínica. A paciente pergunta se o aspecto provável do pólipo significa que não precisa de mais avaliação.\n\nQual é a resposta mais adequada?",
+      "options": [
+        "Sim; o ultrassom garante que a lesão é benigna",
+        "Não; encaminhar para avaliação ginecológica da cavidade e exame histológico dirigido quando indicado",
+        "Sim; apenas observar por anos, ainda que volte a sangrar",
+        "Não; a imagem isolada já confirma neoplasia maligna"
+      ],
+      "answer": 1,
+      "explanation": "A combinação de sangramento e lesão focal exige avaliação, frequentemente com histeroscopia dirigida e material para anatomopatológico, conforme o caso clínico.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Uma mulher de 62 anos com menopausa há dez anos procura atendimento por dois episódios recentes de sangramento vaginal. O ultrassom descreve uma lesão focal compatível com pólipo endometrial e sugere correlação clínica. A paciente pergunta se o aspecto provável do pólipo significa que não precisa de mais avaliação.\n\nQual é a resposta mais adequada?",
+        "options": [
+          "Sim; o ultrassom garante que a lesão é benigna",
+          "Não; encaminhar para avaliação ginecológica da cavidade e exame histológico dirigido quando indicado",
+          "Sim; apenas observar por anos, ainda que volte a sangrar",
+          "Não; a imagem isolada já confirma neoplasia maligna"
+        ],
+        "answer": 1,
+        "why": [
+          "A aparência ao ultrassom ajuda a localizar a lesão, mas não garante benignidade nem elimina outras causas relevantes de sangramento pós-menopausa.",
+          "A combinação de sangramento e lesão focal exige avaliação, frequentemente com histeroscopia dirigida e material para anatomopatológico, conforme o caso clínico.",
+          "Sangramento novo ou recorrente não deve ficar sem plano de investigação e seguimento, mesmo quando o primeiro exame aponta uma causa provável.",
+          "A imagem de possível pólipo não define natureza histológica e também não permite afirmar que há doença maligna sem investigação apropriada."
+        ],
+        "key": "Em pós-menopausa sintomática, imagem sugestiva é um ponto de partida, não o diagnóstico final.",
+        "ref": "SOGC — diretriz de diagnóstico e manejo de pólipos endometriais",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/38325734/",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "O resumo encontrado tem marca de republicação não autorizada e não foi usado. A referência clínica é a diretriz oficial.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": false,
+    "externalReview": [
+      {
+        "title": "SOGC — diretriz de diagnóstico e manejo de pólipos endometriais",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/38325734/",
+        "scope": "Apresentação, estratificação por sintomas e menopausa, investigação e avaliação histológica."
+      }
+    ],
+    "sourceCoverage": []
+  }
+}

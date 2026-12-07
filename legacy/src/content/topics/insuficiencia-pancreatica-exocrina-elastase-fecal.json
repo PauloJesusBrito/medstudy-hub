@@ -1,0 +1,126 @@
+{
+  "schemaVersion": 1,
+  "id": "insuficiencia-pancreatica-exocrina-elastase-fecal",
+  "legacyIndex": null,
+  "area": "Clínica Médica",
+  "specialty": "Gastroenterologia",
+  "title": "Insuficiência pancreática exócrina: como usar a elastase fecal",
+  "subtitle": "Contexto clínico, consistência da amostra e limites da resposta a enzimas",
+  "summary": [
+    [
+      "Reconheça quem tem maior probabilidade antes do teste",
+      "Pancreatite crônica e cirurgia pancreática prévia são fatores que aumentam a suspeita. Fezes gordurosas, perda de peso e deficiência nutricional apontam para má digestão, mas também podem ocorrer em condições não pancreáticas. Avalie a trajetória de peso, dieta, cirurgia e outros sinais."
+    ],
+    [
+      "Elastase fecal depende da qualidade da amostra",
+      "É um exame inicial útil quando coletado de fezes semissólidas ou sólidas. Uma amostra muito líquida pode diluir o resultado. A atualização da AGA considera valor abaixo de 100 µg/g como evidência forte e 100 a 200 µg/g como indeterminado; interprete junto com contexto e qualidade da coleta."
+    ],
+    [
+      "O alívio com enzimas não confirma o diagnóstico",
+      "Sintomas podem variar por motivos diferentes, e a resposta empírica isolada não é prova diagnóstica. Exames de imagem podem localizar alterações do pâncreas, mas não medem diretamente a função exócrina. Se a hipótese se sustenta, organize avaliação etiológica e nutricional e discuta tratamento apropriado."
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Reconheça quem tem maior probabilidade antes do teste",
+      "html": "<p>Pancreatite crônica e cirurgia pancreática prévia são fatores que aumentam a suspeita. Fezes gordurosas, perda de peso e deficiência nutricional apontam para má digestão, mas também podem ocorrer em condições não pancreáticas. Avalie a trajetória de peso, dieta, cirurgia e outros sinais.</p>"
+    },
+    {
+      "title": "Elastase fecal depende da qualidade da amostra",
+      "html": "<p>É um exame inicial útil quando coletado de fezes semissólidas ou sólidas. Uma amostra muito líquida pode diluir o resultado. A atualização da AGA considera valor abaixo de 100 µg/g como evidência forte e 100 a 200 µg/g como indeterminado; interprete junto com contexto e qualidade da coleta.</p>"
+    },
+    {
+      "title": "O alívio com enzimas não confirma o diagnóstico",
+      "html": "<p>Sintomas podem variar por motivos diferentes, e a resposta empírica isolada não é prova diagnóstica. Exames de imagem podem localizar alterações do pâncreas, mas não medem diretamente a função exócrina. Se a hipótese se sustenta, organize avaliação etiológica e nutricional e discuta tratamento apropriado.</p>"
+    }
+  ],
+  "drugs": [],
+  "notes": "Material educacional para estudo. Revisão clínica independente deste capítulo novo não registrada.",
+  "references": [
+    {
+      "title": "AGA — avaliação e manejo da insuficiência pancreática exócrina",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37737818/"
+    }
+  ],
+  "case": {
+    "title": "Elastase intermediária em amostra aquosa",
+    "presentation": "Pessoa com diarreia persistente teve elastase fecal de 140 µg/g em amostra muito líquida.",
+    "question": "Como interpretar?",
+    "options": [
+      "Confirmar insuficiência grave pelo número isolado",
+      "Tratar como indeterminado e avaliar repetição em amostra apropriada e contexto",
+      "Afastar a hipótese apesar da suspeita clínica",
+      "Confirmar posteriormente só pela melhora com enzimas"
+    ],
+    "answer": 1,
+    "explanation": "O resultado é indeterminado e a consistência líquida pode interferir na interpretação.",
+    "reference": {
+      "title": "AGA — avaliação e manejo da insuficiência pancreática exócrina",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37737818/"
+    }
+  },
+  "flashcards": [
+    {
+      "id": "insuficiencia-pancreatica-exocrina-elastase-fecal:f001",
+      "question": "Qual tipo de amostra é recomendado para elastase fecal?",
+      "answer": "Fezes sólidas ou semissólidas."
+    },
+    {
+      "id": "insuficiencia-pancreatica-exocrina-elastase-fecal:f002",
+      "question": "Resposta terapêutica às enzimas confirma a causa dos sintomas?",
+      "answer": "Não. A conclusão precisa de contexto, exame adequado e avaliação dos diferenciais."
+    }
+  ],
+  "questions": [
+    {
+      "id": "insuficiencia-pancreatica-exocrina-elastase-fecal:q001",
+      "stem": "Uma pessoa com pancreatite crônica tem perda de peso e episódios de fezes oleosas. Durante um episódio de diarreia aquosa foi colhida elastase fecal, com resultado de 130 µg/g. A equipe considera usar o valor como confirmação definitiva e deixar de investigar causas adicionais dos sintomas.\n\nQual interpretação é mais apropriada?",
+      "options": [
+        "Confirmar insuficiência pancreática exócrina só pelo resultado",
+        "Reconhecer resultado indeterminado, rever consistência e contexto e considerar repetir com amostra apropriada",
+        "Excluir insuficiência porque o valor não ficou abaixo de 100 µg/g",
+        "Confirmar apenas se houver melhora subjetiva após uso de enzimas"
+      ],
+      "answer": 1,
+      "explanation": "A suspeita clínica é relevante, mas o exame pede interpretação da amostra e, quando viável, repetição em material semissólido ou sólido.",
+      "difficulty": "Médio",
+      "review": "editorial",
+      "editorial": {
+        "level": "Médio",
+        "stem": "Uma pessoa com pancreatite crônica tem perda de peso e episódios de fezes oleosas. Durante um episódio de diarreia aquosa foi colhida elastase fecal, com resultado de 130 µg/g. A equipe considera usar o valor como confirmação definitiva e deixar de investigar causas adicionais dos sintomas.\n\nQual interpretação é mais apropriada?",
+        "options": [
+          "Confirmar insuficiência pancreática exócrina só pelo resultado",
+          "Reconhecer resultado indeterminado, rever consistência e contexto e considerar repetir com amostra apropriada",
+          "Excluir insuficiência porque o valor não ficou abaixo de 100 µg/g",
+          "Confirmar apenas se houver melhora subjetiva após uso de enzimas"
+        ],
+        "answer": 1,
+        "why": [
+          "O valor situa-se na faixa indeterminada e a amostra líquida pode prejudicar a interpretação; não basta para confirmar a causa sem contexto.",
+          "A suspeita clínica é relevante, mas o exame pede interpretação da amostra e, quando viável, repetição em material semissólido ou sólido.",
+          "Ficar acima do patamar que oferece evidência mais forte não exclui a doença; a faixa intermediária exige avaliação adicional conforme o contexto.",
+          "Melhora subjetiva com enzimas pode ter outras explicações e não substitui a investigação diagnóstica e a avaliação de comprometimento nutricional."
+        ],
+        "key": "Considere a probabilidade antes do teste e a consistência das fezes ao interpretar.",
+        "ref": "AGA — avaliação e manejo da insuficiência pancreática exócrina",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/37737818/",
+        "checkedOn": "2026-12-06",
+        "format": "clinical-vignette"
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "O resumo verificado exibe marcas de republicação não autorizada e não foi usado. O capítulo segue a atualização da AGA.",
+    "reviewStatus": "independent-review-pending",
+    "reviewDate": "2026-12-06",
+    "acervoConsultado": false,
+    "externalReview": [
+      {
+        "title": "AGA — avaliação e manejo da insuficiência pancreática exócrina",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/37737818/",
+        "scope": "Grupos de risco, uso de elastase fecal em fezes formadas e limites da prova terapêutica."
+      }
+    ],
+    "sourceCoverage": []
+  }
+}
