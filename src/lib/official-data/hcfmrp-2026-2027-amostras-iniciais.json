@@ -1,0 +1,80 @@
+[
+  {
+    "exam": "hcfmrp",
+    "year": 2026,
+    "label": "USP Ribeirão Preto 2026 · acesso direto",
+    "scope": "Questões 1 a 5 da prova teórica de acesso direto. Como os blocos de abertura são diferentes, não somamos os dois anos para estimar frequência.",
+    "source": "https://extranet.hcrp.usp.br/novorh/arquivos/3234/E32342011202518298.pdf",
+    "groups": [
+      [
+        "Investigação de câncer de próstata",
+        [
+          1
+        ]
+      ],
+      [
+        "Isquemia aguda de membro",
+        [
+          2
+        ]
+      ],
+      [
+        "Tromboembolismo venoso perioperatório",
+        [
+          3
+        ]
+      ],
+      [
+        "Pneumotórax espontâneo secundário",
+        [
+          4
+        ]
+      ],
+      [
+        "Abdome agudo obstrutivo na infância",
+        [
+          5
+        ]
+      ]
+    ]
+  },
+  {
+    "exam": "hcfmrp",
+    "year": 2027,
+    "label": "USP Ribeirão Preto 2027 · acesso direto",
+    "scope": "Questões 1 a 5 da prova teórica de acesso direto. Como os blocos de abertura são diferentes, não somamos os dois anos para estimar frequência.",
+    "source": "https://extranet.hcrp.usp.br/novorh/arquivos/3650/E3650701820261120130009.pdf",
+    "groups": [
+      [
+        "Anemia ferropriva na gestação",
+        [
+          1
+        ]
+      ],
+      [
+        "Emergências intraparto após cesárea prévia",
+        [
+          2
+        ]
+      ],
+      [
+        "Hipertensão na gestação",
+        [
+          3
+        ]
+      ],
+      [
+        "Infecções genitais na gestação",
+        [
+          4
+        ]
+      ],
+      [
+        "Estática fetal e risco de prolapso de cordão",
+        [
+          5
+        ]
+      ]
+    ]
+  }
+]

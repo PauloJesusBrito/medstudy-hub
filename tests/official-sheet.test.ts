@@ -1,3 +1,4 @@
+import { residencyArchive } from "../src/lib/residency-archive";
 import { describe, expect, test } from 'vitest';
 import { gradeOfficialSheet } from '../src/lib/official-sheet';
 import { findOfficialSheet, publicOfficialSheets } from '../src/lib/official-sheets-data';
@@ -174,4 +175,14 @@ test('Unicamp corrige apenas os cadernos W de múltipla escolha',()=>{
  for(const sheet of sheets)expect(sheet).toMatchObject({questions:80,minutes:240,officialTime:true,alternatives:4});
  expect(sheets.map(s=>findOfficialSheet(s.id)!.answers.flatMap((a,i)=>a===null?[i+1]:[]))).toEqual([[27],[27,63]]);
  expect(compareUnicampShortOpening()).toMatchObject({total:20,years:[2024,2025,2026,2027]});
+});
+
+test('USP Ribeirão Preto confirma duas chaves pós-recursos sem criar folhas sem caderno',()=>{
+ const sheets=publicOfficialSheets('hcfmrp');
+ expect(sheets.map(s=>s.edition)).toEqual(['2027','2026']);
+ for(const sheet of sheets){
+  expect(sheet).toMatchObject({questions:100,minutes:240,officialTime:true,alternatives:4,rectificationLabel:'Resultado de recursos: gabarito mantido integralmente'});
+  expect(findOfficialSheet(sheet.id)!.answers.every(a=>a!==null)).toBe(true);
+ }
+ expect(residencyArchive.filter(r=>r.exam==='hcfmrp'&&r.kind==='gabarito').map(r=>r.year).sort()).toEqual([2022,2023,2024,2025,2026,2027]);
 });

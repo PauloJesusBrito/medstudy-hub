@@ -252,3 +252,12 @@ test('Unicamp de 2027 mostra os dois espelhos abertos sem prometer correção au
  await expect(page.getByRole('link',{name:/Unicamp 2023 — Acesso direto/})).toBeVisible();
  await expect(page.getByRole('link',{name:/Unicamp 2027 — Acesso direto/})).toHaveCount(0);
 });
+
+test('USP Ribeirão Preto oferece duas folhas e não inclui FMUSP na mesma banca',async({page})=>{
+ await page.goto('/residencia?uf=SP&selecao=hcfmrp');
+ await expect(page.getByRole('heading',{name:'Modelo: USP Ribeirão Preto / HCFMRP'})).toBeVisible();
+ await page.getByRole('link',{name:'Abrir cadernos e corrigir minhas respostas'}).click();
+ await expect(page.getByRole('link',{name:'USP Ribeirão Preto 2027 — Acesso direto',exact:true})).toBeVisible();
+ await expect(page.getByRole('link',{name:'USP Ribeirão Preto 2026 — Acesso direto',exact:true})).toBeVisible();
+ await expect(page.locator('ul.file-list')).not.toContainText('FUVEST');
+});

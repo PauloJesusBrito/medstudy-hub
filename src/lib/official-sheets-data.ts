@@ -98,7 +98,9 @@ import hcpaKeys from './official-data/hcpa-2022-2027-gabaritos-verificados.json'
 const hcpa=hcpaKeys.map(e=>({...e,alternatives:4 as const,questions:e.answers.length,officialTime:true,answers:e.answers as OfficialKeyEntry[]}));
 import unicampKeys from './official-data/unicamp-2022-2023-tipo-w.json';
 const unicamp=unicampKeys.map(e=>({...e,alternatives:4 as const,questions:e.answers.length,officialTime:true,answers:e.answers as OfficialKeyEntry[]}));
-const editions = [...amrigs, ...amp, ...fmusp, ...enare, ...uepa, ...suspe, ...sussp, ...goias, ...df, ...enamed, ...ce, ...hmtj, ...hcpa, ...unicamp];
+import hcfmrpKeys from './official-data/hcfmrp-2026-2027-gabaritos-verificados.json';
+const hcfmrp=hcfmrpKeys.map(e=>({...e,alternatives:4 as const,questions:e.answers.length,officialTime:true,answers:e.answers as OfficialKeyEntry[]}));
+const editions = [...amrigs, ...amp, ...fmusp, ...enare, ...uepa, ...suspe, ...sussp, ...goias, ...df, ...enamed, ...ce, ...hmtj, ...hcpa, ...unicamp, ...hcfmrp];
 export function findOfficialSheet(id: string) { return editions.find(e => e.id === id); }
 function toPublic(entry:typeof editions[number]) {
   const {id,title,paper,answerSource,alternatives,questions,minutes,edition,exam,officialTime}=entry;

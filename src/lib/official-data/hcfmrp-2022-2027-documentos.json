@@ -1,0 +1,82 @@
+[
+  {
+    "exam": "hcfmrp",
+    "year": 2022,
+    "edition": "Ingresso 2022 · histórica",
+    "kind": "edital",
+    "link": "https://extranet.hcrp.usp.br/novorh/arquivos/2106/E21068102021171043.pdf",
+    "notes": "Edital de acesso direto do HCFMRP-USP. Prova própria, distinta de FMUSP/FUVEST."
+  },
+  {
+    "exam": "hcfmrp",
+    "year": 2022,
+    "edition": "Ingresso 2022 · histórica",
+    "kind": "gabarito",
+    "link": "https://extranet.hcrp.usp.br/novorh/arquivos/2106/E21061911202114224.pdf",
+    "notes": "Gabarito retificado oficial. O índice de provas do processo não oferece caderno correspondente; folha não habilitada."
+  },
+  {
+    "exam": "hcfmrp",
+    "year": 2023,
+    "edition": "Ingresso 2023",
+    "kind": "edital",
+    "link": "https://extranet.hcrp.usp.br/novorh/arquivos/2321/E23214102022143022.pdf",
+    "notes": "Edital de acesso direto do HCFMRP-USP. Prova própria, distinta de FMUSP/FUVEST."
+  },
+  {
+    "exam": "hcfmrp",
+    "year": 2023,
+    "edition": "Ingresso 2023",
+    "kind": "gabarito",
+    "link": "https://extranet.hcrp.usp.br/novorh/arquivos/2321/E232121112022121510.pdf",
+    "notes": "Gabarito retificado oficial. O índice de provas do processo não oferece caderno correspondente; folha não habilitada."
+  },
+  {
+    "exam": "hcfmrp",
+    "year": 2024,
+    "edition": "Ingresso 2024",
+    "kind": "edital",
+    "link": "https://extranet.hcrp.usp.br/novorh/arquivos/2560/E2560310202311219.pdf",
+    "notes": "Edital de acesso direto do HCFMRP-USP. Prova própria, distinta de FMUSP/FUVEST."
+  },
+  {
+    "exam": "hcfmrp",
+    "year": 2024,
+    "edition": "Ingresso 2024",
+    "kind": "gabarito",
+    "link": "https://extranet.hcrp.usp.br/novorh/arquivos/2560/E256023112023143827.pdf",
+    "notes": "Gabarito retificado oficial. O índice de provas do processo não oferece caderno correspondente; folha não habilitada."
+  },
+  {
+    "exam": "hcfmrp",
+    "year": 2025,
+    "edition": "Ingresso 2025",
+    "kind": "edital",
+    "link": "https://extranet.hcrp.usp.br/novorh/arquivos/2869/E286914102024152131.pdf",
+    "notes": "Edital de acesso direto do HCFMRP-USP. Prova própria, distinta de FMUSP/FUVEST."
+  },
+  {
+    "exam": "hcfmrp",
+    "year": 2025,
+    "edition": "Ingresso 2025",
+    "kind": "gabarito",
+    "link": "https://extranet.hcrp.usp.br/novorh/arquivos/2869/E286929112024162321.pdf",
+    "notes": "Gabarito retificado oficial. O índice de provas do processo não oferece caderno correspondente; folha não habilitada."
+  },
+  {
+    "exam": "hcfmrp",
+    "year": 2026,
+    "edition": "Ingresso 2026",
+    "kind": "edital",
+    "link": "https://extranet.hcrp.usp.br/novorh/arquivos/3234/E32342492025143121.pdf",
+    "notes": "Edital de acesso direto do HCFMRP-USP. Prova própria, distinta de FMUSP/FUVEST."
+  },
+  {
+    "exam": "hcfmrp",
+    "year": 2027,
+    "edition": "Ingresso 2027",
+    "kind": "edital",
+    "link": "https://extranet.hcrp.usp.br/novorh/arquivos/3650/E3650239202610417.pdf",
+    "notes": "Edital de acesso direto do HCFMRP-USP. Prova própria, distinta de FMUSP/FUVEST."
+  }
+]

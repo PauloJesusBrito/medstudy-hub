@@ -1,5 +1,6 @@
 import { publicOfficialSheets } from './official-sheets-data';
 import { amrigsAnnex, susSp2024Annex, sesGo2022Annex } from './residency-participants';
+import hcfmrpArchive from './official-data/hcfmrp-2022-2027-documentos.json';
 import unicampOpen from './official-data/unicamp-2022-2027-respostas-abertas.json';
 type ArchiveRow = {exam:string;year:number;edition:string;notes:string;link:string;kind:'prova'|'edital'|'gabarito'|'acervo'|'anexo'|'retificacao'};
 const enareRoot='https://www.gov.br/hubrasil/pt-br/ensino-e-pesquisa/exame-nacional-de-residencia-enare/edicoes-anteriores';
@@ -30,13 +31,14 @@ export const residencyArchive: readonly ArchiveRow[] = [
   {exam:'uepa',year:2023,edition:'Ingresso 2023',kind:'acervo',link:'https://daa.uepa.br/processo-seletivo-unificado-para-os-programas-de-residencia-medica-do-estado-do-para-2023/',notes:'Acervo do edital e da prova de acesso direto do PSU 2023.'},
   {exam:'uepa',year:2024,edition:'Ingresso 2024',kind:'acervo',link:'https://daa.uepa.br/processo-seletivo-unificado-para-os-programas-de-residencia-medica-do-estado-do-para-2024/',notes:'Acervo do edital e da prova de acesso direto do PSU 2024.'},
   {exam:'uepa',year:2025,edition:'Ingresso 2025',kind:'acervo',link:'https://prosel.uepa.br/rm2025/',notes:'Processo regular de acesso direto e pré-requisito; não confundir com o suplementar.'},
+  ...(hcfmrpArchive as ArchiveRow[]),
   ...unicampOpen.flatMap((session):ArchiveRow[]=>[
    {exam:'unicamp',year:session.year,edition:session.year+' · '+session.turn,kind:'prova',link:session.paper,notes:session.format+' · '+session.questions+' questões · 4h no edital/caderno.'},
    {exam:'unicamp',year:session.year,edition:session.year+' · '+session.turn,kind:'gabarito',link:session.key,notes:'Respostas esperadas (autocorreção). '+session.note},
   ]),
   ...publicOfficialSheets().flatMap((sheet):ArchiveRow[] => [
     {exam:sheet.exam,year:Number(sheet.edition),edition:sheet.exam==='resmed-ce'?'2024.2 · suplementar':sheet.exam==='hmtj'?sheet.title:sheet.edition,kind:'prova',link:sheet.paper,notes:sheet.paperFile ? 'ZIP da banca. Abra o arquivo '+sheet.paperFile : sheet.exam==='fmusp'?sheet.title:'Caderno de acesso direto.'},
-    {exam:sheet.exam,year:Number(sheet.edition),edition:sheet.exam==='resmed-ce'?'2024.2 · suplementar':sheet.exam==='hmtj'?sheet.title:sheet.edition,kind:'gabarito',link:sheet.answerSource,notes:(sheet.exam==='sus-sp'||sheet.exam==='psu-go'||sheet.exam==='ses-df')?sheet.answerSourceLabel:sheet.exam==='fmusp'?sheet.title:'Gabarito definitivo de acesso direto.'},
+    {exam:sheet.exam,year:Number(sheet.edition),edition:sheet.exam==='resmed-ce'?'2024.2 · suplementar':sheet.exam==='hmtj'?sheet.title:sheet.edition,kind:'gabarito',link:sheet.answerSource,notes:(sheet.exam==='sus-sp'||sheet.exam==='psu-go'||sheet.exam==='ses-df'||sheet.exam==='hcfmrp')?sheet.answerSourceLabel:sheet.exam==='fmusp'?sheet.title:'Gabarito definitivo de acesso direto.'},
   ]),
   {exam:'amrigs',year:2026,edition:'2026',kind:'acervo',link:'https://www.amrigs.org.br/prova/',notes:'Publicações, cadernos e gabaritos preliminares da edição. Sem correção no Hub enquanto não houver gabarito definitivo conferido.'},
   {exam:'amrigs',year:2026,edition:'2026',kind:'anexo',link:amrigsAnnex,notes:'Anexo VI: instituições e especialidades de acesso direto em primeira oportunidade, atualizado em 23/11/2026.'},
