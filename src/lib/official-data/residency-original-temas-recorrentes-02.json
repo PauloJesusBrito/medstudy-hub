@@ -1,0 +1,202 @@
+[
+  {
+    "id": "res-autoral-02-cirurgia-sepse-colecao-drenagem",
+    "area": "Cirurgia",
+    "theme": "Controle do foco na sepse pós-operatória",
+    "stem": "Cinco dias após uma ressecção intestinal, um paciente desenvolve febre, hipotensão e confusão. Reposição inicial, noradrenalina e antimicrobianos intravenosos já foram iniciados. A tomografia mostra coleção pélvica de 7 cm com gás, com trajeto seguro para drenagem percutânea e sem evidência de peritonite difusa. Radiologia intervencionista e cirurgia estão disponíveis. Qual decisão não deve ser adiada enquanto se acompanha a resposta às medidas iniciais?",
+    "options": [
+      "Aguardar culturas para decidir se a coleção precisa ser drenada.",
+      "Providenciar drenagem do foco em caráter precoce, junto à ressuscitação.",
+      "Ampliar os antimicrobianos e repetir a imagem em dois dias antes de intervir.",
+      "Adiar qualquer intervenção até retirar completamente o vasopressor."
+    ],
+    "answer": 1,
+    "explanations": [
+      "Culturas ajudam a ajustar antimicrobianos, mas não são pré-requisito para controlar um foco anatômico evidente em paciente séptico. Adiar a decisão deixaria uma coleção drenável enquanto persiste risco de deterioração.",
+      "A coleção pós-operatória é um foco demonstrado e há acesso seguro para drená-la. A diretriz favorece controle precoce do foco, idealmente em até seis horas do diagnóstico quando indicado, em paralelo às medidas hemodinâmicas.",
+      "Ampliar cobertura pode ser indicado conforme o caso, mas antibióticos não substituem evacuar uma coleção que sustenta a sepse. Não há motivo para observar por dois dias quando a imagem já mostra um alvo tratável.",
+      "O vasopressor sinaliza gravidade e exige planejamento da segurança do procedimento, não esperar sua retirada completa. Em conjunto com as equipes, deve-se buscar a via de controle do foco mais rápida e apropriada às condições do paciente."
+    ],
+    "origins": [
+      {
+        "exam": "resmed-ce",
+        "year": 2024,
+        "question": 6,
+        "url": "https://www.resmedceara.ufc.br/ares/wp-content/uploads/2024/03/PROVA-ACESSO-DIRETO-2024.2.pdf#page=1"
+      },
+      {
+        "exam": "unesc-es",
+        "year": 2026,
+        "question": 45,
+        "url": "https://unesc.br/downloads/provasanteriores/G_RESMED2026_1_P_ADF.pdf#page=18"
+      }
+    ],
+    "evidence": {
+      "title": "Surviving Sepsis Campaign · International Guidelines 2026",
+      "url": "https://www.sccm.org/clinical-resources/guidelines/guidelines/surviving-sepsis-campaign-international-guidelines-for-management-of-sepsis-and-septic-shock-2026",
+      "year": 2026,
+      "section": "Controle precoce de foco anatômico"
+    },
+    "reviewedOn": "2026-12-08"
+  },
+  {
+    "id": "res-autoral-02-clinica-dpoc-oxigenio-moderada",
+    "area": "Clínica Médica",
+    "theme": "Indicação de oxigênio domiciliar de longa duração na DPOC",
+    "stem": "Em duas avaliações separadas na UBS, um homem com DPOC estável e sem exacerbação recente tem saturação de 91% sentado em ar ambiente. A gasometria confirma PaO₂ de 65 mmHg. Não há edema, policitemia, sinais de cor pulmonale ou dessaturação importante no teste de caminhada. Ele pergunta se deve levar cilindro para usar durante a maior parte do dia. Qual resposta é a mais adequada?",
+    "options": [
+      "Prescrever oxigênio contínuo porque duas medidas abaixo de 92% já demonstram hipoxemia grave.",
+      "Prescrever oxigênio noturno para prevenir hipertensão pulmonar sem necessidade de avaliação do sono.",
+      "Prescrever oxigênio para exercícios, mesmo sem dessaturação importante durante esforço.",
+      "Não iniciar oxigênio domiciliar de longa duração de rotina nessa faixa; manter seguimento."
+    ],
+    "answer": 3,
+    "explanations": [
+      "As medidas são persistentes, mas apontam hipoxemia moderada, não grave. A PaO₂ de 65 e a ausência de complicações afastam os critérios usuais de indicação em repouso que justificariam oxigênio durante grande parte do dia.",
+      "Saturação em repouso não demonstra dessaturação noturna nem define a causa de um possível distúrbio do sono. Não há dado que justifique prescrever oxigênio noturno preventivamente como substituto de uma avaliação específica.",
+      "O oxigênio ambulatorial pode ser considerado na dessaturação importante durante o esforço. O enunciado afasta esse achado no teste de caminhada, portanto não basta ter DPOC e uma medida de 91% sentado.",
+      "Na DPOC estável, 91% em repouso e ar ambiente se enquadra na hipoxemia moderada, para a qual a ATS sugere não prescrever oxigênio de longa duração rotineiramente. Mudança clínica ou nova dessaturação justificaria reavaliar."
+    ],
+    "origins": [
+      {
+        "exam": "ses-pb",
+        "year": 2024,
+        "question": 46,
+        "url": "https://esp.pb.gov.br/editais-em-andamento/COMPLETA_ACESSODIRETO.pdf"
+      },
+      {
+        "exam": "ses-go",
+        "year": 2027,
+        "question": 33,
+        "url": "https://sistemas.institutoverbena.ufg.br/2027/coreme-ses/sistema/provas_gabaritos/provas/Areas_Basicas_e_Especialidades_de_Acesso_Direto_R1_-_Tipo_A.pdf"
+      }
+    ],
+    "evidence": {
+      "title": "ATS · Home Oxygen Therapy for Adults with Chronic Lung Disease",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7667898/",
+      "year": 2020,
+      "section": "Recomendações para hipoxemia crônica moderada e grave em repouso"
+    },
+    "reviewedOn": "2026-12-08"
+  },
+  {
+    "id": "res-autoral-02-aps-tb-janela-contato",
+    "area": "Medicina Preventiva e APS",
+    "theme": "Tuberculose em contato infantil: teste negativo na janela inicial",
+    "stem": "Uma menina de 7 anos, sem imunossupressão, é investigada na UBS após contato domiciliar recente com um adulto com tuberculose pulmonar sensível. Está sem sintomas, cresce bem e tem radiografia de tórax normal. O primeiro teste para infecção, feito pouco após o fim da exposição, é negativo. Pelo fluxo do Ministério da Saúde para menores de 10 anos, como organizar o seguimento?",
+    "options": [
+      "Encerrar a investigação porque radiografia normal exclui infecção.",
+      "Iniciar esquema completo de tuberculose ativa por ter havido contato domiciliar.",
+      "Programar novo teste para infecção em oito semanas e orientar retorno antes se surgirem sintomas.",
+      "Aplicar nova dose de BCG e dispensar reavaliação do contato."
+    ],
+    "answer": 2,
+    "explanations": [
+      "Radiografia normal ajuda a avaliar doença ativa no contexto clínico, mas não exclui infecção latente. Um teste negativo logo após a exposição também pode preceder a resposta imunológica detectável, por isso não encerra o fluxo.",
+      "O contato aumenta o risco, mas não diagnostica tuberculose ativa. A criança não apresenta sintomas nem achados radiográficos que indiquem doença ativa no momento, de modo que a próxima decisão é completar a investigação de infecção.",
+      "O fluxo pediátrico recomenda repetir a prova tuberculínica ou o IGRA em oito semanas quando o resultado inicial é negativo e a avaliação não indica doença ativa. Surgimento de sintomas muda a prioridade e exige avaliação antes desse prazo.",
+      "A BCG não substitui a avaliação de contatos nem uma nova avaliação após o intervalo da janela imunológica. Revacinar não responde se houve infecção nesta exposição e deixaria sem acompanhamento uma criança com risco documentado."
+    ],
+    "origins": [
+      {
+        "exam": "ses-pb",
+        "year": 2024,
+        "question": 47,
+        "url": "https://esp.pb.gov.br/editais-em-andamento/COMPLETA_ACESSODIRETO.pdf"
+      },
+      {
+        "exam": "abaem",
+        "year": 2026,
+        "question": 1,
+        "url": "https://strixeducacao.com.br/wp-content/uploads/2025/11/ABAEM_2026_ACESSO-DIRETO.pdf"
+      }
+    ],
+    "evidence": {
+      "title": "Ministério da Saúde · Nota Informativa nº 4/2024 sobre IGRA",
+      "url": "https://www.gov.br/aids/pt-br/central-de-conteudo/notas-informativas/2024/nota-informativa-no-42024-cgtm-dathisvsa.pdf#page=4",
+      "year": 2024,
+      "section": "Fluxograma de investigação de contatos menores de dez anos"
+    },
+    "reviewedOn": "2026-12-08"
+  },
+  {
+    "id": "res-autoral-02-go-hpp-tranexamico-transporte",
+    "area": "Ginecologia e Obstetrícia",
+    "theme": "Hemorragia pós-parto: janela para ácido tranexâmico durante transferência",
+    "stem": "Uma maternidade recebe uma puérpera 80 minutos após parto vaginal em outro serviço. A equipe de origem iniciou massagem uterina, ocitocina e reposição por hemorragia pós-parto. O sangramento continua, e a ficha confirma que ainda não foi administrado ácido tranexâmico. A reanimação e a busca da causa seguem em paralelo. Segundo a OMS, como decidir sobre o tranexâmico?",
+    "options": [
+      "Aguardar o resultado do coagulograma antes de decidir.",
+      "Iniciar somente se a causa for confirmada como atonia uterina.",
+      "Iniciar após completar três horas do nascimento.",
+      "Administrar agora como parte do tratamento, dentro de três horas do nascimento."
+    ],
+    "answer": 3,
+    "explanations": [
+      "O coagulograma orienta outras medidas de reposição, mas não é a condição para iniciar o antifibrinolítico na hemorragia pós-parto. A espera consumiria uma janela cujo benefício depende do tempo desde o nascimento.",
+      "O tranexâmico não é uterotônico e não depende de confirmar atonia. A OMS o recomenda precocemente na hemorragia pós-parto junto ao cuidado padrão, enquanto a equipe identifica e trata a origem do sangramento.",
+      "As três horas são o limite da janela para começar, não o momento de esperar. A referência é a hora do nascimento, e a transferência não reinicia a contagem. Já há hemorragia reconhecida agora.",
+      "Com 80 minutos desde o parto, a paciente está dentro da janela e não recebeu a primeira dose. A prioridade é administrar agora em conjunto com reanimação e controle da causa, não como substituto dessas medidas."
+    ],
+    "origins": [
+      {
+        "exam": "sus-pe",
+        "year": 2025,
+        "question": 43,
+        "url": "https://www.upenet.com.br/concursos/25_RED_MED/PROVAS/GR%2001%20ACESSO.pdf"
+      },
+      {
+        "exam": "fmusp",
+        "year": 2025,
+        "question": 105,
+        "url": "https://www.fuvest.br/wp-content/uploads/rm2026-prova-AD1-areasbasicas-acessodireto.pdf"
+      }
+    ],
+    "evidence": {
+      "title": "OMS · Diretriz consolidada para prevenção, diagnóstico e tratamento da hemorragia pós-parto",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK619233/table/ch3.tab31/?report=objectonly",
+      "year": 2025,
+      "section": "Tratamento de primeira resposta: tranexâmico em até 3 horas do nascimento"
+    },
+    "reviewedOn": "2026-12-08"
+  },
+  {
+    "id": "res-autoral-02-ped-pezinho-tsh-confirmacao",
+    "area": "Pediatria",
+    "theme": "Conduta diante de TSH alto na triagem neonatal",
+    "stem": "No fim de um plantão, uma enfermeira recebe o laudo do teste do pezinho de um recém-nascido a termo de 9 dias: TSH em papel-filtro de 32 mUI/L. A família informa que o bebê mama bem e não notou sintomas. Pelo protocolo brasileiro para hipotireoidismo congênito, qual é a próxima providência?",
+    "options": [
+      "Convocar sem demora para avaliação e dosagem venosa de TSH e T4.",
+      "Aguardar sintomas de hipotireoidismo antes de convocar.",
+      "Apenas repetir o papel-filtro depois de um mês.",
+      "Solicitar imagem da tireoide antes de coletar exames confirmatórios."
+    ],
+    "answer": 0,
+    "explanations": [
+      "O valor em papel-filtro supera o limite de 20 mUI/L que o protocolo brasileiro usa para convocação urgente. É um resultado de triagem, não um diagnóstico isolado: TSH e T4 total ou livre em sangue venoso orientam confirmação.",
+      "No início da vida, uma criança com hipotireoidismo congênito pode parecer bem. Esperar sintomas contraria a finalidade da triagem, que é confirmar e tratar precocemente antes que sinais evidentes ou prejuízos do desenvolvimento apareçam.",
+      "Nova coleta em papel-filtro pode ser indicada em resultados limítrofes conforme o programa, mas 32 mUI/L não é limítrofe nesse protocolo. Adiar por um mês levaria a perder tempo que importa para o diagnóstico e o tratamento.",
+      "Ultrassom ou cintilografia ajudam a investigar a causa em casos selecionados. Não são a etapa que confirma o resultado de triagem e não devem atrasar a avaliação laboratorial ou o início do tratamento quando indicado."
+    ],
+    "origins": [
+      {
+        "exam": "ses-pb",
+        "year": 2024,
+        "question": 29,
+        "url": "https://esp.pb.gov.br/editais-em-andamento/COMPLETA_ACESSODIRETO.pdf"
+      },
+      {
+        "exam": "hcpa",
+        "year": 2026,
+        "question": 2,
+        "url": "https://fundmed.org.br/website/wp-content/uploads/2026/11/HCPA-ACESSO-DIRETO-2026.pdf"
+      }
+    ],
+    "evidence": {
+      "title": "Ministério da Saúde · PCDT do Hipotireoidismo Congênito",
+      "url": "https://www.gov.br/conitec/pt-br/midias/protocolos/20210426_portaria_conjunta_pcdt_hipotireoidismo_congenito.pdf#page=5",
+      "year": 2021,
+      "section": "Triagem neonatal e confirmação de TSH/T4 em amostra venosa"
+    },
+    "reviewedOn": "2026-12-08"
+  }
+]

@@ -33,5 +33,17 @@
     "question": 7,
     "url": "https://www.comvest.unicamp.br/residenciamedica/provas/dAD1.pdf",
     "topic": "DPOC e confirmação por espirometria"
+  },
+  {
+    "exam": "sus-pe",
+    "year": 2025,
+    "question": 43,
+    "url": "https://www.upenet.com.br/concursos/25_RED_MED/PROVAS/GR%2001%20ACESSO.pdf"
+  },
+  {
+    "exam": "fmusp",
+    "year": 2025,
+    "question": 105,
+    "url": "https://www.fuvest.br/wp-content/uploads/rm2026-prova-AD1-areasbasicas-acessodireto.pdf"
   }
 ]

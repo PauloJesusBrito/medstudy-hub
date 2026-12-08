@@ -253,7 +253,7 @@ test('Ceará filtra pela instituição e separa caderno externo do treino inédi
  await expect(page.locator('ul.file-list')).not.toContainText('Acesso direto regular');
  await page.goto('/residencia/treino?selecao=resmed-ce');
  await expect(page.getByRole('heading',{name:'Questões inéditas de Residência'})).toBeVisible();
- await expect(page.getByText(/6 questões elegíveis/)).toBeVisible();
+ await expect(page.getByText(/7 questões elegíveis/)).toBeVisible();
 });
 
 test('HMTJ exibe as provas próprias e o denominador do recorte de Cirurgia',async({page})=>{
@@ -531,4 +531,14 @@ test('série autoral abre só casos novos e corrige suas quatro alternativas',as
  await expect(reasons.locator('li[data-verdict="incorrect"]')).toHaveCount(3);
  await expect(reasons.getByText(/Jejum cirúrgico e inibidor de SGLT2/)).toBeVisible();
  await expect(reasons.getByText('Sua resposta',{exact:true})).toBeVisible();
+});
+
+
+test('segunda série é acessível e permite voltar à primeira sem misturar casos',async({page})=>{
+ await page.goto('/residencia');
+ await page.getByRole('link',{name:'Abrir a segunda série autoral'}).click();
+ await expect(page.getByRole('heading',{name:'Temas recorrentes · segunda série autoral'})).toBeVisible();
+ await expect(page.getByText(/5 questões elegíveis/)).toBeVisible();
+ await page.getByRole('link',{name:'Ir para a primeira série autoral'}).click();
+ await expect(page.getByRole('heading',{name:'Temas recorrentes · primeira série autoral'})).toBeVisible();
 });

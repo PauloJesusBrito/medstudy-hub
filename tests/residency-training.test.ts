@@ -1,5 +1,5 @@
 import {expect,test} from 'vitest';
-import {authorialSeriesId,gradeResidencyTraining,publicResidencyTraining} from '../src/lib/residency-training-content';
+import {authorialSeriesId,gradeResidencyTraining,publicResidencyTraining,residencyTrainingHistoryCatalog,secondAuthorialSeriesId} from '../src/lib/residency-training-content';
 import {parseResidencyHistory,residencyTrainingStats,selectResidencyBlock} from '../src/lib/residency-training';
 import {practiceQuestions} from '../src/lib/content';
 import verifiedOrigins from '../src/lib/official-data/residency-verified-extra-origins.json';
@@ -46,7 +46,7 @@ test('sorteia inéditas primeiro e separa omissões da taxa entre respostas vál
 });
 
 test('o lote SES-GO preserva o treino histórico e identifica as questões de 2027',()=>{
- const qs=publicResidencyTraining().filter(q=>!q.id.startsWith('res-autoral-01-') && q.origins.some(o=>o.exam==='ses-go'));
+ const qs=publicResidencyTraining().filter(q=>!q.id.startsWith('res-autoral-') && q.origins.some(o=>o.exam==='ses-go'));
  expect(qs.filter(q=>q.origins.some(o=>o.exam==='ses-go'&&o.year<2027))).toHaveLength(13);
  expect(qs.filter(q=>q.origins.some(o=>o.exam==='ses-go'&&o.year===2027))).toHaveLength(2);
  expect([...new Set(qs.flatMap(q=>q.origins.filter(o=>o.exam==='ses-go').map(o=>o.year)))].sort()).toEqual([2022,2023,2024,2025,2026,2027]);
@@ -82,4 +82,26 @@ test('primeira série autoral tem cinco áreas, origens independentes e quatro j
   expect(g.explanations.every(x=>x.trim().split(/\s+/).length>=25)).toBe(true);
   expect(gradeResidencyTraining([q.id],[g.answer])?.[0].correct).toBe(true);
  }
+});
+
+
+test('segunda série contém cinco casos explicados de áreas diferentes, sem repetir a primeira',()=>{
+ const qs=publicResidencyTraining(secondAuthorialSeriesId);
+ const previous=new Set(publicResidencyTraining(authorialSeriesId).map(q=>q.id));
+ expect(qs).toHaveLength(5);
+ expect(new Set(qs.map(q=>q.area)).size).toBe(5);
+ expect(qs.every(q=>!previous.has(q.id)&&new Set(q.origins.map(o=>o.exam)).size>=2)).toBe(true);
+ expect(gradeResidencyTraining(qs.map(q=>q.id),qs.map(()=>null))?.every(g=>g.explanations.length===4&&!!g.reviewedOn)).toBe(true);
+});
+
+test('reformulação de calor sai do sorteio sem perder tentativas e notas antigas',()=>{
+ const old='res-enamed-2026-calor-vigilancia-territorio', replacement='res-autoral-02-aps-calor-prioridade-visita';
+ const active=publicResidencyTraining(), history=residencyTrainingHistoryCatalog();
+ expect(active.some(q=>q.id===old)).toBe(false);
+ expect(active.some(q=>q.id===replacement)).toBe(true);
+ expect(history.some(q=>q.id===old)).toBe(true);
+ expect(gradeResidencyTraining([old],[1])?.[0].correct).toBe(true);
+ expect(gradeResidencyTraining([replacement],[2])?.[0].correct).toBe(true);
+ const prior=parseResidencyHistory(JSON.stringify({attempts:[{id:old,at:'2026-12-08T12:00:00Z',choice:1,correct:true,mode:'treino'}],doubts:[old]}));
+ expect(residencyTrainingStats(history,prior)).toMatchObject({distinct:1,overall:{hits:1,errors:0,blank:0,answered:1}});
 });
