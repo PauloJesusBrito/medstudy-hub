@@ -4,7 +4,7 @@ test('filtra Palmas e mantém links oficiais, sem reaproveitar o treino geral',a
  await page.goto('/residencia');
  await page.getByLabel('Estado').selectOption('TO');
  await page.getByRole('button',{name:'Filtrar seleções'}).click();
- await expect(page.getByRole('status')).toHaveText('2 seleções cadastrada');
+ await expect(page.getByRole('status')).toHaveText('2 seleções cadastradas');
  await page.getByRole('link',{name:'Residência em MFC — Palmas',exact:true}).click();
  await expect(page.getByRole('heading',{name:'Modelo: Residência em MFC — Palmas'})).toBeVisible();
  await expect(page.getByRole('link',{name:'Fonte oficial da edição'})).toHaveAttribute('href',/diariooficial.palmas/);
