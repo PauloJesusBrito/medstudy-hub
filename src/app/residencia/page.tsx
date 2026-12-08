@@ -64,7 +64,7 @@ export default async function ResidencyPage({searchParams}:{searchParams:Params}
       <h2>Modelo: {selected.name}</h2><p>{selected.format}</p><p>{selected.coverage}</p>
       <p><a href={selected.source} target="_blank" rel="noopener noreferrer">Fonte oficial da edição</a>{selected.papers && <> · <a href={selected.papers} target="_blank" rel="noopener noreferrer">Publicações de provas e gabaritos</a></>}</p>
       {historicalNotes[selected.id] && <p>{historicalNotes[selected.id]}</p>}
-      {(selected.id==='unitins'||selected.id==='amrigs'||selected.id==='amp'||selected.id==='fmusp'||selected.id==='enare'||selected.id==='uepa'||selected.id==='uepa-supl'||selected.id==='sus-pe'||selected.id==='sus-sp'||selected.id==='ses-go'||selected.id==='psu-go'||selected.id==='ses-df'||selected.id==='resmed-ce'||selected.id==='hmtj'||selected.id==='hcpa'||selected.id==='unicamp'||selected.id==='hcfmrp') && <p><a className="button" href={'/residencia/oficial?banca='+selected.id}>{selected.id==='unicamp' ? 'Corrigir os cadernos de múltipla escolha de 2022 e 2023' : 'Abrir cadernos e corrigir minhas respostas'}</a></p>}
+      {!(selected.id==='enare'&&(year==='2022'||year==='2023')) && (selected.id==='unitins'||selected.id==='amrigs'||selected.id==='amp'||selected.id==='fmusp'||selected.id==='enare'||selected.id==='uepa'||selected.id==='uepa-supl'||selected.id==='sus-pe'||selected.id==='sus-sp'||selected.id==='ses-go'||selected.id==='psu-go'||selected.id==='ses-df'||selected.id==='resmed-ce'||selected.id==='hmtj'||selected.id==='hcpa'||selected.id==='unicamp'||selected.id==='hcfmrp') && <p><a className="button" href={'/residencia/oficial?banca='+selected.id}>{selected.id==='unicamp' ? 'Corrigir os cadernos de múltipla escolha de 2022 e 2023' : 'Abrir cadernos e corrigir minhas respostas'}</a></p>}
       {selected.id==='unitins' && <p>Clínica Médica, Cirurgia Geral, Pediatria e Ginecologia e Obstetrícia no Hospital Regional de Augustinópolis. No caderno de 2026, são 20 questões de Medicina Preventiva e Saúde Pública e 15 por área clínica. O gabarito definitivo alterou a questão 13 e anulou 73 e 75. O percentual mostrado no Hub exclui as anuladas; no concurso, o edital prevê pontuação para todos.</p>}
       {selected.id==='fmusp' && <p>Folhas oficiais disponíveis para A (2022), A1 (2023–2024) e AD1 (2025), conforme o ano de aplicação. Não são versões de pré-requisito. A prova de 2026 está no acervo; sem correção no Hub até o gabarito definitivo ser conferido.</p>}
       {selected.id==='amp' && (!year||year==='2026') && <>
@@ -155,6 +155,11 @@ export default async function ResidencyPage({searchParams}:{searchParams:Params}
         <h3>Temas de Clínica Médica no SUS Pernambuco</h3>
         <p>{suspeComparison.total} questões classificadas: os 20 itens do bloco de Clínica Médica de cada edição, de 2022 a 2026. Inclui temas de questões anuladas que apareceram. Não representa as outras quatro áreas.</p>
         <ul className="area-grid">{suspeComparison.topics.map(([name,count])=><li key={name} className="area-card"><strong>{name}: {count}/{suspeComparison.total}</strong><progress aria-label={name} value={count} max={suspeComparison.total}/></li>)}</ul>
+      </section>}
+      {selected.id==='enare' && (!year||year==='2022'||year==='2023') && <section className="area-section">
+        <h3>{year ? 'Enare '+year+'/'+String(Number(year)+1).slice(2)+' (AOCP): 100 questões classificadas' : 'Enare (AOCP): 200 questões dos cadernos de 2022 e 2023'}</h3>
+        <p>Um caderno Tipo 1 de acesso direto por edição, com 20 questões em cada uma das cinco áreas. Em 2022, Cirurgia vem antes de Clínica Médica; em 2023, a ordem se inverte. As outras versões não foram somadas.</p>
+        <p>Consulta temática somente: os gabaritos públicos localizados para esses cadernos são preliminares. Os links abaixo levam às provas da banca, sem folha automática.</p>
       </section>}
       {selected.id==='enare' && (!year||year==='2024') && <section className="area-section">
         <h3>Enare 2024/25 (FGV): caderno completo analisado</h3>

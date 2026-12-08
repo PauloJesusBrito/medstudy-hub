@@ -8,7 +8,7 @@ export const exams = [
   { id:'enare', uf:'BR', name:'ENARE / Enamed', group:'Seleção nacional', board:'HU Brasil / Inep (prova)', edition:'2026/27',
     type:'unificado', format:'Acesso direto · Enamed: 100 questões, 4 alternativas, 5h',
     source:'https://mecnormas.mec.gov.br/pesquisa/detalhar/12886', papers:'https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enamed/provas-e-gabaritos',
-    model:'enamed', coverage:'Caderno FGV 2024/25 e aplicações regulares Enamed 2025 e 2026 totalmente classificados, cada prova na sua matriz.', seconds:180 },
+    model:'enamed', coverage:'Cinco cadernos de acesso direto analisados por inteiro entre 2022 e 2026. AOCP, FGV e Inep são apresentados separadamente.', seconds:180 },
   { id:'palmas', uf:'TO', name:'Residência em MFC — Palmas', group:'ESP Palmas / Secretaria Municipal da Saúde', board:'Processo seletivo municipal', edition:'2026/27',
     type:'institucional', format:'100 questões, 4 alternativas e 20 por grande área; Preventiva com ênfase em Saúde Coletiva e MFC',
     source:'https://diariooficial.palmas.to.gov.br/media/diario/4077-23-11-2026-22-33-19.pdf#page=27', papers:null,

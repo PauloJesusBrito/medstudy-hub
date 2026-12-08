@@ -1,0 +1,632 @@
+[
+  {
+    "exam": "enare",
+    "year": 2022,
+    "label": "Enare 2022/23 · AOCP Tipo 1 · Cirurgia Geral · questões 1–20",
+    "scope": "20 posições do bloco completo de Cirurgia Geral no caderno Tipo 1 de acesso direto. Esta é uma análise temática do caderno, não uma folha de correção. A chave pública localizada é preliminar. As cinco áreas constam separadamente; esta classificação não se mistura com FGV/Inep.",
+    "source": "https://www.gov.br/hubrasil/pt-br/ensino-e-pesquisa/exame-nacional-de-residencia-enare/edicoes-anteriores/2022-2023/provas/area-medica/prm-acesso-direto-todas-as-areas-t361-tipo-1.pdf/view",
+    "groups": [
+      [
+        "Cirurgia digestiva, hepatobiliar e parede abdominal",
+        [
+          4,
+          8,
+          13,
+          14,
+          15,
+          17
+        ]
+      ],
+      [
+        "Cuidado perioperatório, anestesia e profilaxia",
+        [
+          1,
+          3,
+          20
+        ]
+      ],
+      [
+        "Oncologia e cirurgia de pele",
+        [
+          2,
+          7,
+          9,
+          11,
+          12
+        ]
+      ],
+      [
+        "Trauma e urgências cirúrgicas",
+        [
+          6,
+          19
+        ]
+      ],
+      [
+        "Tireoide e complicações cirúrgicas",
+        [
+          5
+        ]
+      ],
+      [
+        "Urologia",
+        [
+          16,
+          18
+        ]
+      ],
+      [
+        "Ética e decisões de cuidado",
+        [
+          10
+        ]
+      ]
+    ]
+  },
+  {
+    "exam": "enare",
+    "year": 2022,
+    "label": "Enare 2022/23 · AOCP Tipo 1 · Clínica Médica · questões 21–40",
+    "scope": "20 posições do bloco completo de Clínica Médica no caderno Tipo 1 de acesso direto. Esta é uma análise temática do caderno, não uma folha de correção. A chave pública localizada é preliminar. As cinco áreas constam separadamente; esta classificação não se mistura com FGV/Inep.",
+    "source": "https://www.gov.br/hubrasil/pt-br/ensino-e-pesquisa/exame-nacional-de-residencia-enare/edicoes-anteriores/2022-2023/provas/area-medica/prm-acesso-direto-todas-as-areas-t361-tipo-1.pdf/view",
+    "groups": [
+      [
+        "Cardiologia, vascular e reanimação",
+        [
+          21,
+          22,
+          23,
+          24,
+          25,
+          29,
+          35,
+          36,
+          40
+        ]
+      ],
+      [
+        "Endocrinologia e metabolismo",
+        [
+          26,
+          27
+        ]
+      ],
+      [
+        "Neurologia e avaliação neurológica de urgência",
+        [
+          28,
+          31,
+          33
+        ]
+      ],
+      [
+        "Reumatologia e manejo da dor",
+        [
+          30,
+          34,
+          39
+        ]
+      ],
+      [
+        "Pneumologia, nefrologia e distúrbios ácido-base",
+        [
+          32
+        ]
+      ],
+      [
+        "Infectologia",
+        [
+          37
+        ]
+      ],
+      [
+        "Oncologia e comunicação",
+        [
+          38
+        ]
+      ]
+    ]
+  },
+  {
+    "exam": "enare",
+    "year": 2022,
+    "label": "Enare 2022/23 · AOCP Tipo 1 · Pediatria · questões 41–60",
+    "scope": "20 posições do bloco completo de Pediatria no caderno Tipo 1 de acesso direto. Esta é uma análise temática do caderno, não uma folha de correção. A chave pública localizada é preliminar. As cinco áreas constam separadamente; esta classificação não se mistura com FGV/Inep.",
+    "source": "https://www.gov.br/hubrasil/pt-br/ensino-e-pesquisa/exame-nacional-de-residencia-enare/edicoes-anteriores/2022-2023/provas/area-medica/prm-acesso-direto-todas-as-areas-t361-tipo-1.pdf/view",
+    "groups": [
+      [
+        "Hematologia e oncologia pediátrica",
+        [
+          41,
+          48
+        ]
+      ],
+      [
+        "Urgências, gastroenterologia e neonatologia",
+        [
+          42,
+          51,
+          58
+        ]
+      ],
+      [
+        "Infectologia e imunização pediátrica",
+        [
+          43,
+          44,
+          45,
+          46,
+          49,
+          54
+        ]
+      ],
+      [
+        "Nefrologia, imunologia e reumatologia",
+        [
+          47,
+          50,
+          52
+        ]
+      ],
+      [
+        "Comportamento e manifestações paroxísticas",
+        [
+          53,
+          55
+        ]
+      ],
+      [
+        "Endocrinologia e erros do metabolismo",
+        [
+          56,
+          57
+        ]
+      ],
+      [
+        "Avaliação cardiorrespiratória",
+        [
+          59,
+          60
+        ]
+      ]
+    ]
+  },
+  {
+    "exam": "enare",
+    "year": 2022,
+    "label": "Enare 2022/23 · AOCP Tipo 1 · Ginecologia e Obstetrícia · questões 61–80",
+    "scope": "20 posições do bloco completo de Ginecologia e Obstetrícia no caderno Tipo 1 de acesso direto. Esta é uma análise temática do caderno, não uma folha de correção. A chave pública localizada é preliminar. As cinco áreas constam separadamente; esta classificação não se mistura com FGV/Inep.",
+    "source": "https://www.gov.br/hubrasil/pt-br/ensino-e-pesquisa/exame-nacional-de-residencia-enare/edicoes-anteriores/2022-2023/provas/area-medica/prm-acesso-direto-todas-as-areas-t361-tipo-1.pdf/view",
+    "groups": [
+      [
+        "Infecções ginecológicas e vaginites",
+        [
+          61,
+          63,
+          64
+        ]
+      ],
+      [
+        "Uroginecologia",
+        [
+          62,
+          66
+        ]
+      ],
+      [
+        "Oncologia ginecológica, mama e sangramento",
+        [
+          65,
+          67,
+          68,
+          80
+        ]
+      ],
+      [
+        "Endocrinologia ginecológica",
+        [
+          69,
+          70
+        ]
+      ],
+      [
+        "Rastreamento, intercorrências e prevenção no pré-natal",
+        [
+          71,
+          73,
+          74,
+          77
+        ]
+      ],
+      [
+        "Síndromes hipertensivas na gestação",
+        [
+          72,
+          79
+        ]
+      ],
+      [
+        "Parto, indução e puerpério",
+        [
+          75,
+          76,
+          78
+        ]
+      ]
+    ]
+  },
+  {
+    "exam": "enare",
+    "year": 2022,
+    "label": "Enare 2022/23 · AOCP Tipo 1 · Medicina Preventiva e Social · questões 81–100",
+    "scope": "20 posições do bloco completo de Medicina Preventiva e Social no caderno Tipo 1 de acesso direto. Esta é uma análise temática do caderno, não uma folha de correção. A chave pública localizada é preliminar. As cinco áreas constam separadamente; esta classificação não se mistura com FGV/Inep.",
+    "source": "https://www.gov.br/hubrasil/pt-br/ensino-e-pesquisa/exame-nacional-de-residencia-enare/edicoes-anteriores/2022-2023/provas/area-medica/prm-acesso-direto-todas-as-areas-t361-tipo-1.pdf/view",
+    "groups": [
+      [
+        "Epidemiologia e avaliação de testes",
+        [
+          81,
+          82,
+          96
+        ]
+      ],
+      [
+        "Atenção a condições crônicas e avaliação clínica na APS",
+        [
+          83,
+          84,
+          85,
+          86,
+          88,
+          90,
+          91,
+          98
+        ]
+      ],
+      [
+        "Vigilância e doenças infecciosas",
+        [
+          87,
+          93,
+          100
+        ]
+      ],
+      [
+        "Desenvolvimento infantil e educação em saúde",
+        [
+          89
+        ]
+      ],
+      [
+        "Saúde do trabalhador e toxicologia clínica",
+        [
+          92,
+          94,
+          95,
+          99
+        ]
+      ],
+      [
+        "Ética e preferência do paciente",
+        [
+          97
+        ]
+      ]
+    ]
+  },
+  {
+    "exam": "enare",
+    "year": 2023,
+    "label": "Enare 2023/24 · AOCP Tipo 1 · Clínica Médica · questões 1–20",
+    "scope": "20 posições do bloco completo de Clínica Médica no caderno Tipo 1 de acesso direto. Esta é uma análise temática do caderno, não uma folha de correção. A chave pública localizada é preliminar. As cinco áreas constam separadamente; esta classificação não se mistura com FGV/Inep.",
+    "source": "https://www.gov.br/hubrasil/pt-br/ensino-e-pesquisa/exame-nacional-de-residencia-enare/edicoes-anteriores/2023-2024/provas/area-medica/programa-de-residencia-com-acesso-direto-todos-os-programas-t361-tipo-1.pdf/view",
+    "groups": [
+      [
+        "Cardiologia, vascular e reanimação",
+        [
+          12,
+          16,
+          19,
+          20
+        ]
+      ],
+      [
+        "Endocrinologia e metabolismo",
+        [
+          7,
+          15
+        ]
+      ],
+      [
+        "Neurologia e avaliação neurológica de urgência",
+        [
+          5
+        ]
+      ],
+      [
+        "Reumatologia e manejo da dor",
+        [
+          8,
+          13
+        ]
+      ],
+      [
+        "Pneumologia, nefrologia e distúrbios ácido-base",
+        [
+          4,
+          18
+        ]
+      ],
+      [
+        "Infectologia",
+        [
+          3,
+          6,
+          10,
+          14
+        ]
+      ],
+      [
+        "Oncologia e comunicação",
+        [
+          9,
+          11
+        ]
+      ],
+      [
+        "Gastroenterologia e hepatologia",
+        [
+          1
+        ]
+      ],
+      [
+        "Saúde mental e uso de substâncias",
+        [
+          2
+        ]
+      ],
+      [
+        "Ética profissional",
+        [
+          17
+        ]
+      ]
+    ]
+  },
+  {
+    "exam": "enare",
+    "year": 2023,
+    "label": "Enare 2023/24 · AOCP Tipo 1 · Cirurgia Geral · questões 21–40",
+    "scope": "20 posições do bloco completo de Cirurgia Geral no caderno Tipo 1 de acesso direto. Esta é uma análise temática do caderno, não uma folha de correção. A chave pública localizada é preliminar. As cinco áreas constam separadamente; esta classificação não se mistura com FGV/Inep.",
+    "source": "https://www.gov.br/hubrasil/pt-br/ensino-e-pesquisa/exame-nacional-de-residencia-enare/edicoes-anteriores/2023-2024/provas/area-medica/programa-de-residencia-com-acesso-direto-todos-os-programas-t361-tipo-1.pdf/view",
+    "groups": [
+      [
+        "Cirurgia digestiva, hepatobiliar e parede abdominal",
+        [
+          22,
+          26,
+          27,
+          28,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35
+        ]
+      ],
+      [
+        "Cuidado perioperatório, anestesia e profilaxia",
+        [
+          21,
+          23,
+          25
+        ]
+      ],
+      [
+        "Oncologia e cirurgia de pele",
+        [
+          29,
+          36,
+          38
+        ]
+      ],
+      [
+        "Tireoide e complicações cirúrgicas",
+        [
+          24
+        ]
+      ],
+      [
+        "Ética e decisões de cuidado",
+        [
+          37,
+          39,
+          40
+        ]
+      ]
+    ]
+  },
+  {
+    "exam": "enare",
+    "year": 2023,
+    "label": "Enare 2023/24 · AOCP Tipo 1 · Pediatria · questões 41–60",
+    "scope": "20 posições do bloco completo de Pediatria no caderno Tipo 1 de acesso direto. Esta é uma análise temática do caderno, não uma folha de correção. A chave pública localizada é preliminar. As cinco áreas constam separadamente; esta classificação não se mistura com FGV/Inep.",
+    "source": "https://www.gov.br/hubrasil/pt-br/ensino-e-pesquisa/exame-nacional-de-residencia-enare/edicoes-anteriores/2023-2024/provas/area-medica/programa-de-residencia-com-acesso-direto-todos-os-programas-t361-tipo-1.pdf/view",
+    "groups": [
+      [
+        "Crescimento e nutrição na infância",
+        [
+          41,
+          50
+        ]
+      ],
+      [
+        "Cardiologia e pneumologia pediátrica",
+        [
+          42,
+          48,
+          52,
+          57
+        ]
+      ],
+      [
+        "Urgências gastrointestinais, alergia e alimentação",
+        [
+          43,
+          44,
+          47,
+          51
+        ]
+      ],
+      [
+        "Endocrinologia pediátrica",
+        [
+          45,
+          49
+        ]
+      ],
+      [
+        "Neurologia e puericultura neonatal",
+        [
+          46,
+          54,
+          58
+        ]
+      ],
+      [
+        "Hematologia, oncologia e nefrologia pediátrica",
+        [
+          53,
+          55,
+          56,
+          60
+        ]
+      ],
+      [
+        "Doenças exantemáticas",
+        [
+          59
+        ]
+      ]
+    ]
+  },
+  {
+    "exam": "enare",
+    "year": 2023,
+    "label": "Enare 2023/24 · AOCP Tipo 1 · Ginecologia e Obstetrícia · questões 61–80",
+    "scope": "20 posições do bloco completo de Ginecologia e Obstetrícia no caderno Tipo 1 de acesso direto. Esta é uma análise temática do caderno, não uma folha de correção. A chave pública localizada é preliminar. As cinco áreas constam separadamente; esta classificação não se mistura com FGV/Inep.",
+    "source": "https://www.gov.br/hubrasil/pt-br/ensino-e-pesquisa/exame-nacional-de-residencia-enare/edicoes-anteriores/2023-2024/provas/area-medica/programa-de-residencia-com-acesso-direto-todos-os-programas-t361-tipo-1.pdf/view",
+    "groups": [
+      [
+        "Oncologia ginecológica, mama e sangramento",
+        [
+          61,
+          62,
+          68,
+          70,
+          71
+        ]
+      ],
+      [
+        "Condições benignas e endocrinologia ginecológica",
+        [
+          63,
+          64,
+          67
+        ]
+      ],
+      [
+        "Infecções genitais e na gestação",
+        [
+          65,
+          69,
+          72,
+          74
+        ]
+      ],
+      [
+        "Planejamento reprodutivo",
+        [
+          66,
+          75
+        ]
+      ],
+      [
+        "Síndromes hipertensivas e risco gestacional",
+        [
+          73,
+          77
+        ]
+      ],
+      [
+        "Avaliação do crescimento e da circulação fetal",
+        [
+          76,
+          80
+        ]
+      ],
+      [
+        "Assistência ao parto e intercorrências puerperais",
+        [
+          78,
+          79
+        ]
+      ]
+    ]
+  },
+  {
+    "exam": "enare",
+    "year": 2023,
+    "label": "Enare 2023/24 · AOCP Tipo 1 · Medicina Preventiva e Social · questões 81–100",
+    "scope": "20 posições do bloco completo de Medicina Preventiva e Social no caderno Tipo 1 de acesso direto. Esta é uma análise temática do caderno, não uma folha de correção. A chave pública localizada é preliminar. As cinco áreas constam separadamente; esta classificação não se mistura com FGV/Inep.",
+    "source": "https://www.gov.br/hubrasil/pt-br/ensino-e-pesquisa/exame-nacional-de-residencia-enare/edicoes-anteriores/2023-2024/provas/area-medica/programa-de-residencia-com-acesso-direto-todos-os-programas-t361-tipo-1.pdf/view",
+    "groups": [
+      [
+        "Epidemiologia, estudos e avaliação de risco",
+        [
+          81,
+          82,
+          88
+        ]
+      ],
+      [
+        "Vigilância, imunização e doenças infecciosas",
+        [
+          84,
+          85,
+          86,
+          90,
+          98,
+          99
+        ]
+      ],
+      [
+        "Condições crônicas e cuidado longitudinal na APS",
+        [
+          83,
+          89,
+          91,
+          92,
+          100
+        ]
+      ],
+      [
+        "Saúde materna e prevenção ao longo da vida",
+        [
+          87,
+          95,
+          97
+        ]
+      ],
+      [
+        "Ética, segurança e procedimentos na APS",
+        [
+          93,
+          94,
+          96
+        ]
+      ]
+    ]
+  }
+]

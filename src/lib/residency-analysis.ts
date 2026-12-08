@@ -13,6 +13,7 @@ import susspSamples from './official-data/sussp-2022-2026-amostras-clinica-medic
 import suspeSamples from './official-data/suspe-2022-2026-amostras-clinica-medica.json';
 import uepaSamples from './official-data/uepa-2022-2026-amostras-questoes-iniciais.json';
 import enareClinica from './official-data/enare-2024-tipo2-amostra-clinica.json';
+import enareAocp from './official-data/enare-aocp-2022-2023-cadernos-completos.json';
 import enareCirurgia from './official-data/enare-2024-tipo2-amostra-cirurgia.json';
 import enareFgvFinalBlocks from './official-data/enare-2024-tipo2-ped-go-preventiva.json';
 import ampSamples from './official-data/amp-2025-2026-amostras-cirurgia.json';
@@ -25,10 +26,10 @@ export const residencySamples:readonly Sample[]=[{
  groups:[
   ['Infecções e uso de antimicrobianos',[2,4,6,7,8,16,19]],['Neurologia e saúde mental',[3,12,13,20]],['Endocrinologia e metabolismo',[1,5,9]],['Doenças respiratórias crônicas',[15,18]],['Cardiologia',[17]],['Nefrologia',[14]],['Reumatologia',[11]],['Imunização',[10]],
  ],
-},...[enareClinica,enareCirurgia,...enareFgvFinalBlocks,...ampSamples,...uepaSamples,...uepaSupplemental,...suspeSamples,...susspSamples,...sesgoSamples,...sesGo2027,...dfSamples,...enamedComplete,...ceSamples,...hmtjSamples,...hcpaSamples,...unicampSamples,...hcfmrpSamples,...fmuspSurgery,...unitinsComplete].map(s=>({...s,groups:s.groups.filter(g=>(g[1] as number[]).length) as [string, number[]][] }))];
+},...[...enareAocp,enareClinica,enareCirurgia,...enareFgvFinalBlocks,...ampSamples,...uepaSamples,...uepaSupplemental,...suspeSamples,...susspSamples,...sesgoSamples,...sesGo2027,...dfSamples,...enamedComplete,...ceSamples,...hmtjSamples,...hcpaSamples,...unicampSamples,...hcfmrpSamples,...fmuspSurgery,...unitinsComplete].map(s=>({...s,groups:s.groups.filter(g=>(g[1] as number[]).length) as [string, number[]][] }))];
 
 export const historicalNotes:Record<string,string> = {
- enare:'Compare Enamed 2025/2026 com Enamed; as edições anteriores do Enare têm banca e matriz próprias. Não agregamos os dois períodos num ranking único.',
+ enare:'Cinco edições de acesso direto com 100 posições por caderno: AOCP (2022 e 2023), FGV (2024) e Enamed/Inep (2025 e 2026). As três matrizes ficam em análises separadas; a AOCP está em consulta, sem correção automática.',
  'resmed-ce':'As frequências descrevem apenas o caderno suplementar 2024.2. O exame regular e a seleção multiprofissional são processos distintos.',
  palmas:'O edital vigente distribui 20 questões em cada uma das cinco áreas; a amostra abaixo descreve questões observadas, não a previsão do próximo edital.',
  'ses-go':'O recorte compara a abertura de cinco cadernos regulares, não a distribuição das disciplinas nas provas completas. A edição 2022 fica como histórica e o PSU-GO da AGRM é outra seleção.',
