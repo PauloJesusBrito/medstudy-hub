@@ -17,7 +17,7 @@ export default async function ResidencyPage({searchParams}:{searchParams:Params}
   const uf = queryValue(q.uf), type = queryValue(q.tipo), board = queryValue(q.banca);
   const term=queryValue(q.busca).trim().slice(0,150), year=queryValue(q.ano);
   const matchedSesGo = term ? sesGo2027Participants.filter(u=>normalize([u.nome,u.cidade,...u.programas].join(" ")).includes(normalize(term))) : [];
-  const filtered = examsFor(uf,type,board).filter(e=> normalize([e.name,e.group,e.board,...(e.id==='amrigs' && (!year||year==='2026') ? amrigsParticipants.filter(([u])=>!uf||uf===u).map(([,i,c])=>i+' '+c) : e.id==='amp' ? ampParticipants : e.id==='sus-sp' && (!year||year==='2024') ? susSp2024Participants : e.id==='ses-go' ? [...((!year||year==='2022') ? sesGo2022Participants : []), ...((!year||year==='2027') ? sesGo2027Participants.flatMap(u=>[u.nome,u.cidade,...u.programas]) : [])] : e.id==='ses-pb' && (!year||year==='2024') ? [...sesPb2024Cirurgia,'Cirurgia Geral'] : e.id==='abaem' && (!year||year==='2026') ? [...abaem20261Cirurgia,'Cirurgia Geral'] : e.id==='resmed-ce' && (!year||year==='2024') ? [resmedCe20242Participant,'Genética Médica'] : [])].join(" ")).includes(normalize(term)) && (!year || residencyArchive.some(r=>r.exam===e.id && String(r.year)===year)));
+  const filtered = examsFor(uf,type,board).filter(e=> normalize([e.name,e.group,e.board,...(e.id==='amrigs' && (!year||year==='2026') ? amrigsParticipants.filter(([u])=>!uf||uf===u).map(([,i,c])=>i+' '+c) : e.id==='amp' ? ampParticipants : e.id==='sus-sp' && (!year||year==='2024') ? susSp2024Participants : e.id==='ses-go' ? [...((!year||year==='2022') ? sesGo2022Participants : []), ...((!year||year==='2027') ? sesGo2027Participants.flatMap(u=>[u.nome,u.cidade,...u.programas]) : [])] : e.id==='ses-pb' && (!year||year==='2024') ? [...sesPb2024Cirurgia,'Cirurgia Geral'] : e.id==='abaem' && (!year||year==='2026') ? [...abaem20261Cirurgia,'Cirurgia Geral'] : e.id==='uern' && (!year||year==='2026') ? ['Mossoró','Pau dos Ferros','Clínica Médica','Ginecologia e Obstetrícia','Medicina de Família e Comunidade'] : e.id==='resmed-ce' && (!year||year==='2024') ? [resmedCe20242Participant,'Genética Médica'] : [])].join(" ")).includes(normalize(term)) && (!year || residencyArchive.some(r=>r.exam===e.id && String(r.year)===year)));
   const selected = filtered.find(e=>e.id===queryValue(q.selecao));
   const archives = residencyArchive.filter(r=>filtered.some(e=>e.id===r.exam) && (!selected||selected.id===r.exam) && (!year||String(r.year)===year));
   const trainingBoards=new Set(publicResidencyTraining().flatMap(q=>q.origins.map(o=>o.exam)));
@@ -43,7 +43,7 @@ export default async function ResidencyPage({searchParams}:{searchParams:Params}
       <label>Organizadora<select name="banca" defaultValue={board}><option value="">Todas</option>{boards.map(b=><option key={b} value={b}>{b}</option>)}</select></label>
       <label>Tipo de seleção<select name="tipo" defaultValue={type}><option value="">Todos</option><option value="institucional">Institucional</option><option value="unificado">Unificado</option></select></label>
       <label>Instituição, seleção ou programa<input type="search" name="busca" defaultValue={term} maxLength={150} placeholder="Ex.: UF, hospital ou USP" /></label>
-      <label>Ano da edição ou da prova<select name="ano" defaultValue={year}><option value="">Todos</option>{[2027,2026,2025,2024,2023,2022].map(n=><option key={n}>{n}</option>)}</select></label>
+      <label>Ano da edição ou da prova<select name="ano" defaultValue={year}><option value="">Todos</option>{[2027,2026,2025,2024,2023,2022,2021].map(n=><option key={n}>{n}</option>)}</select></label>
       <button className="button secondary">Filtrar seleções</button>
     </form>
     <p className="result-count" role="status">{filtered.length} {filtered.length===1 ? "seleção cadastrada" : "seleções cadastradas"}</p>
@@ -51,7 +51,7 @@ export default async function ResidencyPage({searchParams}:{searchParams:Params}
     {!!filtered.length && <ul className="area-grid">{filtered.map(e=><li key={e.id} className="area-card">
       <small>{e.id==='amrigs' ? (uf ? stateName(uf) : 'Multiestadual') : stateName(e.uf)} · Edição {e.edition}</small>
       <h2><a href={path({selecao:e.id})+'#modelo'} aria-current={selected?.id===e.id?'page':undefined}>{e.name}</a></h2>
-      <p>{e.group} · {e.board}</p><span>{trainingBoards.has(e.id) ? 'Questões inéditas disponíveis' : (e.id==='amrigs'||e.id==='amp'||e.id==='uepa'||e.id==='sus-pe'||e.id==='sus-sp'||e.id==='ses-go'||e.id==='psu-go'||e.id==='ses-df'||e.id==='hmtj'||e.id==='hcpa') ? 'Caderno e correção oficial' : 'Consulta ao edital'}</span>
+      <p>{e.group} · {e.board}</p><span>{trainingBoards.has(e.id) ? 'Questões inéditas disponíveis' : (e.id==='lmecc'||e.id==='amrigs'||e.id==='amp'||e.id==='uepa'||e.id==='sus-pe'||e.id==='sus-sp'||e.id==='ses-go'||e.id==='psu-go'||e.id==='ses-df'||e.id==='hmtj'||e.id==='hcpa') ? 'Caderno e correção oficial' : 'Consulta ao edital'}</span>
     </li>)}</ul>}
     <details className="area-section" open={!!selected || !!year}>
       <summary><strong>Editais, provas e gabaritos oficiais ({archives.length} registros)</strong></summary>
@@ -65,6 +65,12 @@ export default async function ResidencyPage({searchParams}:{searchParams:Params}
       <h2>Modelo: {selected.name}</h2><p>{selected.format}</p><p>{selected.coverage}</p>
       <p><a href={selected.source} target="_blank" rel="noopener noreferrer">Fonte oficial da edição</a>{selected.papers && <> · <a href={selected.papers} target="_blank" rel="noopener noreferrer">Publicações de provas e gabaritos</a></>}</p>
       {historicalNotes[selected.id] && <p>{historicalNotes[selected.id]}</p>}
+      {(selected.id==='uern'||selected.id==='lmecc') && residencyArchive.some(r=>r.exam===selected.id&&r.kind==='prova'&&(!year||String(r.year)===year)) && <p><a className="button" href={'/residencia/oficial?banca='+selected.id}>Abrir cadernos e corrigir minhas respostas</a></p>}
+      {selected.id==='uern' && (!year||year==='2026') && <details open={Boolean(term)}>
+        <summary>Programas que compartilham o caderno da UERN em 2026</summary>
+        <ul className="file-list"><li>Mossoró · Clínica Médica, Ginecologia e Obstetrícia e Medicina de Família e Comunidade.</li><li>Pau dos Ferros · Medicina de Família e Comunidade.</li></ul>
+        <p>São dois municípios e um só caderno. A prova da Liga Mossoroense é outra seleção.</p>
+      </details>}
       {!(selected.id==='palmas' && year && !['2023','2025','2026'].includes(year)) && !(selected.id==='uespi' && year==='2027') && !(selected.id==='ses-pb' && (year==='2025'||year==='2026')) && !(selected.id==='abaem' && year && year!=='2026') && !(selected.id==='abaem-supl' && year && year!=='2026') && !(selected.id==='enare'&&(year==='2022'||year==='2023')) && (selected.id==='palmas'||selected.id==='uespi'||selected.id==='uespi-supl'||selected.id==='ses-pb'||selected.id==='ses-pb-rem'||selected.id==='abaem'||selected.id==='abaem-supl'||selected.id==='unitins'||selected.id==='amrigs'||selected.id==='amp'||selected.id==='fmusp'||selected.id==='enare'||selected.id==='uepa'||selected.id==='uepa-supl'||selected.id==='sus-pe'||selected.id==='sus-sp'||selected.id==='ses-go'||selected.id==='psu-go'||selected.id==='ses-df'||selected.id==='resmed-ce'||selected.id==='hmtj'||selected.id==='hcpa'||selected.id==='unicamp'||selected.id==='hcfmrp') && <p><a className="button" href={'/residencia/oficial?banca='+selected.id}>{selected.id==='unicamp' ? 'Corrigir os cadernos de múltipla escolha de 2022 e 2023' : 'Abrir cadernos e corrigir minhas respostas'}</a></p>}
       {selected.id==='palmas' && (!year||year==='2026') && <section className="area-section">
         <h3>Palmas 2026: análise do caderno completo</h3>

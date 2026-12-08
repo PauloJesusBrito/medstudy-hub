@@ -336,3 +336,24 @@ test('Palmas só corrige pares confirmados e classifica as 100 posições da pro
  for(const y of [2022,2024])expect(residencyArchive.filter(r=>r.exam==='palmas'&&r.year===y).map(r=>r.kind)).toEqual(['edital','gabarito']);
  expect(residencyArchive.filter(r=>r.exam==='palmas'&&r.year===2027).map(r=>r.kind)).toEqual(['edital','retificacao']);
 });
+
+test('UERN e Liga Mossoroense têm pares e recortes próprios no RN',()=>{
+ expect(examsFor('RN','','FUNCITERN').map(e=>e.id)).toEqual(['uern','lmecc']);
+ const sheets=publicOfficialSheets('uern');
+ expect(sheets.map(s=>[s.edition,s.questions,s.minutes,s.alternatives])).toEqual([['2026',100,240,4],['2023',90,240,4],['2022',90,240,4],['2021',90,240,4]]);
+ expect(sheets.map(s=>findOfficialSheet(s.id)!.answers.flatMap((a,i)=>a===null?[i+1]:[]))).toEqual([[2,13,24,30,85,87],[25,69,89],[83,89],[41]]);
+ expect(sheets[1].answerSource).toMatch(/#page=2$/);
+ const uern2026=findOfficialSheet(sheets[0].id)!.answers;
+ expect([41,48,49,61].map(n=>uern2026[n-1])).toEqual(['C','C','C','B']);
+ const league=publicOfficialSheets('lmecc');
+ expect(league).toHaveLength(1);
+ expect(league[0]).toMatchObject({edition:'2026',questions:100,minutes:240,alternatives:5});
+ expect(league[0].paper).not.toBe(sheets[0].paper);
+ expect(findOfficialSheet(league[0].id)!.answers).not.toContain(null);
+ for (const year of [2024,2025,2027]) {
+  expect(residencyArchive.filter(r=>r.exam==='uern'&&r.year===year).some(r=>r.kind==='prova')).toBe(false);
+ }
+ const cuts=residencySamples.filter(s=>s.exam==='uern'||s.exam==='lmecc');
+ expect(cuts).toHaveLength(5);
+ for(const cut of cuts)expect(cut.groups.flatMap(([,xs])=>xs).sort()).toEqual([1,2,3,4,5]);
+});

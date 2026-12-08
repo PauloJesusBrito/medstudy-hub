@@ -112,7 +112,9 @@ import uespiKeys from './official-data/uespi-2022-2026-folhas.json';
 const uespi=uespiKeys.map(e=>({...e,alternatives:5 as const,questions:e.answers.length,answers:e.answers as OfficialKeyEntry[]}));
 import palmasKeys from './official-data/palmas-2023-2026-folhas.json';
 const palmas=palmasKeys.map(e=>({...e,alternatives:4 as const,questions:e.answers.length,answers:e.answers as OfficialKeyEntry[]}));
-const editions = [...palmas, ...uespi, ...sesPb, ...abaem, ...unitins, ...uepaSupl, ...amrigs, ...amp, ...fmusp, ...enare, ...uepa, ...suspe, ...sussp, ...goias, ...df, ...enamed, ...ce, ...hmtj, ...hcpa, ...unicamp, ...hcfmrp];
+import rnKeys from './official-data/rn-uern-lmecc-2021-2026-folhas.json';
+const rn=rnKeys.map(e=>({...e,alternatives:e.alternatives===5 ? 5 as const : 4 as const,questions:e.answers.length,answers:e.answers as OfficialKeyEntry[]}));
+const editions = [...rn, ...palmas, ...uespi, ...sesPb, ...abaem, ...unitins, ...uepaSupl, ...amrigs, ...amp, ...fmusp, ...enare, ...uepa, ...suspe, ...sussp, ...goias, ...df, ...enamed, ...ce, ...hmtj, ...hcpa, ...unicamp, ...hcfmrp];
 export function findOfficialSheet(id: string) { return editions.find(e => e.id === id); }
 function toPublic(entry:typeof editions[number]) {
   const {id,title,paper,answerSource,alternatives,questions,minutes,edition,exam,officialTime}=entry;

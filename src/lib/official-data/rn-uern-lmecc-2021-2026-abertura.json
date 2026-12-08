@@ -1,0 +1,147 @@
+[
+  {
+    "exam": "uern",
+    "year": 2021,
+    "area": "Clínica Médica",
+    "label": "UERN 2021 · edição histórica · abertura",
+    "scope": "Questões 1 a 5 de 90. Recorte da abertura, não da prova inteira.",
+    "source": "https://459843bd-c25f-4175-9f58-1abb402e4fe9.filesusr.com/ugd/058f8f_19f5beb55aee47b4965d1ddcf3208539.pdf#page=2",
+    "groups": [
+      [
+        "Nefrologia e urologia",
+        [
+          1
+        ]
+      ],
+      [
+        "Endocrinologia e metabolismo",
+        [
+          2
+        ]
+      ],
+      [
+        "Cardiologia e neurologia vascular",
+        [
+          3
+        ]
+      ],
+      [
+        "Reumatologia e dermatologia",
+        [
+          4
+        ]
+      ],
+      [
+        "Gastroenterologia",
+        [
+          5
+        ]
+      ]
+    ]
+  },
+  {
+    "exam": "uern",
+    "year": 2022,
+    "area": "Clínica Médica",
+    "label": "UERN 2022 · abertura",
+    "scope": "Questões 1 a 5 de 90. Recorte da abertura, não da prova inteira.",
+    "source": "https://459843bd-c25f-4175-9f58-1abb402e4fe9.filesusr.com/ugd/058f8f_2d68ffb5c7754587b64e1a0cc3c75f80.pdf#page=2",
+    "groups": [
+      [
+        "Infecções e urgências infecciosas",
+        [
+          1,
+          5
+        ]
+      ],
+      [
+        "Hepatologia",
+        [
+          2
+        ]
+      ],
+      [
+        "Endocrinologia e metabolismo",
+        [
+          3
+        ]
+      ],
+      [
+        "Reumatologia e dermatologia",
+        [
+          4
+        ]
+      ]
+    ]
+  },
+  {
+    "exam": "uern",
+    "year": 2023,
+    "area": "Clínica Médica",
+    "label": "UERN 2023 · abertura",
+    "scope": "Questões 1 a 5 de 90. Recorte da abertura, não da prova inteira.",
+    "source": "https://459843bd-c25f-4175-9f58-1abb402e4fe9.filesusr.com/ugd/e65ede_4221a5ee3f73427b92d848bc80d4d909.pdf#page=2",
+    "groups": [
+      [
+        "Cardiologia e neurologia vascular",
+        [
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      ]
+    ]
+  },
+  {
+    "exam": "uern",
+    "year": 2026,
+    "area": "Clínica Médica",
+    "label": "UERN 2026 · abertura",
+    "scope": "Questões 1 a 5 de 100. Recorte da abertura, não da prova inteira.",
+    "source": "https://459843bd-c25f-4175-9f58-1abb402e4fe9.filesusr.com/ugd/0f6083_b339788d2a5b499490958daabf58b5a4.pdf#page=2",
+    "groups": [
+      [
+        "Endocrinologia e metabolismo",
+        [
+          1,
+          2,
+          3
+        ]
+      ],
+      [
+        "Reumatologia e dermatologia",
+        [
+          4,
+          5
+        ]
+      ]
+    ]
+  },
+  {
+    "exam": "lmecc",
+    "year": 2026,
+    "area": "Medicina Preventiva e APS",
+    "label": "Liga Mossoroense 2026 · abertura",
+    "scope": "Questões 1 a 5 de 100. Recorte da abertura, não da prova inteira.",
+    "source": "https://459843bd-c25f-4175-9f58-1abb402e4fe9.filesusr.com/ugd/0f6083_30d9162ddc5d434cb93b14c062754e30.pdf#page=3",
+    "groups": [
+      [
+        "Ética e proteção social",
+        [
+          1,
+          2
+        ]
+      ],
+      [
+        "Organização do SUS e APS",
+        [
+          3,
+          4,
+          5
+        ]
+      ]
+    ]
+  }
+]

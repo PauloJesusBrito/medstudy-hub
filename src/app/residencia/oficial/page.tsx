@@ -5,7 +5,7 @@ export const metadata = { title: 'Cadernos oficiais de Residência' };
 type Params = Promise<{ prova?: string | string[]; banca?: string | string[] }>;
 export default async function OfficialResidencyPage({searchParams}:{searchParams:Params}) {
   const {prova,banca}=await searchParams;
-  const board=banca==='palmas'||banca==='uespi'||banca==='uespi-supl'||banca==='ses-pb'||banca==='ses-pb-rem'||banca==='abaem'||banca==='abaem-supl'||banca==='unitins'||banca==='amp'||banca==='amrigs'||banca==='fmusp'||banca==='enare'||banca==='uepa'||banca==='uepa-supl'||banca==='sus-pe'||banca==='sus-sp'||banca==='ses-go'||banca==='psu-go'||banca==='ses-df'||banca==='resmed-ce'||banca==='hmtj'||banca==='hcpa'||banca==='unicamp'||banca==='hcfmrp' ? banca : '';
+  const board=banca==='uern'||banca==='lmecc'||banca==='palmas'||banca==='uespi'||banca==='uespi-supl'||banca==='ses-pb'||banca==='ses-pb-rem'||banca==='abaem'||banca==='abaem-supl'||banca==='unitins'||banca==='amp'||banca==='amrigs'||banca==='fmusp'||banca==='enare'||banca==='uepa'||banca==='uepa-supl'||banca==='sus-pe'||banca==='sus-sp'||banca==='ses-go'||banca==='psu-go'||banca==='ses-df'||banca==='resmed-ce'||banca==='hmtj'||banca==='hcpa'||banca==='unicamp'||banca==='hcfmrp' ? banca : '';
   const selected=typeof prova==='string' && publicOfficialSheet(prova);
   return <>
     <p><a href={board ? '/residencia?selecao='+board+'#modelo' : '/residencia'}>Voltar ao acervo de Residência</a></p>
@@ -15,6 +15,8 @@ export default async function OfficialResidencyPage({searchParams}:{searchParams
     {!selected && prova && <p role="status">Caderno não encontrado. Escolha entre as edições disponíveis.</p>}
     <nav aria-label="Seleção do caderno" className="pagination">
       <a href="/residencia/oficial" aria-current={!board?'page':undefined}>Todas</a>
+      <a href="/residencia/oficial?banca=uern" aria-current={board==='uern'?'page':undefined}>UERN</a>
+      <a href="/residencia/oficial?banca=lmecc" aria-current={board==='lmecc'?'page':undefined}>Liga Mossoroense</a>
       <a href="/residencia/oficial?banca=palmas" aria-current={board==='palmas'?'page':undefined}>Palmas MFC</a>
       <a href="/residencia/oficial?banca=uespi" aria-current={board==='uespi'?'page':undefined}>Piauí regular</a>
       <a href="/residencia/oficial?banca=uespi-supl" aria-current={board==='uespi-supl'?'page':undefined}>Piauí suplementar</a>

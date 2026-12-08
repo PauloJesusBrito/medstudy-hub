@@ -22,6 +22,7 @@ import abaem from './official-data/abaem-ba-2026-classificacao.json';
 import sesPb from './official-data/ses-pb-2022-2025-classificacao.json';
 import uespi from './official-data/uespi-2022-2026-classificacao.json';
 import palmas from './official-data/palmas-2023-2026-classificacao.json';
+import rn from './official-data/rn-uern-lmecc-2021-2026-abertura.json';
 type Sample={exam:string;year:number;area?:string;label:string;scope:string;source:string;groups:readonly [string, readonly number[]][]};
 export const residencySamples:readonly Sample[]=[{
  exam:'palmas',year:2026,area:'Clínica Médica',label:'Palmas 2026 · Clínica Médica',
@@ -30,11 +31,13 @@ export const residencySamples:readonly Sample[]=[{
  groups:[
   ['Infecções e uso de antimicrobianos',[2,4,6,7,8,16,19]],['Neurologia e saúde mental',[3,12,13,20]],['Endocrinologia e metabolismo',[1,5,9]],['Doenças respiratórias crônicas',[15,18]],['Cardiologia',[17]],['Nefrologia',[14]],['Reumatologia',[11]],['Imunização',[10]],
  ],
-},...[...enareAocp,enareClinica,enareCirurgia,...enareFgvFinalBlocks,...ampSamples,...uepaSamples,...uepaSupplemental,...suspeSamples,...susspSamples,...sesgoSamples,...sesGo2027,...dfSamples,...enamedComplete,...ceSamples,...hmtjSamples,...hcpaSamples,...unicampSamples,...hcfmrpSamples,...fmuspSurgery,...unitinsComplete,...abaem,...sesPb,...uespi,...palmas].map(s=>({...s,groups:s.groups.filter(g=>(g[1] as number[]).length) as [string, number[]][] }))];
+},...[...enareAocp,enareClinica,enareCirurgia,...enareFgvFinalBlocks,...ampSamples,...uepaSamples,...uepaSupplemental,...suspeSamples,...susspSamples,...sesgoSamples,...sesGo2027,...dfSamples,...enamedComplete,...ceSamples,...hmtjSamples,...hcpaSamples,...unicampSamples,...hcfmrpSamples,...fmuspSurgery,...unitinsComplete,...abaem,...sesPb,...uespi,...palmas,...rn].map(s=>({...s,groups:s.groups.filter(g=>(g[1] as number[]).length) as [string, number[]][] }))];
 
 export const historicalNotes:Record<string,string> = {
  enare:'Cinco edições de acesso direto com 100 posições por caderno: AOCP (2022 e 2023), FGV (2024) e Enamed/Inep (2025 e 2026). As três matrizes ficam em análises separadas; a AOCP está em consulta, sem correção automática.',
  'resmed-ce':'As frequências descrevem apenas o caderno suplementar 2024.2. O exame regular e a seleção multiprofissional são processos distintos.',
+ uern:'São cinco questões de abertura de cada caderno confirmado, todas de Clínica Médica. Não representam a prova inteira e 2021 é uma edição histórica.',
+ lmecc:'O recorte é das cinco primeiras questões da prova da Liga. O caderno e o recorte não integram a seleção da UERN.',
  palmas:'Em 2026, a ESP aplicou 100 questões, contra 60 em 2023 e 2025. As análises de 2023 e 2025 são recortes de abertura. Use o edital vigente para planejar a próxima prova.',
  'ses-go':'O recorte compara a abertura de cinco cadernos regulares, não a distribuição das disciplinas nas provas completas. A edição 2022 fica como histórica e o PSU-GO da AGRM é outra seleção.',
  'sus-sp':'As quatro provas Quadrix (2022–2025) têm o bloco completo de Clínica Médica classificado. Vunesp (2026) aparece separadamente, com cinco itens; não somamos as duas bancas.',

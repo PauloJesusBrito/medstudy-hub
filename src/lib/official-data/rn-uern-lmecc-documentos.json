@@ -1,0 +1,66 @@
+[
+  {
+    "exam": "uern",
+    "year": 2027,
+    "edition": "Ingresso 2027",
+    "kind": "edital",
+    "link": "https://459843bd-c25f-4175-9f58-1abb402e4fe9.filesusr.com/ugd/497d5f_30789b9c335042a6953d5bb4dc8b4800.pdf",
+    "notes": "Edital 026/2026 de acesso direto. Não confundir com o R3 do edital 027/2026."
+  },
+  {
+    "exam": "uern",
+    "year": 2027,
+    "edition": "Ingresso 2027",
+    "kind": "retificacao",
+    "link": "https://459843bd-c25f-4175-9f58-1abb402e4fe9.filesusr.com/ugd/497d5f_9166c49e747d415c97f91051fe4b3a48.pdf",
+    "notes": "Primeira retificação: edital prevê prova em 18/12/2026 e gabarito definitivo até 30/12/2026. Sem folha corrigível."
+  },
+  {
+    "exam": "uern",
+    "year": 2025,
+    "edition": "Ingresso 2025",
+    "kind": "acervo",
+    "link": "https://portal.uern.br/blog/residencia-medica-uern-abre-processo-seletivo-para-2025/",
+    "notes": "Publicação da UERN identifica a seleção de 2025."
+  },
+  {
+    "exam": "uern",
+    "year": 2025,
+    "edition": "Ingresso 2025",
+    "kind": "gabarito",
+    "link": "https://459843bd-c25f-4175-9f58-1abb402e4fe9.filesusr.com/ugd/058f8f_05ba5f536b504543934d2504d49933b2.pdf",
+    "notes": "Gabarito definitivo para consulta. Não localizamos o caderno correspondente no acervo oficial."
+  },
+  {
+    "exam": "uern",
+    "year": 2024,
+    "edition": "Ingresso 2024",
+    "kind": "acervo",
+    "link": "https://portal.uern.br/proex/blog/2023/12/04/programa-de-residencia-medica-abre-inscricoes-em-15-de-dezembro/",
+    "notes": "Registro oficial de 2024. Sem par de caderno e gabarito definitivo confirmado."
+  },
+  {
+    "exam": "lmecc",
+    "year": 2027,
+    "edition": "Ingresso 2027",
+    "kind": "edital",
+    "link": "https://459843bd-c25f-4175-9f58-1abb402e4fe9.filesusr.com/ugd/497d5f_c1c151b9e9fe4a4aa9acf633380b6ef0.pdf",
+    "notes": "Edital próprio 030/2026. Sem caderno e gabarito confirmados nesta edição."
+  },
+  {
+    "exam": "lmecc",
+    "year": 2027,
+    "edition": "Ingresso 2027",
+    "kind": "retificacao",
+    "link": "https://459843bd-c25f-4175-9f58-1abb402e4fe9.filesusr.com/ugd/497d5f_9e4a04ed8f6d4101bb565c51a4482ca9.pdf",
+    "notes": "Retificação do edital próprio 030/2026. Não confundir com a seleção da UERN."
+  },
+  {
+    "exam": "lmecc",
+    "year": 2026,
+    "edition": "Ingresso 2026",
+    "kind": "edital",
+    "link": "https://459843bd-c25f-4175-9f58-1abb402e4fe9.filesusr.com/ugd/a12fc6_11d1a3ee63c743d78bc4c677359e044f.pdf",
+    "notes": "Edital 024/2025: a prova nomeia Cirurgia Geral e o quadro usa Clínica Cirúrgica (graduação em Medicina). Oncologia Clínica é pré-requisito e não usa esta folha."
+  }
+]

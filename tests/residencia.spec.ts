@@ -400,3 +400,16 @@ test('Palmas tem prova completa no acervo e mantém as edições sem caderno em 
  await expect(page.getByRole('link',{name:'Abrir cadernos e corrigir minhas respostas'})).toHaveCount(0);
  await expect(page.getByText('Gabarito definitivo para consulta.',{exact:false})).toHaveCount(1);
 });
+
+test('Rio Grande do Norte separa UERN, Liga Mossoroense e edições de consulta',async({page})=>{
+ await page.goto('/residencia?uf=RN&ano=2026&busca=Pau+dos+Ferros&selecao=uern');
+ await expect(page.getByText('São dois municípios e um só caderno.',{exact:false})).toBeVisible();
+ await page.getByRole('link',{name:'Abrir cadernos e corrigir minhas respostas'}).click();
+ await expect(page.getByRole('link',{name:/UERN 20\d\d ·/})).toHaveCount(4);
+ await expect(page.getByRole('link',{name:'Liga Mossoroense 2026 · Cirurgia Geral',exact:true})).toHaveCount(0);
+ await page.getByRole('link',{name:'Liga Mossoroense',exact:true}).click();
+ await expect(page.getByRole('link',{name:'Liga Mossoroense 2026 · Cirurgia Geral',exact:true})).toHaveCount(1);
+ await page.goto('/residencia?uf=RN&ano=2025&selecao=uern');
+ await expect(page.getByText('Gabarito definitivo para consulta.',{exact:false})).toBeVisible();
+ await expect(page.getByRole('link',{name:'Abrir cadernos e corrigir minhas respostas'})).toHaveCount(0);
+});
