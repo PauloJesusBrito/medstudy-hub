@@ -1,5 +1,5 @@
 import {expect,test} from 'vitest';
-import {gradeResidencyTraining,publicResidencyTraining} from '../src/lib/residency-training-content';
+import {authorialSeriesId,gradeResidencyTraining,publicResidencyTraining} from '../src/lib/residency-training-content';
 import {parseResidencyHistory,residencyTrainingStats,selectResidencyBlock} from '../src/lib/residency-training';
 import {practiceQuestions} from '../src/lib/content';
 import verifiedOrigins from '../src/lib/official-data/residency-verified-extra-origins.json';
@@ -46,7 +46,7 @@ test('sorteia inéditas primeiro e separa omissões da taxa entre respostas vál
 });
 
 test('o lote SES-GO preserva o treino histórico e identifica as questões de 2027',()=>{
- const qs=publicResidencyTraining().filter(q=>q.origins.some(o=>o.exam==='ses-go'));
+ const qs=publicResidencyTraining().filter(q=>!q.id.startsWith('res-autoral-01-') && q.origins.some(o=>o.exam==='ses-go'));
  expect(qs.filter(q=>q.origins.some(o=>o.exam==='ses-go'&&o.year<2027))).toHaveLength(13);
  expect(qs.filter(q=>q.origins.some(o=>o.exam==='ses-go'&&o.year===2027))).toHaveLength(2);
  expect([...new Set(qs.flatMap(q=>q.origins.filter(o=>o.exam==='ses-go').map(o=>o.year)))].sort()).toEqual([2022,2023,2024,2025,2026,2027]);
@@ -65,4 +65,21 @@ test('todos os itens justificam cada alternativa; revisões ampliadas ficam rest
  const sample=expanded.find(g=>g.id==='res-enamed-2025-mra-hipercalemia')!;
  expect(sample.answer).toBe(1);
  expect(sample.explanations[1]).toContain('o potássio confirmado excede');
+});
+
+
+test('primeira série autoral tem cinco áreas, origens independentes e quatro justificativas por caso',()=>{
+ const qs=publicResidencyTraining(authorialSeriesId);
+ expect(qs).toHaveLength(5);
+ expect(new Set(qs.map(q=>q.area)).size).toBe(5);
+ for(const q of qs) {
+  expect(q.id).toMatch(/^res-autoral-01-/);
+  expect(new Set(q.origins.map(o=>o.exam)).size).toBeGreaterThanOrEqual(2);
+  expect(q).not.toHaveProperty('reviewedOn');
+  expect(q).not.toHaveProperty('explanations');
+  const [g]=gradeResidencyTraining([q.id],[null])!;
+  expect(g.reviewedOn).toBe('2026-12-08');
+  expect(g.explanations.every(x=>x.trim().split(/\s+/).length>=25)).toBe(true);
+  expect(gradeResidencyTraining([q.id],[g.answer])?.[0].correct).toBe(true);
+ }
 });
