@@ -1,5 +1,5 @@
 import {expect,test} from 'vitest';
-import {authorialSeriesId,countExtendedResidencyReviews,gradeResidencyTraining,publicResidencyTraining,residencyTrainingHistoryCatalog,secondAuthorialSeriesId} from '../src/lib/residency-training-content';
+import {authorialSeriesId,countExtendedResidencyReviews,gradeResidencyTraining,publicResidencyTraining,residencyTrainingHistoryCatalog,secondAuthorialSeriesId,thirdAuthorialSeriesId} from '../src/lib/residency-training-content';
 import {parseResidencyHistory,residencyTrainingStats,selectResidencyBlock} from '../src/lib/residency-training';
 import {practiceQuestions} from '../src/lib/content';
 import verifiedOrigins from '../src/lib/official-data/residency-verified-extra-origins.json';
@@ -107,11 +107,12 @@ test('reformulação de calor sai do sorteio sem perder tentativas e notas antig
 });
 
 
-test('três novos casos substituem apenas as versões sorteadas, e cada série segue com cinco',()=>{
+test('novos casos substituem apenas as versões sorteadas, e cada série segue com cinco',()=>{
  const pairs=[
   ['res-enamed-2026-ferida-posoperatoria-drenagem','res-autoral-revisao-isc-resposta-sistemica',0,1],
   ['res-suspe-ferro-drc-sem-dialise','res-autoral-revisao-drc-ferro-via',2,0],
   ['res-autoral-01-cirurgia-via-biliar-risco-intermediario','res-autoral-01-cirurgia-ecoendoscopia-apos-rm',0,1],
+  ['res-ses-rj-2025-jejum-bebida-clara-carboidrato','res-autoral-revisao-jejum-gastroparesia',1,3],
  ] as const;
  const active=new Set(publicResidencyTraining().map(q=>q.id));
  const historical=new Set(residencyTrainingHistoryCatalog().map(q=>q.id));
@@ -125,6 +126,24 @@ test('três novos casos substituem apenas as versões sorteadas, e cada série s
  expect(first.map(q=>q.id)).toContain(pairs[2][1]);
  expect(first).toHaveLength(5);
  expect(publicResidencyTraining(secondAuthorialSeriesId)).toHaveLength(5);
- expect(active.size).toBe(120);
- expect(countExtendedResidencyReviews()).toBe(62);
+ expect(active.size).toBe(125);
+ expect(countExtendedResidencyReviews()).toBe(71);
+});
+
+
+test('terceira série tem cinco casos distintos com rastreabilidade e correção completa',()=>{
+ const qs=publicResidencyTraining(thirdAuthorialSeriesId);
+ const previous=new Set([authorialSeriesId,secondAuthorialSeriesId].flatMap(id=>publicResidencyTraining(id)).map(q=>q.id));
+ expect(qs).toHaveLength(5);
+ expect(new Set(qs.map(q=>q.area)).size).toBe(5);
+ expect(qs.every(q=>!previous.has(q.id)&&new Set(q.origins.map(o=>o.exam)).size>=2)).toBe(true);
+ for(const q of qs) {
+  expect(q).not.toHaveProperty('answer');
+  expect(q).not.toHaveProperty('explanations');
+  const [g]=gradeResidencyTraining([q.id],[null])!;
+  expect(g.reviewedOn).toBe('2026-12-08');
+  expect(g.explanations).toHaveLength(4);
+  expect(g.explanations.every(x=>x.trim().split(/\s+/).length>=25)).toBe(true);
+  expect(gradeResidencyTraining([q.id],[g.answer])?.[0].correct).toBe(true);
+ }
 });

@@ -140,5 +140,39 @@
       }
     ],
     "reviewedOn": "2026-12-08"
+  },
+  {
+    "id": "res-autoral-revisao-jejum-gastroparesia",
+    "area": "Cirurgia",
+    "theme": "Limite da regra de líquidos claros em paciente com gastroparesia",
+    "stem": "Uma mulher com gastroparesia documentada chega para um procedimento eletivo sob sedação profunda. Ela tomou bebida límpida com carboidrato há duas horas seguindo uma orientação entregue a todos. Na avaliação de hoje ainda refere plenitude e náusea. Segundo o escopo da atualização ASA de 2023, como interpretar a orientação antes de decidir se o procedimento pode prosseguir?",
+    "options": [
+      "Aplicar o intervalo de duas horas normalmente, porque a bebida não tinha sólidos.",
+      "Considerar o intervalo suficiente porque não se planeja anestesia geral.",
+      "Trocar a bebida por água e reiniciar o mesmo intervalo como única medida.",
+      "Não usar as duas horas como autorização automática; reavaliar risco de aspiração e individualizar a conduta."
+    ],
+    "answer": 3,
+    "explanations": [
+      "A orientação de duas horas para bebida clara foi formulada para pessoas saudáveis em procedimentos eletivos. O conteúdo límpido não corrige o esvaziamento gástrico lento; gastroparesia sintomática deixa esta paciente fora da população-padrão.",
+      "Sedação profunda não elimina risco de regurgitação ou aspiração. A diretriz inclui sedação eletiva em pacientes saudáveis, mas o problema aqui é o esvaziamento alterado, não simplesmente o rótulo da técnica anestésica.",
+      "Trocar o tipo de líquido não fornece a informação que falta sobre o conteúdo gástrico nem sobre o risco individual. Começar de novo a mesma contagem repetiria uma regra que não foi estabelecida para esta condição.",
+      "Gastroparesia documentada, plenitude e náusea são as pistas que impedem a aplicação automática do intervalo. A equipe de anestesia deve reavaliar antes do procedimento e decidir de forma individualizada, sem inventar um prazo universal alternativo."
+    ],
+    "origins": [
+      {
+        "exam": "ses-rj",
+        "year": 2025,
+        "question": 14,
+        "url": "https://cdn.medblog.estrategiaeducacional.com.br/wp-content/uploads/2024/12/0937.001_ACESSO_DIRETO_NS_DT_POS-PRELO.pdf#page=5"
+      }
+    ],
+    "evidence": {
+      "title": "ASA · Practice Guidelines for Preoperative Fasting (atualização modular)",
+      "url": "https://doi.org/10.1097/ALN.0000000000004381",
+      "year": 2023,
+      "section": "População-alvo: pacientes saudáveis; avaliar condições de risco de aspiração"
+    },
+    "reviewedOn": "2026-12-08"
   }
 ]
