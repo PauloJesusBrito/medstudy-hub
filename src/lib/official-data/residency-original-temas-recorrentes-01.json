@@ -1,0 +1,214 @@
+[
+  {
+    "id": "res-autoral-01-clinica-cetose-pos-operatorio",
+    "area": "Clínica Médica",
+    "theme": "Cetoacidose diabética com glicemia abaixo de 200 mg/dL",
+    "stem": "Na tarde seguinte a uma cirurgia ortopédica, uma paciente com diabetes tipo 2 permanece em jejum por náuseas. Usava empagliflozina até a véspera. Está alerta, mas respira profundamente. Glicemia 158 mg/dL, pH venoso 7,21, bicarbonato 12 mmol/L, beta-hidroxibutirato 4,8 mmol/L e lactato 1,4 mmol/L. Qual interpretação deve orientar o tratamento de urgência?",
+    "options": [
+      "Cetose de jejum sem acidose relevante.",
+      "Cetoacidose diabética euglicêmica.",
+      "Acidose láctica como mecanismo predominante.",
+      "Estado hiperosmolar hiperglicêmico."
+    ],
+    "answer": 1,
+    "explanations": [
+      "O jejum contribui para produzir cetonas, mas esta não é apenas uma cetose leve: pH 7,21, bicarbonato de 12 e cetonemia de 4,8 indicam acidose significativa. Diabetes e uso de empagliflozina reforçam a necessidade de tratar como cetoacidose.",
+      "Diabetes prévio, cetonemia de pelo menos 3 mmol/L e acidose sustentam cetoacidose mesmo com glicemia abaixo de 200. Jejum cirúrgico e inibidor de SGLT2 explicam por que a glicose moderada não deve tranquilizar a equipe.",
+      "O lactato de 1,4 mmol/L não sustenta acidose láctica predominante. A respiração profunda é compatível com compensação da acidose metabólica, mas o mecanismo demonstrado nos exames é excesso de corpos cetônicos.",
+      "O estado hiperosmolar costuma cursar com hiperglicemia muito acentuada e hiperosmolalidade, sem cetonemia importante na forma pura. Nesta paciente, a glicemia de 158 contrasta com a cetose marcada e a acidose, que decidem o diagnóstico."
+    ],
+    "evidence": {
+      "title": "ADA et al. · Hyperglycemic Crises in Adults With Diabetes",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11272983/",
+      "year": 2024,
+      "section": "Critérios diagnósticos da cetoacidose, incluindo apresentação euglicêmica"
+    },
+    "origins": [
+      {
+        "exam": "sus-sp",
+        "year": 2022,
+        "question": 6,
+        "url": "https://anexos.cdn.selecao.net.br/uploads/861/concursos/1216/anexos/56189dfe-908a-458c-92a5-a74f2ad3c359.zip"
+      },
+      {
+        "exam": "ses-go",
+        "year": 2027,
+        "question": 21,
+        "url": "https://sistemas.institutoverbena.ufg.br/2027/coreme-ses/sistema/provas_gabaritos/provas/Areas_Basicas_e_Especialidades_de_Acesso_Direto_R1_-_Tipo_A.pdf"
+      }
+    ],
+    "reviewedOn": "2026-12-08"
+  },
+  {
+    "id": "res-autoral-01-cirurgia-via-biliar-risco-intermediario",
+    "area": "Cirurgia",
+    "theme": "Próximo exame no risco intermediário de coledocolitíase",
+    "stem": "Uma mulher de 58 anos é encaminhada para programar colecistectomia após cólica biliar. Está afebril, sem icterícia ou dor no momento. A fosfatase alcalina permanece elevada, a bilirrubina total é 2,3 mg/dL e a ultrassonografia mostra vesícula com cálculos e colédoco de 8 mm, sem cálculo visível no ducto. O serviço dispõe de colangiorressonância e CPRE. Qual exame, antes da operação, melhor esclarece a suspeita de cálculo no colédoco sem partir direto para um procedimento invasivo?",
+    "options": [
+      "Colangiorressonância para pesquisar cálculo no colédoco.",
+      "CPRE diagnóstica imediata, sem confirmar o cálculo por outra imagem.",
+      "Cintilografia hepatobiliar para confirmar cálculo no colédoco.",
+      "Tomografia abdominal sem contraste como teste definitivo."
+    ],
+    "answer": 0,
+    "explanations": [
+      "O ducto dilatado e os exames hepáticos alterados colocam a paciente em risco intermediário pela ASGE. Sem colangite, cálculo visto no ducto ou bilirrubina acima de 4 mg/dL em conjunto com dilatação, faz sentido confirmar com colangiorressonância.",
+      "A dilatação isolada não torna a CPRE diagnóstica a primeira escolha. Esse procedimento tem riscos, incluindo pancreatite; seria mais justificável diante de alto risco pelos critérios ou depois de confirmar cálculo que possa exigir intervenção.",
+      "A cintilografia pode ajudar em outras perguntas, como avaliar obstrução do ducto cístico quando há suspeita de colecistite. Aqui a dúvida é um cálculo no colédoco, para o qual a colangiorressonância é uma opção recomendada.",
+      "A tomografia sem contraste pode não identificar alguns cálculos biliares e não é o teste confirmatório preferido nesse perfil. A pergunta já informa que há acesso à colangiorressonância, que avalia diretamente a árvore biliar."
+    ],
+    "evidence": {
+      "title": "ASGE · Role of endoscopy in evaluation and management of choledocholithiasis",
+      "url": "https://www.asge.org/home/resources/publications/guidelines/asge-guideline-on-the-role-of-endoscopy-in-the-evaluation-and-management-of-choledocholithiasis",
+      "year": 2019,
+      "section": "Estratificação em alto e intermediário risco, Tabela 15"
+    },
+    "origins": [
+      {
+        "exam": "unitins",
+        "year": 2026,
+        "question": 26,
+        "url": "https://unitins.br/Concursos/download/arquivos/%5B639061603595942394%5Dcadernodeprovasresidenciamedica.pdf"
+      },
+      {
+        "exam": "ses-go",
+        "year": 2024,
+        "question": 5,
+        "url": "https://sistemas.institutoverbena.ufg.br/2024/coreme-ses/sistema/provas_gabaritos/prova/CADERNO%20DE%20PROVA%20-%20COREME%20-%20Areas%20Basicas%20e%20Especialidades%20de%20Acesso%20Direto%20(R1)%202024.pdf"
+      }
+    ],
+    "reviewedOn": "2026-12-08"
+  },
+  {
+    "id": "res-autoral-01-pediatria-bronquiolite-suporte-enteral",
+    "area": "Pediatria",
+    "theme": "Suporte hídrico na bronquiolite com baixa aceitação oral",
+    "stem": "No quarto dia de coriza e tosse, um lactente a termo de 5 meses está internado para observação por primeiro episódio de sibilância. Mantém 94% em ar ambiente, tem retrações leves e continua alerta, mas recebe menos da metade do volume habitual em mamadas fracionadas e molha menos fraldas. Não tem sinais de choque, falência respiratória iminente ou contraindicação ao uso do trato gastrointestinal. Qual é o próximo passo para garantir hidratação?",
+    "options": [
+      "Manter apenas oferta oral e reavaliar o volume no dia seguinte.",
+      "Iniciar hidratação intravenosa como primeira via em todo lactente internado.",
+      "Nebulizar salbutamol para recuperar as mamadas antes de suplementar.",
+      "Iniciar reposição de líquidos por sonda nasogástrica ou orogástrica."
+    ],
+    "answer": 3,
+    "explanations": [
+      "A oferta oral já foi fracionada e continua abaixo da necessidade, com queda da diurese. Manter somente essa estratégia até o dia seguinte não atende ao problema atual; saturação de 94% não garante hidratação adequada.",
+      "A via intravenosa é útil se a sonda não for tolerada ou se houver falência respiratória iminente. Nenhuma dessas condições está presente, e o enunciado informa que o trato gastrointestinal pode ser usado.",
+      "O primeiro episódio de sibilância após coriza em lactente é compatível com bronquiolite, na qual salbutamol não é rotina. Nebulizar não repõe o déficit de ingestão e atrasaria a decisão de oferecer líquidos por outra via.",
+      "Como a ingestão oral foi insuficiente e não há instabilidade ou impedimento para a via enteral, a sonda permite ofertar líquidos sem depender da mamada. É a opção inicial indicada pelo NICE nesse cenário."
+    ],
+    "evidence": {
+      "title": "NICE NG9 · Bronchiolitis in children: diagnosis and management",
+      "url": "https://www.nice.org.uk/guidance/ng9/chapter/Recommendations",
+      "year": 2021,
+      "section": "Recomendações 1.4.3 e 1.4.11–1.4.12: tratamentos não indicados e suporte hídrico"
+    },
+    "origins": [
+      {
+        "exam": "uepa-supl",
+        "year": 2026,
+        "question": 47,
+        "url": "https://prosel.uepa.br/wp-content/uploads/PSS_RM_2026_Grupo-A-Acesso-Direto.pdf"
+      },
+      {
+        "exam": "ses-go",
+        "year": 2027,
+        "question": 60,
+        "url": "https://sistemas.institutoverbena.ufg.br/2027/coreme-ses/sistema/provas_gabaritos/provas/Areas_Basicas_e_Especialidades_de_Acesso_Direto_R1_-_Tipo_A.pdf"
+      }
+    ],
+    "reviewedOn": "2026-12-08"
+  },
+  {
+    "id": "res-autoral-01-go-hipertensao-puerperal-tratar",
+    "area": "Ginecologia e Obstetrícia",
+    "theme": "Hipertensão grave no puerpério: agir antes do resultado dos exames",
+    "stem": "No quinto dia após a alta de uma cesárea, uma puérpera procura a maternidade por dor de cabeça persistente. A pressão medida com manguito adequado é 168/112 mmHg e se mantém em 166/110 mmHg após 15 minutos. Ela está lúcida, tem acesso venoso e aguarda hemograma, creatinina e avaliação de proteinúria. Considerando especificamente o risco imediato da pressão arterial, qual conduta é prioritária?",
+    "options": [
+      "Aguardar proteinúria antes de iniciar controle da pressão.",
+      "Usar sulfato de magnésio como único tratamento da pressão arterial.",
+      "Iniciar prontamente anti-hipertensivo de ação rápida, em paralelo à investigação.",
+      "Iniciar anti-hipertensivo de manutenção e reavaliar no retorno ambulatorial."
+    ],
+    "answer": 2,
+    "explanations": [
+      "A proteinúria ajuda a investigar a síndrome hipertensiva, mas não determina a urgência do controle pressórico. Duas medidas em faixa grave, com persistência e cefaleia no puerpério, justificam tratamento enquanto os exames são processados.",
+      "O sulfato de magnésio tem papel na prevenção e no tratamento de convulsões quando indicado, não substitui o anti-hipertensivo de ação rápida. São dois riscos diferentes: eclâmpsia e lesão vascular associada à pressão grave.",
+      "A pressão sistólica e a diastólica persistem em faixa grave após repetição. O tratamento com agente de ação rápida deve começar prontamente, sem esperar o laboratório, para reduzir o risco materno de AVC.",
+      "Terapia de manutenção pode ser necessária depois de controlar a emergência, mas não é suficiente como única medida inicial. Encaminhar para retorno ambulatorial deixaria a hipertensão grave e sintomática sem tratamento imediato."
+    ],
+    "evidence": {
+      "title": "ACOG · Emergent Therapy for Acute-Onset, Severe Hypertension During Pregnancy and the Postpartum Period",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30575639/",
+      "year": 2019,
+      "section": "Tratamento após confirmação de hipertensão em faixa grave, inclusive no puerpério"
+    },
+    "origins": [
+      {
+        "exam": "hcfmrp",
+        "year": 2027,
+        "question": 3,
+        "url": "https://extranet.hcrp.usp.br/novorh/arquivos/3650/E3650701820261120130009.pdf"
+      },
+      {
+        "exam": "ses-pb",
+        "year": 2024,
+        "question": 32,
+        "url": "https://esp.pb.gov.br/editais-em-andamento/COMPLETA_ACESSODIRETO.pdf"
+      },
+      {
+        "exam": "resmed-ce",
+        "year": 2024,
+        "question": 17,
+        "url": "https://www.resmedceara.ufc.br/ares/wp-content/uploads/2024/03/PROVA-ACESSO-DIRETO-2024.2.pdf#page=1"
+      }
+    ],
+    "reviewedOn": "2026-12-08"
+  },
+  {
+    "id": "res-autoral-01-preventiva-ponto-corte-falso-negativo",
+    "area": "Medicina Preventiva e APS",
+    "theme": "Escolha do ponto de corte conforme o custo do falso-negativo",
+    "stem": "Antes de adotar um teste de triagem, uma rede municipal compara dois pontos de corte com o mesmo padrão de referência. Entre 80 pessoas com a condição, o corte X sinaliza 72 e o Y sinaliza 60. Entre 320 sem a condição, X sinaliza 64 e Y sinaliza 16. Os resultados positivos serão confirmados em outra etapa e a rede tem capacidade para isso. A prioridade é deixar escapar o menor número de casos na triagem. Qual decisão corresponde a essa prioridade?",
+    "options": [
+      "Usar Y, porque sua maior especificidade reduz o número de casos perdidos.",
+      "Usar X, porque perde 8 casos, enquanto Y perde 20.",
+      "Usar Y, porque identificar 60 doentes significa que perderá menos do que X.",
+      "Tratar X e Y como equivalentes, porque ambos foram avaliados em 400 pessoas."
+    ],
+    "answer": 1,
+    "explanations": [
+      "O corte Y tem mesmo maior especificidade: identifica corretamente 304 de 320 sem a condição, contra 256 de 320 para X. Isso reduz falsos positivos, não falsos negativos; a prioridade expressa é não perder doentes.",
+      "Entre os 80 doentes, X deixa 80 − 72 = 8 sem sinalização e Y deixa 80 − 60 = 20. X aumenta falsos positivos, mas a etapa confirmatória e a capacidade informada tornam essa troca aceitável para o objetivo descrito.",
+      "O número 60 representa verdadeiros positivos de Y. Como o denominador de pessoas doentes é igual para os dois cortes, encontrar apenas 60, em vez de 72, significa deixar mais doentes de fora, não menos.",
+      "O tamanho da amostra comum ajuda a comparar os cortes, mas não torna iguais os resultados. As sensibilidades são 72/80, ou 90%, e 60/80, ou 75%; a diferença importa quando a prioridade é evitar falso-negativo."
+    ],
+    "evidence": {
+      "title": "FDA · Statistical Guidance on Reporting Results from Studies Evaluating Diagnostic Tests",
+      "url": "https://www.fda.gov/media/71147/download#page=22",
+      "year": 2007,
+      "section": "Tabela de classificação e definição de sensibilidade e especificidade"
+    },
+    "origins": [
+      {
+        "exam": "palmas",
+        "year": 2026,
+        "question": 56,
+        "url": "https://esp.palmas.to.gov.br/media/public/files/2026/11/caderno-de-prova-compressed-1-62fa0fd7.pdf#page=15"
+      },
+      {
+        "exam": "ses-go",
+        "year": 2027,
+        "question": 16,
+        "url": "https://sistemas.institutoverbena.ufg.br/2027/coreme-ses/sistema/provas_gabaritos/provas/Areas_Basicas_e_Especialidades_de_Acesso_Direto_R1_-_Tipo_A.pdf"
+      },
+      {
+        "exam": "ses-pb",
+        "year": 2024,
+        "question": 14,
+        "url": "https://esp.pb.gov.br/editais-em-andamento/COMPLETA_ACESSODIRETO.pdf"
+      }
+    ],
+    "reviewedOn": "2026-12-08"
+  }
+]

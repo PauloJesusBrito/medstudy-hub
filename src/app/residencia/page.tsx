@@ -43,9 +43,13 @@ export default async function ResidencyPage({searchParams}:{searchParams:Params}
   const path = (params: Record<string,string>) => '/residencia?' + new URLSearchParams({...state,...params});
   return <>
     <h1>Residência Médica</h1>
-    <p><a className="button" href="/residencia/treino">Treinar com questões inéditas</a>{' '}<a className="button secondary" href="/residencia/desempenho">Ver meu desempenho</a></p>
+    <section className="area-section" aria-labelledby="banco-autoral">
+      <h2 id="banco-autoral">Banco autoral de Residência</h2>
+      <p>Estude com casos novos sobre temas recorrentes. A correção explica o que decide a resposta e por que cada outra alternativa não se aplica.</p>
+      <p><a className="button" href="/residencia/treino">Treinar com questões inéditas</a>{' '}<a className="button secondary" href="/residencia/treino?lote=temas-recorrentes-01">Abrir a primeira série autoral</a>{' '}<a href="/residencia/desempenho">Ver meu desempenho</a></p>
+    </section>
     <p><a href="/residencia/instituicoes">Buscar instituições do ENARE 2026/27 por estado</a></p>
-    <p className="lede">Encontre uma seleção por estado ou organizadora. Consulte os cadernos oficiais ou abra o banco novo, exclusivo de Residência Médica.</p>
+    <p className="lede">O acervo abaixo é separado do treino. Consulte os documentos oficiais por seleção ou estado; eles não contam como questões próprias do banco.</p>
     <form action="/residencia" className="bank-filters">
       <label>Estado<select name="uf" defaultValue={uf}><option value="">Todos</option><option value="BR">Âmbito nacional</option>{regions.map(([id,name])=><option key={id} value={id}>{name} ({id})</option>)}</select></label>
       <label>Organizadora<select name="banca" defaultValue={board}><option value="">Todas</option>{boards.map(b=><option key={b} value={b}>{b}</option>)}</select></label>
@@ -62,7 +66,7 @@ export default async function ResidencyPage({searchParams}:{searchParams:Params}
       <h2><a href={path({selecao:e.id})+'#modelo'} aria-current={selected?.id===e.id?'page':undefined}>{e.name}</a></h2>
       <p>{e.group} · {e.board}</p><span>{trainingBoards.has(e.id) ? 'Questões inéditas disponíveis' : (e.id==='sms-jp'||e.id==='famene-pb'||e.id==='unimed-jp' ? 'Acervo para consulta' : (e.id==='lmecc'||e.id==='amrigs'||e.id==='amp'||e.id==='uepa'||e.id==='sus-pe'||e.id==='sus-sp'||e.id==='ses-go'||e.id==='psu-go'||e.id==='ses-df'||e.id==='hmtj'||e.id==='hcpa') ? 'Caderno e correção oficial' : 'Consulta ao edital')}</span>
     </li>)}</ul>}
-    <details className="area-section" open={!!selected || !!year}>
+    <details id="consulta-oficial" className="area-section" open={!!selected || !!year}>
       <summary><strong>Editais, provas e gabaritos oficiais ({archives.length} registros)</strong></summary>
       <p>Levantamento das edições recentes, com cobertura indicada por seleção. O ano do documento pode ser diferente do ano de ingresso. Cobertura desigual: uma seleção cadastrada não significa cinco edições encontradas ou analisadas.</p>
       {!archives.length && <p>Nenhum documento confirmado neste recorte.</p>}
