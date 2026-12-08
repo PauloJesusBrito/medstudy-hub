@@ -1,0 +1,68 @@
+[
+  {
+    "id": "res-uern-2023-nihss-documentacao",
+    "area": "Clínica Médica",
+    "theme": "Uso da NIHSS na avaliação neurológica",
+    "stem": "Na passagem de caso de uma unidade de AVC, a residente quer registrar, de modo padronizado e comparável entre os exames, a gravidade dos déficits de linguagem, força e campo visual. Qual escala é mais adequada para essa finalidade?",
+    "options": [
+      "NIH Stroke Scale (NIHSS).",
+      "Escala de Rankin modificada.",
+      "Escala de Coma de Glasgow.",
+      "Índice de Barthel."
+    ],
+    "answer": 0,
+    "explanations": [
+      "A NIHSS pontua domínios neurológicos específicos e permite acompanhar a gravidade ao longo das reavaliações.",
+      "A Rankin modificada descreve incapacidade global; não substitui o exame detalhado dos déficits.",
+      "A Glasgow avalia sobretudo o nível de consciência, não os diferentes déficits do AVC.",
+      "O Barthel mede independência funcional em atividades da vida diária, não a gravidade dos sinais neurológicos."
+    ],
+    "evidence": {
+      "title": "Brott et al. · Measurements of acute cerebral infarction: a clinical examination scale",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2749846/",
+      "year": 1989,
+      "section": "Descrição e validação da escala clínica original (com instruções atuais no NINDS)"
+    },
+    "origins": [
+      {
+        "exam": "uern",
+        "year": 2023,
+        "question": 2,
+        "url": "https://459843bd-c25f-4175-9f58-1abb402e4fe9.filesusr.com/ugd/e65ede_4221a5ee3f73427b92d848bc80d4d909.pdf#page=2"
+      }
+    ]
+  },
+  {
+    "id": "res-uern-2026-osteoartrite-mao-adaptacoes",
+    "area": "Clínica Médica",
+    "theme": "Osteoartrite de mãos e adaptação de tarefas",
+    "stem": "Uma artesã com osteoartrite de mãos já diagnosticada refere dor ao abrir potes e ao usar ferramentas finas. Antes de discutir medicação, ela quer uma medida para continuar trabalhando com menos sobrecarga. Qual orientação se alinha às recomendações da EULAR?",
+    "options": [
+      "Evitar permanentemente qualquer tarefa que envolva pinça.",
+      "Treinar ergonomia, alternar tarefas com pausas e avaliar utensílios adaptados.",
+      "Imobilizar todas as articulações das mãos em tempo integral.",
+      "Aumentar a carga dos movimentos dolorosos até conseguir fazê-los sem pausa."
+    ],
+    "answer": 1,
+    "explanations": [
+      "O objetivo é ampliar a função com adaptação; proibição permanente não é recomendação geral.",
+      "Adaptação ergonômica, ritmo de atividade e dispositivos auxiliares são medidas recomendadas de forma individualizada.",
+      "Órteses podem ter indicação localizada, mas não se recomenda imobilização contínua de toda a mão.",
+      "Exercícios podem ajudar, mas progressão não significa insistir em sobrecarga dolorosa."
+    ],
+    "evidence": {
+      "title": "EULAR · Recomendações para manejo de osteoartrite de mãos",
+      "url": "https://ard.bmj.com/content/78/1/16",
+      "year": 2019,
+      "section": "Recomendação 1: ergonomia, ritmo de atividade e dispositivos auxiliares"
+    },
+    "origins": [
+      {
+        "exam": "uern",
+        "year": 2026,
+        "question": 5,
+        "url": "https://459843bd-c25f-4175-9f58-1abb402e4fe9.filesusr.com/ugd/0f6083_b339788d2a5b499490958daabf58b5a4.pdf#page=2"
+      }
+    ]
+  }
+]
