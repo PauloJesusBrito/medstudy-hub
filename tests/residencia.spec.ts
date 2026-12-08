@@ -473,3 +473,34 @@ test('Unimed 2027 mostra cinco blocos completos, sem habilitar correção pré-r
  await expect(page.getByRole('link',{name:'Abrir cadernos e corrigir minhas respostas'})).toHaveCount(0);
  await expect(page.getByRole('link',{name:'SMS João Pessoa — Residência Médica Municipal',exact:true})).toBeVisible();
 });
+
+test('feedback de Residência distingue as quatro alternativas na prática, sem vazar a resposta antes',async({page,request})=>{
+ await page.setViewportSize({width:390,height:844});
+ await page.goto('/residencia/treino');
+ await page.getByRole('button',{name:'Iniciar bloco'}).click();
+ const choices=page.getByRole('radio');
+ const id=await choices.first().getAttribute('name');
+ const resp=await request.post('/api/residencia/treino',{data:{ids:[id],choices:[null]}});
+ expect(resp.ok()).toBeTruthy();
+ const answer=(await resp.json()).grades[0].answer as number;
+ const wrong=(answer+1)%4;
+ await expect(page.locator('.answers label[data-verdict]')).toHaveCount(0);
+ await expect(page.getByRole('heading',{name:'Análise das alternativas'})).toHaveCount(0);
+ await choices.nth(wrong).check();
+ await page.getByRole('button',{name:'Conferir resposta'}).click();
+ await expect(page.getByRole('heading',{name:'Resposta incorreta'})).toBeVisible();
+ await expect(page.locator('.answers label[data-verdict="correct"]')).toHaveCount(1);
+ await expect(page.locator('.answers label[data-verdict="incorrect"]')).toHaveCount(3);
+ await expect(page.locator('.answers label').nth(answer)).toHaveAttribute('data-verdict','correct');
+ await expect(page.locator('.answers label').nth(wrong)).toContainText('Sua resposta');
+ const review=page.getByRole('list',{name:'Justificativas por alternativa'});
+ await expect(review.getByRole('listitem')).toHaveCount(4);
+ await expect(review.locator('[data-verdict="correct"]').first()).toBeVisible();
+ const rowBg=async (selector:string)=>review.locator(selector).first().evaluate(e=>getComputedStyle(e).backgroundColor);
+ expect(await rowBg('li[data-verdict="correct"]')).not.toEqual(await rowBg('li[data-verdict="incorrect"]'));
+ await expect(review.getByRole('listitem').nth(wrong)).toContainText('Sua resposta');
+ await page.getByRole('checkbox',{name:'Marcar para revisar como dúvida'}).check();
+ await page.getByRole('button',{name:'Concluir bloco'}).click();
+ await page.getByText(/Questão 1 · Incorreta/).click();
+ await expect(page.getByRole('list',{name:'Justificativas por alternativa'}).getByRole('listitem')).toHaveCount(4);
+});

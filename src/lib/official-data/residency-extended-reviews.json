@@ -1,0 +1,74 @@
+{
+  "res-amp-apendicite-rm-gestante": {
+    "checkedOn": "2026-12-08",
+    "explanations": [
+      "O ultrassom não visualizou o apêndice: isso deixa a dúvida em aberto, não afasta apendicite. A ressonância de abdome e pelve sem contraste permite procurar inflamação apendicular e causas alternativas da dor sem expor a gestante à radiação ionizante.",
+      "O erro está em tornar o gadolínio obrigatório. Para a investigação de apendicite nesse cenário, a ressonância sem contraste intravenoso é a opção apropriada; não é preciso adiar a imagem para administrar contraste.",
+      "A radiografia simples não avalia de forma confiável o apêndice ou a inflamação em torno dele. Mesmo que esteja normal, a suspeita do caso permanece e o exame não substitui a avaliação por ultrassom ou ressonância.",
+      "A tomografia não é proibida na gestação: pode ter papel se a ressonância for indisponível ou não resolver a dúvida e o risco de atraso for maior. Aqui, porém, a paciente está estável e a ressonância apropriada está disponível de imediato, então a tomografia não é a primeira escolha."
+    ]
+  },
+  "res-enamed-2025-endometriose-fertilidade": {
+    "checkedOn": "2026-12-08",
+    "explanations": [
+      "O objetivo da paciente é engravidar, não controlar a dor, que já está controlada. A diretriz da ESHRE não recomenda suprimir a função ovariana para aumentar a fertilidade. Após 15 meses de tentativas, faz sentido investigar também outros fatores, em vez de presumir que toda a dificuldade decorra da endometriose.",
+      "O contraceptivo combinado contínuo pode ajudar no controle da dor, mas essa indicação não se transfere para quem quer engravidar agora. Ao suprimir a ovulação durante o uso, ele adia as tentativas e não tem benefício demonstrado para aumentar a concepção espontânea nesse cenário.",
+      "O análogo de GnRH também suprime a função ovariana. Seu possível uso para sintomas ou em outros contextos não justifica prescrevê-lo de rotina para aumentar a chance de gravidez natural em uma paciente que já está tentando engravidar.",
+      "Esperar um ano sob supressão acrescentaria tempo sem benefício demonstrado para a fertilidade espontânea e atrasaria a avaliação de outros fatores. A decisão sobre opções reprodutivas deve partir dessa avaliação, não de uma exigência de supressão prévia."
+    ]
+  },
+  "res-enamed-2025-esporotricose-criterio-cura": {
+    "checkedOn": "2026-12-08",
+    "explanations": [
+      "O nódulo diminuir indica resposta ao tratamento, mas a área ulcerada ainda ativa mostra que a resolução clínica não está completa. Por isso, a primeira melhora não é o marco usado para decidir quando interromper o antifúngico.",
+      "Uma duração média serve como referência, não como data fixa. Quando a lesão ainda está ativa, a decisão deve levar em conta sua evolução, a cicatrização e a reavaliação clínica, em vez de apenas o número de dias de tratamento.",
+      "A ulceração residual pode fazer parte da própria esporotricose e, isoladamente, não estabelece infecção bacteriana. Suspender o antifúngico ou trocar automaticamente por antibiótico não trata a causa confirmada; suspeita de sobreinfecção exige avaliação própria.",
+      "O critério neste caso é clínico: acompanhar a regressão das lesões e verificar cicatrização completa. A nota do Ministério da Saúde orienta manter o antifúngico por até um mês após a cicatrização completa; o prazo não começa quando o nódulo apenas diminui."
+    ]
+  },
+  "res-enamed-2025-mra-hipercalemia": {
+    "checkedOn": "2026-12-08",
+    "explanations": [
+      "A filtração acima de 30 cumpre apenas um dos requisitos de início. A recomendação também exige potássio abaixo de 5,0 mEq/L, e o valor de 5,4 foi confirmado em duas amostras sem hemólise. Considerar só a função renal ignora o risco imediato.",
+      "Com fração de ejeção reduzida, o paciente pode se beneficiar dessa classe quando estiver elegível. Neste momento, o potássio confirmado excede o limite para início; a decisão é investigar fatores que elevaram o potássio, reavaliá-lo e reconsiderar a introdução com acompanhamento laboratorial.",
+      "A eplerenona e a espironolactona pertencem à mesma classe e ambas podem elevar o potássio. Trocar uma pela outra não elimina esse risco, nem dispensa monitorar potássio e função renal após o início.",
+      "Não há falta de potássio a corrigir: o valor já está elevado. Acrescentar suplemento enquanto se inicia um medicamento que pode elevar ainda mais o potássio aumenta o risco que motivou o adiamento."
+    ]
+  },
+  "res-enamed-2025-sinovite-seronegativa": {
+    "checkedOn": "2026-12-08",
+    "explanations": [
+      "O fator reumatoide e o anti-CCP auxiliam na investigação, mas resultados negativos não excluem artrite inflamatória. Aqui há sinovite persistente em várias pequenas articulações; esse achado clínico pesa mais para decidir o encaminhamento do que a ausência de anticorpos.",
+      "Repetir exames pode fazer parte da investigação, mas sua eventual positividade não é condição para encaminhar. Aguardar meses posterga a avaliação de uma sinovite já demonstrada, e a diretriz orienta que os exames na atenção primária não atrasem a referência.",
+      "Pequenas articulações das mãos e dos pés afetadas e envolvimento de várias articulações são motivos para encaminhamento prioritário. A proteína C reativa normal e a sorologia negativa não anulam esses sinais. O encaminhamento busca esclarecer a causa, não presumir um diagnóstico definitivo.",
+      "A radiografia pode documentar lesões, mas as erosões podem aparecer depois do início dos sintomas. Exigi-las como condição para encaminhar confunde um sinal de dano estrutural com a necessidade de investigar precocemente a inflamação já presente."
+    ]
+  },
+  "res-enamed-2026-delirium-prevencao-multicomponente": {
+    "checkedOn": "2026-12-08",
+    "explanations": [
+      "A queixa de sono ruim não é indicação para sedação noturna de rotina. Numa paciente idosa com fratura de quadril, a prevenção do delirium inclui proteger o sono com medidas ambientais e rever medicamentos que possam prejudicar a atenção ou a vigilância.",
+      "Contenção preventiva não corrige fatores como desorientação, perda auditiva, desconforto ou perturbação do sono. Ela também contraria a meta de mobilização segura. A conduta que responde aos riscos do caso é adaptar o ambiente e oferecer apoio, não imobilizar por antecipação.",
+      "Idade avançada e fratura de quadril já colocam a paciente em risco, mesmo que esteja orientada. Esperar confusão transforma uma oportunidade de prevenção em identificação de um quadro já instalado; a avaliação e o plano devem começar na admissão.",
+      "A combinação trata fatores diferentes: orientação diminui a desorganização no ambiente novo, aparelho auditivo melhora a comunicação, e proteger o sono, hidratar e mobilizar quando seguro reduz outros riscos. O benefício esperado vem do conjunto adaptado à paciente, não de uma ação isolada."
+    ]
+  },
+  "res-hcfmrp-ferro-intolerancia": {
+    "checkedOn": "2026-12-08",
+    "explanations": [
+      "A paciente já tem anemia ferropriva confirmada e o vômito impede que ela complete a reposição. Adiar até o puerpério deixa a anemia sem tratamento antes do parto; neste caso, deve-se reavaliar a estratégia e considerar outra via.",
+      "Ferro e ácido fólico não são intercambiáveis. O ácido fólico é indicado para outras finalidades e deficiências, mas, usado sozinho, não repõe o ferro necessário para a produção de hemoglobina nessa paciente.",
+      "O ferro oral costuma ser a primeira opção. A intolerância que impede seu uso é uma indicação reconhecida para considerar ferro parenteral após o primeiro trimestre; com 29 semanas, a gestação já passou dessa restrição. O caso pede reavaliação, não transfusão automática.",
+      "A transfusão é reservada para situações como anemia grave com repercussão clínica, sangramento agudo importante ou risco de sangramento, conforme a avaliação. Ser estável e não tolerar o ferro oral, por si só, não constitui essa indicação."
+    ]
+  },
+  "res-uepa-oncologia-paliacao-precoce": {
+    "checkedOn": "2026-12-08",
+    "explanations": [
+      "Cuidados paliativos e tratamento antineoplásico têm objetivos diferentes e podem ocorrer ao mesmo tempo. A equipe paliativa ajuda a manejar sintomas e necessidades da paciente sem exigir que ela abandone o tratamento do câncer.",
+      "O encaminhamento não depende de estimar que restam poucos dias de vida. O câncer avançado e os sintomas difíceis de controlar já justificam considerar acompanhamento precoce; esperar pelo fim de vida adia o alívio de problemas que existem agora.",
+      "A diretriz da ASCO recomenda integrar cuidados paliativos especializados cedo no câncer avançado, paralelamente ao tratamento ativo. No enunciado, o controle insuficiente de sintomas reforça a indicação, não a adia até que se esgotem as opções oncológicas.",
+      "A internação não é pré-requisito. O acompanhamento especializado pode ocorrer em ambulatório ou no hospital, conforme as necessidades e os recursos disponíveis; exigir internação limitaria o acesso justamente quando a paciente vai iniciar tratamento."
+    ]
+  }
+}

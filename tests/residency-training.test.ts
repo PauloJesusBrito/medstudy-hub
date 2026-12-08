@@ -51,3 +51,18 @@ test('o lote SES-GO preserva o treino histórico e identifica as questões de 20
  expect(qs.filter(q=>q.origins.some(o=>o.exam==='ses-go'&&o.year===2027))).toHaveLength(2);
  expect([...new Set(qs.flatMap(q=>q.origins.filter(o=>o.exam==='ses-go').map(o=>o.year)))].sort()).toEqual([2022,2023,2024,2025,2026,2027]);
 });
+
+test('todos os itens justificam cada alternativa; revisões ampliadas ficam restritas à correção',async()=>{
+ const {countExtendedResidencyReviews}=await import('../src/lib/residency-training-content');
+ const qs=publicResidencyTraining();
+ const grades=gradeResidencyTraining(qs.map(q=>q.id),qs.map(()=>null))!;
+ expect(grades.every(g=>g.explanations.length===4&&g.explanations.every(reason=>reason.trim().length>0))).toBe(true);
+ const expanded=grades.filter(g=>g.reviewedOn);
+ expect(expanded).toHaveLength(countExtendedResidencyReviews());
+ expect(expanded.length).toBeGreaterThanOrEqual(8);
+ expect(expanded.every(g=>g.explanations.every(s=>s.split(/\s+/).length>=25))).toBe(true);
+ for(const q of qs)expect(q).not.toHaveProperty('reviewedOn');
+ const sample=expanded.find(g=>g.id==='res-enamed-2025-mra-hipercalemia')!;
+ expect(sample.answer).toBe(1);
+ expect(sample.explanations[1]).toContain('o potássio confirmado excede');
+});

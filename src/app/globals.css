@@ -153,6 +153,17 @@ th { background: var(--light-green); }
 .option-verdict { font-size: .9rem; font-weight: 650; }
 .option-verdict[data-verdict="correct"] { color: var(--answer-green); }
 .option-verdict[data-verdict="incorrect"] { color: var(--answer-red); }
+/* Match the main question bank without changing its existing styles. */
+.residency-feedback { background: var(--surface); border: 1px solid var(--line); }
+.residency-feedback:focus { outline: 2px solid var(--ink); outline-offset: 2px; }
+.residency-feedback h4 { margin: .8rem 0 .35rem; }
+.feedback .residency-option-review { list-style: none; padding: 0; }
+.residency-option-review li { border: 1px solid; border-inline-start-width: 4px; border-radius: .4rem; padding: .65rem .8rem; }
+.residency-option-review li[data-verdict="correct"] { background: var(--answer-green-bg); border-color: var(--answer-green); }
+.residency-option-review li[data-verdict="incorrect"] { background: var(--answer-red-bg); border-color: var(--answer-red); }
+.residency-option-review li > p:last-child { margin: 0; }
+.residency-verdict { display: flex; flex-wrap: wrap; align-items: center; gap: .2rem .5rem; }
+.residency-your-answer { font-size: .83rem; color: var(--ink); padding: 0 .35rem; border: 1px solid currentColor; border-radius: .25rem; }
 .form-error { color: #842a22; margin-top: .6rem; font-weight: 650; }
 .science-list { margin-top: 1.5rem; }
 .site-footer { border-top: 1px solid var(--line); }
