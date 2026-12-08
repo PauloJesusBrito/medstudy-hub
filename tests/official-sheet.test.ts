@@ -397,15 +397,15 @@ test('SES-RJ separa a matriz Fundatec do caderno histórico CEPUERJ',()=>{
   expect(sample.groups.flatMap(([,n])=>n).sort((a,b)=>a-b)).toEqual(Array.from({length:12},(_,i)=>13+i));
 });
 
-test('SURCE mantém três provas regulares separadas da suplementar de 2024.2',()=>{
+test('SURCE mantém cinco provas regulares separadas da suplementar de 2024.2',()=>{
  const u=publicOfficialSheets('resmed-ce-regular');
- expect(u.map(s=>[s.edition,s.questions,s.minutes,s.alternatives])).toEqual([['2024',100,240,4],['2023',100,240,4],['2022',100,240,4]]);
- expect(u.map(s=>findOfficialSheet(s.id)!.answers.flatMap((a,i)=>a===null?[i+1]:[]))).toEqual([[33,36],[10,26,36,52,56,57,72,73,86],[1,14,17,25,34,37,50,53]]);
+ expect(u.map(s=>[s.edition,s.questions,s.minutes,s.alternatives])).toEqual([['2024',100,240,4],['2023',100,240,4],['2022',100,240,4],['2021',100,240,4],['2020',100,240,4]]);
+ expect(u.map(s=>findOfficialSheet(s.id)!.answers.flatMap((a,i)=>a===null?[i+1]:[]))).toEqual([[33,36],[10,26,36,52,56,57,72,73,86],[1,14,17,25,34,37,50,53],[1,13,26,29,82],[19,39]]);
  expect(publicOfficialSheets('resmed-ce').map(s=>s.questions)).toEqual([20]);
  const c=compareResmedCeRegularSurgery();
- expect(c.years).toEqual([2022,2023,2024]);
- expect(c.total).toBe(60);
- expect(c.topics[0]).toEqual(['Cuidados perioperatórios, nutrição e complicações',15]);
+ expect(c.years).toEqual([2020,2021,2022,2023,2024]);
+ expect(c.total).toBe(100);
+ expect(c.topics[0]).toEqual(['Cuidados perioperatórios, nutrição e complicações',26]);
  for(const s of residencySamples.filter(s=>s.exam==='resmed-ce-regular'))
   expect(s.groups.flatMap(([,ids])=>ids).sort((a,b)=>a-b)).toEqual(Array.from({length:20},(_,i)=>i+1));
 });
