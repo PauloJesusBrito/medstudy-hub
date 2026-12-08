@@ -122,7 +122,11 @@ test('Goiás separa duas seleções e retificações de acesso direto',()=>{
  expect(examsFor('GO','','').map(e=>e.id)).toEqual(['psu-go','ses-go','prmmt']);
  expect(compareSesGoOpening()).toMatchObject({total:50,years:[2023,2024,2025,2026,2027]});
  expect(compareSesGoOpening().topics[0]).toEqual(['Cirurgia digestiva, hepatobiliar e parede abdominal',18]);
- expect(residencySamples.find(s=>s.exam==='ses-go'&&s.year===2027)?.groups.flatMap(([,items])=>items).sort((a,b)=>a-b)).toEqual([1,2,3,4,5,6,7,8,9,10]);
+ const sesGo2027=residencySamples.filter(s=>s.exam==='ses-go'&&s.year===2027);
+ expect(sesGo2027).toHaveLength(7);
+ expect(sesGo2027.flatMap(s=>s.groups.flatMap(([,items])=>items)).sort((a,b)=>a-b)).toEqual(Array.from({length:100},(_,i)=>i+1));
+ const variants=residencyArchive.filter(r=>r.exam==='ses-go'&&r.year===2027&&r.kind==='prova');
+ expect(variants.map(v=>v.link.match(/Tipo_([ABC])\.pdf$/)?.[1])).toEqual(['A','B','C']);
 });
 
 test('SES-DF separa seleção regular e vagas remanescentes de 2024',()=>{

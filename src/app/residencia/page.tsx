@@ -24,6 +24,7 @@ export default async function ResidencyPage({searchParams}:{searchParams:Params}
   const archives = residencyArchive.filter(r=>filtered.some(e=>e.id===r.exam) && (!selected||selected.id===r.exam) && editionMatchesState(r.exam,uf,String(r.year)) && (!year||String(r.year)===year));
   const trainingBoards=new Set(publicResidencyTraining().flatMap(q=>q.origins.map(o=>o.exam)));
   const sesgoComparison = selected?.id==='ses-go' && !year ? compareSesGoOpening() : null;
+  const sesGoFull = selected?.id==='ses-go' && (!year || year==='2027') ? residencySamples.filter(a=>a.exam==='ses-go'&&a.year===2027) : [];
   const susspComparison = selected?.id==='sus-sp' && !year ? compareSusSpClinical() : null;
   const suspeComparison = selected?.id==='sus-pe' && !year ? compareSusPeClinical() : null;
   const uepaComparison = selected?.id==='uepa' && !year ? compareUepaOpening() : null;
@@ -220,6 +221,11 @@ export default async function ResidencyPage({searchParams}:{searchParams:Params}
         <h3>Temas nas primeiras questões da UEPA</h3>
         <p>{uepaComparison.total} questões classificadas: as 20 primeiras de cada prova Grupo A, de 2022 a 2026. Inclui temas de questões anuladas que apareceram nos cadernos; o recorte não representa as provas inteiras.</p>
         <ul className="area-grid">{uepaComparison.topics.map(([name,count])=><li key={name} className="area-card"><strong>{name}: {count}/{uepaComparison.total}</strong><progress aria-label={name} value={count} max={uepaComparison.total}/></li>)}</ul>
+      </section>}
+      {sesGoFull.length > 0 && <section className="area-section">
+        <h3>SES-GO · Ingresso 2027 · prova de acesso direto</h3>
+        <p>{new Set(sesGoFull.flatMap(a=>a.groups.flatMap(([,numbers])=>numbers))).size}/100 questões classificadas no Tipo A. Os sete blocos abaixo organizam os temas para estudo; não são uma divisão oficial da banca.</p>
+        <p>Tipos B e C estão disponíveis para consulta, sem somar novas questões. A folha de 2027 só será liberada depois da conferência do gabarito definitivo.</p>
       </section>}
       {sesgoComparison && <section className="area-section">
         <h3>Temas observados na abertura das provas SES-GO</h3>

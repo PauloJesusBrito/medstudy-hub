@@ -326,6 +326,11 @@ test('SES-GO 2027 vincula os hospitais à mesma seleção e mantém a chave prel
  await expect(page.getByRole('heading',{name:'Modelo: SES-GO — Residência Médica'})).toBeVisible();
  await expect(page.getByText('Uruaçu · Hospital Estadual do Centro-Norte Goiano (HCN)',{exact:true})).toBeVisible();
  await expect(page.getByText('Gabaritos preliminares, apenas consulta.',{exact:false})).toBeVisible();
+ await expect(page.getByRole('heading',{name:'SES-GO · Ingresso 2027 · prova de acesso direto'})).toBeVisible();
+ await expect(page.getByText(/100\/100 questões classificadas no Tipo A/)).toBeVisible();
+ for(const version of ['A','B','C']) {
+  await expect(page.locator(`a[href$="/Areas_Basicas_e_Especialidades_de_Acesso_Direto_R1_-_Tipo_${version}.pdf"]`).first()).toBeVisible();
+ }
  await page.getByRole('link',{name:'Abrir cadernos e corrigir minhas respostas'}).click();
  await expect(page).toHaveURL(/\/residencia\/oficial\?banca=ses-go$/);
  await expect(page.getByRole('link',{name:/SES-GO.*2027/})).toHaveCount(0);

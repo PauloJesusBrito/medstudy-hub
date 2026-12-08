@@ -1,5 +1,5 @@
 import unitinsComplete from './official-data/unitins-2026-caderno-completo.json';
-import sesGo2027 from './official-data/sesgo-2027-abertura.json';
+import sesGo2027 from './official-data/sesgo-2027-tipo-a-completo.json';
 import fmusp2027OtherAreas from './official-data/fmusp-2027-ad1-quatro-blocos.json';
 import fmuspSurgery from './official-data/fmusp-2022-2026-cirurgia.json';
 import hcfmrpSamples from './official-data/hcfmrp-2026-2027-amostras-iniciais.json';
@@ -49,7 +49,7 @@ export const historicalNotes:Record<string,string> = {
  uern:'São cinco questões de abertura de cada caderno confirmado, todas de Clínica Médica. Não representam a prova inteira e 2021 é uma edição histórica.',
  lmecc:'O recorte é das cinco primeiras questões da prova da Liga. O caderno e o recorte não integram a seleção da UERN.',
  palmas:'Em 2026, a ESP aplicou 100 questões, contra 60 em 2023 e 2025. As análises de 2023 e 2025 são recortes de abertura. Use o edital vigente para planejar a próxima prova.',
- 'ses-go':'O recorte compara a abertura de cinco cadernos regulares, não a distribuição das disciplinas nas provas completas. A edição 2022 fica como histórica e o PSU-GO da AGRM é outra seleção.',
+ 'ses-go':'A frequência histórica compara somente as dez questões de abertura de cinco cadernos. A classificação completa do Tipo A de 2027 é mostrada à parte. A edição 2022 fica como histórica; o PSU-GO da AGRM é outra seleção.',
  'sus-sp':'As quatro provas Quadrix (2022–2025) têm o bloco completo de Clínica Médica classificado. Vunesp (2026) aparece separadamente, com cinco itens; não somamos as duas bancas.',
  'sus-pe':'O gabarito oficial identifica em todas as cinco edições as cinco grandes áreas, com 20 questões por bloco. Classificamos os 100 itens de Clínica Médica ao longo das cinco edições, não as 500 questões totais.',
  uepa:'As cinco edições analisadas são do Grupo A de acesso direto, não dos grupos de pré-requisito ou dos certames suplementares. As questões anuladas podem contar como tema que apareceu, mas não afetam a nota da folha.',
@@ -69,17 +69,19 @@ export function compareSesRjSurgery() { return compareSamples('ses-rj',s=>s.year
 export function compareUerjSurgery() { return compareSamples('uerj'); }
 export function compareUnescEsSurgery() { return compareSamples('unesc-es'); }
 export function compareAmpSurgery() { return compareSamples('amp'); }
-export function compareSesGoOpening() { return compareSamples('ses-go',s=>s.year>=2023); }
+export function compareSesGoOpening() { return compareSamples('ses-go',s=>s.year>=2023,10); }
 export function compareSusSpClinical() { return compareSamples('sus-sp', s=>s.year<=2025); }
 export function compareSusPeClinical() { return compareSamples('sus-pe'); }
 export function compareUepaOpening() { return compareSamples('uepa'); }
-function compareSamples(exam:string,filter:(s:Sample)=>boolean=()=>true) {
- const samples=residencySamples.filter(s=>s.exam===exam && filter(s));
+function compareSamples(exam:string,filter:(s:Sample)=>boolean=()=>true,maxPosition=Infinity) {
+ const samples=residencySamples.filter(s=>s.exam===exam && filter(s) && s.groups.some(([,numbers])=>numbers.some(n=>n<=maxPosition)));
  const counts=new Map<string,number>();
  let total=0;
  for(const sample of samples) for(const [topic,numbers] of sample.groups) {
-  counts.set(topic,(counts.get(topic)??0)+numbers.length);
-  total+=numbers.length;
+  const n=numbers.filter(pos=>pos<=maxPosition).length;
+  if(!n)continue;
+  counts.set(topic,(counts.get(topic)??0)+n);
+  total+=n;
  }
  return {total,years:samples.map(s=>s.year).sort(),topics:[...counts].sort((a,b)=>b[1]-a[1])};
 }
