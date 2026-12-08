@@ -1,0 +1,68 @@
+[
+  {
+    "id": "res-unesc-es-2025-ceap-fisiopatologia",
+    "area": "Cirurgia",
+    "theme": "CEAP: registro da fisiopatologia venosa",
+    "stem": "Um ambulatório pretende comparar exames pré e pós-tratamento. O formulário já registra a presença de edema e o segmento acometido. Para distinguir refluxo isolado de refluxo associado a obstrução na classificação CEAP, qual componente precisa ser preenchido?",
+    "options": [
+      "Clínico (C).",
+      "Etiológico (E).",
+      "Anatômico (A).",
+      "Fisiopatológico (P)."
+    ],
+    "answer": 3,
+    "explanations": [
+      "Registra manifestações clínicas, como edema. Não separa os mecanismos hemodinâmicos descritos.",
+      "Descreve a etiologia, que não equivale a dizer se há refluxo, obstrução ou ambos.",
+      "Identifica o sistema ou segmento venoso acometido. Não codifica o mecanismo.",
+      "Registra refluxo, obstrução ou a combinação dos dois, entre as categorias do componente fisiopatológico."
+    ],
+    "evidence": {
+      "title": "Lurie et al. · atualização oficial CEAP de 2020",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32113854/",
+      "year": 2020,
+      "section": "Quadro de classificação fisiopatológica; definições Pr, Po e Pr,o"
+    },
+    "origins": [
+      {
+        "exam": "unesc-es",
+        "year": 2025,
+        "question": 48,
+        "url": "https://unesc.br/downloads/provasanteriores/G_RESMED2025_1_P_ADF.pdf#page=20"
+      }
+    ]
+  },
+  {
+    "id": "res-unesc-es-2025-colecistectomia-anatomia-indefinida",
+    "area": "Cirurgia",
+    "theme": "Estratégia de segurança quando a anatomia biliar não é definida",
+    "stem": "Numa discussão de morbimortalidade, a equipe revisa uma operação em que a visão crítica de segurança não pôde ser obtida e métodos auxiliares também não esclareceram a anatomia biliar. Entre as opções abaixo, qual a diretriz multissocietária orienta considerar em vez de insistir na colecistectomia total por abordagem do fundo?",
+    "options": [
+      "Colecistectomia subtotal.",
+      "Clampeamento do primeiro ducto que pareça unir-se ao infundíbulo.",
+      "Colecistectomia total obrigatória pela via aberta, ainda que a anatomia permaneça incerta.",
+      "Prosseguir com a técnica infundibular por ela demonstrar, sozinha, todas as estruturas."
+    ],
+    "answer": 0,
+    "explanations": [
+      "Quando a anatomia segue indefinida, a diretriz sugere considerar a subtotal em vez da total por abordagem do fundo. É orientação de especialistas, sem comparação direta robusta.",
+      "A aparência isolada não confirma a identidade do ducto e a conduta pode provocar lesão biliar.",
+      "A mudança da via não torna a anatomia conhecida e não obriga a completar uma ressecção total.",
+      "A aparência do infundíbulo pode induzir erro quando a inflamação distorce as relações anatômicas."
+    ],
+    "evidence": {
+      "title": "SAGES · Safe Cholecystectomy Multi-Society Practice Guideline",
+      "url": "https://www.sages.org/publications/guidelines/safe-cholecystectomy-multi-society-practice-guideline/",
+      "year": 2020,
+      "section": "Pergunta 2: quando não se obtém a visão crítica e a anatomia não pode ser definida"
+    },
+    "origins": [
+      {
+        "exam": "unesc-es",
+        "year": 2025,
+        "question": 49,
+        "url": "https://unesc.br/downloads/provasanteriores/G_RESMED2025_1_P_ADF.pdf#page=20"
+      }
+    ]
+  }
+]

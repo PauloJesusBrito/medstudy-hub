@@ -413,3 +413,14 @@ test('Rio Grande do Norte separa UERN, Liga Mossoroense e edições de consulta'
  await expect(page.getByText('Gabarito definitivo para consulta.',{exact:false})).toBeVisible();
  await expect(page.getByRole('link',{name:'Abrir cadernos e corrigir minhas respostas'})).toHaveCount(0);
 });
+
+test('Espírito Santo mostra cadernos com gabarito e consulta sem folha indevida',async({page})=>{
+ await page.goto('/residencia?uf=ES&selecao=unesc-es');
+ await expect(page.getByRole('heading',{name:'UNESC: Cirurgia Geral nos cinco cadernos de 2022 a 2026'})).toBeVisible();
+ await expect(page.getByText('Abdome agudo e cirurgia digestiva: 13/50',{exact:true})).toBeVisible();
+ await expect(page.getByRole('link',{name:'Ver instituições do Espírito Santo no ENARE'})).toHaveAttribute('href','/residencia/instituicoes?uf=ES');
+ await expect(page.getByRole('link',{name:'Abrir cadernos e corrigir minhas respostas'})).toHaveCount(0);
+ await page.goto('/residencia?uf=ES&ano=2027&selecao=emescam');
+ await expect(page.getByText('Gabarito pós-recursos de acesso direto, publicado em 25/11/2026.',{exact:false})).toBeVisible();
+ await expect(page.getByRole('link',{name:'Abrir cadernos e corrigir minhas respostas'})).toHaveCount(0);
+});

@@ -7,6 +7,7 @@ import uespiArchive from './official-data/uespi-documentos.json';
 import sesPbArchive from './official-data/ses-pb-documentos.json';
 import abaemArchive from './official-data/abaem-ba-documentos.json';
 import rnArchive from './official-data/rn-uern-lmecc-documentos.json';
+import esArchive from './official-data/es-unesc-emescam-documentos.json';
 type ArchiveRow = {exam:string;year:number;edition:string;notes:string;link:string;kind:'prova'|'edital'|'gabarito'|'acervo'|'anexo'|'retificacao'};
 const enareRoot='https://www.gov.br/hubrasil/pt-br/ensino-e-pesquisa/exame-nacional-de-residencia-enare/edicoes-anteriores';
 const enamed='https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enamed/provas-e-gabaritos';
@@ -39,6 +40,7 @@ export const residencyArchive: readonly ArchiveRow[] = [
   ...(uespiArchive as ArchiveRow[]),
   ...(palmasArchive as ArchiveRow[]),
   ...(rnArchive as ArchiveRow[]),
+  ...(esArchive as ArchiveRow[]),
   ...unicampOpen.flatMap((session):ArchiveRow[]=>[
    {exam:'unicamp',year:session.year,edition:session.year+' · '+session.turn,kind:'prova',link:session.paper,notes:session.format+' · '+session.questions+' questões · 4h no edital/caderno.'},
    {exam:'unicamp',year:session.year,edition:session.year+' · '+session.turn,kind:'gabarito',link:session.key,notes:'Respostas esperadas (autocorreção). '+session.note},

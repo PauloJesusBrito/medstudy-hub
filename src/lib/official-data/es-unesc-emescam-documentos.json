@@ -1,0 +1,82 @@
+[
+  {
+    "exam": "unesc-es",
+    "year": 2022,
+    "edition": "Ingresso 2022/1",
+    "kind": "gabarito",
+    "link": "https://unesc.br/downloads/provasanteriores/G_RESMED2022_1_P_ADF.pdf",
+    "notes": "Caderno de 50 questões de acesso direto com gabarito final destacado no próprio PDF. Somente consulta."
+  },
+  {
+    "exam": "unesc-es",
+    "year": 2023,
+    "edition": "Ingresso 2023/1",
+    "kind": "gabarito",
+    "link": "https://unesc.br/downloads/provasanteriores/G_RESMED2023_1_P_ADF.pdf",
+    "notes": "Caderno de 50 questões de acesso direto com gabarito final destacado no próprio PDF. Somente consulta."
+  },
+  {
+    "exam": "unesc-es",
+    "year": 2024,
+    "edition": "Ingresso 2024/1",
+    "kind": "gabarito",
+    "link": "https://unesc.br/downloads/provasanteriores/G_RESMED2024_1_P_ADF.pdf",
+    "notes": "Caderno de 50 questões de acesso direto com gabarito final destacado no próprio PDF. Somente consulta."
+  },
+  {
+    "exam": "unesc-es",
+    "year": 2025,
+    "edition": "Ingresso 2025/1",
+    "kind": "gabarito",
+    "link": "https://unesc.br/downloads/provasanteriores/G_RESMED2025_1_P_ADF.pdf",
+    "notes": "Caderno de 50 questões de acesso direto com gabarito final destacado no próprio PDF. Somente consulta."
+  },
+  {
+    "exam": "unesc-es",
+    "year": 2026,
+    "edition": "Ingresso 2026/1",
+    "kind": "gabarito",
+    "link": "https://unesc.br/downloads/provasanteriores/G_RESMED2026_1_P_ADF.pdf",
+    "notes": "Caderno de 50 questões de acesso direto com gabarito final destacado no próprio PDF. Somente consulta."
+  },
+  {
+    "exam": "emescam",
+    "year": 2027,
+    "edition": "Ingresso 2027",
+    "kind": "edital",
+    "link": "https://emescam.br/wp-content/uploads/2026/10/EDITAL-01-2027-ACESSO-DIRETO.pdf",
+    "notes": "Edital de acesso direto do Hospital Santa Casa de Misericórdia de Vitória. A regra 9.2 informa que o caderno não é entregue ao candidato."
+  },
+  {
+    "exam": "emescam",
+    "year": 2027,
+    "edition": "Ingresso 2027",
+    "kind": "retificacao",
+    "link": "https://emescam.br/wp-content/uploads/2026/10/ERRATA-EDITAL-01.2027-ACESSO-DIRETO-2027-2.pdf",
+    "notes": "Retificação do acesso direto, com alterações no cronograma e regras para Ortopedia por unidade. Não equivale a outro caderno."
+  },
+  {
+    "exam": "emescam",
+    "year": 2027,
+    "edition": "Ingresso 2027",
+    "kind": "gabarito",
+    "link": "https://emescam.br/wp-content/uploads/2026/11/Gabarito-Oficial-RM2027-POS-RECURSOS-ACESSO-DIRETO-TODAS-AS-ESPECIALIDADE.pdf",
+    "notes": "Gabarito pós-recursos de acesso direto, publicado em 25/11/2026. Consulta: sem caderno oficial confirmado."
+  },
+  {
+    "exam": "emescam",
+    "year": 2026,
+    "edition": "Ingresso 2026",
+    "kind": "edital",
+    "link": "https://emescam.br/wp-content/uploads/2025/10/EDITAL-01-2026-ACESSO-DIRETO.pdf",
+    "notes": "Edital de acesso direto. O candidato não podia sair com o caderno; sem par público oficial confirmado."
+  },
+  {
+    "exam": "emescam",
+    "year": 2024,
+    "edition": "Ingresso 2024",
+    "kind": "retificacao",
+    "link": "https://emescam.br/wp-content/uploads/2023/12/ERRATA-PERIODO-DE-INSCRICOES-ACESSO-DIRETO-2024.pdf",
+    "notes": "Errata do edital 01/2023 para ingresso em 2024. Sem caderno e gabarito correspondente confirmados."
+  }
+]

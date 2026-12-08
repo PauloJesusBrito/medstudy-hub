@@ -1,6 +1,6 @@
 import { sesPb2024Cirurgia, sesPb2024CirurgiaAnnex, abaem20261CirurgiaAnnex, abaem20261Cirurgia, resmedCe20242Annex, resmedCe20242Participant, amrigsAnnex, amrigsParticipants, ampCoremes, ampParticipants, susSp2024Annex, susSp2024Participants, sesGo2022Annex, sesGo2022Participants, sesGo2027Annex, sesGo2027Participants } from '@/lib/residency-participants';
 import unicampOpen from '@/lib/official-data/unicamp-2022-2027-respostas-abertas.json';
-import { compareSesPbSurgery, compareFmuspSurgery, compareUnicampShortOpening, compareHcpaOpening, compareHmtjSurgery, compareAmpSurgery, compareSesGoOpening, compareSusSpClinical, compareSusPeClinical, compareUepaOpening, residencySamples, historicalNotes } from '@/lib/residency-analysis';
+import { compareUnescEsSurgery, compareSesPbSurgery, compareFmuspSurgery, compareUnicampShortOpening, compareHcpaOpening, compareHmtjSurgery, compareAmpSurgery, compareSesGoOpening, compareSusSpClinical, compareSusPeClinical, compareUepaOpening, residencySamples, historicalNotes } from '@/lib/residency-analysis';
 import { residencyArchive, archiveLabels } from '@/lib/residency-archive';
 import { normalize } from '@/lib/areas';
 import { exams, examsFor, regions, specialties } from '@/lib/residency';
@@ -29,6 +29,7 @@ export default async function ResidencyPage({searchParams}:{searchParams:Params}
   const hcpaComparison = selected?.id==='hcpa' && !year ? compareHcpaOpening() : null;
   const hmtjComparison = selected?.id==='hmtj' && !year ? compareHmtjSurgery() : null;
   const fmuspComparison = selected?.id==='fmusp' && !year ? compareFmuspSurgery() : null;
+  const unescComparison = selected?.id==='unesc-es' && !year ? compareUnescEsSurgery() : null;
   const sesPbComparison = selected?.id==='ses-pb' && !year ? compareSesPbSurgery() : null;
   const ampComparison = selected?.id==='amp' && !year ? compareAmpSurgery() : null;
   const state = {...(uf?{uf}:{}), ...(type?{tipo:type}:{}), ...(board?{banca:board}:{}),...(term?{busca:term}:{}),...(year?{ano:year}:{})};
@@ -46,6 +47,7 @@ export default async function ResidencyPage({searchParams}:{searchParams:Params}
       <label>Ano da edição ou da prova<select name="ano" defaultValue={year}><option value="">Todos</option>{[2027,2026,2025,2024,2023,2022,2021].map(n=><option key={n}>{n}</option>)}</select></label>
       <button className="button secondary">Filtrar seleções</button>
     </form>
+    {uf==='ES' && <p><a href="/residencia/instituicoes?uf=ES">Ver instituições do Espírito Santo no ENARE</a>. As seleções abaixo não usam o caderno do exame nacional.</p>}
     <p className="result-count" role="status">{filtered.length} {filtered.length===1 ? "seleção cadastrada" : "seleções cadastradas"}</p>
     {!filtered.length && <p>Nenhuma seleção cadastrada para esses filtros. <a href="/residencia">Ver todas</a>.</p>}
     {!!filtered.length && <ul className="area-grid">{filtered.map(e=><li key={e.id} className="area-card">
@@ -88,6 +90,12 @@ export default async function ResidencyPage({searchParams}:{searchParams:Params}
         <ul className="file-list">{sesPb2024Cirurgia.map(city=><li key={city}>{city}</li>)}</ul>
         <p><a href={sesPb2024CirurgiaAnnex} target="_blank" rel="noopener noreferrer">Conferir o edital republicado</a></p>
       </details>}
+      {unescComparison && <section className="area-section">
+        <h3>UNESC: Cirurgia Geral nos cinco cadernos de 2022 a 2026</h3>
+        <p>{unescComparison.total} questões de Cirurgia (dez por edição). As outras áreas não fazem parte deste comparativo. Os PDFs oficiais já têm as respostas destacadas.</p>
+        <ul className="area-grid">{unescComparison.topics.map(([topic,n])=><li key={topic} className="area-card"><strong>{topic}: {n}/{unescComparison.total}</strong><progress value={n} max={unescComparison.total} aria-label={topic}/></li>)}</ul>
+      </section>}
+      {selected.id==='emescam' && (!year||year==='2027') && <p>O edital 2027 traz locais por programa. As opções de Ortopedia da Santa Casa e do Centro Médico Hospitalar de Vila Velha não correspondem a duas provas de acesso direto. Confira o quadro e as retificações no portal.</p>}
       {sesPbComparison && <section className="area-section">
         <h3>Cirurgia: comparação dos blocos completos de 2022 a 2024</h3>
         <p>{sesPbComparison.total} questões de Cirurgia em três provas regulares. Não inclui as outras áreas nem a edição de vagas remanescentes.</p>
