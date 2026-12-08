@@ -241,5 +241,104 @@
       "Pares com exposição igual não distinguem caso de controle naquele par. Entre os discordantes, 24 favorecem exposição do caso e 8 favorecem exposição do controle. A razão pareada é 24/8 = 3,0.",
       "Somar 24 e 8 dá o total de pares discordantes, 32. Dividir esse total por 8 produziria 4,0, mas incluiria os pares a favor do controle também no numerador. O numerador correto inclui apenas os 24 pares a favor do caso."
     ]
+  },
+  "res-hcpa-triagem-atrasada": {
+    "checkedOn": "2026-12-08",
+    "explanations": [
+      "Aos oito dias, o bebê está fora do período preferencial, que vai de 48 horas após o nascimento até o quinto dia. Isso muda a urgência de recuperar a oportunidade, não a indicação: a UBS deve providenciar a coleta o quanto antes.",
+      "Não há um requisito de aguardar o trigésimo dia para obter uma amostra confiável. Para este bebê, a espera acrescentaria mais de três semanas entre a oportunidade de coleta e a possibilidade de identificar precocemente uma alteração tratável.",
+      "Hemograma e glicemia medem outros parâmetros e não reproduzem o painel de triagem neonatal biológica. Mesmo resultados normais nesses dois exames não descartam as condições pesquisadas no papel-filtro, como hipotireoidismo congênito.",
+      "Quinto dia é o limite da janela preferencial, não o prazo de validade de qualquer amostra. Abandonar o rastreamento aos oito dias perderia uma oportunidade que o próprio Ministério da Saúde orienta recuperar."
+    ]
+  },
+  "res-ce-aleitamento-hsv-mama": {
+    "checkedOn": "2026-12-08",
+    "explanations": [
+      "Cobrir por completo a lesão é útil para impedir contato durante a mamada na mama direita, mas não libera a sucção na mama esquerda. A restrição é específica da mama com lesão ativa e permanece até a cicatrização.",
+      "A lesão é unilateral. Suspender as duas mamas elimina sem necessidade a via de alimentação pela mama direita íntegra, que pode ser utilizada com a lesão esquerda totalmente coberta e higiene cuidadosa.",
+      "A ausência de contato direto com a boca do bebê não torna esse leite seguro: ele pode ser contaminado quando toca a lesão durante a extração ou o manuseio. Por isso, descarta-se o leite da mama afetada até cicatrizar.",
+      "A localização da lesão decide a conduta: preserva-se a alimentação no lado direito e evita-se exposição no esquerdo. A cobertura completa da lesão protege durante a mamada no outro lado; o leite extraído do lado com lesão ativa é descartado."
+    ]
+  },
+  "res-unicamp-delirium-hipoativo": {
+    "checkedOn": "2026-12-08",
+    "explanations": [
+      "O início em um dia, a flutuação e a atenção prejudicada são as pistas decisivas, ainda que a pessoa esteja quieta. Avaliar com instrumento validado, como o 4AT nesse contexto, ajuda a reconhecer delirium e direciona a busca por causas reversíveis.",
+      "Agitação não é obrigatória. Respostas lentas, retraimento e dificuldade de acompanhar perguntas são justamente sinais da forma hipoativa; exigir inquietação faria passar despercebida a mudança aguda em relação ao funcionamento habitual.",
+      "O declínio observado começou ontem e oscila no mesmo dia, diferente da evolução habitualmente gradual de uma demência. Mesmo quando existe comprometimento cognitivo prévio, uma mudança nova exige avaliação imediata de delirium sobreposto.",
+      "Um sedativo pode agravar a sonolência ou mascarar as alterações de atenção, sem resolver o fator precipitante. Nesta pessoa já hipoativa, a prioridade é examinar a mudança aguda e revisar hipóteses clínicas e medicamentosas."
+    ]
+  },
+  "res-sespb-rem-2025-longitudinalidade-transicao": {
+    "checkedOn": "2026-12-08",
+    "explanations": [
+      "Atender em até 48 horas mede rapidez de acesso, útil após a alta. No entanto, duas consultas rápidas por equipes sem vínculo entre si não mostram que alguém reconhece a trajetória da pessoa e acompanha o mesmo plano ao longo dos meses.",
+      "Este indicador combina a continuidade com a equipe de referência e a revisão do plano em momentos sucessivos. É isso que distingue longitudinalidade de um atendimento pontual ou do simples recebimento das informações do hospital.",
+      "Contar tipos de serviço mede amplitude da oferta, um aspecto relacionado à integralidade. Uma unidade pode ofertar muitos serviços e ainda assim não ter uma equipe definida que mantenha vínculo com a pessoa depois da alta.",
+      "Receber o resumo rapidamente ajuda na transição e na coordenação entre níveis. Mas o documento pode chegar sem que a pessoa volte a ser acompanhada; o indicador não comprova vínculo ou responsabilização nos meses seguintes."
+    ]
+  },
+  "res-uepa-coord-rede": {
+    "checkedOn": "2026-12-08",
+    "explanations": [
+      "Encaminhar à cardiologia atende à necessidade de avaliação especializada, mas transferir todo o cuidado rompe a relação com a equipe que conhece as dificuldades locais. A UBS continua sendo referência e não deixa de acompanhar por existir um especialista.",
+      "A UBS reúne a recomendação da cardiologia, a lista de medicamentos usados de fato e as barreiras de acesso. Em seguida, compartilha responsabilidades e define o retorno: esses passos integram o cuidado entre serviços, em vez de apenas encaminhar.",
+      "Depender da memória da paciente cria risco de orientações incompletas ou incompatíveis, em especial quando se alteram vários medicamentos. A participação dela é importante, mas não substitui um fluxo de comunicação entre a cardiologia e a equipe de referência.",
+      "Se a UBS só atende intercorrências, ajustes e dificuldades de acesso ficam sem responsável claro entre as consultas com o especialista. A insuficiência cardíaca do caso exige planejamento e seguimento compartilhado também quando não há sintomas agudos."
+    ]
+  },
+  "res-unitins-2026-aps-vigilancia-territorio-conjunto": {
+    "checkedOn": "2026-12-08",
+    "explanations": [
+      "Mapas separados podem preservar recortes internos, mas usá-los como única referência dificulta reconhecer os mesmos domicílios e riscos. Integrar apenas nas emergências perde a principal oportunidade do território comum: planejar rotineiramente a resposta clínica e sanitária.",
+      "O território compartilhado permite que agentes comunitários e de endemias cruzem necessidades da população, planejem ações e definam responsabilidades com a equipe da UBS. Unificar a base não significa que ambos passam a exercer as mesmas atribuições.",
+      "A atenção especializada não substitui o trabalho territorial cotidiano dos agentes. O problema do caso é a falta de uma base comum para planejar visitas e intervenções, algo que se resolve integrando os processos da vigilância e da atenção básica.",
+      "A esfera estadual pode apoiar a organização regional, mas não deve ser a única a mapear ou planejar. A equipe local precisa identificar com a vigilância as vulnerabilidades dos setores pelos quais já responde e transformar isso em ações conjuntas."
+    ]
+  },
+  "res-suspe-stec-monitoramento": {
+    "checkedOn": "2026-12-08",
+    "explanations": [
+      "A azitromicina não é recomendada para prevenir síndrome hemolítico-urêmica nesse contexto. A identificação de O157 com toxina Shiga 2 favorece evitar antibiótico para a diarreia; substituir o acompanhamento por uma prescrição deixaria passar alterações precoces.",
+      "A loperamida não é indicada para diarreia aguda nessa criança. Além da idade, o sangue nas fezes e a infecção confirmada tornam reduzir a motilidade particularmente inadequado: isso não trata a causa nem protege contra a complicação renal.",
+      "A criança tolera líquidos, mas a ausência de alterações nos exames basais não encerra a avaliação. Acompanhar hidratação, diurese, hemoglobina, plaquetas e marcadores renais permite reconhecer a síndrome hemolítico-urêmica antes de esperar por oligúria evidente.",
+      "Oligúria não é o primeiro sinal obrigatório. A queda de plaquetas ou a elevação de marcadores renais pode aparecer antes da redução perceptível da diurese, motivo para programar seguimento mesmo enquanto a criança parece estável."
+    ]
+  },
+  "res-suspe-bacteriuria-pre-urologia": {
+    "checkedOn": "2026-12-08",
+    "explanations": [
+      "A ressecção transuretral exige atenção à bacteriúria antes da instrumentação, mas a diretriz não exige várias culturas mensais negativas. O objetivo é reduzir complicações infecciosas da lesão de mucosa com antimicrobiano dirigido no período apropriado.",
+      "A ressecção transuretral rompe a mucosa, o que muda a conduta mesmo sem sintomas. Com cultura e antibiograma disponíveis, a IDSA favorece terapia dirigida em curso curto, de uma ou duas doses, iniciada 30 a 60 minutos antes do procedimento.",
+      "Em muitas situações a bacteriúria assintomática não é tratada, mas o risco da ressecção transuretral torna este caso uma exceção. O crescimento bacteriano deve ser considerado antes de manipular a mucosa, para reduzir o risco de infecção pós-operatória.",
+      "Como a sensibilidade já é conhecida, ampliar o espectro sem necessidade e manter duas semanas não traz a vantagem procurada neste caso. Isso acrescenta exposição a eventos adversos e pressão seletiva sem substituir a escolha dirigida e o momento correto."
+    ]
+  },
+  "res-uepa-supl-triagem-bacteriuria": {
+    "checkedOn": "2026-12-08",
+    "explanations": [
+      "A urocultura identifica crescimento de bactéria mesmo na ausência de sintomas e é o teste indicado no início do pré-natal. A consulta de dez semanas é uma oportunidade para rastrear e agir antes de uma possível infecção ascendente.",
+      "O ultrassom avalia estruturas urinárias e pode ajudar em outras suspeitas, como obstrução, mas não identifica a presença de bacteriúria assintomática. Uma imagem normal não substitui o exame microbiológico de urina.",
+      "Esperar por sintomas transforma o rastreamento em investigação de uma infecção já suspeita. A gestação é justamente um contexto em que a ausência de queixas não exclui o benefício de colher urocultura precocemente.",
+      "Hemocultura investiga microrganismos circulando no sangue quando há suspeita de infecção sistêmica. Nesta gestante sem sintomas, o que se procura é crescimento bacteriano na urina; uma hemocultura negativa não responderia a essa pergunta."
+    ]
+  },
+  "res-suspe-preeclampsia-prevencao": {
+    "checkedOn": "2026-12-08",
+    "explanations": [
+      "O antecedente de pré-eclâmpsia identifica alto risco mesmo com pressão normal hoje. Com 13 semanas, a gestante já passou do marco de 12 semanas da USPSTF: cabe iniciar ácido acetilsalicílico em baixa dose e manter a vigilância pré-natal.",
+      "O ácido acetilsalicílico em baixa dose tem finalidade preventiva, não reduz a pressão como um anti-hipertensivo de resgate. Esperar a pressão subir perderia a oportunidade de prevenção que o antecedente obstétrico já justifica neste momento.",
+      "A enoxaparina tem indicações próprias, como prevenção ou tratamento de tromboembolismo em cenários selecionados. Não é a substituta proposta pela USPSTF para uma gestante normotensa de alto risco, sem indicação de anticoagulação e sem contraindicação ao ácido acetilsalicílico.",
+      "O sulfato de magnésio tem papel na prevenção ou no tratamento de convulsões em situações obstétricas específicas. Ele não substitui a prevenção da pré-eclâmpsia em uma gestante assintomática, nem é indicado para uso ambulatorial prolongado nesse cenário."
+    ]
+  },
+  "res-uepa-supl-bronquiolite-radiografia": {
+    "checkedOn": "2026-12-08",
+    "explanations": [
+      "A hiperinsuflação pode ocorrer, mas não é obrigatória nem exclui infecção bacteriana. Nesta apresentação típica, sem achados focais, o motivo de evitar o exame é seu baixo valor adicional e o risco de interpretar alterações inespecíficas como pneumonia.",
+      "A radiografia consegue mostrar alterações nessa idade. A limitação aqui é de interpretação: imagens inespecíficas, incluindo pequenas atelectasias, podem ser confundidas com consolidação bacteriana, mesmo quando a história clínica indica bronquiolite.",
+      "Coriza seguida de primeiro episódio de sibilância, estertores difusos e boa oxigenação compõem uma apresentação típica. Alterações da bronquiolite podem imitar pneumonia na imagem e levar à prescrição de antibiótico sem apoio na avaliação clínica.",
+      "O segundo dia de sibilância, por si só, não indica exame para todos. Considerar radiografia depende de sinais atípicos ou gravidade, como suspeita de outra causa ou necessidade de suporte intensivo, ausentes neste caso."
+    ]
   }
 }

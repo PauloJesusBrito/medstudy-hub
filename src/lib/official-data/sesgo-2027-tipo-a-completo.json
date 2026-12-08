@@ -1,0 +1,512 @@
+[
+  {
+    "exam": "ses-go",
+    "year": 2027,
+    "area": "Cirurgia e perioperatório",
+    "label": "SES-GO 2027 · R1 Tipo A · Cirurgia e perioperatório",
+    "scope": "15 questões classificadas por assunto principal (posições 1–15). Recorte editorial pela sequência dos temas, não uma divisão oficial da banca. O gabarito publicado ainda é preliminar.",
+    "source": "https://sistemas.institutoverbena.ufg.br/2027/coreme-ses/sistema/provas_gabaritos/provas/Areas_Basicas_e_Especialidades_de_Acesso_Direto_R1_-_Tipo_A.pdf",
+    "groups": [
+      [
+        "Cirurgia digestiva, hepatobiliar e parede abdominal",
+        [
+          1,
+          2,
+          4,
+          5,
+          7,
+          10,
+          12,
+          13,
+          14
+        ]
+      ],
+      [
+        "Anestesia e avaliação perioperatória",
+        [
+          3
+        ]
+      ],
+      [
+        "Cirurgia vascular e trombose",
+        [
+          6
+        ]
+      ],
+      [
+        "Complicações e cuidados pós-operatórios",
+        [
+          8
+        ]
+      ],
+      [
+        "Nutrição perioperatória",
+        [
+          9
+        ]
+      ],
+      [
+        "Nódulo pulmonar",
+        [
+          11
+        ]
+      ],
+      [
+        "Oncologia colorretal e estadiamento",
+        [
+          15
+        ]
+      ]
+    ]
+  },
+  {
+    "exam": "ses-go",
+    "year": 2027,
+    "area": "Epidemiologia e Clínica Médica",
+    "label": "SES-GO 2027 · R1 Tipo A · Epidemiologia e Clínica Médica",
+    "scope": "15 questões classificadas por assunto principal (posições 16–30). Recorte editorial pela sequência dos temas, não uma divisão oficial da banca. O gabarito publicado ainda é preliminar.",
+    "source": "https://sistemas.institutoverbena.ufg.br/2027/coreme-ses/sistema/provas_gabaritos/provas/Areas_Basicas_e_Especialidades_de_Acesso_Direto_R1_-_Tipo_A.pdf",
+    "groups": [
+      [
+        "Acurácia diagnóstica",
+        [
+          16
+        ]
+      ],
+      [
+        "Síndrome coronariana e reperfusão",
+        [
+          17
+        ]
+      ],
+      [
+        "Asma aguda",
+        [
+          18
+        ]
+      ],
+      [
+        "Cirrose e peritonite bacteriana espontânea",
+        [
+          19
+        ]
+      ],
+      [
+        "Injúria renal aguda",
+        [
+          20
+        ]
+      ],
+      [
+        "Cetoacidose diabética",
+        [
+          21
+        ]
+      ],
+      [
+        "Deficiência de cobalamina",
+        [
+          22
+        ]
+      ],
+      [
+        "Nefrite lúpica",
+        [
+          23
+        ]
+      ],
+      [
+        "Choque séptico",
+        [
+          24
+        ]
+      ],
+      [
+        "AVC agudo",
+        [
+          25
+        ]
+      ],
+      [
+        "Delirium",
+        [
+          26
+        ]
+      ],
+      [
+        "Trauma torácico",
+        [
+          27
+        ]
+      ],
+      [
+        "Neutropenia febril",
+        [
+          28
+        ]
+      ],
+      [
+        "Anafilaxia",
+        [
+          29
+        ]
+      ],
+      [
+        "Psoríase",
+        [
+          30
+        ]
+      ]
+    ]
+  },
+  {
+    "exam": "ses-go",
+    "year": 2027,
+    "area": "Urgência e Emergência",
+    "label": "SES-GO 2027 · R1 Tipo A · Urgência e Emergência",
+    "scope": "14 questões classificadas por assunto principal (posições 31–44). Recorte editorial pela sequência dos temas, não uma divisão oficial da banca. O gabarito publicado ainda é preliminar.",
+    "source": "https://sistemas.institutoverbena.ufg.br/2027/coreme-ses/sistema/provas_gabaritos/provas/Areas_Basicas_e_Especialidades_de_Acesso_Direto_R1_-_Tipo_A.pdf",
+    "groups": [
+      [
+        "Trauma, hemorragia e transferência",
+        [
+          31,
+          38
+        ]
+      ],
+      [
+        "Ressuscitação e arritmias",
+        [
+          32,
+          34
+        ]
+      ],
+      [
+        "Ventilação na DPOC e na SDRA",
+        [
+          33,
+          43
+        ]
+      ],
+      [
+        "Síndrome coronariana e reperfusão",
+        [
+          35
+        ]
+      ],
+      [
+        "Estado de mal epiléptico",
+        [
+          36
+        ]
+      ],
+      [
+        "Choque séptico",
+        [
+          37
+        ]
+      ],
+      [
+        "Cetoacidose diabética",
+        [
+          39
+        ]
+      ],
+      [
+        "Anafilaxia",
+        [
+          40
+        ]
+      ],
+      [
+        "Toxicidade por magnésio em obstetrícia",
+        [
+          41
+        ]
+      ],
+      [
+        "Ultrassom pulmonar no trauma",
+        [
+          42
+        ]
+      ],
+      [
+        "Autonomia e recusa informada",
+        [
+          44
+        ]
+      ]
+    ]
+  },
+  {
+    "exam": "ses-go",
+    "year": 2027,
+    "area": "Ginecologia e Obstetrícia",
+    "label": "SES-GO 2027 · R1 Tipo A · Ginecologia e Obstetrícia",
+    "scope": "14 questões classificadas por assunto principal (posições 45–58). Recorte editorial pela sequência dos temas, não uma divisão oficial da banca. O gabarito publicado ainda é preliminar.",
+    "source": "https://sistemas.institutoverbena.ufg.br/2027/coreme-ses/sistema/provas_gabaritos/provas/Areas_Basicas_e_Especialidades_de_Acesso_Direto_R1_-_Tipo_A.pdf",
+    "groups": [
+      [
+        "Anatomia pélvica e mecanismo do parto",
+        [
+          45,
+          46,
+          47
+        ]
+      ],
+      [
+        "Corrimento, vaginose e IST",
+        [
+          48,
+          54
+        ]
+      ],
+      [
+        "Sangramento uterino e lesão focal endometrial",
+        [
+          49
+        ]
+      ],
+      [
+        "Contracepção",
+        [
+          50
+        ]
+      ],
+      [
+        "Rastreamento de câncer de mama",
+        [
+          51
+        ]
+      ],
+      [
+        "Rotura de membranas e herpes genital",
+        [
+          52
+        ]
+      ],
+      [
+        "Anemia na gestação",
+        [
+          53
+        ]
+      ],
+      [
+        "Diabetes gestacional",
+        [
+          55
+        ]
+      ],
+      [
+        "Biometria e crescimento fetal",
+        [
+          56
+        ]
+      ],
+      [
+        "Síndrome HELLP e eclâmpsia",
+        [
+          57,
+          58
+        ]
+      ]
+    ]
+  },
+  {
+    "exam": "ses-go",
+    "year": 2027,
+    "area": "Pediatria",
+    "label": "SES-GO 2027 · R1 Tipo A · Pediatria",
+    "scope": "14 questões classificadas por assunto principal (posições 59–72). Recorte editorial pela sequência dos temas, não uma divisão oficial da banca. O gabarito publicado ainda é preliminar.",
+    "source": "https://sistemas.institutoverbena.ufg.br/2027/coreme-ses/sistema/provas_gabaritos/provas/Areas_Basicas_e_Especialidades_de_Acesso_Direto_R1_-_Tipo_A.pdf",
+    "groups": [
+      [
+        "Crupe e obstrução de vias aéreas superiores",
+        [
+          59,
+          66
+        ]
+      ],
+      [
+        "Bronquiolite, VSR e imunização passiva",
+        [
+          60,
+          61,
+          68
+        ]
+      ],
+      [
+        "TDAH e diagnósticos diferenciais do neurodesenvolvimento",
+        [
+          62,
+          63,
+          64,
+          69
+        ]
+      ],
+      [
+        "Artrite idiopática juvenil",
+        [
+          65,
+          70,
+          71,
+          72
+        ]
+      ],
+      [
+        "Anomalias cromossômicas",
+        [
+          67
+        ]
+      ]
+    ]
+  },
+  {
+    "exam": "ses-go",
+    "year": 2027,
+    "area": "Atenção Primária, SUS e Vigilância",
+    "label": "SES-GO 2027 · R1 Tipo A · Atenção Primária, SUS e Vigilância",
+    "scope": "16 questões classificadas por assunto principal (posições 73–88). Recorte editorial pela sequência dos temas, não uma divisão oficial da banca. O gabarito publicado ainda é preliminar.",
+    "source": "https://sistemas.institutoverbena.ufg.br/2027/coreme-ses/sistema/provas_gabaritos/provas/Areas_Basicas_e_Especialidades_de_Acesso_Direto_R1_-_Tipo_A.pdf",
+    "groups": [
+      [
+        "Doença intersticial pulmonar e padrão restritivo",
+        [
+          73
+        ]
+      ],
+      [
+        "Coordenação do cuidado e articulação intersetorial",
+        [
+          74
+        ]
+      ],
+      [
+        "Mortalidade e letalidade por tuberculose",
+        [
+          83
+        ]
+      ],
+      [
+        "Abordagem do tabagismo",
+        [
+          75
+        ]
+      ],
+      [
+        "Participação social no SUS",
+        [
+          76
+        ]
+      ],
+      [
+        "Reações adversas a medicamentos",
+        [
+          77
+        ]
+      ],
+      [
+        "Cefaleia tensional",
+        [
+          78
+        ]
+      ],
+      [
+        "Síndrome dos ovários policísticos",
+        [
+          79
+        ]
+      ],
+      [
+        "Estudos epidemiológicos",
+        [
+          80
+        ]
+      ],
+      [
+        "Determinação social e determinantes de saúde",
+        [
+          81,
+          82
+        ]
+      ],
+      [
+        "Vigilância da doença meningocócica",
+        [
+          84
+        ]
+      ],
+      [
+        "Regionalização da atenção no SUS",
+        [
+          85
+        ]
+      ],
+      [
+        "Educação Popular em Saúde",
+        [
+          86
+        ]
+      ],
+      [
+        "RAPS e redução de danos",
+        [
+          87,
+          88
+        ]
+      ]
+    ]
+  },
+  {
+    "exam": "ses-go",
+    "year": 2027,
+    "area": "Saúde mental e uso de substâncias",
+    "label": "SES-GO 2027 · R1 Tipo A · Saúde mental e uso de substâncias",
+    "scope": "12 questões classificadas por assunto principal (posições 89–100). Recorte editorial pela sequência dos temas, não uma divisão oficial da banca. O gabarito publicado ainda é preliminar.",
+    "source": "https://sistemas.institutoverbena.ufg.br/2027/coreme-ses/sistema/provas_gabaritos/provas/Areas_Basicas_e_Especialidades_de_Acesso_Direto_R1_-_Tipo_A.pdf",
+    "groups": [
+      [
+        "Tratamento do transtorno por uso de álcool",
+        [
+          89
+        ]
+      ],
+      [
+        "Depressão, rastreio e farmacoterapia",
+        [
+          90,
+          91,
+          99
+        ]
+      ],
+      [
+        "Pânico e agorafobia",
+        [
+          92,
+          93,
+          100
+        ]
+      ],
+      [
+        "Tabagismo e contraindicações farmacológicas",
+        [
+          94
+        ]
+      ],
+      [
+        "Transtornos delirantes e farmacoterapia",
+        [
+          95,
+          96
+        ]
+      ],
+      [
+        "Internação psiquiátrica e depressão na gestação",
+        [
+          97,
+          98
+        ]
+      ]
+    ]
+  }
+]

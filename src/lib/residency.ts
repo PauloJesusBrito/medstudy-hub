@@ -60,7 +60,7 @@ export const exams = [
   { id:'ses-go', uf:'GO', name:'SES-GO — Residência Médica', group:'Secretaria de Estado da Saúde de Goiás e unidades participantes', board:'UFG / Instituto Verbena', edition:'2027',
     type:'unificado', format:'Acesso direto: 100 questões, quatro alternativas e quatro horas nos cinco editais conferidos.',
     source:'https://sistemas.institutoverbena.ufg.br/2027/coreme-ses/', papers:'https://sistemas.institutoverbena.ufg.br/2027/coreme-ses/sistema/provas_gabaritos/Provas_gabaritos_preliminares_COREME_SES-2027.html',
-    model:null, coverage:'Cadernos corrigíveis de 2022 a 2026. Em 2027, o caderno Tipo A está em consulta, sem correção até a publicação da chave definitiva. O SES-GO não é o processo PSU-GO da AGRM.', seconds:180 },
+    model:null, coverage:'Cadernos corrigíveis de 2022 a 2026. Em 2027, há 100 questões classificadas no Tipo A, com as três versões em consulta. A correção aguarda a chave definitiva. O SES-GO não é o processo PSU-GO da AGRM.', seconds:180 },
   { id:'ses-df', uf:'DF', name:'SES-DF — Residência Médica', group:'Secretaria de Saúde do Distrito Federal / ESP-DF', board:'IADES', edition:'2026',
     type:'unificado', format:'No ingresso 2024, os dois cadernos verificados têm 100 questões, quatro alternativas e quatro horas.',
     source:'https://www.iades.com.br/inscricao/ProcessoSeletivo.aspx?id=6cd9442a18', papers:'https://www.iades.com.br/inscricao/ProcessoSeletivo.aspx?id=73e05dc0b0',
