@@ -98,6 +98,15 @@ test('FMUSP 2022 respeita duas alternativas aceitas em gabarito e mantém o acer
  await expect(page.getByText('Sua resposta: D · Gabarito: A ou D',{exact:true})).toBeVisible();
 });
 
+test('classificação integral do Enare FGV fica separada do Enamed',async({page})=>{
+ await page.goto('/residencia?uf=BR&selecao=enare&ano=2024');
+ await expect(page.getByRole('heading',{name:'Enare 2024/25 (FGV): caderno completo analisado'})).toBeVisible();
+ await expect(page.getByText('Pediatria: 20/100',{exact:true})).toBeVisible();
+ await expect(page.getByRole('link',{name:'Abrir a folha oficial do Tipo 2 (FGV)'})).toHaveAttribute('href','/residencia/oficial?banca=enare&prova=enare-2024-tipo-2');
+ await page.goto('/residencia?uf=BR&selecao=enare&ano=2026');
+ await expect(page.getByRole('heading',{name:'Enare 2024/25 (FGV): caderno completo analisado'})).toHaveCount(0);
+});
+
 test('ENARE aplica retificação posterior e agrega somente folhas oficiais entregues',async({page})=>{
  await page.goto('/residencia/oficial?banca=enare&prova=enare-2024-tipo-2');
  await page.getByRole('button',{name:'Iniciar folha'}).click();

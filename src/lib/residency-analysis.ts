@@ -14,6 +14,7 @@ import suspeSamples from './official-data/suspe-2022-2026-amostras-clinica-medic
 import uepaSamples from './official-data/uepa-2022-2026-amostras-questoes-iniciais.json';
 import enareClinica from './official-data/enare-2024-tipo2-amostra-clinica.json';
 import enareCirurgia from './official-data/enare-2024-tipo2-amostra-cirurgia.json';
+import enareFgvFinalBlocks from './official-data/enare-2024-tipo2-ped-go-preventiva.json';
 import ampSamples from './official-data/amp-2025-2026-amostras-cirurgia.json';
 import uepaSupplemental from './official-data/uepa-supl-2026-classificacao.json';
 type Sample={exam:string;year:number;label:string;scope:string;source:string;groups:readonly [string, readonly number[]][]};
@@ -24,7 +25,7 @@ export const residencySamples:readonly Sample[]=[{
  groups:[
   ['Infecções e uso de antimicrobianos',[2,4,6,7,8,16,19]],['Neurologia e saúde mental',[3,12,13,20]],['Endocrinologia e metabolismo',[1,5,9]],['Doenças respiratórias crônicas',[15,18]],['Cardiologia',[17]],['Nefrologia',[14]],['Reumatologia',[11]],['Imunização',[10]],
  ],
-},...[enareClinica,enareCirurgia,...ampSamples,...uepaSamples,...uepaSupplemental,...suspeSamples,...susspSamples,...sesgoSamples,...sesGo2027,...dfSamples,...enamedSamples,...ceSamples,...hmtjSamples,...hcpaSamples,...unicampSamples,...hcfmrpSamples,...fmuspSurgery,...unitinsComplete].map(s=>({...s,groups:s.groups.filter(g=>(g[1] as number[]).length) as [string, number[]][] }))];
+},...[enareClinica,enareCirurgia,...enareFgvFinalBlocks,...ampSamples,...uepaSamples,...uepaSupplemental,...suspeSamples,...susspSamples,...sesgoSamples,...sesGo2027,...dfSamples,...enamedSamples,...ceSamples,...hmtjSamples,...hcpaSamples,...unicampSamples,...hcfmrpSamples,...fmuspSurgery,...unitinsComplete].map(s=>({...s,groups:s.groups.filter(g=>(g[1] as number[]).length) as [string, number[]][] }))];
 
 export const historicalNotes:Record<string,string> = {
  enare:'Compare Enamed 2025/2026 com Enamed; as edições anteriores do Enare têm banca e matriz próprias. Não agregamos os dois períodos num ranking único.',
