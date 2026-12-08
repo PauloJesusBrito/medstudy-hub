@@ -1,0 +1,68 @@
+[
+  {
+    "id": "res-uerj-2027-hnf-contexto-vascular",
+    "area": "Cirurgia",
+    "theme": "Hiperplasia nodular focal e contexto vascular hepático",
+    "stem": "Em reunião da equipe de fígado, um interno propõe aplicar a mesma regra de seguimento a todos os nódulos com imagem típica de hiperplasia nodular focal. Qual antecedente é uma exceção a essa regra segundo a EASL?",
+    "options": [
+      "Apendicectomia antiga.",
+      "Doença vascular hepática de base.",
+      "Uso remoto de antibiótico para sinusite.",
+      "Dislipidemia isolada, sem hepatopatia vascular."
+    ],
+    "answer": 1,
+    "explanations": [
+      "Uma cirurgia abdominal antiga, por si só, não é a exceção citada para a lesão típica.",
+      "A EASL dispensa seguimento rotineiro para imagem típica, exceto na presença de doença vascular hepática de base.",
+      "Antibiótico prévio para sinusite não está entre as exceções para a lesão típica.",
+      "Dislipidemia isolada não equivale à doença vascular hepática referida pela diretriz."
+    ],
+    "evidence": {
+      "title": "EASL · Clinical Practice Guidelines: management of benign liver tumours",
+      "url": "https://easl.eu/wp-content/uploads/2016/10/EASL-CPG-on-Management-of-benign-liver-tumours.pdf",
+      "year": 2016,
+      "section": "Focal nodular hyperplasia: exceção à dispensa de seguimento quando existe doença vascular hepática de base"
+    },
+    "origins": [
+      {
+        "exam": "uerj",
+        "year": 2027,
+        "question": 50,
+        "url": "https://med.estrategia.com/portal/wp-content/uploads/2026/11/acessodireto_prova_uerj2027.pdf#page=16"
+      }
+    ]
+  },
+  {
+    "id": "res-uerj-2027-b12-absorcao-ileal",
+    "area": "Cirurgia",
+    "theme": "Absorção de cobalamina com fator intrínseco",
+    "stem": "Após ressecção do íleo terminal por doença de Crohn, um paciente pergunta por que a absorção de cobalamina pode ficar comprometida mesmo com estômago preservado. Qual etapa foi afetada pela ressecção?",
+    "options": [
+      "Produção gástrica de fator intrínseco.",
+      "Liberação da cobalamina das proteínas do alimento pela ação do ácido gástrico.",
+      "Captação do complexo cobalamina–fator intrínseco pela mucosa ileal distal.",
+      "Secreção de proteases pelo pâncreas exócrino."
+    ],
+    "answer": 2,
+    "explanations": [
+      "O fator intrínseco é produzido no estômago. A retirada do íleo não remove as células que o produzem.",
+      "A liberação da vitamina a partir dos alimentos começa no trato digestivo proximal, não no íleo terminal.",
+      "A mucosa do íleo distal é o local de captação do complexo com fator intrínseco; sua ressecção remove parte ou todo esse sítio.",
+      "Enzimas pancreáticas participam da preparação da vitamina para ligar-se ao fator intrínseco, mas são produzidas no pâncreas, não no segmento removido."
+    ],
+    "evidence": {
+      "title": "NIH Office of Dietary Supplements · Vitamin B12: Fact Sheet for Health Professionals",
+      "url": "https://ods.od.nih.gov/factsheets/VitaminB12-HealthProfessional/",
+      "year": 2025,
+      "section": "Introduction: absorção por endocitose mediada por receptor no íleo distal"
+    },
+    "origins": [
+      {
+        "exam": "uerj",
+        "year": 2027,
+        "question": 58,
+        "url": "https://med.estrategia.com/portal/wp-content/uploads/2026/11/acessodireto_prova_uerj2027.pdf#page=18"
+      }
+    ]
+  }
+]

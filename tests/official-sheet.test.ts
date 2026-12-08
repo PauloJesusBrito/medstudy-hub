@@ -3,7 +3,7 @@ import { describe, expect, test } from 'vitest';
 import { gradeOfficialSheet } from '../src/lib/official-sheet';
 import { findOfficialSheet, publicOfficialSheets } from '../src/lib/official-sheets-data';
 import { POST } from '../src/app/api/residencia/oficial/route';
-import { compareUnescEsSurgery, compareSesPbSurgery, compareFmuspSurgery, compareAmpSurgery, compareUnicampShortOpening, compareHcpaOpening, compareHmtjSurgery, compareSesGoOpening, compareSusSpClinical, compareSusPeClinical, compareUepaOpening, residencySamples } from '../src/lib/residency-analysis';
+import { compareUerjSurgery, compareUnescEsSurgery, compareSesPbSurgery, compareFmuspSurgery, compareAmpSurgery, compareUnicampShortOpening, compareHcpaOpening, compareHmtjSurgery, compareSesGoOpening, compareSusSpClinical, compareSusPeClinical, compareUepaOpening, residencySamples } from '../src/lib/residency-analysis';
 import { examsFor } from '../src/lib/residency';
 
 describe('folhas oficiais AMB/AMRIGS',()=>{
@@ -368,4 +368,19 @@ test('Espírito Santo cataloga UNESC e EMESCAM sem simular caderno com resposta 
  expect(residencyArchive.filter(r=>r.exam==='emescam'&&r.year===2027).map(r=>r.kind)).toEqual(['edital','retificacao','gabarito']);
  expect(publicOfficialSheets('unesc-es')).toEqual([]);
  expect(publicOfficialSheets('emescam')).toEqual([]);
+});
+
+test('UERJ tem cinco folhas pós-recurso e separa blocos de Cirurgia das provas R+',()=>{
+ const u=publicOfficialSheets('uerj');
+ expect(u.map(s=>s.edition)).toEqual(['2027','2026','2025','2024','2023']);
+ expect(u.map(s=>findOfficialSheet(s.id)!.answers.flatMap((a,i)=>a===null?[i+1]:[]))).toEqual([[10,18],[21,33,36,43,69,82,92],[36,66,96],[46,84],[43,72,73,84]]);
+ for(const s of u) expect(s).toMatchObject({minutes:300,questions:100,alternatives:4,officialTime:true});
+ const c=compareUerjSurgery();
+ expect(c.years).toEqual([2023,2024,2025,2026,2027]);
+ expect(c.total).toBe(100);
+ expect(c.topics[0]).toEqual(['Cuidados perioperatórios, nutrição e complicações',23]);
+ for(const entry of residencySamples.filter(s=>s.exam==='uerj')){
+  const start=entry.year===2027?41:21;
+  expect(entry.groups.flatMap(([,nums])=>nums).sort((a,b)=>a-b)).toEqual(Array.from({length:20},(_,i)=>start+i));
+ }
 });

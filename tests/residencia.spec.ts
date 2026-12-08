@@ -424,3 +424,12 @@ test('Espírito Santo mostra cadernos com gabarito e consulta sem folha indevida
  await expect(page.getByText('Gabarito pós-recursos de acesso direto, publicado em 25/11/2026.',{exact:false})).toBeVisible();
  await expect(page.getByRole('link',{name:'Abrir cadernos e corrigir minhas respostas'})).toHaveCount(0);
 });
+
+test('UERJ distingue os cinco cadernos de acesso direto e sua amostra de Cirurgia',async({page})=>{
+ await page.goto('/residencia?uf=RJ&selecao=uerj');
+ await expect(page.getByRole('heading',{name:'UERJ: Cirurgia Geral nos cinco cadernos de 2023 a 2027'})).toBeVisible();
+ await expect(page.getByText('Cuidados perioperatórios, nutrição e complicações: 23/100',{exact:true})).toBeVisible();
+ await page.getByRole('link',{name:'Abrir cadernos e corrigir minhas respostas'}).click();
+ await expect(page.getByRole('link',{name:/UERJ 20[0-9][0-9] · acesso direto/})).toHaveCount(5);
+ await expect(page.getByRole('link',{name:/UERJ 2027 · acesso direto/})).toHaveCount(1);
+});
