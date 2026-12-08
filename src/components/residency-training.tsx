@@ -15,7 +15,7 @@ export function ResidencyTraining({questions,boards,initialBoard='',initialMode=
  const [block,setBlock]=useState<ResidencyPrompt[]>([]),[marks,setMarks]=useState<Record<string,number>>({}),[grades,setGrades]=useState<Record<string,ResidencyGrade>>({});
  const [position,setPosition]=useState(0),[deadline,setDeadline]=useState(0),[elapsed,setElapsed]=useState(0),[done,setDone]=useState(false);
  const [busy,setBusy]=useState(false),[error,setError]=useState(''),[warning,setWarning]=useState('');
- const correctionInFlight=useRef(false);
+ const correctionInFlight=useRef(false),feedbackRef=useRef<HTMLDivElement>(null);
  useEffect(()=>{
   try{setHistory(parseResidencyHistory(window.localStorage.getItem(residencyTrainingKey)));}
   catch{setWarning('O navegador não permite carregar o histórico. O treino ainda pode ser feito nesta sessão.');}
@@ -69,21 +69,38 @@ export function ResidencyTraining({questions,boards,initialBoard='',initialMode=
  },[deadline,done,block]);
  const question=block[position];
  const result=question?grades[question.id]:null;
+ useEffect(()=>{if(result&&!done)feedbackRef.current?.focus();},[result,done]);
  const scored=Object.values(grades);
  const score=scored.filter(x=>x.correct===true).length;
  const errors=scored.filter(x=>x.correct===false).length;
  const blank=scored.filter(x=>x.choice===null).length;
  const format=(v:number)=>`${Math.floor(v/60)}:${String(v%60).padStart(2,'0')}`;
- function renderExplanation(q:ResidencyPrompt,g:ResidencyGrade){
-  return <>
-   <p><strong>{g.correct===null?'Em branco':g.correct?'Correta':'Incorreta'}. Gabarito: {letters[g.answer]}.</strong>{g.choice!==null&&` Sua resposta: ${letters[g.choice]}.`}</p>
-   <ol type="A" className="option-review">{g.explanations.map((why,i)=><li key={i}><span>{q.options[i]}</span><p>{why}</p></li>)}</ol>
-   <p><strong>Evidência:</strong> <a href={g.evidence.url} target="_blank" rel="noreferrer">{g.evidence.title} ({g.evidence.year})</a> · {g.evidence.section}.</p>
+ function verdict(index:number,g:ResidencyGrade){
+  return index===g.answer?'correct':'incorrect';
+ }
+ function verdictLabel(index:number,g:ResidencyGrade){
+  return <><span>{index===g.answer?'Correta':'Incorreta'}</span>{index===g.choice&&<span className="residency-your-answer">Sua resposta</span>}</>;
+ }
+ function renderExplanation(q:ResidencyPrompt,g:ResidencyGrade,live=false){
+  return <div className="feedback residency-feedback" ref={live?feedbackRef:undefined} tabIndex={live?-1:undefined}>
+   <h3>{g.correct===null?'Questão em branco':g.correct?'Resposta correta':'Resposta incorreta'}</h3>
+   <p><strong>Gabarito: {letters[g.answer]}.</strong>{g.choice!==null&&` Sua resposta: ${letters[g.choice]}.`}</p>
+   <h4>Análise das alternativas</h4>
+   {!g.reviewedOn && <p className="muted">Este item ainda está com os comentários da versão inicial.</p>}
+   <ol type="A" className="option-review residency-option-review" role="list" aria-label="Justificativas por alternativa">
+    {q.options.map((option,i)=><li key={i} data-verdict={verdict(i,g)}>
+     <strong>{letters[i]}. {option}</strong>
+     <p className="option-verdict residency-verdict" data-verdict={verdict(i,g)}>{verdictLabel(i,g)}</p>
+     <p>{g.explanations[i]}</p>
+    </li>)}
+   </ol>
+   <p><strong>Evidência:</strong> <a href={g.evidence.url} target="_blank" rel="noopener noreferrer">{g.evidence.title} ({g.evidence.year})</a> · {g.evidence.section}.
+   {g.reviewedOn&&` Comentários ampliados em ${g.reviewedOn.split('-').reverse().join('/')}.`}</p>
    <p><strong>Tema observado em:</strong> {q.origins.map((o,i)=>{
     const label=`${boards[o.exam]??o.exam}, ${o.year}, questão ${o.question}`;
-    return <span key={label}>{i>0?'; ':''}{o.url?<a href={o.url} target="_blank" rel="noreferrer">{label}</a>:label}</span>;
+    return <span key={label}>{i>0?'; ':''}{o.url?<a href={o.url} target="_blank" rel="noopener noreferrer">{label}</a>:label}</span>;
    })}. O enunciado deste treino é novo.</p>
-  </>;
+  </div>;
  }
  return <section className="practice-panel">
   {warning&&<p role="status">{warning}</p>}
@@ -110,7 +127,10 @@ export function ResidencyTraining({questions,boards,initialBoard='',initialMode=
     {mode==='simulado'&&<p><strong>Tempo: </strong><span role="timer">{format(elapsed)}</span> · {Object.keys(marks).length} respondidas</p>}
     <fieldset className="answers" disabled={busy||!!result||(mode==='simulado'&&elapsed===0)}>
      <legend className="question-stem">{question.stem}</legend>
-     {question.options.map((opt,i)=><label key={i}><input type="radio" name={question.id} checked={marks[question.id]===i} onChange={()=>setMarks({...marks,[question.id]:i})}/>{letters[i]}. {opt}</label>)}
+     {question.options.map((opt,i)=><label key={i} data-verdict={result?verdict(i,result):undefined}>
+      <input type="radio" name={question.id} checked={marks[question.id]===i} onChange={()=>setMarks({...marks,[question.id]:i})}/>
+      <span><b>{letters[i]}.</b> {opt}{result&&<span className="answer-verdict residency-verdict">{verdictLabel(i,result)}</span>}</span>
+     </label>)}
     </fieldset>
     <label><input type="checkbox" checked={history.doubts.includes(question.id)} onChange={e=>save({...history,doubts:e.target.checked?[...history.doubts,question.id]:history.doubts.filter(id=>id!==question.id)})} disabled={busy}/> Marcar para revisar como dúvida</label>
     <p>
@@ -119,7 +139,7 @@ export function ResidencyTraining({questions,boards,initialBoard='',initialMode=
      <button className="button secondary" type="button" disabled={busy||position===block.length-1} onClick={()=>setPosition(position+1)}>Próxima</button>{' '}
      <button className="button" type="button" disabled={busy} onClick={()=>{const pending=block.filter(q=>!grades[q.id]); if(pending.length)void correct(pending,true);else setDone(true);}}>{mode==='simulado'?'Entregar simulado':'Concluir bloco'}</button>
     </p>
-    {result&&renderExplanation(question,result)}
+    {result&&renderExplanation(question,result,true)}
     {error&&<p role="alert">{error}</p>}
    </>}
  </section>;
