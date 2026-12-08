@@ -1,6 +1,6 @@
 import { sesPb2024Cirurgia, sesPb2024CirurgiaAnnex, abaem20261CirurgiaAnnex, abaem20261Cirurgia, resmedCe20242Annex, resmedCe20242Participant, amrigsAnnex, amrigsParticipants, ampCoremes, ampParticipants, susSp2024Annex, susSp2024Participants, sesGo2022Annex, sesGo2022Participants, sesGo2027Annex, sesGo2027Participants } from '@/lib/residency-participants';
 import unicampOpen from '@/lib/official-data/unicamp-2022-2027-respostas-abertas.json';
-import { compareSesRjSurgery, compareUerjSurgery, compareUnescEsSurgery, compareSesPbSurgery, compareFmuspSurgery, compareUnicampShortOpening, compareHcpaOpening, compareHmtjSurgery, compareAmpSurgery, compareSesGoOpening, compareSusSpClinical, compareSusPeClinical, compareUepaOpening, residencySamples, historicalNotes } from '@/lib/residency-analysis';
+import { compareResmedCeRegularSurgery, compareSesRjSurgery, compareUerjSurgery, compareUnescEsSurgery, compareSesPbSurgery, compareFmuspSurgery, compareUnicampShortOpening, compareHcpaOpening, compareHmtjSurgery, compareAmpSurgery, compareSesGoOpening, compareSusSpClinical, compareSusPeClinical, compareUepaOpening, residencySamples, historicalNotes } from '@/lib/residency-analysis';
 import { residencyArchive, archiveLabels } from '@/lib/residency-archive';
 import { normalize } from '@/lib/areas';
 import { exams, examsFor, regions, specialties } from '@/lib/residency';
@@ -29,6 +29,7 @@ export default async function ResidencyPage({searchParams}:{searchParams:Params}
   const hcpaComparison = selected?.id==='hcpa' && !year ? compareHcpaOpening() : null;
   const hmtjComparison = selected?.id==='hmtj' && !year ? compareHmtjSurgery() : null;
   const fmuspComparison = selected?.id==='fmusp' && !year ? compareFmuspSurgery() : null;
+  const ceRegularComparison = selected?.id==='resmed-ce-regular' && !year ? compareResmedCeRegularSurgery() : null;
   const sesRjComparison = selected?.id==='ses-rj' && !year ? compareSesRjSurgery() : null;
   const uerjComparison = selected?.id==='uerj' && !year ? compareUerjSurgery() : null;
   const unescComparison = selected?.id==='unesc-es' && !year ? compareUnescEsSurgery() : null;
@@ -69,7 +70,7 @@ export default async function ResidencyPage({searchParams}:{searchParams:Params}
       <h2>Modelo: {selected.name}</h2><p>{selected.format}</p><p>{selected.coverage}</p>
       <p><a href={selected.source} target="_blank" rel="noopener noreferrer">Fonte oficial da edição</a>{selected.papers && <> · <a href={selected.papers} target="_blank" rel="noopener noreferrer">Publicações de provas e gabaritos</a></>}</p>
       {historicalNotes[selected.id] && <p>{historicalNotes[selected.id]}</p>}
-      {(selected.id==='ses-rj'||selected.id==='uerj'||selected.id==='uern'||selected.id==='lmecc') && residencyArchive.some(r=>r.exam===selected.id&&r.kind==='prova'&&(!year||String(r.year)===year)) && <p><a className="button" href={'/residencia/oficial?banca='+selected.id}>Abrir cadernos e corrigir minhas respostas</a></p>}
+      {(selected.id==='resmed-ce-regular'||selected.id==='ses-rj'||selected.id==='uerj'||selected.id==='uern'||selected.id==='lmecc') && residencyArchive.some(r=>r.exam===selected.id&&r.kind==='prova'&&(!year||String(r.year)===year)) && <p><a className="button" href={'/residencia/oficial?banca='+selected.id}>Abrir cadernos e corrigir minhas respostas</a></p>}
       {selected.id==='uern' && (!year||year==='2026') && <details open={Boolean(term)}>
         <summary>Programas que compartilham o caderno da UERN em 2026</summary>
         <ul className="file-list"><li>Mossoró · Clínica Médica, Ginecologia e Obstetrícia e Medicina de Família e Comunidade.</li><li>Pau dos Ferros · Medicina de Família e Comunidade.</li></ul>
@@ -92,6 +93,11 @@ export default async function ResidencyPage({searchParams}:{searchParams:Params}
         <ul className="file-list">{sesPb2024Cirurgia.map(city=><li key={city}>{city}</li>)}</ul>
         <p><a href={sesPb2024CirurgiaAnnex} target="_blank" rel="noopener noreferrer">Conferir o edital republicado</a></p>
       </details>}
+      {ceRegularComparison && <section className="area-section">
+        <h3>SURCE regular: Cirurgia Geral em 2022, 2023 e 2024</h3>
+        <p>{ceRegularComparison.total} questões (20 de cada caderno). As anuladas aparecem como temas cobrados, mas não reduzem a nota da folha. Os suplementos não entram neste comparativo.</p>
+        <ul className="area-grid">{ceRegularComparison.topics.map(([topic,n])=><li key={topic} className="area-card"><strong>{topic}: {n}/{ceRegularComparison.total}</strong><progress value={n} max={ceRegularComparison.total} aria-label={topic}/></li>)}</ul>
+      </section>}
       {sesRjComparison && <section className="area-section">
         <h3>SES-RJ: Cirurgia Geral nos cadernos Fundatec de 2025 e 2026</h3>
         <p>{sesRjComparison.total} questões de Cirurgia (12 por edição). O recorte histórico de 2022 foi organizado pelo CEPUERJ e não entra nesta comparação.</p>

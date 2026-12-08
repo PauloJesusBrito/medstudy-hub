@@ -1,4 +1,5 @@
 import raw from './official-data/residency-original-v1.json';
+import ceRegular from './official-data/residency-original-resmed-ce-2023-2024.json';
 import sesRj from './official-data/residency-original-ses-rj-2025-2026.json';
 import uerj from './official-data/residency-original-uerj-2027.json';
 import unesc from './official-data/residency-original-unesc-es-2025.json';
@@ -9,7 +10,7 @@ import sesPb from './official-data/residency-original-ses-pb.json';
 import abaem from './official-data/residency-original-abaem-2026.json';
 import type { ResidencyEvidence, ResidencyGrade, ResidencyPrompt } from './residency-training';
 type Verified=ResidencyPrompt&{answer:number;explanations:string[];evidence:ResidencyEvidence};
-const content:readonly Verified[]=[...raw,...abaem,...sesPb,...uespi,...palmas,...uern,...unesc,...uerj,...sesRj];
+const content:readonly Verified[]=[...raw,...abaem,...sesPb,...uespi,...palmas,...uern,...unesc,...uerj,...sesRj,...ceRegular];
 const index=new Map(content.map(q=>[q.id,q]));
 export const publicResidencyTraining = ():ResidencyPrompt[]=>content.map(({id,area,theme,stem,options,origins})=>({id,area,theme,stem,options,origins}));
 export function gradeResidencyTraining(ids:readonly string[], choices:readonly (number|null)[]):ResidencyGrade[]|null {

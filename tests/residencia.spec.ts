@@ -442,3 +442,12 @@ test('SES-RJ tem três folhas corrigíveis e não mistura a UERJ nem matrizes no
  await expect(page.getByRole('link',{name:/SES-RJ 20[0-9][0-9] · acesso direto/})).toHaveCount(3);
  await expect(page.getByRole('link',{name:/UERJ 20[0-9][0-9] · acesso direto/})).toHaveCount(0);
 });
+
+test('SURCE regular exibe as três folhas sem misturar a suplementar',async({page})=>{
+ await page.goto('/residencia?uf=CE&selecao=resmed-ce-regular');
+ await expect(page.getByRole('heading',{name:'SURCE regular: Cirurgia Geral em 2022, 2023 e 2024'})).toBeVisible();
+ await expect(page.getByText('Cuidados perioperatórios, nutrição e complicações: 15/60',{exact:true})).toBeVisible();
+ await page.getByRole('link',{name:'Abrir cadernos e corrigir minhas respostas'}).click();
+ await expect(page.getByRole('link',{name:/RESMED\/CE 20[0-9][0-9] · regular, acesso direto/})).toHaveCount(3);
+ await expect(page.getByRole('link',{name:'PSU-RESMED/CE 2024.2 — Acesso direto suplementar',exact:true})).toHaveCount(0);
+});

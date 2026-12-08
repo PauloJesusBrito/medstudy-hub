@@ -1,0 +1,68 @@
+[
+  {
+    "id": "res-surce-2024-checklist-sign-in-sangramento",
+    "area": "Cirurgia",
+    "theme": "Checklist de cirurgia segura: risco de sangramento na indução",
+    "stem": "Em uma simulação de segurança cirúrgica, a equipe estima perda de 900 mL durante uma operação pélvica eletiva em adulto. No momento pré-anestésico, qual informação precisa ser confirmada ao marcar o item de risco de perda sanguínea no checklist da OMS?",
+    "options": [
+      "Se a amostra para anatomopatologia já recebeu a etiqueta definitiva.",
+      "Se a contagem final de compressas foi concluída.",
+      "Se o acesso venoso apropriado e a reposição de fluidos foram planejados.",
+      "Se o balanço de perdas reais já foi registrado na saída da sala."
+    ],
+    "answer": 2,
+    "explanations": [
+      "A identificação de amostras pertence à etapa final, não ao planejamento de sangramento antes da indução.",
+      "A contagem final é realizada na etapa de saída, e não substitui o preparo hemodinâmico.",
+      "Perda prevista acima de 500 mL em adultos aciona a checagem do acesso (dois venosos ou acesso central, conforme plano) e dos fluidos antes da indução.",
+      "Registrar a perda real no fim não substitui antecipar o risco e preparar a resposta."
+    ],
+    "evidence": {
+      "title": "OMS · Surgical Safety Checklist",
+      "url": "https://www.who.int/docs/default-source/patient-safety/9789241598590-eng-checklist.pdf",
+      "year": 2009,
+      "section": "Before induction of anaesthesia: risk of >500 mL blood loss"
+    },
+    "origins": [
+      {
+        "exam": "resmed-ce-regular",
+        "year": 2024,
+        "question": 1,
+        "url": "https://cdn.medblog.estrategiaeducacional.com.br/wp-content/uploads/2023/11/PROVA-ACESSO-DIRETO.pdf#page=2"
+      }
+    ]
+  },
+  {
+    "id": "res-surce-2023-diastase-sem-hernia-ehs",
+    "area": "Cirurgia",
+    "theme": "Definição de diástase dos retos e distinção de hérnia",
+    "stem": "Em um ambulatório simulado, a ultrassonografia de um homem com abaulamento mediano ao contrair o abdome mede 2,7 cm entre os retos. A linha alba é contínua e não há defeito fascial focal. Como a European Hernia Society classifica esse achado?",
+    "options": [
+      "Diástase dos retos, pois o afastamento excede 2 cm sem demonstrar um defeito herniário.",
+      "Hérnia umbilical, pois todo afastamento acima de 2 cm configura um defeito da fáscia.",
+      "Hérnia de Spiegel, porque afastamento mediano é característico dessa hérnia lateral.",
+      "Afastamento dentro da definição de normalidade; a diretriz só define diástase a partir de 5 cm."
+    ],
+    "answer": 0,
+    "explanations": [
+      "A EHS define diástase como alargamento da linha alba acima de 2 cm; isso pode ocorrer sem hérnia concomitante.",
+      "Uma hérnia exige um defeito focal; a separação dos retos, por si só, não o demonstra.",
+      "O achado descrito é mediano, e não um defeito lateral típico da hérnia de Spiegel.",
+      "O critério de definição usado pela EHS é mais de 2 cm, não 5 cm."
+    ],
+    "evidence": {
+      "title": "European Hernia Society · Guidelines on management of rectus diastasis",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10364860/",
+      "year": 2021,
+      "section": "KQ1: definição de afastamento acima de 2 cm"
+    },
+    "origins": [
+      {
+        "exam": "resmed-ce-regular",
+        "year": 2023,
+        "question": 4,
+        "url": "https://cdn.medblog.estrategiaeducacional.com.br/wp-content/uploads/2022/11/PROVA-ACESSO-DIRETO-2023.pdf#page=2"
+      }
+    ]
+  }
+]

@@ -5,7 +5,7 @@ export const metadata = { title: 'Cadernos oficiais de Residência' };
 type Params = Promise<{ prova?: string | string[]; banca?: string | string[] }>;
 export default async function OfficialResidencyPage({searchParams}:{searchParams:Params}) {
   const {prova,banca}=await searchParams;
-  const board=banca==='ses-rj'||banca==='uerj'||banca==='uern'||banca==='lmecc'||banca==='palmas'||banca==='uespi'||banca==='uespi-supl'||banca==='ses-pb'||banca==='ses-pb-rem'||banca==='abaem'||banca==='abaem-supl'||banca==='unitins'||banca==='amp'||banca==='amrigs'||banca==='fmusp'||banca==='enare'||banca==='uepa'||banca==='uepa-supl'||banca==='sus-pe'||banca==='sus-sp'||banca==='ses-go'||banca==='psu-go'||banca==='ses-df'||banca==='resmed-ce'||banca==='hmtj'||banca==='hcpa'||banca==='unicamp'||banca==='hcfmrp' ? banca : '';
+  const board=banca==='ses-rj'||banca==='uerj'||banca==='uern'||banca==='lmecc'||banca==='palmas'||banca==='uespi'||banca==='uespi-supl'||banca==='ses-pb'||banca==='ses-pb-rem'||banca==='abaem'||banca==='abaem-supl'||banca==='unitins'||banca==='amp'||banca==='amrigs'||banca==='fmusp'||banca==='enare'||banca==='uepa'||banca==='uepa-supl'||banca==='sus-pe'||banca==='sus-sp'||banca==='ses-go'||banca==='psu-go'||banca==='ses-df'||banca==='resmed-ce-regular'||banca==='resmed-ce'||banca==='hmtj'||banca==='hcpa'||banca==='unicamp'||banca==='hcfmrp' ? banca : '';
   const selected=typeof prova==='string' && publicOfficialSheet(prova);
   return <>
     <p><a href={board ? '/residencia?selecao='+board+'#modelo' : '/residencia'}>Voltar ao acervo de Residência</a></p>
@@ -37,7 +37,8 @@ export default async function OfficialResidencyPage({searchParams}:{searchParams
       <a href="/residencia/oficial?banca=ses-go" aria-current={board==='ses-go'?'page':undefined}>SES-GO (UFG)</a>
       <a href="/residencia/oficial?banca=psu-go" aria-current={board==='psu-go'?'page':undefined}>PSU Goiás (AGRM)</a>
       <a href="/residencia/oficial?banca=ses-df" aria-current={board==='ses-df'?'page':undefined}>SES-DF</a>
-      <a href="/residencia/oficial?banca=resmed-ce" aria-current={board==='resmed-ce'?'page':undefined}>PSU-RESMED/CE</a>
+      <a href="/residencia/oficial?banca=resmed-ce-regular" aria-current={board==='resmed-ce-regular'?'page':undefined}>SURCE regular</a>
+      <a href="/residencia/oficial?banca=resmed-ce" aria-current={board==='resmed-ce'?'page':undefined}>PSU-RESMED/CE suplementar</a>
       <a href="/residencia/oficial?banca=hmtj" aria-current={board==='hmtj'?'page':undefined}>HMTJ — Juiz de Fora</a>
       <a href="/residencia/oficial?banca=hcpa" aria-current={board==='hcpa'?'page':undefined}>HCPA — Porto Alegre</a>
       <a href="/residencia/oficial?banca=unicamp" aria-current={board==='unicamp'?'page':undefined}>Unicamp / FCM</a>
