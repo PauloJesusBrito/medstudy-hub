@@ -162,6 +162,11 @@ export default async function ResidencyPage({searchParams}:{searchParams:Params}
         <ul className="area-grid">{specialties.map(area=><li className="area-card" key={area}><strong>{area}: 20/100</strong><progress value={20} max={100} aria-label={'Enare FGV — '+area}/></li>)}</ul>
         <a href="/residencia/oficial?banca=enare&prova=enare-2024-tipo-2">Abrir a folha oficial do Tipo 2 (FGV)</a>
       </section>}
+      {selected.id==='enare' && (!year||year==='2025'||year==='2026') && <section className="area-section">
+        <h3>{year ? 'Enamed '+year+' (Inep): 100 questões classificadas' : 'Enamed (Inep): 200 questões em dois cadernos'}</h3>
+        <p>Aplicações regulares, Caderno 1 de cada edição. Os temas são classificados pelo conteúdo predominante e usam as mesmas categorias de estudo para 2025 e 2026. Os gráficos abaixo mostram cada edição separadamente, sem somar reaplicações ou a prova FGV.</p>
+        <p>{(!year||year==='2025') && <a className="button secondary" href="/residencia/oficial?banca=enare&prova=enamed-2025-caderno-1">Corrigir Enamed 2025</a>}{' '}{(!year||year==='2026') && <a className="button secondary" href="/residencia/oficial?banca=enare&prova=enamed-2026-caderno-1">Corrigir Enamed 2026</a>}</p>
+      </section>}
       {selected.id==='unitins' && <section className="area-section">
         <h3>Unitins 2026: análise do caderno completo</h3>
         <p>80 questões classificadas nas cinco áreas. Foi a primeira edição do programa em Augustinópolis, portanto o gráfico descreve o caderno, não uma tendência de cinco anos. Os temas das anuladas aparecem na análise mas não entram no percentual de estudo da folha de respostas.</p>

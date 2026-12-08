@@ -6,7 +6,7 @@ import unicampSamples from './official-data/unicamp-2023-2027-amostras-manha.jso
 import hcpaSamples from './official-data/hcpa-2022-2027-analise-inicial.json';
 import hmtjSamples from './official-data/hmtj-2024-2025-analise-cirurgia.json';
 import ceSamples from './official-data/resmed-ce-2024-2-classificacao.json';
-import enamedSamples from './official-data/enamed-2025-2026-amostras-iniciais.json';
+import enamedComplete from './official-data/enamed-2025-2026-classificacao-completa.json';
 import dfSamples from './official-data/ses-df-2024-analise-inicial.json';
 import sesgoSamples from './official-data/sesgo-2022-2026-amostras-iniciais.json';
 import susspSamples from './official-data/sussp-2022-2026-amostras-clinica-medica.json';
@@ -25,7 +25,7 @@ export const residencySamples:readonly Sample[]=[{
  groups:[
   ['Infecções e uso de antimicrobianos',[2,4,6,7,8,16,19]],['Neurologia e saúde mental',[3,12,13,20]],['Endocrinologia e metabolismo',[1,5,9]],['Doenças respiratórias crônicas',[15,18]],['Cardiologia',[17]],['Nefrologia',[14]],['Reumatologia',[11]],['Imunização',[10]],
  ],
-},...[enareClinica,enareCirurgia,...enareFgvFinalBlocks,...ampSamples,...uepaSamples,...uepaSupplemental,...suspeSamples,...susspSamples,...sesgoSamples,...sesGo2027,...dfSamples,...enamedSamples,...ceSamples,...hmtjSamples,...hcpaSamples,...unicampSamples,...hcfmrpSamples,...fmuspSurgery,...unitinsComplete].map(s=>({...s,groups:s.groups.filter(g=>(g[1] as number[]).length) as [string, number[]][] }))];
+},...[enareClinica,enareCirurgia,...enareFgvFinalBlocks,...ampSamples,...uepaSamples,...uepaSupplemental,...suspeSamples,...susspSamples,...sesgoSamples,...sesGo2027,...dfSamples,...enamedComplete,...ceSamples,...hmtjSamples,...hcpaSamples,...unicampSamples,...hcfmrpSamples,...fmuspSurgery,...unitinsComplete].map(s=>({...s,groups:s.groups.filter(g=>(g[1] as number[]).length) as [string, number[]][] }))];
 
 export const historicalNotes:Record<string,string> = {
  enare:'Compare Enamed 2025/2026 com Enamed; as edições anteriores do Enare têm banca e matriz próprias. Não agregamos os dois períodos num ranking único.',

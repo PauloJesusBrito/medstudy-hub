@@ -1,0 +1,330 @@
+[
+  {
+    "exam": "enare",
+    "year": 2025,
+    "label": "Enamed 2025 · aplicação regular · Caderno 1 completo",
+    "scope": "100 questões da aplicação regular, com um tema predominante por posição. Os grupos são categorias de estudo do Hub, não divisões oficiais do Inep. A reaplicação e a FGV não entram. Anuladas ou excluídas constam no mapa de temas, não na nota de estudo.",
+    "source": "https://download.inep.gov.br/enamed/provas_e_gabaritos/2025_caderno_1_preliminar.pdf",
+    "groups": [
+      [
+        "Pediatria, neonatologia e puericultura",
+        [
+          2,
+          16,
+          23,
+          30,
+          37,
+          42,
+          52,
+          59,
+          73,
+          80,
+          92,
+          95,
+          97
+        ]
+      ],
+      [
+        "Doenças infecciosas, imunização e prevenção de IST",
+        [
+          5,
+          9,
+          20,
+          26,
+          33,
+          40,
+          45,
+          47,
+          76,
+          79,
+          90,
+          96
+        ]
+      ],
+      [
+        "Cirurgia, trauma, toxicologia e outras urgências",
+        [
+          3,
+          10,
+          17,
+          24,
+          43,
+          48,
+          53,
+          67,
+          74,
+          85,
+          93
+        ]
+      ],
+      [
+        "Saúde mental, desenvolvimento comportamental e uso de substâncias",
+        [
+          7,
+          14,
+          21,
+          28,
+          35,
+          57,
+          64,
+          69,
+          71,
+          78
+        ]
+      ],
+      [
+        "Endocrinologia, nefrologia e reumatologia",
+        [
+          8,
+          15,
+          27,
+          41,
+          46,
+          50,
+          58,
+          66,
+          87
+        ]
+      ],
+      [
+        "Ginecologia, saúde sexual e rastreamento",
+        [
+          4,
+          18,
+          49,
+          54,
+          61,
+          68,
+          75,
+          83,
+          94
+        ]
+      ],
+      [
+        "Obstetrícia, pré-natal e puerpério",
+        [
+          11,
+          25,
+          32,
+          39,
+          44,
+          82,
+          89,
+          99,
+          100
+        ]
+      ],
+      [
+        "Cardiologia, neurologia e hematologia clínica",
+        [
+          1,
+          19,
+          22,
+          29,
+          36,
+          65,
+          86,
+          91
+        ]
+      ],
+      [
+        "Gastroenterologia, hepatologia e urologia",
+        [
+          31,
+          38,
+          51,
+          60,
+          72,
+          81,
+          88,
+          98
+        ]
+      ],
+      [
+        "Atenção primária, cuidado longitudinal e redes",
+        [
+          6,
+          12,
+          55,
+          62,
+          77,
+          84
+        ]
+      ],
+      [
+        "Epidemiologia, vigilância e promoção da saúde",
+        [
+          13,
+          34,
+          56,
+          63,
+          70
+        ]
+      ]
+    ]
+  },
+  {
+    "exam": "enare",
+    "year": 2026,
+    "label": "Enamed 2026 · aplicação regular · Caderno 1 completo",
+    "scope": "100 questões da aplicação regular, com um tema predominante por posição. Os grupos são categorias de estudo do Hub, não divisões oficiais do Inep. A reaplicação e a FGV não entram. Anuladas ou excluídas constam no mapa de temas, não na nota de estudo.",
+    "source": "https://download.inep.gov.br/enamed/provas_e_gabaritos/2026_caderno_1.pdf",
+    "groups": [
+      [
+        "Pediatria, neonatologia e puericultura",
+        [
+          2,
+          9,
+          16,
+          23,
+          30,
+          31,
+          33,
+          37,
+          42,
+          52,
+          53,
+          59,
+          66,
+          72,
+          92,
+          97,
+          98
+        ]
+      ],
+      [
+        "Epidemiologia, vigilância e promoção da saúde",
+        [
+          6,
+          19,
+          20,
+          27,
+          34,
+          35,
+          50,
+          56,
+          63,
+          77,
+          80,
+          100
+        ]
+      ],
+      [
+        "Saúde mental, desenvolvimento comportamental e uso de substâncias",
+        [
+          7,
+          14,
+          21,
+          28,
+          47,
+          57,
+          69,
+          71,
+          76,
+          85,
+          87,
+          95
+        ]
+      ],
+      [
+        "Cirurgia, trauma, toxicologia e outras urgências",
+        [
+          3,
+          10,
+          17,
+          24,
+          38,
+          41,
+          43,
+          48,
+          51,
+          60,
+          67
+        ]
+      ],
+      [
+        "Doenças infecciosas, imunização e prevenção de IST",
+        [
+          5,
+          12,
+          15,
+          26,
+          45,
+          65,
+          73,
+          79,
+          86,
+          90
+        ]
+      ],
+      [
+        "Atenção primária, cuidado longitudinal e redes",
+        [
+          13,
+          62,
+          64,
+          70,
+          83,
+          84,
+          88,
+          93
+        ]
+      ],
+      [
+        "Cardiologia, neurologia e hematologia clínica",
+        [
+          1,
+          8,
+          29,
+          36,
+          40,
+          46,
+          55,
+          91
+        ]
+      ],
+      [
+        "Obstetrícia, pré-natal e puerpério",
+        [
+          11,
+          18,
+          32,
+          39,
+          44,
+          54,
+          82,
+          99
+        ]
+      ],
+      [
+        "Ginecologia, saúde sexual e rastreamento",
+        [
+          4,
+          25,
+          49,
+          61,
+          75,
+          89,
+          94
+        ]
+      ],
+      [
+        "Endocrinologia, nefrologia e reumatologia",
+        [
+          22,
+          68,
+          78,
+          96
+        ]
+      ],
+      [
+        "Gastroenterologia, hepatologia e urologia",
+        [
+          58,
+          74,
+          81
+        ]
+      ]
+    ]
+  }
+]
