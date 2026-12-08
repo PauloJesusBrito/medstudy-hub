@@ -252,3 +252,21 @@ test('Unitins de Augustinópolis usa uma só prova e não é o processo de Palma
  expect(blocks.flatMap(b=>b.groups.flatMap(([,xs])=>xs)).sort((a,b)=>a-b)).toEqual(Array.from({length:80},(_,i)=>i+1));
  expect(examsFor('TO','','').some(e=>e.id==='palmas')).toBe(true);
 });
+
+test('ABAEM regular e suplementar têm folhas e denominadores próprios',()=>{
+ for(const [id,number,answer] of [['abaem',8,'B'],['abaem-supl',34,'A']] as const){
+  const sheets=publicOfficialSheets(id);
+  expect(sheets).toHaveLength(1);
+  const [sheet]=sheets;
+  expect(sheet).toMatchObject({questions:45,alternatives:4,officialTime:false});
+  expect(sheet.note).toContain('não é a nota oficial');
+  const key=findOfficialSheet(sheet.id)!.answers;
+  expect(key.every(x=>x==='A'||x==='B'||x==='C'||x==='D')).toBe(true);
+  expect(key[number-1]).toBe(answer);
+  const blocks=residencySamples.filter(x=>x.exam===id);
+  expect(blocks.map(x=>x.groups.flatMap(([,items])=>items).length)).toEqual([9,9,9,9,9]);
+  expect(blocks.flatMap(x=>x.groups.flatMap(([,items])=>items)).sort((a,b)=>a-b)).toEqual(Array.from({length:45},(_,i)=>i+1));
+ }
+ expect(examsFor('BA','','').map(x=>x.id)).toEqual(['abaem','abaem-supl']);
+ expect(residencyArchive.find(x=>x.exam==='abaem'&&x.year===2027&&x.kind==='gabarito')?.notes).toContain('Preliminar');
+});

@@ -1,0 +1,68 @@
+[
+  {
+    "id": "res-abaem-supl-pncp-matriciamento-e-vinculo",
+    "area": "Medicina Preventiva e APS",
+    "theme": "Cuidados paliativos no SUS",
+    "stem": "Uma mulher com doença neuromuscular progressiva recebe visitas da equipe de Saúde da Família. Ela e a filha já discutiram o que consideram prioritário para os próximos meses. A equipe solicita apoio matricial para lidar com barreiras de comunicação e organizar o acesso a profissionais da rede. Qual ação preserva a continuidade do cuidado?",
+    "options": [
+      "Encerrar o acompanhamento na unidade após a primeira avaliação matricial.",
+      "Aguardar a próxima internação para elaborar um plano de cuidados.",
+      "Atualizar o plano com a paciente e a família, pactuar responsabilidades com a rede e manter o acompanhamento pela equipe de referência.",
+      "Delegar à família a coordenação entre os serviços e restringir a unidade à renovação de receitas."
+    ],
+    "answer": 2,
+    "explanations": [
+      "O matriciamento dá retaguarda às equipes da rede; não implica encerrar o vínculo com a unidade.",
+      "A política prevê oferta precoce nos pontos da rede e planejamento contínuo, não condicionado à internação.",
+      "O plano deve orientar cuidado integrado e contínuo. O apoio matricial qualifica esse cuidado e permite compartilhar responsabilidades.",
+      "A família participa das decisões, mas a equipe também tem responsabilidade pela articulação da rede e pela continuidade assistencial."
+    ],
+    "evidence": {
+      "title": "Ministério da Saúde. Portaria GM/MS nº 3.681/2024, texto republicado. Arts. 5º, 8º e 9º e seção sobre EMCP.",
+      "url": "https://bvsms.saude.gov.br/bvs/saudelegis/gm/2024/prt3681_14_06_2024_rep.html",
+      "year": 2024,
+      "section": "Arts. 5º, 8º e 9º e atribuições da EMCP"
+    },
+    "origins": [
+      {
+        "exam": "abaem-supl",
+        "year": 2026,
+        "question": 44,
+        "url": "https://strixeducacao.com.br/wp-content/uploads/2026/03/ABAEM_2026-2_ACESSO-DIRETO.pdf#page=12"
+      }
+    ]
+  },
+  {
+    "id": "res-abaem-supl-ausencia-ensaio-atencao",
+    "area": "Pediatria",
+    "theme": "Epilepsia de ausência",
+    "stem": "Em um seminário, uma residente apresenta um ensaio randomizado com crianças recém-diagnosticadas com epilepsia de ausência. O estudo comparou etossuximida, ácido valproico e lamotrigina como monoterapia inicial. Além das falhas de tratamento, os autores avaliaram atenção. Qual interpretação dos resultados iniciais está correta?",
+    "options": [
+      "Etossuximida e valproato tiveram proporções semelhantes de crianças sem falha terapêutica; disfunção atencional foi mais frequente com valproato.",
+      "Lamotrigina apresentou a maior proporção de crianças sem falha terapêutica.",
+      "A frequência de disfunção atencional foi maior com etossuximida do que com valproato.",
+      "O estudo demonstrou superioridade da etossuximida para prevenir qualquer tipo de crise generalizada."
+    ],
+    "answer": 0,
+    "explanations": [
+      "A diferença no desfecho combinado entre esses dois grupos não foi significativa, e o estudo encontrou mais disfunção atencional com valproato. Isso não constitui teste formal de equivalência.",
+      "A proporção sem falha foi menor com lamotrigina do que com os outros dois fármacos.",
+      "A diferença observada foi no sentido oposto.",
+      "O ensaio avaliou monoterapia inicial na epilepsia de ausência da infância. Não sustenta a generalização para qualquer síndrome ou tipo de crise."
+    ],
+    "evidence": {
+      "title": "Glauser et al. N Engl J Med. 2010;362:790–799. Ensaio randomizado duplo-cego.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20200383/",
+      "year": 2010,
+      "section": "Resultados em 16 semanas: falha de tratamento e atenção"
+    },
+    "origins": [
+      {
+        "exam": "abaem-supl",
+        "year": 2026,
+        "question": 36,
+        "url": "https://strixeducacao.com.br/wp-content/uploads/2026/03/ABAEM_2026-2_ACESSO-DIRETO.pdf#page=9"
+      }
+    ]
+  }
+]

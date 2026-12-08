@@ -336,3 +336,20 @@ test('Tocantins tem caderno Unitins com gabarito definitivo separado de Palmas',
  await expect(page).toHaveURL(/\/residencia\/oficial\?banca=unitins$/);
  await expect(page.getByText('80 questões · Gabarito definitivo disponível',{exact:true})).toHaveCount(1);
 });
+
+test('Bahia permite buscar por instituição e separa 2026.1, 2026.2 e 2027',async({page})=>{
+ await page.goto('/residencia?uf=BA&ano=2026&selecao=abaem&busca=Itabuna');
+ await expect(page.getByRole('heading',{name:/Modelo: ABAEM.*regular/})).toBeVisible();
+ await expect(page.getByText('Hospital de Base Luís Eduardo Magalhães – Itabuna',{exact:true})).toBeVisible();
+ await page.getByRole('link',{name:'Abrir cadernos e corrigir minhas respostas'}).click();
+ await expect(page.getByRole('link',{name:/ABAEM Bahia 2026\.1/})).toBeVisible();
+ await expect(page.getByRole('link',{name:/ABAEM Bahia 2026\.2/})).toHaveCount(0);
+ await page.getByRole('link',{name:'ABAEM Bahia suplementar'}).click();
+ await expect(page.getByRole('link',{name:/ABAEM Bahia 2026\.2/})).toBeVisible();
+ await expect(page.getByRole('link',{name:/ABAEM Bahia 2026\.1/})).toHaveCount(0);
+ await page.goto('/residencia?uf=BA&ano=2027&selecao=abaem');
+ await expect(page.getByRole('heading',{name:/Modelo: ABAEM.*regular/})).toBeVisible();
+ await expect(page.getByRole('link',{name:'Abrir cadernos e corrigir minhas respostas'})).toHaveCount(0);
+ await page.goto('/residencia/treino?selecao=abaem-supl');
+ await expect(page.getByRole('heading',{name:'Questões inéditas de Residência'})).toBeVisible();
+});
