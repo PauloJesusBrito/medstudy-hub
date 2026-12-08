@@ -156,6 +156,15 @@ export default async function ResidencyPage({searchParams}:{searchParams:Params}
         <p>{suspeComparison.total} questões classificadas: os 20 itens do bloco de Clínica Médica de cada edição, de 2022 a 2026. Inclui temas de questões anuladas que apareceram. Não representa as outras quatro áreas.</p>
         <ul className="area-grid">{suspeComparison.topics.map(([name,count])=><li key={name} className="area-card"><strong>{name}: {count}/{suspeComparison.total}</strong><progress aria-label={name} value={count} max={suspeComparison.total}/></li>)}</ul>
       </section>}
+      {selected.id==='unitins' && <section className="area-section">
+        <h3>Unitins 2026: análise do caderno completo</h3>
+        <p>80 questões classificadas nas cinco áreas. Foi a primeira edição do programa em Augustinópolis, portanto o gráfico descreve o caderno, não uma tendência de cinco anos. Os temas das anuladas aparecem na análise mas não entram no percentual de estudo da folha de respostas.</p>
+        <ul className="area-grid">{residencySamples.filter(a=>a.exam==='unitins' && a.year===2026).map(a=>{
+          const count=a.groups.reduce((sum,[,items])=>sum+items.length,0);
+          const area=a.label.split(' · ')[1];
+          return <li key={a.label} className="area-card"><strong>{area}: {count}/80</strong><progress value={count} max={80} aria-label={area}/></li>;
+        })}</ul>
+      </section>}
       {residencySamples.filter(a=>a.exam===selected.id && (!year || String(a.year)===year)).map(a=>{
         const n=a.groups.reduce((sum,[,items])=>sum+items.length,0);
         return <section className="area-section" key={a.label}>

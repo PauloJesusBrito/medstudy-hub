@@ -2881,5 +2881,71 @@
         "url": "https://unitins.br/Concursos/download/arquivos/%5B639061603595942394%5Dcadernodeprovasresidenciamedica.pdf"
       }
     ]
+  },
+  {
+    "area": "Cirurgia",
+    "id": "res-unitins-2026-coledocolitiase-criterio-bilirrubina-ducto",
+    "theme": "Critério combinado de alto risco de coledocolitíase",
+    "stem": "Em um exercício de estratificação, quatro perfis têm suspeita de coledocolitíase, vesícula presente, ausência de colangite e nenhum cálculo visível no colédoco. Segundo a ASGE, qual perfil preenche o critério combinado de alto risco?",
+    "options": [
+      "Bilirrubina total 4,6 mg/dL e colédoco 5 mm.",
+      "Bilirrubina total 3,0 mg/dL e colédoco 9 mm.",
+      "Bilirrubina total 4,6 mg/dL e colédoco 9 mm.",
+      "Bilirrubina total 1,5 mg/dL e colédoco 5 mm."
+    ],
+    "answer": 2,
+    "explanations": [
+      "Bilirrubina acima de 4, isoladamente, não atende a esse critério.",
+      "A dilatação é um achado relevante, mas precisa acompanhar bilirrubina acima de 4 nesse critério.",
+      "Os dois componentes estão presentes: bilirrubina total acima de 4 e colédoco acima de 6 mm com vesícula presente.",
+      "Nenhum dos dois critérios combinados está presente."
+    ],
+    "evidence": {
+      "title": "ASGE · Diretriz de coledocolitíase",
+      "url": "https://www.asge.org/home/resources/publications/guidelines/asge-guideline-on-the-role-of-endoscopy-in-the-evaluation-and-management-of-choledocholithiasis",
+      "year": 2019,
+      "section": "Estratificação de risco · Tabela 15"
+    },
+    "origins": [
+      {
+        "exam": "unitins",
+        "year": 2026,
+        "question": 26,
+        "url": "https://unitins.br/Concursos/download/arquivos/%5B639061603595942394%5Dcadernodeprovasresidenciamedica.pdf"
+      }
+    ]
+  },
+  {
+    "area": "Cirurgia",
+    "id": "res-unitins-2026-pionefrose-cultura-segunda-amostra",
+    "theme": "Cultura de urina após descompressão de sistema infectado",
+    "stem": "Ao revisar o protocolo de coleta do hospital para infecção urinária com obstrução por cálculo, a equipe já incluiu culturas antes do procedimento, sem atrasar o tratamento. Qual coleta adicional a EAU recomenda registrar no protocolo?",
+    "options": [
+      "Coletar novamente urina para cultura e teste de sensibilidade.",
+      "Aguardar a retirada definitiva do cálculo antes de qualquer nova cultura.",
+      "Usar apenas o exame de urina simples, pois o antibiograma não altera a avaliação.",
+      "Suspender o antibiótico até poder coletar nova amostra sem tratamento."
+    ],
+    "answer": 0,
+    "explanations": [
+      "A EAU recomenda nova coleta de urina após descompressão para orientar o ajuste do antibiótico.",
+      "O tratamento do cálculo pode ser postergado até a resolução da sepse; não é necessário postergar a cultura.",
+      "A cultura e a sensibilidade ajudam a reavaliar o antimicrobiano.",
+      "A coleta pós-drenagem não exige suspender a terapia da sepse."
+    ],
+    "evidence": {
+      "title": "European Association of Urology · Urolitíase",
+      "url": "https://uroweb.org/guidelines/urolithiasis/chapter/guidelines",
+      "year": 2026,
+      "section": "Seção 3.4.2 · Sepse ou anúria em rim obstruído"
+    },
+    "origins": [
+      {
+        "exam": "unitins",
+        "year": 2026,
+        "question": 34,
+        "url": "https://unitins.br/Concursos/download/arquivos/%5B639061603595942394%5Dcadernodeprovasresidenciamedica.pdf"
+      }
+    ]
   }
 ]
