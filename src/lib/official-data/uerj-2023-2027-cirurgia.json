@@ -1,0 +1,342 @@
+[
+  {
+    "exam": "uerj",
+    "year": 2023,
+    "area": "Cirurgia",
+    "label": "UERJ 2023 · Cirurgia Geral",
+    "source": "https://www.oscelabs.com.br/provas-antigas/pdf/psu/uerj-2023-r1-objetiva-prova.pdf#page=8",
+    "scope": "Bloco completo de Cirurgia: 20 de 100 questões (posições 21–40). O caderno do CEPUERJ está em cópia externa. Não inclui outras áreas.",
+    "groups": [
+      [
+        "Trauma, choque e ressuscitação",
+        [
+          21,
+          29,
+          37
+        ]
+      ],
+      [
+        "Cirurgia vascular",
+        [
+          22
+        ]
+      ],
+      [
+        "Abdome agudo e cirurgia colorretal",
+        [
+          23,
+          27
+        ]
+      ],
+      [
+        "Hérnias da parede abdominal",
+        [
+          24,
+          33
+        ]
+      ],
+      [
+        "Cuidados perioperatórios, nutrição e complicações",
+        [
+          25,
+          26,
+          30,
+          34,
+          36
+        ]
+      ],
+      [
+        "Cirurgia hepatobiliar e pancreática",
+        [
+          28,
+          32,
+          40
+        ]
+      ],
+      [
+        "Tireoide, paratireoide e adrenal",
+        [
+          31
+        ]
+      ],
+      [
+        "Esôfago, estômago e cirurgia bariátrica",
+        [
+          35,
+          38
+        ]
+      ],
+      [
+        "Outros temas de oncologia cirúrgica",
+        [
+          39
+        ]
+      ]
+    ]
+  },
+  {
+    "exam": "uerj",
+    "year": 2024,
+    "area": "Cirurgia",
+    "label": "UERJ 2024 · Cirurgia Geral",
+    "source": "https://www.oscelabs.com.br/provas-antigas/pdf/psu/uerj-2024-r1-objetiva-prova.pdf#page=8",
+    "scope": "Bloco completo de Cirurgia: 20 de 100 questões (posições 21–40). O caderno do CEPUERJ está em cópia externa. Não inclui outras áreas.",
+    "groups": [
+      [
+        "Cuidados perioperatórios, nutrição e complicações",
+        [
+          21,
+          30,
+          33,
+          34,
+          36,
+          38
+        ]
+      ],
+      [
+        "Esôfago, estômago e cirurgia bariátrica",
+        [
+          22,
+          27,
+          31
+        ]
+      ],
+      [
+        "Outros temas de oncologia cirúrgica",
+        [
+          23,
+          32
+        ]
+      ],
+      [
+        "Tireoide, paratireoide e adrenal",
+        [
+          24,
+          25,
+          35
+        ]
+      ],
+      [
+        "Abdome agudo e cirurgia colorretal",
+        [
+          26,
+          29
+        ]
+      ],
+      [
+        "Cirurgia hepatobiliar e pancreática",
+        [
+          28
+        ]
+      ],
+      [
+        "Trauma, choque e ressuscitação",
+        [
+          37,
+          39
+        ]
+      ],
+      [
+        "Hérnias da parede abdominal",
+        [
+          40
+        ]
+      ]
+    ]
+  },
+  {
+    "exam": "uerj",
+    "year": 2025,
+    "area": "Cirurgia",
+    "label": "UERJ 2025 · Cirurgia Geral",
+    "source": "https://med.estrategia.com/portal/wp-content/uploads/2024/12/ad.pdf#page=7",
+    "scope": "Bloco completo de Cirurgia: 20 de 100 questões (posições 21–40). O caderno do CEPUERJ está em cópia externa. Não inclui outras áreas.",
+    "groups": [
+      [
+        "Cuidados perioperatórios, nutrição e complicações",
+        [
+          21,
+          32,
+          36
+        ]
+      ],
+      [
+        "Abdome agudo e cirurgia colorretal",
+        [
+          22,
+          23,
+          35,
+          39,
+          40
+        ]
+      ],
+      [
+        "Cirurgia hepatobiliar e pancreática",
+        [
+          24,
+          26,
+          33
+        ]
+      ],
+      [
+        "Trauma, choque e ressuscitação",
+        [
+          25,
+          28,
+          29
+        ]
+      ],
+      [
+        "Esôfago, estômago e cirurgia bariátrica",
+        [
+          27,
+          30,
+          37,
+          38
+        ]
+      ],
+      [
+        "Tireoide, paratireoide e adrenal",
+        [
+          31,
+          34
+        ]
+      ]
+    ]
+  },
+  {
+    "exam": "uerj",
+    "year": 2026,
+    "area": "Cirurgia",
+    "label": "UERJ 2026 · Cirurgia Geral",
+    "source": "https://med.estrategia.com/portal/wp-content/uploads/2025/11/prova-ad-uerj-2026.pdf#page=7",
+    "scope": "Bloco completo de Cirurgia: 20 de 100 questões (posições 21–40). O caderno do CEPUERJ está em cópia externa. Não inclui outras áreas.",
+    "groups": [
+      [
+        "Cuidados perioperatórios, nutrição e complicações",
+        [
+          21,
+          22,
+          26,
+          27,
+          34,
+          36,
+          39
+        ]
+      ],
+      [
+        "Cirurgia hepatobiliar e pancreática",
+        [
+          23,
+          25,
+          30,
+          32
+        ]
+      ],
+      [
+        "Abdome agudo e cirurgia colorretal",
+        [
+          24,
+          33,
+          40
+        ]
+      ],
+      [
+        "Trauma, choque e ressuscitação",
+        [
+          28,
+          35
+        ]
+      ],
+      [
+        "Tireoide, paratireoide e adrenal",
+        [
+          29
+        ]
+      ],
+      [
+        "Urgências urológicas",
+        [
+          31
+        ]
+      ],
+      [
+        "Esôfago, estômago e cirurgia bariátrica",
+        [
+          37
+        ]
+      ],
+      [
+        "Hérnias da parede abdominal",
+        [
+          38
+        ]
+      ]
+    ]
+  },
+  {
+    "exam": "uerj",
+    "year": 2027,
+    "area": "Cirurgia",
+    "label": "UERJ 2027 · Cirurgia Geral",
+    "source": "https://med.estrategia.com/portal/wp-content/uploads/2026/11/acessodireto_prova_uerj2027.pdf#page=14",
+    "scope": "Bloco completo de Cirurgia: 20 de 100 questões (posições 41–60). O caderno do CEPUERJ está em cópia externa. Não inclui outras áreas.",
+    "groups": [
+      [
+        "Esôfago, estômago e cirurgia bariátrica",
+        [
+          41,
+          42,
+          46,
+          54
+        ]
+      ],
+      [
+        "Cirurgia hepatobiliar e pancreática",
+        [
+          43,
+          44,
+          45,
+          47,
+          50,
+          59,
+          60
+        ]
+      ],
+      [
+        "Trauma, choque e ressuscitação",
+        [
+          48,
+          52
+        ]
+      ],
+      [
+        "Hérnias da parede abdominal",
+        [
+          49
+        ]
+      ],
+      [
+        "Abdome agudo e cirurgia colorretal",
+        [
+          51
+        ]
+      ],
+      [
+        "Cuidados perioperatórios, nutrição e complicações",
+        [
+          53,
+          58
+        ]
+      ],
+      [
+        "Tireoide, paratireoide e adrenal",
+        [
+          55,
+          56,
+          57
+        ]
+      ]
+    ]
+  }
+]

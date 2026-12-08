@@ -1,6 +1,6 @@
 import { sesPb2024Cirurgia, sesPb2024CirurgiaAnnex, abaem20261CirurgiaAnnex, abaem20261Cirurgia, resmedCe20242Annex, resmedCe20242Participant, amrigsAnnex, amrigsParticipants, ampCoremes, ampParticipants, susSp2024Annex, susSp2024Participants, sesGo2022Annex, sesGo2022Participants, sesGo2027Annex, sesGo2027Participants } from '@/lib/residency-participants';
 import unicampOpen from '@/lib/official-data/unicamp-2022-2027-respostas-abertas.json';
-import { compareUnescEsSurgery, compareSesPbSurgery, compareFmuspSurgery, compareUnicampShortOpening, compareHcpaOpening, compareHmtjSurgery, compareAmpSurgery, compareSesGoOpening, compareSusSpClinical, compareSusPeClinical, compareUepaOpening, residencySamples, historicalNotes } from '@/lib/residency-analysis';
+import { compareUerjSurgery, compareUnescEsSurgery, compareSesPbSurgery, compareFmuspSurgery, compareUnicampShortOpening, compareHcpaOpening, compareHmtjSurgery, compareAmpSurgery, compareSesGoOpening, compareSusSpClinical, compareSusPeClinical, compareUepaOpening, residencySamples, historicalNotes } from '@/lib/residency-analysis';
 import { residencyArchive, archiveLabels } from '@/lib/residency-archive';
 import { normalize } from '@/lib/areas';
 import { exams, examsFor, regions, specialties } from '@/lib/residency';
@@ -29,6 +29,7 @@ export default async function ResidencyPage({searchParams}:{searchParams:Params}
   const hcpaComparison = selected?.id==='hcpa' && !year ? compareHcpaOpening() : null;
   const hmtjComparison = selected?.id==='hmtj' && !year ? compareHmtjSurgery() : null;
   const fmuspComparison = selected?.id==='fmusp' && !year ? compareFmuspSurgery() : null;
+  const uerjComparison = selected?.id==='uerj' && !year ? compareUerjSurgery() : null;
   const unescComparison = selected?.id==='unesc-es' && !year ? compareUnescEsSurgery() : null;
   const sesPbComparison = selected?.id==='ses-pb' && !year ? compareSesPbSurgery() : null;
   const ampComparison = selected?.id==='amp' && !year ? compareAmpSurgery() : null;
@@ -67,7 +68,7 @@ export default async function ResidencyPage({searchParams}:{searchParams:Params}
       <h2>Modelo: {selected.name}</h2><p>{selected.format}</p><p>{selected.coverage}</p>
       <p><a href={selected.source} target="_blank" rel="noopener noreferrer">Fonte oficial da edição</a>{selected.papers && <> · <a href={selected.papers} target="_blank" rel="noopener noreferrer">Publicações de provas e gabaritos</a></>}</p>
       {historicalNotes[selected.id] && <p>{historicalNotes[selected.id]}</p>}
-      {(selected.id==='uern'||selected.id==='lmecc') && residencyArchive.some(r=>r.exam===selected.id&&r.kind==='prova'&&(!year||String(r.year)===year)) && <p><a className="button" href={'/residencia/oficial?banca='+selected.id}>Abrir cadernos e corrigir minhas respostas</a></p>}
+      {(selected.id==='uerj'||selected.id==='uern'||selected.id==='lmecc') && residencyArchive.some(r=>r.exam===selected.id&&r.kind==='prova'&&(!year||String(r.year)===year)) && <p><a className="button" href={'/residencia/oficial?banca='+selected.id}>Abrir cadernos e corrigir minhas respostas</a></p>}
       {selected.id==='uern' && (!year||year==='2026') && <details open={Boolean(term)}>
         <summary>Programas que compartilham o caderno da UERN em 2026</summary>
         <ul className="file-list"><li>Mossoró · Clínica Médica, Ginecologia e Obstetrícia e Medicina de Família e Comunidade.</li><li>Pau dos Ferros · Medicina de Família e Comunidade.</li></ul>
@@ -90,6 +91,11 @@ export default async function ResidencyPage({searchParams}:{searchParams:Params}
         <ul className="file-list">{sesPb2024Cirurgia.map(city=><li key={city}>{city}</li>)}</ul>
         <p><a href={sesPb2024CirurgiaAnnex} target="_blank" rel="noopener noreferrer">Conferir o edital republicado</a></p>
       </details>}
+      {uerjComparison && <section className="area-section">
+        <h3>UERJ: Cirurgia Geral nos cinco cadernos de 2023 a 2027</h3>
+        <p>{uerjComparison.total} questões de Cirurgia (20 por edição). As demais áreas e as provas de pré-requisito não fazem parte do comparativo.</p>
+        <ul className="area-grid">{uerjComparison.topics.map(([topic,n])=><li key={topic} className="area-card"><strong>{topic}: {n}/{uerjComparison.total}</strong><progress value={n} max={uerjComparison.total} aria-label={topic}/></li>)}</ul>
+      </section>}
       {unescComparison && <section className="area-section">
         <h3>UNESC: Cirurgia Geral nos cinco cadernos de 2022 a 2026</h3>
         <p>{unescComparison.total} questões de Cirurgia (dez por edição). As outras áreas não fazem parte deste comparativo. Os PDFs oficiais já têm as respostas destacadas.</p>

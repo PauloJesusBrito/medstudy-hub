@@ -1,0 +1,34 @@
+[
+  {
+    "exam": "uerj",
+    "year": 2027,
+    "edition": "Ingresso 2027",
+    "kind": "edital",
+    "link": "https://www.residenciamedica.com.br/wp-content/uploads/editais/2027/uerj-2027-edital-152026-acesso-direto-41627dc9.pdf",
+    "notes": "Edital 15/2026 de acesso direto, emitido pelo CEPUERJ. Cópia do documento oficial em hospedagem externa. FCM em parceria com HUPE e PPC."
+  },
+  {
+    "exam": "uerj",
+    "year": 2026,
+    "edition": "Ingresso 2026",
+    "kind": "edital",
+    "link": "https://cdn.medblog.estrategiaeducacional.com.br/wp-content/uploads/2025/08/edital_uerj2026_acessodireto.pdf",
+    "notes": "Edital do CEPUERJ para acesso direto em cópia externa; não confundir com R1 de pré-requisito."
+  },
+  {
+    "exam": "uerj",
+    "year": 2025,
+    "edition": "Ingresso 2025",
+    "kind": "edital",
+    "link": "https://static.medgrupo.com.br/static/concursos/editais/uerj/2025/edital1_uerj_2025.pdf",
+    "notes": "Edital de acesso direto do CEPUERJ em cópia externa."
+  },
+  {
+    "exam": "uerj",
+    "year": 2024,
+    "edition": "Ingresso 2024",
+    "kind": "edital",
+    "link": "https://cdn.medblog.estrategiaeducacional.com.br/wp-content/uploads/2023/09/uerj_edital2024_acessodireto.pdf",
+    "notes": "Edital do CEPUERJ em cópia externa."
+  }
+]
