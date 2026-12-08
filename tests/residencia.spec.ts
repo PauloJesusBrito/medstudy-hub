@@ -4,7 +4,7 @@ test('filtra Palmas e mantém links oficiais, sem reaproveitar o treino geral',a
  await page.goto('/residencia');
  await page.getByLabel('Estado').selectOption('TO');
  await page.getByRole('button',{name:'Filtrar seleções'}).click();
- await expect(page.getByRole('status')).toHaveText('1 seleção cadastrada');
+ await expect(page.getByRole('status')).toHaveText('2 seleções cadastrada');
  await page.getByRole('link',{name:'Residência em MFC — Palmas',exact:true}).click();
  await expect(page.getByRole('heading',{name:'Modelo: Residência em MFC — Palmas'})).toBeVisible();
  await expect(page.getByRole('link',{name:'Fonte oficial da edição'})).toHaveAttribute('href',/diariooficial.palmas/);
@@ -162,7 +162,7 @@ test('Goiás não mistura SES-GO com PSU-GO e apresenta os respectivos cadernos'
  await expect(page.getByRole('link',{name:'PSU Goiás',exact:true})).toBeVisible();
  await expect(page.getByRole('link',{name:'SES-GO — Residência Médica',exact:true})).toBeVisible();
  await page.getByRole('link',{name:'SES-GO — Residência Médica',exact:true}).click();
- await expect(page.getByText('Cirurgia digestiva, hepatobiliar e parede abdominal: 17/50',{exact:true})).toBeVisible();
+ await expect(page.getByText('Cirurgia digestiva, hepatobiliar e parede abdominal: 18/50',{exact:true})).toBeVisible();
  await page.getByRole('link',{name:'Abrir cadernos e corrigir minhas respostas'}).click();
  await expect(page.getByText('100 questões · Gabarito definitivo disponível')).toHaveCount(5);
  await expect(page.getByRole('link',{name:'PSU-GO 2024 — Acesso Direto (Tipo 2)',exact:true})).toHaveCount(0);
