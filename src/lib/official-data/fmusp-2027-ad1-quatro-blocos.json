@@ -1,0 +1,282 @@
+[
+  {
+    "exam": "fmusp",
+    "year": 2026,
+    "area": "Ginecologia e Obstetrícia",
+    "label": "FMUSP ingresso 2027 · AD1 · Ginecologia e Obstetrícia",
+    "scope": "Bloco completo, 20 de 20 itens (21–40) do AD1 aplicado em 06/12/2026. Somente esta versão foi classificada; a correção aguarda gabarito definitivo.",
+    "source": "https://www.fuvest.br/wp-content/uploads/rm2027-prova-AD1-areasbasicas-acessodireto.pdf",
+    "groups": [
+      [
+        "Hemorragia obstétrica e profilaxia Rh",
+        [
+          21,
+          25
+        ]
+      ],
+      [
+        "Trabalho de parto e membranas",
+        [
+          22,
+          28,
+          29
+        ]
+      ],
+      [
+        "Comorbidades e agravos clínicos na gestação",
+        [
+          23,
+          24,
+          26,
+          27
+        ]
+      ],
+      [
+        "Gestação gemelar e vigilância fetal",
+        [
+          30
+        ]
+      ],
+      [
+        "Ciclo menstrual e endocrinologia ginecológica",
+        [
+          31,
+          39
+        ]
+      ],
+      [
+        "Corrimento e infecções genitais",
+        [
+          32
+        ]
+      ],
+      [
+        "Uroginecologia e assoalho pélvico",
+        [
+          33,
+          38
+        ]
+      ],
+      [
+        "Endometriose, mioma e fertilidade",
+        [
+          34,
+          35
+        ]
+      ],
+      [
+        "Climatério e terapia hormonal",
+        [
+          36
+        ]
+      ],
+      [
+        "Investigação cervical e massas anexiais",
+        [
+          37,
+          40
+        ]
+      ]
+    ]
+  },
+  {
+    "exam": "fmusp",
+    "year": 2026,
+    "area": "Clínica Médica",
+    "label": "FMUSP ingresso 2027 · AD1 · Clínica Médica",
+    "scope": "Bloco completo, 20 de 20 itens (41–60) do AD1 aplicado em 06/12/2026. Somente esta versão foi classificada; a correção aguarda gabarito definitivo.",
+    "source": "https://www.fuvest.br/wp-content/uploads/rm2027-prova-AD1-areasbasicas-acessodireto.pdf",
+    "groups": [
+      [
+        "Infecções e imunossupressão",
+        [
+          41,
+          49,
+          50,
+          52,
+          56
+        ]
+      ],
+      [
+        "Diabetes, doença renal e metabolismo",
+        [
+          42,
+          46,
+          51,
+          57
+        ]
+      ],
+      [
+        "Cirrose e complicações da ascite",
+        [
+          43
+        ]
+      ],
+      [
+        "Cardiologia e avaliação da dispneia",
+        [
+          44,
+          47,
+          48,
+          60
+        ]
+      ],
+      [
+        "Alergia e asma",
+        [
+          45,
+          54,
+          58
+        ]
+      ],
+      [
+        "Doenças reumatológicas",
+        [
+          53
+        ]
+      ],
+      [
+        "Neurologia e alterações do nível de consciência",
+        [
+          55
+        ]
+      ],
+      [
+        "Hematologia e sangramento",
+        [
+          59
+        ]
+      ]
+    ]
+  },
+  {
+    "exam": "fmusp",
+    "year": 2026,
+    "area": "Medicina Preventiva e APS",
+    "label": "FMUSP ingresso 2027 · AD1 · Medicina Preventiva e APS",
+    "scope": "Bloco completo, 20 de 20 itens (61–80) do AD1 aplicado em 06/12/2026. Somente esta versão foi classificada; a correção aguarda gabarito definitivo.",
+    "source": "https://www.fuvest.br/wp-content/uploads/rm2027-prova-AD1-areasbasicas-acessodireto.pdf",
+    "groups": [
+      [
+        "Organização, princípios e controle social do SUS",
+        [
+          61,
+          66,
+          80
+        ]
+      ],
+      [
+        "Indicadores, medidas de associação e vigilância",
+        [
+          62,
+          72,
+          76,
+          78
+        ]
+      ],
+      [
+        "Saúde mental na APS e uso de medicamentos",
+        [
+          63,
+          64,
+          67
+        ]
+      ],
+      [
+        "Epidemiologia, desenho, vieses e análise crítica",
+        [
+          65,
+          68,
+          69,
+          70,
+          75,
+          77
+        ]
+      ],
+      [
+        "Financiamento, regulação e acesso a tecnologias",
+        [
+          71,
+          73,
+          79
+        ]
+      ],
+      [
+        "Saneamento e saúde coletiva",
+        [
+          74
+        ]
+      ]
+    ]
+  },
+  {
+    "exam": "fmusp",
+    "year": 2026,
+    "area": "Pediatria",
+    "label": "FMUSP ingresso 2027 · AD1 · Pediatria",
+    "scope": "Bloco completo, 20 de 20 itens (81–100) do AD1 aplicado em 06/12/2026. Somente esta versão foi classificada; a correção aguarda gabarito definitivo.",
+    "source": "https://www.fuvest.br/wp-content/uploads/rm2027-prova-AD1-areasbasicas-acessodireto.pdf",
+    "groups": [
+      [
+        "Onco-hematologia pediátrica",
+        [
+          81,
+          86,
+          92
+        ]
+      ],
+      [
+        "Emergências respiratórias e reanimação",
+        [
+          82,
+          93,
+          94,
+          100
+        ]
+      ],
+      [
+        "Infecções na infância",
+        [
+          83,
+          90,
+          96,
+          98
+        ]
+      ],
+      [
+        "Emergências endócrinas e nefrologia",
+        [
+          84,
+          91
+        ]
+      ],
+      [
+        "Neonatologia e assistência ao recém-nascido",
+        [
+          85,
+          87,
+          88,
+          95
+        ]
+      ],
+      [
+        "Imagem cardiopulmonar pediátrica",
+        [
+          89
+        ]
+      ],
+      [
+        "Trauma pediátrico",
+        [
+          97
+        ]
+      ],
+      [
+        "Dermatologia pediátrica",
+        [
+          99
+        ]
+      ]
+    ]
+  }
+]

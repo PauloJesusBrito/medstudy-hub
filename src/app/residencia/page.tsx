@@ -1,3 +1,4 @@
+import fmusp2027 from '@/lib/official-data/fmusp-2027-ad-meta.json';
 import { prmmt2027Annex, prmmtPalmas2027Edict, prmmt2027Participants, sesPb2024Cirurgia, sesPb2024CirurgiaAnnex, abaem20261CirurgiaAnnex, abaem20261Cirurgia, resmedCe20242Annex, resmedCe20242Participant, amrigsAnnex, amrigsParticipants, ampCoremes, ampParticipants, susSp2024Annex, susSp2024Participants, sesGo2022Annex, sesGo2022Participants, sesGo2027Annex, sesGo2027Participants } from '@/lib/residency-participants';
 import ceRegularInstitutions from '@/lib/official-data/resmed-ce-regular-2024-instituicoes.json';
 import unicampOpen from '@/lib/official-data/unicamp-2022-2027-respostas-abertas.json';
@@ -30,6 +31,7 @@ export default async function ResidencyPage({searchParams}:{searchParams:Params}
   const hcpaComparison = selected?.id==='hcpa' && !year ? compareHcpaOpening() : null;
   const hmtjComparison = selected?.id==='hmtj' && !year ? compareHmtjSurgery() : null;
   const fmuspComparison = selected?.id==='fmusp' && !year ? compareFmuspSurgery() : null;
+  const fmusp2027Blocks = selected?.id==='fmusp' && (!year || year===String(fmusp2027.year)) ? residencySamples.filter(a=>a.exam==='fmusp' && a.year===fmusp2027.year && a.source===fmusp2027.types.AD1) : [];
   const ceRegularComparison = selected?.id==='resmed-ce-regular' && !year ? compareResmedCeRegularSurgery() : null;
   const sesRjComparison = selected?.id==='ses-rj' && !year ? compareSesRjSurgery() : null;
   const uerjComparison = selected?.id==='uerj' && !year ? compareUerjSurgery() : null;
@@ -193,6 +195,11 @@ export default async function ResidencyPage({searchParams}:{searchParams:Params}
         <h3>Temas na abertura dos cadernos regulares do HCPA</h3>
         <p>{hcpaComparison.total} questões: cinco de cada edição de ingresso de 2023 a 2027. A prova histórica de 2022 aparece separadamente. A concentração em Neonatologia e Pediatria neste recorte não informa o peso dessas áreas nas provas completas.</p>
         <ul className="area-grid">{hcpaComparison.topics.map(([name,count])=><li key={name} className="area-card"><strong>{name}: {count}/{hcpaComparison.total}</strong><progress aria-label={name} value={count} max={hcpaComparison.total}/></li>)}</ul>
+      </section>}
+      {fmusp2027Blocks.length > 0 && <section className="area-section">
+        <h3>FMUSP · Ingresso 2027 · prova de acesso direto</h3>
+        <p>{new Set(fmusp2027Blocks.flatMap(a=>a.groups.flatMap(([,numbers])=>numbers))).size}/{fmusp2027.questions} questões classificadas no AD1, em cinco áreas. Aplicação em 2026. AD2 e AD3 são versões da mesma aplicação, disponíveis para consulta.</p>
+        <p>O gabarito é preliminar. A correção no Hub aguarda a conferência do definitivo, <a href={fmusp2027.sourceCalendar} target="_blank" rel="noopener noreferrer">previsto no edital para 14/12/2026</a>.</p>
       </section>}
       {fmuspComparison && <section className="area-section">
         <h3>Temas de Cirurgia na FMUSP · cinco edições</h3>

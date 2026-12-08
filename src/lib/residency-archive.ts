@@ -1,3 +1,4 @@
+import fmusp2027 from './official-data/fmusp-2027-ad-meta.json';
 import { publicOfficialSheets } from './official-sheets-data';
 import { amrigsAnnex, susSp2024Annex, sesGo2022Annex } from './residency-participants';
 import hcfmrpArchive from './official-data/hcfmrp-2022-2027-documentos.json';
@@ -74,8 +75,8 @@ export const residencyArchive: readonly ArchiveRow[] = [
   {exam:'enare',year:2022,edition:'2022/23',kind:'prova',link:enareRoot+'/2022-2023/provas/area-medica/prm-acesso-direto-todas-as-areas-t361-tipo-1.pdf/view',notes:'Caderno Tipo 1 de acesso direto de 2022; gabarito arquivado com o caderno é preliminar.'},
   ...[2022,2023,2024,2025].map((year):ArchiveRow=>({exam:'amp',year,edition:`Ingresso ${year+1}`,kind:'edital',link:`https://ucamp.org.br/pdf/editais/edital-${year}.pdf`,notes:'Edital arquivado no portal UCAMP. As instituições podem variar por edição.'})),
   {exam:'amp',year:2026,edition:'Ingresso 2027',kind:'edital',link:'https://ucamp.org.br/residencia-medica/531',notes:'Edital do Exame AMP de 2026; consulte retificações no portal.'},
-  {exam:'fmusp',year:2026,edition:'Ingresso 2027',kind:'prova',link:'https://www.fuvest.br/wp-content/uploads/rm2027-prova-AD1-areasbasicas-acessodireto.pdf',notes:'Grupo AD1; caderno oficial, sem correção no Hub até conferir o gabarito definitivo.'},
-  {exam:'fmusp',year:2026,edition:'Ingresso 2027',kind:'gabarito',link:'https://www.fuvest.br/residencia-medica-fmusp-fuvest-divulga-gabarito-da-prova-em-07-12/',notes:'Chave pré-recursos, apenas para consulta no portal FUVEST; não usada para corrigir no Hub.'},
+  ...Object.entries(fmusp2027.types).map(([type,link]):ArchiveRow=>({exam:'fmusp',year:fmusp2027.year,edition:'Ingresso 2027',kind:'prova',link,notes:`Caderno ${type} de acesso direto; versão da mesma prova, não uma edição diferente. ${type==='AD1'?'Classificação completa no Hub.':'Disponível para consulta.'}`})),
+  {exam:'fmusp',year:fmusp2027.year,edition:'Ingresso 2027',kind:'gabarito',link:fmusp2027.preliminary,notes:'Gabarito preliminar oficial das três versões. Não usado para corrigir no Hub.'},
   {exam:'amp',year:2026,edition:'Ingresso 2027',kind:'acervo',link:'https://ucamp.org.br/residencia-medica/539',notes:'Prova Geral, provas específicas e publicações oficiais da edição.'},
 
   {exam:'sus-sp',year:2022,edition:'Ingresso 2022',kind:'edital',link:'https://ses.saude.sp.gov.br/resources/crh/gsdrh/doe01-12-2021pp125-130residenciamedica.pdf',notes:'Abertura publicada no Diário Oficial do Estado.'},

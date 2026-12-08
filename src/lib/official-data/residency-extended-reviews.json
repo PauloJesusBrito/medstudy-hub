@@ -70,5 +70,176 @@
       "A diretriz da ASCO recomenda integrar cuidados paliativos especializados cedo no câncer avançado, paralelamente ao tratamento ativo. No enunciado, o controle insuficiente de sintomas reforça a indicação, não a adia até que se esgotem as opções oncológicas.",
       "A internação não é pré-requisito. O acompanhamento especializado pode ocorrer em ambulatório ou no hospital, conforme as necessidades e os recursos disponíveis; exigir internação limitaria o acesso justamente quando a paciente vai iniciar tratamento."
     ]
+  },
+  "res-palmas-2026-textura-alimentacao-complementar": {
+    "checkedOn": "2026-12-08",
+    "explanations": [
+      "Aos seis meses, a criança saudável começa a receber outros alimentos sem interromper o aleitamento. Amassar alimentos macios com o garfo mantém uma textura inicial apropriada; gradualmente é possível introduzir preparações menos amassadas conforme as habilidades da criança.",
+      "Caldos coados não precisam ser a fase inicial. O guia recomenda oferecer os próprios alimentos macios e amassados, em vez de separar apenas a parte líquida. A estratégia dos caldos exclui consistências e partes da comida que já podem ser oferecidas de forma apropriada.",
+      "Bater até ficar líquido não é necessário para iniciar e mantém uma textura mais lisa que a recomendada. O marco para progredir é a habilidade da criança com a comida, não a erupção do primeiro dente.",
+      "Continuar amamentando e começar a alimentação complementar não são escolhas excludentes. A orientação combina os dois a partir dos seis meses; a livre demanda atende o aleitamento, mas não elimina a necessidade de incluir outros alimentos nessa idade."
+    ]
+  },
+  "res-palmas-2026-vpp-teste": {
+    "checkedOn": "2026-12-08",
+    "explanations": [
+      "Os 42 verdadeiros positivos são o numerador certo, mas dividir por 300 responde qual fração da amostra inteira teve ao mesmo tempo teste positivo e condição. O enunciado já informa que o resultado foi positivo, então só interessam os 60 positivos no denominador.",
+      "Dividir 60 por 300 calcula a proporção de participantes que tiveram um teste positivo. Dentro desses 60 há verdadeiros e falsos positivos; a taxa de positividade não diz, sozinha, qual parte realmente tem a condição.",
+      "Entre os 60 testes positivos, 42 foram confirmados e 18 não foram. O valor preditivo positivo é 42/(42 + 18), ou 70%. Os 18 doentes com teste negativo são falsos negativos e não pertencem a esse denominador.",
+      "Dos 240 testes negativos, 222 ocorreram em pessoas sem a condição. A divisão 222/240 calcula o valor preditivo negativo, isto é, a probabilidade de não ter a condição diante de um teste negativo. A pergunta condiciona o cálculo ao resultado positivo."
+    ]
+  },
+  "res-surce-2023-diastase-sem-hernia-ehs": {
+    "checkedOn": "2026-12-08",
+    "explanations": [
+      "A separação de 2,7 cm ultrapassa o critério de mais de 2 cm da EHS. A linha alba permanece contínua, sem um orifício fascial focal. O conjunto favorece diástase dos retos, que pode existir sem hérnia associada.",
+      "A medida da separação não demonstra, por si só, uma abertura no umbigo. Para chamar o achado de hérnia umbilical seria necessário identificar um defeito focal nesse local. Aqui o ultrassom descreve continuidade da linha alba.",
+      "A hérnia de Spiegel surge em região lateral da parede abdominal, junto à linha semilunar, e implica um defeito focal. O abaulamento descrito é mediano com separação dos retos, o que não localiza nem demonstra esse tipo de hérnia.",
+      "Cinco centímetros não é o limiar da definição da EHS. Para esta diretriz, um afastamento maior que 2 cm já integra a definição de diástase; assim, 2,7 cm não pode ser classificado como normal com base no critério proposto."
+    ]
+  },
+  "res-surce-2024-checklist-sign-in-sangramento": {
+    "checkedOn": "2026-12-08",
+    "explanations": [
+      "A identificação da amostra é uma checagem de saída, quando a equipe confirma a rotulagem do material coletado. Antes da indução, com sangramento importante previsto, a equipe precisa confirmar o preparo para responder à perda, não uma etapa que ainda não ocorreu.",
+      "A contagem final ajuda a evitar a retenção de materiais ao terminar a operação. Não confirma que existe acesso venoso ou reposição planejada. O item perguntado é de risco hemorrágico na checagem pré-anestésica, não da conferência final.",
+      "Os 900 mL previstos superam o ponto de atenção de 500 mL no checklist para adultos. Antes da indução, confirmam-se acesso venoso apropriado e fluidos planejados para lidar com a perda; o formulário exemplifica dois acessos venosos ou acesso central, conforme o plano.",
+      "Perda prevista e perda real têm finalidades diferentes. Registrar o que ocorreu na saída documenta o procedimento, mas não assegura que a equipe esteja preparada antes de a perda acontecer. A checagem de entrada é antecipatória."
+    ]
+  },
+  "res-suspe-b12-duracao-autoimune": {
+    "checkedOn": "2026-12-08",
+    "explanations": [
+      "A normalização da hemoglobina indica resposta à reposição, não reversão da gastrite autoimune. Como a causa da má absorção continua, suspender pelo hemograma normal expõe a paciente à recorrência da deficiência que o tratamento estava controlando.",
+      "O ácido fólico não substitui a vitamina B12. A recuperação do hemograma não elimina a necessidade de corrigir a deficiência de B12, especialmente com antecedente de alteração da marcha, um achado neurológico relevante neste caso.",
+      "Esperar nova anemia faz do hemograma o único sinal de vigilância, mas questões neurológicas podem reaparecer sem anemia correspondente. A estratégia recomendada trata continuamente a deficiência por causa permanente, em vez de esperar uma nova manifestação.",
+      "A gastrite autoimune compromete de forma persistente a absorção de vitamina B12. A NICE indica reposição intramuscular vitalícia nesse contexto. Melhorar a marcha e normalizar o hemograma são resultados esperados do tratamento, não critérios para encerrá-lo."
+    ]
+  },
+  "res-suspe-prevencao-dm-programa": {
+    "checkedOn": "2026-12-08",
+    "explanations": [
+      "Caminhar é um ponto de partida possível para alguém sedentário. Porém 60 minutos semanais, como meta final e sem plano para redução de peso, ficam aquém dos dois componentes centrais do programa que a questão pede.",
+      "Com obesidade e HbA1c compatível com pré-diabetes, a meta inicial é realista e mensurável: reduzir e manter a perda relativa de peso com alimentação adequada e acumular pelo menos 150 minutos semanais de atividade moderada. Esse conjunto reproduz a estratégia estruturada recomendada pela ADA.",
+      "A meta de prevenção é uma redução percentual sustentável do peso inicial, não atingir imediatamente um IMC normal. A atividade moderada integra o plano junto com as mudanças alimentares; não precisa esperar a pessoa alcançar um peso-alvo para começar.",
+      "A recomendação de prevenção com benefício demonstrado combina atividade e mudança da alimentação. Trocar essas medidas por selênio abandona os componentes estudados do programa e não oferece uma estratégia equivalente para reduzir o risco de diabetes."
+    ]
+  },
+  "res-uerj-2027-hnf-contexto-vascular": {
+    "checkedOn": "2026-12-08",
+    "explanations": [
+      "Uma apendicectomia antiga não demonstra doença vascular hepática nem muda, por si só, a regra para uma hiperplasia nodular focal com padrão típico. A questão pede o antecedente específico que justifica abrir exceção ao seguimento habitual.",
+      "A regra da EASL é dispensar seguimento de rotina para uma lesão com imagem típica, exceto se houver doença vascular hepática de base. Essa exceção não significa que a lesão seja maligna nem que precise de tratamento; significa que não se aplica automaticamente a dispensa de acompanhamento.",
+      "Um antibiótico remoto para sinusite não estabelece alteração vascular do fígado. O erro é usar qualquer antecedente medicamentoso como justificativa para mudar o acompanhamento de uma lesão típica, quando a diretriz identifica um contexto hepático específico.",
+      "Dislipidemia pode ser relevante para outros diagnósticos, mas não equivale a doença vascular hepática. O enunciado exclui expressamente esse antecedente; assim, ela não corresponde à exceção que a EASL descreve para a lesão típica."
+    ]
+  },
+  "res-uespi-2026-acalasia-confirmacao-manometria": {
+    "checkedOn": "2026-12-08",
+    "explanations": [
+      "A manometria de alta resolução mede as pressões durante a deglutição. Ela identifica se a junção esofagogástrica relaxa adequadamente e como o corpo esofágico contrai ou pressuriza, o que permite confirmar a acalasia e classificar seus subtipos.",
+      "A pHmetria mede a exposição do esôfago ao ácido e pode ser usada na investigação de refluxo. Ela não avalia o padrão de relaxamento da junção esofagogástrica e de contração que define a acalasia na manometria.",
+      "A tomografia pode ajudar quando existe suspeita de uma causa estrutural que imita o quadro. Mesmo assim, a imagem não mede relaxamento e peristalse durante a deglutição. Não é o exame para confirmar e subtipar o distúrbio motor pedido.",
+      "A cintilografia de esvaziamento gástrico acompanha a saída do conteúdo do estômago. A dificuldade descrita ocorre na passagem pelo esôfago e pela junção esofagogástrica; avaliar o estômago não fornece os dados manométricos necessários para o diagnóstico."
+    ]
+  },
+  "res-abaem-supl-ausencia-ensaio-atencao": {
+    "checkedOn": "2026-12-08",
+    "explanations": [
+      "Em 16 semanas, a ausência de falha foi observada em 53% com etossuximida e 58% com valproato, sem diferença estatisticamente significativa; isso não prova equivalência formal. A disfunção atencional foi mais frequente no grupo valproato, de modo que acertar a direção dos dois desfechos é decisivo.",
+      "A lamotrigina teve 29% sem falha de tratamento, proporção menor que a dos outros dois grupos. A alternativa inverte a ordem observada e confunde uma comparação direta do ensaio com uma possível impressão decorrente de outros usos do medicamento.",
+      "Neste ensaio, 49% das crianças no grupo valproato apresentaram disfunção atencional, contra 33% no grupo etossuximida. A alternativa troca os grupos; os efeitos sobre atenção precisam ser lidos separadamente do desfecho de falha terapêutica.",
+      "O ensaio estudou um grupo específico: crianças recém-diagnosticadas com epilepsia de ausência em monoterapia inicial. Uma comparação de eficácia nessa população não estabelece prevenção superior para outros tipos de crises generalizadas ou outras síndromes epilépticas."
+    ]
+  },
+  "res-abaem-supl-pncp-matriciamento-e-vinculo": {
+    "checkedOn": "2026-12-08",
+    "explanations": [
+      "Matriciamento é apoio técnico e compartilhamento de responsabilidade com a equipe que já acompanha a paciente. Encerrar a atenção na unidade depois de uma consulta rompe o vínculo territorial e transforma o apoio em transferência integral do cuidado.",
+      "As necessidades já existem no domicílio: comunicação, acesso aos profissionais e planejamento. A política prevê cuidado paliativo precoce nos vários pontos da rede; uma internação futura não é condição para organizar o plano nem para revisá-lo.",
+      "A equipe de referência mantém o vínculo e usa o apoio matricial para negociar atribuições entre os serviços. Atualizar o plano com a paciente e sua família preserva as prioridades que elas já expressaram e deixa claro quem acompanha cada necessidade.",
+      "A participação da família ajuda a definir prioridades, mas não substitui o trabalho dos serviços de organizar fluxos e responsabilidades. Limitar a unidade a renovar receitas deixa sem responsável institucional as barreiras de comunicação e acesso descritas no caso."
+    ]
+  },
+  "res-uerj-2027-b12-absorcao-ileal": {
+    "checkedOn": "2026-12-08",
+    "explanations": [
+      "O fator intrínseco é produzido pelas células parietais do estômago. Como o estômago foi preservado, a ressecção não retira essas células; o problema é que o complexo formado depois não encontra todo o local onde normalmente seria absorvido.",
+      "O ácido gástrico ajuda a separar a cobalamina das proteínas da alimentação no início da digestão. A retirada do íleo terminal ocorre em um ponto posterior desse trajeto e, isoladamente, não impede a etapa que acontece no estômago.",
+      "No íleo distal, receptores da mucosa captam a vitamina B12 ligada ao fator intrínseco. A ressecção remove parte ou todo esse sítio de absorção; por isso pode surgir má absorção mesmo com produção gástrica de fator intrínseco preservada.",
+      "As enzimas pancreáticas participam antes da absorção, liberando a vitamina da proteína transportadora inicial para que ela se ligue ao fator intrínseco. Retirar o íleo não retira o pâncreas; o defeito deste caso está na captação do complexo pronto."
+    ]
+  },
+  "res-uern-2023-nihss-documentacao": {
+    "checkedOn": "2026-12-08",
+    "explanations": [
+      "A NIHSS pontua domínios do exame neurológico, entre eles campo visual, linguagem e força. Repetir a mesma avaliação permite comunicar quais déficits mudaram e comparar a gravidade entre examinadores, que é a finalidade da passagem de caso.",
+      "A Rankin modificada descreve o impacto global na função e no grau de dependência. Ela é útil para medir desfecho, mas pessoas com déficits diferentes podem ter o mesmo grau de incapacidade; não registra separadamente os domínios solicitados.",
+      "A Glasgow resume o nível de consciência por respostas ocular, verbal e motora. Um paciente pode estar desperto e ainda ter perda de campo visual ou déficit focal importante. A escala não detalha esses componentes da gravidade do AVC.",
+      "O Barthel descreve independência nas atividades da vida diária, como mobilidade e autocuidado. Ele responde a uma pergunta funcional, não à necessidade de registrar alteração focal de força, linguagem e campo visual em avaliações neurológicas sucessivas."
+    ]
+  },
+  "res-uern-2026-osteoartrite-mao-adaptacoes": {
+    "checkedOn": "2026-12-08",
+    "explanations": [
+      "Proibir toda tarefa de pinça permanentemente não é o objetivo do manejo. A recomendação é reduzir a sobrecarga e preservar a função, identificando atividades e ferramentas que podem ser modificadas para que a pessoa continue fazendo tarefas relevantes.",
+      "Ergonomia, organização do ritmo e dispositivos auxiliares atacam dificuldades concretas do caso. Uma ferramenta com cabo adaptado ou um abridor de potes reduz a exigência da pinça, enquanto alternar tarefas e pausas ajuda a distribuir a carga ao longo do trabalho.",
+      "Uma órtese pode ter indicação específica para determinada articulação ou tarefa, mas isso não justifica imobilizar todas as articulações o tempo inteiro. A estratégia proposta é preservar a capacidade funcional, não impedir o uso das mãos.",
+      "Exercício orientado é diferente de aumentar repetidamente uma carga que desencadeia dor. A alternativa ignora adaptação e pausas, justamente as medidas que podem permitir à paciente continuar trabalhando com menor exigência nas articulações dolorosas."
+    ]
+  },
+  "res-uespi-2024-estenose-aortica-quantificacao": {
+    "checkedOn": "2026-12-08",
+    "explanations": [
+      "O eletrocardiograma pode revelar ritmo, condução e sinais indiretos de sobrecarga ventricular. Nenhum desses dados mede diretamente o fluxo através da válvula aórtica. Por isso não entrega a velocidade ou o gradiente de que a equipe precisa.",
+      "O Doppler transtorácico mede a velocidade do fluxo pela válvula e permite estimar o gradiente médio. O ecocardiograma também avalia a função ventricular e a válvula, reunindo as informações necessárias para reclassificar a estenose diante dos novos sintomas.",
+      "A radiografia pode contribuir para avaliar pulmões e repercussões indiretas da doença cardíaca, mas não quantifica o fluxo pela válvula nem a função sistólica ventricular. Ela não responde ao conjunto de medidas solicitado no enunciado.",
+      "O Holter registra a atividade elétrica por um período prolongado, útil quando se suspeita de arritmia intermitente. Mesmo que detecte uma arritmia, não mede o gradiente transvalvar nem a velocidade máxima do jato aórtico."
+    ]
+  },
+  "res-unesc-es-2025-ceap-fisiopatologia": {
+    "checkedOn": "2026-12-08",
+    "explanations": [
+      "O componente C descreve o que se observa clinicamente: o edema, por exemplo, é uma manifestação. Pacientes com refluxo isolado ou refluxo junto de obstrução podem ter achados clínicos semelhantes; esse campo não separa esses mecanismos.",
+      "O componente E registra a etiologia da doença venosa, como primária ou secundária. A causa não é sinônimo do padrão de fluxo no exame; o enunciado quer documentar refluxo, obstrução ou a coexistência deles.",
+      "O componente A identifica o território anatômico venoso acometido. O formulário já possui essa localização. Saber em que segmento está a alteração não informa, por si só, se naquele exame houve refluxo, obstrução ou ambos.",
+      "O componente P descreve a fisiopatologia. Refluxo isolado e refluxo com obstrução recebem registros distintos nesse eixo, o que permite comparar o mecanismo antes e após o tratamento mesmo quando o edema ou o segmento não mudam."
+    ]
+  },
+  "res-unesc-es-2025-colecistectomia-anatomia-indefinida": {
+    "checkedOn": "2026-12-08",
+    "explanations": [
+      "A falta de visão crítica e a persistência de anatomia incerta apesar dos métodos auxiliares são as duas pistas centrais. Nesse cenário a diretriz sugere considerar a subtotal em vez de insistir na ressecção total pelo fundo; é recomendação baseada em opinião especializada.",
+      "A estrutura parecer próxima ao infundíbulo não confirma que é o ducto cístico. Quando a anatomia não foi esclarecida, usar aparência como identificação suficiente pode levar a lesionar uma via biliar diferente da estrutura pretendida.",
+      "Converter para a via aberta pode fazer parte da decisão cirúrgica, mas não é uma garantia de que as estruturas ficarão identificadas. A alternativa erra ao obrigar a ressecção total ainda que permaneça a mesma incerteza anatômica.",
+      "A inflamação pode distorcer a região e criar uma aparência enganosa ao redor do infundíbulo. A técnica infundibular não substitui a confirmação das estruturas; a diretriz não orienta prosseguir apenas porque uma delas parece familiar."
+    ]
+  },
+  "res-enamed-2026-calor-vigilancia-territorio": {
+    "checkedOn": "2026-12-08",
+    "explanations": [
+      "O aumento das internações mostra que parte do dano já aconteceu. Um alerta, ao contrário, avisa antes disso e permite localizar pessoas em maior risco e organizar medidas que reduzam exposição ou facilitem acesso a apoio.",
+      "A equipe conhece as condições do território e pode combinar busca ativa, orientação acessível e apoio comunitário. Idosos que vivem sozinhos podem precisar de contato direto; trabalhadores ao sol enfrentam exposição ocupacional. A ação deve ser adaptada a essas diferenças, articulada com a rede.",
+      "Um aviso digital pode fazer parte da comunicação, mas não garante que idosos isolados ou pessoas com acesso limitado à internet recebam ajuda. A alternativa dispensa justamente o contato territorial que permite verificar se a orientação chegou e é viável.",
+      "O pronto-socorro é necessário quando há indicação clínica, não como triagem universal de pessoas assintomáticas expostas ao calor. Encaminhar todos não reduz a exposição no bairro nem substitui identificar vulnerabilidades, orientar proteção e organizar apoio antes de um agravo."
+    ]
+  },
+  "res-uepa-caso-controle-odds-calculo": {
+    "checkedOn": "2026-12-08",
+    "explanations": [
+      "A divisão 60/30 compara os números de expostos em dois grupos do mesmo tamanho; equivale aqui a comparar suas proporções de exposição. Para comparar chances, é preciso dividir expostos por não expostos dentro de cada grupo antes de formar a razão.",
+      "Uma célula usada no denominador errado pode alterar bastante o resultado. Os casos não expostos são 100 menos 60, ou 40, e os controles não expostos são 100 menos 30, ou 70; a razão dessas chances não é 2,5.",
+      "A divisão 60/40 fornece a chance de exposição entre os casos. Ainda falta compará-la com a chance entre os controles, que é 30/70; por isso 1,5 é apenas uma parte da conta, não a razão pedida.",
+      "A chance de exposição é 60/40 nos casos e 30/70 nos controles. Dividir a primeira pela segunda dá (60 × 70)/(40 × 30) = 3,5. Trata-se de uma razão de chances de exposição entre grupos, não de uma estimativa direta de risco absoluto."
+    ]
+  },
+  "res-unitins-2026-odds-ratio-pareado-discordante": {
+    "checkedOn": "2026-12-08",
+    "explanations": [
+      "Aproximadamente 0,33 resulta de 8 dividido por 24. Essa conta inverte a comparação: põe no numerador os pares em que somente o controle foi exposto, quando a pergunta pede a chance de exposição do caso em relação ao controle.",
+      "Em uma análise pareada, o denominador não é o total de pares nem a diferença entre as duas contagens. O que importa é quantos pares discordam em cada direção; os valores do enunciado são 24 e 8.",
+      "Pares com exposição igual não distinguem caso de controle naquele par. Entre os discordantes, 24 favorecem exposição do caso e 8 favorecem exposição do controle. A razão pareada é 24/8 = 3,0.",
+      "Somar 24 e 8 dá o total de pares discordantes, 32. Dividir esse total por 8 produziria 4,0, mas incluiria os pares a favor do controle também no numerador. O numerador correto inclui apenas os 24 pares a favor do caso."
+    ]
   }
 }
