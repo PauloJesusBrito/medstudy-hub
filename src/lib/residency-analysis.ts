@@ -1,3 +1,5 @@
+import unitinsPreventiva from './official-data/unitins-2026-preventiva.json';
+import sesGo2027 from './official-data/sesgo-2027-abertura.json';
 import fmuspSurgery from './official-data/fmusp-2022-2026-cirurgia.json';
 import hcfmrpSamples from './official-data/hcfmrp-2026-2027-amostras-iniciais.json';
 import unicampSamples from './official-data/unicamp-2023-2027-amostras-manha.json';
@@ -22,13 +24,13 @@ export const residencySamples:readonly Sample[]=[{
  groups:[
   ['Infecções e uso de antimicrobianos',[2,4,6,7,8,16,19]],['Neurologia e saúde mental',[3,12,13,20]],['Endocrinologia e metabolismo',[1,5,9]],['Doenças respiratórias crônicas',[15,18]],['Cardiologia',[17]],['Nefrologia',[14]],['Reumatologia',[11]],['Imunização',[10]],
  ],
-},...[enareClinica,enareCirurgia,...ampSamples,...uepaSamples,...uepaSupplemental,...suspeSamples,...susspSamples,...sesgoSamples,...dfSamples,...enamedSamples,...ceSamples,...hmtjSamples,...hcpaSamples,...unicampSamples,...hcfmrpSamples,...fmuspSurgery].map(s=>({...s,groups:s.groups.filter(g=>(g[1] as number[]).length) as [string, number[]][] }))];
+},...[enareClinica,enareCirurgia,...ampSamples,...uepaSamples,...uepaSupplemental,...suspeSamples,...susspSamples,...sesgoSamples,...sesGo2027,...dfSamples,...enamedSamples,...ceSamples,...hmtjSamples,...hcpaSamples,...unicampSamples,...hcfmrpSamples,...fmuspSurgery,...unitinsPreventiva].map(s=>({...s,groups:s.groups.filter(g=>(g[1] as number[]).length) as [string, number[]][] }))];
 
 export const historicalNotes:Record<string,string> = {
  enare:'Compare Enamed 2025/2026 com Enamed; as edições anteriores do Enare têm banca e matriz próprias. Não agregamos os dois períodos num ranking único.',
  'resmed-ce':'As frequências descrevem apenas o caderno suplementar 2024.2. O exame regular e a seleção multiprofissional são processos distintos.',
  palmas:'O edital vigente distribui 20 questões em cada uma das cinco áreas; a amostra abaixo descreve questões observadas, não a previsão do próximo edital.',
- 'ses-go':'O recorte acompanha as dez primeiras questões de cada caderno regular SES-GO/UFG, não as cinco áreas em proporções fixas. Não cruza o PSU-GO da AGRM.',
+ 'ses-go':'O recorte compara a abertura de cinco cadernos regulares, não a distribuição das disciplinas nas provas completas. A edição 2022 fica como histórica e o PSU-GO da AGRM é outra seleção.',
  'sus-sp':'As quatro provas Quadrix (2022–2025) têm o bloco completo de Clínica Médica classificado. Vunesp (2026) aparece separadamente, com cinco itens; não somamos as duas bancas.',
  'sus-pe':'O gabarito oficial identifica em todas as cinco edições as cinco grandes áreas, com 20 questões por bloco. Classificamos os 100 itens de Clínica Médica ao longo das cinco edições, não as 500 questões totais.',
  uepa:'As cinco edições analisadas são do Grupo A de acesso direto, não dos grupos de pré-requisito ou dos certames suplementares. As questões anuladas podem contar como tema que apareceu, mas não afetam a nota da folha.',
@@ -41,7 +43,7 @@ export function compareHmtjSurgery() { return compareSamples('hmtj'); }
 export function compareHcpaOpening() { return compareSamples('hcpa', s=>s.year>=2023); }
 export function compareUnicampShortOpening() { return compareSamples('unicamp',s=>s.year>=2024); }
 export function compareAmpSurgery() { return compareSamples('amp'); }
-export function compareSesGoOpening() { return compareSamples('ses-go'); }
+export function compareSesGoOpening() { return compareSamples('ses-go',s=>s.year>=2023); }
 export function compareSusSpClinical() { return compareSamples('sus-sp', s=>s.year<=2025); }
 export function compareSusPeClinical() { return compareSamples('sus-pe'); }
 export function compareUepaOpening() { return compareSamples('uepa'); }

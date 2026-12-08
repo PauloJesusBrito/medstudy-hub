@@ -1,0 +1,46 @@
+[
+  {
+    "exam": "ses-go",
+    "year": 2027,
+    "label": "SES-GO 2027 · R1 Tipo A · questões 1–10",
+    "scope": "Tema principal das dez primeiras questões do Tipo A, acesso direto. Não representa as 100 questões do caderno. Chave pré-recursos divulgada em 07/12/2026; sem correção automática até o gabarito definitivo.",
+    "source": "https://sistemas.institutoverbena.ufg.br/2027/coreme-ses/sistema/provas_gabaritos/provas/Areas_Basicas_e_Especialidades_de_Acesso_Direto_R1_-_Tipo_A.pdf",
+    "groups": [
+      [
+        "Cirurgia digestiva, hepatobiliar e parede abdominal",
+        [
+          1,
+          2,
+          4,
+          5,
+          7,
+          10
+        ]
+      ],
+      [
+        "Nutrição perioperatória",
+        [
+          9
+        ]
+      ],
+      [
+        "Cirurgia vascular e trombose",
+        [
+          6
+        ]
+      ],
+      [
+        "Anestesia e avaliação perioperatória",
+        [
+          3
+        ]
+      ],
+      [
+        "Complicações e cuidados pós-operatórios",
+        [
+          8
+        ]
+      ]
+    ]
+  }
+]

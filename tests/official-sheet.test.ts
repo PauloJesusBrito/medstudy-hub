@@ -120,8 +120,9 @@ test('Goiás separa duas seleções e retificações de acesso direto',()=>{
  expect(psu).toHaveLength(1);
  expect(findOfficialSheet(psu[0].id)!.answers.flatMap((a,i)=>a===null?[i+1]:[])).toEqual([18,55,58,81,86,100]);
  expect(examsFor('GO','','').map(e=>e.id)).toEqual(['psu-go','ses-go']);
- expect(compareSesGoOpening()).toMatchObject({total:50,years:[2022,2023,2024,2025,2026]});
- expect(compareSesGoOpening().topics[0]).toEqual(['Cirurgia digestiva, hepatobiliar e parede abdominal',17]);
+ expect(compareSesGoOpening()).toMatchObject({total:50,years:[2023,2024,2025,2026,2027]});
+ expect(compareSesGoOpening().topics[0]).toEqual(['Cirurgia digestiva, hepatobiliar e parede abdominal',18]);
+ expect(residencySamples.find(s=>s.exam==='ses-go'&&s.year===2027)?.groups.flatMap(([,items])=>items).sort((a,b)=>a-b)).toEqual([1,2,3,4,5,6,7,8,9,10]);
 });
 
 test('SES-DF separa seleção regular e vagas remanescentes de 2024',()=>{
@@ -213,4 +214,15 @@ test('FMUSP compara apenas os blocos cirúrgicos dos cinco cadernos de acesso di
   expect(row.groups.flatMap(([,numbers])=>numbers).sort((a,b)=>a-b)).toEqual(Array.from({length:end-start+1},(_,pos)=>start+pos));
  }
  expect(publicOfficialSheets('fmusp').map(s=>s.edition).sort()).toEqual(['2022','2023','2024','2025']);
+});
+
+test('Unitins de Augustinópolis usa uma só prova e não é o processo de Palmas',()=>{
+ const sheets=publicOfficialSheets('unitins');
+ expect(sheets).toHaveLength(1);
+ expect(sheets[0]).toMatchObject({edition:'2026',questions:80,alternatives:5,minutes:240,officialTime:true});
+ const sheet=findOfficialSheet(sheets[0].id)!;
+ expect(sheet.answers[12]).toBe('B');
+ expect(sheet.answers.flatMap((a,i)=>a===null?[i+1]:[])).toEqual([73,75]);
+ expect(residencySamples.find(s=>s.exam==='unitins')?.groups.flatMap(([,xs])=>xs).sort((a,b)=>a-b)).toEqual(Array.from({length:20},(_,i)=>i+1));
+ expect(examsFor('TO','','').some(e=>e.id==='palmas')).toBe(true);
 });

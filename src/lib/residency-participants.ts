@@ -1,3 +1,4 @@
+import sesGo2027Data from './official-data/sesgo-2027-unidades-acesso-direto.json';
 import amrigs2026Data from './official-data/amrigs-2026-instituicoes-amostra.json';
 import susSp2024Data from './official-data/sussp-2024-instituicoes.json';
 
@@ -27,3 +28,6 @@ export const ampParticipants=[
 
 export const resmedCe20242Annex='https://www.resmedceara.ufc.br/ares/wp-content/uploads/2024/03/2o-PSU-RESMED-%E2%80%93-2024-EDITAL-No-012024-%E2%80%93-ACESSO-DIRETO-Retificado-na-data-de-16032024.pdf#page=28';
 export const resmedCe20242Participant='Escola de Saúde Pública do Ceará (ESP/REDE)';
+
+export const sesGo2027Annex='https://sistemas.institutoverbena.ufg.br/2027/coreme-ses/sistema/arquivos/editais/EDITAL_DE_ABERTURA_COREME_SES_2027_CONSOLIDADO_PELO_EDITAL_COMPLEMENTAR_01_26.pdf#page=37';
+export const sesGo2027Participants=sesGo2027Data;

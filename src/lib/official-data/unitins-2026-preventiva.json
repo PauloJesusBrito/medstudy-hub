@@ -1,0 +1,61 @@
+[
+  {
+    "exam": "unitins",
+    "year": 2026,
+    "label": "Unitins/SES-TO 2026 · Medicina Preventiva e Saúde Pública · questões 1–20",
+    "scope": "Classificação dos 20 itens do bloco de Medicina Preventiva e Saúde Pública, de um único caderno de acesso direto. As outras 60 questões não integram esta análise.",
+    "source": "https://unitins.br/Concursos/download/arquivos/%5B639061603595942394%5Dcadernodeprovasresidenciamedica.pdf",
+    "groups": [
+      [
+        "Determinantes sociais, território e iniquidades",
+        [
+          1,
+          16,
+          17,
+          18,
+          19
+        ]
+      ],
+      [
+        "Epidemiologia, medidas e delineamentos",
+        [
+          2,
+          3,
+          4,
+          5,
+          7
+        ]
+      ],
+      [
+        "Vigilância epidemiológica, surtos e notificações",
+        [
+          9,
+          10,
+          11,
+          12
+        ]
+      ],
+      [
+        "APS, ESF e responsabilidades no SUS",
+        [
+          13,
+          14,
+          20
+        ]
+      ],
+      [
+        "Transição demográfica e epidemiológica",
+        [
+          6,
+          8
+        ]
+      ],
+      [
+        "Imunização",
+        [
+          15
+        ]
+      ]
+    ]
+  }
+]

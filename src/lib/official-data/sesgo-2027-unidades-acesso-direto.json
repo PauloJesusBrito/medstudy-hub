@@ -1,0 +1,122 @@
+[
+  {
+    "nome": "Hospital Estadual do Centro-Norte Goiano (HCN)",
+    "cidade": "Uruaçu",
+    "fonteCidade": "https://goias.gov.br/saude/hcn/",
+    "programas": [
+      "Anestesiologia",
+      "Cirurgia Geral",
+      "Clínica Médica",
+      "Ortopedia e Traumatologia",
+      "Pediatria"
+    ]
+  },
+  {
+    "nome": "Hospital Estadual de Anápolis Dr. Henrique Santillo (HEANA)",
+    "cidade": "Anápolis",
+    "fonteCidade": "https://goias.gov.br/saude/heana/",
+    "programas": [
+      "Anestesiologia",
+      "Cirurgia Geral",
+      "Clínica Médica",
+      "Medicina Intensiva",
+      "Ortopedia e Traumatologia"
+    ]
+  },
+  {
+    "nome": "Complexo de Referência Estadual em Saúde Mental Prof. Jamil Issy (CRESM)",
+    "cidade": "Aparecida de Goiânia",
+    "fonteCidade": "https://goias.gov.br/saude/cresm/",
+    "programas": [
+      "Psiquiatria"
+    ]
+  },
+  {
+    "nome": "Hospital Estadual da Criança e do Adolescente (HECAD)",
+    "cidade": "Goiânia",
+    "fonteCidade": "https://goias.gov.br/saude/hecad/",
+    "programas": [
+      "Pediatria"
+    ]
+  },
+  {
+    "nome": "Hospital Estadual da Mulher Dr. Jurandir do Nascimento (HEMU)",
+    "cidade": "Goiânia",
+    "fonteCidade": "https://goias.gov.br/saude/hemu/",
+    "programas": [
+      "Ginecologia e Obstetrícia",
+      "Pediatria"
+    ]
+  },
+  {
+    "nome": "Hospital Estadual de Urgências Governador Otávio Lage de Siqueira (HUGOL)",
+    "cidade": "Goiânia",
+    "fonteCidade": "https://goias.gov.br/saude/hugol/",
+    "programas": [
+      "Anestesiologia",
+      "Cirurgia Geral",
+      "Clínica Médica",
+      "Medicina Intensiva",
+      "Ortopedia e Traumatologia"
+    ]
+  },
+  {
+    "nome": "Hospital de Urgências de Goiás Dr. Valdemiro Cruz (HUGO)",
+    "cidade": "Goiânia",
+    "fonteCidade": "https://goias.gov.br/saude/hugo/",
+    "programas": [
+      "Anestesiologia",
+      "Cirurgia Geral",
+      "Clínica Médica",
+      "Medicina de Emergência",
+      "Medicina Intensiva",
+      "Neurologia",
+      "Ortopedia e Traumatologia"
+    ]
+  },
+  {
+    "nome": "Hospital Estadual de Aparecida de Goiânia Caio Louzada (HEAPA)",
+    "cidade": "Aparecida de Goiânia",
+    "fonteCidade": "https://goias.gov.br/saude/heapa/",
+    "programas": [
+      "Anestesiologia",
+      "Cirurgia Geral",
+      "Ortopedia e Traumatologia"
+    ]
+  },
+  {
+    "nome": "Centro Estadual de Reabilitação e Readaptação Dr. Henrique Santillo (CRER)",
+    "cidade": "Goiânia",
+    "fonteCidade": "https://goias.gov.br/saude/crer/",
+    "programas": [
+      "Anestesiologia",
+      "Medicina Física e Reabilitação",
+      "Otorrinolaringologia",
+      "Radiologia e Diagnóstico por Imagem"
+    ]
+  },
+  {
+    "nome": "Hospital Estadual de Doenças Tropicais Dr. Anuar Auad (HDT)",
+    "cidade": "Goiânia",
+    "fonteCidade": "https://goias.gov.br/saude/hdt/",
+    "programas": [
+      "Dermatologia",
+      "Infectologia"
+    ]
+  },
+  {
+    "nome": "Hospital Estadual Dr. Alberto Rassi (HGG)",
+    "cidade": "Goiânia",
+    "fonteCidade": "https://goias.gov.br/saude/medicos-se-matriculam-no-programa-de-residencia-da-saude-estadual/",
+    "programas": [
+      "Anestesiologia",
+      "Cirurgia Geral",
+      "Clínica Médica",
+      "Medicina Intensiva",
+      "Neurocirurgia",
+      "Neurologia",
+      "Otorrinolaringologia",
+      "Psiquiatria"
+    ]
+  }
+]
