@@ -1,0 +1,17 @@
+{
+  "exam": "fmusp",
+  "entryYear": 2027,
+  "year": 2026,
+  "questions": 100,
+  "alternatives": 4,
+  "minutes": 300,
+  "officialTime": true,
+  "types": {
+    "AD1": "https://www.fuvest.br/wp-content/uploads/rm2027-prova-AD1-areasbasicas-acessodireto.pdf",
+    "AD2": "https://www.fuvest.br/wp-content/uploads/rm2027-prova-AD2-areasbasicas-acessodireto.pdf",
+    "AD3": "https://www.fuvest.br/wp-content/uploads/rm2027-prova-AD3-areasbasicas-acessodireto.pdf"
+  },
+  "preliminary": "https://www.fuvest.br/wp-content/uploads/rm2027-gabarito-AD-areasbasicas-acessodireto.pdf",
+  "finalExpected": "2026-12-14",
+  "sourceCalendar": "https://fuvest.br/arquivos/coreme/rm2027-edital-02-2026.pdf#page=29"
+}

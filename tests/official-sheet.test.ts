@@ -233,7 +233,7 @@ test('USP Ribeirão Preto confirma duas chaves pós-recursos sem criar folhas se
 test('FMUSP compara apenas os blocos cirúrgicos dos cinco cadernos de acesso direto',()=>{
  expect(compareFmuspSurgery()).toMatchObject({total:112,years:[2022,2023,2024,2025,2026]});
  const bounds=[[1,20],[25,48],[49,72],[25,48],[1,20]];
- for(const [i,row] of residencySamples.filter(s=>s.exam==='fmusp').entries()) {
+ for(const [i,row] of residencySamples.filter(s=>s.exam==='fmusp' && !s.area).entries()) {
   const [start,end]=bounds[i];
   expect(row.groups.flatMap(([,numbers])=>numbers).sort((a,b)=>a-b)).toEqual(Array.from({length:end-start+1},(_,pos)=>start+pos));
  }
@@ -444,4 +444,19 @@ test('separa os processos de João Pessoa e mantém cadernos sem definitivo apen
  expect(rows.filter(r=>r.kind==='prova').map(r=>r.year)).toEqual([2027,2022]);
  expect(rows.find(r=>r.year===2027&&r.kind==='gabarito')?.notes).toMatch(/pré-recurso/);
  expect(residencyArchive.some(r=>r.exam==='famene-pb'&&r.year===2027&&r.notes.includes('declarou definitivo'))).toBe(true);
+});
+
+test('FMUSP ingresso 2027 classifica as cinco áreas uma vez e mantém as variantes apenas para consulta',()=>{
+ const rows=residencySamples.filter(s=>s.exam==='fmusp'&&s.year===2026);
+ expect(rows).toHaveLength(5);
+ const numbers=rows.flatMap(s=>{
+   const items=s.groups.flatMap(([,ns])=>ns);
+   expect(items).toHaveLength(20);
+   return items;
+ });
+ expect(numbers.sort((a,b)=>a-b)).toEqual(Array.from({length:100},(_,i)=>i+1));
+ const docs=residencyArchive.filter(r=>r.exam==='fmusp'&&r.year===2026);
+ expect(docs.filter(d=>d.kind==='prova').map(d=>d.link.match(/prova-(AD[123])/u)?.[1])).toEqual(['AD1','AD2','AD3']);
+ expect(docs.find(d=>d.kind==='gabarito')?.notes).toContain('preliminar');
+ expect(publicOfficialSheets('fmusp').some(s=>s.edition==='2026')).toBe(false);
 });

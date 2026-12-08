@@ -1,5 +1,6 @@
 import unitinsComplete from './official-data/unitins-2026-caderno-completo.json';
 import sesGo2027 from './official-data/sesgo-2027-abertura.json';
+import fmusp2027OtherAreas from './official-data/fmusp-2027-ad1-quatro-blocos.json';
 import fmuspSurgery from './official-data/fmusp-2022-2026-cirurgia.json';
 import hcfmrpSamples from './official-data/hcfmrp-2026-2027-amostras-iniciais.json';
 import unicampSamples from './official-data/unicamp-2023-2027-amostras-manha.json';
@@ -36,7 +37,7 @@ export const residencySamples:readonly Sample[]=[{
  groups:[
   ['Infecções e uso de antimicrobianos',[2,4,6,7,8,16,19]],['Neurologia e saúde mental',[3,12,13,20]],['Endocrinologia e metabolismo',[1,5,9]],['Doenças respiratórias crônicas',[15,18]],['Cardiologia',[17]],['Nefrologia',[14]],['Reumatologia',[11]],['Imunização',[10]],
  ],
-},...[...enareAocp,enareClinica,enareCirurgia,...enareFgvFinalBlocks,...ampSamples,...uepaSamples,...uepaSupplemental,...suspeSamples,...susspSamples,...sesgoSamples,...sesGo2027,...dfSamples,...enamedComplete,...ceSamples,...hmtjSamples,...hcpaSamples,...unicampSamples,...hcfmrpSamples,...fmuspSurgery,...unitinsComplete,...abaem,...sesPb,...uespi,...palmas,...rn,...unesc,...uerj,...sesRj,...ceRegular,...unimedJp].map(s=>({...s,groups:s.groups.filter(g=>(g[1] as number[]).length) as [string, number[]][] }))];
+},...[...enareAocp,enareClinica,enareCirurgia,...enareFgvFinalBlocks,...ampSamples,...uepaSamples,...uepaSupplemental,...suspeSamples,...susspSamples,...sesgoSamples,...sesGo2027,...dfSamples,...enamedComplete,...ceSamples,...hmtjSamples,...hcpaSamples,...unicampSamples,...hcfmrpSamples,...fmuspSurgery,...fmusp2027OtherAreas,...unitinsComplete,...abaem,...sesPb,...uespi,...palmas,...rn,...unesc,...uerj,...sesRj,...ceRegular,...unimedJp].map(s=>({...s,groups:s.groups.filter(g=>(g[1] as number[]).length) as [string, number[]][] }))];
 
 export const historicalNotes:Record<string,string> = {
  enare:'Cinco edições de acesso direto com 100 posições por caderno: AOCP (2022 e 2023), FGV (2024) e Enamed/Inep (2025 e 2026). As três matrizes ficam em análises separadas; a AOCP está em consulta, sem correção automática.',
@@ -53,13 +54,13 @@ export const historicalNotes:Record<string,string> = {
  'sus-pe':'O gabarito oficial identifica em todas as cinco edições as cinco grandes áreas, com 20 questões por bloco. Classificamos os 100 itens de Clínica Médica ao longo das cinco edições, não as 500 questões totais.',
  uepa:'As cinco edições analisadas são do Grupo A de acesso direto, não dos grupos de pré-requisito ou dos certames suplementares. As questões anuladas podem contar como tema que apareceu, mas não afetam a nota da folha.',
  amp:'A prova geral não é a prova de pré-requisito. A análise abaixo usa apenas os blocos de Cirurgia das provas gerais de 2025 e 2026, com 20 questões de cada ano.',
- fmusp:'A análise usa um caderno de acesso direto por edição de ingresso (2023–2027). A posição de Cirurgia muda entre os cadernos; confira a numeração e o tamanho de cada recorte.',
+ fmusp:'A análise usa um caderno de acesso direto por edição de ingresso (2023–2027). O AD1 de ingresso 2027 tem as cinco áreas classificadas; nas outras edições, somente Cirurgia. A posição de Cirurgia muda entre os cadernos.',
 };
 
 export function compareSesPbSurgery() {
  return compareSamples('ses-pb',s=>sesPb.some(b=>b.exam===s.exam && b.year===s.year && b.area==='Cirurgia' && b.label===s.label));
 }
-export function compareFmuspSurgery() { return compareSamples('fmusp'); }
+export function compareFmuspSurgery() { return compareSamples('fmusp',s=>fmuspSurgery.some(b=>b.year===s.year && b.label===s.label)); }
 export function compareHmtjSurgery() { return compareSamples('hmtj'); }
 export function compareHcpaOpening() { return compareSamples('hcpa', s=>s.year>=2023); }
 export function compareUnicampShortOpening() { return compareSamples('unicamp',s=>s.year>=2024); }
