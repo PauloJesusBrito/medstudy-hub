@@ -4,7 +4,7 @@ test('filtra Palmas e mantém links oficiais, sem reaproveitar o treino geral',a
  await page.goto('/residencia');
  await page.getByLabel('Estado').selectOption('TO');
  await page.getByRole('button',{name:'Filtrar seleções'}).click();
- await expect(page.getByRole('status')).toHaveText('2 seleções cadastradas');
+ await expect(page.getByRole('status')).toHaveText('3 seleções cadastradas');
  await page.getByRole('link',{name:'Residência em MFC — Palmas',exact:true}).click();
  await expect(page.getByRole('heading',{name:'Modelo: Residência em MFC — Palmas'})).toBeVisible();
  await expect(page.getByRole('link',{name:'Fonte oficial da edição'})).toHaveAttribute('href',/diariooficial.palmas/);
@@ -450,4 +450,17 @@ test('SURCE regular exibe cinco folhas sem misturar a suplementar',async({page})
  await page.getByRole('link',{name:'Abrir cadernos e corrigir minhas respostas'}).click();
  await expect(page.getByRole('link',{name:/RESMED\/CE 20[0-9][0-9] · regular, acesso direto/})).toHaveCount(5);
  await expect(page.getByRole('link',{name:'PSU-RESMED/CE 2024.2 — Acesso direto suplementar',exact:true})).toHaveCount(0);
+});
+
+test('encontra Palmas Medical pelo PRMMT de 2027 sem habilitar correção ou sugerir vínculo em 2026',async({page})=>{
+ await page.goto('/residencia?uf=TO&busca=Palmas+Medical');
+ await expect(page.getByRole('status')).toHaveText('1 seleção cadastrada');
+ await page.getByRole('link',{name:'PRMMT — Residência Médica Unificada',exact:true}).click();
+ await expect(page.getByText('TO · Hospital Palmas Medical')).toBeVisible();
+ await expect(page.getByText('Acesso direto: Anestesiologia (3), Medicina de Emergência (1) e Medicina Intensiva (1).')).toBeVisible();
+ await expect(page.getByRole('link',{name:'Edital da segunda fase do Palmas Medical'})).toHaveAttribute('href',/Hospital_Medical\.pdf$/);
+ await expect(page.getByRole('link',{name:'Abrir cadernos e corrigir minhas respostas'})).toHaveCount(0);
+ await expect(page.getByRole('link',{name:/PRMMT.*Ingresso 2026/})).toHaveCount(0);
+ await page.goto('/residencia?uf=TO&ano=2026&busca=Palmas+Medical');
+ await expect(page.getByRole('status')).toHaveText('0 seleções cadastradas');
 });

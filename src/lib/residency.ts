@@ -1,4 +1,4 @@
-import { amrigsParticipants } from './residency-participants';
+import { amrigsParticipants, prmmt2027Participants } from './residency-participants';
 
 export const regions = [
  ['AC','Acre'],['AL','Alagoas'],['AP','Amapá'],['AM','Amazonas'],['BA','Bahia'],['CE','Ceará'],['DF','Distrito Federal'],['ES','Espírito Santo'],['GO','Goiás'],['MA','Maranhão'],['MT','Mato Grosso'],['MS','Mato Grosso do Sul'],['MG','Minas Gerais'],['PA','Pará'],['PB','Paraíba'],['PR','Paraná'],['PE','Pernambuco'],['PI','Piauí'],['RJ','Rio de Janeiro'],['RN','Rio Grande do Norte'],['RS','Rio Grande do Sul'],['RO','Rondônia'],['RR','Roraima'],['SC','Santa Catarina'],['SP','São Paulo'],['SE','Sergipe'],['TO','Tocantins'],
@@ -137,6 +137,18 @@ export const exams = [
     type:'institucional', format:'Acesso direto em 2025: 20 questões, quatro alternativas e três horas.',
     source:'https://www.esp.pb.gov.br/edital-06-2025', papers:'https://www.esp.pb.gov.br/edital-06-2025',
     model:null, coverage:'Os 20 itens foram classificados e têm correção. Certame distinto das provas regulares e dos programas que usaram o Enare.', seconds:540 },
+  { id:'uema-caxias', uf:'MA', name:'UEMA — Residência Médica de Caxias', group:'Universidade Estadual do Maranhão · Caxias', board:'UEMA', edition:'2026',
+    type:'institucional', format:'Acesso direto em Clínica Médica e Ginecologia e Obstetrícia.',
+    source:'https://www.uema.br/wp-content/uploads/2025/10/Edital_n.__80_2025_GR_UEMA__PDF1.pdf', papers:null,
+    model:null, coverage:'Editais e gabaritos definitivos de cinco edições, de 2022 a 2026. Consulta documental: sem caderno original confirmado, folha de correção ou análise de frequência.', seconds:180 },
+  { id:'ses-ma-uema', uf:'MA', name:'SES-MA / UEMA — São Luís', group:'Secretaria de Estado da Saúde do Maranhão / UEMA', board:'UEMA', edition:'2023',
+    type:'institucional', format:'Processo do edital 67/2022-GR/UEMA para ingresso em 2023. Consulte o edital para as modalidades.',
+    source:'https://www.uema.br/wp-content/uploads/2023/01/Edital-n.o-67-2022-GR-UEMA-SES-Medica-2023-Assinado.pdf', papers:null,
+    model:null, coverage:'Edital e gabarito definitivo, apenas para consulta. Este processo não é a seleção da UEMA em Caxias e não possui folha de correção no Hub.', seconds:180 },
+  { id:'prmmt', uf:'MT', name:'PRMMT — Residência Médica Unificada', group:'Hospital de Câncer de Mato Grosso / Grupo Kora', board:'PRMMT / NIEPS HCanMT', edition:'2027',
+    type:'unificado', format:'Acesso direto no ingresso 2027: 80 questões e quatro horas. Pré-requisito tem prova própria.',
+    source:'https://prmmt.com.br/wp-content/uploads/2026/09/EditalUnificadoPRMMT2027.pdf', papers:null,
+    model:null, coverage:'Documentos de 2024 a 2027 para consulta. Sem caderno original pareado, folha no Hub ou frequência calculada. Os sete vínculos institucionais confirmados são da edição de 2027.', seconds:180 },
   { id:'fundhacre', uf:'AC', name:'FUNDHACRE — Residência Médica do Acre', group:'Fundação Hospital Estadual do Acre / SESACRE', board:'COREME / FUNDHACRE', edition:'2027',
     type:'institucional', format:'A seleção local usa nota do ENARE/Enamed no acesso direto dos ingressos 2026 e 2027; não é outro caderno.',
     source:'https://estado.ac.gov.br/acre/chamadas-publicas-e-editais/', papers:null,
@@ -147,8 +159,13 @@ export type ResidencyExam = (typeof exams)[number];
 export type ModeledExam = Extract<ResidencyExam,{model: string}>;
 export function isModeled(e: ResidencyExam): e is ModeledExam { return e.model !== null; }
 
-export function examsFor(uf: string, type: string, board: string) {
-  return exams.filter(e => (!uf || uf===e.uf || (e.id==='amrigs' && amrigsParticipants.some(([state])=>state===uf))) && (!type || type===e.type) && (!board || board===e.board));
+export function editionMatchesState(exam: string, uf: string, year: string) {
+  // The other UFs are indexed by verified institutional participation only for 2027.
+  return exam!=='prmmt' || !uf || uf==='MT' || !year || year==='2027';
+}
+
+export function examsFor(uf: string, type: string, board: string, year = '') {
+  return exams.filter(e => (!uf || uf===e.uf || (e.id==='amrigs' && amrigsParticipants.some(([state])=>state===uf)) || (e.id==='prmmt' && prmmt2027Participants.some(p=>p.uf===uf))) && editionMatchesState(e.id,uf,year) && (!type || type===e.type) && (!board || board===e.board));
 }
 
 type BankItem = { id: string; area: string; format?: string; };

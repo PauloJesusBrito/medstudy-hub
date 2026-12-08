@@ -4,7 +4,7 @@ import { gradeOfficialSheet } from '../src/lib/official-sheet';
 import { findOfficialSheet, publicOfficialSheets } from '../src/lib/official-sheets-data';
 import { POST } from '../src/app/api/residencia/oficial/route';
 import { compareResmedCeRegularSurgery, compareSesRjSurgery, compareUerjSurgery, compareUnescEsSurgery, compareSesPbSurgery, compareFmuspSurgery, compareAmpSurgery, compareUnicampShortOpening, compareHcpaOpening, compareHmtjSurgery, compareSesGoOpening, compareSusSpClinical, compareSusPeClinical, compareUepaOpening, residencySamples } from '../src/lib/residency-analysis';
-import { examsFor } from '../src/lib/residency';
+import { editionMatchesState, examsFor } from '../src/lib/residency';
 
 describe('folhas oficiais AMB/AMRIGS',()=>{
  test('as quatro edições têm 100 posições, alternativas válidas e anulações verificadas',()=>{
@@ -119,7 +119,7 @@ test('Goiás separa duas seleções e retificações de acesso direto',()=>{
  const psu=publicOfficialSheets('psu-go');
  expect(psu).toHaveLength(1);
  expect(findOfficialSheet(psu[0].id)!.answers.flatMap((a,i)=>a===null?[i+1]:[])).toEqual([18,55,58,81,86,100]);
- expect(examsFor('GO','','').map(e=>e.id)).toEqual(['psu-go','ses-go']);
+ expect(examsFor('GO','','').map(e=>e.id)).toEqual(['psu-go','ses-go','prmmt']);
  expect(compareSesGoOpening()).toMatchObject({total:50,years:[2023,2024,2025,2026,2027]});
  expect(compareSesGoOpening().topics[0]).toEqual(['Cirurgia digestiva, hepatobiliar e parede abdominal',18]);
  expect(residencySamples.find(s=>s.exam==='ses-go'&&s.year===2027)?.groups.flatMap(([,items])=>items).sort((a,b)=>a-b)).toEqual([1,2,3,4,5,6,7,8,9,10]);
@@ -359,7 +359,7 @@ test('UERN e Liga Mossoroense têm pares e recortes próprios no RN',()=>{
 });
 
 test('Espírito Santo cataloga UNESC e EMESCAM sem simular caderno com resposta aparente ou ausente',()=>{
- expect(examsFor('ES','','').map(e=>e.id)).toEqual(['amrigs','unesc-es','emescam']);
+ expect(examsFor('ES','','').map(e=>e.id)).toEqual(['amrigs','unesc-es','emescam','prmmt']);
  const comparison=compareUnescEsSurgery();
  expect(comparison.years).toEqual([2022,2023,2024,2025,2026]);
  expect(comparison.total).toBe(50);
@@ -408,4 +408,27 @@ test('SURCE mantém cinco provas regulares separadas da suplementar de 2024.2',(
  expect(c.topics[0]).toEqual(['Cuidados perioperatórios, nutrição e complicações',26]);
  for(const s of residencySamples.filter(s=>s.exam==='resmed-ce-regular'))
   expect(s.groups.flatMap(([,ids])=>ids).sort((a,b)=>a-b)).toEqual(Array.from({length:20},(_,i)=>i+1));
+});
+
+test('PRMMT mantém uma seleção, vínculos regionais só em 2027 e gabaritos apenas em consulta',()=>{
+ for(const uf of ['MT','TO','DF','GO','ES']) expect(examsFor(uf,'unificado','','2027').filter(e=>e.id==='prmmt')).toHaveLength(1);
+ for(const uf of ['TO','DF','GO','ES']) expect(examsFor(uf,'','','2026').some(e=>e.id==='prmmt')).toBe(false);
+ expect(examsFor('MT','','','2026').some(e=>e.id==='prmmt')).toBe(true);
+ expect(examsFor('MA','','','2027').some(e=>e.id==='prmmt')).toBe(false);
+ const rows=residencyArchive.filter(r=>r.exam==='prmmt');
+ expect(rows.filter(r=>editionMatchesState(r.exam,'TO',String(r.year))).map(r=>r.year)).toEqual([2027,2027,2027,2027]);
+ expect(rows.filter(r=>r.kind==='prova')).toHaveLength(0);
+ expect(rows.find(r=>r.year===2025&&r.kind==='gabarito')?.notes).toMatch(/não confirmam status pós-recurso/);
+ expect(publicOfficialSheets('prmmt')).toHaveLength(0);
+});
+
+test('Maranhão separa as cinco edições de Caxias do processo estadual em São Luís',()=>{
+ expect(examsFor('MA','','UEMA').map(e=>e.id)).toEqual(['uema-caxias','ses-ma-uema']);
+ const caxias=residencyArchive.filter(r=>r.exam==='uema-caxias');
+ expect(caxias.filter(r=>r.kind==='gabarito').map(r=>r.year)).toEqual([2026,2025,2024,2023,2022]);
+ const ses=residencyArchive.filter(r=>r.exam==='ses-ma-uema');
+ expect(ses.map(r=>r.kind)).toEqual(['edital','gabarito']);
+ expect(ses.every(r=>r.year===2023&&r.notes.includes('67/2022'))).toBe(true);
+ expect(publicOfficialSheets('uema-caxias')).toHaveLength(0);
+ expect(publicOfficialSheets('ses-ma-uema')).toHaveLength(0);
 });

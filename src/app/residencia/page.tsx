@@ -1,10 +1,10 @@
-import { sesPb2024Cirurgia, sesPb2024CirurgiaAnnex, abaem20261CirurgiaAnnex, abaem20261Cirurgia, resmedCe20242Annex, resmedCe20242Participant, amrigsAnnex, amrigsParticipants, ampCoremes, ampParticipants, susSp2024Annex, susSp2024Participants, sesGo2022Annex, sesGo2022Participants, sesGo2027Annex, sesGo2027Participants } from '@/lib/residency-participants';
+import { prmmt2027Annex, prmmtPalmas2027Edict, prmmt2027Participants, sesPb2024Cirurgia, sesPb2024CirurgiaAnnex, abaem20261CirurgiaAnnex, abaem20261Cirurgia, resmedCe20242Annex, resmedCe20242Participant, amrigsAnnex, amrigsParticipants, ampCoremes, ampParticipants, susSp2024Annex, susSp2024Participants, sesGo2022Annex, sesGo2022Participants, sesGo2027Annex, sesGo2027Participants } from '@/lib/residency-participants';
 import ceRegularInstitutions from '@/lib/official-data/resmed-ce-regular-2024-instituicoes.json';
 import unicampOpen from '@/lib/official-data/unicamp-2022-2027-respostas-abertas.json';
 import { compareResmedCeRegularSurgery, compareSesRjSurgery, compareUerjSurgery, compareUnescEsSurgery, compareSesPbSurgery, compareFmuspSurgery, compareUnicampShortOpening, compareHcpaOpening, compareHmtjSurgery, compareAmpSurgery, compareSesGoOpening, compareSusSpClinical, compareSusPeClinical, compareUepaOpening, residencySamples, historicalNotes } from '@/lib/residency-analysis';
 import { residencyArchive, archiveLabels } from '@/lib/residency-archive';
 import { normalize } from '@/lib/areas';
-import { exams, examsFor, regions, specialties } from '@/lib/residency';
+import { editionMatchesState, exams, examsFor, regions, specialties } from '@/lib/residency';
 import { publicResidencyTraining } from '@/lib/residency-training-content';
 
 export const metadata = { title: 'Residência Médica' };
@@ -18,9 +18,9 @@ export default async function ResidencyPage({searchParams}:{searchParams:Params}
   const uf = queryValue(q.uf), type = queryValue(q.tipo), board = queryValue(q.banca);
   const term=queryValue(q.busca).trim().slice(0,150), year=queryValue(q.ano);
   const matchedSesGo = term ? sesGo2027Participants.filter(u=>normalize([u.nome,u.cidade,...u.programas].join(" ")).includes(normalize(term))) : [];
-  const filtered = examsFor(uf,type,board).filter(e=> normalize([e.name,e.group,e.board,...(e.id==='amrigs' && (!year||year==='2026') ? amrigsParticipants.filter(([u])=>!uf||uf===u).map(([,i,c])=>i+' '+c) : e.id==='amp' ? ampParticipants : e.id==='sus-sp' && (!year||year==='2024') ? susSp2024Participants : e.id==='ses-go' ? [...((!year||year==='2022') ? sesGo2022Participants : []), ...((!year||year==='2027') ? sesGo2027Participants.flatMap(u=>[u.nome,u.cidade,...u.programas]) : [])] : e.id==='ses-pb' && (!year||year==='2024') ? [...sesPb2024Cirurgia,'Cirurgia Geral'] : e.id==='abaem' && (!year||year==='2026') ? [...abaem20261Cirurgia,'Cirurgia Geral'] : e.id==='ses-rj' && (!year||year==='2027') ? ['Hospital Estadual Azevedo Lima','Hospital Estadual Getúlio Vargas','Hospital Estadual Alberto Torres','Hospital Municipal Dr. Moacyr Rodrigues do Carmo','Hospital Municipalizado Adão Pereira Nunes','Instituto Estadual de Cardiologia Aloysio de Castro','Hospital Orêncio de Freitas','Hospital Estadual Carlos Chagas','Hospital da Mulher Heloneida Studart','Instituto Estadual do Cérebro Paulo Niemeyer','Hospital Estadual de Traumatologia e Ortopedia Dona Lindu','Centro Psiquiátrico do Rio de Janeiro','Hospital Psiquiátrico de Jurujuba'] : e.id==='uern' && (!year||year==='2026') ? ['Mossoró','Pau dos Ferros','Clínica Médica','Ginecologia e Obstetrícia','Medicina de Família e Comunidade'] : e.id==='resmed-ce-regular' && (!year||year==='2024') ? ceRegularInstitutions.entries.map(x=>x.institution) : e.id==='resmed-ce' && (!year||year==='2024') ? [resmedCe20242Participant,'Genética Médica'] : [])].join(" ")).includes(normalize(term)) && (!year || residencyArchive.some(r=>r.exam===e.id && String(r.year)===year)));
+  const filtered = examsFor(uf,type,board,year).filter(e=> normalize([e.name,e.group,e.board,...(e.id==='prmmt' && (!year||year==='2027') ? prmmt2027Participants.filter(p=>!uf||p.uf===uf).flatMap(p=>[p.name,p.note]) : e.id==='amrigs' && (!year||year==='2026') ? amrigsParticipants.filter(([u])=>!uf||uf===u).map(([,i,c])=>i+' '+c) : e.id==='amp' ? ampParticipants : e.id==='sus-sp' && (!year||year==='2024') ? susSp2024Participants : e.id==='ses-go' ? [...((!year||year==='2022') ? sesGo2022Participants : []), ...((!year||year==='2027') ? sesGo2027Participants.flatMap(u=>[u.nome,u.cidade,...u.programas]) : [])] : e.id==='ses-pb' && (!year||year==='2024') ? [...sesPb2024Cirurgia,'Cirurgia Geral'] : e.id==='abaem' && (!year||year==='2026') ? [...abaem20261Cirurgia,'Cirurgia Geral'] : e.id==='ses-rj' && (!year||year==='2027') ? ['Hospital Estadual Azevedo Lima','Hospital Estadual Getúlio Vargas','Hospital Estadual Alberto Torres','Hospital Municipal Dr. Moacyr Rodrigues do Carmo','Hospital Municipalizado Adão Pereira Nunes','Instituto Estadual de Cardiologia Aloysio de Castro','Hospital Orêncio de Freitas','Hospital Estadual Carlos Chagas','Hospital da Mulher Heloneida Studart','Instituto Estadual do Cérebro Paulo Niemeyer','Hospital Estadual de Traumatologia e Ortopedia Dona Lindu','Centro Psiquiátrico do Rio de Janeiro','Hospital Psiquiátrico de Jurujuba'] : e.id==='uern' && (!year||year==='2026') ? ['Mossoró','Pau dos Ferros','Clínica Médica','Ginecologia e Obstetrícia','Medicina de Família e Comunidade'] : e.id==='resmed-ce-regular' && (!year||year==='2024') ? ceRegularInstitutions.entries.map(x=>x.institution) : e.id==='resmed-ce' && (!year||year==='2024') ? [resmedCe20242Participant,'Genética Médica'] : [])].join(" ")).includes(normalize(term)) && (!year || residencyArchive.some(r=>r.exam===e.id && String(r.year)===year)));
   const selected = filtered.find(e=>e.id===queryValue(q.selecao));
-  const archives = residencyArchive.filter(r=>filtered.some(e=>e.id===r.exam) && (!selected||selected.id===r.exam) && (!year||String(r.year)===year));
+  const archives = residencyArchive.filter(r=>filtered.some(e=>e.id===r.exam) && (!selected||selected.id===r.exam) && editionMatchesState(r.exam,uf,String(r.year)) && (!year||String(r.year)===year));
   const trainingBoards=new Set(publicResidencyTraining().flatMap(q=>q.origins.map(o=>o.exam)));
   const sesgoComparison = selected?.id==='ses-go' && !year ? compareSesGoOpening() : null;
   const susspComparison = selected?.id==='sus-sp' && !year ? compareSusSpClinical() : null;
@@ -55,7 +55,7 @@ export default async function ResidencyPage({searchParams}:{searchParams:Params}
     <p className="result-count" role="status">{filtered.length} {filtered.length===1 ? "seleção cadastrada" : "seleções cadastradas"}</p>
     {!filtered.length && <p>Nenhuma seleção cadastrada para esses filtros. <a href="/residencia">Ver todas</a>.</p>}
     {!!filtered.length && <ul className="area-grid">{filtered.map(e=><li key={e.id} className="area-card">
-      <small>{e.id==='amrigs' ? (uf ? stateName(uf) : 'Multiestadual') : stateName(e.uf)} · Edição {e.edition}</small>
+      <small>{(e.id==='amrigs'||e.id==='prmmt') ? (uf ? stateName(uf) : 'Multiestadual') : stateName(e.uf)} · Edição {e.edition}</small>
       <h2><a href={path({selecao:e.id})+'#modelo'} aria-current={selected?.id===e.id?'page':undefined}>{e.name}</a></h2>
       <p>{e.group} · {e.board}</p><span>{trainingBoards.has(e.id) ? 'Questões inéditas disponíveis' : (e.id==='lmecc'||e.id==='amrigs'||e.id==='amp'||e.id==='uepa'||e.id==='sus-pe'||e.id==='sus-sp'||e.id==='ses-go'||e.id==='psu-go'||e.id==='ses-df'||e.id==='hmtj'||e.id==='hcpa') ? 'Caderno e correção oficial' : 'Consulta ao edital'}</span>
     </li>)}</ul>}
@@ -139,6 +139,12 @@ export default async function ResidencyPage({searchParams}:{searchParams:Params}
         <ul className="file-list">{ampParticipants.map(i=><li key={i}>PR · {i}</li>)}</ul>
         <p><a href={ampCoremes} target="_blank" rel="noopener noreferrer">Consultar os editais das instituições</a></p>
       </>}
+      {selected.id==='prmmt' && (!year||year==='2027') && <details open={Boolean(uf||term)}>
+        <summary>Instituições do PRMMT para ingresso em 2027</summary>
+        <p>Uma seleção em cinco UFs, com modalidades distintas. As instituições não representam cadernos separados; confira o edital próprio para vagas e etapas. Os vínculos listados não foram verificados para as edições anteriores.</p>
+        <ul className="file-list">{prmmt2027Participants.filter(p=>!uf||p.uf===uf).map(p=><li key={p.name}>{p.uf} · {p.name}{p.note && <small>{p.note}</small>}</li>)}</ul>
+        <p><a href={prmmt2027Annex} target="_blank" rel="noopener noreferrer">Conferir programas e vagas no PRMMT</a>{(!uf||uf==='TO') && <> · <a href={prmmtPalmas2027Edict} target="_blank" rel="noopener noreferrer">Edital da segunda fase do Palmas Medical</a></>}</p>
+      </details>}
       {selected.id==='amrigs' && (!year||year==='2026') && <details open={Boolean(uf||term)}>
         <summary>Instituições com acesso direto (amostra verificada, 2026)</summary>
         <p>Instituições e locais de programa identificados no Anexo VI de primeira oportunidade. Não são provas diferentes, nem confirmação de participação nas edições anteriores.</p>

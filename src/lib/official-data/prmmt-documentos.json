@@ -1,0 +1,82 @@
+[
+  {
+    "exam": "prmmt",
+    "year": 2027,
+    "edition": "Ingresso 2027",
+    "kind": "edital",
+    "link": "https://prmmt.com.br/wp-content/uploads/2026/09/EditalUnificadoPRMMT2027.pdf",
+    "notes": "Edital unificado 01/2027, com 80 questões de acesso direto e quatro horas. Não se confunde com exames Enare, SES-MT ou outros seletores."
+  },
+  {
+    "exam": "prmmt",
+    "year": 2027,
+    "edition": "Ingresso 2027",
+    "kind": "anexo",
+    "link": "https://prmmt.com.br/programa-de-residencia-medica-2027/",
+    "notes": "Programas das sete instituições; use o edital próprio de cada instituição para regras locais."
+  },
+  {
+    "exam": "prmmt",
+    "year": 2027,
+    "edition": "Ingresso 2027",
+    "kind": "anexo",
+    "link": "https://prmmt.com.br/wp-content/uploads/2026/09/Hospital_Medical.pdf",
+    "notes": "Palmas Medical: acesso direto em Anestesiologia, Medicina de Emergência e Medicina Intensiva. É o mesmo processo unificado, não outro caderno."
+  },
+  {
+    "exam": "prmmt",
+    "year": 2027,
+    "edition": "Ingresso 2027",
+    "kind": "gabarito",
+    "link": "https://prmmt.com.br/wp-content/uploads/2026/11/Gabarito-Definitivo-Acesso-Direto.pdf",
+    "notes": "Gabarito definitivo pós-recurso; Q69 anulada, pontos redistribuídos. Caderno original ainda não pareado."
+  },
+  {
+    "exam": "prmmt",
+    "year": 2026,
+    "edition": "Ingresso 2026",
+    "kind": "edital",
+    "link": "https://prmmt.com.br/wp-content/uploads/2025/09/Edital_Unificado_PRMMT_2026_Atualizado.pdf",
+    "notes": "Edital unificado: prova de acesso direto de 80 questões e quatro horas. Não confundir local de aplicação com hospital participante."
+  },
+  {
+    "exam": "prmmt",
+    "year": 2026,
+    "edition": "Ingresso 2026",
+    "kind": "gabarito",
+    "link": "https://prmmt.com.br/wp-content/uploads/2025/11/Gabarito-Acesso-Direto-DEFINITIVO.pdf",
+    "notes": "Definitivo de acesso direto. O link Cuiabá para acesso direto publicado no portal é lista de salas, não caderno."
+  },
+  {
+    "exam": "prmmt",
+    "year": 2025,
+    "edition": "Ingresso 2025",
+    "kind": "edital",
+    "link": "https://prmmt.com.br/wp-content/uploads/2024/10/Edital-Unificado-PRMMT-2025.pdf",
+    "notes": "Edital unificado 2025. Consulte documentos de cada instituição no portal."
+  },
+  {
+    "exam": "prmmt",
+    "year": 2025,
+    "edition": "Ingresso 2025",
+    "kind": "gabarito",
+    "link": "https://prmmt.com.br/wp-content/uploads/2024/12/Gabarito-Oficial.pdf",
+    "notes": "Chave oficial publicada após a prova; a página e o documento não confirmam status pós-recurso. Só consulta."
+  },
+  {
+    "exam": "prmmt",
+    "year": 2024,
+    "edition": "Ingresso 2024",
+    "kind": "edital",
+    "link": "https://hcanmt.com.br/wp-content/uploads/2023/10/Edital-Unificado-PRMMT.pdf",
+    "notes": "Edital unificado para 2024 no portal HCanMT. Não é seleção autônoma do HCanMT."
+  },
+  {
+    "exam": "prmmt",
+    "year": 2024,
+    "edition": "Ingresso 2024",
+    "kind": "gabarito",
+    "link": "https://hcanmt.com.br/wp-content/uploads/2023/12/Gabarito-Oficial-Pos-Recurso-PRMMT-2024.pdf",
+    "notes": "Definitivo pós-recurso, acesso direto e pré-requisitos em partes diferentes. Caderno original ainda não pareado."
+  }
+]

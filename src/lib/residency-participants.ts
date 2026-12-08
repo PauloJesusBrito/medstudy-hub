@@ -44,3 +44,15 @@ export const abaem20261Cirurgia=[
   "Hospital São Vicente de Paulo – Santa Casa de Misericórdia – Vitória da Conquista",
   "Sociedade de Ensino Superior Estácio de Sá – Alagoinhas"
 ] as const;
+
+export const prmmt2027Annex='https://prmmt.com.br/programa-de-residencia-medica-2027/';
+export const prmmtPalmas2027Edict='https://prmmt.com.br/wp-content/uploads/2026/09/Hospital_Medical.pdf';
+export const prmmt2027Participants=[
+  {uf:'MT',name:'Hospital de Câncer de Mato Grosso (HCanMT)',note:''},
+  {uf:'MT',name:'Hospital São Mateus',note:'Anestesiologia listada como estágio prático em serviço, não como residência.'},
+  {uf:'DF',name:'Hospital Anchieta — Taguatinga',note:''},
+  {uf:'GO',name:'Hospital Encore',note:'Cardiologia com pré-requisito em Clínica Médica; sem vaga de acesso direto nesta lista.'},
+  {uf:'ES',name:'Hospital Meridional Cariacica',note:''},
+  {uf:'ES',name:'Hospital Meridional Serra',note:''},
+  {uf:'TO',name:'Hospital Palmas Medical',note:'Acesso direto: Anestesiologia (3), Medicina de Emergência (1) e Medicina Intensiva (1).'},
+] as const;
