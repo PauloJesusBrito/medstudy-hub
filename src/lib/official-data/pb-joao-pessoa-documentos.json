@@ -1,0 +1,258 @@
+[
+  {
+    "exam": "sms-jp",
+    "year": 2027,
+    "edition": "Ingresso 2027",
+    "kind": "edital",
+    "link": "https://site-medway.s3.sa-east-1.amazonaws.com/wp-content/uploads/sites/5/2026/11/06112539/EDITAL-SMS-JP-2027.pdf",
+    "notes": "Edital municipal 12/2026 em espelho. Acesso direto com 60 questões de múltipla escolha, 12 por área."
+  },
+  {
+    "exam": "sms-jp",
+    "year": 2027,
+    "edition": "Ingresso 2027",
+    "kind": "gabarito",
+    "link": "https://med.estrategia.com/portal/wp-content/uploads/2026/12/Gabarito-Pos-recursos_sms-jp2027.pdf",
+    "notes": "Documento oficial em espelho. Definitivo pós-recursos; acesso direto na primeira página, questão 40 anulada. Caderno original não confirmado."
+  },
+  {
+    "exam": "sms-jp",
+    "year": 2026,
+    "edition": "Ingresso 2026",
+    "kind": "edital",
+    "link": "https://cdn.medblog.estrategiaeducacional.com.br/wp-content/uploads/2025/09/edital-smsjp2026-1.pdf",
+    "notes": "Chamada pública 010/2025 em espelho. Acesso direto e pré-requisitos separados."
+  },
+  {
+    "exam": "sms-jp",
+    "year": 2026,
+    "edition": "Ingresso 2026",
+    "kind": "gabarito",
+    "link": "https://cdn.medblog.estrategiaeducacional.com.br/wp-content/uploads/2025/12/Gabarito-final-medica-.pdf",
+    "notes": "Documento oficial em espelho. Definitivo pós-recursos de 05/12/2025; acesso direto na primeira página, questões 27 e 47 anuladas. Caderno original não confirmado."
+  },
+  {
+    "exam": "sms-jp",
+    "year": 2025,
+    "edition": "Ingresso 2025",
+    "kind": "edital",
+    "link": "https://cdn.medblog.estrategiaeducacional.com.br/wp-content/uploads/2024/09/edital-sms-jp.pdf",
+    "notes": "Chamada pública 007/2024 em espelho, referente ao ingresso em 2025."
+  },
+  {
+    "exam": "sms-jp",
+    "year": 2024,
+    "edition": "Ingresso 2024",
+    "kind": "gabarito",
+    "link": "https://www.joaopessoa.pb.gov.br/wp-content/uploads/2024/01/visualizar-arquivo-3.pdf#page=1",
+    "notes": "Gabarito preliminar da edição 2024.1. Não foi confirmado o definitivo ou caderno original."
+  },
+  {
+    "exam": "unimed-jp",
+    "year": 2027,
+    "edition": "Ingresso 2027",
+    "kind": "edital",
+    "link": "https://www.unimedjp.com.br/painel/uploads/residenciamedica/2026/processo_seletivo_residencia_medica_unimedjp_2027.pdf",
+    "notes": "Edital 0001/2026 da COREME Unimed João Pessoa. Acesso direto para Clínica Médica e Medicina Intensiva."
+  },
+  {
+    "exam": "unimed-jp",
+    "year": 2027,
+    "edition": "Ingresso 2027",
+    "kind": "prova",
+    "link": "https://www.unimedjp.com.br/painel/uploads/residenciamedica/2026/CADERNO_DE_PROVA_EDITAL_0001-2026_PROVA_OBJETIVA_APLICADA_29112029.pdf",
+    "notes": "Caderno oficial: 60 questões, cinco alternativas e quatro horas. A capa confirma aplicação em 29/11/2026, apesar do ano incorreto no nome do PDF."
+  },
+  {
+    "exam": "unimed-jp",
+    "year": 2027,
+    "edition": "Ingresso 2027",
+    "kind": "gabarito",
+    "link": "https://www.unimedjp.com.br/painel/uploads/residenciamedica/2026/GABARITO_OFICIAL_EDIAL_No0001_2026_PROVA_OBJETIVA_APLICADA_29112026.pdf",
+    "notes": "Gabarito oficial pré-recurso. O edital prevê o julgamento dos recursos em 12/12/2026. Sem folha de correção no Hub."
+  },
+  {
+    "exam": "unimed-jp",
+    "year": 2025,
+    "edition": "Ingresso 2025",
+    "kind": "retificacao",
+    "link": "https://www.unimedjp.com.br/painel/uploads/residenciamedica/comunicado-coreme-04-2025.pdf",
+    "notes": "Errata das datas de recursos, do edital 0001/2024 para ingresso em 2025."
+  },
+  {
+    "exam": "unimed-jp",
+    "year": 2025,
+    "edition": "Ingresso 2025",
+    "kind": "gabarito",
+    "link": "https://www.unimedjp.com.br/painel/uploads/residenciamedica/gabarito1.pdf",
+    "notes": "Parte 1 do gabarito pré-recurso de 2025. Consulte o Comunicado 05/2025, que indeferiu todos os recursos. Sem caderno original correspondente confirmado."
+  },
+  {
+    "exam": "unimed-jp",
+    "year": 2025,
+    "edition": "Ingresso 2025",
+    "kind": "gabarito",
+    "link": "https://www.unimedjp.com.br/painel/uploads/residenciamedica/gabarito2.pdf",
+    "notes": "Parte 2 do gabarito pré-recurso de 2025. Consulte o Comunicado 05/2025, que indeferiu todos os recursos. Sem caderno original correspondente confirmado."
+  },
+  {
+    "exam": "unimed-jp",
+    "year": 2025,
+    "edition": "Ingresso 2025",
+    "kind": "gabarito",
+    "link": "https://www.unimedjp.com.br/painel/uploads/residenciamedica/gabarito3.pdf",
+    "notes": "Parte 3 do gabarito pré-recurso de 2025. Consulte o Comunicado 05/2025, que indeferiu todos os recursos. Sem caderno original correspondente confirmado."
+  },
+  {
+    "exam": "unimed-jp",
+    "year": 2025,
+    "edition": "Ingresso 2025",
+    "kind": "retificacao",
+    "link": "https://www.unimedjp.com.br/painel/uploads/residenciamedica/comunicado-coreme-05-2025.pdf",
+    "notes": "Comunicado pós-recursos do edital 0001/2024: indeferimento de todos os recursos apresentados."
+  },
+  {
+    "exam": "unimed-jp",
+    "year": 2024,
+    "edition": "Ingresso 2024",
+    "kind": "edital",
+    "link": "https://www.unimedjp.com.br/painel/uploads/residenciamedica/edital-0001-2023.pdf",
+    "notes": "Edital 0001/COREME/2023, para ingresso em 2024."
+  },
+  {
+    "exam": "unimed-jp",
+    "year": 2024,
+    "edition": "Ingresso 2024",
+    "kind": "gabarito",
+    "link": "https://www.unimedjp.com.br/painel/uploads/residenciamedica/comunicado-coreme---03---2024-gabarito-unimed.pdf",
+    "notes": "Comunicado de gabarito de 2024. Sem caderno pareado ou confirmação de chave pós-recurso."
+  },
+  {
+    "exam": "unimed-jp",
+    "year": 2023,
+    "edition": "Ingresso 2023",
+    "kind": "edital",
+    "link": "https://www.unimedjp.com.br/painel/uploads/residenciamedica/edital-unimed-2023.pdf",
+    "notes": "Edital 0003/COREME/2022, para ingresso em 2023."
+  },
+  {
+    "exam": "unimed-jp",
+    "year": 2022,
+    "edition": "Ingresso 2022",
+    "kind": "edital",
+    "link": "https://www.unimedjp.com.br/arquivos/pdf/edital-residenciamedica-2022.pdf",
+    "notes": "Edital de 2022: Medicina Intensiva por acesso direto."
+  },
+  {
+    "exam": "unimed-jp",
+    "year": 2022,
+    "edition": "Ingresso 2022",
+    "kind": "prova",
+    "link": "https://www.unimedjp.com.br/arquivos/pdf/prova-unimed.pdf",
+    "notes": "Caderno oficial com 60 questões de cinco alternativas e quatro horas."
+  },
+  {
+    "exam": "unimed-jp",
+    "year": 2022,
+    "edition": "Ingresso 2022",
+    "kind": "gabarito",
+    "link": "https://www.unimedjp.com.br/arquivos/pdf/gabarito.pdf",
+    "notes": "Cartão oficial de Medicina Intensiva: questão 59 anulada. O documento não identifica se é pós-recurso; apenas consulta."
+  },
+  {
+    "exam": "famene-pb",
+    "year": 2027,
+    "edition": "Ingresso 2027",
+    "kind": "edital",
+    "link": "https://www.facene.com.br/wp-content/uploads/2026/09/Edital-Residencia-Medica-2027.pdf",
+    "notes": "Edital da residência médica; Cardiologia possui pré-requisito e prova distinta."
+  },
+  {
+    "exam": "famene-pb",
+    "year": 2027,
+    "edition": "Ingresso 2027",
+    "kind": "gabarito",
+    "link": "https://www.facene.com.br/wp-content/uploads/2026/10/Gabarito_2027.pdf",
+    "notes": "Gabarito geral com 100 posições; confirmado como definitivo pelo comunicado pós-recursos de 06/11/2026. Caderno original ainda não confirmado."
+  },
+  {
+    "exam": "famene-pb",
+    "year": 2027,
+    "edition": "Ingresso 2027",
+    "kind": "retificacao",
+    "link": "https://www.facene.com.br/noticias/comunicado-resultado-da-analise-dos-recursos-contra-o-gabarito-preliminar/",
+    "notes": "A banca decidiu manter o gabarito sem alteração e o declarou definitivo."
+  },
+  {
+    "exam": "famene-pb",
+    "year": 2026,
+    "edition": "Ingresso 2026",
+    "kind": "edital",
+    "link": "https://www.facene.com.br/wp-content/uploads/2025/09/Edital-Residencia-Medica-2026-1.pdf",
+    "notes": "Edital da seleção para ingresso em 2026."
+  },
+  {
+    "exam": "famene-pb",
+    "year": 2026,
+    "edition": "Ingresso 2026",
+    "kind": "retificacao",
+    "link": "https://www.facene.com.br/noticias/retificacao-de-gabarito-residencia-medica-e-especializacoes-famene-2026/",
+    "notes": "A banca informa alterações no gabarito do ingresso 2026. Não há caderno original pareado neste levantamento."
+  },
+  {
+    "exam": "famene-pb",
+    "year": 2025,
+    "edition": "Ingresso 2025",
+    "kind": "edital",
+    "link": "https://www.facene.com.br/wp-content/uploads/2024/10/Edital-Residencia-Medica-2025-Famene.pdf",
+    "notes": "Edital da seleção para ingresso em 2025."
+  },
+  {
+    "exam": "famene-pb",
+    "year": 2025,
+    "edition": "Ingresso 2025",
+    "kind": "retificacao",
+    "link": "https://www.facene.com.br/noticias/retificacao-gabarito-da-residencia-e-especializacao-medica-famene-2025/",
+    "notes": "A banca informa republicação após análise de recursos. Caderno original não confirmado."
+  },
+  {
+    "exam": "famene-pb",
+    "year": 2024,
+    "edition": "Ingresso 2024",
+    "kind": "edital",
+    "link": "https://www.facene.com.br/wp-content/uploads/2023/09/Edital-RESIDENCIA-2024.pdf",
+    "notes": "Edital 47/2023 para ingresso em 2024."
+  },
+  {
+    "exam": "famene-pb",
+    "year": 2024,
+    "edition": "Ingresso 2024",
+    "kind": "retificacao",
+    "link": "https://www.facene.com.br/noticias/retificacao-do-gabarito-da-prova-de-residencia-medica-e-especializacoes-famene-2024/",
+    "notes": "Republicação por erro material na chave de 2024. Sem caderno verificado neste catálogo."
+  },
+  {
+    "exam": "famene-pb",
+    "year": 2023,
+    "edition": "Ingresso 2023",
+    "kind": "edital",
+    "link": "https://www.facene.com.br/wp-content/uploads/2022/08/Edital-RESIDE%CC%82NCIA-2023-31-08-2022.pdf",
+    "notes": "Edital de residência médica para ingresso em 2023."
+  },
+  {
+    "exam": "famene-pb",
+    "year": 2023,
+    "edition": "Ingresso 2023",
+    "kind": "prova",
+    "link": "https://www.facene.com.br/wp-content/uploads/2022/11/Prova-Residencia-Medica.pdf",
+    "notes": "Caderno de primeira fase disponibilizado pela banca. Cardiologia tem publicação separada."
+  },
+  {
+    "exam": "famene-pb",
+    "year": 2023,
+    "edition": "Ingresso 2023",
+    "kind": "gabarito",
+    "link": "https://www.facene.com.br/noticias/gabarito-da-prova-de-residencias-e-especializacoes-medicas-2023-famene/",
+    "notes": "Publicação da mesma data da prova; sem confirmação pós-recurso. Consulta sem correção automática."
+  }
+]

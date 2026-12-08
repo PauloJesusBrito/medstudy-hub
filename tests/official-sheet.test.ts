@@ -291,7 +291,7 @@ test('Paraíba preserva quatro pares de acesso direto e separa remanescentes e E
  expect(nums('ses-pb-rem',2025)).toEqual(Array.from({length:20},(_,i)=>i+1));
  for(const y of [2022,2023])expect(nums('ses-pb',y)).toEqual(Array.from({length:10},(_,i)=>i+21));
  expect(compareSesPbSurgery()).toMatchObject({total:30,years:[2022,2023,2024]});
- expect(examsFor('PB','','').map(x=>x.id)).toEqual(['ses-pb','ses-pb-rem']);
+ expect(examsFor('PB','','').map(x=>x.id)).toEqual(['ses-pb','ses-pb-rem','sms-jp','unimed-jp','famene-pb']);
  const national=residencyArchive.filter(x=>x.exam==='ses-pb'&&x.year>=2025);
  expect(national.map(x=>x.kind)).toEqual(['acervo','acervo']);
  expect(national[1].notes).toContain('Medicina de Família');
@@ -431,4 +431,17 @@ test('Maranhão separa as cinco edições de Caxias do processo estadual em São
  expect(ses.every(r=>r.year===2023&&r.notes.includes('67/2022'))).toBe(true);
  expect(publicOfficialSheets('uema-caxias')).toHaveLength(0);
  expect(publicOfficialSheets('ses-ma-uema')).toHaveLength(0);
+});
+
+test('separa os processos de João Pessoa e mantém cadernos sem definitivo apenas em consulta',()=>{
+ for(const exam of ['sms-jp','unimed-jp','famene-pb']) expect(publicOfficialSheets(exam)).toHaveLength(0);
+ expect(examsFor('PB','','').map(e=>e.id)).toEqual(['ses-pb','ses-pb-rem','sms-jp','unimed-jp','famene-pb']);
+ const blocks=residencySamples.filter(s=>s.exam==='unimed-jp');
+ expect(blocks).toHaveLength(5);
+ expect(blocks.map(s=>s.groups.flatMap(([,qs])=>qs).length)).toEqual([12,12,12,12,12]);
+ expect(blocks.flatMap(s=>s.groups.flatMap(([,qs])=>qs)).sort((a,b)=>a-b)).toEqual(Array.from({length:60},(_,i)=>i+1));
+ const rows=residencyArchive.filter(r=>r.exam==='unimed-jp');
+ expect(rows.filter(r=>r.kind==='prova').map(r=>r.year)).toEqual([2027,2022]);
+ expect(rows.find(r=>r.year===2027&&r.kind==='gabarito')?.notes).toMatch(/pré-recurso/);
+ expect(residencyArchive.some(r=>r.exam==='famene-pb'&&r.year===2027&&r.notes.includes('declarou definitivo'))).toBe(true);
 });

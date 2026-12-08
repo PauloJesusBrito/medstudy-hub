@@ -27,6 +27,7 @@ import unesc from './official-data/unesc-es-2022-2026-cirurgia.json';
 import uerj from './official-data/uerj-2023-2027-cirurgia.json';
 import sesRj from './official-data/ses-rj-2022-2026-cirurgia.json';
 import ceRegular from './official-data/resmed-ce-regular-2022-2024-cirurgia.json';
+import unimedJp from './official-data/unimed-jp-2027-classificacao.json';
 type Sample={exam:string;year:number;area?:string;label:string;scope:string;source:string;groups:readonly [string, readonly number[]][]};
 export const residencySamples:readonly Sample[]=[{
  exam:'palmas',year:2026,area:'Clínica Médica',label:'Palmas 2026 · Clínica Médica',
@@ -35,7 +36,7 @@ export const residencySamples:readonly Sample[]=[{
  groups:[
   ['Infecções e uso de antimicrobianos',[2,4,6,7,8,16,19]],['Neurologia e saúde mental',[3,12,13,20]],['Endocrinologia e metabolismo',[1,5,9]],['Doenças respiratórias crônicas',[15,18]],['Cardiologia',[17]],['Nefrologia',[14]],['Reumatologia',[11]],['Imunização',[10]],
  ],
-},...[...enareAocp,enareClinica,enareCirurgia,...enareFgvFinalBlocks,...ampSamples,...uepaSamples,...uepaSupplemental,...suspeSamples,...susspSamples,...sesgoSamples,...sesGo2027,...dfSamples,...enamedComplete,...ceSamples,...hmtjSamples,...hcpaSamples,...unicampSamples,...hcfmrpSamples,...fmuspSurgery,...unitinsComplete,...abaem,...sesPb,...uespi,...palmas,...rn,...unesc,...uerj,...sesRj,...ceRegular].map(s=>({...s,groups:s.groups.filter(g=>(g[1] as number[]).length) as [string, number[]][] }))];
+},...[...enareAocp,enareClinica,enareCirurgia,...enareFgvFinalBlocks,...ampSamples,...uepaSamples,...uepaSupplemental,...suspeSamples,...susspSamples,...sesgoSamples,...sesGo2027,...dfSamples,...enamedComplete,...ceSamples,...hmtjSamples,...hcpaSamples,...unicampSamples,...hcfmrpSamples,...fmuspSurgery,...unitinsComplete,...abaem,...sesPb,...uespi,...palmas,...rn,...unesc,...uerj,...sesRj,...ceRegular,...unimedJp].map(s=>({...s,groups:s.groups.filter(g=>(g[1] as number[]).length) as [string, number[]][] }))];
 
 export const historicalNotes:Record<string,string> = {
  enare:'Cinco edições de acesso direto com 100 posições por caderno: AOCP (2022 e 2023), FGV (2024) e Enamed/Inep (2025 e 2026). As três matrizes ficam em análises separadas; a AOCP está em consulta, sem correção automática.',
