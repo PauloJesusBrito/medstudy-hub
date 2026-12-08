@@ -2749,5 +2749,137 @@
         "url": "https://www.fuvest.br/wp-content/uploads/2024-12-01_rm2025_prova-areasbasicasedeacessodireto_grupo-a1.pdf"
       }
     ]
+  },
+  {
+    "area": "Cirurgia",
+    "id": "res-ses-go-2027-obstrucao-aderencias-contraste-24h",
+    "theme": "Contraste hidrossolúvel na obstrução por aderências",
+    "stem": "Uma paciente está em tratamento não operatório para obstrução de delgado por aderências, sem sinais iniciais de isquemia. Vinte e quatro horas após receber contraste hidrossolúvel, a radiografia mostra que ele ainda não chegou ao cólon. Como interpretar esse achado?",
+    "options": [
+      "Sugere falha do tratamento não operatório e indica reavaliação cirúrgica.",
+      "Confirma resolução da obstrução, mesmo sem contraste no cólon.",
+      "Estabelece necrose intestinal, independentemente dos outros achados.",
+      "Prova que a obstrução não é causada por aderências."
+    ],
+    "answer": 0,
+    "explanations": [
+      "A ausência de contraste no cólon após 24 horas prevê maior chance de falha da estratégia conservadora. A decisão cirúrgica depende do quadro geral.",
+      "É a chegada do contraste ao cólon que favorece a previsão de resolução.",
+      "O trânsito do contraste, isoladamente, não diagnostica necrose.",
+      "O resultado descreve o trânsito intestinal, não determina sozinho a etiologia."
+    ],
+    "evidence": {
+      "title": "World Society of Emergency Surgery · Diretriz de Bologna",
+      "url": "https://link.springer.com/article/10.1186/s13017-018-0185-2",
+      "year": 2018,
+      "section": "Water-soluble contrast studies e Tabela 3"
+    },
+    "origins": [
+      {
+        "exam": "ses-go",
+        "year": 2027,
+        "question": 1,
+        "url": "https://sistemas.institutoverbena.ufg.br/2027/coreme-ses/sistema/provas_gabaritos/provas/Areas_Basicas_e_Especialidades_de_Acesso_Direto_R1_-_Tipo_A.pdf"
+      }
+    ]
+  },
+  {
+    "area": "Cirurgia",
+    "id": "res-ses-go-2027-acalasia-spastica-poem",
+    "theme": "Tratamento definitivo da acalasia tipo III",
+    "stem": "Uma pessoa adulta com acalasia tipo III confirmada tem disfagia importante. Depois da avaliação, a equipe oferece miotomia endoscópica peroral (POEM) ou miotomia de Heller com fundoplicatura. Conforme a atualização da SAGES, qual opção tende a ser preferida para esse subtipo quando ambas são viáveis?",
+    "options": [
+      "Heller é preferida em todos os subtipos, inclusive no tipo III.",
+      "POEM é favorecida no tipo III; a escolha deve considerar refluxo e experiência da equipe.",
+      "As duas devem ser evitadas no tipo III, preferindo-se tratamento farmacológico crônico.",
+      "Dilatação pneumática é obrigatória antes de qualquer miotomia no tipo III."
+    ],
+    "answer": 1,
+    "explanations": [
+      "A atualização não estabelece Heller como opção preferida para o tipo III.",
+      "A SAGES favorece POEM no tipo III. A extensão da miotomia pode ser adaptada e é importante abordar o risco e o seguimento de refluxo.",
+      "O tipo III pode ser tratado com miotomia; medicamentos geralmente não substituem um tratamento definitivo viável.",
+      "A diretriz não exige dilatação pneumática prévia como condição para a miotomia."
+    ],
+    "evidence": {
+      "title": "SAGES · Atualização sobre POEM na acalasia",
+      "url": "https://www.sages.org/publications/guidelines/update-to-guidelines-for-the-use-of-poem-for-achalasia/",
+      "year": 2024,
+      "section": "Key Question 2 · acalasia tipo III"
+    },
+    "origins": [
+      {
+        "exam": "ses-go",
+        "year": 2027,
+        "question": 5,
+        "url": "https://sistemas.institutoverbena.ufg.br/2027/coreme-ses/sistema/provas_gabaritos/provas/Areas_Basicas_e_Especialidades_de_Acesso_Direto_R1_-_Tipo_A.pdf"
+      }
+    ]
+  },
+  {
+    "id": "res-unitins-2026-odds-ratio-pareado-discordante",
+    "area": "Medicina Preventiva e APS",
+    "theme": "Razão de chances em estudo caso-controle pareado",
+    "stem": "Em um estudo caso-controle pareado por idade sobre exposição ocupacional, há 24 pares em que só o caso foi exposto e 8 em que só o controle foi exposto. Nos demais pares, a exposição é igual entre as duas pessoas. Qual é a razão de chances pareada para a exposição?",
+    "options": [
+      "0,33.",
+      "2,0.",
+      "3,0.",
+      "4,0."
+    ],
+    "answer": 2,
+    "explanations": [
+      "Esse valor inverte a ordem dos pares discordantes.",
+      "O cálculo não é a diferença entre as contagens, nem depende do número de pares concordantes.",
+      "Dividem-se os 24 pares em que apenas o caso foi exposto pelos 8 em que apenas o controle foi exposto.",
+      "Não se adiciona o total de pares discordantes ao numerador."
+    ],
+    "evidence": {
+      "title": "CDC · Field Epidemiology Manual",
+      "url": "https://www.cdc.gov/field-epi-manual/php/chapters/analyze-interpret-data.html",
+      "year": 2024,
+      "section": "Matched analysis · Handout 8.10"
+    },
+    "origins": [
+      {
+        "exam": "unitins",
+        "year": 2026,
+        "question": 4,
+        "url": "https://unitins.br/Concursos/download/arquivos/%5B639061603595942394%5Dcadernodeprovasresidenciamedica.pdf"
+      }
+    ]
+  },
+  {
+    "id": "res-unitins-2026-aps-vigilancia-territorio-conjunto",
+    "area": "Medicina Preventiva e APS",
+    "theme": "Integração territorial entre atenção básica e vigilância",
+    "stem": "Ao revisar o mapa de uma UBS, uma equipe percebe que os setores acompanhados pelos agentes comunitários não coincidem com os setores usados pelos agentes de combate às endemias. Qual proposta de organização segue a Política Nacional de Atenção Básica para integrar esses trabalhos?",
+    "options": [
+      "Manter mapas separados e articular as equipes só durante emergências.",
+      "Criar um território comum de atuação para planejar ações clínicas e sanitárias em conjunto.",
+      "Transferir as ações dos agentes de endemias para a atenção especializada.",
+      "Atribuir o mapeamento e o planejamento sanitário apenas ao nível estadual."
+    ],
+    "answer": 1,
+    "explanations": [
+      "A integração é parte do planejamento rotineiro, não só da resposta a emergências.",
+      "A PNAB recomenda território comum e trabalho conjunto das equipes para reconhecer necessidades e planejar intervenções.",
+      "A integração prevista é com a atenção básica no território, não transferência para atenção especializada.",
+      "O planejamento territorial inclui equipes locais e não é atribuição exclusiva do nível estadual."
+    ],
+    "evidence": {
+      "title": "Ministério da Saúde · Política Nacional de Atenção Básica",
+      "url": "https://bvsms.saude.gov.br/bvs/saudelegis/gm/2017/prt2436_22_09_2017.html",
+      "year": 2017,
+      "section": "Anexo · integração entre Atenção Básica e Vigilância em Saúde"
+    },
+    "origins": [
+      {
+        "exam": "unitins",
+        "year": 2026,
+        "question": 14,
+        "url": "https://unitins.br/Concursos/download/arquivos/%5B639061603595942394%5Dcadernodeprovasresidenciamedica.pdf"
+      }
+    ]
   }
 ]

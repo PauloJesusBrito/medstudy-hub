@@ -45,8 +45,9 @@ test('sorteia inéditas primeiro e separa omissões da taxa entre respostas vál
  expect(residencyTrainingStats(qs,h)).toMatchObject({distinct:1,overall:{hits:0,errors:1,blank:1,answered:1}});
 });
 
-test('o lote SES-GO cobre as cinco edições com origem explícita',()=>{
+test('o lote SES-GO preserva o treino histórico e identifica as questões de 2027',()=>{
  const qs=publicResidencyTraining().filter(q=>q.origins.some(o=>o.exam==='ses-go'));
- expect(qs).toHaveLength(13);
- expect([...new Set(qs.flatMap(q=>q.origins.filter(o=>o.exam==='ses-go').map(o=>o.year)))].sort()).toEqual([2022,2023,2024,2025,2026]);
+ expect(qs.filter(q=>q.origins.some(o=>o.exam==='ses-go'&&o.year<2027))).toHaveLength(13);
+ expect(qs.filter(q=>q.origins.some(o=>o.exam==='ses-go'&&o.year===2027))).toHaveLength(2);
+ expect([...new Set(qs.flatMap(q=>q.origins.filter(o=>o.exam==='ses-go').map(o=>o.year)))].sort()).toEqual([2022,2023,2024,2025,2026,2027]);
 });

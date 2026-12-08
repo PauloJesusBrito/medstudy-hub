@@ -1,4 +1,4 @@
-import { resmedCe20242Annex, resmedCe20242Participant, amrigsAnnex, amrigsParticipants, ampCoremes, ampParticipants, susSp2024Annex, susSp2024Participants, sesGo2022Annex, sesGo2022Participants } from '@/lib/residency-participants';
+import { resmedCe20242Annex, resmedCe20242Participant, amrigsAnnex, amrigsParticipants, ampCoremes, ampParticipants, susSp2024Annex, susSp2024Participants, sesGo2022Annex, sesGo2022Participants, sesGo2027Annex, sesGo2027Participants } from '@/lib/residency-participants';
 import unicampOpen from '@/lib/official-data/unicamp-2022-2027-respostas-abertas.json';
 import { compareFmuspSurgery, compareUnicampShortOpening, compareHcpaOpening, compareHmtjSurgery, compareAmpSurgery, compareSesGoOpening, compareSusSpClinical, compareSusPeClinical, compareUepaOpening, residencySamples, historicalNotes } from '@/lib/residency-analysis';
 import { residencyArchive, archiveLabels } from '@/lib/residency-archive';
@@ -16,7 +16,8 @@ export default async function ResidencyPage({searchParams}:{searchParams:Params}
   const q = await searchParams;
   const uf = queryValue(q.uf), type = queryValue(q.tipo), board = queryValue(q.banca);
   const term=queryValue(q.busca).trim().slice(0,150), year=queryValue(q.ano);
-  const filtered = examsFor(uf,type,board).filter(e=> normalize([e.name,e.group,e.board,...(e.id==='amrigs' && (!year||year==='2026') ? amrigsParticipants.filter(([u])=>!uf||uf===u).map(([,i,c])=>i+' '+c) : e.id==='amp' ? ampParticipants : e.id==='sus-sp' && (!year||year==='2024') ? susSp2024Participants : e.id==='ses-go' && (!year||year==='2022') ? sesGo2022Participants : e.id==='resmed-ce' && (!year||year==='2024') ? [resmedCe20242Participant,'Genética Médica'] : [])].join(" ")).includes(normalize(term)) && (!year || residencyArchive.some(r=>r.exam===e.id && String(r.year)===year)));
+  const matchedSesGo = term ? sesGo2027Participants.filter(u=>normalize([u.nome,u.cidade,...u.programas].join(" ")).includes(normalize(term))) : [];
+  const filtered = examsFor(uf,type,board).filter(e=> normalize([e.name,e.group,e.board,...(e.id==='amrigs' && (!year||year==='2026') ? amrigsParticipants.filter(([u])=>!uf||uf===u).map(([,i,c])=>i+' '+c) : e.id==='amp' ? ampParticipants : e.id==='sus-sp' && (!year||year==='2024') ? susSp2024Participants : e.id==='ses-go' ? [...((!year||year==='2022') ? sesGo2022Participants : []), ...((!year||year==='2027') ? sesGo2027Participants.flatMap(u=>[u.nome,u.cidade,...u.programas]) : [])] : e.id==='resmed-ce' && (!year||year==='2024') ? [resmedCe20242Participant,'Genética Médica'] : [])].join(" ")).includes(normalize(term)) && (!year || residencyArchive.some(r=>r.exam===e.id && String(r.year)===year)));
   const selected = filtered.find(e=>e.id===queryValue(q.selecao));
   const archives = residencyArchive.filter(r=>filtered.some(e=>e.id===r.exam) && (!selected||selected.id===r.exam) && (!year||String(r.year)===year));
   const trainingBoards=new Set(publicResidencyTraining().flatMap(q=>q.origins.map(o=>o.exam)));
@@ -63,7 +64,8 @@ export default async function ResidencyPage({searchParams}:{searchParams:Params}
       <h2>Modelo: {selected.name}</h2><p>{selected.format}</p><p>{selected.coverage}</p>
       <p><a href={selected.source} target="_blank" rel="noopener noreferrer">Fonte oficial da edição</a>{selected.papers && <> · <a href={selected.papers} target="_blank" rel="noopener noreferrer">Publicações de provas e gabaritos</a></>}</p>
       {historicalNotes[selected.id] && <p>{historicalNotes[selected.id]}</p>}
-      {(selected.id==='amrigs'||selected.id==='amp'||selected.id==='fmusp'||selected.id==='enare'||selected.id==='uepa'||selected.id==='uepa-supl'||selected.id==='sus-pe'||selected.id==='sus-sp'||selected.id==='ses-go'||selected.id==='psu-go'||selected.id==='ses-df'||selected.id==='resmed-ce'||selected.id==='hmtj'||selected.id==='hcpa'||selected.id==='unicamp'||selected.id==='hcfmrp') && <p><a className="button" href={'/residencia/oficial?banca='+selected.id}>{selected.id==='unicamp' ? 'Corrigir os cadernos de múltipla escolha de 2022 e 2023' : 'Abrir cadernos e corrigir minhas respostas'}</a></p>}
+      {(selected.id==='unitins'||selected.id==='amrigs'||selected.id==='amp'||selected.id==='fmusp'||selected.id==='enare'||selected.id==='uepa'||selected.id==='uepa-supl'||selected.id==='sus-pe'||selected.id==='sus-sp'||selected.id==='ses-go'||selected.id==='psu-go'||selected.id==='ses-df'||selected.id==='resmed-ce'||selected.id==='hmtj'||selected.id==='hcpa'||selected.id==='unicamp'||selected.id==='hcfmrp') && <p><a className="button" href={'/residencia/oficial?banca='+selected.id}>{selected.id==='unicamp' ? 'Corrigir os cadernos de múltipla escolha de 2022 e 2023' : 'Abrir cadernos e corrigir minhas respostas'}</a></p>}
+      {selected.id==='unitins' && <p>Clínica Médica, Cirurgia Geral, Pediatria e Ginecologia e Obstetrícia no Hospital Regional de Augustinópolis. No caderno de 2026, são 20 questões de Medicina Preventiva e Saúde Pública e 15 por área clínica. O gabarito definitivo alterou a questão 13 e anulou 73 e 75. O percentual mostrado no Hub exclui as anuladas; no concurso, o edital prevê pontuação para todos.</p>}
       {selected.id==='fmusp' && <p>Folhas oficiais disponíveis para A (2022), A1 (2023–2024) e AD1 (2025), conforme o ano de aplicação. Não são versões de pré-requisito. A prova de 2026 está no acervo; sem correção no Hub até o gabarito definitivo ser conferido.</p>}
       {selected.id==='amp' && (!year||year==='2026') && <>
         <h3>Instituições com edital no portal UCAMP (amostra, 2026)</h3>
@@ -83,6 +85,14 @@ export default async function ResidencyPage({searchParams}:{searchParams:Params}
         <p>Participação na seleção, não confirmação de vagas em cada modalidade ou especialidade. Os cadernos são compartilhados.</p>
         <ul className="file-list">{susSp2024Participants.map(name=><li key={name}>{name}</li>)}</ul>
         <p><a href={susSp2024Annex} target="_blank" rel="noopener noreferrer">Conferir anexo oficial</a></p>
+      </details>}
+      {selected.id==='ses-go' && (!year||year==='2027') && <details open={Boolean(year||term)}>
+        <summary>{sesGo2027Participants.length} unidades com acesso direto na SES-GO 2027</summary>
+        <p>Programas de acesso direto nas unidades do Anexo II, compartilhando a mesma prova. O local do programa não é o local da prova.</p>
+        <ul className="file-list">{(matchedSesGo.length ? matchedSesGo : sesGo2027Participants).map(u=><li key={u.nome}>
+          <strong>{u.cidade} · {u.nome}</strong><small>{u.programas.join(' · ')}</small>
+        </li>)}</ul>
+        <p><a href={sesGo2027Annex} target="_blank" rel="noopener noreferrer">Conferir o quadro de vagas do edital</a></p>
       </details>}
       {selected.id==='ses-go' && (!year||year==='2022') && <details>
         <summary>Sete unidades da edição SES-GO 2022</summary>
@@ -133,7 +143,7 @@ export default async function ResidencyPage({searchParams}:{searchParams:Params}
       </section>}
       {sesgoComparison && <section className="area-section">
         <h3>Temas observados na abertura das provas SES-GO</h3>
-        <p>{sesgoComparison.total} questões: as dez primeiras por edição de ingresso, de 2022 a 2026 (Tipo A em 2026). O recorte não representa as provas completas nem o PSU-GO.</p>
+        <p>{sesgoComparison.total} questões: as dez primeiras por edição de ingresso, de 2023 a 2027 (Tipo A em 2026 e 2027). O recorte não representa as provas completas nem o PSU-GO. A edição 2022 fica fora do total.</p>
         <ul className="area-grid">{sesgoComparison.topics.map(([name,count])=><li key={name} className="area-card"><strong>{name}: {count}/{sesgoComparison.total}</strong><progress aria-label={name} value={count} max={sesgoComparison.total}/></li>)}</ul>
       </section>}
       {susspComparison && <section className="area-section">

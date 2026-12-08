@@ -102,7 +102,9 @@ import hcfmrpKeys from './official-data/hcfmrp-2026-2027-gabaritos-verificados.j
 const hcfmrp=hcfmrpKeys.map(e=>({...e,alternatives:4 as const,questions:e.answers.length,officialTime:true,answers:e.answers as OfficialKeyEntry[]}));
 import uepaSuplRaw from './official-data/uepa-supl-2026-grupo-a-verificado.json';
 const uepaSupl = [{...uepaSuplRaw, alternatives:5 as const, answers:uepaSuplRaw.answers as OfficialKeyEntry[]}];
-const editions = [...uepaSupl, ...amrigs, ...amp, ...fmusp, ...enare, ...uepa, ...suspe, ...sussp, ...goias, ...df, ...enamed, ...ce, ...hmtj, ...hcpa, ...unicamp, ...hcfmrp];
+import unitinsRaw from './official-data/unitins-2026-acesso-direto-verificado.json';
+const unitins=[{...unitinsRaw,alternatives:5 as const,answers:unitinsRaw.answers as OfficialKeyEntry[]}];
+const editions = [...unitins, ...uepaSupl, ...amrigs, ...amp, ...fmusp, ...enare, ...uepa, ...suspe, ...sussp, ...goias, ...df, ...enamed, ...ce, ...hmtj, ...hcpa, ...unicamp, ...hcfmrp];
 export function findOfficialSheet(id: string) { return editions.find(e => e.id === id); }
 function toPublic(entry:typeof editions[number]) {
   const {id,title,paper,answerSource,alternatives,questions,minutes,edition,exam,officialTime}=entry;

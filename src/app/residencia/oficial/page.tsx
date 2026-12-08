@@ -5,7 +5,7 @@ export const metadata = { title: 'Cadernos oficiais de Residência' };
 type Params = Promise<{ prova?: string | string[]; banca?: string | string[] }>;
 export default async function OfficialResidencyPage({searchParams}:{searchParams:Params}) {
   const {prova,banca}=await searchParams;
-  const board=banca==='amp'||banca==='amrigs'||banca==='fmusp'||banca==='enare'||banca==='uepa'||banca==='uepa-supl'||banca==='sus-pe'||banca==='sus-sp'||banca==='ses-go'||banca==='psu-go'||banca==='ses-df'||banca==='resmed-ce'||banca==='hmtj'||banca==='hcpa'||banca==='unicamp'||banca==='hcfmrp' ? banca : '';
+  const board=banca==='unitins'||banca==='amp'||banca==='amrigs'||banca==='fmusp'||banca==='enare'||banca==='uepa'||banca==='uepa-supl'||banca==='sus-pe'||banca==='sus-sp'||banca==='ses-go'||banca==='psu-go'||banca==='ses-df'||banca==='resmed-ce'||banca==='hmtj'||banca==='hcpa'||banca==='unicamp'||banca==='hcfmrp' ? banca : '';
   const selected=typeof prova==='string' && publicOfficialSheet(prova);
   return <>
     <p><a href={board ? '/residencia?selecao='+board+'#modelo' : '/residencia'}>Voltar ao acervo de Residência</a></p>
@@ -15,6 +15,7 @@ export default async function OfficialResidencyPage({searchParams}:{searchParams
     {!selected && prova && <p role="status">Caderno não encontrado. Escolha entre as edições disponíveis.</p>}
     <nav aria-label="Seleção do caderno" className="pagination">
       <a href="/residencia/oficial" aria-current={!board?'page':undefined}>Todas</a>
+      <a href="/residencia/oficial?banca=unitins" aria-current={board==='unitins'?'page':undefined}>Unitins / SES-TO</a>
       <a href="/residencia/oficial?banca=amrigs" aria-current={board==='amrigs'?'page':undefined}>AMB/AMRIGS</a>
       <a href="/residencia/oficial?banca=fmusp" aria-current={board==='fmusp'?'page':undefined}>FMUSP/FUVEST</a>
       <a href="/residencia/oficial?banca=enare" aria-current={board==='enare'?'page':undefined}>ENARE</a>

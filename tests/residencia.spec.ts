@@ -4,7 +4,7 @@ test('filtra Palmas e mantém links oficiais, sem reaproveitar o treino geral',a
  await page.goto('/residencia');
  await page.getByLabel('Estado').selectOption('TO');
  await page.getByRole('button',{name:'Filtrar seleções'}).click();
- await expect(page.getByRole('status')).toHaveText('1 seleção cadastrada');
+ await expect(page.getByRole('status')).toHaveText('2 seleções cadastradas');
  await page.getByRole('link',{name:'Residência em MFC — Palmas',exact:true}).click();
  await expect(page.getByRole('heading',{name:'Modelo: Residência em MFC — Palmas'})).toBeVisible();
  await expect(page.getByRole('link',{name:'Fonte oficial da edição'})).toHaveAttribute('href',/diariooficial.palmas/);
@@ -162,7 +162,7 @@ test('Goiás não mistura SES-GO com PSU-GO e apresenta os respectivos cadernos'
  await expect(page.getByRole('link',{name:'PSU Goiás',exact:true})).toBeVisible();
  await expect(page.getByRole('link',{name:'SES-GO — Residência Médica',exact:true})).toBeVisible();
  await page.getByRole('link',{name:'SES-GO — Residência Médica',exact:true}).click();
- await expect(page.getByText('Cirurgia digestiva, hepatobiliar e parede abdominal: 17/50',{exact:true})).toBeVisible();
+ await expect(page.getByText('Cirurgia digestiva, hepatobiliar e parede abdominal: 18/50',{exact:true})).toBeVisible();
  await page.getByRole('link',{name:'Abrir cadernos e corrigir minhas respostas'}).click();
  await expect(page.getByText('100 questões · Gabarito definitivo disponível')).toHaveCount(5);
  await expect(page.getByRole('link',{name:'PSU-GO 2024 — Acesso Direto (Tipo 2)',exact:true})).toHaveCount(0);
@@ -284,4 +284,23 @@ test('FMUSP mostra cinco recortes comparáveis sem corrigir com chave preliminar
  await page.getByRole('link',{name:'Abrir cadernos e corrigir minhas respostas'}).click();
  await expect(page).toHaveURL(/\/residencia\/oficial\?banca=fmusp$/);
  await expect(page.getByRole('link',{name:/ingresso 2027/i})).toHaveCount(0);
+});
+
+test('SES-GO 2027 vincula os hospitais à mesma seleção e mantém a chave preliminar só em consulta',async({page})=>{
+ await page.goto('/residencia?uf=GO&selecao=ses-go&ano=2027&busca=Urua%C3%A7u');
+ await expect(page.getByRole('heading',{name:'Modelo: SES-GO — Residência Médica'})).toBeVisible();
+ await expect(page.getByText('Uruaçu · Hospital Estadual do Centro-Norte Goiano (HCN)',{exact:true})).toBeVisible();
+ await expect(page.getByText('Gabaritos preliminares, apenas consulta.',{exact:false})).toBeVisible();
+ await page.getByRole('link',{name:'Abrir cadernos e corrigir minhas respostas'}).click();
+ await expect(page).toHaveURL(/\/residencia\/oficial\?banca=ses-go$/);
+ await expect(page.getByRole('link',{name:/SES-GO.*2027/})).toHaveCount(0);
+});
+
+test('Tocantins tem caderno Unitins com gabarito definitivo separado de Palmas',async({page})=>{
+ await page.goto('/residencia?uf=TO&selecao=unitins&ano=2026');
+ await expect(page.getByRole('heading',{name:'Modelo: Unitins / SES-TO — Augustinópolis'})).toBeVisible();
+ await expect(page.getByRole('heading',{name:/Temas observados: Unitins\/SES-TO 2026 · Medicina Preventiva/})).toBeVisible();
+ await page.getByRole('link',{name:'Abrir cadernos e corrigir minhas respostas'}).click();
+ await expect(page).toHaveURL(/\/residencia\/oficial\?banca=unitins$/);
+ await expect(page.getByText('80 questões · Gabarito definitivo disponível',{exact:true})).toHaveCount(1);
 });
