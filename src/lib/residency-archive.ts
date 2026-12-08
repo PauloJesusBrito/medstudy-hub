@@ -12,6 +12,7 @@ import uerjArchive from './official-data/uerj-2024-2027-documentos.json';
 import sesRjArchive from './official-data/ses-rj-2022-2027-documentos.json';
 import uemaArchive from './official-data/uema-documentos.json';
 import prmmtArchive from './official-data/prmmt-documentos.json';
+import jpArchive from './official-data/pb-joao-pessoa-documentos.json';
 type ArchiveRow = {exam:string;year:number;edition:string;notes:string;link:string;kind:'prova'|'edital'|'gabarito'|'acervo'|'anexo'|'retificacao'};
 const enareRoot='https://www.gov.br/hubrasil/pt-br/ensino-e-pesquisa/exame-nacional-de-residencia-enare/edicoes-anteriores';
 const enamed='https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enamed/provas-e-gabaritos';
@@ -48,6 +49,7 @@ export const residencyArchive: readonly ArchiveRow[] = [
   ...(uerjArchive as ArchiveRow[]),
   ...(sesRjArchive as ArchiveRow[]),
   ...(uemaArchive as ArchiveRow[]),
+  ...(jpArchive as ArchiveRow[]),
   ...(prmmtArchive as ArchiveRow[]),
   ...unicampOpen.flatMap((session):ArchiveRow[]=>[
    {exam:'unicamp',year:session.year,edition:session.year+' · '+session.turn,kind:'prova',link:session.paper,notes:session.format+' · '+session.questions+' questões · 4h no edital/caderno.'},

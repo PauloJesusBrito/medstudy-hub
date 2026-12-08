@@ -464,3 +464,12 @@ test('encontra Palmas Medical pelo PRMMT de 2027 sem habilitar correção ou sug
  await page.goto('/residencia?uf=TO&ano=2026&busca=Palmas+Medical');
  await expect(page.getByRole('status')).toHaveText('0 seleções cadastradas');
 });
+
+test('Unimed 2027 mostra cinco blocos completos, sem habilitar correção pré-recurso',async({page})=>{
+ await page.goto('/residencia?uf=PB&ano=2027&selecao=unimed-jp');
+ await expect(page.getByRole('heading',{name:'Modelo: Unimed João Pessoa — Residência Médica'})).toBeVisible();
+ await expect(page.getByText('Caderno de 2027: 60/60 classificadas.',{exact:true})).toBeVisible();
+ await expect(page.getByRole('heading',{name:/Temas observados: Unimed João Pessoa 2027/})).toHaveCount(5);
+ await expect(page.getByRole('link',{name:'Abrir cadernos e corrigir minhas respostas'})).toHaveCount(0);
+ await expect(page.getByRole('link',{name:'SMS João Pessoa — Residência Médica Municipal',exact:true})).toBeVisible();
+});

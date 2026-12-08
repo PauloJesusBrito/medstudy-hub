@@ -1,0 +1,272 @@
+[
+  {
+    "exam": "unimed-jp",
+    "year": 2027,
+    "area": "Clínica Médica",
+    "label": "Unimed João Pessoa 2027 · Clínica Médica",
+    "scope": "Bloco completo: 12 de 12, posições 1–12. Resultado descritivo de uma edição, não frequência histórica. Folha de correção aguarda o gabarito pós-recurso.",
+    "source": "https://www.unimedjp.com.br/painel/uploads/residenciamedica/2026/CADERNO_DE_PROVA_EDITAL_0001-2026_PROVA_OBJETIVA_APLICADA_29112029.pdf",
+    "groups": [
+      [
+        "Emergências metabólicas e distúrbios do sódio",
+        [
+          1,
+          2
+        ]
+      ],
+      [
+        "Cardiologia e eventos tromboembólicos",
+        [
+          3,
+          4,
+          5
+        ]
+      ],
+      [
+        "Infecções e sepse",
+        [
+          6,
+          7,
+          8,
+          10
+        ]
+      ],
+      [
+        "Cirrose e hemorragia digestiva",
+        [
+          9
+        ]
+      ],
+      [
+        "Neurologia e saúde mental",
+        [
+          11,
+          12
+        ]
+      ]
+    ]
+  },
+  {
+    "exam": "unimed-jp",
+    "year": 2027,
+    "area": "Cirurgia",
+    "label": "Unimed João Pessoa 2027 · Cirurgia",
+    "scope": "Bloco completo: 12 de 12, posições 13–24. Resultado descritivo de uma edição, não frequência histórica. Folha de correção aguarda o gabarito pós-recurso.",
+    "source": "https://www.unimedjp.com.br/painel/uploads/residenciamedica/2026/CADERNO_DE_PROVA_EDITAL_0001-2026_PROVA_OBJETIVA_APLICADA_29112029.pdf",
+    "groups": [
+      [
+        "Perioperatório e anestesia",
+        [
+          13
+        ]
+      ],
+      [
+        "Trauma e queimaduras",
+        [
+          14,
+          15,
+          16
+        ]
+      ],
+      [
+        "Abdome agudo e infecções cirúrgicas",
+        [
+          17,
+          18
+        ]
+      ],
+      [
+        "Hemorragia digestiva",
+        [
+          19
+        ]
+      ],
+      [
+        "Hérnias da parede abdominal",
+        [
+          20
+        ]
+      ],
+      [
+        "Urgências urológicas",
+        [
+          21
+        ]
+      ],
+      [
+        "Urgências vasculares e complicações pós-operatórias",
+        [
+          22,
+          23,
+          24
+        ]
+      ]
+    ]
+  },
+  {
+    "exam": "unimed-jp",
+    "year": 2027,
+    "area": "Medicina Preventiva e APS",
+    "label": "Unimed João Pessoa 2027 · Medicina Preventiva e APS",
+    "scope": "Bloco completo: 12 de 12, posições 25–36. Resultado descritivo de uma edição, não frequência histórica. Folha de correção aguarda o gabarito pós-recurso.",
+    "source": "https://www.unimedjp.com.br/painel/uploads/residenciamedica/2026/CADERNO_DE_PROVA_EDITAL_0001-2026_PROVA_OBJETIVA_APLICADA_29112029.pdf",
+    "groups": [
+      [
+        "Atributos da APS e organização da UBS",
+        [
+          25,
+          26
+        ]
+      ],
+      [
+        "Participação e controle social",
+        [
+          27
+        ]
+      ],
+      [
+        "Indicadores e prevenção",
+        [
+          28,
+          32
+        ]
+      ],
+      [
+        "Registros e notificação em saúde",
+        [
+          29,
+          30
+        ]
+      ],
+      [
+        "Imunização",
+        [
+          31
+        ]
+      ],
+      [
+        "Testes, desenho de estudo e surtos",
+        [
+          33,
+          34,
+          35
+        ]
+      ],
+      [
+        "Dados em saúde e inteligência artificial",
+        [
+          36
+        ]
+      ]
+    ]
+  },
+  {
+    "exam": "unimed-jp",
+    "year": 2027,
+    "area": "Pediatria",
+    "label": "Unimed João Pessoa 2027 · Pediatria",
+    "scope": "Bloco completo: 12 de 12, posições 37–48. Resultado descritivo de uma edição, não frequência histórica. Folha de correção aguarda o gabarito pós-recurso.",
+    "source": "https://www.unimedjp.com.br/painel/uploads/residenciamedica/2026/CADERNO_DE_PROVA_EDITAL_0001-2026_PROVA_OBJETIVA_APLICADA_29112029.pdf",
+    "groups": [
+      [
+        "Neonatologia",
+        [
+          37,
+          38,
+          39
+        ]
+      ],
+      [
+        "Gastroenterologia e nutrição",
+        [
+          40
+        ]
+      ],
+      [
+        "Cardiologia e febre reumática",
+        [
+          41,
+          47
+        ]
+      ],
+      [
+        "Infecções e imunização",
+        [
+          42,
+          43,
+          45
+        ]
+      ],
+      [
+        "Desenvolvimento e saúde do adolescente",
+        [
+          44,
+          48
+        ]
+      ],
+      [
+        "Oncologia pediátrica",
+        [
+          46
+        ]
+      ]
+    ]
+  },
+  {
+    "exam": "unimed-jp",
+    "year": 2027,
+    "area": "Ginecologia e Obstetrícia",
+    "label": "Unimed João Pessoa 2027 · Ginecologia e Obstetrícia",
+    "scope": "Bloco completo: 12 de 12, posições 49–60. Resultado descritivo de uma edição, não frequência histórica. Folha de correção aguarda o gabarito pós-recurso.",
+    "source": "https://www.unimedjp.com.br/painel/uploads/residenciamedica/2026/CADERNO_DE_PROVA_EDITAL_0001-2026_PROVA_OBJETIVA_APLICADA_29112029.pdf",
+    "groups": [
+      [
+        "Rastreamento de mama e colo uterino",
+        [
+          49,
+          50
+        ]
+      ],
+      [
+        "Contracepção, endometriose e climatério",
+        [
+          51,
+          52,
+          54
+        ]
+      ],
+      [
+        "Uroginecologia",
+        [
+          53
+        ]
+      ],
+      [
+        "Sangramento na gestação",
+        [
+          55,
+          56
+        ]
+      ],
+      [
+        "Rotura de membranas e prematuridade",
+        [
+          57
+        ]
+      ],
+      [
+        "Complicações hepatobiliares e hipertensivas da gestação",
+        [
+          58,
+          59
+        ]
+      ],
+      [
+        "Assistência ao parto e puerpério",
+        [
+          60
+        ]
+      ]
+    ]
+  }
+]
