@@ -107,6 +107,16 @@ test('classificação integral do Enare FGV fica separada do Enamed',async({page
  await expect(page.getByRole('heading',{name:'Enare 2024/25 (FGV): caderno completo analisado'})).toHaveCount(0);
 });
 
+test('Enamed mostra temas completos por ano e preserva a folha oficial correta',async({page})=>{
+ await page.goto('/residencia?uf=BR&selecao=enare&ano=2026');
+ await expect(page.getByRole('heading',{name:'Enamed 2026 (Inep): 100 questões classificadas'})).toBeVisible();
+ await expect(page.getByText('Pediatria, neonatologia e puericultura: 17/100',{exact:true})).toBeVisible();
+ await expect(page.getByRole('link',{name:'Corrigir Enamed 2026'})).toHaveAttribute('href','/residencia/oficial?banca=enare&prova=enamed-2026-caderno-1');
+ await expect(page.getByRole('link',{name:'Corrigir Enamed 2025'})).toHaveCount(0);
+ await page.goto('/residencia?uf=BR&selecao=enare');
+ await expect(page.getByRole('heading',{name:'Enamed (Inep): 200 questões em dois cadernos'})).toBeVisible();
+});
+
 test('ENARE aplica retificação posterior e agrega somente folhas oficiais entregues',async({page})=>{
  await page.goto('/residencia/oficial?banca=enare&prova=enare-2024-tipo-2');
  await page.getByRole('button',{name:'Iniciar folha'}).click();

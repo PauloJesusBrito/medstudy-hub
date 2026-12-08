@@ -2980,5 +2980,71 @@
         "url": "https://mapa-vagas-enare-ebserh.conhecimento.fgv.br/provas-gabaritos/medica/acesso-direto/ACESSO%20DIRETO%20%28ADACEDIRT02%29%20-%20Tipo%202.pdf"
       }
     ]
+  },
+  {
+    "id": "res-enamed-2026-guia-classificacao-legumes",
+    "area": "Medicina Preventiva e APS",
+    "theme": "Processamento dos alimentos no Guia Alimentar",
+    "stem": "Na oficina de leitura de rótulos da UBS, aparecem dois pacotes: um contém apenas cenoura e ervilha cortadas e congeladas; o outro contém os mesmos legumes em salmoura, com água e sal como únicos ingredientes adicionados. Como o Guia Alimentar classifica os produtos, nessa ordem?",
+    "options": [
+      "Minimamente processado e processado.",
+      "In natura e ultraprocessado.",
+      "Processado e minimamente processado.",
+      "Ultraprocessado e processado."
+    ],
+    "answer": 0,
+    "explanations": [
+      "Corte e congelamento sem adições são processamento mínimo; a conserva feita com adição de sal é um alimento processado.",
+      "O primeiro produto passou por preparo e congelamento. A salmoura simples, sem formulação industrial complexa, não torna o segundo ultraprocessado.",
+      "Essa opção inverte os grupos: é a adição de sal à conserva que distingue o segundo produto neste exemplo.",
+      "O congelamento isoladamente não transforma legumes em ultraprocessados."
+    ],
+    "evidence": {
+      "title": "Ministério da Saúde · Guia Alimentar para a População Brasileira",
+      "url": "https://www.gov.br/saude/pt-br/composicao/saps/ecv/publicacoes/guia-alimentar-para-populacao-brasileira/@@download/file#page=30",
+      "year": 2014,
+      "section": "Capítulo 2 · A escolha dos alimentos"
+    },
+    "origins": [
+      {
+        "exam": "enare",
+        "year": 2026,
+        "question": 19,
+        "url": "https://download.inep.gov.br/enamed/provas_e_gabaritos/2026_caderno_1.pdf"
+      }
+    ]
+  },
+  {
+    "id": "res-enamed-2025-conversao-probabilidade-pos-teste",
+    "area": "Medicina Preventiva e APS",
+    "theme": "Conversão de razão de verossimilhança em probabilidade pós-teste",
+    "stem": "Em um exercício de medicina baseada em evidências, a probabilidade pré-teste de uma condição é de 20%. Um exame já realizado tem razão de verossimilhança positiva igual a 4 e o resultado foi positivo. Qual é a probabilidade pós-teste?",
+    "options": [
+      "24%.",
+      "50%.",
+      "80%.",
+      "100%."
+    ],
+    "answer": 1,
+    "explanations": [
+      "A razão de verossimilhança não se soma à probabilidade pré-teste.",
+      "As chances pré-teste são 0,20/0,80 = 0,25. Multiplicadas por 4, passam a 1, o que corresponde a 1/(1+1) = 50%.",
+      "Multiplicar 20% por 4 aplica a razão de verossimilhança à grandeza errada: ela multiplica as chances, não a probabilidade diretamente.",
+      "Um resultado positivo desloca a probabilidade, mas uma razão de verossimilhança finita não torna o diagnóstico certo neste exemplo."
+    ],
+    "evidence": {
+      "title": "Jaeschke, Guyatt e Sackett · Users’ Guides to the Medical Literature, JAMA",
+      "url": "https://jamanetwork.com/journals/jama/article-abstract/366383",
+      "year": 1994,
+      "section": "Páginas 704–705 · da probabilidade pré-teste à pós-teste"
+    },
+    "origins": [
+      {
+        "exam": "enare",
+        "year": 2025,
+        "question": 34,
+        "url": "https://download.inep.gov.br/enamed/provas_e_gabaritos/2025_caderno_1_preliminar.pdf"
+      }
+    ]
   }
 ]

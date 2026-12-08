@@ -144,6 +144,13 @@ test('Enare FGV Tipo 2 classifica as cem posições sem somar Enamed ou outras v
  expect(findOfficialSheet('enare-2024-tipo-2')?.answers.flatMap((x,i)=>x===null?[i+1]:[])).toEqual([17,53,55,87]);
 });
 
+test('Enamed classifica todas as posições de cada aplicação regular sem duplicar cadernos',()=>{
+ const sessions=residencySamples.filter(s=>s.exam==='enare' && s.year>=2025);
+ expect(sessions.map(x=>x.year)).toEqual([2025,2026]);
+ expect(sessions[0].groups.map(([name])=>name).sort()).toEqual(sessions[1].groups.map(([name])=>name).sort());
+ for(const session of sessions)expect(session.groups.flatMap(([,xs])=>xs).sort((a,b)=>a-b)).toEqual(Array.from({length:100},(_,i)=>i+1));
+});
+
 test('Enamed distingue anulação de exclusão do cálculo, respeita ano e caderno',()=>{
  const enamed=publicOfficialSheets('enare').filter(p=>p.id.startsWith('enamed-'));
  expect(enamed.map(e=>[e.edition,e.questions,e.minutes,e.alternatives])).toEqual([['2026',100,300,4],['2025',100,300,4]]);
