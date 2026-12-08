@@ -1,0 +1,168 @@
+[
+  {
+    "exam": "ses-rj",
+    "year": 2022,
+    "area": "Cirurgia",
+    "label": "SES-RJ 2022 · Cirurgia Geral (CEPUERJ)",
+    "source": "https://cdn.medblog.estrategiaeducacional.com.br/wp-content/uploads/2022/01/acesso-direto.pdf#page=5",
+    "scope": "Bloco integral de Cirurgia (12 de 60, questões 13–24) na matriz CEPUERJ. As demais áreas não foram classificadas neste lote.",
+    "groups": [
+      [
+        "Outros temas de oncologia cirúrgica",
+        [
+          13,
+          14
+        ]
+      ],
+      [
+        "Esôfago, estômago e cirurgia bariátrica",
+        [
+          15,
+          23
+        ]
+      ],
+      [
+        "Abdome agudo e cirurgia colorretal",
+        [
+          16,
+          21
+        ]
+      ],
+      [
+        "Trauma, choque e ressuscitação",
+        [
+          17
+        ]
+      ],
+      [
+        "Cirurgia hepatobiliar e pancreática",
+        [
+          18,
+          19,
+          24
+        ]
+      ],
+      [
+        "Tireoide, paratireoide e adrenal",
+        [
+          20
+        ]
+      ],
+      [
+        "Hérnias da parede abdominal",
+        [
+          22
+        ]
+      ]
+    ]
+  },
+  {
+    "exam": "ses-rj",
+    "year": 2025,
+    "area": "Cirurgia",
+    "label": "SES-RJ 2025 · Cirurgia Geral (Fundatec)",
+    "source": "https://cdn.medblog.estrategiaeducacional.com.br/wp-content/uploads/2024/12/0937.001_ACESSO_DIRETO_NS_DT_POS-PRELO.pdf#page=5",
+    "scope": "Bloco integral de Cirurgia (12 de 60, questões 13–24) na matriz Fundatec. As demais áreas não foram classificadas neste lote.",
+    "groups": [
+      [
+        "Cuidados perioperatórios, nutrição e complicações",
+        [
+          13,
+          14,
+          15,
+          16
+        ]
+      ],
+      [
+        "Hérnias da parede abdominal",
+        [
+          17,
+          18,
+          19,
+          20
+        ]
+      ],
+      [
+        "Esôfago, estômago e cirurgia bariátrica",
+        [
+          21
+        ]
+      ],
+      [
+        "Cirurgia hepatobiliar e pancreática",
+        [
+          22
+        ]
+      ],
+      [
+        "Trauma, choque e ressuscitação",
+        [
+          23
+        ]
+      ],
+      [
+        "Abdome agudo e cirurgia colorretal",
+        [
+          24
+        ]
+      ]
+    ]
+  },
+  {
+    "exam": "ses-rj",
+    "year": 2026,
+    "area": "Cirurgia",
+    "label": "SES-RJ 2026 · Cirurgia Geral (Fundatec)",
+    "source": "https://cdn.medblog.estrategiaeducacional.com.br/wp-content/uploads/2025/10/1022.0011_Acesso_Direto_NS_DM_POS-PRELO.pdf#page=6",
+    "scope": "Bloco integral de Cirurgia (12 de 60, questões 13–24) na matriz Fundatec. As demais áreas não foram classificadas neste lote.",
+    "groups": [
+      [
+        "Cuidados perioperatórios, nutrição e complicações",
+        [
+          13,
+          21
+        ]
+      ],
+      [
+        "Trauma, choque e ressuscitação",
+        [
+          14,
+          23,
+          24
+        ]
+      ],
+      [
+        "Esôfago, estômago e cirurgia bariátrica",
+        [
+          15,
+          19
+        ]
+      ],
+      [
+        "Hérnias da parede abdominal",
+        [
+          16
+        ]
+      ],
+      [
+        "Abdome agudo e cirurgia colorretal",
+        [
+          17,
+          22
+        ]
+      ],
+      [
+        "Cirurgia vascular",
+        [
+          18
+        ]
+      ],
+      [
+        "Urologia em cirurgia geral",
+        [
+          20
+        ]
+      ]
+    ]
+  }
+]

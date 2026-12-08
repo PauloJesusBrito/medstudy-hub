@@ -3,7 +3,7 @@ import { describe, expect, test } from 'vitest';
 import { gradeOfficialSheet } from '../src/lib/official-sheet';
 import { findOfficialSheet, publicOfficialSheets } from '../src/lib/official-sheets-data';
 import { POST } from '../src/app/api/residencia/oficial/route';
-import { compareUerjSurgery, compareUnescEsSurgery, compareSesPbSurgery, compareFmuspSurgery, compareAmpSurgery, compareUnicampShortOpening, compareHcpaOpening, compareHmtjSurgery, compareSesGoOpening, compareSusSpClinical, compareSusPeClinical, compareUepaOpening, residencySamples } from '../src/lib/residency-analysis';
+import { compareSesRjSurgery, compareUerjSurgery, compareUnescEsSurgery, compareSesPbSurgery, compareFmuspSurgery, compareAmpSurgery, compareUnicampShortOpening, compareHcpaOpening, compareHmtjSurgery, compareSesGoOpening, compareSusSpClinical, compareSusPeClinical, compareUepaOpening, residencySamples } from '../src/lib/residency-analysis';
 import { examsFor } from '../src/lib/residency';
 
 describe('folhas oficiais AMB/AMRIGS',()=>{
@@ -383,4 +383,16 @@ test('UERJ tem cinco folhas pós-recurso e separa blocos de Cirurgia das provas 
   const start=entry.year===2027?41:21;
   expect(entry.groups.flatMap(([,nums])=>nums).sort((a,b)=>a-b)).toEqual(Array.from({length:20},(_,i)=>start+i));
  }
+});
+
+test('SES-RJ separa a matriz Fundatec do caderno histórico CEPUERJ',()=>{
+ const u=publicOfficialSheets('ses-rj');
+ expect(u.map(s=>[s.edition,s.questions,s.minutes,s.alternatives])).toEqual([['2026',60,210,5],['2025',60,210,5],['2022',60,180,4]]);
+ expect(u.map(s=>findOfficialSheet(s.id)!.answers.flatMap((a,i)=>a===null?[i+1]:[]))).toEqual([[30,35,44],[12,13,24,31,46,53],[]]);
+ const c=compareSesRjSurgery();
+ expect(c.years).toEqual([2025,2026]);
+ expect(c.total).toBe(24);
+ expect(c.topics[0]).toEqual(['Cuidados perioperatórios, nutrição e complicações',6]);
+ for(const sample of residencySamples.filter(s=>s.exam==='ses-rj'))
+  expect(sample.groups.flatMap(([,n])=>n).sort((a,b)=>a-b)).toEqual(Array.from({length:12},(_,i)=>13+i));
 });

@@ -1,0 +1,68 @@
+[
+  {
+    "id": "res-ses-rj-2025-jejum-bebida-clara-carboidrato",
+    "area": "Cirurgia",
+    "theme": "Jejum pré-operatório: líquidos claros com carboidratos",
+    "stem": "Em um caso simulado, um adulto saudável sem fator de risco para aspiração fará um procedimento eletivo sob sedação. A equipe compara água e uma bebida com carboidratos, límpida e sem polpa, gordura ou leite. Segundo a atualização de 2023 da ASA, qual orientação é compatível com esse cenário?",
+    "options": [
+      "Trocar toda ingestão de líquidos por jejum absoluto desde a meia-noite.",
+      "Permitir a bebida clara com carboidratos até duas horas antes do procedimento, conforme o protocolo da equipe.",
+      "Aplicar a mesma janela de duas horas a um iogurte com leite e pedaços de fruta.",
+      "Autorizar a bebida até o momento da sedação, desde que não seja uma anestesia geral."
+    ],
+    "answer": 1,
+    "explanations": [
+      "O jejum desde a meia-noite não é exigido para líquidos claros em adultos saudáveis nessa situação.",
+      "A ASA admite líquidos claros com carboidratos até duas horas antes de procedimentos eletivos sob anestesia ou sedação em adultos saudáveis.",
+      "Iogurte com leite e pedaços de fruta não é um líquido claro e não se enquadra nessa janela.",
+      "A recomendação também abrange a sedação para procedimentos e não permite ingestão até o início."
+    ],
+    "evidence": {
+      "title": "ASA · Practice Guidelines for Preoperative Fasting (atualização modular)",
+      "url": "https://doi.org/10.1097/ALN.0000000000004381",
+      "year": 2023,
+      "section": "Carbohydrate-containing clear liquids in healthy adults undergoing elective procedures"
+    },
+    "origins": [
+      {
+        "exam": "ses-rj",
+        "year": 2025,
+        "question": 14,
+        "url": "https://cdn.medblog.estrategiaeducacional.com.br/wp-content/uploads/2024/12/0937.001_ACESSO_DIRETO_NS_DT_POS-PRELO.pdf#page=5"
+      }
+    ]
+  },
+  {
+    "id": "res-ses-rj-2026-cfm-bariatrica-apneia-grave",
+    "area": "Cirurgia",
+    "theme": "Elegibilidade para cirurgia bariátrica com IMC entre 30 e 35",
+    "stem": "Para revisar os critérios brasileiros de cirurgia bariátrica, um grupo discute quatro adultos fictícios com IMC de 32 kg/m² e resposta insuficiente ao tratamento clínico. Qual condição associada permite considerar elegibilidade segundo a Resolução CFM nº 2.429/2025, sem que isso por si só indique operar?",
+    "options": [
+      "Rinite alérgica persistente.",
+      "Esteatose hepática sem fibrose documentada, isoladamente.",
+      "Apneia obstrutiva do sono grave documentada.",
+      "Osteoartrose leve, sem limitação funcional importante."
+    ],
+    "answer": 2,
+    "explanations": [
+      "Rinite alérgica não está entre as condições previstas nessa faixa de IMC.",
+      "A resolução inclui doença hepática gordurosa não alcoólica com fibrose, não a esteatose isolada sem fibrose.",
+      "A apneia do sono grave está entre as condições de elegibilidade nessa faixa; a decisão depende de avaliação da equipe.",
+      "O critério citado é osteoartrose grave, não leve."
+    ],
+    "evidence": {
+      "title": "CFM · Resolução nº 2.429/2025: cirurgia bariátrica e metabólica",
+      "url": "https://sistemas.cfm.org.br/normas/arquivos/resolucoes/BR/2025/2429_2025.pdf",
+      "year": 2025,
+      "section": "Anexo, item 2 (Indicações cirúrgicas), critérios de IMC de 30 a menos de 35 kg/m²"
+    },
+    "origins": [
+      {
+        "exam": "ses-rj",
+        "year": 2026,
+        "question": 15,
+        "url": "https://cdn.medblog.estrategiaeducacional.com.br/wp-content/uploads/2025/10/1022.0011_Acesso_Direto_NS_DM_POS-PRELO.pdf#page=7"
+      }
+    ]
+  }
+]

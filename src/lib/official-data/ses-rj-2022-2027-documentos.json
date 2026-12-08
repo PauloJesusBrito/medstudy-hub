@@ -1,0 +1,66 @@
+[
+  {
+    "exam": "ses-rj",
+    "year": 2027,
+    "edition": "Ingresso 2027",
+    "kind": "edital",
+    "link": "https://concursos-publicacoes.s3.amazonaws.com/1146/publico/edital_abertura/edital_1_6ae5011cb8815.pdf?id=6ae688587afdd",
+    "notes": "Edital de abertura nº 01/2026. Fundatec, rede SES-RJ/SMSDC/FMSN. Prova ainda não realizada no momento deste recorte."
+  },
+  {
+    "exam": "ses-rj",
+    "year": 2027,
+    "edition": "Ingresso 2027",
+    "kind": "anexo",
+    "link": "https://concursos-publicacoes.s3.amazonaws.com/1146/publico/edital_abertura/edital_1_6ae5011cb8815.pdf?id=6ae688587afdd#page=36",
+    "notes": "Anexo I: 13 unidades com acesso direto nesta edição, códigos 1–27. As unidades não representam cadernos separados."
+  },
+  {
+    "exam": "ses-rj",
+    "year": 2027,
+    "edition": "Ingresso 2027",
+    "kind": "edital",
+    "link": "https://concursos-publicacoes.s3.amazonaws.com/1146/publico/1146_Edital_09-2026_Data_Hora_Local_MAdica_6b17102d5f723.pdf?idpub=511369",
+    "notes": "Edital de data, hora e local: aplicação em 13/12/2026. O cronograma do edital prevê o gabarito definitivo em 29/12/2026. Não é caderno nem gabarito."
+  },
+  {
+    "exam": "ses-rj",
+    "year": 2026,
+    "edition": "Ingresso 2026",
+    "kind": "edital",
+    "link": "https://concursos-publicacoes.s3.amazonaws.com/1022/publico/edital_abertura/edital_1_68b1d7bee94eb.pdf?id=68b2195a37159",
+    "notes": "Edital 01/2025: a matriz de acesso direto tem cinco áreas, 12 questões por área, cinco alternativas e 3h30."
+  },
+  {
+    "exam": "ses-rj",
+    "year": 2026,
+    "edition": "Ingresso 2026",
+    "kind": "edital",
+    "link": "https://www.rj.gov.br/saude/residencia-medica-2025-2026",
+    "notes": "Página oficial, incluindo o Edital 17/2025. Seu Anexo II retificou exclusivamente três programas com pré-requisito em Clínica Médica; não modifica o gabarito definitivo de acesso direto."
+  },
+  {
+    "exam": "ses-rj",
+    "year": 2025,
+    "edition": "Ingresso 2025",
+    "kind": "edital",
+    "link": "https://concursos-publicacoes.s3.amazonaws.com/937/publico/937_SES-RJ_EditaldeAbertura_Medica_ReV5_FINAL_66eae6b07d1b7.pdf?idpub=499678",
+    "notes": "Edital nº 01/2024, prova em dezembro de 2024. Duração do acesso direto em 9.2.1. O modelo oficial tem cinco alternativas."
+  },
+  {
+    "exam": "ses-rj",
+    "year": 2024,
+    "edition": "Ingresso 2024",
+    "kind": "edital",
+    "link": "https://concursos-publicacoes.s3.amazonaws.com/849/publico/849-Edital_05_2024_EditaldeContinuidade_65a6cc233a95e.pdf?idpub=495326",
+    "notes": "Edital de continuidade após suspensão. A aplicação foi remarcada para 28/01/2024 e o definitivo para 07/02. Não usamos o espelho de gabarito datado de 30/01 para correção."
+  },
+  {
+    "exam": "ses-rj",
+    "year": 2022,
+    "edition": "Ingresso 2022",
+    "kind": "edital",
+    "link": "https://cdn.medblog.estrategiaeducacional.com.br/wp-content/uploads/2021/11/288567615.pdf",
+    "notes": "Processo SES/MS/HCPMERJ/FMSN 2022, banca CEPUERJ, sem relação com a prova institucional UERJ/HUPE. Cópia do edital original."
+  }
+]

@@ -116,7 +116,9 @@ import rnKeys from './official-data/rn-uern-lmecc-2021-2026-folhas.json';
 const rn=rnKeys.map(e=>({...e,alternatives:e.alternatives===5 ? 5 as const : 4 as const,questions:e.answers.length,answers:e.answers as OfficialKeyEntry[]}));
 import uerjKeys from './official-data/uerj-2023-2027-folhas.json';
 const uerj=uerjKeys.map(e=>({...e,alternatives:4 as const,questions:e.answers.length,answers:e.answers as OfficialKeyEntry[]}));
-const editions = [...uerj, ...rn, ...palmas, ...uespi, ...sesPb, ...abaem, ...unitins, ...uepaSupl, ...amrigs, ...amp, ...fmusp, ...enare, ...uepa, ...suspe, ...sussp, ...goias, ...df, ...enamed, ...ce, ...hmtj, ...hcpa, ...unicamp, ...hcfmrp];
+import sesRjKeys from './official-data/ses-rj-2022-2026-folhas.json';
+const sesRj=sesRjKeys.map(e=>({...e,alternatives:e.edition==='2022'?4 as const:5 as const,questions:e.answers.length,answers:e.answers as OfficialKeyEntry[]}));
+const editions = [...sesRj, ...uerj, ...rn, ...palmas, ...uespi, ...sesPb, ...abaem, ...unitins, ...uepaSupl, ...amrigs, ...amp, ...fmusp, ...enare, ...uepa, ...suspe, ...sussp, ...goias, ...df, ...enamed, ...ce, ...hmtj, ...hcpa, ...unicamp, ...hcfmrp];
 export function findOfficialSheet(id: string) { return editions.find(e => e.id === id); }
 function toPublic(entry:typeof editions[number]) {
   const {id,title,paper,answerSource,alternatives,questions,minutes,edition,exam,officialTime}=entry;

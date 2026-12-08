@@ -433,3 +433,12 @@ test('UERJ distingue os cinco cadernos de acesso direto e sua amostra de Cirurgi
  await expect(page.getByRole('link',{name:/UERJ 20[0-9][0-9] · acesso direto/})).toHaveCount(5);
  await expect(page.getByRole('link',{name:/UERJ 2027 · acesso direto/})).toHaveCount(1);
 });
+
+test('SES-RJ tem três folhas corrigíveis e não mistura a UERJ nem matrizes no comparativo',async({page})=>{
+ await page.goto('/residencia?uf=RJ&selecao=ses-rj');
+ await expect(page.getByRole('heading',{name:'SES-RJ: Cirurgia Geral nos cadernos Fundatec de 2025 e 2026'})).toBeVisible();
+ await expect(page.getByText('Cuidados perioperatórios, nutrição e complicações: 6/24',{exact:true})).toBeVisible();
+ await page.getByRole('link',{name:'Abrir cadernos e corrigir minhas respostas'}).click();
+ await expect(page.getByRole('link',{name:/SES-RJ 20[0-9][0-9] · acesso direto/})).toHaveCount(3);
+ await expect(page.getByRole('link',{name:/UERJ 20[0-9][0-9] · acesso direto/})).toHaveCount(0);
+});
