@@ -542,3 +542,14 @@ test('segunda série é acessível e permite voltar à primeira sem misturar cas
  await page.getByRole('link',{name:'Ir para a primeira série autoral'}).click();
  await expect(page.getByRole('heading',{name:'Temas recorrentes · primeira série autoral'})).toBeVisible();
 });
+
+test('terceira série oferece cinco questões e navegação entre séries no celular',async({page})=>{
+ await page.setViewportSize({width:390,height:844});
+ await page.goto('/residencia');
+ await page.getByRole('link',{name:'Abrir a terceira série autoral'}).click();
+ await expect(page.getByRole('heading',{name:'Temas recorrentes · terceira série autoral'})).toBeVisible();
+ await expect(page.getByText(/5 questões elegíveis/)).toBeVisible();
+ await expect(page.getByRole('link',{name:'Ir para a primeira série autoral'})).toBeVisible();
+ await page.getByRole('link',{name:'Ir para a segunda série autoral'}).click();
+ await expect(page.getByRole('heading',{name:'Temas recorrentes · segunda série autoral'})).toBeVisible();
+});

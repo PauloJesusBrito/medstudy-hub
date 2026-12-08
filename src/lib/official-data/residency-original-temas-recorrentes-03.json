@@ -1,0 +1,202 @@
+[
+  {
+    "id": "res-autoral-03-clinica-delirium-uti-instrumento",
+    "area": "Clínica Médica",
+    "theme": "Instrumento para avaliar delirium em UTI",
+    "stem": "Uma pessoa intubada na UTI já está suficientemente desperta após ajuste da sedação, abre os olhos à voz e atende comandos simples. Desde a manhã, a atenção oscila e ela perde repetidamente o foco durante a comunicação por gestos. A equipe quer aplicar um instrumento adequado para investigar delirium ainda no leito. Segundo o NICE, qual é a escolha?",
+    "options": [
+      "Mini-Exame do Estado Mental como instrumento de escolha para delirium em intubados.",
+      "Escala de Glasgow usada isoladamente para diagnosticar delirium.",
+      "CAM-ICU, adaptado à avaliação em terapia intensiva.",
+      "4AT como primeira escolha mesmo em terapia intensiva."
+    ],
+    "answer": 2,
+    "explanations": [
+      "O Mini-Exame é uma avaliação cognitiva geral e depende de interações que podem ser inviáveis no paciente intubado. A tarefa aqui é detectar uma mudança aguda e flutuante na UTI, com um instrumento desenvolvido para esse ambiente.",
+      "Glasgow descreve componentes do nível de consciência e é útil na avaliação neurológica, mas não testa adequadamente desatenção e flutuação. Uma pessoa desperta e capaz de obedecer a comandos ainda pode apresentar delirium.",
+      "O CAM-ICU é adaptado à terapia intensiva e pode ser aplicado quando o nível de despertar permite, inclusive sem fala. A flutuação e a desatenção do caso justificam avaliar com esse instrumento, sem depender de comunicação verbal.",
+      "O 4AT é indicado pelo NICE em outros ambientes hospitalares, mas a diretriz distingue a terapia intensiva e a recuperação pós-anestésica. Nesses ambientes recomenda CAM-ICU ou ICDSC, não 4AT como primeira escolha."
+    ],
+    "evidence": {
+      "title": "NICE · Delirium: prevention, diagnosis and management",
+      "url": "https://www.nice.org.uk/guidance/cg103/chapter/Recommendations",
+      "year": 2023,
+      "section": "Recomendação 1.6.1: seleção do instrumento pela unidade assistencial"
+    },
+    "origins": [
+      {
+        "exam": "ses-go",
+        "year": 2027,
+        "question": 26,
+        "url": "https://sistemas.institutoverbena.ufg.br/2027/coreme-ses/sistema/provas_gabaritos/provas/Areas_Basicas_e_Especialidades_de_Acesso_Direto_R1_-_Tipo_A.pdf"
+      },
+      {
+        "exam": "unicamp",
+        "year": 2023,
+        "question": 1,
+        "url": "https://www.comvest.unicamp.br/residenciamedica2023/provas/tADW.pdf"
+      }
+    ],
+    "reviewedOn": "2026-12-08"
+  },
+  {
+    "id": "res-autoral-03-go-diabetes-gestacional-totg-puerperio",
+    "area": "Ginecologia e Obstetrícia",
+    "theme": "Rastreamento após diabetes gestacional",
+    "stem": "Sete semanas após o parto, uma mulher que teve diabetes gestacional retorna para revisão. Na gestação usou insulina, suspensa após o nascimento. As glicemias capilares que mediu em casa ficaram normais e ela está sem sintomas. Segundo a ADA, qual exame deve ser priorizado agora para avaliar persistência de intolerância à glicose?",
+    "options": [
+      "Teste oral de tolerância à glicose de 75 g, com critérios de pessoa não gestante.",
+      "Hemoglobina glicada isolada como exame preferencial nesta janela.",
+      "Apenas glicemia capilar em jejum em casa por mais três meses.",
+      "Repetir o teste da gestação usando os valores de referência obstétricos."
+    ],
+    "answer": 0,
+    "explanations": [
+      "O antecedente de diabetes gestacional indica avaliação entre quatro e doze semanas mesmo sem sintomas. Com sete semanas, prioriza-se o teste oral com 75 g usando critérios de não gestantes, capaz de detectar alteração após a sobrecarga.",
+      "A hemoglobina glicada pode não refletir bem a glicemia nesse período por mudanças na renovação das hemácias, perdas do parto e o intervalo prévio de glicemia. Por isso não é a opção preferencial nesta consulta.",
+      "Glicemias normais em casa são tranquilizadoras, mas não substituem a avaliação padronizada. Uma medida em jejum pode perder intolerância que se manifesta após a carga, justamente o que o teste oral ajuda a identificar.",
+      "A sobrecarga de 75 g pode ser usada também durante a gravidez, mas interpretar o resultado é outra questão. No puerpério aplicam-se critérios de pessoa não gestante, não os pontos de corte obstétricos."
+    ],
+    "evidence": {
+      "title": "ADA · Standards of Care in Diabetes 2026 · Management of Diabetes in Pregnancy",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12690181/",
+      "year": 2026,
+      "section": "Recomendação 15.30: teste oral entre 4 e 12 semanas pós-parto"
+    },
+    "origins": [
+      {
+        "exam": "abaem",
+        "year": 2026,
+        "question": 25,
+        "url": "https://strixeducacao.com.br/wp-content/uploads/2025/11/ABAEM_2026_ACESSO-DIRETO.pdf"
+      },
+      {
+        "exam": "ses-go",
+        "year": 2027,
+        "question": 55,
+        "url": "https://sistemas.institutoverbena.ufg.br/2027/coreme-ses/sistema/provas_gabaritos/provas/Areas_Basicas_e_Especialidades_de_Acesso_Direto_R1_-_Tipo_A.pdf"
+      }
+    ],
+    "reviewedOn": "2026-12-08"
+  },
+  {
+    "id": "res-autoral-03-cirurgia-baco-imagem-controle",
+    "area": "Cirurgia",
+    "theme": "Imagem de controle no trauma esplênico manejado sem cirurgia",
+    "stem": "Um ciclista adulto está em observação após trauma abdominal fechado. A tomografia de admissão mostrou lesão esplênica grau III pela AAST, sem extravasamento ativo. Continua estável após 24 horas e a equipe mantém tratamento não operatório em unidade monitorizada, com acesso a tomografia e embolização. Segundo o consenso WSES, que plano ajuda a detectar complicação vascular ainda na internação?",
+    "options": [
+      "Repetir ultrassonografia simples apenas em seis meses.",
+      "Programar imagem com contraste entre 48 e 72 horas da admissão.",
+      "Solicitar nova tomografia somente se ocorrer choque.",
+      "Indicar esplenectomia imediata só pelo grau da lesão."
+    ],
+    "answer": 1,
+    "explanations": [
+      "Um exame simples distante não atende ao objetivo de detectar complicação vascular durante a internação. A estratégia discutida pela WSES usa tomografia ou ultrassom com contraste nos primeiros dias para lesões de grau III ou maior.",
+      "Apesar da estabilidade inicial, uma lesão grau III pode apresentar complicação vascular depois da primeira imagem. A WSES sugere repetir imagem com contraste em 48 a 72 horas nesse grupo durante tratamento não operatório.",
+      "Uma piora hemodinâmica exige avaliação imediata, sem esperar a janela programada. Mas restringir o acompanhamento a esse gatilho perde a chance de encontrar uma complicação vascular antes que ela se manifeste como choque.",
+      "Grau III não torna esplenectomia automática em adulto estável e monitorizado. O caso já descreve condições para tratamento não operatório; mudar para cirurgia depende de fatores clínicos, não só da classificação anatômica."
+    ],
+    "evidence": {
+      "title": "World Society of Emergency Surgery · Seguimento após trauma esplênico",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9560023/",
+      "year": 2022,
+      "section": "Questão 6: imagem radiológica de seguimento por grau da lesão"
+    },
+    "origins": [
+      {
+        "exam": "hmtj",
+        "year": 2025,
+        "question": 2,
+        "url": "https://hmtj.org.br/wp-content/uploads/2025/01/PROVA-ACESSO-DIRETO-2025.pdf"
+      },
+      {
+        "exam": "ses-go",
+        "year": 2022,
+        "question": 4,
+        "url": "https://centrodeselecao.ufg.br/2022/coreme-ses/sistema/provas_gabaritos/provas/ACESSO_DIRETO.pdf"
+      }
+    ],
+    "reviewedOn": "2026-12-08"
+  },
+  {
+    "id": "res-autoral-03-ped-bilirrubina-transcutanea-proxima",
+    "area": "Pediatria",
+    "theme": "Quando confirmar bilirrubina transcutânea com amostra sérica",
+    "stem": "Na visita antes da alta, um recém-nascido a termo com 38 horas de vida apresenta icterícia discreta. Está clinicamente bem. A bilirrubina transcutânea é 12,1 mg/dL; a equipe já calculou que o limiar de fototerapia para a idade em horas e o perfil do bebê é 14,4 mg/dL. Segundo a AAP, qual decisão usa corretamente essa medida?",
+    "options": [
+      "Iniciar fototerapia apenas com o valor transcutâneo.",
+      "Repetir apenas a medida transcutânea depois de 48 horas.",
+      "Dispensar confirmação porque o resultado é menor que 15 mg/dL.",
+      "Colher bilirrubina sérica total antes de decidir sobre fototerapia."
+    ],
+    "answer": 3,
+    "explanations": [
+      "O resultado transcutâneo funciona como triagem e, neste caso, ainda não atingiu o limiar informado. Pela proximidade do limite, deve-se confirmar com bilirrubina sérica total para orientar a decisão terapêutica.",
+      "O intervalo de seguimento pode ser definido depois da avaliação adequada, mas esperar mais 48 horas com a mesma técnica não é a etapa indicada. A diferença de 2,3 mg/dL em relação ao limiar já pede confirmação sérica.",
+      "O ponto de corte de 15 mg/dL é um dos gatilhos para dosar no sangue, não o único. Uma medida inferior pode exigir confirmação quando está até 3 mg/dL do limiar de fototerapia.",
+      "A medida de 12,1 está 2,3 mg/dL abaixo do limiar de 14,4, portanto dentro da margem de 3. Convém dosar bilirrubina sérica total antes de decidir pelo tratamento."
+    ],
+    "evidence": {
+      "title": "American Academy of Pediatrics · Hyperbilirubinemia in Newborns ≥35 Weeks",
+      "url": "https://publications.aap.org/pediatrics/article/150/3/e2022058859/188726/ClinicalPracticeGuidelineRevisionManagementof",
+      "year": 2022,
+      "section": "KAS 6: quando confirmar bilirrubina transcutânea"
+    },
+    "origins": [
+      {
+        "exam": "hcpa",
+        "year": 2022,
+        "question": 4,
+        "url": "https://fundmed.org.br/website/wp-content/uploads/2024/04/2022-HCPA-Residencia-Medica-Acesso-Direto.pdf"
+      },
+      {
+        "exam": "ses-pb",
+        "year": 2024,
+        "question": 27,
+        "url": "https://esp.pb.gov.br/editais-em-andamento/COMPLETA_ACESSODIRETO.pdf"
+      }
+    ],
+    "reviewedOn": "2026-12-08"
+  },
+  {
+    "id": "res-autoral-03-aps-dengue-obito-notificar",
+    "area": "Medicina Preventiva e APS",
+    "theme": "Notificação imediata de óbito suspeito de dengue",
+    "stem": "A equipe de vigilância de um município recebe a informação de um óbito hospitalar. A evolução clínica sustenta suspeita de dengue grave, mas a confirmação etiológica ainda não chegou. A equipe registra o momento em que soube da ocorrência. Qual ação deve acontecer agora, independentemente da conclusão diagnóstica?",
+    "options": [
+      "Aguardar confirmação laboratorial para então avisar a vigilância.",
+      "Enviar somente no relatório semanal de casos ambulatoriais de dengue.",
+      "Notificar de imediato pelas vias mais rápidas, em até 24 horas do conhecimento.",
+      "Aguardar revisão da declaração de óbito, mesmo que ela leve vários dias."
+    ],
+    "answer": 2,
+    "explanations": [
+      "O laboratório complementa a investigação do óbito, mas não é requisito para o alerta. A regra de notificação imediata inclui justamente o óbito suspeito: esperar confirmação pode atrasar a investigação e a resposta.",
+      "A notificação rotineira dos casos não substitui a comunicação imediata de um óbito suspeito. A gravidade muda o prazo; agrupar a ocorrência com o relatório semanal impediria o acionamento oportuno das esferas responsáveis.",
+      "A suspeita de óbito por dengue basta para comunicar a vigilância pelo meio mais rápido disponível, no máximo em 24 horas do conhecimento. A confirmação, a investigação complementar e o encerramento podem seguir depois.",
+      "A revisão da declaração tem finalidade distinta e pode ocorrer em paralelo. Ela não é o gatilho temporal da notificação: neste caso, a contagem começa quando a equipe toma conhecimento do óbito suspeito."
+    ],
+    "evidence": {
+      "title": "Ministério da Saúde · Notificações de casos suspeitos de dengue",
+      "url": "https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/d/dengue/casos-suspeitos/not-de-casos-suspeitos",
+      "year": 2026,
+      "section": "Fluxo de notificação imediata de óbito suspeito"
+    },
+    "origins": [
+      {
+        "exam": "unitins",
+        "year": 2026,
+        "question": 9,
+        "url": "https://unitins.br/Concursos/download/arquivos/%5B639061603595942394%5Dcadernodeprovasresidenciamedica.pdf"
+      },
+      {
+        "exam": "ses-go",
+        "year": 2027,
+        "question": 84,
+        "url": "https://sistemas.institutoverbena.ufg.br/2027/coreme-ses/sistema/provas_gabaritos/provas/Areas_Basicas_e_Especialidades_de_Acesso_Direto_R1_-_Tipo_A.pdf"
+      }
+    ],
+    "reviewedOn": "2026-12-08"
+  }
+]

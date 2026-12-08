@@ -448,5 +448,32 @@
       "Nos homens, a vigilância semestral é indicada de rotina a partir de 5,0 cm nessa diretriz. Não é o intervalo padrão para 4,4 cm estável; o caso também não informa sintomas ou crescimento que mudassem a programação.",
       "Dois anos não é o intervalo recomendado para este estrato da ACC/AHA. Não se deve interpolar entre três anos dos aneurismas menores e seis meses dos maiores: para 4,4 cm em homem, a recomendação é anual."
     ]
+  },
+  "res-enare-pbc-resposta-12-meses": {
+    "checkedOn": "2026-12-08",
+    "explanations": [
+      "Seis semanas ainda não correspondem ao marco formal recomendado. Aos doze meses, avaliar a resposta por marcadores como fosfatase alcalina e bilirrubina ajuda a decidir se persiste risco que justifique considerar tratamento de segunda linha.",
+      "O prurido é importante para a pessoa e merece acompanhamento, mas sua melhora não demonstra resposta bioquímica sustentada. Julgar a necessidade de segunda linha apenas por um sintoma nesta consulta não responde à pergunta da equipe.",
+      "O anticorpo antimitocôndria ajuda a estabelecer o diagnóstico em contexto compatível, mas não é o parâmetro para medir resposta ao ursodesoxicólico em uma semana. O momento programado considera a evolução de marcadores hepáticos meses depois.",
+      "Não é preciso esperar cinco anos para reconhecer resposta insuficiente. A avaliação anual indicada pela diretriz é mais precoce, sem significar que a equipe deixe de acompanhar sintomas, adesão e possíveis intercorrências antes disso."
+    ]
+  },
+  "res-enare-eoe-amostragem": {
+    "checkedOn": "2026-12-08",
+    "explanations": [
+      "Uma amostra distal isolada pode perder inflamação focal em outro segmento e não representa o padrão recomendado. A distribuição irregular de eosinófilos no esôfago justifica coletar amostras múltiplas de níveis diferentes.",
+      "Biópsias gástricas podem ser úteis quando a hipótese inclui doença eosinofílica em outros segmentos, mas não substituem amostras do esôfago. É nesse órgão que se precisa confirmar a infiltração diante da disfagia e das impactações.",
+      "O ACG recomenda pelo menos seis biópsias de dois níveis esofágicos, preferindo áreas alteradas quando visíveis. Assim, os sulcos guiam parte da coleta sem limitar a investigação a um único ponto.",
+      "A estenose é uma possível manifestação, não requisito para coletar biópsias ou para haver esofagite eosinofílica. Disfagia com impactação e sulcos sustenta investigação mesmo sem estreitamento fixo na endoscopia."
+    ]
+  },
+  "res-hmtj-polipo-vesicular-seguimento": {
+    "checkedOn": "2026-12-08",
+    "explanations": [
+      "Um pólipo de 7 mm sem fatores de risco cai na faixa de 6 a 9 mm para vigilância. O calendário da diretriz conjunta é ultrassom aos seis meses, um ano e dois anos, podendo parar se não crescer.",
+      "Ultrapassar 5 mm não indica cirurgia automaticamente. Para 6 a 9 mm, características de risco podem mudar a decisão, mas o caso descreve pessoa assintomática, sem esses fatores, para quem o seguimento por imagem é recomendado.",
+      "Biópsia percutânea não é a primeira etapa do algoritmo para pequeno pólipo vesicular incidental. A combinação de tamanho, fatores de risco e evolução ao ultrassom permite decidir acompanhamento ou encaminhamento sem punção de rotina.",
+      "O corte de 10 mm não separa simplesmente quem acompanha de quem dispensa todos os controles. Na ausência de fatores de risco, a faixa de 6 a 9 mm ainda merece vigilância, ao contrário de lesões menores ou iguais a 5 mm."
+    ]
   }
 }
