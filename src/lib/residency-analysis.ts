@@ -39,7 +39,7 @@ export const residencySamples:readonly Sample[]=[{
 
 export const historicalNotes:Record<string,string> = {
  enare:'Cinco edições de acesso direto com 100 posições por caderno: AOCP (2022 e 2023), FGV (2024) e Enamed/Inep (2025 e 2026). As três matrizes ficam em análises separadas; a AOCP está em consulta, sem correção automática.',
- 'resmed-ce-regular':'Os três blocos de Cirurgia têm 20 questões (posições 1–20). O comparativo não indica a frequência nas outras áreas nem nas edições suplementares.',
+ 'resmed-ce-regular':'Os cinco blocos de Cirurgia têm 20 questões (posições 1–20). O comparativo não indica a frequência nas outras áreas nem nas edições suplementares.',
  'resmed-ce':'As frequências descrevem apenas o caderno suplementar 2024.2. O exame regular e a seleção multiprofissional são processos distintos.',
  'ses-rj':'As posições 13–24 são o bloco de Cirurgia dos três cadernos analisados. O comparativo usa somente Fundatec 2025 e 2026; 2022, CEPUERJ, fica separado. Não inclui itens de outras áreas ou de pré-requisito.',
  uerj:'A prova de 2027 mudou a ordem das áreas. Cirurgia aparece nas posições 41–60 em 2027 e 21–40 nos ingressos de 2023 a 2026. Estes blocos integram a prova de acesso direto, não o caderno de pré-requisito em Cirurgia.',

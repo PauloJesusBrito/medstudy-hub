@@ -218,5 +218,140 @@
         ]
       ]
     ]
+  },
+  {
+    "exam": "resmed-ce-regular",
+    "year": 2020,
+    "area": "Cirurgia",
+    "label": "RESMED/CE 2020 · regular, Cirurgia Geral",
+    "source": "https://www.resmedceara.ufc.br/ares/wp-content/uploads/2019/11/PROVA-ACESSO-DIRETO.pdf#page=2",
+    "scope": "Bloco integral de Cirurgia: 20 de 100 questões do caderno regular, nas posições 1–20. Edição histórica comparável de acesso direto.",
+    "groups": [
+      [
+        "Cuidados perioperatórios, nutrição e complicações",
+        [
+          1,
+          5,
+          16,
+          20
+        ]
+      ],
+      [
+        "Outros temas de oncologia cirúrgica",
+        [
+          2,
+          8,
+          10
+        ]
+      ],
+      [
+        "Abdome agudo e cirurgia colorretal",
+        [
+          3,
+          6,
+          12
+        ]
+      ],
+      [
+        "Neurocirurgia e coluna",
+        [
+          4
+        ]
+      ],
+      [
+        "Trauma, choque e ressuscitação",
+        [
+          7,
+          14,
+          15,
+          19
+        ]
+      ],
+      [
+        "Tireoide, paratireoide e adrenal",
+        [
+          9,
+          13
+        ]
+      ],
+      [
+        "Esôfago, estômago e cirurgia bariátrica",
+        [
+          11
+        ]
+      ],
+      [
+        "Urologia em cirurgia geral",
+        [
+          17
+        ]
+      ],
+      [
+        "Cirurgia vascular",
+        [
+          18
+        ]
+      ]
+    ]
+  },
+  {
+    "exam": "resmed-ce-regular",
+    "year": 2021,
+    "area": "Cirurgia",
+    "label": "RESMED/CE 2021 · regular, Cirurgia Geral",
+    "source": "https://www.resmedceara.ufc.br/ares/wp-content/uploads/2020/11/PROVA-ACESSO-DIRETO.pdf#page=2",
+    "scope": "Bloco integral de Cirurgia: 20 de 100 questões do caderno regular, nas posições 1–20. Edição histórica comparável de acesso direto.",
+    "groups": [
+      [
+        "Cuidados perioperatórios, nutrição e complicações",
+        [
+          1,
+          2,
+          3,
+          5,
+          6,
+          7,
+          10
+        ]
+      ],
+      [
+        "Cirurgia hepatobiliar e pancreática",
+        [
+          4,
+          9,
+          20
+        ]
+      ],
+      [
+        "Abdome agudo e cirurgia colorretal",
+        [
+          8,
+          17,
+          19
+        ]
+      ],
+      [
+        "Trauma, choque e ressuscitação",
+        [
+          11,
+          12,
+          13,
+          16
+        ]
+      ],
+      [
+        "Parede abdominal e hérnias",
+        [
+          14
+        ]
+      ],
+      [
+        "Esôfago, estômago e cirurgia bariátrica",
+        [
+          15,
+          18
+        ]
+      ]
+    ]
   }
 ]
