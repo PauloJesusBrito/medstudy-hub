@@ -46,7 +46,7 @@ export default async function ResidencyPage({searchParams}:{searchParams:Params}
     <section className="area-section" aria-labelledby="banco-autoral">
       <h2 id="banco-autoral">Banco autoral de Residência</h2>
       <p>Estude com casos novos sobre temas recorrentes. A correção explica o que decide a resposta e por que cada outra alternativa não se aplica.</p>
-      <p><a className="button" href="/residencia/treino">Treinar com questões inéditas</a>{' '}<a className="button secondary" href="/residencia/treino?lote=temas-recorrentes-01">Abrir a primeira série autoral</a>{' '}<a href="/residencia/desempenho">Ver meu desempenho</a></p>
+      <p><a className="button" href="/residencia/treino">Treinar com questões inéditas</a>{' '}<a className="button secondary" href="/residencia/treino?lote=temas-recorrentes-01">Abrir a primeira série autoral</a>{' '}<a className="button secondary" href="/residencia/treino?lote=temas-recorrentes-02">Abrir a segunda série autoral</a>{' '}<a href="/residencia/desempenho">Ver meu desempenho</a></p>
     </section>
     <p><a href="/residencia/instituicoes">Buscar instituições do ENARE 2026/27 por estado</a></p>
     <p className="lede">O acervo abaixo é separado do treino. Consulte os documentos oficiais por seleção ou estado; eles não contam como questões próprias do banco.</p>

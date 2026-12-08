@@ -1,0 +1,36 @@
+[
+  {
+    "id": "res-autoral-02-aps-calor-prioridade-visita",
+    "area": "Medicina Preventiva e APS",
+    "theme": "Priorização da busca ativa durante um alerta de calor",
+    "stem": "Uma equipe rural dispõe de uma visita antes do pico previsto de calor. Os quatro moradores cadastrados estão sem sintomas e receberam orientação geral. Qual deve receber a primeira visita, considerando intensidade de exposição, sensibilidade ao calor e capacidade imediata de se proteger?",
+    "options": [
+      "Pessoa de 79 anos, independente, em casa refrigerada e com filha presente durante todo o dia.",
+      "Trabalhador de 45 anos com hipertensão controlada, liberado do turno ao ar livre e em abrigo climatizado.",
+      "Pessoa de 71 anos com insuficiência cardíaca, limitação de mobilidade e sem cuidador ou acesso a local fresco durante o dia.",
+      "Idosa de 82 anos com diabetes, autônoma e já acompanhada em centro de convivência refrigerado."
+    ],
+    "answer": 2,
+    "explanations": [
+      "A idade eleva a sensibilidade, mas a pessoa tem refrigeração, autonomia e apoio presencial. No recorte de urgência proposto, esses recursos reduzem a necessidade de usar a única visita imediatamente disponível.",
+      "A exposição ocupacional merece atenção, porém o turno de maior risco já foi suspenso e a pessoa tem local refrigerado. Isso reduz a exposição imediata em comparação com alguém que não consegue sair de um ambiente quente.",
+      "Além da doença crônica, a limitação de mobilidade e a falta de ajuda dificultam alcançar um local fresco antes do pico. A visita pode verificar o ambiente e articular apoio ou resfriamento quando a proteção autônoma não está disponível.",
+      "Idade e diabetes são fatores de vulnerabilidade, mas o centro de convivência já oferece ambiente fresco e acompanhamento. A idade isolada não supera a combinação de exposição e barreiras à proteção descrita no outro perfil."
+    ],
+    "evidence": {
+      "title": "OMS Europa · Heat–health action plans: guidance, segunda edição",
+      "url": "https://www.who.int/docs/librariesprovider2/default-document-library/who-hhap-guidance-exec-summary-eng-2026.pdf?download=true#page=14",
+      "year": 2026,
+      "section": "Elemento 3: exposição, sensibilidade e capacidade de resposta"
+    },
+    "origins": [
+      {
+        "exam": "enare",
+        "year": 2026,
+        "question": 6,
+        "url": "https://download.inep.gov.br/enamed/provas_e_gabaritos/2026_caderno_1.pdf"
+      }
+    ],
+    "reviewedOn": "2026-12-08"
+  }
+]
