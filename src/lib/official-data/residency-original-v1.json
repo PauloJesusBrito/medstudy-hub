@@ -2947,5 +2947,38 @@
         "url": "https://unitins.br/Concursos/download/arquivos/%5B639061603595942394%5Dcadernodeprovasresidenciamedica.pdf"
       }
     ]
+  },
+  {
+    "id": "res-enare-fgv-2024-hirschsprung-amostra-distal",
+    "area": "Pediatria",
+    "theme": "Qualidade da amostra para investigar doença de Hirschsprung",
+    "stem": "Na reunião anatomoclínica, uma biópsia por sucção feita na linha denteada foi descrita como superficial, sem submucosa. Não foram identificadas células ganglionares. Antes de usar esse achado para concluir que existe aganglionose, qual é o passo mais apropriado?",
+    "options": [
+      "Confirmar aganglionose com esse laudo, pois a ausência de células ganglionares basta.",
+      "Repetir a coleta da parede posterior ou lateral, pelo menos 2 cm acima da linha denteada, assegurando submucosa representativa.",
+      "Acrescentar outra amostra superficial exatamente no mesmo local, sem alterar a profundidade.",
+      "Descartar a doença, pois o exame não encontrou submucosa."
+    ],
+    "answer": 1,
+    "explanations": [
+      "Uma amostra superficial e excessivamente distal não sustenta a conclusão. O reto distal inclui uma zona fisiologicamente pobre em células ganglionares.",
+      "A recomendação diagnóstica da ERNICA orienta coleta retal posterior ou lateral em nível apropriado, com submucosa suficiente para avaliação.",
+      "Uma segunda amostra igualmente superficial e distal não corrige os problemas que tornam a primeira não representativa.",
+      "A ausência de submucosa descreve uma limitação da amostra, não um resultado negativo para a doença."
+    ],
+    "evidence": {
+      "title": "ERNICA · Diretriz de Hirschsprung retossigmoide, atualização publicada em 2026",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13342790/",
+      "year": 2026,
+      "section": "Diagnóstico · recomendações para biópsia retal"
+    },
+    "origins": [
+      {
+        "exam": "enare",
+        "year": 2024,
+        "question": 56,
+        "url": "https://mapa-vagas-enare-ebserh.conhecimento.fgv.br/provas-gabaritos/medica/acesso-direto/ACESSO%20DIRETO%20%28ADACEDIRT02%29%20-%20Tipo%202.pdf"
+      }
+    ]
   }
 ]

@@ -3,7 +3,7 @@ import unicampOpen from '@/lib/official-data/unicamp-2022-2027-respostas-abertas
 import { compareFmuspSurgery, compareUnicampShortOpening, compareHcpaOpening, compareHmtjSurgery, compareAmpSurgery, compareSesGoOpening, compareSusSpClinical, compareSusPeClinical, compareUepaOpening, residencySamples, historicalNotes } from '@/lib/residency-analysis';
 import { residencyArchive, archiveLabels } from '@/lib/residency-archive';
 import { normalize } from '@/lib/areas';
-import { exams, examsFor, regions } from '@/lib/residency';
+import { exams, examsFor, regions, specialties } from '@/lib/residency';
 import { publicResidencyTraining } from '@/lib/residency-training-content';
 
 export const metadata = { title: 'Residência Médica' };
@@ -155,6 +155,12 @@ export default async function ResidencyPage({searchParams}:{searchParams:Params}
         <h3>Temas de Clínica Médica no SUS Pernambuco</h3>
         <p>{suspeComparison.total} questões classificadas: os 20 itens do bloco de Clínica Médica de cada edição, de 2022 a 2026. Inclui temas de questões anuladas que apareceram. Não representa as outras quatro áreas.</p>
         <ul className="area-grid">{suspeComparison.topics.map(([name,count])=><li key={name} className="area-card"><strong>{name}: {count}/{suspeComparison.total}</strong><progress aria-label={name} value={count} max={suspeComparison.total}/></li>)}</ul>
+      </section>}
+      {selected.id==='enare' && (!year||year==='2024') && <section className="area-section">
+        <h3>Enare 2024/25 (FGV): caderno completo analisado</h3>
+        <p>100 questões classificadas nas cinco áreas do caderno Tipo 2 de acesso direto. Cada área teve 20 itens. As outras versões da mesma prova não foram somadas e o Enamed aparece à parte. As anuladas entram na contagem de temas, mas não na nota de estudo.</p>
+        <ul className="area-grid">{specialties.map(area=><li className="area-card" key={area}><strong>{area}: 20/100</strong><progress value={20} max={100} aria-label={'Enare FGV — '+area}/></li>)}</ul>
+        <a href="/residencia/oficial?banca=enare&prova=enare-2024-tipo-2">Abrir a folha oficial do Tipo 2 (FGV)</a>
       </section>}
       {selected.id==='unitins' && <section className="area-section">
         <h3>Unitins 2026: análise do caderno completo</h3>

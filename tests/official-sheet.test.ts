@@ -136,6 +136,14 @@ test('SES-DF separa seleção regular e vagas remanescentes de 2024',()=>{
  expect(publicOfficialSheets('fundhacre')).toHaveLength(0);
 });
 
+test('Enare FGV Tipo 2 classifica as cem posições sem somar Enamed ou outras versões',()=>{
+ const fgv=residencySamples.filter(s=>s.exam==='enare' && s.year===2024);
+ expect(fgv.map(block=>block.groups.flatMap(([,xs])=>xs).length)).toEqual([20,20,20,20,20]);
+ expect(fgv.flatMap(block=>block.groups.flatMap(([,xs])=>xs)).sort((a,b)=>a-b)).toEqual(Array.from({length:100},(_,i)=>i+1));
+ expect(publicOfficialSheets('enare').filter(p=>p.id.startsWith('enare-')).map(p=>p.id)).toEqual(['enare-2024-tipo-2']);
+ expect(findOfficialSheet('enare-2024-tipo-2')?.answers.flatMap((x,i)=>x===null?[i+1]:[])).toEqual([17,53,55,87]);
+});
+
 test('Enamed distingue anulação de exclusão do cálculo, respeita ano e caderno',()=>{
  const enamed=publicOfficialSheets('enare').filter(p=>p.id.startsWith('enamed-'));
  expect(enamed.map(e=>[e.edition,e.questions,e.minutes,e.alternatives])).toEqual([['2026',100,300,4],['2025',100,300,4]]);

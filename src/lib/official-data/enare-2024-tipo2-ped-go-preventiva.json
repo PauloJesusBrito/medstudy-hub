@@ -1,0 +1,194 @@
+[
+  {
+    "exam": "enare",
+    "year": 2024,
+    "label": "Enare 2024/25 · FGV Tipo 2 · Pediatria · questões 41–60",
+    "scope": "Os 20 itens deste bloco no caderno de acesso direto. O recorte descreve esta edição e não é comparado com o Enamed. Questões anuladas permanecem no mapa de temas, mas não na nota do estudo.",
+    "source": "https://mapa-vagas-enare-ebserh.conhecimento.fgv.br/provas-gabaritos/medica/acesso-direto/ACESSO%20DIRETO%20%28ADACEDIRT02%29%20-%20Tipo%202.pdf",
+    "groups": [
+      [
+        "Infectologia pediátrica e parasitoses",
+        [
+          41,
+          52,
+          55,
+          57,
+          58
+        ]
+      ],
+      [
+        "Gastroenterologia e hidratação",
+        [
+          43,
+          45,
+          56
+        ]
+      ],
+      [
+        "Imunização de crianças e adolescentes",
+        [
+          46,
+          48,
+          53
+        ]
+      ],
+      [
+        "Desenvolvimento, puberdade e puericultura",
+        [
+          50,
+          51,
+          54
+        ]
+      ],
+      [
+        "Hematologia, oncologia e nefrologia",
+        [
+          42,
+          47
+        ]
+      ],
+      [
+        "Cardiologia, ortopedia e avaliação clínica",
+        [
+          44,
+          49
+        ]
+      ],
+      [
+        "Icterícia do recém-nascido",
+        [
+          59
+        ]
+      ],
+      [
+        "Proteção de crianças e adolescentes",
+        [
+          60
+        ]
+      ]
+    ]
+  },
+  {
+    "exam": "enare",
+    "year": 2024,
+    "label": "Enare 2024/25 · FGV Tipo 2 · Obstetrícia e Ginecologia · questões 61–80",
+    "scope": "Os 20 itens deste bloco no caderno de acesso direto. O recorte descreve esta edição e não é comparado com o Enamed. Questões anuladas permanecem no mapa de temas, mas não na nota do estudo.",
+    "source": "https://mapa-vagas-enare-ebserh.conhecimento.fgv.br/provas-gabaritos/medica/acesso-direto/ACESSO%20DIRETO%20%28ADACEDIRT02%29%20-%20Tipo%202.pdf",
+    "groups": [
+      [
+        "Condições ginecológicas benignas e urgências anexiais",
+        [
+          62,
+          70,
+          72
+        ]
+      ],
+      [
+        "Infecção genital e atenção após violência sexual",
+        [
+          64,
+          67,
+          69
+        ]
+      ],
+      [
+        "Ginecologia pediátrica e puberdade",
+        [
+          61,
+          63
+        ]
+      ],
+      [
+        "Rastreamento e investigação de câncer ginecológico",
+        [
+          68,
+          71
+        ]
+      ],
+      [
+        "Câncer de mama e sintomas do climatério",
+        [
+          74,
+          80
+        ]
+      ],
+      [
+        "Avaliação materno-fetal e gestação de risco",
+        [
+          73,
+          75,
+          77,
+          79
+        ]
+      ],
+      [
+        "Avaliação e sangramento no início da gestação",
+        [
+          65,
+          76
+        ]
+      ],
+      [
+        "Complicações obstétricas e puerperais",
+        [
+          66,
+          78
+        ]
+      ]
+    ]
+  },
+  {
+    "exam": "enare",
+    "year": 2024,
+    "label": "Enare 2024/25 · FGV Tipo 2 · Medicina Preventiva e Social / Medicina de Família e Comunidade · questões 81–100",
+    "scope": "Os 20 itens deste bloco no caderno de acesso direto. O recorte descreve esta edição e não é comparado com o Enamed. Questões anuladas permanecem no mapa de temas, mas não na nota do estudo.",
+    "source": "https://mapa-vagas-enare-ebserh.conhecimento.fgv.br/provas-gabaritos/medica/acesso-direto/ACESSO%20DIRETO%20%28ADACEDIRT02%29%20-%20Tipo%202.pdf",
+    "groups": [
+      [
+        "Vigilância, imunização e agravos infecciosos",
+        [
+          82,
+          83,
+          86,
+          89,
+          93,
+          97
+        ]
+      ],
+      [
+        "Condições crônicas e prevenção na APS",
+        [
+          84,
+          88,
+          90,
+          91,
+          96,
+          99
+        ]
+      ],
+      [
+        "Abordagem familiar e cuidado domiciliar",
+        [
+          85,
+          92,
+          94,
+          95
+        ]
+      ],
+      [
+        "Atributos da APS e registro clínico",
+        [
+          87,
+          100
+        ]
+      ],
+      [
+        "Raciocínio clínico e saúde mental na APS",
+        [
+          81,
+          98
+        ]
+      ]
+    ]
+  }
+]
