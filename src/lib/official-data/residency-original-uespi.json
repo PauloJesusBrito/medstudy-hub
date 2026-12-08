@@ -1,0 +1,68 @@
+[
+  {
+    "id": "res-uespi-2024-estenose-aortica-quantificacao",
+    "area": "Clínica Médica",
+    "theme": "Avaliação da estenose aórtica",
+    "stem": "Uma pessoa com estenose aórtica descrita anos atrás voltou ao ambulatório com queda da tolerância aos esforços. A equipe precisa medir a velocidade máxima do jato, o gradiente médio e a função ventricular para reclassificar a gravidade. Qual exame deve ser solicitado primeiro?",
+    "options": [
+      "Eletrocardiograma em repouso.",
+      "Ecocardiograma transtorácico com Doppler.",
+      "Radiografia de tórax.",
+      "Holter de 24 horas."
+    ],
+    "answer": 1,
+    "explanations": [
+      "Avalia ritmo e sinais indiretos de sobrecarga, mas não mede a hemodinâmica valvar.",
+      "O Doppler transtorácico mede velocidade e gradiente e o exame também avalia a função ventricular.",
+      "Pode mostrar consequências indiretas, mas não mede velocidade ou gradiente.",
+      "Investiga distúrbios intermitentes do ritmo e não quantifica a lesão valvar."
+    ],
+    "evidence": {
+      "title": "ACC/AHA · Guideline for the Management of Patients With Valvular Heart Disease",
+      "url": "https://doi.org/10.1161/CIR.0000000000000923",
+      "year": 2020,
+      "section": "Aortic stenosis · Diagnosis and follow-up"
+    },
+    "origins": [
+      {
+        "exam": "uespi",
+        "year": 2024,
+        "question": 1,
+        "url": "https://nucepe.uespi.br/consultas/downloads/2023_residencia21/Prova_Tipo_01.pdf#page=3"
+      }
+    ]
+  },
+  {
+    "id": "res-uespi-2026-acalasia-confirmacao-manometria",
+    "area": "Cirurgia",
+    "theme": "Confirmação da acalasia",
+    "stem": "Uma paciente com disfagia progressiva para sólidos e líquidos tem endoscopia sem estenose ou massa. O esofagograma levantou suspeita de acalasia. Qual exame confirma o distúrbio motor e permite classificá-lo em subtipos?",
+    "options": [
+      "Manometria esofágica de alta resolução.",
+      "Monitorização do pH esofágico por 24 horas.",
+      "Tomografia de tórax sem contraste.",
+      "Cintilografia de esvaziamento gástrico."
+    ],
+    "answer": 0,
+    "explanations": [
+      "É o padrão de referência para confirmar o padrão motor e diferenciar os subtipos por pressurização e contração.",
+      "Quantifica exposição ao ácido, mas não estabelece o padrão manométrico de acalasia.",
+      "Pode ajudar a investigar causas anatômicas selecionadas, mas não mede relaxamento ou peristalse.",
+      "Avalia o esvaziamento gástrico, não a motilidade esofágica."
+    ],
+    "evidence": {
+      "title": "American College of Gastroenterology · Diagnosis and Management of Achalasia",
+      "url": "https://doi.org/10.14309/AJG.0000000000000731",
+      "year": 2020,
+      "section": "Diagnostic testing · High-resolution manometry"
+    },
+    "origins": [
+      {
+        "exam": "uespi",
+        "year": 2026,
+        "question": 3,
+        "url": "https://nucepe.uespi.br/wp-content/uploads/2026/01/Prova-Tipo-01_residencias_edital__39_2025.pdf#page=3"
+      }
+    ]
+  }
+]

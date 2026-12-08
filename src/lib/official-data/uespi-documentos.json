@@ -1,0 +1,58 @@
+[
+  {
+    "exam": "uespi",
+    "year": 2022,
+    "edition": "Ingresso 2022 · regular",
+    "kind": "edital",
+    "link": "https://nucepe.uespi.br/consultas/residencias_uespi2022.php",
+    "notes": "Portal oficial do NUCEPE com edital, retificações e cadernos por tipo. A folha corresponde somente ao Tipo 01."
+  },
+  {
+    "exam": "uespi",
+    "year": 2023,
+    "edition": "Ingresso 2023 · regular",
+    "kind": "edital",
+    "link": "https://nucepe.uespi.br/consultas/residencias_uespi2022_2.php",
+    "notes": "Portal oficial do NUCEPE com edital, retificações e cadernos por tipo. A folha corresponde somente ao Tipo 01."
+  },
+  {
+    "exam": "uespi",
+    "year": 2024,
+    "edition": "Ingresso 2024 · regular",
+    "kind": "edital",
+    "link": "https://nucepe.uespi.br/consultas/residencias_uespi2024.php",
+    "notes": "Portal oficial do NUCEPE com edital, retificações e cadernos por tipo. A folha corresponde somente ao Tipo 01."
+  },
+  {
+    "exam": "uespi",
+    "year": 2025,
+    "edition": "Ingresso 2025 · regular",
+    "kind": "edital",
+    "link": "https://nucepe.uespi.br/consultas/residencia_uespi2024_edital29.php",
+    "notes": "Portal oficial do NUCEPE com edital, retificações e cadernos por tipo. A folha corresponde somente ao Tipo 01."
+  },
+  {
+    "exam": "uespi",
+    "year": 2026,
+    "edition": "Ingresso 2026 · regular",
+    "kind": "edital",
+    "link": "https://nucepe.uespi.br/2025_sel_residencias_uespi_edital39/",
+    "notes": "Portal oficial do NUCEPE com edital, retificações e cadernos por tipo. A folha corresponde somente ao Tipo 01."
+  },
+  {
+    "exam": "uespi-supl",
+    "year": 2026,
+    "edition": "Ingresso 2026 · suplementar",
+    "kind": "edital",
+    "link": "https://nucepe.uespi.br/2026_sel_residencias_uespi_edital_sup/",
+    "notes": "Portal oficial do NUCEPE com edital, retificações e cadernos por tipo. A folha corresponde somente ao Tipo 01."
+  },
+  {
+    "exam": "uespi",
+    "year": 2027,
+    "edition": "Ingresso 2027",
+    "kind": "edital",
+    "link": "https://nucepe.uespi.br/2026_sel_residencias_uespi_edital_hgv_hilp-2/",
+    "notes": "Edital 31/2026. A prova ainda não está publicada; acompanhe o cronograma e retificações."
+  }
+]

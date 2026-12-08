@@ -1,0 +1,172 @@
+[
+  {
+    "exam": "uespi",
+    "year": 2022,
+    "label": "UESPI 2022 · abertura de Cirurgia",
+    "scope": "Questões 1 a 5 de 100, na abertura de Cirurgia. Não representa o bloco completo nem permite inferir a frequência na prova toda. As anuladas não entram no percentual de treino.",
+    "source": "https://nucepe.uespi.br/consultas/downloads/residencia2021_001/Prova_Tipo_1.pdf#page=3",
+    "area": "Cirurgia",
+    "groups": [
+      [
+        "Trauma e queimaduras",
+        [
+          1,
+          2,
+          3
+        ]
+      ],
+      [
+        "Oncologia cirúrgica",
+        [
+          4
+        ]
+      ],
+      [
+        "Trombose e hemostasia",
+        [
+          5
+        ]
+      ]
+    ]
+  },
+  {
+    "exam": "uespi",
+    "year": 2023,
+    "label": "UESPI 2023 · abertura de Cirurgia",
+    "scope": "Questões 1 a 5 de 100, na abertura de Cirurgia. Não representa o bloco completo nem permite inferir a frequência na prova toda. As anuladas não entram no percentual de treino.",
+    "source": "https://nucepe.uespi.br/consultas/downloads/residencia2022_016/Prova_Tipo_1.pdf#page=3",
+    "area": "Cirurgia",
+    "groups": [
+      [
+        "Técnica e cuidados perioperatórios",
+        [
+          1,
+          2,
+          3,
+          4
+        ]
+      ],
+      [
+        "Infecções e profilaxia",
+        [
+          5
+        ]
+      ]
+    ]
+  },
+  {
+    "exam": "uespi",
+    "year": 2024,
+    "label": "UESPI 2024 · abertura de Clínica Médica",
+    "scope": "Questões 1 a 5 de 100, na abertura de Clínica Médica. Não representa o bloco completo nem permite inferir a frequência na prova toda. As anuladas não entram no percentual de treino.",
+    "source": "https://nucepe.uespi.br/consultas/downloads/2023_residencia21/Prova_Tipo_01.pdf#page=3",
+    "area": "Clínica Médica",
+    "groups": [
+      [
+        "Cardiologia",
+        [
+          1,
+          2,
+          3
+        ]
+      ],
+      [
+        "Geriatria",
+        [
+          4,
+          5
+        ]
+      ]
+    ]
+  },
+  {
+    "exam": "uespi",
+    "year": 2025,
+    "label": "UESPI 2025 · abertura de Cirurgia",
+    "scope": "Questões 1 a 5 de 100, na abertura de Cirurgia. Não representa o bloco completo nem permite inferir a frequência na prova toda. As anuladas não entram no percentual de treino.",
+    "source": "https://nucepe.uespi.br/consultas/downloads/residencia_uespi2024_edital29/Prova29/Prova_Tipo_01_Residencia_Medica_Cirurgia_Geral_Clinica_Medica_Ginecologia_e_Obstetricia.pdf#page=3",
+    "area": "Cirurgia",
+    "groups": [
+      [
+        "Técnica e cuidados perioperatórios",
+        [
+          1
+        ]
+      ],
+      [
+        "Trauma e queimaduras",
+        [
+          2,
+          3,
+          4,
+          5
+        ]
+      ]
+    ]
+  },
+  {
+    "exam": "uespi",
+    "year": 2026,
+    "label": "UESPI 2026 · abertura de Cirurgia",
+    "scope": "Questões 1 a 5 de 100, na abertura de Cirurgia. Não representa o bloco completo nem permite inferir a frequência na prova toda. As anuladas não entram no percentual de treino.",
+    "source": "https://nucepe.uespi.br/wp-content/uploads/2026/01/Prova-Tipo-01_residencias_edital__39_2025.pdf#page=3",
+    "area": "Cirurgia",
+    "groups": [
+      [
+        "Técnica e cuidados perioperatórios",
+        [
+          1
+        ]
+      ],
+      [
+        "Cirurgia digestiva",
+        [
+          2,
+          3,
+          4,
+          5
+        ]
+      ]
+    ]
+  },
+  {
+    "exam": "uespi-supl",
+    "year": 2026,
+    "label": "UESPI 2026 · suplementar · abertura de Cirurgia",
+    "scope": "Questões 1 a 5 de 100, na abertura de Cirurgia. Não representa o bloco completo nem permite inferir a frequência na prova toda. As anuladas não entram no percentual de treino.",
+    "source": "https://nucepe.uespi.br/wp-content/uploads/2026/03/Prova-Tipo_01__residencias_medicas_edital_05_2026.pdf#page=3",
+    "area": "Cirurgia",
+    "groups": [
+      [
+        "Oncologia cirúrgica",
+        [
+          1
+        ]
+      ],
+      [
+        "Infecções e profilaxia",
+        [
+          2
+        ]
+      ],
+      [
+        "Técnica e cuidados perioperatórios",
+        [
+          3
+        ]
+      ],
+      [
+        "Anatomia cirúrgica",
+        [
+          4
+        ]
+      ],
+      [
+        "Cirurgia digestiva",
+        [
+          5
+        ]
+      ]
+    ]
+  }
+]

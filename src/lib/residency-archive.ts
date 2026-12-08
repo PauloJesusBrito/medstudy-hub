@@ -2,6 +2,7 @@ import { publicOfficialSheets } from './official-sheets-data';
 import { amrigsAnnex, susSp2024Annex, sesGo2022Annex } from './residency-participants';
 import hcfmrpArchive from './official-data/hcfmrp-2022-2027-documentos.json';
 import unicampOpen from './official-data/unicamp-2022-2027-respostas-abertas.json';
+import uespiArchive from './official-data/uespi-documentos.json';
 import sesPbArchive from './official-data/ses-pb-documentos.json';
 import abaemArchive from './official-data/abaem-ba-documentos.json';
 type ArchiveRow = {exam:string;year:number;edition:string;notes:string;link:string;kind:'prova'|'edital'|'gabarito'|'acervo'|'anexo'|'retificacao'};
@@ -36,13 +37,14 @@ export const residencyArchive: readonly ArchiveRow[] = [
   ...(hcfmrpArchive as ArchiveRow[]),
   ...(abaemArchive as ArchiveRow[]),
   ...(sesPbArchive as ArchiveRow[]),
+  ...(uespiArchive as ArchiveRow[]),
   ...unicampOpen.flatMap((session):ArchiveRow[]=>[
    {exam:'unicamp',year:session.year,edition:session.year+' · '+session.turn,kind:'prova',link:session.paper,notes:session.format+' · '+session.questions+' questões · 4h no edital/caderno.'},
    {exam:'unicamp',year:session.year,edition:session.year+' · '+session.turn,kind:'gabarito',link:session.key,notes:'Respostas esperadas (autocorreção). '+session.note},
   ]),
   ...publicOfficialSheets().flatMap((sheet):ArchiveRow[] => [
-    {exam:sheet.exam,year:Number(sheet.edition),edition:sheet.exam==='resmed-ce'?'2024.2 · suplementar':sheet.exam==='hmtj'?sheet.title:sheet.exam==='abaem'?'2026.1 · regular':sheet.exam==='abaem-supl'?'2026.2 · suplementar':sheet.edition,kind:'prova',link:sheet.paper,notes:sheet.paperFile ? 'ZIP da banca. Abra o arquivo '+sheet.paperFile : sheet.exam==='fmusp'?sheet.title:'Caderno de acesso direto.'},
-    {exam:sheet.exam,year:Number(sheet.edition),edition:sheet.exam==='resmed-ce'?'2024.2 · suplementar':sheet.exam==='hmtj'?sheet.title:sheet.exam==='abaem'?'2026.1 · regular':sheet.exam==='abaem-supl'?'2026.2 · suplementar':sheet.edition,kind:'gabarito',link:sheet.answerSource,notes:(sheet.exam==='sus-sp'||sheet.exam==='psu-go'||sheet.exam==='ses-df'||sheet.exam==='hcfmrp'||sheet.exam==='ses-pb')?sheet.answerSourceLabel:sheet.exam==='fmusp'?sheet.title:'Gabarito definitivo de acesso direto.'},
+    {exam:sheet.exam,year:Number(sheet.edition),edition:sheet.exam==='resmed-ce'?'2024.2 · suplementar':sheet.exam==='hmtj'?sheet.title:sheet.exam==='abaem'?'2026.1 · regular':sheet.exam==='abaem-supl'?'2026.2 · suplementar':sheet.exam==='uespi-supl'?'2026 · suplementar':sheet.edition,kind:'prova',link:sheet.paper,notes:sheet.paperFile ? 'ZIP da banca. Abra o arquivo '+sheet.paperFile : sheet.exam==='fmusp'?sheet.title:'Caderno de acesso direto.'},
+    {exam:sheet.exam,year:Number(sheet.edition),edition:sheet.exam==='resmed-ce'?'2024.2 · suplementar':sheet.exam==='hmtj'?sheet.title:sheet.exam==='abaem'?'2026.1 · regular':sheet.exam==='abaem-supl'?'2026.2 · suplementar':sheet.exam==='uespi-supl'?'2026 · suplementar':sheet.edition,kind:'gabarito',link:sheet.answerSource,notes:(sheet.exam==='sus-sp'||sheet.exam==='psu-go'||sheet.exam==='ses-df'||sheet.exam==='hcfmrp'||sheet.exam==='ses-pb')?sheet.answerSourceLabel:sheet.exam==='fmusp'?sheet.title:'Gabarito definitivo de acesso direto.'},
   ]),
   {exam:'uepa-supl',year:2026,edition:'Suplementar 2026',kind:'prova',link:'https://prosel.uepa.br/wp-content/uploads/PSS_RM_2026_Boletim_Grupo-B-Cirurgia-Geral-2026-.pdf',notes:'Grupo B, pré-requisito em Cirurgia Geral ou área cirúrgica básica. Este documento não pertence ao Grupo A de acesso direto.'},
   {exam:'uepa-supl',year:2026,edition:'Suplementar 2026',kind:'gabarito',link:'https://prosel.uepa.br/wp-content/uploads/Grupo-B_GABDEF_Cirurgia-Geral_-PSSRM_UEPA_2026.pdf',notes:'Grupo B, pré-requisito em Cirurgia Geral ou área cirúrgica básica. Este documento não pertence ao Grupo A de acesso direto.'},
