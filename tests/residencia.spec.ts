@@ -280,8 +280,8 @@ test('FMUSP mostra cinco recortes comparáveis sem corrigir com chave preliminar
  await page.goto('/residencia?uf=SP&selecao=fmusp&ano=2026');
  await expect(title).toHaveCount(0);
  await expect(page.getByRole('heading',{name:'Temas observados: FMUSP ingresso 2027 · AD1 · questões 1–20'})).toBeVisible();
- await page.getByText('Editais, provas e gabaritos oficiais', {exact:false}).click();
  await expect(page.getByText('Chave pré-recursos, apenas para consulta',{exact:false})).toBeVisible();
  await page.getByRole('link',{name:'Abrir cadernos e corrigir minhas respostas'}).click();
+ await expect(page).toHaveURL(/\/residencia\/oficial\?banca=fmusp$/);
  await expect(page.getByRole('link',{name:/ingresso 2027/i})).toHaveCount(0);
 });
