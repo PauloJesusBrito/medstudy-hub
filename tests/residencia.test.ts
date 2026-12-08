@@ -4,7 +4,7 @@ import {residencyArchive} from '../src/lib/residency-archive';
 import {practiceQuestions} from '../src/lib/content';
 describe('Residência Médica',()=>{
   it('filtra estado e banca sem confundir processo regional e nacional',()=>{
-    expect(examsFor('TO','','').map(e=>e.id)).toEqual(['palmas','unitins']);
+    expect(examsFor('TO','','').map(e=>e.id)).toEqual(['palmas','unitins','prmmt']);
     expect(examsFor('','unificado','AREMG').map(e=>e.id)).toEqual(['psu-mg','psu-go']);
   });
   it('mantém as questões de Palmas equilibradas e não traz gabaritos',()=>{

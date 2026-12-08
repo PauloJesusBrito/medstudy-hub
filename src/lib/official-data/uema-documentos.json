@@ -1,0 +1,98 @@
+[
+  {
+    "exam": "uema-caxias",
+    "year": 2026,
+    "edition": "Ingresso 2026",
+    "kind": "edital",
+    "link": "https://www.uema.br/wp-content/uploads/2025/10/Edital_n.__80_2025_GR_UEMA__PDF1.pdf",
+    "notes": "Edital 80/2025-GR/UEMA. Processo próprio em Caxias, para Clínica Médica e Ginecologia e Obstetrícia."
+  },
+  {
+    "exam": "uema-caxias",
+    "year": 2026,
+    "edition": "Ingresso 2026",
+    "kind": "gabarito",
+    "link": "https://www.uema.br/wp-content/uploads/2026/01/GABARITO_DEFINITIVO-RESID_MEDICA_MED_EDITAL_80_2024-GR_UEMA.pdf",
+    "notes": "Definitivo de 30/01/2026; o conteúdo confirma Edital 80/2025 apesar de erro no nome do arquivo. Sem caderno pareado."
+  },
+  {
+    "exam": "uema-caxias",
+    "year": 2025,
+    "edition": "Ingresso 2025",
+    "kind": "edital",
+    "link": "https://www.uema.br/wp-content/uploads/2024/10/SEI_4323308_Edital_210.pdf",
+    "notes": "Edital 100/2024-GR/UEMA. Processo próprio em Caxias, para Clínica Médica e Ginecologia e Obstetrícia."
+  },
+  {
+    "exam": "uema-caxias",
+    "year": 2025,
+    "edition": "Ingresso 2025",
+    "kind": "gabarito",
+    "link": "https://www.uema.br/wp-content/uploads/2025/01/GABARITO_DEFINITIVO-RESID_MEDICA_MED_EDITAL_100_2024-GR_UEMA.pdf",
+    "notes": "Definitivo da UEMA; caderno original ainda não confirmado, sem folha de correção."
+  },
+  {
+    "exam": "uema-caxias",
+    "year": 2024,
+    "edition": "Ingresso 2024",
+    "kind": "edital",
+    "link": "https://www.uema.br/wp-content/uploads/2023/10/Edital-n.o-113-2023-GR-UEMA-RESIDENCIA-MEDICA-CAXIAS-2024-17_10_23-rr24648.pdf",
+    "notes": "Edital 113/2023-GR/UEMA. Processo próprio em Caxias, para Clínica Médica e Ginecologia e Obstetrícia."
+  },
+  {
+    "exam": "uema-caxias",
+    "year": 2024,
+    "edition": "Ingresso 2024",
+    "kind": "gabarito",
+    "link": "https://www.uema.br/wp-content/uploads/2024/02/GABARITO_DEFINITIVO-RESID_MEDICA_MED_EDITAL_113_2023-GR_UEMA.pdf",
+    "notes": "Definitivo da UEMA; caderno original ainda não confirmado, sem folha de correção."
+  },
+  {
+    "exam": "uema-caxias",
+    "year": 2023,
+    "edition": "Ingresso 2023",
+    "kind": "edital",
+    "link": "https://www.uema.br/wp-content/uploads/2022/10/Edital-n.o-31-2022-GR-UEMA-RESIDENCIA-MEDICA-CAXIAS-2023-assinado.pdf",
+    "notes": "Edital 31/2022-GR/UEMA. Processo próprio em Caxias, para Clínica Médica e Ginecologia e Obstetrícia."
+  },
+  {
+    "exam": "uema-caxias",
+    "year": 2023,
+    "edition": "Ingresso 2023",
+    "kind": "gabarito",
+    "link": "https://www.uema.br/wp-content/uploads/2023/02/GABARITO_DEFINITIVO-RESID_MEDICA_MED_EDITAL_31_2022-GR.pdf",
+    "notes": "Definitivo da UEMA; caderno original ainda não confirmado, sem folha de correção."
+  },
+  {
+    "exam": "uema-caxias",
+    "year": 2022,
+    "edition": "Ingresso 2022",
+    "kind": "edital",
+    "link": "https://www.uema.br/wp-content/uploads/2021/11/EDITAL-RESIDENCIA-MEDICA-CAXIAS-2022-REVISADO-COMISSAO-04_11_2021-Assinado-1.pdf",
+    "notes": "Edital 10/2021-GR/UEMA. Processo próprio em Caxias, para Clínica Médica e Ginecologia e Obstetrícia."
+  },
+  {
+    "exam": "uema-caxias",
+    "year": 2022,
+    "edition": "Ingresso 2022",
+    "kind": "gabarito",
+    "link": "https://www.uema.br/wp-content/uploads/2022/01/GABARITO_DEFINITIVO-RESID_MEDICA_MED_EDITAL_10_2021-GR.pdf",
+    "notes": "Definitivo da UEMA; caderno original ainda não confirmado, sem folha de correção."
+  },
+  {
+    "exam": "ses-ma-uema",
+    "year": 2023,
+    "edition": "Ingresso 2023 · São Luís",
+    "kind": "edital",
+    "link": "https://www.uema.br/wp-content/uploads/2023/01/Edital-n.o-67-2022-GR-UEMA-SES-Medica-2023-Assinado.pdf",
+    "notes": "Edital 67/2022-GR/UEMA, São Luís. Processo próprio SES-MA, distinto da seleção da UEMA em Caxias."
+  },
+  {
+    "exam": "ses-ma-uema",
+    "year": 2023,
+    "edition": "Ingresso 2023 · São Luís",
+    "kind": "gabarito",
+    "link": "https://www.uema.br/wp-content/uploads/2023/02/GABARITO_DEFINITIVO-RESID_MEDICA_MED_-SES-EDITAL_67_2022-GR7930.pdf",
+    "notes": "Definitivo do edital 67/2022. Sem caderno original pareado."
+  }
+]
