@@ -1,0 +1,351 @@
+[
+  {
+    "exam": "palmas",
+    "year": 2026,
+    "scope": "Bloco integral de Pediatria: 20 de 20, posições 21–40. A anulada 35 conta como tema, não na nota. Não generalizar para outras edições.",
+    "source": "https://esp.palmas.to.gov.br/media/public/files/2026/11/caderno-de-prova-compressed-1-62fa0fd7.pdf",
+    "label": "Palmas 2026 · Pediatria",
+    "area": "Pediatria",
+    "groups": [
+      [
+        "Urgências pediátricas",
+        [
+          21,
+          22,
+          28,
+          29,
+          31,
+          38
+        ]
+      ],
+      [
+        "Crescimento, desenvolvimento e puericultura",
+        [
+          23,
+          36
+        ]
+      ],
+      [
+        "Prevenção, imunização e segurança",
+        [
+          24,
+          30,
+          35
+        ]
+      ],
+      [
+        "Aleitamento e alimentação",
+        [
+          25
+        ]
+      ],
+      [
+        "Infecções pediátricas",
+        [
+          26,
+          27,
+          32,
+          33,
+          34,
+          37,
+          39
+        ]
+      ],
+      [
+        "Dermatologia pediátrica",
+        [
+          40
+        ]
+      ]
+    ]
+  },
+  {
+    "exam": "palmas",
+    "year": 2026,
+    "scope": "Bloco integral de Medicina de Família e Comunidade: 20 de 20, posições 41–60. A anulada 50 conta como tema, não na nota. Não generalizar para outras edições.",
+    "source": "https://esp.palmas.to.gov.br/media/public/files/2026/11/caderno-de-prova-compressed-1-62fa0fd7.pdf",
+    "label": "Palmas 2026 · Medicina de Família e Comunidade",
+    "area": "Medicina de Família e Comunidade",
+    "groups": [
+      [
+        "Epidemiologia e vigilância",
+        [
+          41,
+          44,
+          50
+        ]
+      ],
+      [
+        "Políticas públicas e equidade",
+        [
+          42,
+          45,
+          52,
+          53,
+          59
+        ]
+      ],
+      [
+        "SUS e organização da APS",
+        [
+          43,
+          46,
+          47,
+          48,
+          49
+        ]
+      ],
+      [
+        "Rastreamento e evidências",
+        [
+          51,
+          56,
+          58
+        ]
+      ],
+      [
+        "Promoção e acompanhamento na APS",
+        [
+          54,
+          55
+        ]
+      ],
+      [
+        "Abordagem centrada na pessoa",
+        [
+          57,
+          60
+        ]
+      ]
+    ]
+  },
+  {
+    "exam": "palmas",
+    "year": 2026,
+    "scope": "Bloco integral de Ginecologia e Obstetrícia: 20 de 20, posições 61–80. Descreve este caderno, não outras edições. As anuladas 61 e 63 não entram na nota de treino.",
+    "source": "https://esp.palmas.to.gov.br/media/public/files/2026/11/caderno-de-prova-compressed-1-62fa0fd7.pdf",
+    "label": "Palmas 2026 · Ginecologia e Obstetrícia",
+    "area": "Ginecologia e Obstetrícia",
+    "groups": [
+      [
+        "Infecções no pré-natal",
+        [
+          61,
+          62,
+          64
+        ]
+      ],
+      [
+        "Urgências obstétricas",
+        [
+          63,
+          66,
+          67,
+          68,
+          69
+        ]
+      ],
+      [
+        "Assistência obstétrica e puerpério",
+        [
+          65,
+          70,
+          71
+        ]
+      ],
+      [
+        "Prevenção e patologia cervical",
+        [
+          72,
+          73,
+          80
+        ]
+      ],
+      [
+        "Ginecologia e endocrinologia",
+        [
+          74,
+          75,
+          76,
+          77,
+          78,
+          79
+        ]
+      ]
+    ]
+  },
+  {
+    "exam": "palmas",
+    "year": 2026,
+    "scope": "Bloco integral de Cirurgia: 20 de 20, posições 81–100. Descreve este caderno, não outras edições.",
+    "source": "https://esp.palmas.to.gov.br/media/public/files/2026/11/caderno-de-prova-compressed-1-62fa0fd7.pdf",
+    "label": "Palmas 2026 · Cirurgia",
+    "area": "Cirurgia",
+    "groups": [
+      [
+        "Cirurgia hepatobiliar",
+        [
+          81,
+          83,
+          84,
+          94
+        ]
+      ],
+      [
+        "Trauma e queimaduras",
+        [
+          82,
+          88,
+          89,
+          90,
+          91,
+          92
+        ]
+      ],
+      [
+        "Cirurgia digestiva e abdome agudo",
+        [
+          85,
+          93,
+          97
+        ]
+      ],
+      [
+        "Urologia",
+        [
+          86,
+          87
+        ]
+      ],
+      [
+        "Coloproctologia",
+        [
+          95,
+          96
+        ]
+      ],
+      [
+        "Cuidados perioperatórios e cirurgia ambulatorial",
+        [
+          98,
+          99,
+          100
+        ]
+      ]
+    ]
+  },
+  {
+    "exam": "palmas",
+    "year": 2023,
+    "scope": "Questões 1 a 12, recorte pediátrico da abertura. Não representa o caderno completo de 60 itens.",
+    "source": "https://esp.palmas.to.gov.br/media/public/files/2026/11/caderno-de-prova-2023-186074bd.pdf",
+    "label": "Palmas 2023 · Pediatria",
+    "area": "Pediatria",
+    "groups": [
+      [
+        "Crescimento, desenvolvimento e puericultura",
+        [
+          1,
+          7
+        ]
+      ],
+      [
+        "Aleitamento e alimentação",
+        [
+          2
+        ]
+      ],
+      [
+        "Urologia pediátrica",
+        [
+          3
+        ]
+      ],
+      [
+        "Infecções pediátricas",
+        [
+          4,
+          5,
+          9,
+          11
+        ]
+      ],
+      [
+        "Urgências pediátricas",
+        [
+          6,
+          10
+        ]
+      ],
+      [
+        "Proteção da criança",
+        [
+          8
+        ]
+      ],
+      [
+        "Dermatologia pediátrica",
+        [
+          12
+        ]
+      ]
+    ]
+  },
+  {
+    "exam": "palmas",
+    "year": 2025,
+    "scope": "Questões 1 a 12, recorte pediátrico da abertura. Não representa o caderno completo de 60 itens.",
+    "source": "https://esp.palmas.to.gov.br/media/public/files/2026/11/caderno-de-prova-2025-acb7adb8.pdf",
+    "label": "Palmas 2025 · Pediatria",
+    "area": "Pediatria",
+    "groups": [
+      [
+        "Infecções pediátricas",
+        [
+          1,
+          11
+        ]
+      ],
+      [
+        "Aleitamento e alimentação",
+        [
+          2,
+          5
+        ]
+      ],
+      [
+        "Crescimento, desenvolvimento e puericultura",
+        [
+          3,
+          4
+        ]
+      ],
+      [
+        "Urologia pediátrica",
+        [
+          6
+        ]
+      ],
+      [
+        "Dermatologia pediátrica",
+        [
+          7,
+          8
+        ]
+      ],
+      [
+        "Urgências pediátricas",
+        [
+          9,
+          12
+        ]
+      ],
+      [
+        "Proteção da criança",
+        [
+          10
+        ]
+      ]
+    ]
+  }
+]

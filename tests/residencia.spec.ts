@@ -382,3 +382,21 @@ test('Piauí oferece cinco provas regulares e uma suplementar sem misturar o edi
  await expect(page.getByRole('heading',{name:/Modelo: UESPI \/ NUCEPE/})).toBeVisible();
  await expect(page.getByRole('link',{name:'Abrir cadernos e corrigir minhas respostas'})).toHaveCount(0);
 });
+
+test('Palmas tem prova completa no acervo e mantém as edições sem caderno em consulta',async({page})=>{
+ await page.goto('/residencia?uf=TO&ano=2026&selecao=palmas');
+ await expect(page.getByRole('heading',{name:'Palmas 2026: análise do caderno completo'})).toBeVisible();
+ await expect(page.getByText('Medicina de Família e Comunidade: 20/100',{exact:true})).toBeVisible();
+ await page.getByRole('link',{name:'Abrir cadernos e corrigir minhas respostas'}).click();
+ await expect(page.getByRole('link',{name:/Palmas 202[356] · Medicina de Família e Comunidade/})).toHaveCount(3);
+ await expect(page.getByRole('link',{name:/Unitins 2026 · acesso direto/})).toHaveCount(0);
+ await page.getByRole('link',{name:'Palmas 2026 · Medicina de Família e Comunidade',exact:true}).click();
+ await page.getByRole('button',{name:'Iniciar folha'}).click();
+ await page.getByLabel('Questão 1',{exact:true}).selectOption('B');
+ await page.getByRole('button',{name:'Entregar folha'}).click();
+ await page.getByRole('button',{name:'Confirmar entrega'}).click();
+ await expect(page.getByText('1 corretas · 0 erradas · 95 em branco · 4 anuladas')).toBeVisible();
+ await page.goto('/residencia?uf=TO&ano=2024&selecao=palmas');
+ await expect(page.getByRole('link',{name:'Abrir cadernos e corrigir minhas respostas'})).toHaveCount(0);
+ await expect(page.getByText('Gabarito definitivo para consulta.',{exact:false})).toHaveCount(1);
+});

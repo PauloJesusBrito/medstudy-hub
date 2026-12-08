@@ -318,3 +318,21 @@ test('Piauí separa cinco regulares, suplementar e edital 2027 ainda sem prova',
  expect(examsFor('PI','','').map(x=>x.id)).toEqual(['uespi','uespi-supl']);
  expect(residencyArchive.filter(x=>x.exam==='uespi'&&x.year===2027).map(x=>x.kind)).toEqual(['edital']);
 });
+
+test('Palmas só corrige pares confirmados e classifica as 100 posições da prova de 2026',()=>{
+ const sheets=publicOfficialSheets('palmas');
+ expect(sheets.map(s=>s.edition)).toEqual(['2023','2025','2026']);
+ for(const [i,s] of sheets.entries()){
+  expect(s).toMatchObject({questions:[60,60,100][i],minutes:[240,180,240][i],officialTime:true,alternatives:4});
+  expect(s.paper).toMatch(/^https:\/\/esp\.palmas\.to\.gov\.br\//);
+  const key=findOfficialSheet(s.id)!.answers;
+  expect(key.flatMap((a,j)=>a===null?[j+1]:[])).toEqual([[6,13,44,47,54],[7,17,32,53],[35,50,61,63]][i]);
+  expect(s).not.toHaveProperty('answers');
+ }
+ expect(sheets[0].answerSourceLabel).toContain('retificado');
+ const full=residencySamples.filter(r=>r.exam==='palmas'&&r.year===2026);
+ expect(full.map(r=>r.groups.flatMap(([,items])=>items).length)).toEqual([20,20,20,20,20]);
+ expect(full.flatMap(r=>r.groups.flatMap(([,items])=>items)).sort((a,b)=>a-b)).toEqual(Array.from({length:100},(_,i)=>i+1));
+ for(const y of [2022,2024])expect(residencyArchive.filter(r=>r.exam==='palmas'&&r.year===y).map(r=>r.kind)).toEqual(['edital','gabarito']);
+ expect(residencyArchive.filter(r=>r.exam==='palmas'&&r.year===2027).map(r=>r.kind)).toEqual(['edital','retificacao']);
+});
