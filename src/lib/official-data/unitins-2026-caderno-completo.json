@@ -1,0 +1,277 @@
+[
+  {
+    "exam": "unitins",
+    "year": 2026,
+    "label": "Unitins/SES-TO 2026 · Medicina Preventiva e Saúde Pública · questões 1–20",
+    "scope": "Classificação dos 20 itens do bloco de Medicina Preventiva e Saúde Pública. Os quatro blocos restantes aparecem separadamente abaixo.",
+    "source": "https://unitins.br/Concursos/download/arquivos/%5B639061603595942394%5Dcadernodeprovasresidenciamedica.pdf",
+    "groups": [
+      [
+        "Determinantes sociais, território e iniquidades",
+        [
+          1,
+          16,
+          17,
+          18,
+          19
+        ]
+      ],
+      [
+        "Epidemiologia, medidas e delineamentos",
+        [
+          2,
+          3,
+          4,
+          5,
+          7
+        ]
+      ],
+      [
+        "Vigilância epidemiológica, surtos e notificações",
+        [
+          9,
+          10,
+          11,
+          12
+        ]
+      ],
+      [
+        "APS, ESF e responsabilidades no SUS",
+        [
+          13,
+          14,
+          20
+        ]
+      ],
+      [
+        "Transição demográfica e epidemiológica",
+        [
+          6,
+          8
+        ]
+      ],
+      [
+        "Imunização",
+        [
+          15
+        ]
+      ]
+    ]
+  },
+  {
+    "exam": "unitins",
+    "year": 2026,
+    "label": "Unitins/SES-TO 2026 · Cirurgia Geral · questões 21–35",
+    "scope": "Classificação dos 15 itens de Cirurgia Geral em um único caderno de acesso direto. Não representa outras áreas ou outros anos.",
+    "source": "https://unitins.br/Concursos/download/arquivos/%5B639061603595942394%5Dcadernodeprovasresidenciamedica.pdf",
+    "groups": [
+      [
+        "Trauma, queimaduras e reanimação",
+        [
+          23,
+          25,
+          28,
+          29,
+          30,
+          31
+        ]
+      ],
+      [
+        "Prevenção de infecção, ferida e anestesia local",
+        [
+          24,
+          33,
+          35
+        ]
+      ],
+      [
+        "Hérnias da virilha",
+        [
+          21,
+          22
+        ]
+      ],
+      [
+        "Vias biliares e investigação oncológica digestiva",
+        [
+          26,
+          27
+        ]
+      ],
+      [
+        "Obstrução intestinal",
+        [
+          32
+        ]
+      ],
+      [
+        "Urgência urológica não traumática",
+        [
+          34
+        ]
+      ]
+    ]
+  },
+  {
+    "exam": "unitins",
+    "year": 2026,
+    "label": "Unitins/SES-TO 2026 · Clínica Médica · questões 36–50",
+    "scope": "Classificação dos 15 itens deste bloco de um caderno de acesso direto. As anulações entram no mapa de temas, mas não no percentual de estudo nas questões válidas.",
+    "source": "https://unitins.br/Concursos/download/arquivos/%5B639061603595942394%5Dcadernodeprovasresidenciamedica.pdf",
+    "groups": [
+      [
+        "Neurologia e cognição",
+        [
+          36,
+          37
+        ]
+      ],
+      [
+        "Endocrinologia e metabolismo",
+        [
+          38,
+          39,
+          40,
+          41
+        ]
+      ],
+      [
+        "Doenças respiratórias e pneumonias",
+        [
+          42,
+          43,
+          44
+        ]
+      ],
+      [
+        "Gastroenterologia e hepatologia",
+        [
+          45,
+          46,
+          47,
+          49
+        ]
+      ],
+      [
+        "Arboviroses e infectologia clínica",
+        [
+          48
+        ]
+      ],
+      [
+        "Urolitíase",
+        [
+          50
+        ]
+      ]
+    ]
+  },
+  {
+    "exam": "unitins",
+    "year": 2026,
+    "label": "Unitins/SES-TO 2026 · Pediatria · questões 51–65",
+    "scope": "Classificação dos 15 itens deste bloco de um caderno de acesso direto. As anulações entram no mapa de temas, mas não no percentual de estudo nas questões válidas.",
+    "source": "https://unitins.br/Concursos/download/arquivos/%5B639061603595942394%5Dcadernodeprovasresidenciamedica.pdf",
+    "groups": [
+      [
+        "Neonatologia, triagem e aleitamento",
+        [
+          53,
+          54,
+          55,
+          56
+        ]
+      ],
+      [
+        "Infectologia e infecções congênitas",
+        [
+          51,
+          59,
+          62
+        ]
+      ],
+      [
+        "Nefrologia e trato urinário",
+        [
+          57,
+          58
+        ]
+      ],
+      [
+        "Endocrinologia e puberdade",
+        [
+          52,
+          65
+        ]
+      ],
+      [
+        "Cardiologia e choque",
+        [
+          60,
+          61
+        ]
+      ],
+      [
+        "Desenvolvimento e crescimento",
+        [
+          63,
+          64
+        ]
+      ]
+    ]
+  },
+  {
+    "exam": "unitins",
+    "year": 2026,
+    "label": "Unitins/SES-TO 2026 · Ginecologia e Obstetrícia · questões 66–80",
+    "scope": "Classificação dos 15 itens deste bloco de um caderno de acesso direto. As anulações entram no mapa de temas, mas não no percentual de estudo nas questões válidas.",
+    "source": "https://unitins.br/Concursos/download/arquivos/%5B639061603595942394%5Dcadernodeprovasresidenciamedica.pdf",
+    "groups": [
+      [
+        "Doenças maternas e manejo pré-natal",
+        [
+          66,
+          67,
+          71
+        ]
+      ],
+      [
+        "Gemelaridade, risco obstétrico e rastreio pré-natal",
+        [
+          68,
+          70,
+          73
+        ]
+      ],
+      [
+        "Doença trofoblástica gestacional",
+        [
+          69
+        ]
+      ],
+      [
+        "Infecções ginecológicas e IST",
+        [
+          72,
+          76,
+          78
+        ]
+      ],
+      [
+        "Rastreamento de mama e colo do útero",
+        [
+          74,
+          75
+        ]
+      ],
+      [
+        "Endometriose, ciclo e climatério",
+        [
+          77,
+          79,
+          80
+        ]
+      ]
+    ]
+  }
+]

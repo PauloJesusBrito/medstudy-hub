@@ -16,7 +16,7 @@ export const exams = [
   { id:'unitins', uf:'TO', name:'Unitins / SES-TO — Augustinópolis', group:'Unitins Câmpus Augustinópolis · Hospital Regional de Augustinópolis', board:'Unitins', edition:'2026',
     type:'institucional', format:'Acesso direto: 80 questões, cinco alternativas, quatro horas.',
     source:'https://unitins.br/Concursos/download/arquivos/%5B639070325453895400%5Deditaldeaberturaatualizado.pdf', papers:'https://unitins.br/Concursos/Publico/Home/S/ac792085061268196305091824502997',
-    model:null, coverage:'Uma edição verificada, com caderno e gabarito final. Os quatro programas do edital usam a mesma prova.', seconds:180 },
+    model:null, coverage:'Os 80 itens da primeira edição foram classificados. Os quatro programas do edital usam o mesmo caderno, corrigível com o gabarito definitivo.', seconds:180 },
   { id:'fmusp', uf:'SP', name:'FMUSP / FUVEST', group:'Faculdade de Medicina da USP', board:'FUVEST', edition:'2026/27',
     type:'institucional', format:'1ª fase objetiva de múltipla escolha com 4 alternativas',
     source:'https://www.fuvest.br/residencia-medica/', papers:'https://www.fuvest.br/residencia-medica/',

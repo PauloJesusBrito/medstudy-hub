@@ -299,6 +299,9 @@ test('SES-GO 2027 vincula os hospitais à mesma seleção e mantém a chave prel
 test('Tocantins tem caderno Unitins com gabarito definitivo separado de Palmas',async({page})=>{
  await page.goto('/residencia?uf=TO&selecao=unitins&ano=2026');
  await expect(page.getByRole('heading',{name:'Modelo: Unitins / SES-TO — Augustinópolis'})).toBeVisible();
+ await expect(page.getByRole('heading',{name:'Unitins 2026: análise do caderno completo'})).toBeVisible();
+ await expect(page.getByText('Medicina Preventiva e Saúde Pública: 20/80',{exact:true})).toBeVisible();
+ await expect(page.getByText('Ginecologia e Obstetrícia: 15/80',{exact:true})).toBeVisible();
  await expect(page.getByRole('heading',{name:/Temas observados: Unitins\/SES-TO 2026 · Medicina Preventiva/})).toBeVisible();
  await page.getByRole('link',{name:'Abrir cadernos e corrigir minhas respostas'}).click();
  await expect(page).toHaveURL(/\/residencia\/oficial\?banca=unitins$/);

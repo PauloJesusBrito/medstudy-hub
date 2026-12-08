@@ -223,6 +223,8 @@ test('Unitins de Augustinópolis usa uma só prova e não é o processo de Palma
  const sheet=findOfficialSheet(sheets[0].id)!;
  expect(sheet.answers[12]).toBe('B');
  expect(sheet.answers.flatMap((a,i)=>a===null?[i+1]:[])).toEqual([73,75]);
- expect(residencySamples.find(s=>s.exam==='unitins')?.groups.flatMap(([,xs])=>xs).sort((a,b)=>a-b)).toEqual(Array.from({length:20},(_,i)=>i+1));
+ const blocks=residencySamples.filter(s=>s.exam==='unitins');
+ expect(blocks.map(b=>b.groups.flatMap(([,xs])=>xs).length)).toEqual([20,15,15,15,15]);
+ expect(blocks.flatMap(b=>b.groups.flatMap(([,xs])=>xs)).sort((a,b)=>a-b)).toEqual(Array.from({length:80},(_,i)=>i+1));
  expect(examsFor('TO','','').some(e=>e.id==='palmas')).toBe(true);
 });
