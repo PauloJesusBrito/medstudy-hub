@@ -1,0 +1,332 @@
+[
+  {
+    "exam": "abaem",
+    "year": 2026,
+    "label": "ABAEM Bahia 2026.1 · Clínica Médica",
+    "scope": "Bloco de nove questões. Classificamos 45/45 itens de múltipla escolha desta aplicação, não as respostas curtas. Um único caderno por aplicação, sem inferir tendência.",
+    "source": "https://strixeducacao.com.br/wp-content/uploads/2025/11/ABAEM_2026_ACESSO-DIRETO.pdf",
+    "groups": [
+      [
+        "Tuberculose pulmonar",
+        [
+          1,
+          2,
+          3
+        ]
+      ],
+      [
+        "Síndrome nefrótica",
+        [
+          4,
+          5,
+          6
+        ]
+      ],
+      [
+        "Doença falciforme e síndrome torácica aguda",
+        [
+          7,
+          8,
+          9
+        ]
+      ]
+    ]
+  },
+  {
+    "exam": "abaem",
+    "year": 2026,
+    "label": "ABAEM Bahia 2026.1 · Cirurgia Geral",
+    "scope": "Bloco de nove questões. Classificamos 45/45 itens de múltipla escolha desta aplicação, não as respostas curtas. Um único caderno por aplicação, sem inferir tendência.",
+    "source": "https://strixeducacao.com.br/wp-content/uploads/2025/11/ABAEM_2026_ACESSO-DIRETO.pdf",
+    "groups": [
+      [
+        "Resposta metabólica ao trauma",
+        [
+          10,
+          11,
+          12
+        ]
+      ],
+      [
+        "Avaliação perioperatória",
+        [
+          13,
+          14,
+          15
+        ]
+      ],
+      [
+        "Câncer gástrico",
+        [
+          16,
+          17,
+          18
+        ]
+      ]
+    ]
+  },
+  {
+    "exam": "abaem",
+    "year": 2026,
+    "label": "ABAEM Bahia 2026.1 · Ginecologia e Obstetrícia",
+    "scope": "Bloco de nove questões. Classificamos 45/45 itens de múltipla escolha desta aplicação, não as respostas curtas. Um único caderno por aplicação, sem inferir tendência.",
+    "source": "https://strixeducacao.com.br/wp-content/uploads/2025/11/ABAEM_2026_ACESSO-DIRETO.pdf",
+    "groups": [
+      [
+        "Sangramento uterino anormal",
+        [
+          19,
+          20,
+          21
+        ]
+      ],
+      [
+        "Síndrome antifosfolípide obstétrica",
+        [
+          22,
+          23,
+          24
+        ]
+      ],
+      [
+        "Diabetes gestacional",
+        [
+          25,
+          26,
+          27
+        ]
+      ]
+    ]
+  },
+  {
+    "exam": "abaem",
+    "year": 2026,
+    "label": "ABAEM Bahia 2026.1 · Pediatria",
+    "scope": "Bloco de nove questões. Classificamos 45/45 itens de múltipla escolha desta aplicação, não as respostas curtas. Um único caderno por aplicação, sem inferir tendência.",
+    "source": "https://strixeducacao.com.br/wp-content/uploads/2025/11/ABAEM_2026_ACESSO-DIRETO.pdf",
+    "groups": [
+      [
+        "Baixa estatura",
+        [
+          28,
+          29,
+          30
+        ]
+      ],
+      [
+        "Urticária aguda",
+        [
+          31,
+          32,
+          33
+        ]
+      ],
+      [
+        "Desnutrição infantil",
+        [
+          34,
+          35,
+          36
+        ]
+      ]
+    ]
+  },
+  {
+    "exam": "abaem",
+    "year": 2026,
+    "label": "ABAEM Bahia 2026.1 · Medicina Preventiva",
+    "scope": "Bloco de nove questões. Classificamos 45/45 itens de múltipla escolha desta aplicação, não as respostas curtas. Um único caderno por aplicação, sem inferir tendência.",
+    "source": "https://strixeducacao.com.br/wp-content/uploads/2025/11/ABAEM_2026_ACESSO-DIRETO.pdf",
+    "groups": [
+      [
+        "Saúde indígena no SUS",
+        [
+          37,
+          38,
+          39
+        ]
+      ],
+      [
+        "Cuidado da criança com síndrome de Down na APS",
+        [
+          40,
+          41,
+          42
+        ]
+      ],
+      [
+        "Saúde do trabalhador na APS",
+        [
+          43,
+          44,
+          45
+        ]
+      ]
+    ]
+  },
+  {
+    "exam": "abaem-supl",
+    "year": 2026,
+    "label": "ABAEM Bahia 2026.2 · Clínica Médica",
+    "scope": "Bloco de nove questões. Classificamos 45/45 itens de múltipla escolha desta aplicação, não as respostas curtas. Um único caderno por aplicação, sem inferir tendência.",
+    "source": "https://strixeducacao.com.br/wp-content/uploads/2026/03/ABAEM_2026-2_ACESSO-DIRETO.pdf",
+    "groups": [
+      [
+        "Endocardite infecciosa",
+        [
+          1,
+          2,
+          3
+        ]
+      ],
+      [
+        "Espondiloartrite axial",
+        [
+          4,
+          5,
+          6
+        ]
+      ],
+      [
+        "Deficiência de vitamina B12",
+        [
+          7,
+          8,
+          9
+        ]
+      ]
+    ]
+  },
+  {
+    "exam": "abaem-supl",
+    "year": 2026,
+    "label": "ABAEM Bahia 2026.2 · Cirurgia Geral",
+    "scope": "Bloco de nove questões. Classificamos 45/45 itens de múltipla escolha desta aplicação, não as respostas curtas. Um único caderno por aplicação, sem inferir tendência.",
+    "source": "https://strixeducacao.com.br/wp-content/uploads/2026/03/ABAEM_2026-2_ACESSO-DIRETO.pdf",
+    "groups": [
+      [
+        "Câncer colorretal e complicações",
+        [
+          10,
+          11,
+          12
+        ]
+      ],
+      [
+        "Cicatrização de ferida operatória",
+        [
+          13,
+          14,
+          15
+        ]
+      ],
+      [
+        "Urolitíase",
+        [
+          16,
+          17,
+          18
+        ]
+      ]
+    ]
+  },
+  {
+    "exam": "abaem-supl",
+    "year": 2026,
+    "label": "ABAEM Bahia 2026.2 · Ginecologia e Obstetrícia",
+    "scope": "Bloco de nove questões. Classificamos 45/45 itens de múltipla escolha desta aplicação, não as respostas curtas. Um único caderno por aplicação, sem inferir tendência.",
+    "source": "https://strixeducacao.com.br/wp-content/uploads/2026/03/ABAEM_2026-2_ACESSO-DIRETO.pdf",
+    "groups": [
+      [
+        "HPV e lesões do colo uterino",
+        [
+          19,
+          20,
+          21
+        ]
+      ],
+      [
+        "Câncer de mama",
+        [
+          22,
+          23,
+          24
+        ]
+      ],
+      [
+        "Mastite lactacional",
+        [
+          25,
+          26,
+          27
+        ]
+      ]
+    ]
+  },
+  {
+    "exam": "abaem-supl",
+    "year": 2026,
+    "label": "ABAEM Bahia 2026.2 · Pediatria",
+    "scope": "Bloco de nove questões. Classificamos 45/45 itens de múltipla escolha desta aplicação, não as respostas curtas. Um único caderno por aplicação, sem inferir tendência.",
+    "source": "https://strixeducacao.com.br/wp-content/uploads/2026/03/ABAEM_2026-2_ACESSO-DIRETO.pdf",
+    "groups": [
+      [
+        "Intoxicação por paracetamol",
+        [
+          28,
+          29,
+          30
+        ]
+      ],
+      [
+        "Enteroparasitose e má absorção",
+        [
+          31,
+          32,
+          33
+        ]
+      ],
+      [
+        "Epilepsia de ausência",
+        [
+          34,
+          35,
+          36
+        ]
+      ]
+    ]
+  },
+  {
+    "exam": "abaem-supl",
+    "year": 2026,
+    "label": "ABAEM Bahia 2026.2 · Medicina Preventiva",
+    "scope": "Bloco de nove questões. Classificamos 45/45 itens de múltipla escolha desta aplicação, não as respostas curtas. Um único caderno por aplicação, sem inferir tendência.",
+    "source": "https://strixeducacao.com.br/wp-content/uploads/2026/03/ABAEM_2026-2_ACESSO-DIRETO.pdf",
+    "groups": [
+      [
+        "Saúde do adolescente na APS",
+        [
+          37,
+          38,
+          39
+        ]
+      ],
+      [
+        "Cuidado da pessoa idosa na APS",
+        [
+          40,
+          41,
+          42
+        ]
+      ],
+      [
+        "Cuidados paliativos no SUS",
+        [
+          43,
+          44,
+          45
+        ]
+      ]
+    ]
+  }
+]

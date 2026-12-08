@@ -1,0 +1,106 @@
+[
+  {
+    "exam": "abaem",
+    "year": 2026,
+    "edition": "2026.1 · regular",
+    "kind": "edital",
+    "link": "https://strixeducacao.com.br/wp-content/uploads/2025/10/ABAEM_PSU_2026_Edital.pdf#page=10",
+    "notes": "Edital regular. A prova completa tem 75 questões em quatro horas; o Hub corrige só a seção de múltipla escolha."
+  },
+  {
+    "exam": "abaem",
+    "year": 2026,
+    "edition": "2026.1 · regular",
+    "kind": "acervo",
+    "link": "https://strixeducacao.com.br/evento/processo-seletivo-unificado-de-residencia-medica-bahia-2026/",
+    "notes": "Publicações oficiais da edição regular, incluindo o padrão das 30 respostas curtas."
+  },
+  {
+    "exam": "abaem",
+    "year": 2026,
+    "edition": "2026.1 · regular",
+    "kind": "anexo",
+    "link": "https://strixeducacao.com.br/wp-content/uploads/2026/03/ABAEM_20261-ANEXO_II_20260313_1701.pdf#page=2",
+    "notes": "Anexo II de acesso direto atualizado em 13/03/2026. A página 2 lista os sete programas de Cirurgia Geral."
+  },
+  {
+    "exam": "abaem-supl",
+    "year": 2026,
+    "edition": "2026.2 · suplementar",
+    "kind": "acervo",
+    "link": "https://strixeducacao.com.br/evento/abaem-processo-seletivo-unificado-de-residencia-medica-bahia-2026-2/",
+    "notes": "Edital, Anexo II de acesso direto na seção 1.2, caderno e padrão de respostas do suplementar."
+  },
+  {
+    "exam": "abaem",
+    "year": 2027,
+    "edition": "2027 · regular",
+    "kind": "acervo",
+    "link": "https://strixeducacao.com.br/evento/abaem-processo-seletivo-unificado-de-residencia-medica-bahia-2027/",
+    "notes": "Edital e anexos oficiais. A prova Tipo 1 está em consulta; gabarito definitivo ainda não verificado."
+  },
+  {
+    "exam": "abaem",
+    "year": 2027,
+    "edition": "2027 · regular",
+    "kind": "prova",
+    "link": "https://strixeducacao.com.br/wp-content/uploads/2026/12/ABAEM_2027_ACESSO-DIRETO_TIPO1.pdf",
+    "notes": "Caderno Tipo 1. Consulta, sem correção automática."
+  },
+  {
+    "exam": "abaem",
+    "year": 2027,
+    "edition": "2027 · regular",
+    "kind": "gabarito",
+    "link": "https://strixeducacao.com.br/wp-content/uploads/2026/12/ABAEM_2027_ACESSO_DIRETO_GABARITO_E_PADRAO_PRELIMINAR_PUBLICACAO.pdf",
+    "notes": "Preliminar. Não é usado para corrigir respostas."
+  },
+  {
+    "exam": "abaem",
+    "year": 2025,
+    "edition": "2025.1 · CEREM/BA regular",
+    "kind": "acervo",
+    "link": "https://strixeducacao.com.br/evento/cerem-ba-processo-seletivo-unificado-de-residencia-medica-bahia-2025-1/",
+    "notes": "Publicações oficiais. Par completo caderno e chave ainda não validado para correção."
+  },
+  {
+    "exam": "abaem",
+    "year": 2024,
+    "edition": "2024.1 · CEREM/BA regular",
+    "kind": "acervo",
+    "link": "https://strixeducacao.com.br/evento/cerem-ba-processo-seletivo-unificado-de-residencia-medica-bahia-2024-1/",
+    "notes": "Publicações oficiais. Par completo caderno e chave ainda não validado para correção."
+  },
+  {
+    "exam": "abaem",
+    "year": 2024,
+    "edition": "2024.1 · CEREM/BA regular",
+    "kind": "prova",
+    "link": "https://strixeducacao.com.br/wp-content/uploads/2023/11/CEREMBA_2024_ACESSO-DIRETO2.pdf",
+    "notes": "Caderno de acesso direto em consulta, sem correção automática."
+  },
+  {
+    "exam": "abaem",
+    "year": 2023,
+    "edition": "2023.1 · CEREM/BA regular",
+    "kind": "acervo",
+    "link": "https://strixeducacao.com.br/evento/cerem-ba-processo-seletivo-unificado-de-residencia-medica-bahia-2023/",
+    "notes": "Publicações oficiais. Par completo caderno e chave ainda não validado para correção."
+  },
+  {
+    "exam": "abaem-supl",
+    "year": 2025,
+    "edition": "2025.2 · CEREM/BA suplementar",
+    "kind": "acervo",
+    "link": "https://strixeducacao.com.br/evento/cerem-ba-processo-seletivo-unificado-de-residencia-medica-bahia-2025-2/",
+    "notes": "Em consulta, sem correção automática."
+  },
+  {
+    "exam": "abaem-supl",
+    "year": 2024,
+    "edition": "2024.2 · CEREM/BA suplementar",
+    "kind": "acervo",
+    "link": "https://strixeducacao.com.br/evento/cerem-ba-processo-seletivo-unificado-de-residencia-medica-bahia-2024-2-2/",
+    "notes": "Em consulta, sem correção automática."
+  }
+]

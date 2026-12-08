@@ -104,7 +104,9 @@ import uepaSuplRaw from './official-data/uepa-supl-2026-grupo-a-verificado.json'
 const uepaSupl = [{...uepaSuplRaw, alternatives:5 as const, answers:uepaSuplRaw.answers as OfficialKeyEntry[]}];
 import unitinsRaw from './official-data/unitins-2026-acesso-direto-verificado.json';
 const unitins=[{...unitinsRaw,alternatives:5 as const,answers:unitinsRaw.answers as OfficialKeyEntry[]}];
-const editions = [...unitins, ...uepaSupl, ...amrigs, ...amp, ...fmusp, ...enare, ...uepa, ...suspe, ...sussp, ...goias, ...df, ...enamed, ...ce, ...hmtj, ...hcpa, ...unicamp, ...hcfmrp];
+import abaemKeys from './official-data/abaem-ba-2026-folhas.json';
+const abaem=abaemKeys.map(e=>({...e,alternatives:4 as const,questions:e.answers.length,answers:e.answers as OfficialKeyEntry[]}));
+const editions = [...abaem, ...unitins, ...uepaSupl, ...amrigs, ...amp, ...fmusp, ...enare, ...uepa, ...suspe, ...sussp, ...goias, ...df, ...enamed, ...ce, ...hmtj, ...hcpa, ...unicamp, ...hcfmrp];
 export function findOfficialSheet(id: string) { return editions.find(e => e.id === id); }
 function toPublic(entry:typeof editions[number]) {
   const {id,title,paper,answerSource,alternatives,questions,minutes,edition,exam,officialTime}=entry;
