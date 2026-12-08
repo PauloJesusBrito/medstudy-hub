@@ -24,11 +24,19 @@ export const authorialSeriesTitles = {
  [authorialSeriesId]:'primeira série autoral',
  [secondAuthorialSeriesId]:'segunda série autoral',
 } as const;
-const seriesQuestions:ReadonlyMap<string,ReadonlySet<string>>=new Map([
- [authorialSeriesId,new Set(firstAuthorialSeries.map(q=>q.id))],
- [secondAuthorialSeriesId,new Set(secondAuthorialSeries.map(q=>q.id))],
+// Attempts and grades remain keyed to the original item; only new draws follow a replacement.
+const replacementByOld:ReadonlyMap<string,string>=new Map([
+ ['res-enamed-2026-calor-vigilancia-territorio','res-autoral-02-aps-calor-prioridade-visita'],
+ ['res-enamed-2026-ferida-posoperatoria-drenagem','res-autoral-revisao-isc-resposta-sistemica'],
+ ['res-suspe-ferro-drc-sem-dialise','res-autoral-revisao-drc-ferro-via'],
+ ['res-autoral-01-cirurgia-via-biliar-risco-intermediario','res-autoral-01-cirurgia-ecoendoscopia-apos-rm'],
 ]);
-const retiredIds=new Set(['res-enamed-2026-calor-vigilancia-territorio']);
+const activeSeriesIds=(questions:readonly Verified[])=>new Set(questions.map(q=>replacementByOld.get(q.id)??q.id));
+const seriesQuestions:ReadonlyMap<string,ReadonlySet<string>>=new Map([
+ [authorialSeriesId,activeSeriesIds(firstAuthorialSeries)],
+ [secondAuthorialSeriesId,activeSeriesIds(secondAuthorialSeries)],
+]);
+const retiredIds=new Set(replacementByOld.keys());
 const activeContent=content.filter(q=>!retiredIds.has(q.id));
 export const countExtendedResidencyReviews=()=>activeContent.filter(q=>q.reviewedOn || Object.hasOwn(reviews,q.id)).length;
 export const residencyTrainingHistoryCatalog=()=>content.map(({id,area,theme})=>({id,area,theme}));
