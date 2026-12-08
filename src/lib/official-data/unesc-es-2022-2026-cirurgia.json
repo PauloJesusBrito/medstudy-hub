@@ -1,0 +1,232 @@
+[
+  {
+    "exam": "unesc-es",
+    "year": 2022,
+    "area": "Cirurgia",
+    "label": "UNESC 2022 · Cirurgia Geral",
+    "source": "https://unesc.br/downloads/provasanteriores/G_RESMED2022_1_P_ADF.pdf#page=16",
+    "scope": "Bloco completo de Cirurgia Geral: 10 de 50 questões do caderno (41–50). PDF com respostas visíveis; não é simulado.",
+    "groups": [
+      [
+        "Técnica, perioperatório e cicatrização",
+        [
+          41,
+          42,
+          43
+        ]
+      ],
+      [
+        "Oncologia e anatomia cirúrgica",
+        [
+          44,
+          50
+        ]
+      ],
+      [
+        "Infecções cirúrgicas e sepse",
+        [
+          45,
+          46,
+          47
+        ]
+      ],
+      [
+        "Abdome agudo e cirurgia digestiva",
+        [
+          48
+        ]
+      ],
+      [
+        "Cirurgia hepatobiliar",
+        [
+          49
+        ]
+      ]
+    ]
+  },
+  {
+    "exam": "unesc-es",
+    "year": 2023,
+    "area": "Cirurgia",
+    "label": "UNESC 2023 · Cirurgia Geral",
+    "source": "https://unesc.br/downloads/provasanteriores/G_RESMED2023_1_P_ADF.pdf#page=16",
+    "scope": "Bloco completo de Cirurgia Geral: 10 de 50 questões do caderno (41–50). PDF com respostas visíveis; não é simulado.",
+    "groups": [
+      [
+        "Abdome agudo e cirurgia digestiva",
+        [
+          41,
+          42,
+          43
+        ]
+      ],
+      [
+        "Técnica, perioperatório e cicatrização",
+        [
+          44,
+          46
+        ]
+      ],
+      [
+        "Infecções cirúrgicas e sepse",
+        [
+          45
+        ]
+      ],
+      [
+        "Trauma e queimaduras",
+        [
+          47,
+          49,
+          50
+        ]
+      ],
+      [
+        "Cirurgia hepatobiliar",
+        [
+          48
+        ]
+      ]
+    ]
+  },
+  {
+    "exam": "unesc-es",
+    "year": 2024,
+    "area": "Cirurgia",
+    "label": "UNESC 2024 · Cirurgia Geral",
+    "source": "https://unesc.br/downloads/provasanteriores/G_RESMED2024_1_P_ADF.pdf#page=18",
+    "scope": "Bloco completo de Cirurgia Geral: 10 de 50 questões do caderno (41–50). PDF com respostas visíveis; não é simulado.",
+    "groups": [
+      [
+        "Vascular",
+        [
+          41
+        ]
+      ],
+      [
+        "Abdome agudo e cirurgia digestiva",
+        [
+          42,
+          43,
+          44,
+          45,
+          48
+        ]
+      ],
+      [
+        "Cirurgia hepatobiliar",
+        [
+          46
+        ]
+      ],
+      [
+        "Técnica, perioperatório e cicatrização",
+        [
+          47
+        ]
+      ],
+      [
+        "Trauma e queimaduras",
+        [
+          49
+        ]
+      ],
+      [
+        "Urgências urológicas",
+        [
+          50
+        ]
+      ]
+    ]
+  },
+  {
+    "exam": "unesc-es",
+    "year": 2025,
+    "area": "Cirurgia",
+    "label": "UNESC 2025 · Cirurgia Geral",
+    "source": "https://unesc.br/downloads/provasanteriores/G_RESMED2025_1_P_ADF.pdf#page=18",
+    "scope": "Bloco completo de Cirurgia Geral: 10 de 50 questões do caderno (41–50). PDF com respostas visíveis; não é simulado.",
+    "groups": [
+      [
+        "Infecções cirúrgicas e sepse",
+        [
+          41
+        ]
+      ],
+      [
+        "Técnica, perioperatório e cicatrização",
+        [
+          42,
+          43,
+          44,
+          45
+        ]
+      ],
+      [
+        "Trauma e queimaduras",
+        [
+          46,
+          47
+        ]
+      ],
+      [
+        "Vascular",
+        [
+          48
+        ]
+      ],
+      [
+        "Cirurgia hepatobiliar",
+        [
+          49
+        ]
+      ],
+      [
+        "Urgências urológicas",
+        [
+          50
+        ]
+      ]
+    ]
+  },
+  {
+    "exam": "unesc-es",
+    "year": 2026,
+    "area": "Cirurgia",
+    "label": "UNESC 2026 · Cirurgia Geral",
+    "source": "https://unesc.br/downloads/provasanteriores/G_RESMED2026_1_P_ADF.pdf#page=18",
+    "scope": "Bloco completo de Cirurgia Geral: 10 de 50 questões do caderno (41–50). PDF com respostas visíveis; não é simulado.",
+    "groups": [
+      [
+        "Trauma e queimaduras",
+        [
+          41,
+          42
+        ]
+      ],
+      [
+        "Abdome agudo e cirurgia digestiva",
+        [
+          43,
+          46,
+          48,
+          49
+        ]
+      ],
+      [
+        "Cirurgia hepatobiliar",
+        [
+          44,
+          50
+        ]
+      ],
+      [
+        "Infecções cirúrgicas e sepse",
+        [
+          45,
+          47
+        ]
+      ]
+    ]
+  }
+]

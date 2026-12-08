@@ -3,7 +3,7 @@ import { describe, expect, test } from 'vitest';
 import { gradeOfficialSheet } from '../src/lib/official-sheet';
 import { findOfficialSheet, publicOfficialSheets } from '../src/lib/official-sheets-data';
 import { POST } from '../src/app/api/residencia/oficial/route';
-import { compareSesPbSurgery, compareFmuspSurgery, compareAmpSurgery, compareUnicampShortOpening, compareHcpaOpening, compareHmtjSurgery, compareSesGoOpening, compareSusSpClinical, compareSusPeClinical, compareUepaOpening, residencySamples } from '../src/lib/residency-analysis';
+import { compareUnescEsSurgery, compareSesPbSurgery, compareFmuspSurgery, compareAmpSurgery, compareUnicampShortOpening, compareHcpaOpening, compareHmtjSurgery, compareSesGoOpening, compareSusSpClinical, compareSusPeClinical, compareUepaOpening, residencySamples } from '../src/lib/residency-analysis';
 import { examsFor } from '../src/lib/residency';
 
 describe('folhas oficiais AMB/AMRIGS',()=>{
@@ -356,4 +356,16 @@ test('UERN e Liga Mossoroense têm pares e recortes próprios no RN',()=>{
  const cuts=residencySamples.filter(s=>s.exam==='uern'||s.exam==='lmecc');
  expect(cuts).toHaveLength(5);
  for(const cut of cuts)expect(cut.groups.flatMap(([,xs])=>xs).sort()).toEqual([1,2,3,4,5]);
+});
+
+test('Espírito Santo cataloga UNESC e EMESCAM sem simular caderno com resposta aparente ou ausente',()=>{
+ expect(examsFor('ES','','').map(e=>e.id)).toEqual(['amrigs','unesc-es','emescam']);
+ const comparison=compareUnescEsSurgery();
+ expect(comparison.years).toEqual([2022,2023,2024,2025,2026]);
+ expect(comparison.total).toBe(50);
+ expect(comparison.topics[0]).toEqual(['Abdome agudo e cirurgia digestiva',13]);
+ expect(residencyArchive.filter(r=>r.exam==='unesc-es').map(r=>r.kind)).toEqual(Array(5).fill('gabarito'));
+ expect(residencyArchive.filter(r=>r.exam==='emescam'&&r.year===2027).map(r=>r.kind)).toEqual(['edital','retificacao','gabarito']);
+ expect(publicOfficialSheets('unesc-es')).toEqual([]);
+ expect(publicOfficialSheets('emescam')).toEqual([]);
 });
