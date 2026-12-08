@@ -32,6 +32,8 @@ export const resmedCe20242Participant='Escola de Saúde Pública do Ceará (ESP/
 export const sesGo2027Annex='https://sistemas.institutoverbena.ufg.br/2027/coreme-ses/sistema/arquivos/editais/EDITAL_DE_ABERTURA_COREME_SES_2027_CONSOLIDADO_PELO_EDITAL_COMPLEMENTAR_01_26.pdf#page=37';
 export const sesGo2027Participants=sesGo2027Data;
 
+export const sesPb2024CirurgiaAnnex='https://esp.pb.gov.br/editais-em-andamento/EditalCOREMESESPB2024Republicadoporincorreo1.pdf';
+export const sesPb2024Cirurgia=['João Pessoa','Campina Grande','Patos','Sousa'] as const;
 export const abaem20261CirurgiaAnnex="https://strixeducacao.com.br/wp-content/uploads/2026/03/ABAEM_20261-ANEXO_II_20260313_1701.pdf#page=2";
 export const abaem20261Cirurgia=[
   "Hospital Calixto Midlej Filho – Itabuna",

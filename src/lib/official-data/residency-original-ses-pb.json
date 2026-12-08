@@ -1,0 +1,68 @@
+[
+  {
+    "id": "res-sespb-rem-2025-longitudinalidade-transicao",
+    "area": "Medicina Preventiva e APS",
+    "theme": "Longitudinalidade após alta hospitalar",
+    "stem": "Uma unidade de Saúde da Família está redesenhando o seguimento dos moradores que recebem alta hospitalar. O grupo quer medir especificamente se o vínculo assistencial é preservado ao longo dos meses, e não apenas quantas altas foram revisadas. Qual indicador se aproxima mais desse objetivo?",
+    "options": [
+      "Percentual de pedidos de consulta atendidos em até 48 horas, independentemente da equipe.",
+      "Proporção de pessoas acompanhadas pela mesma equipe de referência em contatos sucessivos, com revisão do plano ao longo do tempo.",
+      "Número de tipos de serviço ofertados pela unidade durante a semana.",
+      "Proporção de resumos de alta recebidos pela unidade nas primeiras 24 horas."
+    ],
+    "answer": 1,
+    "explanations": [
+      "Mede principalmente oportunidade de acesso; não exige vínculo com a mesma referência ao longo do tempo.",
+      "A continuidade da relação com a equipe, que acompanha os efeitos das intervenções e revisa o plano, expressa longitudinalidade.",
+      "Diversidade de serviços se aproxima de abrangência ou integralidade, não de continuidade da relação.",
+      "O recebimento de informação favorece coordenação na transição, mas isoladamente não mostra vínculo prolongado."
+    ],
+    "evidence": {
+      "title": "Ministério da Saúde · Portaria nº 2.436/2017 · Política Nacional de Atenção Básica",
+      "url": "https://bvsms.saude.gov.br/bvs/saudelegis/gm/2017/prt2436_22_09_2017.html",
+      "year": 2017,
+      "section": "Anexo · Princípios e diretrizes da Atenção Básica · longitudinalidade"
+    },
+    "origins": [
+      {
+        "exam": "ses-pb-rem",
+        "year": 2025,
+        "question": 7,
+        "url": "https://www.esp.pb.gov.br/ProvaAcessoDireto.pdf"
+      }
+    ]
+  },
+  {
+    "id": "res-sespb-2023-antibioticoprofilaxia-auditoria",
+    "area": "Cirurgia",
+    "theme": "Antibioticoprofilaxia e tempo de incisão",
+    "stem": "Uma equipe analisa registros de cirurgias em que a profilaxia antimicrobiana já estava indicada. O painel informa apenas se o medicamento foi registrado no dia do procedimento. Qual mudança permitiria auditar a oportunidade da profilaxia segundo a diretriz da OMS?",
+    "options": [
+      "Verificar apenas se houve prescrição até a alta.",
+      "Usar o horário do fechamento da pele como referência única.",
+      "Comparar o horário de administração com o da incisão e interpretar o intervalo considerando o antimicrobiano, sua meia-vida e a duração da infusão.",
+      "Classificar como adequada toda administração feita antes de o paciente deixar a unidade de recuperação."
+    ],
+    "answer": 2,
+    "explanations": [
+      "Prescrição não comprova administração, e o registro até a alta não informa se havia cobertura no momento da incisão.",
+      "A referência para a dose inicial de profilaxia é a incisão, não o fechamento.",
+      "A OMS recomenda administrar a profilaxia antes da incisão, dentro da janela de 120 minutos, considerando a meia-vida e o tempo de infusão do fármaco.",
+      "A unidade de recuperação ocorre após a exposição cirúrgica; o critério não assegura cobertura no momento relevante."
+    ],
+    "evidence": {
+      "title": "OMS · Global Guidelines for the Prevention of Surgical Site Infection, 2ª ed.",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK536431/",
+      "year": 2018,
+      "section": "4.4 · Optimal timing for preoperative surgical antibiotic prophylaxis"
+    },
+    "origins": [
+      {
+        "exam": "ses-pb",
+        "year": 2023,
+        "question": 29,
+        "url": "https://esp.pb.gov.br/editais-em-andamento/ProvaAcessoDireto_2023.pdf"
+      }
+    ]
+  }
+]

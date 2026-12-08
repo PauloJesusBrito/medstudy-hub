@@ -1,0 +1,557 @@
+[
+  {
+    "exam": "ses-pb",
+    "year": 2022,
+    "source": "https://www.esp.pb.gov.br/editais-em-andamento/copy2_of_PROVACOREMEACESSODIRETO.pdf",
+    "scope": "10 de 10 questões do bloco de Cirurgia; não representa o caderno integral de 50 itens. Posições 21–30.",
+    "label": "ESP-PB 2022 · Cirurgia",
+    "area": "Cirurgia",
+    "groups": [
+      [
+        "Anatomia cirúrgica",
+        [
+          21,
+          22
+        ]
+      ],
+      [
+        "Técnica e cuidados perioperatórios",
+        [
+          23,
+          24,
+          25,
+          26
+        ]
+      ],
+      [
+        "Abdome agudo e cirurgia digestiva",
+        [
+          27,
+          28,
+          29,
+          30
+        ]
+      ]
+    ]
+  },
+  {
+    "exam": "ses-pb",
+    "year": 2023,
+    "source": "https://esp.pb.gov.br/editais-em-andamento/ProvaAcessoDireto_2023.pdf",
+    "scope": "10 de 10 questões do bloco de Cirurgia; não representa o caderno integral de 50 itens. Posições 21–30.",
+    "label": "ESP-PB 2023 · Cirurgia",
+    "area": "Cirurgia",
+    "groups": [
+      [
+        "Abdome agudo e cirurgia digestiva",
+        [
+          21,
+          28,
+          30
+        ]
+      ],
+      [
+        "Técnica e cuidados perioperatórios",
+        [
+          22,
+          25,
+          26,
+          27,
+          29
+        ]
+      ],
+      [
+        "Anatomia cirúrgica",
+        [
+          23,
+          24
+        ]
+      ]
+    ]
+  },
+  {
+    "exam": "ses-pb",
+    "year": 2024,
+    "source": "https://esp.pb.gov.br/editais-em-andamento/COMPLETA_ACESSODIRETO.pdf",
+    "scope": "50 de 50 itens nas cinco áreas. Questões 8 e 16 anuladas no definitivo: classificadas como tema observado, sem efeito na nota de treino.",
+    "label": "ESP-PB 2024 · Cirurgia",
+    "area": "Cirurgia",
+    "groups": [
+      [
+        "Abdome agudo e cirurgia digestiva",
+        [
+          1,
+          3,
+          4,
+          6,
+          7,
+          8,
+          9
+        ]
+      ],
+      [
+        "Técnica e cuidados perioperatórios",
+        [
+          2
+        ]
+      ],
+      [
+        "Cirurgia endócrina",
+        [
+          5
+        ]
+      ],
+      [
+        "Oncologia cirúrgica",
+        [
+          10
+        ]
+      ]
+    ]
+  },
+  {
+    "exam": "ses-pb",
+    "year": 2024,
+    "source": "https://esp.pb.gov.br/editais-em-andamento/COMPLETA_ACESSODIRETO.pdf",
+    "scope": "50 de 50 itens nas cinco áreas. Questões 8 e 16 anuladas no definitivo: classificadas como tema observado, sem efeito na nota de treino.",
+    "label": "ESP-PB 2024 · Medicina Preventiva e APS",
+    "area": "Medicina Preventiva e APS",
+    "groups": [
+      [
+        "Acesso universal ao SUS",
+        [
+          11
+        ]
+      ],
+      [
+        "Direitos em saúde mental e reforma psiquiátrica",
+        [
+          12
+        ]
+      ],
+      [
+        "Níveis de prevenção",
+        [
+          13
+        ]
+      ],
+      [
+        "Valor preditivo positivo",
+        [
+          14
+        ]
+      ],
+      [
+        "Transição epidemiológica",
+        [
+          15
+        ]
+      ],
+      [
+        "Mortalidade infantil",
+        [
+          16
+        ]
+      ],
+      [
+        "Delineamento transversal",
+        [
+          17
+        ]
+      ],
+      [
+        "Depressão na APS",
+        [
+          18
+        ]
+      ],
+      [
+        "Elegibilidade para antiviral de COVID-19",
+        [
+          19
+        ]
+      ],
+      [
+        "Risco ergonômico no trabalho",
+        [
+          20
+        ]
+      ]
+    ]
+  },
+  {
+    "exam": "ses-pb",
+    "year": 2024,
+    "source": "https://esp.pb.gov.br/editais-em-andamento/COMPLETA_ACESSODIRETO.pdf",
+    "scope": "50 de 50 itens nas cinco áreas. Questões 8 e 16 anuladas no definitivo: classificadas como tema observado, sem efeito na nota de treino.",
+    "label": "ESP-PB 2024 · Pediatria",
+    "area": "Pediatria",
+    "groups": [
+      [
+        "Apneia neonatal e suporte ventilatório",
+        [
+          21
+        ]
+      ],
+      [
+        "Pneumonia na infância",
+        [
+          22
+        ]
+      ],
+      [
+        "Sarampo e diagnóstico diferencial de exantemas",
+        [
+          23
+        ]
+      ],
+      [
+        "Aleitamento durante mastite",
+        [
+          24
+        ]
+      ],
+      [
+        "Diarreia aguda e reidratação",
+        [
+          25
+        ]
+      ],
+      [
+        "Investigação de sífilis congênita",
+        [
+          26
+        ]
+      ],
+      [
+        "Icterícia neonatal e avaliação do aleitamento",
+        [
+          27
+        ]
+      ],
+      [
+        "Enteroparasitose e prolapso retal",
+        [
+          28
+        ]
+      ],
+      [
+        "Triagem neonatal de hipotireoidismo congênito",
+        [
+          29
+        ]
+      ],
+      [
+        "Alimentação complementar",
+        [
+          30
+        ]
+      ]
+    ]
+  },
+  {
+    "exam": "ses-pb",
+    "year": 2024,
+    "source": "https://esp.pb.gov.br/editais-em-andamento/COMPLETA_ACESSODIRETO.pdf",
+    "scope": "50 de 50 itens nas cinco áreas. Questões 8 e 16 anuladas no definitivo: classificadas como tema observado, sem efeito na nota de treino.",
+    "label": "ESP-PB 2024 · Ginecologia e Obstetrícia",
+    "area": "Ginecologia e Obstetrícia",
+    "groups": [
+      [
+        "Sífilis na gestação",
+        [
+          31
+        ]
+      ],
+      [
+        "Pré-eclâmpsia com sinais de gravidade",
+        [
+          32
+        ]
+      ],
+      [
+        "Trabalho de parto prematuro",
+        [
+          33
+        ]
+      ],
+      [
+        "Rotura de membranas e assistência intraparto",
+        [
+          34
+        ]
+      ],
+      [
+        "Manejo ativo do terceiro período do parto",
+        [
+          35
+        ]
+      ],
+      [
+        "Cuidado após violência sexual",
+        [
+          36
+        ]
+      ],
+      [
+        "Sangramento uterino anormal agudo",
+        [
+          37
+        ]
+      ],
+      [
+        "Rastreamento do câncer do colo uterino",
+        [
+          38
+        ]
+      ],
+      [
+        "Doença inflamatória pélvica",
+        [
+          39
+        ]
+      ],
+      [
+        "Cervicite mucopurulenta",
+        [
+          40
+        ]
+      ]
+    ]
+  },
+  {
+    "exam": "ses-pb",
+    "year": 2024,
+    "source": "https://esp.pb.gov.br/editais-em-andamento/COMPLETA_ACESSODIRETO.pdf",
+    "scope": "50 de 50 itens nas cinco áreas. Questões 8 e 16 anuladas no definitivo: classificadas como tema observado, sem efeito na nota de treino.",
+    "label": "ESP-PB 2024 · Clínica Médica",
+    "area": "Clínica Médica",
+    "groups": [
+      [
+        "Tratamento inicial da hipertensão",
+        [
+          41
+        ]
+      ],
+      [
+        "Insuficiência cardíaca com fração reduzida",
+        [
+          42
+        ]
+      ],
+      [
+        "Indicação de teste ergométrico na dor torácica",
+        [
+          43
+        ]
+      ],
+      [
+        "Seguimento inicial do diabetes tipo 2",
+        [
+          44
+        ]
+      ],
+      [
+        "Tratamento da obesidade",
+        [
+          45
+        ]
+      ],
+      [
+        "Classificação clínica e tratamento da DPOC",
+        [
+          46
+        ]
+      ],
+      [
+        "Investigação de contatos de tuberculose",
+        [
+          47
+        ]
+      ],
+      [
+        "Avaliação de controle e tratamento da asma",
+        [
+          48
+        ]
+      ],
+      [
+        "Reavaliação hemodinâmica após cristaloides",
+        [
+          49
+        ]
+      ],
+      [
+        "Síndrome da úlcera genital",
+        [
+          50
+        ]
+      ]
+    ]
+  },
+  {
+    "exam": "ses-pb-rem",
+    "year": 2025,
+    "source": "https://www.esp.pb.gov.br/ProvaAcessoDireto.pdf",
+    "scope": "20 de 20 itens do caderno de acesso direto de vagas remanescentes em 2025. Não representa a seleção regular nem outras edições.",
+    "label": "ESP-PB 2025 · remanescentes · Cirurgia",
+    "area": "Cirurgia",
+    "groups": [
+      [
+        "Apendicite aguda",
+        [
+          1
+        ]
+      ],
+      [
+        "Cuidados pós-operatórios",
+        [
+          2
+        ]
+      ],
+      [
+        "Urgências abdominais",
+        [
+          3
+        ]
+      ],
+      [
+        "Íleo pós-operatório",
+        [
+          4
+        ]
+      ]
+    ]
+  },
+  {
+    "exam": "ses-pb-rem",
+    "year": 2025,
+    "source": "https://www.esp.pb.gov.br/ProvaAcessoDireto.pdf",
+    "scope": "20 de 20 itens do caderno de acesso direto de vagas remanescentes em 2025. Não representa a seleção regular nem outras edições.",
+    "label": "ESP-PB 2025 · remanescentes · Medicina Preventiva e APS",
+    "area": "Medicina Preventiva e APS",
+    "groups": [
+      [
+        "Método clínico centrado na pessoa",
+        [
+          5
+        ]
+      ],
+      [
+        "Atributos da APS",
+        [
+          6,
+          7
+        ]
+      ],
+      [
+        "Projeto Terapêutico Singular",
+        [
+          8
+        ]
+      ]
+    ]
+  },
+  {
+    "exam": "ses-pb-rem",
+    "year": 2025,
+    "source": "https://www.esp.pb.gov.br/ProvaAcessoDireto.pdf",
+    "scope": "20 de 20 itens do caderno de acesso direto de vagas remanescentes em 2025. Não representa a seleção regular nem outras edições.",
+    "label": "ESP-PB 2025 · remanescentes · Pediatria",
+    "area": "Pediatria",
+    "groups": [
+      [
+        "Escabiose",
+        [
+          9
+        ]
+      ],
+      [
+        "Dengue",
+        [
+          10
+        ]
+      ],
+      [
+        "Deficiência de vitamina D",
+        [
+          11
+        ]
+      ],
+      [
+        "Transtorno do espectro autista",
+        [
+          12
+        ]
+      ]
+    ]
+  },
+  {
+    "exam": "ses-pb-rem",
+    "year": 2025,
+    "source": "https://www.esp.pb.gov.br/ProvaAcessoDireto.pdf",
+    "scope": "20 de 20 itens do caderno de acesso direto de vagas remanescentes em 2025. Não representa a seleção regular nem outras edições.",
+    "label": "ESP-PB 2025 · remanescentes · Ginecologia e Obstetrícia",
+    "area": "Ginecologia e Obstetrícia",
+    "groups": [
+      [
+        "Pré-eclâmpsia com sinais de gravidade",
+        [
+          13
+        ]
+      ],
+      [
+        "Diabetes gestacional",
+        [
+          14
+        ]
+      ],
+      [
+        "Avaliação do corrimento vaginal",
+        [
+          15
+        ]
+      ],
+      [
+        "Contracepção",
+        [
+          16
+        ]
+      ]
+    ]
+  },
+  {
+    "exam": "ses-pb-rem",
+    "year": 2025,
+    "source": "https://www.esp.pb.gov.br/ProvaAcessoDireto.pdf",
+    "scope": "20 de 20 itens do caderno de acesso direto de vagas remanescentes em 2025. Não representa a seleção regular nem outras edições.",
+    "label": "ESP-PB 2025 · remanescentes · Clínica Médica",
+    "area": "Clínica Médica",
+    "groups": [
+      [
+        "Hemorragia subaracnóidea",
+        [
+          17
+        ]
+      ],
+      [
+        "Complicações urêmicas",
+        [
+          18
+        ]
+      ],
+      [
+        "Efeitos adversos dos diuréticos",
+        [
+          19
+        ]
+      ],
+      [
+        "Delirium em terapia intensiva",
+        [
+          20
+        ]
+      ]
+    ]
+  }
+]

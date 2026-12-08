@@ -3,7 +3,7 @@ import { describe, expect, test } from 'vitest';
 import { gradeOfficialSheet } from '../src/lib/official-sheet';
 import { findOfficialSheet, publicOfficialSheets } from '../src/lib/official-sheets-data';
 import { POST } from '../src/app/api/residencia/oficial/route';
-import { compareFmuspSurgery, compareAmpSurgery, compareUnicampShortOpening, compareHcpaOpening, compareHmtjSurgery, compareSesGoOpening, compareSusSpClinical, compareSusPeClinical, compareUepaOpening, residencySamples } from '../src/lib/residency-analysis';
+import { compareSesPbSurgery, compareFmuspSurgery, compareAmpSurgery, compareUnicampShortOpening, compareHcpaOpening, compareHmtjSurgery, compareSesGoOpening, compareSusSpClinical, compareSusPeClinical, compareUepaOpening, residencySamples } from '../src/lib/residency-analysis';
 import { examsFor } from '../src/lib/residency';
 
 describe('folhas oficiais AMB/AMRIGS',()=>{
@@ -269,4 +269,30 @@ test('ABAEM regular e suplementar têm folhas e denominadores próprios',()=>{
  }
  expect(examsFor('BA','','').map(x=>x.id)).toEqual(['abaem','abaem-supl']);
  expect(residencyArchive.find(x=>x.exam==='abaem'&&x.year===2027&&x.kind==='gabarito')?.notes).toContain('Preliminar');
+});
+
+test('Paraíba preserva quatro pares de acesso direto e separa remanescentes e Enare',()=>{
+ const regular=publicOfficialSheets('ses-pb');
+ const rem=publicOfficialSheets('ses-pb-rem');
+ expect(regular.map(x=>x.edition)).toEqual(['2022','2023','2024']);
+ expect(rem.map(x=>x.edition)).toEqual(['2025']);
+ for(const [i,sheet] of [...regular,...rem].entries()){
+  const alt=i<2?5:4;
+  expect(sheet).toMatchObject({questions:i===3?20:50,alternatives:alt,minutes:180,officialTime:true});
+  expect(sheet).not.toHaveProperty('answers');
+  const key=findOfficialSheet(sheet.id)!.answers;
+  expect(key.length).toBe(sheet.questions);
+  expect(key.every(x=>x===null||(typeof x==='string'&&'ABCDE'.slice(0,alt).includes(x)))).toBe(true);
+  expect(key.flatMap((x,j)=>x===null?[j+1]:[])).toEqual([[9],[49],[8,16],[]][i]);
+ }
+ expect(regular[1].answerSourceLabel).toContain('republicado');
+ const nums=(exam:string,year:number)=>residencySamples.filter(x=>x.exam===exam&&x.year===year).flatMap(x=>x.groups.flatMap(([,items])=>items)).sort((a,b)=>a-b);
+ expect(nums('ses-pb',2024)).toEqual(Array.from({length:50},(_,i)=>i+1));
+ expect(nums('ses-pb-rem',2025)).toEqual(Array.from({length:20},(_,i)=>i+1));
+ for(const y of [2022,2023])expect(nums('ses-pb',y)).toEqual(Array.from({length:10},(_,i)=>i+21));
+ expect(compareSesPbSurgery()).toMatchObject({total:30,years:[2022,2023,2024]});
+ expect(examsFor('PB','','').map(x=>x.id)).toEqual(['ses-pb','ses-pb-rem']);
+ const national=residencyArchive.filter(x=>x.exam==='ses-pb'&&x.year>=2025);
+ expect(national.map(x=>x.kind)).toEqual(['acervo','acervo']);
+ expect(national[1].notes).toContain('Medicina de Família');
 });
