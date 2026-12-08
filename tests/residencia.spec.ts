@@ -309,7 +309,13 @@ test('FMUSP mostra cinco recortes comparáveis sem corrigir com chave preliminar
  await page.goto('/residencia?uf=SP&selecao=fmusp&ano=2026');
  await expect(title).toHaveCount(0);
  await expect(page.getByRole('heading',{name:'Temas observados: FMUSP ingresso 2027 · AD1 · questões 1–20'})).toBeVisible();
- await expect(page.getByText('Chave pré-recursos, apenas para consulta',{exact:false})).toBeVisible();
+ const fullPaper=page.getByRole('heading',{name:'FMUSP · Ingresso 2027 · prova de acesso direto'});
+ await expect(fullPaper).toBeVisible();
+ await expect(page.getByText(/100\/100 questões classificadas no AD1/)).toBeVisible();
+ await expect(page.getByText('Gabarito preliminar oficial das três versões. Não usado para corrigir no Hub.')).toBeVisible();
+ for (const version of ['AD1','AD2','AD3']) {
+  await expect(page.locator(`a[href$="/rm2027-prova-${version}-areasbasicas-acessodireto.pdf"]`).first()).toBeVisible();
+ }
  await page.getByRole('link',{name:'Abrir cadernos e corrigir minhas respostas'}).click();
  await expect(page).toHaveURL(/\/residencia\/oficial\?banca=fmusp$/);
  await expect(page.getByRole('link',{name:/ingresso 2027/i})).toHaveCount(0);
