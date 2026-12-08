@@ -25,6 +25,7 @@ import palmas from './official-data/palmas-2023-2026-classificacao.json';
 import rn from './official-data/rn-uern-lmecc-2021-2026-abertura.json';
 import unesc from './official-data/unesc-es-2022-2026-cirurgia.json';
 import uerj from './official-data/uerj-2023-2027-cirurgia.json';
+import sesRj from './official-data/ses-rj-2022-2026-cirurgia.json';
 type Sample={exam:string;year:number;area?:string;label:string;scope:string;source:string;groups:readonly [string, readonly number[]][]};
 export const residencySamples:readonly Sample[]=[{
  exam:'palmas',year:2026,area:'Clínica Médica',label:'Palmas 2026 · Clínica Médica',
@@ -33,11 +34,12 @@ export const residencySamples:readonly Sample[]=[{
  groups:[
   ['Infecções e uso de antimicrobianos',[2,4,6,7,8,16,19]],['Neurologia e saúde mental',[3,12,13,20]],['Endocrinologia e metabolismo',[1,5,9]],['Doenças respiratórias crônicas',[15,18]],['Cardiologia',[17]],['Nefrologia',[14]],['Reumatologia',[11]],['Imunização',[10]],
  ],
-},...[...enareAocp,enareClinica,enareCirurgia,...enareFgvFinalBlocks,...ampSamples,...uepaSamples,...uepaSupplemental,...suspeSamples,...susspSamples,...sesgoSamples,...sesGo2027,...dfSamples,...enamedComplete,...ceSamples,...hmtjSamples,...hcpaSamples,...unicampSamples,...hcfmrpSamples,...fmuspSurgery,...unitinsComplete,...abaem,...sesPb,...uespi,...palmas,...rn,...unesc,...uerj].map(s=>({...s,groups:s.groups.filter(g=>(g[1] as number[]).length) as [string, number[]][] }))];
+},...[...enareAocp,enareClinica,enareCirurgia,...enareFgvFinalBlocks,...ampSamples,...uepaSamples,...uepaSupplemental,...suspeSamples,...susspSamples,...sesgoSamples,...sesGo2027,...dfSamples,...enamedComplete,...ceSamples,...hmtjSamples,...hcpaSamples,...unicampSamples,...hcfmrpSamples,...fmuspSurgery,...unitinsComplete,...abaem,...sesPb,...uespi,...palmas,...rn,...unesc,...uerj,...sesRj].map(s=>({...s,groups:s.groups.filter(g=>(g[1] as number[]).length) as [string, number[]][] }))];
 
 export const historicalNotes:Record<string,string> = {
  enare:'Cinco edições de acesso direto com 100 posições por caderno: AOCP (2022 e 2023), FGV (2024) e Enamed/Inep (2025 e 2026). As três matrizes ficam em análises separadas; a AOCP está em consulta, sem correção automática.',
  'resmed-ce':'As frequências descrevem apenas o caderno suplementar 2024.2. O exame regular e a seleção multiprofissional são processos distintos.',
+ 'ses-rj':'As posições 13–24 são o bloco de Cirurgia dos três cadernos analisados. O comparativo usa somente Fundatec 2025 e 2026; 2022, CEPUERJ, fica separado. Não inclui itens de outras áreas ou de pré-requisito.',
  uerj:'A prova de 2027 mudou a ordem das áreas. Cirurgia aparece nas posições 41–60 em 2027 e 21–40 nos ingressos de 2023 a 2026. Estes blocos integram a prova de acesso direto, não o caderno de pré-requisito em Cirurgia.',
  'unesc-es':'Os dez itens de Cirurgia Geral foram classificados em cada edição. A comparação não descreve as outras disciplinas nem outras seleções capixabas.',
  uern:'São cinco questões de abertura de cada caderno confirmado, todas de Clínica Médica. Não representam a prova inteira e 2021 é uma edição histórica.',
@@ -58,6 +60,7 @@ export function compareFmuspSurgery() { return compareSamples('fmusp'); }
 export function compareHmtjSurgery() { return compareSamples('hmtj'); }
 export function compareHcpaOpening() { return compareSamples('hcpa', s=>s.year>=2023); }
 export function compareUnicampShortOpening() { return compareSamples('unicamp',s=>s.year>=2024); }
+export function compareSesRjSurgery() { return compareSamples('ses-rj',s=>s.year===2025||s.year===2026); }
 export function compareUerjSurgery() { return compareSamples('uerj'); }
 export function compareUnescEsSurgery() { return compareSamples('unesc-es'); }
 export function compareAmpSurgery() { return compareSamples('amp'); }

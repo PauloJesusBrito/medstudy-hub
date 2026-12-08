@@ -1,6 +1,6 @@
 import { sesPb2024Cirurgia, sesPb2024CirurgiaAnnex, abaem20261CirurgiaAnnex, abaem20261Cirurgia, resmedCe20242Annex, resmedCe20242Participant, amrigsAnnex, amrigsParticipants, ampCoremes, ampParticipants, susSp2024Annex, susSp2024Participants, sesGo2022Annex, sesGo2022Participants, sesGo2027Annex, sesGo2027Participants } from '@/lib/residency-participants';
 import unicampOpen from '@/lib/official-data/unicamp-2022-2027-respostas-abertas.json';
-import { compareUerjSurgery, compareUnescEsSurgery, compareSesPbSurgery, compareFmuspSurgery, compareUnicampShortOpening, compareHcpaOpening, compareHmtjSurgery, compareAmpSurgery, compareSesGoOpening, compareSusSpClinical, compareSusPeClinical, compareUepaOpening, residencySamples, historicalNotes } from '@/lib/residency-analysis';
+import { compareSesRjSurgery, compareUerjSurgery, compareUnescEsSurgery, compareSesPbSurgery, compareFmuspSurgery, compareUnicampShortOpening, compareHcpaOpening, compareHmtjSurgery, compareAmpSurgery, compareSesGoOpening, compareSusSpClinical, compareSusPeClinical, compareUepaOpening, residencySamples, historicalNotes } from '@/lib/residency-analysis';
 import { residencyArchive, archiveLabels } from '@/lib/residency-archive';
 import { normalize } from '@/lib/areas';
 import { exams, examsFor, regions, specialties } from '@/lib/residency';
@@ -17,7 +17,7 @@ export default async function ResidencyPage({searchParams}:{searchParams:Params}
   const uf = queryValue(q.uf), type = queryValue(q.tipo), board = queryValue(q.banca);
   const term=queryValue(q.busca).trim().slice(0,150), year=queryValue(q.ano);
   const matchedSesGo = term ? sesGo2027Participants.filter(u=>normalize([u.nome,u.cidade,...u.programas].join(" ")).includes(normalize(term))) : [];
-  const filtered = examsFor(uf,type,board).filter(e=> normalize([e.name,e.group,e.board,...(e.id==='amrigs' && (!year||year==='2026') ? amrigsParticipants.filter(([u])=>!uf||uf===u).map(([,i,c])=>i+' '+c) : e.id==='amp' ? ampParticipants : e.id==='sus-sp' && (!year||year==='2024') ? susSp2024Participants : e.id==='ses-go' ? [...((!year||year==='2022') ? sesGo2022Participants : []), ...((!year||year==='2027') ? sesGo2027Participants.flatMap(u=>[u.nome,u.cidade,...u.programas]) : [])] : e.id==='ses-pb' && (!year||year==='2024') ? [...sesPb2024Cirurgia,'Cirurgia Geral'] : e.id==='abaem' && (!year||year==='2026') ? [...abaem20261Cirurgia,'Cirurgia Geral'] : e.id==='uern' && (!year||year==='2026') ? ['Mossoró','Pau dos Ferros','Clínica Médica','Ginecologia e Obstetrícia','Medicina de Família e Comunidade'] : e.id==='resmed-ce' && (!year||year==='2024') ? [resmedCe20242Participant,'Genética Médica'] : [])].join(" ")).includes(normalize(term)) && (!year || residencyArchive.some(r=>r.exam===e.id && String(r.year)===year)));
+  const filtered = examsFor(uf,type,board).filter(e=> normalize([e.name,e.group,e.board,...(e.id==='amrigs' && (!year||year==='2026') ? amrigsParticipants.filter(([u])=>!uf||uf===u).map(([,i,c])=>i+' '+c) : e.id==='amp' ? ampParticipants : e.id==='sus-sp' && (!year||year==='2024') ? susSp2024Participants : e.id==='ses-go' ? [...((!year||year==='2022') ? sesGo2022Participants : []), ...((!year||year==='2027') ? sesGo2027Participants.flatMap(u=>[u.nome,u.cidade,...u.programas]) : [])] : e.id==='ses-pb' && (!year||year==='2024') ? [...sesPb2024Cirurgia,'Cirurgia Geral'] : e.id==='abaem' && (!year||year==='2026') ? [...abaem20261Cirurgia,'Cirurgia Geral'] : e.id==='ses-rj' && (!year||year==='2027') ? ['Hospital Estadual Azevedo Lima','Hospital Estadual Getúlio Vargas','Hospital Estadual Alberto Torres','Hospital Municipal Dr. Moacyr Rodrigues do Carmo','Hospital Municipalizado Adão Pereira Nunes','Instituto Estadual de Cardiologia Aloysio de Castro','Hospital Orêncio de Freitas','Hospital Estadual Carlos Chagas','Hospital da Mulher Heloneida Studart','Instituto Estadual do Cérebro Paulo Niemeyer','Hospital Estadual de Traumatologia e Ortopedia Dona Lindu','Centro Psiquiátrico do Rio de Janeiro','Hospital Psiquiátrico de Jurujuba'] : e.id==='uern' && (!year||year==='2026') ? ['Mossoró','Pau dos Ferros','Clínica Médica','Ginecologia e Obstetrícia','Medicina de Família e Comunidade'] : e.id==='resmed-ce' && (!year||year==='2024') ? [resmedCe20242Participant,'Genética Médica'] : [])].join(" ")).includes(normalize(term)) && (!year || residencyArchive.some(r=>r.exam===e.id && String(r.year)===year)));
   const selected = filtered.find(e=>e.id===queryValue(q.selecao));
   const archives = residencyArchive.filter(r=>filtered.some(e=>e.id===r.exam) && (!selected||selected.id===r.exam) && (!year||String(r.year)===year));
   const trainingBoards=new Set(publicResidencyTraining().flatMap(q=>q.origins.map(o=>o.exam)));
@@ -29,6 +29,7 @@ export default async function ResidencyPage({searchParams}:{searchParams:Params}
   const hcpaComparison = selected?.id==='hcpa' && !year ? compareHcpaOpening() : null;
   const hmtjComparison = selected?.id==='hmtj' && !year ? compareHmtjSurgery() : null;
   const fmuspComparison = selected?.id==='fmusp' && !year ? compareFmuspSurgery() : null;
+  const sesRjComparison = selected?.id==='ses-rj' && !year ? compareSesRjSurgery() : null;
   const uerjComparison = selected?.id==='uerj' && !year ? compareUerjSurgery() : null;
   const unescComparison = selected?.id==='unesc-es' && !year ? compareUnescEsSurgery() : null;
   const sesPbComparison = selected?.id==='ses-pb' && !year ? compareSesPbSurgery() : null;
@@ -68,7 +69,7 @@ export default async function ResidencyPage({searchParams}:{searchParams:Params}
       <h2>Modelo: {selected.name}</h2><p>{selected.format}</p><p>{selected.coverage}</p>
       <p><a href={selected.source} target="_blank" rel="noopener noreferrer">Fonte oficial da edição</a>{selected.papers && <> · <a href={selected.papers} target="_blank" rel="noopener noreferrer">Publicações de provas e gabaritos</a></>}</p>
       {historicalNotes[selected.id] && <p>{historicalNotes[selected.id]}</p>}
-      {(selected.id==='uerj'||selected.id==='uern'||selected.id==='lmecc') && residencyArchive.some(r=>r.exam===selected.id&&r.kind==='prova'&&(!year||String(r.year)===year)) && <p><a className="button" href={'/residencia/oficial?banca='+selected.id}>Abrir cadernos e corrigir minhas respostas</a></p>}
+      {(selected.id==='ses-rj'||selected.id==='uerj'||selected.id==='uern'||selected.id==='lmecc') && residencyArchive.some(r=>r.exam===selected.id&&r.kind==='prova'&&(!year||String(r.year)===year)) && <p><a className="button" href={'/residencia/oficial?banca='+selected.id}>Abrir cadernos e corrigir minhas respostas</a></p>}
       {selected.id==='uern' && (!year||year==='2026') && <details open={Boolean(term)}>
         <summary>Programas que compartilham o caderno da UERN em 2026</summary>
         <ul className="file-list"><li>Mossoró · Clínica Médica, Ginecologia e Obstetrícia e Medicina de Família e Comunidade.</li><li>Pau dos Ferros · Medicina de Família e Comunidade.</li></ul>
@@ -91,6 +92,11 @@ export default async function ResidencyPage({searchParams}:{searchParams:Params}
         <ul className="file-list">{sesPb2024Cirurgia.map(city=><li key={city}>{city}</li>)}</ul>
         <p><a href={sesPb2024CirurgiaAnnex} target="_blank" rel="noopener noreferrer">Conferir o edital republicado</a></p>
       </details>}
+      {sesRjComparison && <section className="area-section">
+        <h3>SES-RJ: Cirurgia Geral nos cadernos Fundatec de 2025 e 2026</h3>
+        <p>{sesRjComparison.total} questões de Cirurgia (12 por edição). O recorte histórico de 2022 foi organizado pelo CEPUERJ e não entra nesta comparação.</p>
+        <ul className="area-grid">{sesRjComparison.topics.map(([topic,n])=><li key={topic} className="area-card"><strong>{topic}: {n}/{sesRjComparison.total}</strong><progress value={n} max={sesRjComparison.total} aria-label={topic}/></li>)}</ul>
+      </section>}
       {uerjComparison && <section className="area-section">
         <h3>UERJ: Cirurgia Geral nos cinco cadernos de 2023 a 2027</h3>
         <p>{uerjComparison.total} questões de Cirurgia (20 por edição). As demais áreas e as provas de pré-requisito não fazem parte do comparativo.</p>
