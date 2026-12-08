@@ -117,6 +117,16 @@ test('Enamed mostra temas completos por ano e preserva a folha oficial correta',
  await expect(page.getByRole('heading',{name:'Enamed (Inep): 200 questões em dois cadernos'})).toBeVisible();
 });
 
+test('Enare AOCP por ano mostra a análise de 100 itens sem folha de preliminar',async({page})=>{
+ await page.goto('/residencia?uf=BR&selecao=enare&ano=2022');
+ await expect(page.getByRole('heading',{name:'Enare 2022/23 (AOCP): 100 questões classificadas'})).toBeVisible();
+ await expect(page.getByText('Cardiologia, vascular e reanimação: 9/20',{exact:true})).toBeVisible();
+ await expect(page.getByRole('link',{name:'Abrir cadernos e corrigir minhas respostas'})).toHaveCount(0);
+ await page.goto('/residencia?uf=BR&selecao=enare&ano=2023');
+ await expect(page.getByRole('heading',{name:'Enare 2023/24 (AOCP): 100 questões classificadas'})).toBeVisible();
+ await expect(page.getByText('Cardiologia, vascular e reanimação: 4/20',{exact:true})).toBeVisible();
+});
+
 test('ENARE aplica retificação posterior e agrega somente folhas oficiais entregues',async({page})=>{
  await page.goto('/residencia/oficial?banca=enare&prova=enare-2024-tipo-2');
  await page.getByRole('button',{name:'Iniciar folha'}).click();

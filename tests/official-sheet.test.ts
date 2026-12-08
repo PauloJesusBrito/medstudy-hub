@@ -136,6 +136,15 @@ test('SES-DF separa seleção regular e vagas remanescentes de 2024',()=>{
  expect(publicOfficialSheets('fundhacre')).toHaveLength(0);
 });
 
+test('os cinco Enare de acesso direto têm 100 posições sem liberar folha AOCP preliminar',()=>{
+ for(const year of [2022,2023,2024,2025,2026]){
+  const samples=residencySamples.filter(s=>s.exam==='enare' && s.year===year);
+  expect(samples.flatMap(block=>block.groups.flatMap(([,xs])=>xs)).sort((a,b)=>a-b)).toEqual(Array.from({length:100},(_,i)=>i+1));
+  if(year<=2023)expect(samples.map(s=>s.groups.flatMap(([,xs])=>xs).length)).toEqual([20,20,20,20,20]);
+ }
+ expect(publicOfficialSheets('enare').map(s=>s.edition).sort()).toEqual(['2024','2025','2026']);
+});
+
 test('Enare FGV Tipo 2 classifica as cem posições sem somar Enamed ou outras versões',()=>{
  const fgv=residencySamples.filter(s=>s.exam==='enare' && s.year===2024);
  expect(fgv.map(block=>block.groups.flatMap(([,xs])=>xs).length)).toEqual([20,20,20,20,20]);
