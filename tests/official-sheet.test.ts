@@ -296,3 +296,25 @@ test('Paraíba preserva quatro pares de acesso direto e separa remanescentes e E
  expect(national.map(x=>x.kind)).toEqual(['acervo','acervo']);
  expect(national[1].notes).toContain('Medicina de Família');
 });
+
+test('Piauí separa cinco regulares, suplementar e edital 2027 ainda sem prova',()=>{
+ const regular=publicOfficialSheets('uespi');
+ const sup=publicOfficialSheets('uespi-supl');
+ expect(regular.map(x=>x.edition)).toEqual(['2022','2023','2024','2025','2026']);
+ expect(sup.map(x=>x.edition)).toEqual(['2026']);
+ const voids=[[16,17,18,20,56,87],[5,40],[34,69,97],[5,15,69,99],[14,18,42,56,58],[1,2,4]];
+ for(const [i,sh] of [...regular,...sup].entries()){
+  expect(sh).toMatchObject({questions:100,minutes:240,officialTime:true,alternatives:5});
+  expect(sh).not.toHaveProperty('answers');
+  const key=findOfficialSheet(sh.id)!.answers;
+  expect(key.flatMap((v,j)=>v===null?[j+1]:[])).toEqual(voids[i]);
+  expect(key.every(v=>v===null||(typeof v==='string'&&/^[A-E]$/.test(v)))).toBe(true);
+  const [sample]=residencySamples.filter(s=>s.exam===sh.exam&&s.year===Number(sh.edition));
+  expect(sample.groups.flatMap(([,items])=>items).sort((a,b)=>a-b)).toEqual([1,2,3,4,5]);
+  expect(sample.label).toContain(i===2?'Clínica Médica':'Cirurgia');
+ }
+ const key=findOfficialSheet(sup[0].id)!.answers;
+ expect([key[16],key[27],key[40]]).toEqual(['D','C','E']);
+ expect(examsFor('PI','','').map(x=>x.id)).toEqual(['uespi','uespi-supl']);
+ expect(residencyArchive.filter(x=>x.exam==='uespi'&&x.year===2027).map(x=>x.kind)).toEqual(['edital']);
+});

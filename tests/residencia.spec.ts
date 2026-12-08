@@ -368,3 +368,17 @@ test('Paraíba encontra municípios e não duplica provas do Enare ou de remanes
  await expect(page.getByRole('link',{name:'Abrir cadernos e corrigir minhas respostas'})).toHaveCount(0);
  await expect(page.getByRole('link',{name:'Ver o caderno nacional do Enare / Enamed'})).toHaveAttribute('href',/uf=BR&selecao=enare&ano=2025/);
 });
+
+test('Piauí oferece cinco provas regulares e uma suplementar sem misturar o edital 2027',async({page})=>{
+ await page.goto('/residencia?uf=PI&ano=2024&selecao=uespi');
+ await expect(page.getByRole('heading',{name:/Temas observados: UESPI 2024.*Clínica Médica/})).toBeVisible();
+ await page.getByRole('link',{name:'Abrir cadernos e corrigir minhas respostas'}).click();
+ await expect(page.getByRole('link',{name:/UESPI 202[2-6] · regular · Tipo 01/})).toHaveCount(5);
+ await expect(page.getByRole('link',{name:/UESPI 2026 · suplementar · Tipo 01/})).toHaveCount(0);
+ await page.getByRole('link',{name:'Piauí suplementar',exact:true}).click();
+ await expect(page.getByRole('link',{name:/UESPI 2026 · suplementar · Tipo 01/})).toHaveCount(1);
+ await expect(page.getByRole('link',{name:/UESPI 202[2-6] · regular · Tipo 01/})).toHaveCount(0);
+ await page.goto('/residencia?uf=PI&ano=2027&selecao=uespi');
+ await expect(page.getByRole('heading',{name:/Modelo: UESPI \/ NUCEPE/})).toBeVisible();
+ await expect(page.getByRole('link',{name:'Abrir cadernos e corrigir minhas respostas'})).toHaveCount(0);
+});
