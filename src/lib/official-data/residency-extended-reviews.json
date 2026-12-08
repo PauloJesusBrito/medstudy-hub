@@ -340,5 +340,113 @@
       "Coriza seguida de primeiro episódio de sibilância, estertores difusos e boa oxigenação compõem uma apresentação típica. Alterações da bronquiolite podem imitar pneumonia na imagem e levar à prescrição de antibiótico sem apoio na avaliação clínica.",
       "O segundo dia de sibilância, por si só, não indica exame para todos. Considerar radiografia depende de sinais atípicos ou gravidade, como suspeita de outra causa ou necessidade de suporte intensivo, ausentes neste caso."
     ]
+  },
+  "res-enare-ectopica-cirurgia-primeira-linha": {
+    "checkedOn": "2026-12-08",
+    "explanations": [
+      "A ausência de atividade cardíaca embrionária é apenas um dos elementos para considerar acompanhamento sem cirurgia. A paciente tem dor importante apesar de analgesia, incompatível com simplesmente observar uma gestação tubária confirmada.",
+      "O tamanho inferior a 35 mm e a possibilidade de retorno favorecem metotrexato somente quando os demais critérios se cumprem. A alternativa erra ao dizer que a intensidade da dor não importa: dor significativa é indicação de primeira linha cirúrgica pelo NICE.",
+      "A gestação tubária já está confirmada, por isso o ultrassom daqui a um mês não resolveria uma dúvida diagnóstica atual. A dor importante exige uma decisão agora, ainda que a pressão arterial esteja preservada.",
+      "A pista determinante é dor significativa apesar de analgesia. Ela basta para oferecer cirurgia em primeira linha conforme a diretriz, mesmo com estabilidade hemodinâmica, massa de 28 mm e ausência de atividade cardíaca embrionária."
+    ]
+  },
+  "res-ses-go-coagulacao-cirurgia-menor": {
+    "checkedOn": "2026-12-08",
+    "explanations": [
+      "Excisão superficial ambulatorial sob anestesia local é cirurgia menor. Sem doença hepática, anticoagulante ou relato hemorrágico, o NICE não recomenda TP e TTPa de rotina apenas pelo fato de haver uma incisão.",
+      "Reduzir o pedido a um único exame não resolve a falta de indicação. TTPa isolado não substitui uma história de sangramento e não deve ser usado como rastreio universal em adultos saudáveis antes de cirurgia menor.",
+      "Dosagens específicas de fatores respondem a uma suspeita clínica ou laboratorial dirigida, não ao simples agendamento de cirurgia. Nada no caso aponta para uma deficiência de coagulação, de modo que adiar o procedimento para investigá-la não é justificado.",
+      "O caso reúne baixo risco do procedimento e história clínica negativa, inclusive após procedimentos dentários. Pode-se seguir sem coagulograma de rotina e reconsiderar se surgirem achados que de fato mudem a suspeita de distúrbio hemorrágico."
+    ]
+  },
+  "res-ses-go-colangite-drenagem-endoscopica": {
+    "checkedOn": "2026-12-08",
+    "explanations": [
+      "O antimicrobiano já iniciado trata a infecção, mas não retira o cálculo nem alivia a obstrução. Aguardar o término do curso deixaria o foco biliar sem controle quando já existe acesso à via endoscópica.",
+      "A drenagem percutânea é uma alternativa em situações selecionadas, por exemplo se a via endoscópica não for factível. Com equipe de CPRE disponível e paciente estável, não há motivo para tornar a via percutânea obrigatória.",
+      "A febre pode melhorar após antimicrobianos, mas resposta inicial não comprova desobstrução do colédoco. Com cálculo e dilatação a montante documentados, encaminhar a drenagem para seguimento eletivo não atende à necessidade de controle precoce do foco.",
+      "A CPRE precoce descomprime a via biliar infectada. Como a paciente estabilizou, é razoável planejar também tratar o cálculo se for seguro e viável; se não for, a prioridade continua sendo obter drenagem."
+    ]
+  },
+  "res-hmtj-litotripsia-pos-sepse": {
+    "checkedOn": "2026-12-08",
+    "explanations": [
+      "A nefrostomia resolve o componente urgente de drenagem; ela não significa que a sepse se resolveu em uma hora. Acrescentar a manipulação definitiva enquanto a infecção sistêmica está ativa não é a sequência recomendada.",
+      "A descompressão e a antibioticoterapia já foram iniciadas corretamente. A melhora da pressão é um bom sinal, mas a pista decisiva é que a sepse continua ativa; a retirada do cálculo fica para depois da resolução.",
+      "Se a nefrostomia parar, é preciso reavaliar a drenagem e restabelecê-la se necessário. Isso não substitui o critério para tratar o cálculo definitivamente nem justifica esperar pela falha da nefrostomia para planejar a próxima etapa.",
+      "Um cálculo menor não elimina o risco de mobilizar uma via urinária durante a sepse. Para decidir quando fazer o procedimento definitivo, o estado infeccioso prevalece sobre um corte de diâmetro de 1 cm."
+    ]
+  },
+  "res-unitins-2026-coledocolitiase-criterio-bilirrubina-ducto": {
+    "checkedOn": "2026-12-08",
+    "explanations": [
+      "A bilirrubina de 4,6 mg/dL ultrapassa o limite de 4, mas um colédoco de 5 mm não preenche a definição de dilatação com a vesícula presente. Falta o segundo componente do critério da ASGE.",
+      "O colédoco de 9 mm cumpre o componente de dilatação, porém a bilirrubina de 3,0 mg/dL fica abaixo do corte. Dilatação isolada não equivale ao critério combinado de alto risco perguntado no enunciado.",
+      "Sem colangite e sem cálculo visto, a combinação protege contra indicar CPRE diagnóstica apenas por um achado isolado. O perfil reúne bilirrubina maior que 4 mg/dL e colédoco maior que 6 mm com vesícula presente.",
+      "Neste perfil, nem a bilirrubina de 1,5 mg/dL nem o colédoco de 5 mm alcançam os limites do critério combinado. Isso não responde a toda a investigação: apenas indica que esse par de achados não classifica alto risco."
+    ]
+  },
+  "res-unitins-2026-pionefrose-cultura-segunda-amostra": {
+    "checkedOn": "2026-12-08",
+    "explanations": [
+      "Além das culturas iniciais sem atraso no tratamento, a EAU recomenda obter nova amostra de urina após a descompressão. O teste de sensibilidade ajuda a reavaliar o antibiótico quando o resultado fica disponível.",
+      "A descompressão e o tratamento definitivo não são o mesmo momento: a retirada do cálculo pode ficar para depois da resolução da sepse. Aguardar essa etapa deixaria de obter o material de cultura que já pode orientar o episódio agudo.",
+      "A urina simples pode apontar inflamação, mas não substitui identificar o agente nem testar sua sensibilidade. No contexto de obstrução infectada, essa diferença importa porque a cultura permite ajustar o tratamento iniciado empiricamente.",
+      "Suspender antimicrobiano para aumentar a chance de crescimento em cultura é inadequado em infecção urinária obstrutiva grave. A sequência recomendada preserva o tratamento imediato e ainda inclui nova cultura após a drenagem, sem criar essa pausa."
+    ]
+  },
+  "res-sus-sp-osteoporose-sequencia-anabolico": {
+    "checkedOn": "2026-12-08",
+    "explanations": [
+      "Cálcio e vitamina D podem fazer parte do cuidado, mas não substituem a terapia antirreabsortiva após o anabólico. As duas fraturas vertebrais indicam risco importante e a melhora no exame não justifica deixar a paciente cinco anos sem essa proteção.",
+      "A calcitonina não é a primeira opção para consolidar a resposta à teriparatida. A diretriz a reserva para quando outras opções não são apropriadas; o enunciado informa que não há contraindicação às opções antirreabsortivas.",
+      "A ideia de pausa programada em certos tratamentos com bisfosfonatos não se transfere ao fim de um ciclo de teriparatida. Interromper toda terapia por dois anos perde a oportunidade de preservar o ganho de densidade óssea.",
+      "Concluir a teriparatida é o momento de planejar a sequência, não de parar o tratamento por melhora da densitometria. Um antirreabsortivo ajuda a manter a densidade conquistada no período anabólico, conforme recomenda a Endocrine Society."
+    ]
+  },
+  "res-enamed-2025-tce-ventilacao-profilatica": {
+    "checkedOn": "2026-12-08",
+    "explanations": [
+      "Reduzir acentuadamente a PaCO₂ tende a causar vasoconstrição cerebral, não a aumentar o fluxo. A redução de pressão intracraniana por esse mecanismo pode comprometer a perfusão em um traumatismo no qual o fluxo cerebral já pode estar ameaçado.",
+      "Pressão arterial preservada é importante, mas não elimina a vasoconstrição causada pela hipocapnia. Neste paciente não há herniação nem elevação não controlada da pressão intracraniana que justifique considerar uma medida temporária de resgate.",
+      "A PaCO₂ atual é de 39 mmHg e a pressão intracraniana está controlada. Manter 24 mmHg durante 24 horas seria hiperventilação intensa, prolongada e preventiva, em desacordo com a recomendação da Brain Trauma Foundation. Uma deterioração mudaria a avaliação.",
+      "A oximetria mede saturação periférica: não informa diretamente a PaCO₂, a pressão intracraniana ou a perfusão cerebral. Usá-la sozinha abandonaria informações necessárias para distinguir oxigenação adequada de ventilação ou perfusão inadequadas."
+    ]
+  },
+  "res-sus-sp-aorta-anti-impulso": {
+    "checkedOn": "2026-12-08",
+    "explanations": [
+      "Reduzir a pressão com vasodilatador isolado pode provocar taquicardia reflexa e aumentar o impulso sobre a parede da aorta. A frequência já está em 110 bpm, por isso controlar apenas a pressão deixa parte do problema sem tratamento.",
+      "O betabloqueador intravenoso vem primeiro porque reduz frequência e força de contração. Se a pressão continuar elevada após iniciar esse controle, pode-se acrescentar vasodilatador, titulando de modo a preservar a perfusão dos órgãos.",
+      "Diurese é um dado de monitorização, mas não representa a força das contrações nem substitui metas de frequência e pressão. Diurético isolado não oferece a estratégia de redução de estresse aórtico necessária na fase aguda.",
+      "A ausência de malperfusão favorece tratamento clínico inicial, não observação passiva. A avaliação especializada pode ocorrer em paralelo à redução precoce do impulso aórtico, indicada pela hipertensão e taquicardia ainda presentes após analgesia."
+    ]
+  },
+  "res-sussp-cetoacidose-resolucao": {
+    "checkedOn": "2026-12-08",
+    "explanations": [
+      "O beta-hidroxibutirato ainda está em 2,2 mmol/L, acima da meta de menos de 0,6. O pH de 7,27 e bicarbonato de 15 também não atingem os critérios de resolução. Melhorar a glicose não equivale a corrigir cetose e acidose.",
+      "Glicemia abaixo de 200 mg/dL pode aparecer antes de cessar a produção de cetonas. Aqui a acidose e a cetonemia persistem, de modo que o valor isolado da glicose não serve para encerrar o tratamento da crise.",
+      "Cetonas urinárias não substituem a dosagem plasmática para confirmar resolução. Elas refletem sobretudo acetoacetato, cujo comportamento durante a recuperação pode divergir do beta-hidroxibutirato; neste caso a cetonemia medida e o pH já mostram pendência.",
+      "Potássio deve ser acompanhado por segurança durante a terapia, mas sua normalização não demonstra resolução da cetose ou da acidose. São dimensões diferentes do tratamento e não se pode inferir uma pela outra."
+    ]
+  },
+  "res-fmusp-2027-endoscopia-varizes-tempo": {
+    "checkedOn": "2026-12-08",
+    "explanations": [
+      "Com reanimação inicial concluída e vias aéreas protegidas, aplica-se a janela de até 12 horas desde a apresentação. Somando 12 horas às 14h, chega-se às 2h do dia seguinte, não ao horário de término da reanimação.",
+      "Até as 14h seguintes corresponderia a 24 horas. Essa janela mais ampla não é a recomendação do Baveno VII para suspeita de hemorragia varicosa em paciente estabilizado e com equipe endoscópica disponível.",
+      "Esperar a manhã seguinte pode parecer conveniente, mas as 8h correspondem a 18 horas desde a chegada. A disponibilidade de plantão e a estabilidade descrita não justificam acrescentar essas seis horas além da janela recomendada.",
+      "O horário das 20h do dia seguinte adicionaria 30 horas desde a apresentação e atrasaria a avaliação e o controle do provável foco. O prazo aqui é contado em horas desde a chegada, não pelo número de dias no calendário."
+    ]
+  },
+  "res-fmusp-2027-aorta-vigilancia-anual": {
+    "checkedOn": "2026-12-08",
+    "explanations": [
+      "Três anos correspondem ao intervalo recomendado para aneurismas menores, na faixa de 3,0 a 3,9 cm. O diâmetro de 4,4 cm já ultrapassa esse estrato, ainda que o paciente esteja assintomático.",
+      "Para homens com aneurisma abdominal de 4,0 a 4,9 cm, a ACC/AHA recomenda ultrassom anual. O paciente mede 4,4 cm, não apresenta crescimento acelerado e já tem boa janela ultrassonográfica, portanto se encaixa nessa recomendação.",
+      "Nos homens, a vigilância semestral é indicada de rotina a partir de 5,0 cm nessa diretriz. Não é o intervalo padrão para 4,4 cm estável; o caso também não informa sintomas ou crescimento que mudassem a programação.",
+      "Dois anos não é o intervalo recomendado para este estrato da ACC/AHA. Não se deve interpolar entre três anos dos aneurismas menores e seis meses dos maiores: para 4,4 cm em homem, a recomendação é anual."
+    ]
   }
 }

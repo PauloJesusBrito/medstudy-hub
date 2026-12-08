@@ -32,5 +32,113 @@
       }
     ],
     "reviewedOn": "2026-12-08"
+  },
+  {
+    "id": "res-autoral-revisao-isc-resposta-sistemica",
+    "area": "Cirurgia",
+    "theme": "Quando acrescentar antibiótico depois da drenagem de uma ferida",
+    "stem": "Uma paciente volta ao hospital após retirada de um cisto no braço. A equipe já abriu e drenou toda a coleção subcutânea, colheu material e afastou sinais de extensão profunda. Na reavaliação tem temperatura de 39,0 °C, frequência cardíaca de 118 bpm e eritema avançando 7 cm além da incisão. Está sendo avaliada quanto à gravidade. Que acréscimo ao cuidado local é apropriado neste momento?",
+    "options": [
+      "Manter apenas curativos até o resultado da cultura.",
+      "Iniciar antimicrobiano sistêmico e reavaliar a resposta clínica.",
+      "Prescrever apenas antibiótico tópico sobre a borda da incisão.",
+      "Aumentar a frequência de irrigação sem acrescentar terapia sistêmica."
+    ],
+    "answer": 1,
+    "explanations": [
+      "Curativo após drenagem pode ser suficiente para uma infecção realmente localizada, sem repercussão sistêmica. A febre, a taquicardia e a progressão no entorno mostram que esse não é o cenário, por isso a cultura não deve ser condição para iniciar.",
+      "Controle do foco e antibiótico cumprem papéis complementares. Depois de drenar, ainda há resposta sistêmica, com febre de 39 °C, frequência acima de 110 e eritema extenso. Isso indica reavaliar a gravidade e acrescentar tratamento antimicrobiano sistêmico.",
+      "Antibiótico tópico atua na superfície e não oferece a cobertura que a extensão e a resposta sistêmica exigem. Mesmo com a ferida aberta e sem acometimento profundo identificado, a febre e a taquicardia mudam o tratamento.",
+      "Irrigação e curativos são medidas locais úteis, mas aumentar sua frequência não trata a repercussão clínica já presente. A conduta também deve incluir avaliação sistêmica e antibioticoterapia, sem abandonar o cuidado da incisão."
+    ],
+    "evidence": {
+      "title": "IDSA – Guidelines for the Diagnosis and Management of Skin and Soft Tissue Infections",
+      "url": "https://www.idsociety.org/practice-guideline/skin-and-soft-tissue-infections/",
+      "year": 2014,
+      "section": "Infecções do sítio cirúrgico: critérios para terapia sistêmica adjuvante"
+    },
+    "origins": [
+      {
+        "exam": "enare",
+        "year": 2026,
+        "question": 10,
+        "url": "https://download.inep.gov.br/enamed/provas_e_gabaritos/2026_caderno_1.pdf"
+      }
+    ],
+    "reviewedOn": "2026-12-08"
+  },
+  {
+    "id": "res-autoral-revisao-drc-ferro-via",
+    "area": "Clínica Médica",
+    "theme": "Quando trocar ferro oral por intravenoso na DRC sem diálise",
+    "stem": "Uma pessoa com doença renal crônica sem diálise recebeu reposição de ferro oral por dez semanas, na dose prescrita e com adesão confirmada. Persiste com fadiga, hemoglobina de 10,2 g/dL, ferritina de 46 ng/mL e saturação da transferrina de 14%, semelhantes aos valores iniciais. Tem náuseas recorrentes após o comprimido, sem sangramento, instabilidade ou infecção ativa. Qual ajuste da reposição a KDIGO orienta discutir agora?",
+    "options": [
+      "Trocar para a via intravenosa e acompanhar a resposta.",
+      "Manter a mesma via e dose por mais um ano, apesar dos sintomas.",
+      "Interromper qualquer ferro, porque a via oral falhou.",
+      "Elevar a dose oral sem reavaliar a tolerância nem a resposta."
+    ],
+    "answer": 0,
+    "explanations": [
+      "A deficiência persiste após mais de dois meses de um esquema oral seguido corretamente, e a paciente também não o tolera bem. A KDIGO admite trocar para ferro intravenoso nessas circunstâncias, com monitoramento da reposição.",
+      "Se o ferro oral estiver sendo bem tolerado e tiver resposta, mantê-lo pode ser razoável. Aqui não houve melhora relevante e há náuseas recorrentes, de modo que repetir o mesmo esquema por um ano prolongaria o problema.",
+      "Falha ou intolerância à via oral não significa que a deficiência deixou de existir. Ferritina e saturação continuam baixas; suspender todas as vias deixaria sem tratamento um componente modificável da anemia.",
+      "A adesão já foi confirmada e os sintomas ocorrem após a tomada. Aumentar a dose sem reavaliar pode piorar a tolerância; existe uma alternativa que não depende da absorção gastrointestinal e se ajusta ao cenário."
+    ],
+    "evidence": {
+      "title": "KDIGO 2026 Clinical Practice Guideline for Anemia in Chronic Kidney Disease",
+      "url": "https://kdigo.org/wp-content/uploads/2026/01/KDIGO-2026-Anemia-in-CKD-Guideline.pdf#page=20",
+      "year": 2026,
+      "section": "Practice Point 2.7: resposta insuficiente ou intolerância ao ferro oral"
+    },
+    "origins": [
+      {
+        "exam": "sus-pe",
+        "year": 2026,
+        "question": 1,
+        "url": "https://www.upenet.com.br/concursos/2026/26_RED_MED/provas-e-gab/PROVAS/GR%2001%20ACESSO.pdf"
+      }
+    ],
+    "reviewedOn": "2026-12-08"
+  },
+  {
+    "id": "res-autoral-01-cirurgia-ecoendoscopia-apos-rm",
+    "area": "Cirurgia",
+    "theme": "Suspeita biliar persistente após colangiorressonância negativa",
+    "stem": "Cinco dias depois de uma internação por cólica biliar, uma mulher retorna com novo episódio de dor e elevação persistente das enzimas canaliculares. A colangiorressonância recente, feita com boa qualidade, não mostrou cálculos. O colédoco continua dilatado, a bilirrubina total é 2,0 mg/dL e não há febre, hipotensão ou evidência de colangite. O serviço suspeita de cálculo distal pequeno. Qual método pode complementar a investigação evitando uma CPRE apenas diagnóstica?",
+    "options": [
+      "Tomografia sem contraste para excluir cálculo distal.",
+      "Ecoendoscopia para procurar cálculo pequeno não visto na ressonância.",
+      "Cintilografia hepatobiliar para localizar diretamente o cálculo no colédoco.",
+      "CPRE imediata apenas para confirmar a presença do cálculo."
+    ],
+    "answer": 1,
+    "explanations": [
+      "A tomografia pode ajudar em outros diagnósticos abdominais, mas não é o melhor exame para excluir um cálculo distal pequeno após colangiorressonância negativa. O cenário pede um método com melhor capacidade para visualizar esse alvo.",
+      "Uma ressonância negativa reduz a suspeita, mas cálculos pequenos podem não aparecer. Dor recorrente, colestase persistente e dilatação mantêm a hipótese relevante; a ecoendoscopia pode complementar a pesquisa antes de indicar um procedimento terapêutico.",
+      "A cintilografia avalia o fluxo biliar e pode ser útil em outros contextos, como dúvida de colecistite. Não é a estratégia preferida para demonstrar diretamente um pequeno cálculo distal quando a suspeita persiste.",
+      "Uma CPRE oferece tratamento quando há cálculo confirmado ou alto risco, mas tem complicações e não deve ser a primeira escolha só para diagnóstico aqui. A ecoendoscopia pode esclarecer se há alvo e evitar intervenção desnecessária."
+    ],
+    "evidence": {
+      "title": "ASGE · Guideline on endoscopy for suspected choledocholithiasis",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8594622/",
+      "year": 2019,
+      "section": "Comparação EUS/colangiorressonância: cálculos pequenos e suspeita persistente"
+    },
+    "origins": [
+      {
+        "exam": "unitins",
+        "year": 2026,
+        "question": 26,
+        "url": "https://unitins.br/Concursos/download/arquivos/%5B639061603595942394%5Dcadernodeprovasresidenciamedica.pdf"
+      },
+      {
+        "exam": "ses-go",
+        "year": 2024,
+        "question": 5,
+        "url": "https://sistemas.institutoverbena.ufg.br/2024/coreme-ses/sistema/provas_gabaritos/prova/CADERNO%20DE%20PROVA%20-%20COREME%20-%20Areas%20Basicas%20e%20Especialidades%20de%20Acesso%20Direto%20(R1)%202024.pdf"
+      }
+    ],
+    "reviewedOn": "2026-12-08"
   }
 ]

@@ -1,5 +1,5 @@
 import {expect,test} from 'vitest';
-import {authorialSeriesId,gradeResidencyTraining,publicResidencyTraining,residencyTrainingHistoryCatalog,secondAuthorialSeriesId} from '../src/lib/residency-training-content';
+import {authorialSeriesId,countExtendedResidencyReviews,gradeResidencyTraining,publicResidencyTraining,residencyTrainingHistoryCatalog,secondAuthorialSeriesId} from '../src/lib/residency-training-content';
 import {parseResidencyHistory,residencyTrainingStats,selectResidencyBlock} from '../src/lib/residency-training';
 import {practiceQuestions} from '../src/lib/content';
 import verifiedOrigins from '../src/lib/official-data/residency-verified-extra-origins.json';
@@ -104,4 +104,27 @@ test('reformulação de calor sai do sorteio sem perder tentativas e notas antig
  expect(gradeResidencyTraining([replacement],[2])?.[0].correct).toBe(true);
  const prior=parseResidencyHistory(JSON.stringify({attempts:[{id:old,at:'2026-12-08T12:00:00Z',choice:1,correct:true,mode:'treino'}],doubts:[old]}));
  expect(residencyTrainingStats(history,prior)).toMatchObject({distinct:1,overall:{hits:1,errors:0,blank:0,answered:1}});
+});
+
+
+test('três novos casos substituem apenas as versões sorteadas, e cada série segue com cinco',()=>{
+ const pairs=[
+  ['res-enamed-2026-ferida-posoperatoria-drenagem','res-autoral-revisao-isc-resposta-sistemica',0,1],
+  ['res-suspe-ferro-drc-sem-dialise','res-autoral-revisao-drc-ferro-via',2,0],
+  ['res-autoral-01-cirurgia-via-biliar-risco-intermediario','res-autoral-01-cirurgia-ecoendoscopia-apos-rm',0,1],
+ ] as const;
+ const active=new Set(publicResidencyTraining().map(q=>q.id));
+ const historical=new Set(residencyTrainingHistoryCatalog().map(q=>q.id));
+ for(const [old,next,oldAnswer,newAnswer] of pairs){
+  expect(active.has(old)).toBe(false);
+  expect(active.has(next)).toBe(true);
+  expect(historical.has(old)).toBe(true);
+  expect(gradeResidencyTraining([old,next],[oldAnswer,newAnswer])?.every(g=>g.correct)).toBe(true);
+ }
+ const first=publicResidencyTraining(authorialSeriesId);
+ expect(first.map(q=>q.id)).toContain(pairs[2][1]);
+ expect(first).toHaveLength(5);
+ expect(publicResidencyTraining(secondAuthorialSeriesId)).toHaveLength(5);
+ expect(active.size).toBe(120);
+ expect(countExtendedResidencyReviews()).toBe(62);
 });
