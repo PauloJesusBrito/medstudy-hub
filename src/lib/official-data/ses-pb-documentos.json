@@ -1,0 +1,50 @@
+[
+  {
+    "exam": "ses-pb",
+    "year": 2022,
+    "edition": "Ingresso 2022",
+    "kind": "edital",
+    "link": "https://www.esp.pb.gov.br/edital-no-04-2021/arquivos-de-2021/edital-esp-pb-no-17-2021-processo-seletivo-publico-da-coreme-ses-pb-para-medicos-residentes",
+    "notes": "Acesso direto · processo regular COREME/SES-PB."
+  },
+  {
+    "exam": "ses-pb",
+    "year": 2023,
+    "edition": "Ingresso 2023",
+    "kind": "edital",
+    "link": "https://esp.pb.gov.br/editais-em-andamento/edital-esp-pb-no-22-2022",
+    "notes": "Acesso direto · processo regular COREME/SES-PB."
+  },
+  {
+    "exam": "ses-pb",
+    "year": 2024,
+    "edition": "Ingresso 2024",
+    "kind": "edital",
+    "link": "https://esp.pb.gov.br/editais-em-andamento/edital-esp-pb-no-008-2023",
+    "notes": "Acesso direto · processo regular COREME/SES-PB."
+  },
+  {
+    "exam": "ses-pb-rem",
+    "year": 2025,
+    "edition": "Ingresso 2025",
+    "kind": "edital",
+    "link": "https://www.esp.pb.gov.br/edital-06-2025",
+    "notes": "Acesso direto · seleção para vagas remanescentes."
+  },
+  {
+    "exam": "ses-pb",
+    "year": 2025,
+    "edition": "Ingresso 2025",
+    "kind": "acervo",
+    "link": "https://enare-ebserh.conhecimento.fgv.br/Publico/DownloadArquivo?bucketDocumentId=e19b072f-0279-413d-b36a-6595141f7cac",
+    "notes": "Participação da COREME/SES-PB no Enare conforme anexo oficial. Não equivale a uma prova local nem confirma adesão de todos os programas."
+  },
+  {
+    "exam": "ses-pb",
+    "year": 2026,
+    "edition": "Ingresso 2026",
+    "kind": "acervo",
+    "link": "https://enare-ebserh-2025.conhecimento.fgv.br/Publico/PreviewArquivo?bucketDocumentId=cbd1f15d-32f6-4262-9f4f-72fb2ae39652",
+    "notes": "Enare: comunicado confirma Medicina de Família e Comunidade. O caderno Enamed já está no acervo nacional."
+  }
+]

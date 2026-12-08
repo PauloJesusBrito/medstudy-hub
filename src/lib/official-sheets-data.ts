@@ -106,7 +106,9 @@ import unitinsRaw from './official-data/unitins-2026-acesso-direto-verificado.js
 const unitins=[{...unitinsRaw,alternatives:5 as const,answers:unitinsRaw.answers as OfficialKeyEntry[]}];
 import abaemKeys from './official-data/abaem-ba-2026-folhas.json';
 const abaem=abaemKeys.map(e=>({...e,alternatives:4 as const,questions:e.answers.length,answers:e.answers as OfficialKeyEntry[]}));
-const editions = [...abaem, ...unitins, ...uepaSupl, ...amrigs, ...amp, ...fmusp, ...enare, ...uepa, ...suspe, ...sussp, ...goias, ...df, ...enamed, ...ce, ...hmtj, ...hcpa, ...unicamp, ...hcfmrp];
+import sesPbKeys from './official-data/ses-pb-2022-2025-folhas.json';
+const sesPb=sesPbKeys.map(e=>({...e,alternatives:e.alternatives===5 ? 5 as const : 4 as const,questions:e.answers.length,answers:e.answers as OfficialKeyEntry[]}));
+const editions = [...sesPb, ...abaem, ...unitins, ...uepaSupl, ...amrigs, ...amp, ...fmusp, ...enare, ...uepa, ...suspe, ...sussp, ...goias, ...df, ...enamed, ...ce, ...hmtj, ...hcpa, ...unicamp, ...hcfmrp];
 export function findOfficialSheet(id: string) { return editions.find(e => e.id === id); }
 function toPublic(entry:typeof editions[number]) {
   const {id,title,paper,answerSource,alternatives,questions,minutes,edition,exam,officialTime}=entry;

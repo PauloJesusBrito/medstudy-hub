@@ -19,6 +19,7 @@ import enareFgvFinalBlocks from './official-data/enare-2024-tipo2-ped-go-prevent
 import ampSamples from './official-data/amp-2025-2026-amostras-cirurgia.json';
 import uepaSupplemental from './official-data/uepa-supl-2026-classificacao.json';
 import abaem from './official-data/abaem-ba-2026-classificacao.json';
+import sesPb from './official-data/ses-pb-2022-2025-classificacao.json';
 type Sample={exam:string;year:number;label:string;scope:string;source:string;groups:readonly [string, readonly number[]][]};
 export const residencySamples:readonly Sample[]=[{
  exam:'palmas',year:2026,label:'Palmas · edital 2025/26, prova de fevereiro de 2026',
@@ -27,7 +28,7 @@ export const residencySamples:readonly Sample[]=[{
  groups:[
   ['Infecções e uso de antimicrobianos',[2,4,6,7,8,16,19]],['Neurologia e saúde mental',[3,12,13,20]],['Endocrinologia e metabolismo',[1,5,9]],['Doenças respiratórias crônicas',[15,18]],['Cardiologia',[17]],['Nefrologia',[14]],['Reumatologia',[11]],['Imunização',[10]],
  ],
-},...[...enareAocp,enareClinica,enareCirurgia,...enareFgvFinalBlocks,...ampSamples,...uepaSamples,...uepaSupplemental,...suspeSamples,...susspSamples,...sesgoSamples,...sesGo2027,...dfSamples,...enamedComplete,...ceSamples,...hmtjSamples,...hcpaSamples,...unicampSamples,...hcfmrpSamples,...fmuspSurgery,...unitinsComplete,...abaem].map(s=>({...s,groups:s.groups.filter(g=>(g[1] as number[]).length) as [string, number[]][] }))];
+},...[...enareAocp,enareClinica,enareCirurgia,...enareFgvFinalBlocks,...ampSamples,...uepaSamples,...uepaSupplemental,...suspeSamples,...susspSamples,...sesgoSamples,...sesGo2027,...dfSamples,...enamedComplete,...ceSamples,...hmtjSamples,...hcpaSamples,...unicampSamples,...hcfmrpSamples,...fmuspSurgery,...unitinsComplete,...abaem,...sesPb].map(s=>({...s,groups:s.groups.filter(g=>(g[1] as number[]).length) as [string, number[]][] }))];
 
 export const historicalNotes:Record<string,string> = {
  enare:'Cinco edições de acesso direto com 100 posições por caderno: AOCP (2022 e 2023), FGV (2024) e Enamed/Inep (2025 e 2026). As três matrizes ficam em análises separadas; a AOCP está em consulta, sem correção automática.',
@@ -41,6 +42,9 @@ export const historicalNotes:Record<string,string> = {
  fmusp:'A análise usa um caderno de acesso direto por edição de ingresso (2023–2027). A posição de Cirurgia muda entre os cadernos; confira a numeração e o tamanho de cada recorte.',
 };
 
+export function compareSesPbSurgery() {
+ return compareSamples('ses-pb',s=>sesPb.some(b=>b.exam===s.exam && b.year===s.year && b.area==='Cirurgia' && b.label===s.label));
+}
 export function compareFmuspSurgery() { return compareSamples('fmusp'); }
 export function compareHmtjSurgery() { return compareSamples('hmtj'); }
 export function compareHcpaOpening() { return compareSamples('hcpa', s=>s.year>=2023); }

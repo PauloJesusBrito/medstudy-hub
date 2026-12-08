@@ -353,3 +353,18 @@ test('Bahia permite buscar por instituição e separa 2026.1, 2026.2 e 2027',asy
  await page.goto('/residencia/treino?selecao=abaem-supl');
  await expect(page.getByRole('heading',{name:'Questões inéditas de Residência'})).toBeVisible();
 });
+
+test('Paraíba encontra municípios e não duplica provas do Enare ou de remanescentes',async({page})=>{
+ await page.goto('/residencia?uf=PB&ano=2024&selecao=ses-pb&busca=Campina%20Grande');
+ await expect(page.getByRole('heading',{name:/Modelo: COREME \/ SES-PB/})).toBeVisible();
+ await expect(page.getByText('Campina Grande',{exact:true})).toBeVisible();
+ await page.getByRole('link',{name:'Abrir cadernos e corrigir minhas respostas'}).click();
+ await expect(page.getByRole('link',{name:/ESP-PB 202[234] · acesso direto/})).toHaveCount(3);
+ await expect(page.getByRole('link',{name:/ESP-PB 2025 · remanescentes · acesso direto/})).toHaveCount(0);
+ await page.getByRole('link',{name:'Paraíba remanescentes',exact:true}).click();
+ await expect(page.getByRole('link',{name:/ESP-PB 2025 · remanescentes · acesso direto/})).toHaveCount(1);
+ await expect(page.getByRole('link',{name:/ESP-PB 202[234] · acesso direto/})).toHaveCount(0);
+ await page.goto('/residencia?uf=PB&ano=2026&selecao=ses-pb');
+ await expect(page.getByRole('link',{name:'Abrir cadernos e corrigir minhas respostas'})).toHaveCount(0);
+ await expect(page.getByRole('link',{name:'Ver o caderno nacional do Enare / Enamed'})).toHaveAttribute('href',/uf=BR&selecao=enare&ano=2025/);
+});
