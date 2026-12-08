@@ -271,3 +271,17 @@ test('Pará separa o caderno suplementar dos cinco regulares',async({page})=>{
  await expect(page.getByText('50 questões · Gabarito definitivo disponível')).toHaveCount(1);
  await expect(page.getByText('100 questões · Gabarito definitivo disponível')).toHaveCount(0);
 });
+
+test('FMUSP mostra cinco recortes comparáveis sem corrigir com chave preliminar',async({page})=>{
+ await page.goto('/residencia?uf=SP&selecao=fmusp');
+ const title=page.getByRole('heading',{name:'Temas de Cirurgia na FMUSP · cinco edições'});
+ await expect(title).toBeVisible();
+ await expect(page.getByText('112 itens classificados',{exact:false})).toBeVisible();
+ await page.goto('/residencia?uf=SP&selecao=fmusp&ano=2026');
+ await expect(title).toHaveCount(0);
+ await expect(page.getByRole('heading',{name:'Temas observados: FMUSP ingresso 2027 · AD1 · questões 1–20'})).toBeVisible();
+ await expect(page.getByText('Chave pré-recursos, apenas para consulta',{exact:false})).toBeVisible();
+ await page.getByRole('link',{name:'Abrir cadernos e corrigir minhas respostas'}).click();
+ await expect(page).toHaveURL(/\/residencia\/oficial\?banca=fmusp$/);
+ await expect(page.getByRole('link',{name:/ingresso 2027/i})).toHaveCount(0);
+});

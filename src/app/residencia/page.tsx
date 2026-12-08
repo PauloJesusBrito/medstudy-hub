@@ -1,6 +1,6 @@
 import { resmedCe20242Annex, resmedCe20242Participant, amrigsAnnex, amrigsParticipants, ampCoremes, ampParticipants, susSp2024Annex, susSp2024Participants, sesGo2022Annex, sesGo2022Participants } from '@/lib/residency-participants';
 import unicampOpen from '@/lib/official-data/unicamp-2022-2027-respostas-abertas.json';
-import { compareUnicampShortOpening, compareHcpaOpening, compareHmtjSurgery, compareAmpSurgery, compareSesGoOpening, compareSusSpClinical, compareSusPeClinical, compareUepaOpening, residencySamples, historicalNotes } from '@/lib/residency-analysis';
+import { compareFmuspSurgery, compareUnicampShortOpening, compareHcpaOpening, compareHmtjSurgery, compareAmpSurgery, compareSesGoOpening, compareSusSpClinical, compareSusPeClinical, compareUepaOpening, residencySamples, historicalNotes } from '@/lib/residency-analysis';
 import { residencyArchive, archiveLabels } from '@/lib/residency-archive';
 import { normalize } from '@/lib/areas';
 import { exams, examsFor, regions } from '@/lib/residency';
@@ -27,6 +27,7 @@ export default async function ResidencyPage({searchParams}:{searchParams:Params}
   const unicampComparison = selected?.id==='unicamp' && !year ? compareUnicampShortOpening() : null;
   const hcpaComparison = selected?.id==='hcpa' && !year ? compareHcpaOpening() : null;
   const hmtjComparison = selected?.id==='hmtj' && !year ? compareHmtjSurgery() : null;
+  const fmuspComparison = selected?.id==='fmusp' && !year ? compareFmuspSurgery() : null;
   const ampComparison = selected?.id==='amp' && !year ? compareAmpSurgery() : null;
   const state = {...(uf?{uf}:{}), ...(type?{tipo:type}:{}), ...(board?{banca:board}:{}),...(term?{busca:term}:{}),...(year?{ano:year}:{})};
   const path = (params: Record<string,string>) => '/residencia?' + new URLSearchParams({...state,...params});
@@ -109,6 +110,11 @@ export default async function ResidencyPage({searchParams}:{searchParams:Params}
         <h3>Temas na abertura dos cadernos regulares do HCPA</h3>
         <p>{hcpaComparison.total} questões: cinco de cada edição de ingresso de 2023 a 2027. A prova histórica de 2022 aparece separadamente. A concentração em Neonatologia e Pediatria neste recorte não informa o peso dessas áreas nas provas completas.</p>
         <ul className="area-grid">{hcpaComparison.topics.map(([name,count])=><li key={name} className="area-card"><strong>{name}: {count}/{hcpaComparison.total}</strong><progress aria-label={name} value={count} max={hcpaComparison.total}/></li>)}</ul>
+      </section>}
+      {fmuspComparison && <section className="area-section">
+        <h3>Temas de Cirurgia na FMUSP · cinco edições</h3>
+        <p>{fmuspComparison.total} itens classificados nos blocos de Cirurgia de acesso direto, do ingresso de 2023 ao de 2027. São 20 itens em 2023 e 2027, e 24 em cada outra edição. Os números somam as questões do recorte, não as provas inteiras nem os pesos do próximo edital.</p>
+        <ul className="area-grid">{fmuspComparison.topics.map(([name,count])=><li key={name} className="area-card"><strong>{name}: {count}/{fmuspComparison.total}</strong><progress aria-label={name} value={count} max={fmuspComparison.total}/></li>)}</ul>
       </section>}
       {hmtjComparison && <section className="area-section">
         <h3>Temas de Cirurgia nos cadernos regulares do HMTJ</h3>
