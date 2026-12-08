@@ -1,0 +1,68 @@
+[
+  {
+    "id": "res-palmas-2026-vpp-teste",
+    "area": "Medicina Preventiva e APS",
+    "theme": "Valor preditivo positivo",
+    "stem": "Uma equipe avaliou um teste rápido em 300 participantes, todos avaliados também pelo padrão de referência. O teste foi positivo em 60 pessoas. O padrão confirmou a condição em 42 desses 60 resultados e em 18 das pessoas com teste negativo. Nesta amostra, qual é a probabilidade observada de ter a condição diante de um resultado positivo?",
+    "options": [
+      "14%.",
+      "20%.",
+      "70%.",
+      "92,5%."
+    ],
+    "answer": 2,
+    "explanations": [
+      "42/300 mistura todos os participantes no denominador, inclusive quem recebeu resultado negativo.",
+      "60/300 é a proporção de testes positivos entre os participantes; não indica quantos desses positivos são verdadeiros.",
+      "O valor preditivo positivo é o número de verdadeiros positivos dividido pelo total de positivos: 42/60 = 70%.",
+      "222/240 é a parcela de verdadeiros negativos entre os resultados negativos, não a probabilidade pedida."
+    ],
+    "evidence": {
+      "title": "Cohen et al. · STARD 2015: explanation and elaboration",
+      "url": "https://doi.org/10.1136/bmjopen-2016-012799",
+      "year": 2016,
+      "section": "Itens sobre tabela cruzada e estimativas de acurácia diagnóstica"
+    },
+    "origins": [
+      {
+        "exam": "palmas",
+        "year": 2026,
+        "question": 56,
+        "url": "https://esp.palmas.to.gov.br/media/public/files/2026/11/caderno-de-prova-compressed-1-62fa0fd7.pdf#page=15"
+      }
+    ]
+  },
+  {
+    "id": "res-palmas-2026-textura-alimentacao-complementar",
+    "area": "Medicina Preventiva e APS",
+    "theme": "Textura na introdução alimentar",
+    "stem": "Em uma oficina na UBS, familiares de uma criança saudável de seis meses perguntam se precisam bater no liquidificador a refeição da família para começar a oferecer alimentos. A criança continua mamando. Qual orientação é mais compatível com o Guia Alimentar brasileiro?",
+    "options": [
+      "Iniciar com preparações macias, amassadas com garfo, e evoluir a textura conforme a criança desenvolve habilidade.",
+      "Oferecer apenas caldos coados durante todo o primeiro mês.",
+      "Bater legumes e feijão até obter líquido liso e manter essa textura até sair o primeiro dente.",
+      "Adiar a alimentação complementar até oito meses se a criança ainda mamar em livre demanda."
+    ],
+    "answer": 0,
+    "explanations": [
+      "O guia orienta iniciar com alimentos amassados e evoluir gradualmente a consistência, mantendo o aleitamento.",
+      "Coar retira partes do alimento e não é necessário para começar a alimentação complementar.",
+      "Liquidificar não é recomendação de rotina e o primeiro dente não é o marco para evoluir a textura.",
+      "A alimentação complementar inicia aos seis meses; amamentação em livre demanda continua e não é motivo para adiá-la."
+    ],
+    "evidence": {
+      "title": "Ministério da Saúde · Guia Alimentar para Crianças Brasileiras Menores de 2 Anos, versão resumida",
+      "url": "https://bvsms.saude.gov.br/bvs/publicacoes/guia_alimentar_crianca_brasileira_resumidareimp.pdf",
+      "year": 2025,
+      "section": "Doze passos: início aos seis meses e oferta de comida amassada"
+    },
+    "origins": [
+      {
+        "exam": "palmas",
+        "year": 2026,
+        "question": 55,
+        "url": "https://esp.palmas.to.gov.br/media/public/files/2026/11/caderno-de-prova-compressed-1-62fa0fd7.pdf#page=15"
+      }
+    ]
+  }
+]

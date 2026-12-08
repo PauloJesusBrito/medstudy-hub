@@ -21,20 +21,21 @@ import uepaSupplemental from './official-data/uepa-supl-2026-classificacao.json'
 import abaem from './official-data/abaem-ba-2026-classificacao.json';
 import sesPb from './official-data/ses-pb-2022-2025-classificacao.json';
 import uespi from './official-data/uespi-2022-2026-classificacao.json';
-type Sample={exam:string;year:number;label:string;scope:string;source:string;groups:readonly [string, readonly number[]][]};
+import palmas from './official-data/palmas-2023-2026-classificacao.json';
+type Sample={exam:string;year:number;area?:string;label:string;scope:string;source:string;groups:readonly [string, readonly number[]][]};
 export const residencySamples:readonly Sample[]=[{
- exam:'palmas',year:2026,label:'Palmas · edital 2025/26, prova de fevereiro de 2026',
- scope:'Questões 1 a 20 de um único caderno. Classificação manual pelo assunto principal de cada item. Não representa a prova inteira nem permite afirmar o que mais cai em outros anos.',
- source:'https://fesp.palmas.to.gov.br/documents/f1ee12cfa31a5e3edd56c37762c854a8.pdf',
+ exam:'palmas',year:2026,area:'Clínica Médica',label:'Palmas 2026 · Clínica Médica',
+ scope:'Bloco integral de Clínica Médica: 20 de 20, posições 1–20. Classificação pelo assunto principal de cada item.',
+ source:'https://esp.palmas.to.gov.br/media/public/files/2026/11/caderno-de-prova-compressed-1-62fa0fd7.pdf',
  groups:[
   ['Infecções e uso de antimicrobianos',[2,4,6,7,8,16,19]],['Neurologia e saúde mental',[3,12,13,20]],['Endocrinologia e metabolismo',[1,5,9]],['Doenças respiratórias crônicas',[15,18]],['Cardiologia',[17]],['Nefrologia',[14]],['Reumatologia',[11]],['Imunização',[10]],
  ],
-},...[...enareAocp,enareClinica,enareCirurgia,...enareFgvFinalBlocks,...ampSamples,...uepaSamples,...uepaSupplemental,...suspeSamples,...susspSamples,...sesgoSamples,...sesGo2027,...dfSamples,...enamedComplete,...ceSamples,...hmtjSamples,...hcpaSamples,...unicampSamples,...hcfmrpSamples,...fmuspSurgery,...unitinsComplete,...abaem,...sesPb,...uespi].map(s=>({...s,groups:s.groups.filter(g=>(g[1] as number[]).length) as [string, number[]][] }))];
+},...[...enareAocp,enareClinica,enareCirurgia,...enareFgvFinalBlocks,...ampSamples,...uepaSamples,...uepaSupplemental,...suspeSamples,...susspSamples,...sesgoSamples,...sesGo2027,...dfSamples,...enamedComplete,...ceSamples,...hmtjSamples,...hcpaSamples,...unicampSamples,...hcfmrpSamples,...fmuspSurgery,...unitinsComplete,...abaem,...sesPb,...uespi,...palmas].map(s=>({...s,groups:s.groups.filter(g=>(g[1] as number[]).length) as [string, number[]][] }))];
 
 export const historicalNotes:Record<string,string> = {
  enare:'Cinco edições de acesso direto com 100 posições por caderno: AOCP (2022 e 2023), FGV (2024) e Enamed/Inep (2025 e 2026). As três matrizes ficam em análises separadas; a AOCP está em consulta, sem correção automática.',
  'resmed-ce':'As frequências descrevem apenas o caderno suplementar 2024.2. O exame regular e a seleção multiprofissional são processos distintos.',
- palmas:'O edital vigente distribui 20 questões em cada uma das cinco áreas; a amostra abaixo descreve questões observadas, não a previsão do próximo edital.',
+ palmas:'Em 2026, a ESP aplicou 100 questões, contra 60 em 2023 e 2025. As análises de 2023 e 2025 são recortes de abertura. Use o edital vigente para planejar a próxima prova.',
  'ses-go':'O recorte compara a abertura de cinco cadernos regulares, não a distribuição das disciplinas nas provas completas. A edição 2022 fica como histórica e o PSU-GO da AGRM é outra seleção.',
  'sus-sp':'As quatro provas Quadrix (2022–2025) têm o bloco completo de Clínica Médica classificado. Vunesp (2026) aparece separadamente, com cinco itens; não somamos as duas bancas.',
  'sus-pe':'O gabarito oficial identifica em todas as cinco edições as cinco grandes áreas, com 20 questões por bloco. Classificamos os 100 itens de Clínica Médica ao longo das cinco edições, não as 500 questões totais.',

@@ -2,6 +2,7 @@ import { publicOfficialSheets } from './official-sheets-data';
 import { amrigsAnnex, susSp2024Annex, sesGo2022Annex } from './residency-participants';
 import hcfmrpArchive from './official-data/hcfmrp-2022-2027-documentos.json';
 import unicampOpen from './official-data/unicamp-2022-2027-respostas-abertas.json';
+import palmasArchive from './official-data/palmas-2022-2027-documentos.json';
 import uespiArchive from './official-data/uespi-documentos.json';
 import sesPbArchive from './official-data/ses-pb-documentos.json';
 import abaemArchive from './official-data/abaem-ba-documentos.json';
@@ -20,9 +21,6 @@ export const residencyArchive: readonly ArchiveRow[] = [
   {exam:'fmusp',year:2024,edition:'Ingresso 2025',kind:'acervo',link:'https://www.fuvest.br/acervo-residencia-coreme-sp-2025/',notes:'Acervo da seleção regular.'},
   {exam:'fmusp',year:2023,edition:'Ingresso 2024',kind:'acervo',link:'https://www.fuvest.br/acervo-residencia-coreme-sp-2024/',notes:'Acervo com provas e gabaritos retificados.'},
   {exam:'fmusp',year:2022,edition:'Ingresso 2023',kind:'acervo',link:'https://www.fuvest.br/acervo-residencia-coreme-sp-2023/',notes:'Acervo de provas e gabaritos por grupo de seleção.'},
-  {exam:'palmas',year:2026,edition:'2026/27',kind:'edital',link:'https://diariooficial.palmas.to.gov.br/media/diario/4077-23-11-2026-22-33-19.pdf#page=27',notes:'Edital da Escola de Saúde Pública de Palmas: 20 questões por área.'},
-  {exam:'palmas',year:2026,edition:'2025/26',kind:'prova',link:'https://fesp.palmas.to.gov.br/documents/f1ee12cfa31a5e3edd56c37762c854a8.pdf',notes:'Caderno publicado pela Escola de Saúde Pública de Palmas.'},
-  {exam:'palmas',year:2025,edition:'2025/26',kind:'edital',link:'https://fesp.palmas.to.gov.br/documents/c864214af6f370241c55ca85559da917.pdf',notes:'Edital da seleção municipal com ingresso em 2026; confira retificações no processo.'},
   {exam:'psu-mg',year:2026,edition:'Ingresso 2027',kind:'gabarito',link:'https://www.aremg.org.br/detalhes-do-processo/gabarito-preliminar-de-prova--psu-mg-2027/2415',notes:'Publicação preliminar, não usar como gabarito definitivo.'},
   {exam:'psu-mg',year:2025,edition:'Ingresso 2026',kind:'gabarito',link:'https://www.aremg.org.br/detalhes-do-processo/aremg-divulga-gabarito-preliminar-de-prova--psu-mg-2026/2061',notes:'Publicação preliminar, com prova geral e pré-requisitos rotulados.'},
   {exam:'psu-go',year:2026,edition:'Ingresso 2027',kind:'gabarito',link:'https://www.aremg.org.br/detalhes-do-processo/gabarito-preliminar-de-prova--psu-go-2027/2420',notes:'Publicação preliminar, com tipos distintos de provas.'},
@@ -38,13 +36,14 @@ export const residencyArchive: readonly ArchiveRow[] = [
   ...(abaemArchive as ArchiveRow[]),
   ...(sesPbArchive as ArchiveRow[]),
   ...(uespiArchive as ArchiveRow[]),
+  ...(palmasArchive as ArchiveRow[]),
   ...unicampOpen.flatMap((session):ArchiveRow[]=>[
    {exam:'unicamp',year:session.year,edition:session.year+' · '+session.turn,kind:'prova',link:session.paper,notes:session.format+' · '+session.questions+' questões · 4h no edital/caderno.'},
    {exam:'unicamp',year:session.year,edition:session.year+' · '+session.turn,kind:'gabarito',link:session.key,notes:'Respostas esperadas (autocorreção). '+session.note},
   ]),
   ...publicOfficialSheets().flatMap((sheet):ArchiveRow[] => [
     {exam:sheet.exam,year:Number(sheet.edition),edition:sheet.exam==='resmed-ce'?'2024.2 · suplementar':sheet.exam==='hmtj'?sheet.title:sheet.exam==='abaem'?'2026.1 · regular':sheet.exam==='abaem-supl'?'2026.2 · suplementar':sheet.exam==='uespi-supl'?'2026 · suplementar':sheet.edition,kind:'prova',link:sheet.paper,notes:sheet.paperFile ? 'ZIP da banca. Abra o arquivo '+sheet.paperFile : sheet.exam==='fmusp'?sheet.title:'Caderno de acesso direto.'},
-    {exam:sheet.exam,year:Number(sheet.edition),edition:sheet.exam==='resmed-ce'?'2024.2 · suplementar':sheet.exam==='hmtj'?sheet.title:sheet.exam==='abaem'?'2026.1 · regular':sheet.exam==='abaem-supl'?'2026.2 · suplementar':sheet.exam==='uespi-supl'?'2026 · suplementar':sheet.edition,kind:'gabarito',link:sheet.answerSource,notes:(sheet.exam==='sus-sp'||sheet.exam==='psu-go'||sheet.exam==='ses-df'||sheet.exam==='hcfmrp'||sheet.exam==='ses-pb')?sheet.answerSourceLabel:sheet.exam==='fmusp'?sheet.title:'Gabarito definitivo de acesso direto.'},
+    {exam:sheet.exam,year:Number(sheet.edition),edition:sheet.exam==='resmed-ce'?'2024.2 · suplementar':sheet.exam==='hmtj'?sheet.title:sheet.exam==='abaem'?'2026.1 · regular':sheet.exam==='abaem-supl'?'2026.2 · suplementar':sheet.exam==='uespi-supl'?'2026 · suplementar':sheet.edition,kind:'gabarito',link:sheet.answerSource,notes:(sheet.exam==='sus-sp'||sheet.exam==='psu-go'||sheet.exam==='ses-df'||sheet.exam==='hcfmrp'||sheet.exam==='ses-pb'||sheet.exam==='palmas')?sheet.answerSourceLabel:sheet.exam==='fmusp'?sheet.title:'Gabarito definitivo de acesso direto.'},
   ]),
   {exam:'uepa-supl',year:2026,edition:'Suplementar 2026',kind:'prova',link:'https://prosel.uepa.br/wp-content/uploads/PSS_RM_2026_Boletim_Grupo-B-Cirurgia-Geral-2026-.pdf',notes:'Grupo B, pré-requisito em Cirurgia Geral ou área cirúrgica básica. Este documento não pertence ao Grupo A de acesso direto.'},
   {exam:'uepa-supl',year:2026,edition:'Suplementar 2026',kind:'gabarito',link:'https://prosel.uepa.br/wp-content/uploads/Grupo-B_GABDEF_Cirurgia-Geral_-PSSRM_UEPA_2026.pdf',notes:'Grupo B, pré-requisito em Cirurgia Geral ou área cirúrgica básica. Este documento não pertence ao Grupo A de acesso direto.'},
